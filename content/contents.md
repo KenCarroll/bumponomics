@@ -7,6 +7,15 @@ title: "Table of Contents"
 
 *BUMPONOMICS®* is a new economic theory built around a self-correcting, problem-transforming operating system — excelling at transforming **(1) Itself**, **(2) Those participating in it**, and **(3) Its operating environment** to expand **GIVE** (*Gross Increased Variety of Environment*).
 
+```mermaid
+flowchart TD
+  P1["Part I — The Economic Situation<br/>Sense today's GDP system & boundaries"] --> P2["Part II — Problems as the Engine of Value<br/>Qualify 4D breakdowns & evolutionary limits"]
+  P2 --> P3["Part III — Transforming Economic Theory<br/>Audit past schools · WHO'S ARSED · Dissolve to Solve"]
+  P3 --> P4["Part IV — The Operating System<br/>SPARRING · TRADES · Compasses, Swarms & Holons"]
+  P4 --> P5["Part V — Measuring Progress<br/>GIVE over GDP · Human Sovereignty · Transition"]
+  P5 -.->|"Self-correcting feedback"| P1
+```
+
 ---
 
 ### [Part I — The Economic Situation](./01-the-economic-situation/00-part-1-summary.md)
