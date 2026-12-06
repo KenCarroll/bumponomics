@@ -33,29 +33,24 @@ hero:
 
 <div class="shift-table" role="region" aria-label="Comparison between Today's GDP Economy and BUMPONOMICS">
 <div class="shift-header">
-<div class="shift-col-dim">Dimension</div>
+<div class="shift-col-dim">Question</div>
 <div class="shift-col-old">Today's GDP Economy</div>
 <div class="shift-col-new">BUMPONOMICS</div>
 </div>
 <div class="shift-row">
-<div class="shift-col-dim">Primary Scoreboard</div>
-<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Transaction volume (GDP) — counts disasters, debt, and burnout as growth.</div>
-<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>GIVE</strong> — expanding our collective operating environment, real options, and living variety.</div>
+<div class="shift-col-dim">What's important?</div>
+<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>More financial transactions (GDP) — even disasters, debt, and burnout count as growth.</div>
+<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>States-of-Beings &amp; GIVE</strong> (<em>Gross Increased Variety of Environment</em>) — expanding real options, resilience, and living variety for people and planet.</div>
 </div>
 <div class="shift-row">
-<div class="shift-col-dim">How Layers Interact</div>
-<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Micro, Meso, and Macro collide; one actor's short-term profit becomes another's fallout.</div>
-<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>Aligned across scales</strong> — personal, organizational, and planetary health reinforce each other.</div>
+<div class="shift-col-dim">Why is it important?</div>
+<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Unpriced human and ecological damage stays off the books until crisis forces a costly bailout.</div>
+<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span>Personal, business, and planetary survival are linked — aligning <strong>Micro, Meso, and Macro</strong> is the only game that makes sense.</div>
 </div>
 <div class="shift-row">
-<div class="shift-col-dim">Error Handling</div>
-<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Blind to unpriced damage until crisis or collapse forces a costly bailout.</div>
-<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>Self-correcting</strong> — continuously transforms <strong>itself</strong>, <strong>those participating in it</strong>, and <strong>its operating environment</strong>.</div>
-</div>
-<div class="shift-row">
-<div class="shift-col-dim">View of Problems</div>
-<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Pushed off the balance sheet as unpriced externalities until they erupt into crises.</div>
-<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>The driver of progress</strong> — transforming today's problems into better problems that expand what makes life thrive.</div>
+<div class="shift-col-dim">How do we get there?</div>
+<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Patch symptoms after the damage is done while the underlying incentives stay broken.</div>
+<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>Transform today's problems into better problems</strong> through a <strong>self-correcting</strong> system that excels at transforming <strong>itself</strong>, <strong>its participants</strong>, and <strong>its environment</strong>.</div>
 </div>
 </div>
 </section>
