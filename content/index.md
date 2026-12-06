@@ -25,10 +25,10 @@ hero:
 <div class="landing-sections">
 
 <section class="shift-section">
-  <div class="section-eyebrow">THE SHIFT</div>
-  <h2 class="section-heading">What changes when problems become the engine of economics</h2>
+  <div class="section-eyebrow">TOWARD A VIABLE ECONOMY</div>
+  <h2 class="section-heading">What makes an economic system viable over the long run?</h2>
   <p class="section-lead">
-    Modern economics measures success primarily through aggregate output and market transactions — leaving human well-being, institutional resilience, and ecological carrying capacity as secondary afterthoughts. BUMPONOMICS builds a self-correcting economic framework that puts them at the center.
+    Today's economic system has delivered remarkable abundance, yet its primary scoreboard leaves vital human, social, and ecological realities outside the frame. BUMPONOMICS explores a self-correcting alternative.
   </p>
 
 <div class="shift-table" role="region" aria-label="Comparison between Today's GDP Economy and BUMPONOMICS">
@@ -45,7 +45,7 @@ hero:
 <div class="shift-row">
 <div class="shift-col-dim">Why is it important?</div>
 <div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Unpriced human, social, and ecological costs accumulate outside the price signal until breakdown forces costly intervention.</div>
-<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span>Personal, business, and planetary survival are linked — aligning our individual, organizational, and societal layers is the only game that makes sense.</div>
+<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span>Individual, organizational, and ecological viability are linked — aligning all three layers lets progress at one scale strengthen the others.</div>
 </div>
 <div class="shift-row">
 <div class="shift-col-dim">How do we get there?</div>
