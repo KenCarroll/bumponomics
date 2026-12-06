@@ -1,15 +1,15 @@
 ---
 id: 3c889597-fdeb-4e10-ae8c-9c1d0f520b50
-title: "BUMPONOMICS® — The Economy That Fixes What Breaks"
-description: "A new economic theory built to align human lives, organizations, and our living environment by putting real problems at the center of how we create value."
+title: "BUMPONOMICS® — Progress Starts With Problems"
+description: "A new economic theory where transforming problems into better problems drives human, organizational, and ecological progress."
 order: 0
 status: active
 layout: home
 
 hero:
   name: "BUMPONOMICS®"
-  text: "The Economy That Fixes What Breaks."
-  tagline: "A new economic theory built to align human lives, organizations, and our living environment — by putting real problems at the center of how we create value."
+  text: "Progress Starts With Problems."
+  tagline: "BUMPONOMICS is a new economic theory built on a simple truth: we don't advance by merely fixing what breaks — we advance by transforming problems into better problems that expand our collective operating environment."
   image:
     src: /bumps-logo.svg
     alt: BUMPS Logo
@@ -55,7 +55,7 @@ hero:
 <div class="shift-row">
 <div class="shift-col-dim">View of Problems</div>
 <div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Pushed off the balance sheet as unpriced externalities until they erupt into crises.</div>
-<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>The engine of value</strong> — real problems drive honest action, fair exchange, and lasting progress.</div>
+<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>The driver of progress</strong> — transforming today's problems into better problems that expand what makes life thrive.</div>
 </div>
 </div>
 </section>

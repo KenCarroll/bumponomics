@@ -85,7 +85,7 @@ function getSidebar(dir, basePath = '') {
 
 export default withPwa(defineConfig({
   title: "BUMPONOMICS®",
-  description: "An Economy Built to Heal Itself — A New Economic Theory",
+  description: "Progress Starts With Problems — A New Economic Theory",
   lastUpdated: true,
   head: [
     ['link', { rel: 'icon', href: '/bumps-logo.svg', type: 'image/svg+xml' }],
