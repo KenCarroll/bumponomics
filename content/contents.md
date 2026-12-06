@@ -5,13 +5,13 @@ title: "Table of Contents"
 
 # Table of Contents
 
-*BUMPONOMICS™* is a new economic theory built around a self-correcting, problem-transforming operating system — excelling at transforming **(1) Itself**, **(2) Those participating in it**, and **(3) Its operating environment** to expand **GIVE** (*Gross Increased Variety of Environment*).
+*BUMPONOMICS®* is a new economic theory built around a self-correcting, problem-transforming operating system — excelling at transforming **(1) Itself**, **(2) Those participating in it**, and **(3) Its operating environment** to expand **GIVE** (*Gross Increased Variety of Environment*).
 
 ---
 
 ### [Part I — The Economic Situation](./01-the-economic-situation/00-part-1-summary.md)
 * **[1.1 The Dominant Economic System](./01-the-economic-situation/01-the-dominant-economic-system.md):** What the modern GDP-driven operating system gets right, why its emerging weaknesses happen without central malice, and why it cannot self-correct on its own.
-* **[1.2 Actors, Perspectives & System Boundaries](./01-the-economic-situation/02-actors-perspectives-and-boundaries.md):** Evaluating the economy by what it actually does (*OOSIWID*), mapping Micro, Meso, and Macro participants, and exposing the boundary mismatch between financial rules and living reality.
+* **[1.2 Actors, Perspectives & System Boundaries](./01-the-economic-situation/02-actors-perspectives-and-boundaries.md):** Evaluating the economy by what it actually produces in practice, mapping Micro, Meso, and Macro participants, and exposing the boundary mismatch between financial rules and living reality.
 
 ---
 
@@ -39,12 +39,9 @@ title: "Table of Contents"
 ### [Part V — The New Scoreboard & Future Horizons](./05-new-scoreboard-and-horizons/00-part-5-summary.md)
 * **[5.1 GIVE Over GDP & Avoiding Progress Traps](./05-new-scoreboard-and-horizons/01-give-over-gdp-and-progress-traps.md):** **GIVE** (*Gross Increased Variety of Environment*) as a distributed viability check respecting hard biophysical limits and catching progress traps early.
 * **[5.2 Human Sovereignty in an AI Economy](./05-new-scoreboard-and-horizons/02-human-sovereignty-in-an-ai-economy.md):** Human-only sanctuaries, quarantined AI proposals, human-only attestations, and privacy-preserving collective sensing.
-* **[5.3 The Balance Sheet & Future Horizons](./05-new-scoreboard-and-horizons/03-the-balance-sheet-and-future-horizons.md):** Macroeconomic transition stability (jobs, tax base, credit), honest strengths and risks, and the expanding horizon ahead.
+* **[5.3 The Balance Sheet & Future Horizons](./05-new-scoreboard-and-horizons/03-the-balance-sheet-and-future-horizons.md):** Open macroeconomic questions for transition (jobs, tax base, credit), honest strengths and risks, and the expanding horizon ahead.
 
 ---
 
 ### [Appendix](./06-appendix/00-appendix-summary.md)
-* **[The Standing Open Challenge](./06-appendix/01-standing-open-challenge.md):** The Popperian falsifiability challenge testing the universality and boundary conditions of the BUMPS formula ($Progress = f(Places, Participants, Problems)$).
-* **[The Six BUMPS Response Classes](./06-appendix/02-the-six-response-classes.md):** The working reference and taxonomy detailing the six response pathways (Absolve, Dissolve, Resolve, Solve, Revolve, Evolve), decision checklists, and worked examples.
-* **[The WHO'S Framework](./06-appendix/03-the-whos-framework.md):** Actor mapping in a BUMP (*Weaponizing, Hindering, Orchestrating, Suffering*), evidence-based positioning, and BUMPS app UX implementation rules.
 * **[Living Ontology Atlas](./06-appendix/04-ontology-atlas/00-ontology-atlas-summary.md):** Auto-generated formal specification from `@bumps/ontology@4.5.0` (Level-0 First Principles, 17 classes, 50 relations, TRADES, 4D Severity, Fairness & Reciprocity, Fractal Work Model & Holon Systems, and downloadable W3C JSON-LD & OWL/SHACL Turtle).

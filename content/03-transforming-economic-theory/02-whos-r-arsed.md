@@ -53,8 +53,6 @@ Building on systems theorist **Russell Ackoff's** classic four problem treatment
 * **Connected to SPARRING:** Identifying **WHO'S** involved and which **Response Class** fits informs the concrete **Action** taken inside the **SPARRING** loop — whose real **Result** is then reviewed honestly against its multi-party consequences.
 
 > [!TIP] Working References in the Appendix
-> For detailed checklists and operational guides, see [The Six BUMPS Response Classes](../06-appendix/02-the-six-response-classes.md) and [The WHO'S Framework](../06-appendix/03-the-whos-framework.md).
-
 ---
 
 Continue to: **[3.3 The Dual Dynamic (Dissolve to Solve)](./03-the-dual-dynamic.md)**

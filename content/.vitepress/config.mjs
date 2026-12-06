@@ -140,7 +140,7 @@ export default withPwa(defineConfig({
       { text: 'Appendix', link: '/06-appendix/00-appendix-summary' },
       { text: 'Ontology Atlas', link: '/06-appendix/04-ontology-atlas/00-ontology-atlas-summary' },
       { text: 'Table of Contents', link: '/contents' },
-      { text: 'Connect', link: '/connect' }
+      { text: 'Contact', link: '/connect' }
     ],
     sidebar: getSidebar(path.resolve(__dirname, '../'))
   },
@@ -149,9 +149,9 @@ export default withPwa(defineConfig({
     registerType: 'prompt',
     includeAssets: ['bumps-logo.svg', 'pwa-192x192.png', 'pwa-512x512.png', 'pwa-maskable-512x512.png'],
     manifest: {
-      name: 'BUMPONOMICS™',
+      name: 'BUMPONOMICS®',
       short_name: 'Bumponomics',
-      description: 'The Playbook for Turbulent Worlds - The Economics of Progress',
+      description: 'An Economy That Works for Life — A New Direction for Economics',
       theme_color: '#10b981',
       background_color: '#ffffff',
       display: 'standalone',

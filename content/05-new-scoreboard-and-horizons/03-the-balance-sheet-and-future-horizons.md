@@ -44,6 +44,6 @@ Across these five parts, we have traced a clear path:
 * **Part IV** built the self-correcting operating system — **SPARRING**, multi-party **TRADES**, **Fairness & Reciprocity**, **Compasses**, **Swarms**, and **Holon Systems**.
 * **Part V** established **GIVE over GDP**, protected **Human Sovereignty** in an AI era, and laid out an honest balance sheet for transition.
 
-You do not need to wait for global consensus to test whether this framework holds up. **BUMPONOMICS®** invites rigorous challenge — starting with the Popperian falsifiability test in **[The Standing Open Challenge](../06-appendix/01-standing-open-challenge.md)** and the formal machine-readable specification in the **[Living Ontology Atlas](../06-appendix/04-ontology-atlas/00-ontology-atlas-summary.md)**.
+You do not need to wait for global consensus to test whether this framework holds up. **BUMPONOMICS®** invites rigorous challenge — inspect the formal machine-readable specification in the **[Living Ontology Atlas](../06-appendix/04-ontology-atlas/00-ontology-atlas-summary.md)**, test it against real problems in your own domain, and challenge every assumption that fails to hold up in reality.
 
 No problems, no progress. The work of building a more viable economy begins with the real problems right in front of us.
