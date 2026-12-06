@@ -15,8 +15,8 @@ hero:
     alt: BUMPS Logo
   actions:
     - theme: brand
-      text: Read Part I →
-      link: /01-the-economic-situation/00-part-1-summary
+      text: Start Reading →
+      link: /introduction
     - theme: alt
       text: Table of Contents
       link: /contents
@@ -54,7 +54,7 @@ hero:
 </div>
 </div>
 <div class="closing-cta">
-<a class="closing-btn closing-btn-primary" href="/01-the-economic-situation/00-part-1-summary">Read Part I →</a>
+<a class="closing-btn closing-btn-primary" href="/introduction">Start Reading →</a>
 <a class="closing-btn closing-btn-alt" href="/contents">Table of Contents</a>
 </div>
 </section>

@@ -145,6 +145,12 @@ function hasActiveChild(items) {
         </div>
 
         <div class="drawer-section-label">The Book</div>
+
+        <div class="drawer-group">
+          <a href="/introduction" class="drawer-standalone-link" :class="{ 'is-active': isActive('/introduction') }" @click="toggleDrawer">
+            Introduction
+          </a>
+        </div>
         
         <!-- Render Sidebar Contents (collapsed by default; active Part auto-expands) -->
         <template v-for="(group, idx) in theme.sidebar" :key="idx">

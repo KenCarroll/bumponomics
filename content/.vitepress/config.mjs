@@ -19,7 +19,7 @@ function getSidebar(dir, basePath = '') {
   for (const file of files) {
     // Skip static assets and raw manifests to ensure a clean structural menu
     const skipList = [
-      'index.md', 'contents.md', 'public', 'images', 'connect.md', 'about.md'
+      'index.md', 'contents.md', 'public', 'images', 'connect.md', 'about.md', 'introduction.md'
     ];
     if (file.startsWith('.') || skipList.includes(file)) continue;
     
@@ -132,6 +132,7 @@ export default withPwa(defineConfig({
     },
     nav: [
       { text: 'Home', link: '/' },
+      { text: 'Introduction', link: '/introduction' },
       { text: 'Part I: The Situation', link: '/01-the-economic-situation/00-part-1-summary' },
       { text: 'Part II: Problems', link: '/02-problems-engine-of-value/00-part-2-summary' },
       { text: 'Part III: Transforming Theory', link: '/03-transforming-economic-theory/00-part-3-summary' },

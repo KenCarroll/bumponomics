@@ -5,16 +5,7 @@ title: "Table of Contents"
 
 # Table of Contents
 
-This book practices what it argues. Framed through **SPARRING**, the entire manuscript begins with the real-world **situations** created by today's economic thinking, treats that systemic breakdown as a massive economic problem, and decomposes it into concrete **sub-problems** — evaluating what humanity has already tried before presenting **BUMPONOMICS®** (and each chapter's mechanism) as a testable response built to expand **GIVE** (*Gross Increased Variety of Environment*).
-
-```mermaid
-flowchart TD
-  P1["DIAGNOSIS · Part I — The Economic Situation<br/>Today's GDP engine, system boundaries, and participants"] --> P2["DIAGNOSIS · Part II — Problems as the Engine of Value<br/>Compounding breakdowns, what a problem is, and evolutionary limits"]
-  P2 --> P3["AUDIT & TRANSITION · Part III — Transforming Economic Theory<br/>15 economic schools · WHO'S R-ARSED · Dissolve to Solve"]
-  P3 --> P4["BUMPONOMICS® SOLUTION · Part IV — The Operating System<br/>4Ds & Proof-of-Problem · SPARRING · TRADE-OFFS · Compasses & Holons"]
-  P4 --> P5["BUMPONOMICS® SOLUTION · Part V — Measuring Progress<br/>GIVE over GDP · Human Sovereignty · Transition questions"]
-  P5 -.->|"Self-correcting feedback"| P1
-```
+* **[Introduction](./introduction.md):** Why *BUMPONOMICS®* exists, the core thesis (aligning Micro, Meso, and Macro States-of-Beings), the self-correcting imperative, and how this book is structured.
 
 ---
 
