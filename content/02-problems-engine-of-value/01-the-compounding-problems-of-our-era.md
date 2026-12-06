@@ -15,7 +15,7 @@ Five interlocking problematic situations define our economic era:
 
 ## 1. Ecological Carrying-Capacity Breach
 
-Living ecosystems operate under hard physical and biological limits — rates at which topsoil rebuilds, aquifers recharge, oceans buffer acidity, and forests regenerate. When market prices capture the cost of *extracting* a resource without capturing the cost of *regenerating* its host system, throughput accelerates past biological carrying capacity.
+Living ecosystems operate under hard physical and biological limits — rates at which topsoil rebuilds, aquifers recharge, oceans buffer acidity, and forests regenerate (formalized in the *Planetary Boundaries* framework by Rockström et al. at the Stockholm Resilience Centre, 2009/2023). When market prices capture the cost of *extracting* a resource without capturing the cost of *regenerating* its host system, throughput accelerates past biological carrying capacity.
 
 Even as renewable technologies advance rapidly, aggregate material consumption, biodiversity loss, and climate volatility show that a scoreboard anchored strictly in market output cannot sense when the underlying natural capital is being liquidated.
 
@@ -23,17 +23,17 @@ Even as renewable technologies advance rapidly, aggregate material consumption, 
 
 ## 2. Human Bandwidth & Demographic Decline
 
-At the personal and household level, continuous competitive pressure is colliding with human biological limits. Both frontline workers and knowledge professionals report rising exhaustion, mental overload, and chronic time scarcity.
+At the personal and household level, continuous competitive pressure is colliding with human biological limits. Workplace burnout — formally recognized by the World Health Organization (ICD-11, 2019) as an occupational phenomenon resulting from chronic unmanaged workplace stress — reflects growing cognitive and emotional strain across both frontline and knowledge work.
 
-At the same time, the rising cost of essential foundations — housing, childcare, healthcare, and stable employment — has made family formation increasingly precarious. Across much of the developed and rapidly developing world, fertility rates have fallen well below replacement levels. An economic system whose incentives make it difficult for its own participants to rest, care for one another, and raise the next generation is hitting a biological wall.
+At the same time, rising costs of essential foundations — housing, childcare, healthcare, and stable employment — have made family formation increasingly precarious. According to the *United Nations World Population Prospects*, fertility rates across much of the developed and rapidly developing world have fallen below the replacement level of 2.1 births per woman. An economic system whose incentives make it difficult for its own participants to rest, care for one another, and raise the next generation is hitting a biological wall.
 
 ---
 
 ## 3. Financialization & Debt Decoupling
 
-Over recent decades, financial asset values — real estate, equities, and credit instruments — have grown far faster than real wages and physical productivity. Existing asset holders have seen rapid paper wealth expansion, while younger households face steeper barriers to homeownership and productive capital.
+Over recent decades, financial asset values — real estate, equities, and credit instruments — have frequently grown faster than real wages and physical productivity (documented extensively by Thomas Piketty, *Capital in the Twenty-First Century*, 2014, and OECD wealth-distribution analyses). Existing asset holders have seen rapid wealth expansion, while younger households face steeper barriers to homeownership and productive capital.
 
-Meanwhile, households, corporations, and sovereign governments carry historically high debt loads. Because servicing compounding debt requires continuous expansion of nominal output and tax receipts, the macroeconomy becomes locked onto a growth treadmill — where even a healthy pause in consumption risks credit contraction and financial instability.
+Meanwhile, the *International Monetary Fund (IMF) Global Debt Database* records historically elevated combined public and private debt relative to global output. Because servicing compounding debt requires continuous expansion of nominal output and tax receipts, the macroeconomy becomes locked onto a growth treadmill — where even a healthy pause in consumption risks credit contraction and financial instability.
 
 ---
 
@@ -53,9 +53,11 @@ Yet sovereign states remain locked in classic collective-action dilemmas over en
 
 ---
 
-## A Connected System of Problems
+## A Connected System of Problems — Pushed by Larger Trends & Forces
 
 Notice what all five situations have in common: **none of them can be solved cleanly inside a single silo.** Housing affordability ties to financialization; financialization ties to demographic decline; energy and AI tie directly to ecological limits and geopolitical competition.
+
+Moreover, these local situations do not sit still — they are continuously reshaped by broader **Trends and Forces** moving across the environment with their own **direction** (acting as tailwinds for some actors and headwinds for others), **strength**, **velocity**, and **time horizon**. Reading those larger currents clearly helps participants distinguish temporary turbulence from structural shifts.
 
 Before we can redesign how economics responds to these interconnected realities, we need to understand **what a problem actually is** — and why real problems are the very force that drives human beings to organize and act.
 

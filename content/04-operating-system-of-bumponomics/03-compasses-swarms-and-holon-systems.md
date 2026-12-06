@@ -5,7 +5,7 @@ title: "4.3 Compasses, Swarms & Holon Systems"
 
 # 4.3 Compasses, Swarms & Holon Systems
 
-Austrian economist Friedrich Hayek showed why central planning inevitably fails: the knowledge needed to coordinate a complex economy is dispersed across millions of local minds, places, and moments. Yet Elinor Ostrom showed an equally vital truth: decentralized actors are not forced to choose between atomized competition and top-down state control — they can self-govern shared commons through **polycentric institutions**.
+Austrian economist **Friedrich Hayek** (*The Use of Knowledge in Society*, 1945) showed why central planning inevitably fails: the knowledge needed to coordinate a complex economy is dispersed across millions of local minds, places, and moments. Yet Nobel laureate **Elinor Ostrom** (*Governing the Commons*, 1990) showed an equally vital truth: decentralized actors are not forced to choose between atomized competition and top-down state control — they can self-govern shared commons through **polycentric institutions**.
 
 **BUMPONOMICS®** unites both insights through three organizing mechanisms that scale naturally from a household to a national economy.
 
@@ -29,9 +29,9 @@ Everyday organizational language maps cleanly onto this foundation in four fract
 
 ## 2. Dynamic Swarms, Ways of Organising & Polycentric Governance
 
-Traditional organizations lock people into rigid departmental silos that often outlive the problems they were hired to solve. In a problem-organised economy, participants form dynamic **Swarms** around proven problems — combining complementary skills when severity rises, and cleanly reshaping once a problem reaches negligible gains.
+Traditional organizations lock people into rigid departmental silos that often outlive the problems they were hired to solve. In a problem-organised economy, participants form dynamic **Swarms** around proven problems — operating through local alignment, fusion, and fission (analogous to **Craig Reynolds's** *Boids* flocking model, 1987) so complementary skills converge when severity rises and cleanly disperse once a problem reaches negligible gains.
 
-No single mode of coordination fits every situation. Depending on trust, reciprocity, and the nature of the problem, actors consciously choose across a spectrum of **Ways of Organising**: working **solo**, **cooperating** or **coordinating** across clean handoffs, **collaborating** deeply on high-uncertainty problems, **coopeting** with rivals on shared pre-competitive infrastructure or open standards, or **competing** cleanly within fair boundaries to test better solutions.
+No single mode of coordination fits every situation. Depending on trust, reciprocity, and the nature of the problem, actors consciously choose across a spectrum of **Ways of Organising**: from **unorganised** or **solo** action, to **cooperating** and **coordinating** across clean handoffs, **collaborating** deeply on high-uncertainty problems, **coopeting** with rivals on shared pre-competitive infrastructure or open standards, or **competing** cleanly within fair boundaries to test better solutions.
 
 Crucially, decentralized swarming does **not** mean anarchy. Polycentric governance stays explicit and auditable:
 * Clear decision roles distinguish who **advises**, who **approves**, and who holds a legitimate **blocking** right on safety, legal, or constitutional grounds.
@@ -53,5 +53,8 @@ flowchart LR
 ```
 
 When interacting parts produce emergent dynamics — reinforcing spirals, bottlenecks, policy oscillations, or tragedies of the commons — treating them as nested holons lets participants intervene at the right scale instead of blaming individuals for structural traps.
+
+### Place Grounding & Multi-Scale Landscapes
+Because economic problems happen in real streets, watersheds, and regions, **BUMPONOMICS** anchors situations and systems in **real geographic places** — with privacy-preserving spatial precision so communities can see regional patterns without exposing individuals. Across cities and nations, participants navigate this complexity through **BUMPSCAPES™** (spatial problem landscapes weighted by 4D severity) and **Bumpstrata™** (layered views showing how Micro, Meso, and Macro dynamics ripple into one another).
 
 With the operating system of BUMPONOMICS now in view, **[Part V — The New Scoreboard & Future Horizons](../05-new-scoreboard-and-horizons/00-part-5-summary.md)** turns to the ultimate economic question: **how do we keep score, avoid progress traps, protect human sovereignty in an AI era, and navigate the real macroeconomic trade-offs of transition?**

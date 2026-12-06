@@ -40,12 +40,17 @@ Making that loop **executable** across every scale of the economy rests on three
 An **Action** is a concrete, time-bound commitment in a specific place and moment. A **Solution** is a reusable pattern, method, or technology that an Action tests or applies. Separating the two stops organizations from confusing an impressive strategy document with actual change — and ensures that whenever a local Action succeeds, its underlying Solution can be shared and reused elsewhere.
 
 ### 2. Falsifiability Before Commitment
-Every economic move is a hypothesis about how reality will respond. Before committing significant time, capital, or ecological resources to an Action, participants state in plain English **what observable signal and deadline would prove the bet wrong**.
+Every economic move is a hypothesis about how reality will respond. Drawing on philosopher of science **Karl Popper's** principle of falsifiability (*The Logic of Scientific Discovery*, 1959), participants state in plain English *before* committing significant time, capital, or ecological resources **what observable signal and deadline would prove the bet wrong**.
 
 Setting falsification criteria *before* acting lowers the ego cost of course-correction, kills zombie projects early, and builds genuine **self-correction** directly into capital allocation and public policy.
 
 ### 3. Stopping Cleanly at Negligible Gains
 Conventional optimization often burns vast resources chasing tiny marginal gains on an already solved problem while starving urgent breakdowns elsewhere. **Iterate until Negligible Gains** provides a clear stopping rule: keep improving while each pass meaningfully lifts States-of-Beings and expands viability; stop cleanly as soon as the extra cost outweighs the remaining gain, freeing human attention for the next meaningful problem.
+
+---
+
+### 4. Progressive Disclosure: Simple to Start, Deep When Needed
+To protect human cognitive bandwidth, the SPARRING engine scales through **progressive disclosure**. An individual or small group begins with just **four core concepts** (*Situation, Problem, Action, Result*) — usable in five minutes without software. Collaborative spaces unlock shared perspectives, blueprints, evidence, and reviews as coordination grows, while complex regional and macroeconomic systems unlock trends, nested parts, and spatial landscapes only when real-world complexity demands them.
 
 ---
 

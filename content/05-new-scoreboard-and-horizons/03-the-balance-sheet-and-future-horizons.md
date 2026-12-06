@@ -11,15 +11,15 @@ A rigorous macroeconomic appraisal must confront both **the real transition trad
 
 ---
 
-## Macroeconomic Transition & Stability
+## Open Macroeconomic Questions for Transition
 
-Macroeconomists — particularly in the Keynesian and institutional traditions — rightly ask a hard question: *if an economy stops relying on ever-faster material throughput to drive headline GDP, what happens to employment, public tax revenues, pensions, and credit stability during the transition?*
+Macroeconomists — particularly in the Keynesian and institutional traditions — rightly ask hard, practical questions about transitioning away from throughput-driven growth: *if an economy slows wasteful material extraction, how do societies maintain stable employment, public tax revenues, pensions, and orderly credit markets?*
 
-A credible transition rests on three grounded mechanisms rather than wishful thinking:
+Consistent with its own falsifiability discipline, **BUMPONOMICS** does not claim to possess one pre-baked, universal fiscal formula for every nation. Instead, it treats transition macroeconomics as **three open, testable design problems** to be explored iteratively through local and regional SPARRING:
 
-1. **Shifting Work Toward High-Value Problem Transformation:** Reducing wasteful extraction does **not** mean reducing meaningful work. Restoring watersheds, retrofitting housing and energy grids, strengthening local care economies, repairing durable infrastructure, and maintaining resilient supply chains are deeply labor- and skill-intensive. As cognitive automation lowers the cost of routine administration, human effort shifts toward real problem transformation where human judgment and care are irreplaceable.
-2. **Realigning Tax Bases & Capital Allocation:** Public budgets currently depend heavily on taxing labor income and consumption throughput. Gradually shifting fiscal incentives toward taxing unpriced ecological depletion and rent-seeking — while rewarding regenerative capital, durable goods, and verifiable `+GIVE` outcomes — stabilizes public revenues without punishing productive human work.
-3. **Orderly Credit & Debt De-Risking:** Because modern debt structures assume perpetual nominal expansion, transitioning abruptly would trigger destabilizing credit contraction. A viable transition therefore unfolds incrementally and polycentrically — letting problem-organised enterprises, cooperative finance, municipal budgets, and regional coalitions prove resilience side-by-side with legacy markets rather than shocking financial stability overnight.
+1. **Employment & Meaningful Work:** How to channel human effort freed by cognitive automation and reduced wasteful throughput into high-value problem transformation — care, ecological restoration, durable infrastructure, and local resilience.
+2. **Public Finance & Incentives:** How jurisdictions can test shifting public revenue away from taxing productive human labor toward pricing verifiable ecological depletion and rent-seeking — measuring real multi-party TRADES and `+GIVE` outcomes at every step.
+3. **Orderly Financial Stability:** How problem-organised enterprises, cooperative finance, municipal budgets, and regional coalitions can build resilience incrementally alongside legacy credit systems rather than triggering abrupt financial shocks.
 
 ---
 
@@ -29,7 +29,7 @@ A credible transition rests on three grounded mechanisms rather than wishful thi
 | :--- | :--- |
 | **Aligns Micro, Meso & Macro:** Personal well-being, enterprise resilience, and ecological health reinforce one another instead of colliding. | **Incumbent Resistance:** Actors currently profiting from revolving problems will actively hinder or weaponize transition efforts. |
 | **Self-Correcting by Design:** Falsifiable actions, multi-party TRADES, and early 4D sensing catch breakdowns before collapse. | **Coordination Overhead:** Multi-party accounting requires discipline; if poorly designed, it could bog down in bureaucracy unless protected by the *Negligible Gains* stopping rule. |
-| **Preserves Market Discovery:** Keeps fast price signals and decentralized entrepreneurship while adding the viability boundaries prices alone cannot see. | **Uneven Adoption Across Borders:** Regions that internalize ecological and social costs early face short-term competitive pressure from jurisdictions that do not — requiring smart border adjustments and coalitions. |
+| **Preserves Market Discovery:** Keeps fast price signals and decentralized entrepreneurship while adding the viability boundaries prices alone cannot see. | **Uneven Adoption Across Borders:** Regions that internalize ecological and social costs early face short-term competitive pressure from jurisdictions that do not — requiring real-world coalition and trade coordination. |
 
 ---
 

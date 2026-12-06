@@ -21,7 +21,7 @@
 
 ## 3. Directives & Grounding
 - **Zero Legacy Terminology**: **SPARRING** has superseded **PTO**. Never use retired `TEA` / `teaCommitment` or legacy lifecycle labels (`start`, `grow`, `peak`, `stagnate`, `decline`, `end`) in new or generated content.
-- **Zero Creative Fabrication (Anti-Hallucination)**: Never invent origin stories, personal anecdotes, family folklore, or historical parables. Author-specific anchor stories (such as the pine staircase, Dutch Works Councils / WOR, and Broadband Forum) must come verbatim from the author before being woven into chapters.
+- **Zero Creative Fabrication (Anti-Hallucination) & Mandatory External Attribution**: Never invent origin stories, personal anecdotes, statistics, timeframes, or policy prescriptions. Author-specific anchor stories (such as the pine staircase, Dutch Works Councils / WOR, and Broadband Forum) must come verbatim from the author. **Any concept, historical claim, or empirical fact external to `@bumps/ontology@4.5.0` or the author's verbatim text MUST be explicitly attributed to a verifiable real-world source** (author, year, institution, or published work); if it cannot be verifiably attributed, omit it.
 - **Verbatim Reporting**: When summarizing updates or proposing edits, cite actual file contents and verbatim excerpts.
 
 ---

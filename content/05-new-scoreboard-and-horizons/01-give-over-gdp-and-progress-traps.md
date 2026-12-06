@@ -5,7 +5,7 @@ title: "5.1 GIVE Over GDP & Avoiding Progress Traps"
 
 # 5.1 GIVE Over GDP & Avoiding Progress Traps
 
-In the 1930s, economist Simon Kuznets developed Gross Domestic Product to help governments measure wartime production and recovery from depression. Kuznets himself explicitly warned that national income was never meant to measure human welfare.
+In 1934, economist **Simon Kuznets** (*National Income, 1929–1932*, report to the U.S. Congress) helped establish national income accounting to measure production during the Great Depression — while explicitly warning that *"the welfare of a nation can scarcely be inferred from a measurement of national income."*
 
 Yet over the following century, GDP quietly became civilization's master scoreboard. Because it counts final market expenditure regardless of whether that spending builds lasting resilience or repairs preventable damage, an economy can post rising GDP while its social fabric and natural capital steadily thin out.
 
@@ -32,7 +32,7 @@ Expanding variety does **not** mean consuming ever more physical matter or energ
 
 ## Catching Progress Traps Before Lock-In
 
-A **Progress Trap** occurs when a short-term solution solves an immediate pain in a way that creates a deeper, harder-to-escape dependency later.
+A **Progress Trap** — a term popularized by historian **Ronald Wright** (*A Short History of Progress*, 2004) — occurs when a short-term solution solves an immediate pain in a way that creates a deeper, harder-to-escape dependency later.
 
 ```mermaid
 flowchart LR
@@ -42,7 +42,7 @@ flowchart LR
   D -.->|"Early multi-party Review<br/>& Boundary Critique"| R["+GIVE Course Correction<br/>(Dissolve trap & restore variety)"]
 ```
 
-History is filled with progress traps: intensive monoculture that boosts ten-year yields while stripping topsoil; debt-fueled housing booms that inflate paper wealth while locking younger generations out of stability; or cost-cutting that boosts quarterly margins while eroding institutional trust.
+History is filled with progress traps: intensive monoculture that boosts short-term yields while stripping topsoil; debt-fueled housing booms that inflate paper wealth while locking younger generations out of stability; or cost-cutting that boosts quarterly margins while eroding institutional trust.
 
 By pairing local **Compasses** with honest multi-party **TRADES** and **+GIVE** reviews, a self-correcting economy spots `-GIVE` contractions at *Discomfort* or *Disadvantage* — while society still has the energy and optionality to change course.
 
