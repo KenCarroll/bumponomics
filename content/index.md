@@ -28,7 +28,7 @@ hero:
   <div class="section-eyebrow">THE SHIFT</div>
   <h2 class="section-heading">What changes when problems become the engine of economics</h2>
   <p class="section-lead">
-    Today's economic engine measures transaction volume while remaining blind to human burnout, institutional fragility, and ecological decline. BUMPONOMICS replaces that blind scoreboard with a self-correcting operating system.
+    Modern economics measures success primarily through aggregate output and market transactions — leaving human well-being, institutional resilience, and ecological carrying capacity as secondary afterthoughts. BUMPONOMICS builds a self-correcting economic framework that puts them at the center.
   </p>
 
 <div class="shift-table" role="region" aria-label="Comparison between Today's GDP Economy and BUMPONOMICS">
@@ -39,18 +39,18 @@ hero:
 </div>
 <div class="shift-row">
 <div class="shift-col-dim">What's important?</div>
-<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>More financial transactions (GDP) — even disasters, debt, and burnout count as growth.</div>
+<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Aggregate output and market transactions (GDP) — where rebuilding after disasters and treating preventable harm both register as growth.</div>
 <div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>States of beings and the state of our environment</strong> — expanding real options, resilience, and what makes life thrive for people and planet.</div>
 </div>
 <div class="shift-row">
 <div class="shift-col-dim">Why is it important?</div>
-<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Unpriced human and ecological damage stays off the books until crisis forces a costly bailout.</div>
+<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Unpriced human, social, and ecological costs accumulate outside the price signal until breakdown forces costly intervention.</div>
 <div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span>Personal, business, and planetary survival are linked — aligning our individual, organizational, and societal layers is the only game that makes sense.</div>
 </div>
 <div class="shift-row">
 <div class="shift-col-dim">How do we get there?</div>
-<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Treat problems as "externalities" to push off the books and make go away — patching symptoms only after the damage is done.</div>
-<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>Embrace problems as necessary stepping stones to progress</strong> — turning today's problems into better problems through a self-correcting system. <strong>No problems, no progress.</strong></div>
+<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Acts primarily on problems that can be priced and monetized; unpriced breakdowns sit outside the ledger as "externalities," addressed reactively after damage is done.</div>
+<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>Embrace all real problems — priced or unpriced — as necessary stepping stones to progress</strong>, turning today's problems into better problems through a self-correcting system. <strong>No problems, no progress.</strong></div>
 </div>
 </div>
 </section>
