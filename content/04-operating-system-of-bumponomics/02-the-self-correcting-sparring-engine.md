@@ -70,9 +70,11 @@ flowchart TD
 
 ## How the System Transforms Itself
 
-Because the SPARRING loop applies recursively, participants do not merely use it to solve external problems — they apply it to **the rules, incentives, and boundaries of the economic system itself**. Whenever a policy, pricing rule, or institutional habit begins producing unintended harm, the Review stage flags it early — allowing the system to self-correct long before crisis forces collapse.
+Because the SPARRING loop applies recursively, participants also apply it to **the rules, incentives, and boundaries of the economic system itself** — flagging unintended harm early so institutions self-correct before crisis forces collapse.
 
-Yet running a self-correcting loop requires an honest way to weigh what every move truly costs and creates.
+> [!TIP] In Practice — Run a Loop This Week
+> - **Offline (2 minutes):** Pick one stuck issue, pick the smallest reversible Action, and write down the exact signal and date that will prove it wrong.
+> - **On [www.bumps.app](https://www.bumps.app):** Track the live SPARRING loop across participants, separate local Actions from reusable Solutions, and record honest Reviews until Negligible Gains.
 
 ---
 

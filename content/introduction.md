@@ -11,11 +11,11 @@ Today's dominant economic system serves its own expansion — measured primarily
 
 That leaves a practical, demanding question: **how do we steer economics toward long-term viability so that it works for living systems — and endures for our lifetimes?**
 
-**BUMPONOMICS®** proposes a new economic theory, beginning from a simpler, more demanding premise:
+**BUMPONOMICS®** is both a new economic theory and a **pragmatic playbook for real change**, beginning from a simpler, more demanding premise:
 
 > **An economic system must be aligned with our individual and collective States-of-Beings — including the States-of-Beings of our operating environment.**
 
-Once economics starts from that alignment, long-term progress means **expanding our collective operating environment** — increasing the real options, resilience, and living variety available to humanity and the world we inhabit (**GIVE** — *Gross Increased Variety of Environment*).
+Once economics starts from that alignment, long-term progress means **expanding our collective operating environment** — increasing the real options, resilience, and living variety available to humanity and the world we inhabit (**GIVE** — *Gross Increased Variety of Environment*). And unlike purely academic manifestos, this playbook is already being translated into a working Problem Transformation Network (social network) at **[www.bumps.app](https://www.bumps.app)**, where real-world cases can be mapped, corroborated, and transformed collaboratively.
 
 ---
 
@@ -43,11 +43,12 @@ No economic design stays fit forever. Conditions shift, populations change, tech
 
 ## How This Book Is Structured
 
-This book practices what it argues. Rather than asserting a framework from the top down, it moves through five clear stages:
+This book practices what it argues. Rather than asserting a framework from the top down, it moves through four clear stages across six parts:
 
 1. **Parts I & II (Diagnosis):** Examine the real-world situations created by today's economic thinking, the system boundaries it draws, and the compounding problems those boundaries produce.
 2. **Part III (Historical Audit & Transition):** Test what fifteen major economic schools have already solved, expose why broken incentives persist, and map the transition from diagnosing to redesigning.
-3. **Parts IV & V (The BUMPONOMICS® Solution):** Decompose the massive economic breakdown into concrete sub-problems — earning each proposed mechanism (*4Ds & Proof-of-Problem, SPARRING, TRADE-OFFS, Compasses & Holons, GIVE, and Human Sovereignty*) directly against existing real-world alternatives.
+3. **Parts IV & V (The BUMPONOMICS® Operating System & Measurement):** Decompose the economic breakdown into concrete sub-problems — earning each mechanism (*4Ds & Proof-of-Problem, SPARRING, TRADE-OFFS, Compasses & Holons, GIVE, and Human Sovereignty*) directly against existing real-world alternatives.
+4. **Part VI (The Pragmatic Playbook):** Walk an illustrative everyday problem end-to-end through the whole framework and lay out a concrete 90-day adoption playbook — from a two-minute offline habit on paper to collaborative problem transformation on **[www.bumps.app](https://www.bumps.app)**.
 
 ---
 

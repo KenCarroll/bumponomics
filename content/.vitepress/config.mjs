@@ -138,6 +138,7 @@ export default withPwa(defineConfig({
       { text: 'Part III: Transforming Theory', link: '/03-transforming-economic-theory/00-part-3-summary' },
       { text: 'Part IV: Operating System', link: '/04-operating-system-of-bumponomics/00-part-4-summary' },
       { text: 'Part V: Measuring Progress', link: '/05-measuring-progress/00-part-5-summary' },
+      { text: 'Part VI: Playbook', link: '/06-the-pragmatic-playbook/00-part-6-summary' },
       { text: 'Conclusion', link: '/conclusion' },
       { text: 'Table of Contents', link: '/contents' },
       { text: 'About', link: '/about' },

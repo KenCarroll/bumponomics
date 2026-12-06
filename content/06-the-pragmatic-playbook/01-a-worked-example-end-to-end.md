@@ -1,0 +1,72 @@
+---
+layout: doc
+title: "6.1 A Worked Example End-to-End"
+---
+
+# 6.1 A Worked Example End-to-End
+
+To see how **BUMPONOMICS®** works as a pragmatic playbook rather than an abstract diagram, let us walk one **transparently illustrative everyday scenario** through the entire operating system from start to finish.
+
+**The Illustrative Setting:** Imagine a mid-sized market town whose historic high street is choking under fragmented morning van deliveries. Independent shopkeepers are losing footfall, couriers are double-parking under tight algorithmic schedules, residents breathe diesel exhaust outside a primary school, and the municipal council keeps issuing parking fines that change nothing.
+
+```mermaid
+flowchart LR
+  S["1. Situation & 4Ds<br/>Corroborate harm"] --> W["2. WHO'S R-ARSED<br/>Map incentives"]
+  W --> SP["3. SPARRING & TRADE-OFFS<br/>Reversible 6-week pilot"]
+  SP --> G["4. Review & +GIVE<br/>Verify or stop cleanly"]
+```
+
+---
+
+## Step 1: Qualify the Situation (4Ds & Proof-of-Problem)
+
+Instead of debating ideology (*"cars vs. cyclists"*), participants record observable reality across perspectives:
+
+* **Residents & parents:** Exhaust fumes and blocked crossings at 08:30 (**Dysfunction** — recurring health and safety harm).
+* **Shopkeepers:** Late restocking and customers avoiding the street (**Disadvantage** drifting toward **Dysfunction**).
+* **Delivery drivers:** Unpaid overtime and parking penalties caused by overlapping delivery windows (**Disadvantage**).
+* **Council traffic team:** Rising enforcement spend with zero drop in congestion (**Discomfort**).
+
+**Proof-of-Problem passes** because four independent groups corroborate the same physical reality with observable facts (delivery logs, kerbside photos, air-quality readings, and ticket counts). No single faction can inflate a minor annoyance into a crisis.
+
+---
+
+## Step 2: Map Power & Incentives (WHO'S R-ARSED)
+
+Mapping **WHO'S R-ARSED** explains why two years of council parking fines only produced a **Revolve** loop:
+
+* **Suffering:** Residents, schoolchildren, independent shops, and gig-contract drivers.
+* **Orchestrating:** The municipal council and regional logistics depots that set delivery slots.
+* **Hindering:** National wholesale suppliers whose rigid ERP schedules treat local kerbside congestion as someone else's externality.
+* **Weaponising:** None openly — though automated penalty-fee contractors quietly profit from high fine volume.
+
+**Strategic choice:** Stop merely patching symptoms (**Resolve** via more fines) and **Dissolve** the broken coordination boundary by testing a shared edge-of-town micro-consolidation hub with cargo-bike last-mile runs.
+
+---
+
+## Step 3: Run a Falsifiable SPARRING Pilot & TRADE-OFFS Check
+
+A temporary **Swarm** — six shopkeepers, two logistics managers, a school parent representative, and one council officer — sets a one-page **Compass** (*Direction: reliable deliveries + clean, walkable high street; Non-Negotiable Boundary: zero increase in school-run emissions and no unpaid shift burden on drivers*).
+
+Before spending serious capital, they run a **TRADE-OFFS** check on a small, **reversible 6-week Action**:
+
+| Lens | What the 6-Week Pilot Actually Trades |
+| :--- | :--- |
+| **TRADE (Inputs)** | Small municipal grant + unused car-park bay (**Resources**); 2 hours/week coordination (**Time/Attention**); shared micro-hub routine (**Direction/Energy**). |
+| **OFFS (Outcomes)** | Cleaner school-gate air (**Operating Environment**); faster driver drop-offs without fines (**Fairness**); calmer street and steadier footfall (**States-of-Beings**); scalable blueprint if it works (**Future**). |
+
+**Falsification criterion committed upfront:** *If on-time shop deliveries fall below existing reliability or morning van idling outside the school drops by less than a clear agreed threshold after six weeks, stop the pilot and pivot.*
+
+---
+
+## Step 4: Review, +GIVE & Scaling on www.bumps.app
+
+At Week 6, living participants — never an automated dashboard alone — attest the **Review**:
+* **If it works:** The pilot delivers **+GIVE** — expanding local options (cleaner streets, lower driver stress, steadier trade, and a reusable Solution blueprint other towns can adapt) while reducing diesel throughput. Once congestion reaches *Negligible Gains*, the temporary Swarm **dissolves cleanly** into normal local operations.
+* **If it fails:** The pre-agreed falsification trigger stops the move early without blame, preserving trust and capital for the next iteration.
+
+**Offline vs. on [www.bumps.app](https://www.bumps.app):** Six neighbours can run Week 1 on a single whiteboard. Once thirty shops, multiple couriers, parents, and council departments need to corroborate evidence, weigh multi-party TRADE-OFFS, and publish a reusable Solution for other towns without losing track of dissenting voices, **[www.bumps.app](https://www.bumps.app)** provides the shared Problem Transformation Network where live real-world cases are actually captured and coordinated.
+
+---
+
+Continue to: **[6.2 The 90-Day Adoption Playbook](./02-the-90-day-adoption-playbook.md)**

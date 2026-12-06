@@ -169,7 +169,7 @@ function checkFile(filePath) {
 
   // Check 4: Cognitive Load & Separation of Concerns Audit (narrative book chapters)
   const isNarrativeChapter =
-    /^content\/0[1-5]-/.test(relPath) &&
+    /^content\/0[1-6]-/.test(relPath) &&
     relPath.endsWith('.md') &&
     !path.basename(relPath).startsWith('00-');
 

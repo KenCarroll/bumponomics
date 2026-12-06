@@ -1,0 +1,57 @@
+---
+layout: doc
+title: "6.2 The 90-Day Adoption Playbook"
+---
+
+# 6.2 The 90-Day Adoption Playbook
+
+Real economic change does not wait for a global treaty. It starts wherever a person, team, or community refuses to keep funding a broken loop — and scales only as fast as real results earn trust.
+
+This playbook breaks adoption into **three practical horizons** across Micro, Meso, and Macro scales.
+
+---
+
+## Day 1 — The Micro Playbook (You & Your Household)
+
+Start small, offline, and with zero bureaucracy. Pick **one** recurring strain in daily life — finances, commuting, caregiving, or energy waste — and run the **two-minute SPARRING habit**:
+
+1. **Name the Situation & 4D level:** Write one plain sentence describing what is getting worse and whether it sits at *Discomfort, Disadvantage, Dysfunction,* or *Demise*.
+2. **Choose one reversible Action:** Pick the smallest move you can test this week without betting the house.
+3. **Set a falsification signal:** Decide upfront what concrete sign by Sunday will tell you the move failed — and stop cleanly once you reach negligible gains.
+
+---
+
+## First 30 Days — The Meso Playbook (Teams, SMEs & Works Councils)
+
+Organisations rarely fail from a lack of strategy decks; they fail because frontline Dysfunction stays invisible to leadership while hidden TRADE-OFFS erode morale and customer trust.
+
+1. **Week 1 — Draft a One-Page Compass:** Agree your team's *Direction*, *Anti-Direction*, and *Non-Negotiable Boundaries* (including psychological safety so honest problem reporting is never punished).
+2. **Week 2 — Qualify One Stuck Problem:** Invite frontline staff, customers, and suppliers to corroborate **Proof-of-Problem** on one costly recurring bottleneck — separating real Dysfunction from pet projects.
+3. **Week 3 — Run a Multi-Party TRADE-OFFS Review:** Map who bears hidden *Time, Attention, Energy,* and *Fairness* costs across *Self, Others, Shared Systems,* and *Living Ecosystems*.
+4. **Week 4 — Launch One Bounded Swarm on [www.bumps.app](https://www.bumps.app):** Move the active loop into a shared Space on **www.bumps.app** so every stakeholder can see the evidence, test one reversible Action with a clear falsification date, and attest the real Result together.
+
+---
+
+## First 90 Days — The Macro & Community Playbook
+
+When a problem spans neighbourhoods, supply chains, watersheds, or industry standards, no single organisation owns all the levers.
+
+1. **Days 1–30 — Anchor a Place-Based BUMPSCAPE™:** Open a shared Space on **[www.bumps.app](https://www.bumps.app)** anchored to a real town, watershed, or industry corridor, inviting citizens, local businesses, civic groups, and public bodies to log and corroborate Situations with privacy-preserving sensing.
+2. **Days 31–60 — Map WHO'S R-ARSED & Align Pre-Competitive Coalitions:** Expose where legacy rules trap honest actors in a **Revolve** loop, appoint fiduciary voices for affected ecosystems or future residents, and agree a shared **Dissolve** pilot.
+3. **Days 61–90 — Attest +GIVE & Publish Reusable Solutions:** Have living participants ratify the 90-day Review against physical boundary indicators — publishing what worked (and what failed) as open, reusable Solution blueprints for other regions.
+
+---
+
+## Paper vs. www.bumps.app: Using the Right Tool for the Scale
+
+**BUMPONOMICS®** never forces software onto a problem that a conversation can solve. Match the tool to the coordination load:
+
+| Scale & Coordination Load | Start Offline (Paper / Whiteboard) | Move to **[www.bumps.app](https://www.bumps.app)** |
+| :--- | :--- | :--- |
+| **Micro (1–5 people)** | Ideal for personal habits, family decisions, and 2-minute weekly SPARRING checks. | Optional — useful when you want to learn from reusable Solutions shared by others facing the same Situation. |
+| **Meso (Teams, SMEs, Works Councils)** | Good for drafting your first 1-page Compass in a room together. | Essential once multiple perspectives, evidence trails, multi-party TRADE-OFFS, and quarterly Reviews need shared memory. |
+| **Macro (Cities, Watersheds, Coalitions)** | Useful for local town-hall listening sessions and Human-Only Sanctuaries. | Essential for privacy-preserving **BUMPSCAPES™**, corroborated Proof-of-Problem at scale, and quarantined AI pattern clustering with human-only attestations. |
+
+---
+
+Continue to: **[Conclusion & Next Steps](../conclusion.md)**

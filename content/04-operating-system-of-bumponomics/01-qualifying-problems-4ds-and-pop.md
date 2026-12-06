@@ -47,7 +47,7 @@ Building on Kahneman and Tversky's empirical insight that felt strain and loss m
 | **3. Dysfunction** | Broken and failing | **4×** | Core systems stop working reliably; effort shifts from creating value to fighting constant fires. |
 | **4. Demise** | Serious harm or collapse | **8×** | Irreversible breakdown — insolvency, severe burnout, institutional failure, or ecological collapse. |
 
-The **1× → 2× → 4× → 8×** progression above is not an empirical claim that human urgency literally doubles at each threshold. Rather, it is an **illustrative BUMPS® prioritization convention** — an example of how a deployed system can model non-linear escalation so that everyday discomfort is weighed honestly without crowding out structural disadvantage, systemic dysfunction, or imminent collapse.
+The **1× → 2× → 4× → 8×** progression above is not an empirical claim that human urgency literally doubles at each threshold. Rather, it is an **illustrative BUMPS® prioritisation convention** — an example of how a deployed system can model non-linear escalation so that everyday discomfort is weighed honestly without crowding out structural disadvantage, systemic dysfunction, or imminent collapse.
 
 ### Proof-of-Problem: Separating Signal from Noise
 
@@ -57,6 +57,10 @@ Before mobilising scarce people, time, or capital, a reported issue must pass **
 3. **Is it worth transforming now**, given finite human time, energy, and resources?
 
 To guard against severity inflation — where every faction lobbies to rate its own discomfort as an emergency — Proof-of-Problem relies on **multi-party corroboration and observable evidence**, not unilateral self-scoring. Once a problem is honestly qualified, participants need a disciplined, self-correcting loop to act on it and verify real results.
+
+> [!TIP] In Practice — Qualify Before You Commit
+> - **Offline (2 minutes):** Write down one recurring pain, classify it honestly on the 4Ds (*Discomfort → Demise*), and name one observable fact anyone else can verify.
+> - **On [www.bumps.app](https://www.bumps.app):** Log the Situation, invite affected perspectives to corroborate Proof-of-Problem, and let shared 4D evidence surface what truly warrants action.
 
 ---
 

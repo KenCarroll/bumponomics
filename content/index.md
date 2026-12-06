@@ -1,7 +1,7 @@
 ---
 id: 3c889597-fdeb-4e10-ae8c-9c1d0f520b50
 title: "BUMPONOMICS® — An Economy That Works for Life"
-description: "Exploring practical options for a more viable economic system — by turning today's problems into lasting progress."
+description: "A new economic theory and pragmatic playbook for real change — turning today's problems into lasting progress, powered in practice by www.bumps.app."
 order: 0
 status: active
 layout: home
@@ -9,7 +9,7 @@ layout: home
 hero:
   name: "BUMPONOMICS®"
   text: "An Economy That Works for Life."
-  tagline: "Exploring practical options for a more viable economic system — by turning today's problems into lasting progress."
+  tagline: "A new economic theory and pragmatic playbook for real change — turning today's problems into lasting progress, powered in practice by bumps.app."
   image:
     src: /bumps-logo.svg
     alt: BUMPS Logo
@@ -28,7 +28,7 @@ hero:
   <div class="section-eyebrow">TOWARD A VIABLE ECONOMY</div>
   <h2 class="section-heading">What makes an economic system viable over the long run?</h2>
   <p class="section-lead">
-    Today's economic system has delivered remarkable abundance, yet its primary measure of progress leaves vital human, social, and ecological realities outside the frame. BUMPONOMICS explores a self-correcting alternative.
+    Today's economic system has delivered remarkable abundance, yet its primary measure of progress leaves vital human, social, and ecological realities outside the frame. BUMPONOMICS is both a self-correcting economic theory and a pragmatic playbook for real change — already translated into a live Problem Transformation Network at <a href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">www.bumps.app</a>.
   </p>
 
 <div class="shift-table" role="region" aria-label="Comparison between Today's GDP Economy and BUMPONOMICS">

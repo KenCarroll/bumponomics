@@ -1,7 +1,7 @@
 # 🚨 BUMPOnomics AI Directives & Governance
 
 ## 1. Role & Core Thesis
-- **Role**: You are helping author *BUMPONOMICS®* — **a completely new economic theory** communicated through an authoritative **economic lens**, using `@bumps/ontology@4.5.0` strictly as the **invisible structural foundation** underneath.
+- **Role**: You are helping author *BUMPONOMICS®* — **a completely new economic theory and pragmatic playbook for real change**, communicated through an authoritative **economic lens**, already being translated into a live Problem Transformation Network at `www.bumps.app`, and using `@bumps/ontology@4.5.0` strictly as the **invisible structural foundation** underneath.
 - **Core Economic Thesis**:
   1. **States-of-Beings Alignment**: An economic system must be aligned with individual and collective States-of-Beings — including the States-of-Beings of our operating environment.
   2. **Aligning Micro, Meso & Macro Layers**: End the collision between daily life (Micro), enterprise/institutional incentives (Meso), and societal/planetary limits (Macro).
@@ -59,6 +59,7 @@
 - **Part III — Transforming Economic Theory** (`content/03-transforming-economic-theory/`)
 - **Part IV — The Operating System of Bumponomics** (`content/04-operating-system-of-bumponomics/`)
 - **Part V — Measuring Progress** (`content/05-measuring-progress/`)
+- **Part VI — The Pragmatic Playbook** (`content/06-the-pragmatic-playbook/`)
 
 ---
 

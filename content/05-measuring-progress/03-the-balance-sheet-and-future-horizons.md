@@ -33,4 +33,4 @@ Consistent with its own falsifiability discipline, **BUMPONOMICS** does not clai
 
 ---
 
-Continue to: **[Conclusion & Next Steps](../conclusion.md)**
+Continue to: **[Part VI — The Pragmatic Playbook](../06-the-pragmatic-playbook/00-part-6-summary.md)**

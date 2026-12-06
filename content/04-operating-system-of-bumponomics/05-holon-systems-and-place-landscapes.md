@@ -37,4 +37,8 @@ Economic problems do not occur in abstract spreadsheets; they occur in real stre
 
 Across cities and nations, participants navigate this multi-scale reality through **BUMPSCAPES™** (spatial problem landscapes weighted by 4D severity) and **Bumpstrata™** (layered views showing how Micro, Meso, and Macro dynamics ripple into one another).
 
+> [!TIP] In Practice — Zoom In, Zoom Out
+> - **Offline (5 minutes):** For one recurring problem, draw three nested circles (*Individual/Team → Organisation/Neighbourhood → Region/Ecosystem*) and mark which Boundary is leaking cost across scales.
+> - **On [www.bumps.app](https://www.bumps.app):** Anchor local problems to real places so neighbourhood, enterprise, and regional patterns surface automatically on shared **BUMPSCAPES™**.
+
 With the operating system of BUMPONOMICS now in view, **[Part V — Measuring Progress](../05-measuring-progress/00-part-5-summary.md)** turns to the ultimate economic question: **how do we measure real progress, avoid progress traps, protect human sovereignty in an AI era, and navigate the open macroeconomic questions of transition?**

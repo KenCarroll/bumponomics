@@ -85,12 +85,14 @@ Empirical work in behavioural and institutional economics (**Kahneman, Knetsch &
 
 In BUMPONOMICS, repeated exchanges across all four boundaries are recorded transparently across perspectives — distinguishing whether affected parties experience an arrangement as **equitable**, **asymmetrically strained**, or **extractive and unfair** — and guided in repeated visible relationships by **forgiving reciprocity** (**Robert Axelrod**, *The Evolution of Cooperation*, 1984). Where markets are anonymous or global, reciprocity alone cannot stop defectors; binding legal floors, liability rules, and procurement standards remain essential.
 
-For a working enterprise asking *"how does this help me survive next quarter while rivals cut corners?"*, TRADE-OFFS offers three immediate advantages:
-1. **Cutting internal Dysfunction waste:** Eliminating rework, burnout turnover, and zombie projects improves cash flow immediately.
-2. **Winning durable buyers:** Public and B2B buyers increasingly prefer suppliers who surface hidden operational risks honestly rather than dumping failure costs after signing.
-3. **Pre-competitive coopetition:** Peer enterprises can align on shared ecological and quality standards so honest firms are not undercut alone.
+For a working enterprise asking *"how does this help next quarter?"*, TRADE-OFFS offers three immediate advantages:
+1. **Cutting Dysfunction waste:** Eliminating rework, burnout turnover, and stalled projects improves cash flow immediately.
+2. **Winning durable buyers:** Public and B2B buyers prefer suppliers who surface operational risks honestly before signing.
+3. **Pre-competitive coopetition:** Peer enterprises align on shared quality and ecological floors so honest firms are not undercut alone.
 
-With an honest multi-dimensional ledger in place, one practical question remains: **how do millions of independent people, businesses, and institutions actually steer and organise together without a central planner?**
+> [!TIP] In Practice — Audit One Decision
+> - **Offline (5 minutes):** Before your next major commitment, score it quickly across **TRADE** (inputs) and **OFFS** (outcomes) for *Self, Others, Shared Systems, and Living Ecosystems*.
+> - **On [www.bumps.app](https://www.bumps.app):** Record multi-party TRADE-OFFS transparently so affected stakeholders can flag hidden costs before they compound.
 
 ---
 
