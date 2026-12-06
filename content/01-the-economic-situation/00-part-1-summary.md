@@ -39,11 +39,17 @@ For that reason, a core requirement of **BUMPONOMICS** is that the economic syst
 2. **Those participating in it** — elevating the lived States-of-Beings of individuals, families, enterprises, and communities, while keeping exchanges fair, reciprocal, and aligned with human agency.
 3. **Its operating environment** — regenerating and expanding the living physical, social, and ecological environment upon which all economic activity depends.
 
-Before we can build that new economic engine, we must first look squarely at the economic situation we actually inhabit today — without caricature, without villains, and without blind spots.
+## How This Book Is Framed
+
+This book uses its own framework to make its case. At the highest level, the entire manuscript runs a single **SPARRING** loop: we begin with the real-world **situations** created by today's economic thinking, examine the massive systemic **problem** those situations produce, audit what past economic schools have tried, and present **BUMPONOMICS®** as a testable **solution**.
+
+In subsequent chapters, that massive economic breakdown is decomposed into smaller, concrete **sub-problems** — from why plans fail to self-correct, to valuation blindness, coordination failure, progress traps, and AI accountability — where each proposed BUMPONOMICS® mechanism must earn its place against existing real-world alternatives.
+
+Before we propose any new economic engine, we must first look squarely at the economic situation we actually inhabit today — without caricature, without villains, and without blind spots.
 
 ---
 
 ## Chapters in Part I
 
 * **[1.1 The Dominant Economic System](./01-the-dominant-economic-system.md):** What the modern economic operating system gets right, why its emerging weaknesses happen without central malice, and why transaction volume alone cannot steer civilization.
-* **[1.2 Actors, Perspectives & System Boundaries](./02-actors-perspectives-and-boundaries.md):** Evaluating the economy by what it actually does (*OOSIWID*), viewing the system across Micro, Meso, and Macro participants, and exposing the boundary mismatch between financial rules and living reality.
+* **[1.2 Actors, Perspectives & System Boundaries](./02-actors-perspectives-and-boundaries.md):** Evaluating the economy by what it actually produces in practice, viewing the system across Micro, Meso, and Macro participants, and exposing the boundary mismatch between financial rules and living reality.
