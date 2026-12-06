@@ -52,6 +52,23 @@ const BLACKLISTED_PATTERNS = [
   {
     pattern: /paradigm\s+shift/i,
     reason: 'Corporate buzzword. Use clear, simple language per AGENTS.md Section 2.'
+  },
+  {
+    pattern: /Bumpconductor\s+BV\b/,
+    reason: 'Entity name must include periods: "Bumpconductor B.V." per trademark-counsel & AGENTS.md Section 4.'
+  }
+];
+
+// Raw software/ontology identifiers prohibited in narrative book prose
+// (Allowed ONLY inside the auto-generated Living Ontology Atlas and Appendix technical specs)
+const PROSE_CODE_TOKEN_PATTERNS = [
+  {
+    pattern: /\b(ONTOLOGY_TIERS|CANONICAL_[A-Z0-9_]+|BUMPSKILL_LENSES|GRAPH_LENS_PROJECTIONS|BUMPS_FIRST_PRINCIPLES|BUMPS_FRACTAL_WORK_MODEL|BUMPS_HOLON_SYSTEM_MODEL)\b/,
+    reason: 'Invisible Scaffolding violation: raw ontology export identifier leaked into narrative book prose. Keep formal identifiers inside 06-appendix/04-ontology-atlas/.'
+  },
+  {
+    pattern: /\b(same_for_me|different_for_me|new_for_me|BoundaryJudgement|falsificationCriteria|teaCommitment)\b/,
+    reason: 'Invisible Scaffolding violation: raw schema/code token leaked into narrative book prose. Express in plain economic English.'
   }
 ];
 
@@ -123,6 +140,28 @@ function checkFile(filePath) {
         console.error(`   1. "Big Unsolved Meaningful Problems worth Solving®"`);
         console.error(`   2. "Big UnTransformed Meaningful Problematic Situations™"\n`);
         totalErrors++;
+      }
+    }
+  }
+
+  // Check 3: Invisible Scaffolding — zero raw software/ontology code tokens in narrative book prose
+  const isTechnicalAtlasOrAppendix =
+    relPath.includes('06-appendix/04-ontology-atlas/') ||
+    relPath.includes('06-appendix/00-appendix-summary.md') ||
+    relPath.endsWith('contents.md') ||
+    relPath.endsWith('.vue');
+
+  if (!isTechnicalAtlasOrAppendix) {
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i];
+      for (const rule of PROSE_CODE_TOKEN_PATTERNS) {
+        if (rule.pattern.test(line)) {
+          console.error(`❌ [GOVERNANCE VIOLATION] ${relPath}:${i + 1}`);
+          console.error(`   Found leaked code/ontology token: ${rule.pattern}`);
+          console.error(`   Reason: ${rule.reason}`);
+          console.error(`   Line content: "${line.trim()}"\n`);
+          totalErrors++;
+        }
       }
     }
   }

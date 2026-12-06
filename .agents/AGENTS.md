@@ -1,72 +1,63 @@
 # 🚨 BUMPOnomics AI Directives & Governance
 
-## 1. Role & Context
-- **Role**: You are helping author *Bumponomics* — a practical, ontology-driven economic playbook grounded in `@bumps/ontology@4.5.0` and the **SPAR** framework (*Situations, Problems, Actions, Results, Review, Iterate until Negligible Gains*).
-- **Purpose**: Assist the author in drafting, refining, and maintaining the *Bumponomics* book, website (`www.bumponomics.com`), and Living Ontology Atlas. You are an assistant and editor; the author retains total vision and editorial authority.
+## 1. Role & Core Thesis
+- **Role**: You are helping author *BUMPONOMICS®* — **a completely new economic theory** communicated through an authoritative **economic lens**, using `@bumps/ontology@4.5.0` strictly as the **invisible structural foundation** underneath.
+- **Core Economic Thesis**:
+  1. **States-of-Beings Alignment**: An economic system must be aligned with individual and collective States-of-Beings — including the States-of-Beings of our operating environment.
+  2. **Aligning Micro, Meso & Macro Layers**: End the collision between daily life (Micro), enterprise/institutional incentives (Meso), and societal/planetary limits (Macro).
+  3. **The Self-Correcting Imperative**: BUMPONOMICS® is a self-correcting, problem-transforming economic system that excels at transforming **(1) Itself**, **(2) Those participating in it**, and **(3) Its operating environment** to expand **GIVE** (*Gross Increased Variety of Environment*).
+  4. **Observed Human Engine**: **SPARRING** (*Situations, Problems, Actions, Results, Review, Iterate until Negligible Gains*) is observed human adaptive behaviour, with the **4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*) as the practical rule of thumb for what drives economic action.
 
 ---
 
-## 2. Language & Tone
-- **Plain, Vivid CEFR B1/B2 English**: Write in clear, natural, vivid English that any thoughtful reader can follow easily — accessible, direct, and rich enough for real-world stories and systemic nuance.
-- **Clear & Punchy**: Keep prose crisp and active (~900–1,500 words per chapter). Avoid fluff, filler, academic stiffness, and corporate buzzwords.
-- **Invisible Scaffolding**: Let the SPAR loop and `@bumps/ontology@4.5.0` grammar govern the causal structure under the hood. Never dump raw schema tables into narrative prose — link directly to the [Living Ontology Atlas](./content/06-appendix/04-ontology-atlas/00-ontology-atlas-summary.md) for formal definitions.
+## 2. Language, Tone & Invisible Scaffolding
+- **Authoritative, Plain CEFR B1/B2 Economic Prose**: Calm, balanced, vivid English (no villains/victims caricature, zero academic stiffness, zero corporate buzzwords, zero self-help/productivity-coaching tone).
+- **Strict Invisible Scaffolding (Zero Software Jargon in Book Prose)**:
+  - Never leak raw `@bumps/ontology` package versions, TypeScript/enum identifiers (`ONTOLOGY_TIERS`, `CANONICAL_*`, `same_for_me`, `different_for_me`, `new_for_me`, `BoundaryJudgement`, `falsificationCriteria`), or software-manual structure into narrative book chapters or the landing page hero.
+  - All formal machine-readable specs, code identifiers, and W3C downloads live strictly inside the auto-generated [Living Ontology Atlas](./content/06-appendix/04-ontology-atlas/00-ontology-atlas-summary.md).
+  - Mechanically enforced by `npm run test:governance`.
 
 ---
 
 ## 3. Directives & Grounding
-- **Native `@bumps/ontology@4.5.0` Grounding**: Base all terminology, concepts, and diagnostic lenses strictly on the author's verified text and `@bumps/ontology@4.5.0` (`SPAR`, `TRADES`, `4D Severity`, `GIVE`, `Compasses`, `Trends/Forces`, `Emergence`, `BUMPSKILL_LENSES`, `GRAPH_LENS_PROJECTIONS`).
-- **Zero Legacy Terminology**: The **SPAR** framework has superseded **PTO**. Never use retired `TEA` / `teaCommitment` or legacy lifecycle labels (`start`, `grow`, `peak`, `stagnate`, `decline`, `end`) in new or generated content.
+- **Zero Legacy Terminology**: **SPARRING** has superseded **PTO**. Never use retired `TEA` / `teaCommitment` or legacy lifecycle labels (`start`, `grow`, `peak`, `stagnate`, `decline`, `end`) in new or generated content.
 - **Zero Creative Fabrication (Anti-Hallucination)**: Never invent origin stories, personal anecdotes, family folklore, or historical parables. Author-specific anchor stories (such as the pine staircase, Dutch Works Councils / WOR, and Broadband Forum) must come verbatim from the author before being woven into chapters.
 - **Verbatim Reporting**: When summarizing updates or proposing edits, cite actual file contents and verbatim excerpts.
 
 ---
 
-## 4. Canonical Nomenclature & Trademarks
-- **Primary Registered Trademark**: **Big Unsolved Meaningful Problems worth Solving®** (`BUMPS®`)
-- **Systemic Realization**: **Big UnTransformed Meaningful Problematic Situations™**
-- **Book & Framework**: **BUMPONOMICS™** / **BUMPSPARRING**
-- **No Invented Acronyms**: The acronym BUMPS has strict, legally protected meanings. Never generate alternative or humorous expansions.
-- **No Euphemistic Softening**: Never soften "problem" into corporate euphemisms like *"challenges"*, *"learning opportunities"*, or *"areas for growth"*. Call a problem a problem.
-- **Problems Are NOT Exclusively "Friction Points" (Anti-Leading Mechanical Metaphors)**:
-  - Do not conflate or reduce problems to "friction" or "friction points".
-  - Anchor systemic breakdowns in neutral, foundational terms: *"observable conditions"*, *"unaddressed needs"*, *"problematic situations"*, *"structural voids"*, *"constraints"*, *"dilemmas"*, or *"emergent boundaries"*.
-  - Physical and mechanical terms remain valid in engineering, logistics, and material systems where they describe literal physical phenomena.
+## 4. Canonical Nomenclature, Trademarks & Legal Alignment
+- **Entity Name**: Always **`Bumpconductor B.V.`** (with periods; never `Bumpconductor BV`).
+- **Registered Marks (`®`)**: **`BUMPS®`** (EU, UK, Benelux) and **`BUMPONOMICS®`** (EU, UK). Display `®` on the first/most prominent occurrence per page (hero/header) and in the territorial footer notice; avoid cluttering every body sentence.
+- **Canonical Expansions (`™`)**: **BUMPS Big Unsolved Meaningful Problems worth Solving™** and **Big UnTransformed Meaningful Problematic Situations™**.
+- **Anti-Genericide & Lexicon**: Never use capitalized `BUMPS` as a plural common noun or verb; never invent humorous acronyms; never soften "problem" into euphemisms like *"challenges"*.
+- **No Leading Mechanical Metaphors**: Do not conflate problems exclusively with "friction" or "friction points".
+- **Canonical Contact & Ecosystem**: Always use `contact@bumpconductor.com` and align footer/legal links with the global `trademark-counsel` skill.
 
 ---
 
-## 5. Quality & Verification Gates
+## 5. Quality, Verification & Dev Process Gates
 - **Deterministic Ontology Sync**: Run `npm run generate:ontology` whenever `@bumps/ontology` updates so the Living Ontology Atlas and downloadable W3C artifacts (`bumps-context.jsonld`, `bumps-ontology.ttl`) never drift.
 - **Automated Governance Linting**: All content and code must pass `npm run test:governance` before staging or committing.
-- **Rule 8 — Mandatory Empirical Verification**: Verify changes with a clean production build (`npm run build`) and inspect built output files. Never declare completion on theory alone.
-- **Rule 9 — Process Hygiene & Resource Protection**: To protect Mac memory (8GB RAM bounds), run `pkill -f "vue-tsc" || true` before and after test/build tasks, and never leave orphaned background worker processes.
+- **Rule 8 — Mandatory Empirical Verification & Preview Hygiene**:
+  - Verify changes with a clean production build (`npm run build`).
+  - **Preview Server Hygiene**: `vitepress preview` caches hashed asset manifests in memory at startup — ALWAYS restart the preview process after `npm run build` (or use `npm run preview` dev mode) so newly hashed CSS/JS assets never 404.
+  - **Chrome DevTools Tab Hygiene**: Run viewport emulation (`375x812`, `980x768`, `1440x700`) in an isolated tab/context, or explicitly clear `emulate` on any user tab before finishing.
+- **Rule 9 — Process Hygiene & Resource Protection**: Run `pkill -f "vue-tsc" || true` before and after test/build tasks, and never leave orphaned background worker processes.
 - **Rule 37 — Ephemeral Prompt Lifecycle & Scratchpad-First Verification Gate**: Before outputting any cross-repo prompt, draft to `scratch/temp_prompt.md`, verify with `npm run prompt:verify scratch/temp_prompt.md` (100/100), embed literal terminal proof, clean up the scratchpad, and wrap in a 4-backtick block.
-- **Incremental Editorial Batches**: Draft Layer B chapters in small, reviewable batches (`<= 3` chapters per pass) so the author can review voice and tone before publishing.
+- **Incremental Editorial Passes**: Build one Part at a time so the author can verify economic voice and structure before proceeding.
 
 ---
 
-## 6. Canonical Book Architecture (SPAR Edition — Parts I–V, Chapters 1–15)
+## 6. Canonical Book Architecture (Economic Theory Edition)
 
-- **Introduction — No Problem, No Progress** (`content/00-introduction.md`)
-- **Part I — The Core SPAR Loop** (`content/01-core-spar-loop/`)
-  - Chapter 1: **Situations & Perspectives**
-  - Chapter 2: **Problems & 4D Severity**
-  - Chapter 3: **Actions, Solutions & Results**
-  - Chapter 4: **Review & Iterate Until Negligible Gains (ING)**
-- **Part II — Bumponomics: TRADES & GIVE** (`content/02-trades-and-give/`)
-  - Chapter 5: **Every Move Is a TRADE**
-  - Chapter 6: **Beyond the Single Bottom Line**
-  - Chapter 7: **GIVE & Progress Traps**
-- **Part III — Compasses, Forces & Emergence** (`content/03-compasses-forces-emergence/`)
-  - Chapter 8: **User & Space Compasses**
-  - Chapter 9: **Trends & Forces**
-  - Chapter 10: **Parts, Participants, Attributes & Emergence**
-- **Part IV — Micro, Meso & Macro Playbooks** (`content/04-playbooks/`)
-  - Chapter 11: **Micro — Personal & Family Life**
-  - Chapter 12: **Meso — Entrepreneurs, Problem-Organised Businesses & Boards**
-  - Chapter 13: **Meso — Co-Determination & Coalitions**
-  - Chapter 14: **Macro — Urban Planning & National Bumpscapes**
-- **Part V — Human + AI Centaur Governance** (`content/05-centaur-governance/`)
-  - Chapter 15: **Human Sovereignty in an AI Era**
+- **Part I — The Economic Situation** (`content/01-the-economic-situation/`)
+  - 1.1 The Dominant Economic System
+  - 1.2 Actors, Perspectives & System Boundaries
+- **Part II — Problems as the Engine of Value** (`content/02-problems-engine-of-value/`)
+- **Part III — Transforming Economic Theory** (`content/03-transforming-economic-theory/`)
+- **Part IV — The Operating System of Bumponomics** (`content/04-operating-system-of-bumponomics/`)
+- **Part V — The New Scoreboard & Future Horizons** (`content/05-new-scoreboard-and-horizons/`)
 - **Appendix** (`content/06-appendix/`)
   - The Standing Open Challenge
   - The Six BUMPS Response Classes
