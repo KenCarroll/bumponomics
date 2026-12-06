@@ -16,7 +16,7 @@ Its purpose is straightforward: to explore practical options for a more viable, 
 **Bumpconductor B.V.** develops three complementary initiatives built around problem transformation. Learn more at **[www.bumpconductor.com](https://www.bumpconductor.com)**.
 
 ### 1. BUMPONOMICS® *(Economic Theory)*
-This online book and its accompanying [Living Ontology Atlas](/06-appendix/04-ontology-atlas/00-ontology-atlas-summary) — examining how an economy can align Micro, Meso, and Macro layers to expand **GIVE** (*Gross Increased Variety of Environment*).
+This online book — examining how an economy can align Micro, Meso, and Macro layers to expand **GIVE** (*Gross Increased Variety of Environment*).
 
 ### 2. BUMPSKILLS™ *(Problem-Transforming Skills)*
 A practical set of problem-transforming skills designed to help individuals and organizations improve their States-of-Beings — usable offline in human-to-human collaboration, independently online, or integrated into digital workflows. Explore more at **[www.bumpconductor.com](https://www.bumpconductor.com)**.
@@ -28,6 +28,6 @@ A collaborative platform combining Human Intelligence (HI) and Artificial Intell
 
 ## Open Publication & Contact
 
-The *BUMPONOMICS®* manuscript and Ontology Atlas are published openly under a [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) license to encourage critical review, debate, and real-world testing.
+The *BUMPONOMICS®* manuscript is published openly under a [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) license to encourage critical review, debate, and real-world testing.
 
 Have critique, research questions, or collaboration ideas? Reach us directly on the **[Contact](/connect)** page.

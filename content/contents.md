@@ -40,8 +40,3 @@ title: "Table of Contents"
 * **[5.1 GIVE Over GDP & Avoiding Progress Traps](./05-new-scoreboard-and-horizons/01-give-over-gdp-and-progress-traps.md):** **GIVE** (*Gross Increased Variety of Environment*) as a distributed viability check respecting hard biophysical limits and catching progress traps early.
 * **[5.2 Human Sovereignty in an AI Economy](./05-new-scoreboard-and-horizons/02-human-sovereignty-in-an-ai-economy.md):** Human-only sanctuaries, quarantined AI proposals, human-only attestations, and privacy-preserving collective sensing.
 * **[5.3 The Balance Sheet & Future Horizons](./05-new-scoreboard-and-horizons/03-the-balance-sheet-and-future-horizons.md):** Open macroeconomic questions for transition (jobs, tax base, credit), honest strengths and risks, and the expanding horizon ahead.
-
----
-
-### [Appendix](./06-appendix/00-appendix-summary.md)
-* **[Living Ontology Atlas](./06-appendix/04-ontology-atlas/00-ontology-atlas-summary.md):** Auto-generated formal specification from `@bumps/ontology@4.5.0` (Level-0 First Principles, 17 classes, 50 relations, TRADES, 4D Severity, Fairness & Reciprocity, Fractal Work Model & Holon Systems, and downloadable W3C JSON-LD & OWL/SHACL Turtle).

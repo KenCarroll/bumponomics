@@ -16,7 +16,7 @@
     "preview": "vitepress dev content",
     "build:docs": "vitepress build content",
     "build:pkg": "tsc",
-    "build": "npm run generate:ontology && npm run test:governance && npm run build:pkg && npm run build:docs",
+    "build": "npm run test:governance && npm run build:pkg && npm run build:docs",
     "test:governance": "node scripts/verify-governance.mjs",
     "prompt:extract": "node ../scripts/extract-prompt-contract.cjs",
     "prompt:verify": "node ../scripts/verify-prompt-contract.cjs",

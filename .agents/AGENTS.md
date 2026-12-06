@@ -14,7 +14,7 @@
 - **Authoritative, Plain CEFR B1/B2 Economic Prose**: Calm, balanced, vivid English (no villains/victims caricature, zero academic stiffness, zero corporate buzzwords, zero self-help/productivity-coaching tone).
 - **Strict Invisible Scaffolding (Zero Software Jargon in Book Prose)**:
   - Never leak raw `@bumps/ontology` package versions, TypeScript/enum identifiers (`ONTOLOGY_TIERS`, `CANONICAL_*`, `same_for_me`, `different_for_me`, `new_for_me`, `BoundaryJudgement`, `falsificationCriteria`), or software-manual structure into narrative book chapters or the landing page hero.
-  - All formal machine-readable specs, code identifiers, and W3C downloads live strictly inside the auto-generated [Living Ontology Atlas](./content/06-appendix/04-ontology-atlas/00-ontology-atlas-summary.md).
+  - All formal machine-readable ontology specs (`@bumps/ontology`), code identifiers, and W3C `.ttl`/`.jsonld` files remain **strictly private** inside Bumpconductor B.V.'s internal registry — never publish them publicly on `www.bumponomics.com`.
   - Mechanically enforced by `npm run test:governance`.
 
 ---
@@ -58,11 +58,6 @@
 - **Part III — Transforming Economic Theory** (`content/03-transforming-economic-theory/`)
 - **Part IV — The Operating System of Bumponomics** (`content/04-operating-system-of-bumponomics/`)
 - **Part V — The New Scoreboard & Future Horizons** (`content/05-new-scoreboard-and-horizons/`)
-- **Appendix** (`content/06-appendix/`)
-  - The Standing Open Challenge
-  - The Six BUMPS Response Classes
-  - The WHO'S Framework
-  - Living Ontology Atlas (Auto-Generated from `@bumps/ontology@4.5.0`)
 
 ---
 

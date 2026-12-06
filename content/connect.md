@@ -17,4 +17,4 @@ To put problem transformation into practice with your team or community, visit *
 
 - **Terms of Service:** [bumps.app/terms](https://bumps.app/terms)
 - **Privacy Policy (EU GDPR):** [bumps.app/privacy](https://bumps.app/privacy)
-- **Content License:** The *BUMPONOMICS®* manuscript and Ontology Atlas are licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+- **Content License:** The *BUMPONOMICS®* manuscript is licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
