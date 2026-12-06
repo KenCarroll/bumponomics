@@ -1,0 +1,447 @@
+{
+  "@context": {
+    "@vocab": "https://bumps.app/ontology/v3#",
+    "bumps": "https://bumps.app/ontology/v3#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "p-plan": "http://purl.org/net/p-plan#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "org": "http://www.w3.org/ns/org#",
+    "geosparql": "http://www.opengis.net/ont/geosparql#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "sh": "http://www.w3.org/ns/shacl#",
+    "name": "rdfs:label",
+    "description": "rdfs:comment",
+    "CompassItem": "bumps:CompassItem",
+    "compassItems": {
+      "@id": "bumps:compassItem",
+      "@container": "@set"
+    },
+    "compassItem": "bumps:compassItem",
+    "compassKind": "bumps:compassKind",
+    "compassVisibility": "bumps:compassVisibility",
+    "Space": "bumps:Space",
+    "Situation": "bumps:Situation",
+    "MacroTrendForce": "bumps:MacroTrendForce",
+    "Problem": "bumps:Problem",
+    "Perspective": "bumps:Perspective",
+    "Participant": "bumps:Participant",
+    "Part": "bumps:Part",
+    "Action": "bumps:Action",
+    "Solution": "bumps:Solution",
+    "Result": "bumps:Result",
+    "Review": "bumps:Review",
+    "Document": "bumps:Document",
+    "Skill": "bumps:Skill",
+    "Event": "bumps:Event",
+    "Graph": "bumps:Graph",
+    "Tag": "bumps:Tag",
+    "SovereignEdge": "bumps:SovereignEdge",
+    "surfaces": {
+      "@id": "bumps:surfaces",
+      "@type": "@id"
+    },
+    "clusters_into": {
+      "@id": "bumps:clusters_into",
+      "@type": "@id"
+    },
+    "evidences": {
+      "@id": "bumps:evidences",
+      "@type": "@id"
+    },
+    "drives": {
+      "@id": "bumps:drives",
+      "@type": "@id"
+    },
+    "amplifies": {
+      "@id": "bumps:amplifies",
+      "@type": "@id"
+    },
+    "shapes": {
+      "@id": "bumps:shapes",
+      "@type": "@id"
+    },
+    "impacts": {
+      "@id": "bumps:impacts",
+      "@type": "@id"
+    },
+    "reinforces": {
+      "@id": "bumps:reinforces",
+      "@type": "@id"
+    },
+    "accelerates": {
+      "@id": "bumps:accelerates",
+      "@type": "@id"
+    },
+    "counters": {
+      "@id": "bumps:counters",
+      "@type": "@id"
+    },
+    "witnesses": {
+      "@id": "bumps:witnesses",
+      "@type": "@id"
+    },
+    "disputes": {
+      "@id": "bumps:disputes",
+      "@type": "@id"
+    },
+    "constrains": {
+      "@id": "bumps:constrains",
+      "@type": "@id"
+    },
+    "reshapes": {
+      "@id": "bumps:reshapes",
+      "@type": "@id"
+    },
+    "frames": {
+      "@id": "bumps:frames",
+      "@type": "@id"
+    },
+    "carves_out": {
+      "@id": "bumps:carves_out",
+      "@type": "@id"
+    },
+    "causes": {
+      "@id": "bumps:causes",
+      "@type": "@id"
+    },
+    "blocks": {
+      "@id": "bumps:blocks",
+      "@type": "@id"
+    },
+    "sub_problem_of": {
+      "@id": "bumps:sub_problem_of",
+      "@type": "@id"
+    },
+    "produces_current": {
+      "@id": "bumps:produces_current",
+      "@type": "@id"
+    },
+    "blocks_desired": {
+      "@id": "bumps:blocks_desired",
+      "@type": "@id"
+    },
+    "leads_to": {
+      "@id": "bumps:leads_to",
+      "@type": "@id"
+    },
+    "spawns": {
+      "@id": "bumps:spawns",
+      "@type": "@id"
+    },
+    "exacerbates": {
+      "@id": "bumps:exacerbates",
+      "@type": "@id"
+    },
+    "mitigates": {
+      "@id": "bumps:mitigates",
+      "@type": "@id"
+    },
+    "addressed_by": {
+      "@id": "bumps:addressed_by",
+      "@type": "@id"
+    },
+    "tests_move": {
+      "@id": "bumps:tests_move",
+      "@type": "@id"
+    },
+    "enables": {
+      "@id": "bumps:enables",
+      "@type": "@id"
+    },
+    "runs_parallel_with": {
+      "@id": "bumps:runs_parallel_with",
+      "@type": "@id"
+    },
+    "phases_out": {
+      "@id": "bumps:phases_out",
+      "@type": "@id"
+    },
+    "applies": {
+      "@id": "bumps:applies",
+      "@type": "@id"
+    },
+    "captures_blueprint": {
+      "@id": "bumps:captures_blueprint",
+      "@type": "@id"
+    },
+    "forks_from": {
+      "@id": "bumps:forks_from",
+      "@type": "@id"
+    },
+    "adapts": {
+      "@id": "bumps:adapts",
+      "@type": "@id"
+    },
+    "composes": {
+      "@id": "bumps:composes",
+      "@type": "@id"
+    },
+    "supersedes_version": {
+      "@id": "bumps:supersedes_version",
+      "@type": "@id"
+    },
+    "authors": {
+      "@id": "bumps:authors",
+      "@type": "@id"
+    },
+    "publishes": {
+      "@id": "bumps:publishes",
+      "@type": "@id"
+    },
+    "maintains": {
+      "@id": "bumps:maintains",
+      "@type": "@id"
+    },
+    "certifies": {
+      "@id": "bumps:certifies",
+      "@type": "@id"
+    },
+    "executes": {
+      "@id": "bumps:executes",
+      "@type": "@id"
+    },
+    "commits_to": {
+      "@id": "bumps:commits_to",
+      "@type": "@id"
+    },
+    "stewards": {
+      "@id": "bumps:stewards",
+      "@type": "@id"
+    },
+    "advises": {
+      "@id": "bumps:advises",
+      "@type": "@id"
+    },
+    "approves": {
+      "@id": "bumps:approves",
+      "@type": "@id"
+    },
+    "joins": {
+      "@id": "bumps:joins",
+      "@type": "@id"
+    },
+    "experiences": {
+      "@id": "bumps:experiences",
+      "@type": "@id"
+    },
+    "cooperates_with": {
+      "@id": "bumps:cooperates_with",
+      "@type": "@id"
+    },
+    "coordinates_with": {
+      "@id": "bumps:coordinates_with",
+      "@type": "@id"
+    },
+    "collaborates_with": {
+      "@id": "bumps:collaborates_with",
+      "@type": "@id"
+    },
+    "coopetes_with": {
+      "@id": "bumps:coopetes_with",
+      "@type": "@id"
+    },
+    "competes_with": {
+      "@id": "bumps:competes_with",
+      "@type": "@id"
+    },
+    "represents_proxy": {
+      "@id": "bumps:represents_proxy",
+      "@type": "@id"
+    },
+    "sponsors_agent": {
+      "@id": "bumps:sponsors_agent",
+      "@type": "@id"
+    },
+    "joins_swarm": {
+      "@id": "bumps:joins_swarm",
+      "@type": "@id"
+    },
+    "splits_from_swarm": {
+      "@id": "bumps:splits_from_swarm",
+      "@type": "@id"
+    },
+    "merges_into_swarm": {
+      "@id": "bumps:merges_into_swarm",
+      "@type": "@id"
+    },
+    "owns": {
+      "@id": "bumps:owns",
+      "@type": "@id"
+    },
+    "operates": {
+      "@id": "bumps:operates",
+      "@type": "@id"
+    },
+    "regulates": {
+      "@id": "bumps:regulates",
+      "@type": "@id"
+    },
+    "located_in": {
+      "@id": "bumps:located_in",
+      "@type": "@id"
+    },
+    "bottlenecks": {
+      "@id": "bumps:bottlenecks",
+      "@type": "@id"
+    },
+    "depends_on": {
+      "@id": "bumps:depends_on",
+      "@type": "@id"
+    },
+    "part_of": {
+      "@id": "bumps:part_of",
+      "@type": "@id"
+    },
+    "flows_into": {
+      "@id": "bumps:flows_into",
+      "@type": "@id"
+    },
+    "contains_place": {
+      "@id": "bumps:contains_place",
+      "@type": "@id"
+    },
+    "interfaces_with": {
+      "@id": "bumps:interfaces_with",
+      "@type": "@id"
+    },
+    "spills_over_into": {
+      "@id": "bumps:spills_over_into",
+      "@type": "@id"
+    },
+    "involves_part": {
+      "@id": "bumps:involves_part",
+      "@type": "@id"
+    },
+    "spans_boundary_of": {
+      "@id": "bumps:spans_boundary_of",
+      "@type": "@id"
+    },
+    "externalized_to": {
+      "@id": "bumps:externalized_to",
+      "@type": "@id"
+    },
+    "targets_part": {
+      "@id": "bumps:targets_part",
+      "@type": "@id"
+    },
+    "produces": {
+      "@id": "bumps:produces",
+      "@type": "@id"
+    },
+    "risks": {
+      "@id": "bumps:risks",
+      "@type": "@id"
+    },
+    "evaluates_against": {
+      "@id": "bumps:evaluates_against",
+      "@type": "@id"
+    },
+    "triggers": {
+      "@id": "bumps:triggers",
+      "@type": "@id"
+    },
+    "benefits": {
+      "@id": "bumps:benefits",
+      "@type": "@id"
+    },
+    "burdens": {
+      "@id": "bumps:burdens",
+      "@type": "@id"
+    },
+    "harms": {
+      "@id": "bumps:harms",
+      "@type": "@id"
+    },
+    "desires": {
+      "@id": "bumps:desires",
+      "@type": "@id"
+    },
+    "expects": {
+      "@id": "bumps:expects",
+      "@type": "@id"
+    },
+    "evaluated_in": {
+      "@id": "bumps:evaluated_in",
+      "@type": "@id"
+    },
+    "iterates_into": {
+      "@id": "bumps:iterates_into",
+      "@type": "@id"
+    },
+    "pivots_to": {
+      "@id": "bumps:pivots_to",
+      "@type": "@id"
+    },
+    "escalates_to": {
+      "@id": "bumps:escalates_to",
+      "@type": "@id"
+    },
+    "closes_at_ing": {
+      "@id": "bumps:closes_at_ing",
+      "@type": "@id"
+    },
+    "equips": {
+      "@id": "bumps:equips",
+      "@type": "@id"
+    },
+    "guides_diamond": {
+      "@id": "bumps:guides_diamond",
+      "@type": "@id"
+    },
+    "convenes_around": {
+      "@id": "bumps:convenes_around",
+      "@type": "@id"
+    },
+    "documents": {
+      "@id": "bumps:documents",
+      "@type": "@id"
+    },
+    "specifies": {
+      "@id": "bumps:specifies",
+      "@type": "@id"
+    },
+    "governs": {
+      "@id": "bumps:governs",
+      "@type": "@id"
+    },
+    "supersedes": {
+      "@id": "bumps:supersedes",
+      "@type": "@id"
+    },
+    "amends": {
+      "@id": "bumps:amends",
+      "@type": "@id"
+    },
+    "references": {
+      "@id": "bumps:references",
+      "@type": "@id"
+    },
+    "supports_claim": {
+      "@id": "bumps:supports_claim",
+      "@type": "@id"
+    },
+    "disputes_claim": {
+      "@id": "bumps:disputes_claim",
+      "@type": "@id"
+    },
+    "corroborates": {
+      "@id": "bumps:corroborates",
+      "@type": "@id"
+    },
+    "refutes": {
+      "@id": "bumps:refutes",
+      "@type": "@id"
+    },
+    "bounds_conditions": {
+      "@id": "bumps:bounds_conditions",
+      "@type": "@id"
+    },
+    "methodology_for": {
+      "@id": "bumps:methodology_for",
+      "@type": "@id"
+    }
+  }
+}

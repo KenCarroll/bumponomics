@@ -95,7 +95,18 @@ export default withPwa(defineConfig({
     ['meta', { name: 'apple-mobile-web-app-status-bar-style', content: 'black-translucent' }]
   ],
   markdown: {
-    math: true
+    math: true,
+    config: (md) => {
+      const defaultFence = md.renderer.rules.fence
+      md.renderer.rules.fence = (tokens, idx, options, env, self) => {
+        const token = tokens[idx]
+        if (token.info.trim() === 'mermaid') {
+          const encoded = encodeURIComponent(token.content.trim())
+          return `<MermaidDiagram code="${encoded}" />`
+        }
+        return defaultFence ? defaultFence(tokens, idx, options, env, self) : self.renderToken(tokens, idx, options)
+      }
+    }
   },
   themeConfig: {
     sidebarMenuLabel: 'Chapters',
@@ -126,6 +137,7 @@ export default withPwa(defineConfig({
       { text: '3. Transforming Economics', link: '/03-transforming-economics/00-transforming-economics-summary' },
       { text: '4. BUMPONOMICS', link: '/04-bumponomics/00-bumponomics-summary' },
       { text: '5. The Outcomes', link: '/05-the-outcomes' },
+      { text: 'Ontology Atlas', link: '/06-appendix/04-ontology-atlas/00-ontology-atlas-summary' },
       { text: 'Table of Contents', link: '/contents' },
       { text: 'Connect', link: '/connect' }
     ],

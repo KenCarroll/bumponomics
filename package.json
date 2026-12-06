@@ -12,10 +12,11 @@
     "./content/*": "./content/*"
   },
   "scripts": {
+    "generate:ontology": "node scripts/generate-ontology-atlas.mjs",
     "preview": "vitepress dev content",
     "build:docs": "vitepress build content",
     "build:pkg": "tsc",
-    "build": "npm run test:governance && npm run build:pkg && npm run build:docs",
+    "build": "npm run generate:ontology && npm run test:governance && npm run build:pkg && npm run build:docs",
     "test:governance": "node scripts/verify-governance.mjs",
     "prompt:extract": "node ../scripts/extract-prompt-contract.cjs",
     "prompt:verify": "node ../scripts/verify-prompt-contract.cjs",
@@ -35,12 +36,14 @@
   "devDependencies": {
     "@vite-pwa/vitepress": "^1.1.0",
     "markdown-it-mathjax3": "^4.3.2",
+    "mermaid": "^12.4.1",
     "typescript": "^6.0.2",
     "vite-plugin-pwa": "^1.2.0",
     "vitepress": "^1.6.4",
     "vue": "^3.5.32"
   },
   "dependencies": {
+    "@bumps/ontology": "^4.1.0",
     "firebase": "^13.1.0"
   }
 }

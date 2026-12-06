@@ -13,6 +13,7 @@ import FocusFuelFuture from './components/FocusFuelFuture.vue'
 import ProofOfProblem from './components/ProofOfProblem.vue'
 import SystemContextDiagram from './components/SystemContextDiagram.vue'
 import OvershootCollapseDiagram from './components/OvershootCollapseDiagram.vue'
+import MermaidDiagram from './components/MermaidDiagram.vue'
 import './style.css'
 
 export default {
@@ -32,5 +33,6 @@ export default {
     app.component('ProofOfProblem', ProofOfProblem)
     app.component('SystemContextDiagram', SystemContextDiagram)
     app.component('OvershootCollapseDiagram', OvershootCollapseDiagram)
+    app.component('MermaidDiagram', MermaidDiagram)
   }
 }
