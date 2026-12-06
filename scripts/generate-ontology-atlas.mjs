@@ -20,6 +20,7 @@ import {
   BUMPS_ONTOLOGY_VERSION,
   BUMPS_ONTOLOGY_NAMESPACE,
   BUMPS_BRAND_IDENTITY,
+  BUMPS_FIRST_PRINCIPLES,
   ONTOLOGY_CLASSES,
   ONTOLOGY_TIERS,
   ONTOLOGY_RELATIONS,
@@ -32,6 +33,7 @@ import {
   CANONICAL_SYSTEM_BEHAVIOUR_TYPES,
   CANONICAL_SEVERITY_4D,
   SEVERITY_4D_META,
+  SEVERITY_4D_PRINCIPLE,
   CANONICAL_STRATEGIC_MODES,
   DIAMOND_TO_BUMPSKILL,
   BUMPSKILL_LENSES,
@@ -112,6 +114,11 @@ const tierRows = tiersList
   )
   .join('\n');
 
+const firstPrinciplesSections = BUMPS_FIRST_PRINCIPLES.map(
+  (fp) =>
+    `### ${fp.order}. ${escapeCell(fp.title)} (\`${fp.id}\`)\n\n*${escapeCell(fp.role)}*\n\n${fp.statement}\n\n- **Related Exports:** ${codeList(fp.relatedExports)}`
+).join('\n\n');
+
 const summaryMd = `---
 layout: doc
 title: "Living Ontology Atlas"
@@ -123,7 +130,13 @@ ${GENERATED_BANNER}
 
 ${versionBadgeBlock()}
 
-The **Living Ontology Atlas** is built directly from the Layer-01 Single Source of Truth (\`@bumps/ontology@${ONTOLOGY_PACKAGE_VERSION}\`). Every class, relation, TRADES pillar, diagnostic lens, and semantic asset on this site stays in lockstep with the live BUMPS® grammar.
+The **Living Ontology Atlas** is built directly from the Layer-01 Single Source of Truth (\`@bumps/ontology@${ONTOLOGY_PACKAGE_VERSION}\`). Every first principle, class, relation, TRADES pillar, diagnostic lens, and semantic asset on this site stays in lockstep with the live BUMPS® grammar.
+
+## Level-0 First Principles (\`BUMPS_FIRST_PRINCIPLES\`)
+
+Before classes or relations, \`@bumps/ontology@${ONTOLOGY_PACKAGE_VERSION}\` declares **${BUMPS_FIRST_PRINCIPLES.length} Level-0 First Principles** defining *why* the ontology exists as an executable system for positive progress:
+
+${firstPrinciplesSections}
 
 ## Brand & Formula Grounding
 
@@ -136,6 +149,7 @@ The **Living Ontology Atlas** is built directly from the Layer-01 Single Source 
 
 | Dimension | Count | Reference Page |
 | :--- | :---: | :--- |
+| **Level-0 First Principles** | ${BUMPS_FIRST_PRINCIPLES.length} | See above |
 | **Canonical Classes** | ${classesList.length} | [Canonical Classes](./01-classes.md) |
 | **Sovereign Relations** | ${relationsList.length} | [Sovereign Relations](./02-relations.md) |
 | **Progressive-Disclosure Tiers** | ${tiersList.length} | See below |
@@ -444,6 +458,9 @@ flowchart LR
 ---
 
 ## 4D Severity Scale
+
+> [!NOTE] ${escapeCell(SEVERITY_4D_PRINCIPLE.role)}
+> ${SEVERITY_4D_PRINCIPLE.summary}
 
 Problems are qualified across four escalating severity weights:
 

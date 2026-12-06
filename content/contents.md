@@ -5,7 +5,7 @@ title: "Table of Contents"
 
 # Table of Contents
 
-*BUMPONOMICS™* is powered by the **SPAR** loop (**Situations → Problems → Actions → Results → Review → Iterate until Negligible Gains**) and anchored directly in `@bumps/ontology@4.1.0`.
+*BUMPONOMICS™* is powered by the **SPAR** loop (**Situations → Problems → Actions → Results → Review → Iterate until Negligible Gains**) and anchored directly in `@bumps/ontology@4.2.1`.
 
 ---
 
@@ -53,4 +53,4 @@ title: "Table of Contents"
 * **[The Standing Open Challenge](./06-appendix/01-standing-open-challenge.md):** The Popperian falsifiability challenge testing the universality and boundary conditions of the BUMPS formula ($Progress = f(Places, Participants, Problems)$).
 * **[The Six BUMPS Response Classes](./06-appendix/02-the-six-response-classes.md):** The working reference and taxonomy detailing the six response pathways (Absolve, Dissolve, Resolve, Solve, Revolve, Evolve), decision checklists, and worked examples.
 * **[The WHO'S Framework](./06-appendix/03-the-whos-framework.md):** Actor mapping in a BUMP (*Weaponizing, Hindering, Orchestrating, Suffering*), evidence-based positioning, and BUMPS app UX implementation rules.
-* **[Living Ontology Atlas](./06-appendix/04-ontology-atlas/00-ontology-atlas-summary.md):** Auto-generated reference from `@bumps/ontology@4.1.0` (17 classes, 50 relations, 3 tiers, TRADES, 4D Severity, diagnostic/visual lenses, Mermaid diagrams, and downloadable W3C JSON-LD & OWL/SHACL Turtle).
+* **[Living Ontology Atlas](./06-appendix/04-ontology-atlas/00-ontology-atlas-summary.md):** Auto-generated reference from `@bumps/ontology@4.2.1` (5 Level-0 First Principles, 17 classes, 50 relations, 3 tiers, TRADES, 4D Severity, diagnostic/visual lenses, Mermaid diagrams, and downloadable W3C JSON-LD & OWL/SHACL Turtle).

@@ -2,6 +2,7 @@
   "@context": {
     "@vocab": "https://bumps.app/ontology/v3#",
     "bumps": "https://bumps.app/ontology/v3#",
+    "dcterms": "http://purl.org/dc/terms/",
     "prov": "http://www.w3.org/ns/prov#",
     "p-plan": "http://purl.org/net/p-plan#",
     "skos": "http://www.w3.org/2004/02/skos/core#",
@@ -14,6 +15,13 @@
     "sh": "http://www.w3.org/ns/shacl#",
     "name": "rdfs:label",
     "description": "rdfs:comment",
+    "FirstPrinciple": "bumps:FirstPrinciple",
+    "hasFirstPrinciple": {
+      "@id": "bumps:hasFirstPrinciple",
+      "@type": "@id"
+    },
+    "principleOrder": "bumps:principleOrder",
+    "principleRole": "bumps:principleRole",
     "CompassItem": "bumps:CompassItem",
     "compassItems": {
       "@id": "bumps:compassItem",
