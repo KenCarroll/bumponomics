@@ -180,3 +180,12 @@
   color: var(--vp-c-brand) !important;
   font-weight: 800 !important;
 }
+
+/* Prevent duplicate divider lines when an hr is placed immediately before an h2 or h3 */
+.vp-doc hr + h2,
+.vp-doc hr + h3 {
+  border-top: none !important;
+  margin-top: 1.5rem !important;
+  padding-top: 0 !important;
+}
+

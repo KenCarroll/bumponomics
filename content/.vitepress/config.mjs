@@ -61,12 +61,12 @@ function getSidebar(dir, basePath = '') {
       let title = file.replace('.md', '')
       let isStub = false
       
+      const titleMatch = content.match(/^title:\s*(?:"([^"\r\n]+)"|'([^'\r\n]+)'|([^\r\n]+))$/m)
       const h1Match = content.match(/^#\s+(.*)$/m)
-      if (h1Match) {
+      if (titleMatch) {
+         title = (titleMatch[1] || titleMatch[2] || titleMatch[3]).trim()
+      } else if (h1Match) {
          title = h1Match[1].trim()
-      } else {
-         const titleMatch = content.match(/title:\s*["']?([^"'\n]+)["']?/)
-         if (titleMatch) title = titleMatch[1]
       }
         
       const statusMatch = content.match(/status:\s*([^\n]+)/)
@@ -88,7 +88,11 @@ export default withPwa(defineConfig({
   description: "The Playbook for Turbulent Worlds",
   lastUpdated: true,
   head: [
-    ['link', { rel: 'icon', href: '/bumps-logo.svg', type: 'image/svg+xml' }]
+    ['link', { rel: 'icon', href: '/bumps-logo.svg', type: 'image/svg+xml' }],
+    ['link', { rel: 'apple-touch-icon', href: '/pwa-192x192.png' }],
+    ['meta', { name: 'theme-color', content: '#10b981' }],
+    ['meta', { name: 'apple-mobile-web-app-capable', content: 'yes' }],
+    ['meta', { name: 'apple-mobile-web-app-status-bar-style', content: 'black-translucent' }]
   ],
   markdown: {
     math: true
@@ -117,6 +121,11 @@ export default withPwa(defineConfig({
     },
     nav: [
       { text: 'Home', link: '/' },
+      { text: '1. The Situation', link: '/01-the-situation' },
+      { text: '2. Problems', link: '/02-problems' },
+      { text: '3. Transforming Economics', link: '/03-transforming-economics/00-transforming-economics-summary' },
+      { text: '4. BUMPONOMICS', link: '/04-bumponomics/00-bumponomics-summary' },
+      { text: '5. The Outcomes', link: '/05-the-outcomes' },
       { text: 'Table of Contents', link: '/contents' },
       { text: 'Connect', link: '/connect' }
     ],
@@ -125,17 +134,36 @@ export default withPwa(defineConfig({
   pwa: {
     outDir: '.vitepress/dist',
     registerType: 'prompt',
-    includeAssets: ['bumps-logo.svg'],
+    includeAssets: ['bumps-logo.svg', 'pwa-192x192.png', 'pwa-512x512.png', 'pwa-maskable-512x512.png'],
     manifest: {
       name: 'BUMPONOMICS™',
       short_name: 'Bumponomics',
-      description: 'The Economics of Progress',
-      theme_color: '#ffffff',
+      description: 'The Playbook for Turbulent Worlds - The Economics of Progress',
+      theme_color: '#10b981',
       background_color: '#ffffff',
       display: 'standalone',
+      orientation: 'portrait',
+      start_url: '/',
+      scope: '/',
       icons: [
         {
-          src: 'bumps-logo.svg',
+          src: '/pwa-192x192.png',
+          sizes: '192x192',
+          type: 'image/png'
+        },
+        {
+          src: '/pwa-512x512.png',
+          sizes: '512x512',
+          type: 'image/png'
+        },
+        {
+          src: '/pwa-maskable-512x512.png',
+          sizes: '512x512',
+          type: 'image/png',
+          purpose: 'maskable'
+        },
+        {
+          src: '/bumps-logo.svg',
           sizes: 'any',
           type: 'image/svg+xml'
         }

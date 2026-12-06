@@ -1,12 +1,21 @@
 <script setup>
-import { ref, computed, onMounted, onUnmounted } from 'vue'
+import { ref, computed, watch, onMounted, onUnmounted } from 'vue'
 import { useData, useRoute } from 'vitepress'
 import DefaultTheme from 'vitepress/theme'
 import ReloadPrompt from './components/ReloadPrompt.vue'
+import UserAuthButton from './components/UserAuthButton.vue'
+import BookmarkButton from './components/BookmarkButton.vue'
+import BookmarksModal from './components/BookmarksModal.vue'
+import ChapterInteractions from './components/ChapterInteractions.vue'
+import PwaInstallButton from './components/PwaInstallButton.vue'
+import { currentUser, initFirebase } from './firebase.js'
+import { initBookmarks, syncBookmarksWithUser, bookmarks } from './bookmarks.js'
+
 const { Layout } = DefaultTheme
 const { theme, isDark } = useData()
 const route = useRoute()
 const isDrawerOpen = ref(false)
+const isBookmarksModalOpen = ref(false)
 
 function toggleDrawer() {
   isDrawerOpen.value = !isDrawerOpen.value
@@ -14,6 +23,14 @@ function toggleDrawer() {
 
 function openDrawer() {
   isDrawerOpen.value = true
+}
+
+function openBookmarks() {
+  isBookmarksModalOpen.value = true
+}
+
+function closeBookmarks() {
+  isBookmarksModalOpen.value = false
 }
 
 function handleGlobalClick(e) {
@@ -25,6 +42,12 @@ function handleGlobalClick(e) {
 }
 
 onMounted(() => {
+  initFirebase()
+  initBookmarks()
+  watch(currentUser, (u) => {
+    syncBookmarksWithUser(u)
+  }, { immediate: true })
+
   window.addEventListener('open-drawer', openDrawer)
   window.addEventListener('click', handleGlobalClick)
 })
@@ -61,14 +84,20 @@ function toggleTheme() {
 <template>
   <Layout>
     <template #nav-bar-content-after>
+      <BookmarkButton />
+      <UserAuthButton @open-bookmarks="openBookmarks" />
       <button class="custom-hamburger" @click="toggleDrawer" aria-label="Toggle menu">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
           <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
         </svg>
       </button>
     </template>
+    <template #doc-after>
+      <ChapterInteractions />
+    </template>
     <template #layout-bottom>
       <ReloadPrompt />
+      <BookmarksModal :is-open="isBookmarksModalOpen" @close="closeBookmarks" />
     </template>
   </Layout>
 
@@ -81,45 +110,57 @@ function toggleTheme() {
       </div>
       
       <div class="drawer-content">
-        <a href="/contents" @click="toggleDrawer" class="drawer-standalone-link" :class="{ 'is-active': isActive('/contents') }">Table of Contents</a>
+        <div class="drawer-top-actions">
+          <a href="/contents" @click="toggleDrawer" class="drawer-standalone-link" :class="{ 'is-active': isActive('/contents') }">Table of Contents</a>
+          <button class="drawer-bookmark-btn" @click="() => { toggleDrawer(); openBookmarks(); }">
+            <span>🔖 Saved Bookmarks</span>
+            <span v-if="bookmarks.length" class="drawer-badge">{{ bookmarks.length }}</span>
+          </button>
+        </div>
         
         <!-- Render Sidebar Contents -->
-        <details v-for="(group, idx) in theme.sidebar" :key="idx" class="drawer-group" :open="hasActiveChild(group.items) || isActive(group.link)">
-          <summary v-if="group.text" class="drawer-main-summary" :class="{ 'has-active-child': hasActiveChild(group.items), 'is-active': isActive(group.link) }">
-            <template v-if="group.link">
-               <a :href="group.link" @click="toggleDrawer" class="group-link-header">{{ group.text }}</a>
-            </template>
-            <template v-else>
-               {{ group.text }}
-            </template>
-          </summary>
-          <ul class="drawer-main-ul">
-            <li v-for="item in group.items" :key="item.text || item.link">
-              <template v-if="item.items && item.items.length">
-                 <details class="nested-details" :open="!item.collapsed || hasActiveChild(item.items) || isActive(item.link)">
-                   <summary class="nested-summary" :class="{ 'has-active-child': hasActiveChild(item.items), 'is-active': isActive(item.link) }">
-                      <template v-if="item.link">
-                         <a :href="item.link" @click="toggleDrawer" class="group-link-header">{{ item.text }}</a>
-                      </template>
-                      <template v-else>
-                         {{ item.text }}
-                      </template>
-                   </summary>
-                   <ul class="nested-ul">
-                     <li v-for="subitem in item.items" :key="subitem.link">
-                       <a :href="subitem.link" :class="{ 'is-active': isActive(subitem.link) }" @click="toggleDrawer">{{ subitem.text }}</a>
-                     </li>
-                   </ul>
-                 </details>
-              </template>
-              <a v-else :href="item.link" :class="{ 'is-active': isActive(item.link) }" @click="toggleDrawer">{{ item.text }}</a>
-            </li>
-          </ul>
-        </details>
+        <template v-for="(group, idx) in theme.sidebar" :key="idx">
+          <!-- If group has child items, render as collapsible details -->
+          <details v-if="group.items && group.items.length" class="drawer-group" :open="hasActiveChild(group.items) || isActive(group.link)">
+            <summary class="drawer-main-summary" :class="{ 'has-active-child': hasActiveChild(group.items) }">
+              <span class="group-title">{{ group.text }}</span>
+            </summary>
+            <ul class="drawer-main-ul">
+              <li v-if="group.link">
+                <a :href="group.link" :class="{ 'is-active': isActive(group.link) }" @click="toggleDrawer" class="drawer-overview-link">Overview</a>
+              </li>
+              <li v-for="item in group.items" :key="item.text || item.link">
+                <template v-if="item.items && item.items.length">
+                   <details class="nested-details" :open="!item.collapsed || hasActiveChild(item.items) || isActive(item.link)">
+                     <summary class="nested-summary" :class="{ 'has-active-child': hasActiveChild(item.items) }">
+                        <span class="nested-title">{{ item.text }}</span>
+                     </summary>
+                     <ul class="nested-ul">
+                       <li v-if="item.link">
+                         <a :href="item.link" :class="{ 'is-active': isActive(item.link) }" @click="toggleDrawer" class="drawer-overview-link">Overview</a>
+                       </li>
+                       <li v-for="subitem in item.items" :key="subitem.link">
+                         <a :href="subitem.link" :class="{ 'is-active': isActive(subitem.link) }" @click="toggleDrawer">{{ subitem.text }}</a>
+                       </li>
+                     </ul>
+                   </details>
+                </template>
+                <a v-else :href="item.link" :class="{ 'is-active': isActive(item.link) }" @click="toggleDrawer">{{ item.text }}</a>
+              </li>
+            </ul>
+          </details>
+          <!-- If group has NO child items, render as a direct link -->
+          <div v-else class="drawer-group">
+            <a :href="group.link" class="drawer-standalone-link" :class="{ 'is-active': isActive(group.link) }" @click="toggleDrawer">
+              {{ group.text }}
+            </a>
+          </div>
+        </template>
       </div>
       
-      <!-- Bottom Appearance Switcher -->
+      <!-- Bottom Appearance Switcher & PWA Install -->
       <div class="drawer-footer">
+        <PwaInstallButton />
         <button class="theme-toggle" @click="toggleTheme">
           <span v-if="isDark">☀️ Light Mode</span>
           <span v-else>🌙 Dark Mode</span>
@@ -289,10 +330,48 @@ function toggleTheme() {
 .drawer-group {
   margin-bottom: 24px;
 }
+
+.drawer-top-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.drawer-bookmark-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--vp-c-bg-mute, rgba(0, 0, 0, 0.04));
+  border: 1px solid var(--vp-c-divider, rgba(0, 0, 0, 0.1));
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--vp-c-text-1);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.drawer-bookmark-btn:hover {
+  border-color: #f59e0b;
+  background: rgba(245, 158, 11, 0.08);
+}
+
+.drawer-badge {
+  background: #f59e0b;
+  color: white;
+  font-size: 11px;
+  padding: 2px 7px;
+  border-radius: 10px;
+}
+
 .drawer-standalone-link {
   font-weight: 700;
   color: var(--vp-c-text-1) !important;
-  margin-bottom: 24px;
   font-size: 14px;
   text-transform: uppercase;
   letter-spacing: 0.5px;

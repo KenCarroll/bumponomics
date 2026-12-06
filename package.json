@@ -15,8 +15,11 @@
     "preview": "vitepress dev content",
     "build:docs": "vitepress build content",
     "build:pkg": "tsc",
-    "build": "npm run build:pkg && npm run build:docs",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "npm run test:governance && npm run build:pkg && npm run build:docs",
+    "test:governance": "node scripts/verify-governance.mjs",
+    "prompt:extract": "node ../scripts/extract-prompt-contract.cjs",
+    "prompt:verify": "node ../scripts/verify-prompt-contract.cjs",
+    "test": "npm run test:governance"
   },
   "repository": {
     "type": "git",
@@ -36,5 +39,8 @@
     "vite-plugin-pwa": "^1.2.0",
     "vitepress": "^1.6.4",
     "vue": "^3.5.32"
+  },
+  "dependencies": {
+    "firebase": "^13.1.0"
   }
 }

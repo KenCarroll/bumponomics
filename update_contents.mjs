@@ -19,22 +19,22 @@ function getSidebar(dir, basePath = '') {
     const fullPath = path.join(dir, file)
     const stat = fs.statSync(fullPath)
     
+    if (!stat.isDirectory() && file.startsWith('00-')) continue;
+
     if (stat.isDirectory()) {
-      const dirMatch = file.match(/^(\d+)-(.+)$/);
       let text = file.replace(/-/g, ' ').toUpperCase();
+      const dirMatch = file.match(/^(\d+)-(.+)$/);
       if (dirMatch) text = `${dirMatch[1]}: ${dirMatch[2].replace(/-/g, ' ').toUpperCase()}`;
       
+      const dirFiles = fs.readdirSync(fullPath);
+      const summaryFile = dirFiles.find(f => f.startsWith('00-') && f.endsWith('.md'));
+      if (summaryFile) {
+        const summaryContent = fs.readFileSync(path.join(fullPath, summaryFile), 'utf8');
+        const h1Match = summaryContent.match(/^#\s+(.*)$/m);
+        if (h1Match) text = h1Match[1].trim();
+      }
+
       const children = getSidebar(fullPath, `${basePath}/${file}`)
-      
-      // Keep user's custom formatting logic for headers
-      if (file === "02-systems-analysis") text = `1.2 Systems Analysis`
-      else if (file === "01-micro-level") text = `1.2.1 Micro Level`
-      else if (file === "03-obstruction-analysis") text = `1.3 Obstruction Analysis`
-      else if (file === "04-reference-projections") text = `1.4 Reference Projections`
-      else if (file === "02-the-ten-megatrends") text = `1.4.2 The Ten Megatrends`
-      else if (file === "05-reference-scenario") text = `1.5 Reference Scenario`
-      else if (file === "01-key-assumptions") text = `Key Assumptions`
-      
       items.push({ text: text, isDir: true, items: children })
     } else if (file.endsWith('.md')) {
       const content = fs.readFileSync(fullPath, 'utf8')

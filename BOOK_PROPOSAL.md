@@ -47,30 +47,38 @@ Because the cycle of **BUMPS** is infinite, the "Fixed Organization" is obsolete
 
 ---
 
-## 4. DETAILED CHAPTER OUTLINE (PROPOSED)
+## 4. DETAILED CHAPTER OUTLINE (CORE 5-CHAPTER PTO ARCHITECTURE)
 
-### **INTRODUCTION: The Quality of the Problem**
-Introduces the fundamental equation: **People + Problems = Progress Vector**. We challenge the "Trap of Solutionism".
+### **Chapter 1: The Situation (P)**
+* **1.1 The Dominant Economic System:** The emergent operating system, its historical achievements, and its emerging structural weaknesses.
+* **1.2 Actors, Perspectives, and Desired Outcomes (OOSIWID):** Mapping the players and their distinct POVs across Personal (Micro), Organizational (Meso), and Societal & Planetary (Macro) layers.
+* **1.3 The Economic System in Context:** The System Context Diagram placing the economic engine at the center, surrounded by the living actors and host environment.
 
-### **PART I: THE PHYSICS OF PROGRESS**
-*(The Theory: Entropy, Evolution, and Scale)*
-* **Chapter 1: The Law of Displacement:** Problems as energy. 
-* **Chapter 2: The Fractal Geometry of Friction:** HUMPS, BUMPS, and LUMPS.
-* **Chapter 3: The Evolutionary Imperative:** Efficiency vs Evolution. Exaptation.
+### **Chapter 2: Problems**
+* **2.1 Ecological Carrying-Capacity Breach:** Consuming ecological capital faster than the biosphere can regenerate.
+* **2.2 Human Bandwidth & Demographic Collapse:** Frontline burnout, economic precarity, and falling birth rates.
+* **2.3 Financialization & Debt Decoupling:** Decoupling of assets from physical productivity and the debt treadmill.
+* **2.4 Cognitive Automation & Machine Disruption:** AI and robotics breaking the historic labor-capital bargain.
+* **2.5 Geopolitical Rivalry & Global Commons Paralysis:** Zero-sum national competition blocking planetary action.
+* **2.6 Evolutionary Pressures (Why Dominant Systems Get Out-Performed):** Diminishing returns, environmental limits, the overshoot dynamic, and the evolutionary succession of a more fit rival.
 
-### **PART II: THE FLUID FRAMEWORK**
-*(The Vessel: Topologies and Organization)*
-* **Chapter 4: Mapping the Terrain:** BUMPSCAPE vs BUMPSPACE.
-* **Chapter 5: The PTO:** Structural Fluidity.
-* **Chapter 6: The Recursive Engine:** The PTO cycle.
-* **Chapter 7: The Co-Intelligence Matrix:** HI vs AI.
+### **Chapter 3: Transforming Economics (T)**
+* **3.1 The Nature of Problems:** Problems as structural voids, societal magnetism, the Three Fs (Focus, Fuel, Future), and the 3D qualification gate (Proof-of-Problem).
+* **3.2 WHO'S R-ARSED:** The WHO'S power archetypes (*Weaponizing, Hindering, Orchestrating, Struggling*) and the six strategic responses (*Revolve, Absolve, Resolve, Solve, Evolve, and Dissolve*).
+* **3.3 Mapping Economic History:** Auditing mercantilism, classical laissez-faire, Keynesianism, neoclassical economics, and Austrian/evolutionary models through the six response types.
+* **3.4 The Dual Dynamic (Dissolve to Solve):** Why civilization remains deadlocked cycling between patching and optimizing, and how BUMPONOMICS dissolves the obsolete system so humanity can solve what matters.
 
-### **PART III: THE INFINITE GAME**
-*(The Strategy: Game Theory and The Bumpivore)*
-* **Chapter 8: The Bumpivore’s Mindset:** Consuming chaos.
-* **Chapter 9: Game Theory & The Path:** Strategic Fragmentation.
-* **Chapter 10: Designing Better Problems:** Constructive Disruption.
-* **Chapter 11: The New Scoreboard:** GMP, GPPTO, and GIVE.
+### **Chapter 4: BUMPONOMICS**
+* **4.1 Planet (Places & Spaces):** Physical and ecological ground truth, the three tiers of space (Personal, Private, Public), and the axiom that the environment is the economy.
+* **4.2 Participants (People & Organizations):** Human agency, States-of-Being (S-Curves and Gaussian distributions), Perspectives (POVs) & Multi-Perspective Triangulation, and organizations as temporary vehicles.
+* **4.3 Organising for Action:** Problem-transforming Swarms (Forming, Deforming & Boids dynamic), the Five Ways of Organising (WoO), and the Four Scales of Organising (SoO).
+* **4.4 Progress (The Engine of Transformation):** Progress as a vector ($\pm$), the BUMPS formula, the PTO engine & Triple Diamond, BUMPSCOPE, and Co-Intelligence (HI + AI).
 
-### **CONCLUSION: The Expanding Horizon**
-The ultimate goal of humanity is not to solve all problems, but to create a world capable of hosting more complex, meaningful problems.
+### **Chapter 5: The Outcomes (O)**
+* **5.1 The Balance Sheet of Dissolution:** A ruthless evaluation of the Pros & Cons of the BUMPONOMICS pathway.
+* **5.2 Avoiding Progress Traps:** Deploying recursive feedback loops to anticipate second- and third-order fallout.
+* **5.3 The New Scoreboard (GIVE over GDP):** Measuring Gross Increased Variety of Environment and the five biological feedback metrics ($VoE, GMP, GPPTO, GIVE, SOB$).
+* **5.4 Future Horizons:** The emergence of the Bumpivore ($5.4.1$) and the expanding horizon of human potential ($5.4.2$).
+
+### **Appendix**
+* **The Standing Open Challenge:** The Popperian falsifiability challenge testing the universality and boundary conditions of the BUMPS formula ($Progress = f(Places, Participants, Problems)$).

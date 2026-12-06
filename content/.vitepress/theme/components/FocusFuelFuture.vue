@@ -93,8 +93,9 @@
 
 .triad-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+  box-sizing: border-box;
 }
 
 @media (max-width: 768px) {
@@ -109,9 +110,11 @@
   background: var(--vp-c-bg);
   border: 1px solid var(--vp-c-divider);
   border-radius: 12px;
-  padding: 1.25rem 1.15rem;
+  padding: 1.25rem 1rem;
   display: flex;
   flex-direction: column;
+  min-width: 0;
+  box-sizing: border-box;
   transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
