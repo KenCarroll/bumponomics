@@ -35,11 +35,11 @@ Expanding variety does **not** mean consuming ever more physical matter or energ
 A **Progress Trap** — a term popularized by historian **Ronald Wright** (*A Short History of Progress*, 2004) — occurs when a short-term solution solves an immediate pain in a way that creates a deeper, harder-to-escape dependency later.
 
 ```mermaid
-flowchart LR
-  W["Short-Term Win<br/>Immediate local gain"] --> C["Hidden Contraction<br/>-GIVE (options shrink)"]
-  C --> L["Lock-In<br/>Costlier to reverse"]
-  L --> D["4D Escalation<br/>Dysfunction → Demise"]
-  D -.->|"Early Review"| R["+GIVE Course Correction<br/>Dissolve trap"]
+flowchart TD
+  W["1. Short-Term Win<br/>Immediate local gain"] --> C["2. Hidden Contraction<br/>-GIVE (options shrink)"]
+  C --> L["3. Lock-In<br/>Costlier to reverse each cycle"]
+  L --> D["4. 4D Escalation<br/>Dysfunction → Demise"]
+  D -.->|"Early Review"| R["+GIVE Course Correction<br/>Dissolve trap & restore variety"]
 ```
 
 History is filled with progress traps: intensive monoculture that boosts short-term yields while stripping topsoil; debt-fueled housing booms that inflate paper wealth while locking younger generations out of stability; or cost-cutting that boosts quarterly margins while eroding institutional trust.

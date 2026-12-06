@@ -50,20 +50,20 @@ const currentPhase = computed(() => steps[currentPhaseIndex.value])
 // Outer circle fixed radius
 const outerRadius = 190
 
-// Inner circle radius expands from 48 to 170, then at collapse drops sharply
+// Inner circle radius expands from 58 to 165, then at collapse drops sharply
 const innerRadius = computed(() => {
   const p = progress.value
   if (p < 85) {
-    // Smooth expansion from 48 to 165
-    return 48 + (p / 85) * 117
+    // Smooth expansion from 58 to 165
+    return 58 + (p / 85) * 107
   } else if (p < 93) {
     // Unstable oscillation at peak boundary
     const shudder = (p % 2 === 0 ? 3 : -3)
     return 165 + shudder
   } else {
-    // Collapse phase: rapid implosion from 165 down to 38
+    // Collapse phase: rapid implosion from 165 down to 48
     const collapseRatio = (p - 93) / 7
-    return 165 - collapseRatio * 127
+    return 165 - collapseRatio * 117
   }
 })
 
@@ -324,12 +324,15 @@ onUnmounted(() => {
         />
 
         <!-- Inner Economic Hub Centerpiece -->
-        <g v-if="innerRadius >= 45" class="inner-hub-labels">
-          <text x="410" y="278" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">
-            {{ progress > 88 ? 'SYSTEM FAILURE' : 'ECONOMIC SYSTEM' }}
+        <g v-if="innerRadius >= 46" class="inner-hub-labels">
+          <text x="410" y="274" text-anchor="middle" font-size="11.5" font-weight="800" fill="#ffffff" letter-spacing="0.03em">
+            {{ progress > 88 ? 'SYSTEM' : 'ECONOMIC' }}
           </text>
-          <text x="410" y="296" text-anchor="middle" font-size="10" font-weight="600" fill="#ffffff" opacity="0.9">
-            {{ progress > 88 ? 'Input Starvation' : 'GDP / Capital Engine' }}
+          <text x="410" y="288" text-anchor="middle" font-size="11.5" font-weight="800" fill="#ffffff" letter-spacing="0.03em">
+            {{ progress > 88 ? 'FAILURE' : 'SYSTEM' }}
+          </text>
+          <text x="410" y="303" text-anchor="middle" font-size="9" font-weight="600" fill="#ffffff" opacity="0.9">
+            {{ progress > 88 ? 'Input Starvation' : 'GDP Engine' }}
           </text>
         </g>
 

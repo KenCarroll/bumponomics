@@ -16,11 +16,11 @@ An economic operating system only works if ordinary human beings can actually ru
 * **R — Review & Iterate until Negligible Gains (ING):** Learn honestly from the result, adjust course, and stop cleanly once extra effort stops producing meaningful improvement.
 
 ```mermaid
-flowchart LR
-  S["Situation<br/>Sense Living Reality"] --> P["Problem<br/>Qualify 4D Urgency & PoP"]
-  P --> A["Action & Solution<br/>Make a Falsifiable Move"]
-  A --> R["Result<br/>Observe Real Impact"]
-  R --> REV["Review & Iterate until ING<br/>Iterate · Pivot · Escalate · Stop"]
+flowchart TD
+  S["1. Situation<br/>Sense living reality"] --> P["2. Problem<br/>Qualify 4D impact & Proof-of-Problem"]
+  P --> A["3. Action & Solution<br/>Make a falsifiable move"]
+  A --> R["4. Result<br/>Observe real impact"]
+  R --> REV["5. Review & Iterate (ING)<br/>Iterate · Pivot · Escalate · Stop"]
   REV --> S
 ```
 

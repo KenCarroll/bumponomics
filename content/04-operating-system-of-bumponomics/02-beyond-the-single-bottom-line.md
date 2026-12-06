@@ -50,7 +50,7 @@ Behavioural and institutional economics prove that real markets do not run on na
 
 In BUMPONOMICS, repeated exchanges across all four boundaries are evaluated through **Fairness** — distinguishing whether an arrangement is **equitable**, **asymmetrically strained**, or **extractive and unfair** — and guided by **forgiving reciprocity** in repeated relationships. Fair exchanges compound trust and lower transaction costs; extractive exchanges breed resistance, regulatory backlash, and fragility.
 
-> [!NOTE] Exploratory Concept in Testing: **TRADE-OFFS**
+> [!NOTE] Exploratory Concept in Testing: TRADE-OFFS
 > Alongside **TRADES**, we are actively testing an expanded framing called **TRADE-OFFS** — pairing the six core pillars with three explicit systemic checks: **O**perating Environment (biophysical & social variety), **F**uture (long-term optionality across generations), and **F**airness (multi-party equity).
 
 With an honest multi-dimensional ledger in place, one practical question remains: **how do millions of independent people, businesses, and institutions actually steer and organize together without a central planner?** That is **Chapter 4.3**.

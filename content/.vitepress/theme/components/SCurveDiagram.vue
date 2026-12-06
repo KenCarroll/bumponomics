@@ -11,7 +11,7 @@
 
     <div class="w-100 max-width-600 mb-4 position-relative">
       <svg
-        viewBox="0 -18 500 245"
+        viewBox="0 -26 500 254"
         class="s-curve-svg w-100"
       >
         <defs>
@@ -73,14 +73,14 @@
         <circle cx="180" cy="90" r="6" fill="#ab47bc" />
 
         <!-- Labels -->
-        <text x="50" y="200" font-size="11" fill="var(--vp-c-text-2)" text-anchor="middle" font-weight="700">1. Form</text>
-        <text x="110" y="125" font-size="11" fill="var(--vp-c-text-2)" text-anchor="middle" font-weight="700">2. Survive</text>
-        <text x="220" y="44" font-size="12" fill="var(--vp-c-brand-1)" text-anchor="middle" font-weight="800">3. Thrive</text>
-        <text x="330" y="115" font-size="11" fill="var(--vp-c-text-2)" text-anchor="middle" font-weight="700">5. Demise</text>
-        <text x="420" y="200" font-size="11" fill="var(--vp-c-text-2)" text-anchor="middle" font-weight="700">6. Die</text>
+        <text x="50" y="202" font-size="11" fill="var(--vp-c-text-2)" text-anchor="middle" font-weight="700">1. Form</text>
+        <text x="82" y="132" font-size="11" fill="var(--vp-c-text-2)" text-anchor="middle" font-weight="700">2. Survive</text>
+        <text x="220" y="42" font-size="12" fill="var(--vp-c-brand-1)" text-anchor="middle" font-weight="800">3. Thrive</text>
+        <text x="372" y="128" font-size="11" fill="var(--vp-c-text-2)" text-anchor="middle" font-weight="700">5. Demise</text>
+        <text x="420" y="202" font-size="11" fill="var(--vp-c-text-2)" text-anchor="middle" font-weight="700">6. Die</text>
 
         <!-- Callout: Curve Jump -->
-        <text x="270" y="18" font-size="11" fill="#ab47bc" font-weight="800" text-anchor="middle">
+        <text x="310" y="8" font-size="11" fill="#ab47bc" font-weight="800" text-anchor="middle">
           4. Metamorphose (Curve Jump)
         </text>
       </svg>
