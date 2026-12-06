@@ -50,7 +50,7 @@ Notice how **Progress Traps** connect directly back to Chapter 6's multi-party T
 
 A fair question arises immediately: *"Does GIVE mean some distant authority decides what counts as progress for me?"*
 
-No. In `@bumps/ontology@4.4.0`, the relationship between personal agency and systemic viability is crystal clear:
+No. In `@bumps/ontology@4.5.0`, the relationship between personal agency and systemic viability is crystal clear:
 
 - **Your Compass (`direction`, `anti_direction`, `boundary`) is your lived North Star.** Individuals, families, teams, and communities choose what matters to them and where they want to go.
 - **GIVE is the systemic viability check.** Whenever you evaluate a Result (`evaluateGiveAndProgressTrap` and the `give_progress_trap` lens), you check whether moving toward your Compass *also* expands the living operating environment — or whether it secretly creates a `-GIVE` trap that will undermine your own future.
@@ -72,4 +72,4 @@ Next, in **Part III — Compasses, Forces & Emergence**, we look at how particip
 ---
 
 > [!NOTE] Ontology Reference
-> See the live `@bumps/ontology@4.4.0` specifications for [Level-0 First Principle #2 (`give_operating_environment`)](../06-appendix/04-ontology-atlas/00-ontology-atlas-summary.md#2-give-expanding-our-collective-operating-environment-give_operating_environment) and the [`give_progress_trap`](../06-appendix/04-ontology-atlas/04-lenses-and-visualizations.md) diagnostic lens in the Living Ontology Atlas.
+> See the live `@bumps/ontology@4.5.0` specifications for [Level-0 First Principle #2 (`give_operating_environment`)](../06-appendix/04-ontology-atlas/00-ontology-atlas-summary.md#2-give-expanding-our-collective-operating-environment-give_operating_environment) and the [`give_progress_trap`](../06-appendix/04-ontology-atlas/04-lenses-and-visualizations.md) diagnostic lens in the Living Ontology Atlas.

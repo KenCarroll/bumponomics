@@ -15,7 +15,7 @@ Every economic system rests on a quiet choice about what it is built to serve. T
 
 When you start from that question, only one game actually makes sense at the system level: **increasing our collective operating environment** — expanding the real options, resilience, and living variety available to us and to the places we inhabit. In Bumponomics, we call this **GIVE** (*Gross Increased Variety of Environment*). In everyday practice, you choose your own **Compass** (`direction`, `anti_direction`, `boundary`) as your lived North Star, while **GIVE** acts as the systemic viability check ensuring local wins expand real future options rather than hollowing out the world you depend on.
 
-Taken together, `@bumps/ontology@4.4.0` provides the **executable ingredients of a system for positive progress**: given any user's real-world inputs — their Situation, Participants, Compass, and 4D signals — running the **SPARRING** loop evaluates and produces positive progress (`+GIVE`) grounded in their States-of-Beings, their collective, and their environment.
+Taken together, `@bumps/ontology@4.5.0` provides the **executable ingredients of a system for positive progress**: given any user's real-world inputs — their Situation, Participants, Compass, and 4D signals — running the **SPARRING** loop evaluates and produces positive progress (`+GIVE`) grounded in their States-of-Beings, their collective, and their environment.
 
 ---
 
@@ -39,7 +39,7 @@ flowchart LR
   R --> S
 ```
 
-In `@bumps/ontology@4.4.0`, these four core elements — **Situation, Problem, Action, Result** — form the starter profile (`ONTOLOGY_TIERS.core`). You already use this loop intuitively in daily life. Part I makes it visible, shared, and sharp enough to guide decisions from a household all the way up to an economy.
+In `@bumps/ontology@4.5.0`, these four core elements — **Situation, Problem, Action, Result** — form the starter profile (`ONTOLOGY_TIERS.core`). You already use this loop intuitively in daily life. Part I makes it visible, shared, and sharp enough to guide decisions from a household all the way up to an economy.
 
 ---
 

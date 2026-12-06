@@ -17,7 +17,7 @@ In **BUMPONOMICS™**, there are no invisible dumping grounds. Every TRADES impa
 
 ## 1. The Four Scopes of Multi-Party Accounting
 
-In `@bumps/ontology@4.4.0`, every impact entry in a TRADES ledger carries an **`affectedScope`** answering a plain question: *where did this effect actually land?*
+In `@bumps/ontology@4.5.0`, every impact entry in a TRADES ledger carries an **`affectedScope`** answering a plain question: *where did this effect actually land?*
 
 | Affected Scope | Who or What Feels the Impact | Example of a Hidden Bill |
 | :--- | :--- | :--- |
@@ -37,11 +37,16 @@ flowchart LR
 
 Look how much sharper every economic conversation becomes the moment you lay out those four rows. A move that looks like a huge win in the `self` column often turns bright red the instant you fill in `others`, `shared_system`, and `ecosystem`.
 
+In `@bumps/ontology@4.5.0`, that multi-party balance is evaluated explicitly through **Fairness States** (`CANONICAL_FAIRNESS_STATES`): whether an exchange is **`equitable`**, **`asymmetric_strained`**, or **`extractive_unfair`**.
+
+> [!TIP] Working Concept in Testing: **TRADE-OFFS**
+> We are actively testing an expanded mnemonic alongside **TRADES** before deciding whether to formalize it in `@bumps/ontology`: **TRADE-OFFS** — pairing **T**ime, **R**esources, **A**ttention, **D**irection, **E**nergy, and **S**tates-of-Beings with the three systemic trade-off checks of **O**perating Environment (`GIVE`), **F**uture (long-term optionality), and **F**airness (`equitable` vs. `asymmetric_strained` vs. `extractive_unfair`).
+
 ---
 
 ## 2. Tracing Real States-of-Beings and Compasses
 
-Multi-party accounting is not about vague guilt or abstract corporate slogans. `@bumps/ontology@4.4.0` keeps it concrete by linking each impact to two grounded anchors:
+Multi-party accounting is not about vague guilt or abstract corporate slogans. `@bumps/ontology@4.5.0` keeps it concrete by linking each impact to two grounded anchors:
 
 1. **Whose State-of-Being changed (`affectedParticipantId` & `affectedStateOfBeing`)?** Instead of saying *"stakeholders may be impacted,"* name the actual group, community, or habitat — and describe what genuinely improved or worsened for them.
 2. **Which Compass item did it touch (`compassItemId`)?** Did this move advance a stated `direction`, cross an `anti_direction`, or violate a non-negotiable `boundary`?
@@ -54,7 +59,7 @@ When a team sees that an Action crosses a partner's `boundary` or pushes a commu
 
 The hardest part of multi-party accounting is rarely math — it is **who gets to draw the boundary of what counts**.
 
-Decision-makers naturally draw narrow boundaries around what is easy to measure and what directly benefits them. That is why **Boundary Critique** (`BoundaryJudgement` in `@bumps/ontology@4.4.0`) returns here as an economic guardrail. Before approving any consequential Action, test your ledger with three sharp questions:
+Decision-makers naturally draw narrow boundaries around what is easy to measure and what directly benefits them. That is why **Boundary Critique** (`BoundaryJudgement` in `@bumps/ontology@4.5.0`) returns here as an economic guardrail. Before approving any consequential Action, test your ledger with three sharp questions:
 
 1. **Whose voices are missing from this ledger?** If a group is absorbing real `others` or `shared_system` costs without a seat at the table, your map has a blind spot.
 2. **Who speaks for the `ecosystem` scope?** Rivers, forests, soil, and future generations cannot attend a board meeting — so an honest Space explicitly assigns people, sensors, or ecological indicators to represent their State-of-Being.
@@ -73,4 +78,4 @@ In **Chapter 7**, we put a name on that trap — and introduce the ultimate viab
 ---
 
 > [!NOTE] Ontology Reference
-> See the live `@bumps/ontology@4.4.0` specifications for [Multi-Party Externality Accounting (`affectedScope`)](../06-appendix/04-ontology-atlas/03-trades-and-strata.md#multi-party-externality-accounting-affectedscope) and the [`boundary_critique`](../06-appendix/04-ontology-atlas/04-lenses-and-visualizations.md) diagnostic lens in the Living Ontology Atlas.
+> See the live `@bumps/ontology@4.5.0` specifications for [Multi-Party Externality Accounting (`affectedScope`)](../06-appendix/04-ontology-atlas/03-trades-and-strata.md#multi-party-externality-accounting-affectedscope) and the [`boundary_critique`](../06-appendix/04-ontology-atlas/04-lenses-and-visualizations.md) diagnostic lens in the Living Ontology Atlas.

@@ -30,7 +30,9 @@ import {
   TRADES_DIMENSION_TO_PILLAR,
   CANONICAL_TRADES_AFFECTED_SCOPES,
   CANONICAL_TRADES_COMMITMENT_LEVELS,
+  CANONICAL_FAIRNESS_STATES,
   CANONICAL_WAYS_OF_ORGANISING,
+  CANONICAL_RECIPROCITY_STRATEGIES,
   SOO_TO_STRATUM,
   CANONICAL_SYSTEM_BEHAVIOUR_TYPES,
   CANONICAL_SEVERITY_4D,
@@ -408,6 +410,14 @@ const wooRows = CANONICAL_WAYS_OF_ORGANISING.map(
   (woo, idx) => `| ${idx + 1} | \`${woo}\` | **${formatKey(woo)}** |`
 ).join('\n');
 
+const fairnessRows = CANONICAL_FAIRNESS_STATES.map(
+  (state, idx) => `| ${idx + 1} | \`${state}\` | **${formatKey(state)}** |`
+).join('\n');
+
+const reciprocityRows = CANONICAL_RECIPROCITY_STRATEGIES.map(
+  (strat, idx) => `| ${idx + 1} | \`${strat}\` | **${formatKey(strat)}** |`
+).join('\n');
+
 const strategicModeRows = CANONICAL_STRATEGIC_MODES.map(
   (mode, idx) => `| ${idx + 1} | \`${mode}\` | **${formatKey(mode)}** |`
 ).join('\n');
@@ -486,6 +496,22 @@ ${strataRows}
 | # | Canonical ID | Label |
 | :---: | :--- | :--- |
 ${wooRows}
+
+---
+
+## Fairness States & Reciprocity Strategies
+
+### Fairness States (\`CANONICAL_FAIRNESS_STATES\`)
+
+| # | Canonical ID | Label |
+| :---: | :--- | :--- |
+${fairnessRows}
+
+### Reciprocity Strategies (\`CANONICAL_RECIPROCITY_STRATEGIES\`)
+
+| # | Canonical ID | Label |
+| :---: | :--- | :--- |
+${reciprocityRows}
 
 ---
 

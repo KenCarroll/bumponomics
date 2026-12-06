@@ -9,7 +9,7 @@ Even the sharpest Compass and the best local SPARRING loop can be blind-sided if
 
 A small business can optimize its internal workflow every month and still get swept away by an energy-price spike, a regulatory shift, or a sudden change in AI tooling. A city can repair its drainage pipes one street at a time while regional rainfall intensity doubles over a decade.
 
-In `@bumps/ontology@4.4.0`, these larger currents are first-class citizens of the graph: **Trends & Forces** (`trend`).
+In `@bumps/ontology@4.5.0`, these larger currents are first-class citizens of the graph: **Trends & Forces** (`trend`).
 
 ---
 
@@ -30,7 +30,7 @@ Notice that a Trend is **not automatically good or bad**. The exact same force �
 
 ## 2. Reading a Force Clearly: Direction, Strength, Velocity, Horizon
 
-To avoid vague hand-waving about "the future," `@bumps/ontology@4.4.0` characterizes each **Trend / Force** along four simple, practical dimensions:
+To avoid vague hand-waving about "the future," `@bumps/ontology@4.5.0` characterizes each **Trend / Force** along four simple, practical dimensions:
 
 1. **Direction:** Is this force pushing *with* your Compass (a tailwind), pushing *against* it (a headwind), or creating cross-pressure?
 2. **Strength:** Is it a weak early signal, a moderate steady pressure, or a dominant structural force reshaping the whole field?
@@ -51,7 +51,7 @@ flowchart LR
 
 When a team sits down to scan Trends & Forces, it helps to look across multiple angles so you do not miss an entire category of change. Many practitioners use classic broad scanning prompts — **Political, Economic, Social, Technological, Environmental, and Legal (PESTEL)** — as a lightweight checklist during sensing sessions.
 
-In BUMPS®, checklists like PESTEL are **useful thinking prompts, not rigid cages**. `@bumps/ontology@4.4.0` deliberately avoids locking you into six fixed boxes. Instead, you capture any real force as a `trend` node, tag or link it to the specific `situation`s, `problem`s, or `part`s it affects, and let the graph show you where multiple forces are converging.
+In BUMPS®, checklists like PESTEL are **useful thinking prompts, not rigid cages**. `@bumps/ontology@4.5.0` deliberately avoids locking you into six fixed boxes. Instead, you capture any real force as a `trend` node, tag or link it to the specific `situation`s, `problem`s, or `part`s it affects, and let the graph show you where multiple forces are converging.
 
 ---
 
@@ -67,4 +67,4 @@ Yet Trends & Forces are only half of why systems behave unexpectedly. The other 
 ---
 
 > [!NOTE] Ontology Reference
-> See the live `@bumps/ontology@4.4.0` specifications for [`trend`](../06-appendix/04-ontology-atlas/01-classes.md#trend) and its sovereign relations in the [Living Ontology Atlas](../06-appendix/04-ontology-atlas/02-relations.md).
+> See the live `@bumps/ontology@4.5.0` specifications for [`trend`](../06-appendix/04-ontology-atlas/01-classes.md#trend) and its sovereign relations in the [Living Ontology Atlas](../06-appendix/04-ontology-atlas/02-relations.md).

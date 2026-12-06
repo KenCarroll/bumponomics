@@ -13,7 +13,7 @@ You are always acting inside a moving landscape:
 - Larger **Trends and Forces** — demographic shifts, climate stress, new technologies, energy transitions, regulatory changes — push on your Situation whether you notice them or not.
 - And the **Parts and Participants** inside your world interact in ways that create **Emergence** — system-level behaviours (`reinforcing_loop`, `bottleneck`, `oscillation`, `chaos`) that no isolated piece exhibits on its own.
 
-Part III introduces these three navigational layers from `@bumps/ontology@4.4.0`, including the **Fractal Work Model** (`Direction → Mission → Sub-Domain → Project`) and the **Holon System Model** (*Zoom In → Observe Emergence → Zoom Out*) that bridge everyday language straight into BUMPS®.
+Part III introduces these three navigational layers from `@bumps/ontology@4.5.0`, including the **Fractal Work Model** (`Direction → Mission → Sub-Domain → Project`) and the **Holon System Model** (*Zoom In → Observe Emergence → Zoom Out*) that bridge everyday language straight into BUMPS®.
 
 ```mermaid
 flowchart TB
@@ -32,4 +32,4 @@ flowchart TB
 * **[Chapter 10: Parts, Participants, Attributes & Emergence](./10-parts-participants-and-emergence.md)** — The Holon System Model (*Zoom In, Observe Emergence, Zoom Out*) and how parts combine into emergent dynamics.
 
 > [!TIP] Formal Specification
-> Explore the live `@bumps/ontology@4.4.0` [Mental Models & Holon Systems](../06-appendix/04-ontology-atlas/05-mental-models-and-holons.md) reference in the Living Ontology Atlas.
+> Explore the live `@bumps/ontology@4.5.0` [Mental Models & Holon Systems](../06-appendix/04-ontology-atlas/05-mental-models-and-holons.md) reference in the Living Ontology Atlas.

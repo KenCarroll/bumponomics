@@ -17,7 +17,7 @@ At the **`network_coalition`** scale of the Meso stratum, no single boss can iss
 
 In co-determination settings — such as works councils, cooperative boards, or multi-party public-private committees — different participants hold distinct legal or institutional rights over different kinds of moves.
 
-When those rights are vague, meetings bog down in endless friction and suspicion. When they are modeled explicitly in `@bumps/ontology@4.4.0`, every participant sees the rules of the room clearly:
+When those rights are vague, meetings bog down in endless friction and suspicion. When they are modeled explicitly in `@bumps/ontology@4.5.0`, every participant sees the rules of the room clearly:
 
 - **Advisory Rights (`participant-action: advises`):** A council or expert group formally reviews a proposed Action and puts its perspectives, risks, and `TRADES` analysis on the record before a decision is finalized.
 - **Consent & Veto Rights (`participant-action: approves` / `blocks`):** On matters that directly touch core States-of-Beings or binding `boundary` conditions, an Action cannot proceed without explicit approval — and a `blocks` edge carries a clear, evidence-backed reason rather than a hidden stalemate.
@@ -37,7 +37,7 @@ flowchart LR
 
 Coalitions often bring together organizations that **compete** fiercely in the market yet share a common foundational problem — such as safety, interoperability, shared infrastructure, or regulatory compliance.
 
-`@bumps/ontology@4.4.0` gives coalitions four practical mechanisms to turn rivals into productive problem-transformers:
+`@bumps/ontology@4.5.0` gives coalitions four practical mechanisms to turn rivals into productive problem-transformers:
 
 1. **Explicit `coopete` Way of Organising:** Everyone agrees upfront on the boundary between the **shared pre-competitive layer** (where rivals cooperate on standards or common infrastructure) and the **competitive layer** (where they compete on products and services).
 2. **Time-Boxed Swarms (Hackathons & Sprints):** Cross-organizational teams swarm around a tightly scoped Problem for days or weeks, testing candidate `solution` blueprints with clear `falsificationCriteria` before committing large budgets.
@@ -58,4 +58,4 @@ Coalitions often bring together organizations that **compete** fiercely in the m
 ---
 
 > [!NOTE] Ontology Reference
-> See the live `@bumps/ontology@4.4.0` specifications for [`network_coalition`](../06-appendix/04-ontology-atlas/03-trades-and-strata.md#scales-of-organising-soo-bumponomic-strata), [`coopete`](../06-appendix/04-ontology-atlas/03-trades-and-strata.md#ways-of-organising-woo), and [Sovereign Relations](../06-appendix/04-ontology-atlas/02-relations.md) (`participant-action`, `document-part`, `document-document`) in the Living Ontology Atlas.
+> See the live `@bumps/ontology@4.5.0` specifications for [`network_coalition`](../06-appendix/04-ontology-atlas/03-trades-and-strata.md#scales-of-organising-soo-bumponomic-strata), [`coopete`](../06-appendix/04-ontology-atlas/03-trades-and-strata.md#ways-of-organising-woo), and [Sovereign Relations](../06-appendix/04-ontology-atlas/02-relations.md) (`participant-action`, `document-part`, `document-document`) in the Living Ontology Atlas.

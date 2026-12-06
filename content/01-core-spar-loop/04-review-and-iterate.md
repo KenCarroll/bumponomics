@@ -27,7 +27,7 @@ Every Review asks three clear questions grounded in real evidence:
 
 ## 2. The Four Clear Review Decisions
 
-When you look honestly at the evidence from a Result, you do not need a complicated committee process to decide what happens next. In `@bumps/ontology@4.4.0`, a Review leads to one of four clear decisions:
+When you look honestly at the evidence from a Result, you do not need a complicated committee process to decide what happens next. In `@bumps/ontology@4.5.0`, a Review leads to one of four clear decisions:
 
 | Decision | When You Choose It | What Happens Next |
 | :--- | :--- | :--- |
@@ -81,4 +81,4 @@ That is the heart of **Part II — Bumponomics: TRADES & GIVE**.
 ---
 
 > [!NOTE] Ontology Reference
-> See the live `@bumps/ontology@4.4.0` specifications for [`review`](../06-appendix/04-ontology-atlas/01-classes.md#review), [`result`](../06-appendix/04-ontology-atlas/01-classes.md#result), and the [Core SPAR Loop](../06-appendix/04-ontology-atlas/00-ontology-atlas-summary.md#progressive-disclosure-tiers) in the Living Ontology Atlas.
+> See the live `@bumps/ontology@4.5.0` specifications for [`review`](../06-appendix/04-ontology-atlas/01-classes.md#review), [`result`](../06-appendix/04-ontology-atlas/01-classes.md#result), and the [Core SPAR Loop](../06-appendix/04-ontology-atlas/00-ontology-atlas-summary.md#progressive-disclosure-tiers) in the Living Ontology Atlas.

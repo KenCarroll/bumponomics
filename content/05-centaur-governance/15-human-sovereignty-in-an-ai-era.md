@@ -17,7 +17,7 @@ Plug AI into an executable **BUMPONOMICS™** system — grounded in **States-of
 
 Not every human space wants — or should have — AI inside it.
 
-In `@bumps/ontology@4.4.0`, every **Space** declares an explicit **`intelligencePosture`** (`CANONICAL_SPACE_INTELLIGENCE_POSTURES`), enforced by `validateSpaceIntelligenceBoundary`:
+In `@bumps/ontology@4.5.0`, every **Space** declares an explicit **`intelligencePosture`** (`CANONICAL_SPACE_INTELLIGENCE_POSTURES`), enforced by `validateSpaceIntelligenceBoundary`:
 
 - **`pure_hi` (Human-Only Sanctuary):** Zero AI synthesis, zero AI proposals, zero automated inference. Essential for intimate family conversations, sensitive clinical or mediation spaces, and communities that choose strictly human deliberation.
 - **`hybrid` (`hi_ai_centaur`):** Humans and AI collaborate directly — AI helps cluster perspectives, surface blind spots via the five `BUMPSKILL_LENSES`, and check TRADES consistency, while humans steer every choice.
@@ -30,7 +30,7 @@ Respecting `pure_hi` spaces is a foundational right. Technology serves human dig
 
 Even inside a `hybrid` Space, unchecked AI can flood a group with plausible-sounding noise and quietly hijack human Attention (one of our six finite **TRADES** pillars!).
 
-`@bumps/ontology@4.4.0` builds three hard structural guardrails directly into the ontology:
+`@bumps/ontology@4.5.0` builds three hard structural guardrails directly into the ontology:
 
 1. **`ai_synthesized` Quarantine:** Every AI-generated summary, cluster, or draft proposal is explicitly tagged as `ai_synthesized` — never disguised as a human perspective or accepted truth. It stays quarantined as a *proposal* until living humans review, edit, accept, or reject it.
 2. **Turn Proposal Budgets (`MAX_AI_PROPOSALS_PER_TURN` & `MAX_AI_SLICE_TOKENS`):** AI is strictly budgeted so it cannot overwhelm human working memory. It delivers sharp, bounded slices focused on the active SPARring Diamond (`buildDiamondAiSlice`) rather than dumping walls of text.
@@ -49,7 +49,7 @@ flowchart LR
 
 When a city, union, or national network gathers thousands of sensitive perspectives (`different_for_me`, workplace `dysfunction`, household financial stress), people will only speak honestly if they know they cannot be singled out or punished.
 
-`@bumps/ontology@4.4.0` protects participants directly in the data contract:
+`@bumps/ontology@4.5.0` protects participants directly in the data contract:
 
 - **`k-anonymity` (`K_ANONYMITY_COHORT_FLOOR` & `shouldSuppressForKAnonymity`):** Small cohorts below the safety floor are automatically suppressed in aggregate views so no individual can be reverse-engineered from a map or chart.
 - **`gdpr_redacted`:** Personal identifiers can be cleanly redacted while preserving the anonymized systemic evidence (the Situation, 4D Severity, TRADES, and `+GIVE` Result) needed for collective learning.
@@ -76,4 +76,4 @@ No problem, no progress. Let's get to work.
 ---
 
 > [!NOTE] Ontology Reference
-> See the live `@bumps/ontology@4.4.0` specifications for [`space`](../06-appendix/04-ontology-atlas/01-classes.md#space) (`intelligencePosture`), [Level-0 First Principles](../06-appendix/04-ontology-atlas/00-ontology-atlas-summary.md#level-0-first-principles-bumps_first_principles), and [Diagnostic Lenses](../06-appendix/04-ontology-atlas/04-lenses-and-visualizations.md) in the Living Ontology Atlas.
+> See the live `@bumps/ontology@4.5.0` specifications for [`space`](../06-appendix/04-ontology-atlas/01-classes.md#space) (`intelligencePosture`), [Level-0 First Principles](../06-appendix/04-ontology-atlas/00-ontology-atlas-summary.md#level-0-first-principles-bumps_first_principles), and [Diagnostic Lenses](../06-appendix/04-ontology-atlas/04-lenses-and-visualizations.md) in the Living Ontology Atlas.

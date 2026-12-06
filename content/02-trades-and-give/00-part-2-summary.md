@@ -11,7 +11,7 @@ Now we arrive at the **economics** inside *Bumponomics*.
 
 Conventional economics tries to compress every human and ecological reality into a single currency number. That shortcut makes spreadsheets easy to add up — and catastrophically blind to real life. When a decision saves money while burning out a family, hollowing out a community, or exhausting a watershed, a single-currency ledger calls it "efficient."
 
-Part II replaces that blind ledger with two core engines from `@bumps/ontology@4.4.0`:
+Part II replaces that blind ledger with two core engines from `@bumps/ontology@4.5.0`:
 
 - **TRADES** — accounting honestly for every move across **T**ime, **R**esources, **A**ttention, **D**irection, **E**nergy, and **S**tates-of-Beings, across **self, others, shared systems, and ecosystems**.
 - **GIVE** (*Gross Increased Variety of Environment*) — the systemic viability check that separates genuine positive progress (`+GIVE`) from deceptive short-term **Progress Traps (`-GIVE`)**.

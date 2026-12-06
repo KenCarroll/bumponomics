@@ -38,7 +38,7 @@ Not all problems deserve the same urgency. A mildly annoying website menu is not
 
 If a team treats every annoyance as an emergency, people burn out. If a team ignores slow-building damage until something collapses, the cost multiplies tenfold.
 
-To sort problems honestly, `@bumps/ontology@4.4.0` uses **4D Severity** — four escalating levels with doubling weights (`1 → 2 → 4 → 8`):
+To sort problems honestly, `@bumps/ontology@4.5.0` uses **4D Severity** — four escalating levels with doubling weights (`1 → 2 → 4 → 8`):
 
 | Level | Weight | Plain Meaning | What It Looks Like |
 | :--- | :---: | :--- | :--- |
@@ -90,5 +90,5 @@ That is the subject of Chapter 3.
 
 ---
 
-> [!NOTE] Ontology Links (`@bumps/ontology@4.4.0`)
+> [!NOTE] Ontology Links (`@bumps/ontology@4.5.0`)
 > See [`problem`](../06-appendix/04-ontology-atlas/01-classes.md#problem) and the full [4D Severity specification](../06-appendix/04-ontology-atlas/03-trades-and-strata.md#4d-severity-scale) in the Living Ontology Atlas.

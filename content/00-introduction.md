@@ -31,7 +31,7 @@ You do not have to invent an artificial bureaucracy to play for **+GIVE**. Watch
 
 From direct observation of human behaviour, we run one recurring adaptive loop — **SPARRING** (*Situations, Problems, Actions, Results, Review, Iterate until Negligible Gains*) — with the **4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*) serving as the practical rule of thumb for what drives us to act.
 
-Behind this book sits **`@bumps/ontology@4.4.0`** — not as a dry academic glossary, but as the **executable ingredients of a system for positive progress**:
+Behind this book sits **`@bumps/ontology@4.5.0`** — not as a dry academic glossary, but as the **executable ingredients of a system for positive progress**:
 
 $$\text{Progress}\ (\pm) = f(\text{Places},\ \text{Participants},\ \text{Problems})$$
 
@@ -64,4 +64,4 @@ You can run this loop in five minutes around a kitchen table, on a whiteboard wi
 - **[Part III — Compasses, Forces & Emergence](./03-compasses-forces-emergence/00-part-3-summary.md)** *(Chapters 8–10)*: Steering with User & Space Compasses, reading Trends & Forces, and mapping **Direction, Mission, Sub-Domain, Project, and Holon Systems**.
 - **[Part IV — Micro, Meso & Macro Playbooks](./04-playbooks/00-part-4-summary.md)** *(Chapters 11–14)*: Putting the playbook to work in family life, problem-organised businesses, coalitions & co-determination, and urban & national bumpscapes.
 - **[Part V — Human + AI Centaur Governance](./05-centaur-governance/00-part-5-summary.md)** *(Chapter 15)*: Keeping human sovereignty, `pure_hi` sanctuaries, human-only attestations, and privacy intact in an AI era.
-- **[Appendix & Living Ontology Atlas](./06-appendix/00-appendix-summary.md)**: The Standing Open Challenge, the Six BUMPS Response Classes, the WHO'S Framework, and the auto-generated `@bumps/ontology@4.4.0` Atlas with downloadable W3C JSON-LD & OWL/SHACL Turtle.
+- **[Appendix & Living Ontology Atlas](./06-appendix/00-appendix-summary.md)**: The Standing Open Challenge, the Six BUMPS Response Classes, the WHO'S Framework, and the auto-generated `@bumps/ontology@4.5.0` Atlas with downloadable W3C JSON-LD & OWL/SHACL Turtle.

@@ -15,7 +15,7 @@ The **A** and **R** in **SPAR** — **Actions** (paired with reusable **Solution
 
 ## 1. Actions vs. Solutions: Moves vs. Blueprints
 
-In everyday conversation, people use "action" and "solution" as synonyms. In `@bumps/ontology@4.4.0`, keeping them distinct brings immediate clarity:
+In everyday conversation, people use "action" and "solution" as synonyms. In `@bumps/ontology@4.5.0`, keeping them distinct brings immediate clarity:
 
 - An **Action** is a concrete, time-bound move taken by real participants in a specific place and moment. Every Action consumes real **TRADES** — Time, Resources, Attention, Direction, Energy, and States-of-Beings (which we explore in full in Part II).
 - A **Solution** is a reusable blueprint, method, tool, or pattern that can be tested, adapted, and applied across multiple situations.
@@ -30,7 +30,7 @@ Why does this distinction matter? Because a great Solution blueprint does nothin
 
 Not every problem should be "fixed" the same way. Sometimes the smartest move is to leave a harmless annoyance alone. Sometimes patching a symptom buys vital breathing room. And sometimes the only honest move is to redesign the structure so the problem can no longer exist.
 
-`@bumps/ontology@4.4.0` defines **six canonical Strategic Modes** (`StrategicMode`) for how an Action or Solution responds to a Problem:
+`@bumps/ontology@4.5.0` defines **six canonical Strategic Modes** (`StrategicMode`) for how an Action or Solution responds to a Problem:
 
 | Strategic Mode | Plain Meaning | When It Fits |
 | :--- | :--- | :--- |
@@ -52,7 +52,7 @@ Most frustration in organizations comes from a **mode mismatch**: applying `reso
 
 Every Action is a bet about how the world will respond. Even smart, well-intentioned teams fall in love with their own bets — and once they invest time and pride, they start explaining away bad results instead of learning from them.
 
-To protect against wishful thinking, `@bumps/ontology@4.4.0` embeds **Popperian Falsification** (`falsificationCriteria`) right into the deciding stage. Before you launch an Action, write down one plain sentence:
+To protect against wishful thinking, `@bumps/ontology@4.5.0` embeds **Popperian Falsification** (`falsificationCriteria`) right into the deciding stage. Before you launch an Action, write down one plain sentence:
 
 > *"If we do X, and by [date/deadline] we do NOT see [specific observable signal] — or if we DO see [specific harm] — then our bet is falsified and we will stop, pivot, or rethink."*
 
@@ -89,4 +89,4 @@ That brings us to the final beat of the Core SPAR Loop (Chapter 4): **Reviewing*
 ---
 
 > [!NOTE] Ontology Reference
-> See the live `@bumps/ontology@4.4.0` specifications for [`action`](../06-appendix/04-ontology-atlas/01-classes.md#action), [`solution`](../06-appendix/04-ontology-atlas/01-classes.md#solution), [`result`](../06-appendix/04-ontology-atlas/01-classes.md#result), [Strategic Response Modes](../06-appendix/04-ontology-atlas/03-trades-and-strata.md#strategic-response-modes), and the [`popperian_falsification`](../06-appendix/04-ontology-atlas/04-lenses-and-visualizations.md) lens in the Living Ontology Atlas.
+> See the live `@bumps/ontology@4.5.0` specifications for [`action`](../06-appendix/04-ontology-atlas/01-classes.md#action), [`solution`](../06-appendix/04-ontology-atlas/01-classes.md#solution), [`result`](../06-appendix/04-ontology-atlas/01-classes.md#result), [Strategic Response Modes](../06-appendix/04-ontology-atlas/03-trades-and-strata.md#strategic-response-modes), and the [`popperian_falsification`](../06-appendix/04-ontology-atlas/04-lenses-and-visualizations.md) lens in the Living Ontology Atlas.

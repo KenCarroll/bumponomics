@@ -13,7 +13,7 @@ A **problem-organised business** flips that logic inside out. At the **Meso** st
 
 ## 1. Mapping Familiar Business Language: Direction → Mission → Sub-Domain → Project
 
-Founders, executives, and boards already speak in terms of **Direction**, **Mission**, **Domains**, and **Projects**. You do not have to throw that vocabulary away to run on `@bumps/ontology@4.4.0`. The **Fractal Work Model** (`BUMPS_FRACTAL_WORK_MODEL`) maps them one-to-one:
+Founders, executives, and boards already speak in terms of **Direction**, **Mission**, **Domains**, and **Projects**. You do not have to throw that vocabulary away to run on `@bumps/ontology@4.5.0`. The **Fractal Work Model** (`BUMPS_FRACTAL_WORK_MODEL`) maps them one-to-one:
 
 | Everyday Business Term | What It Is in BUMPS® | Practical Payoff |
 | :--- | :--- | :--- |
@@ -52,7 +52,7 @@ Through the **Repeated-Game & Swarm Advisor** (`repeated_game_woo`), leaders loo
 
 A common fear about problem-organised work is: *"If teams swarm dynamically, who holds legal, financial, and safety authority?"*
 
-`@bumps/ontology@4.4.0` makes governance **explicit and auditable** right inside the graph — rather than buried in hallway politics:
+`@bumps/ontology@4.5.0` makes governance **explicit and auditable** right inside the graph — rather than buried in hallway politics:
 
 - **Authority on Actions (`participant-action`):** Every Participant's role on a consequential Action is explicitly typed — **`advises`**, **`approves`**, or **`blocks`**. A board member, safety officer, or legal counsel does not have to micromanage daily work; their exact approval or block gate is visible before resources are committed.
 - **Binding Rules on Systems (`document-part: governs` / `constrains`):** Charters, safety regulations, financial covenants, and technical standards are linked directly as `document` nodes that `govern` or `constrain` specific `part`s of the business.
@@ -63,4 +63,4 @@ For entrepreneurs and boards alike, this creates rare clarity: **high autonomy a
 ---
 
 > [!NOTE] Ontology Reference
-> See the live `@bumps/ontology@4.4.0` specifications for the [Fractal Work Model](../06-appendix/04-ontology-atlas/05-mental-models-and-holons.md#fractal-work-model-bumps_fractal_work_model), [Ways of Organising (`WoO`)](../06-appendix/04-ontology-atlas/03-trades-and-strata.md#ways-of-organising-woo), and [Sovereign Relations](../06-appendix/04-ontology-atlas/02-relations.md) (`participant-action`, `document-part`) in the Living Ontology Atlas.
+> See the live `@bumps/ontology@4.5.0` specifications for the [Fractal Work Model](../06-appendix/04-ontology-atlas/05-mental-models-and-holons.md#fractal-work-model-bumps_fractal_work_model), [Ways of Organising (`WoO`)](../06-appendix/04-ontology-atlas/03-trades-and-strata.md#ways-of-organising-woo), and [Sovereign Relations](../06-appendix/04-ontology-atlas/02-relations.md) (`participant-action`, `document-part`) in the Living Ontology Atlas.

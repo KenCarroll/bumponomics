@@ -17,7 +17,7 @@ At this scale, public life is often trapped in **ideological theater**. Competin
 
 Macro problems are never purely abstract. They happen in real streets, river basins, transit corridors, and regions.
 
-`@bumps/ontology@4.4.0` anchors Situations, Problems, Parts, and Results in real space using **`GeoLocation`** — complete with privacy-preserving **`precision`** controls so communities can map real geographic patterns (flood risk, air quality, clinic access, heat islands) without exposing vulnerable individuals.
+`@bumps/ontology@4.5.0` anchors Situations, Problems, Parts, and Results in real space using **`GeoLocation`** — complete with privacy-preserving **`precision`** controls so communities can map real geographic patterns (flood risk, air quality, clinic access, heat islands) without exposing vulnerable individuals.
 
 When a city maps its Problems geographically instead of hiding them inside disconnected departmental reports, overlapping breakdowns immediately become visible: the same neighborhoods experiencing poor transit access often face higher heat exposure, longer emergency response times, and fewer green spaces.
 
@@ -27,7 +27,7 @@ When a city maps its Problems geographically instead of hiding them inside disco
 
 At the Macro scale, Level-0 Principle #1 — aligning our economic system with **individual, collective, and environmental States-of-Beings** — becomes unmistakable.
 
-A city or nation cannot thrive if its rivers run dry, its pollinators vanish, or its soil degrades. In `@bumps/ontology@4.4.0`, the living environment is not reduced to an afterthought footnote:
+A city or nation cannot thrive if its rivers run dry, its pollinators vanish, or its soil degrades. In `@bumps/ontology@4.5.0`, the living environment is not reduced to an afterthought footnote:
 
 - **`organic_life`** and **`habitat_guild`** allow ecological systems and living habitats to be represented directly as Participants and Parts whose States-of-Beings are tracked alongside human communities.
 - Multi-party **TRADES** explicitly require **`ecosystem`** scope accounting on major public infrastructure, land-use, and industrial decisions.
@@ -37,7 +37,7 @@ A city or nation cannot thrive if its rivers run dry, its pollinators vanish, or
 
 ## 3. Navigating Complexity with Bumpscapes and Bumpstrata
 
-No human mind can hold ten thousand urban problems in a flat spreadsheet. That is why `@bumps/ontology@4.4.0` includes dedicated **2D and 3D Graph Lens Projections** (`GRAPH_LENS_PROJECTIONS`) designed for Macro navigation:
+No human mind can hold ten thousand urban problems in a flat spreadsheet. That is why `@bumps/ontology@4.5.0` includes dedicated **2D and 3D Graph Lens Projections** (`GRAPH_LENS_PROJECTIONS`) designed for Macro navigation:
 
 | Visual Lens | What It Shows | Why It Helps Citizens & Planners |
 | :--- | :--- | :--- |
@@ -59,4 +59,4 @@ Yet as we scale to millions of participants and thousands of signals, one final 
 ---
 
 > [!NOTE] Ontology Reference
-> See the live `@bumps/ontology@4.4.0` specifications for [`societal_ecosystem`](../06-appendix/04-ontology-atlas/03-trades-and-strata.md#scales-of-organising-soo-bumponomic-strata) and the [2D / 3D Bumpscape Graph Projections](../06-appendix/04-ontology-atlas/04-lenses-and-visualizations.md#2d-3d-bumpscape-graph-projections-graph_lens_projections) (`bumpscape`, `bumpstrata`, `fitness_landscape`) in the Living Ontology Atlas.
+> See the live `@bumps/ontology@4.5.0` specifications for [`societal_ecosystem`](../06-appendix/04-ontology-atlas/03-trades-and-strata.md#scales-of-organising-soo-bumponomic-strata) and the [2D / 3D Bumpscape Graph Projections](../06-appendix/04-ontology-atlas/04-lenses-and-visualizations.md#2d-3d-bumpscape-graph-projections-graph_lens_projections) (`bumpscape`, `bumpstrata`, `fitness_landscape`) in the Living Ontology Atlas.

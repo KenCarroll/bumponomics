@@ -7,7 +7,7 @@ title: "Part IV — Micro, Meso & Macro Playbooks"
 
 An economic operating system that only works in a textbook — or only works for giant governments — is useless in real life.
 
-The power of **BUMPONOMICS™** is that the exact same executable grammar (`@bumps/ontology@4.4.0`) scales cleanly across every human stratum (`SOO_TO_STRATUM`):
+The power of **BUMPONOMICS™** is that the exact same executable grammar (`@bumps/ontology@4.5.0`) scales cleanly across every human stratum (`SOO_TO_STRATUM`):
 
 - **Micro (`personal`, `team_swarm`):** Individuals, households, families, and tight-knit teams managing daily life, care, and shared decisions.
 - **Meso (`organisation`, `network_coalition`):** Entrepreneurs, problem-organised businesses, boards, works councils, hackathons, and multi-party industry coalitions.

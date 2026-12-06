@@ -9,7 +9,7 @@ Everyone talks about "systems," yet when you ask ten people to point at a system
 
 A business feels broken even though every individual employee is smart and hardworking. A neighborhood traffic network jams every afternoon even though every driver is following the rules. A local waterway collapses even though no single farm or factory thought its share was big enough to matter.
 
-This is **Emergence** — the moment when a composed whole develops properties and behaviours that none of its isolated pieces possess on their own. `@bumps/ontology@4.4.0` makes systems thinking concrete and executable through **Parts**, **Participants**, **Attributes & Behaviours**, and the **Holon System Model** (`BUMPS_HOLON_SYSTEM_MODEL`).
+This is **Emergence** — the moment when a composed whole develops properties and behaviours that none of its isolated pieces possess on their own. `@bumps/ontology@4.5.0` makes systems thinking concrete and executable through **Parts**, **Participants**, **Attributes & Behaviours**, and the **Holon System Model** (`BUMPS_HOLON_SYSTEM_MODEL`).
 
 ---
 
@@ -28,7 +28,7 @@ Both Parts and Participants carry **intrinsic `attributes`** (properties like ca
 
 People often ask: *"Where is the `System` class in `@bumps/ontology`?"*
 
-In `@bumps/ontology@4.4.0`, a **System** is not a separate silo disconnected from its components. Every `part` in BUMPS® is a **holon** — simultaneously a whole made of smaller parts *and* a part inside a larger whole (`BUMPS_HOLON_SYSTEM_MODEL`).
+In `@bumps/ontology@4.5.0`, a **System** is not a separate silo disconnected from its components. Every `part` in BUMPS® is a **holon** — simultaneously a whole made of smaller parts *and* a part inside a larger whole (`BUMPS_HOLON_SYSTEM_MODEL`).
 
 You work with any System in three natural steps:
 
@@ -51,7 +51,7 @@ flowchart TB
 
 ## 3. Recognizing the Eight Emergent System Behaviours
 
-When Parts and Participants interact, `@bumps/ontology@4.4.0` names **eight recurring emergent dynamics** (`CANONICAL_SYSTEM_BEHAVIOUR_TYPES`) so you can spot them early instead of blaming individuals for structural traps:
+When Parts and Participants interact, `@bumps/ontology@4.5.0` names **eight recurring emergent dynamics** (`CANONICAL_SYSTEM_BEHAVIOUR_TYPES`) so you can spot them early instead of blaming individuals for structural traps:
 
 - **`reinforcing_loop`**: A self-amplifying spiral (virtuous compounding or vicious collapse).
 - **`balancing_loop`**: A stabilizing feedback mechanism that resists change and pulls the system back toward a target state.
@@ -68,7 +68,7 @@ Once you see that a `dysfunction` is driven by a `bottleneck`, an `oscillation`,
 
 ## 4. Closing Part III: Ready for Real-World Playbooks
 
-You now hold the complete conceptual architecture of `@bumps/ontology@4.4.0`:
+You now hold the complete conceptual architecture of `@bumps/ontology@4.5.0`:
 - **Part I:** The executable **Core SPAR Loop** (`Situations → Problems [4Ds] → Actions/Solutions → Results → Review & ING`).
 - **Part II:** The honest economic ledger (**TRADES**, multi-party accounting, **GIVE & Progress Traps**).
 - **Part III:** Real-world navigation (**Compasses**, **Trends & Forces**, and **Holon Systems & Emergence**).
@@ -78,4 +78,4 @@ In **Part IV — Micro, Meso & Macro Playbooks**, we put this entire executable 
 ---
 
 > [!NOTE] Ontology Reference
-> See the live `@bumps/ontology@4.4.0` specifications for [`part`](../06-appendix/04-ontology-atlas/01-classes.md#part), [Emergent System Behaviour Types](../06-appendix/04-ontology-atlas/03-trades-and-strata.md#emergent-system-behaviour-types), and the [Holon System Model](../06-appendix/04-ontology-atlas/05-mental-models-and-holons.md#holon-system-model-bumps_holon_system_model) in the Living Ontology Atlas.
+> See the live `@bumps/ontology@4.5.0` specifications for [`part`](../06-appendix/04-ontology-atlas/01-classes.md#part), [Emergent System Behaviour Types](../06-appendix/04-ontology-atlas/03-trades-and-strata.md#emergent-system-behaviour-types), and the [Holon System Model](../06-appendix/04-ontology-atlas/05-mental-models-and-holons.md#holon-system-model-bumps_holon_system_model) in the Living Ontology Atlas.

@@ -9,7 +9,7 @@ Before economics ever reaches a stock exchange or a parliament, it happens at ho
 
 Every day, individuals and families make dozens of real economic decisions: how to divide finite Time and Energy between work, rest, and caregiving; whether a tight budget is quietly creating chronic stress; how to care for aging parents or young children; and how to navigate tension between people who love each other yet experience the exact same week completely differently.
 
-At the **Micro** stratum (`personal` and `team_swarm` in `@bumps/ontology@4.4.0`), you do not need heavy bureaucracy or formal charts. You simply run the **Core SPAR Loop** in plain conversation — *"in your head or in the app."*
+At the **Micro** stratum (`personal` and `team_swarm` in `@bumps/ontology@4.5.0`), you do not need heavy bureaucracy or formal charts. You simply run the **Core SPAR Loop** in plain conversation — *"in your head or in the app."*
 
 ---
 
@@ -60,4 +60,4 @@ Pairing that honesty with **Actions**, a **falsification check** (*"Let's try Su
 ---
 
 > [!NOTE] Ontology Reference
-> See the live `@bumps/ontology@4.4.0` specifications for [Scales of Organising (`personal`, `team_swarm`)](../06-appendix/04-ontology-atlas/03-trades-and-strata.md#scales-of-organising-soo-bumponomic-strata) and the [Core SPAR Loop](../06-appendix/04-ontology-atlas/00-ontology-atlas-summary.md#progressive-disclosure-tiers) in the Living Ontology Atlas.
+> See the live `@bumps/ontology@4.5.0` specifications for [Scales of Organising (`personal`, `team_swarm`)](../06-appendix/04-ontology-atlas/03-trades-and-strata.md#scales-of-organising-soo-bumponomic-strata) and the [Core SPAR Loop](../06-appendix/04-ontology-atlas/00-ontology-atlas-summary.md#progressive-disclosure-tiers) in the Living Ontology Atlas.

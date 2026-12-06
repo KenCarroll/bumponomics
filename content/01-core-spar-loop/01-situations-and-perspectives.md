@@ -37,7 +37,7 @@ What looks like efficiency from a headquarters spreadsheet can look like exhaust
 
 In **BUMPONOMICS™**, differing perspectives are not an obstacle to get past quickly. They are the **only way to build an accurate map of a shared Situation**.
 
-When participants compare what they are experiencing in the same Situation, `@bumps/ontology@4.4.0` captures every signal with three plain reactions:
+When participants compare what they are experiencing in the same Situation, `@bumps/ontology@4.5.0` captures every signal with three plain reactions:
 
 | Reaction | Plain Meaning | What It Reveals About the Situation |
 | :--- | :--- | :--- |
@@ -65,7 +65,7 @@ Historically, economic accounting drew a tiny box around the buyer and the selle
 
 When you leave the environment or affected communities outside your boundary, you can fool yourself into thinking you are winning while you are actually shrinking the collective operating environment (**-GIVE**).
 
-In `@bumps/ontology@4.4.0`, checking your frame is built into the sensing stage as **Boundary Critique** (`BoundaryJudgement`). Whenever you map a Situation, ask three grounding questions:
+In `@bumps/ontology@4.5.0`, checking your frame is built into the sensing stage as **Boundary Critique** (`BoundaryJudgement`). Whenever you map a Situation, ask three grounding questions:
 
 1. **Whose State-of-Being is affected here, even if they have no voice in this room?**
 2. **Which parts of our physical and natural environment are absorbing the hidden cost of this situation?**
@@ -86,4 +86,4 @@ Those four pressures — the **4Ds** (*Discomfort, Disadvantage, Dysfunction, De
 ---
 
 > [!NOTE] Ontology Reference
-> See the live `@bumps/ontology@4.4.0` specifications for [`situation`](../06-appendix/04-ontology-atlas/01-classes.md#situation), [`perspective`](../06-appendix/04-ontology-atlas/01-classes.md#perspective), and the [`boundary_critique`](../06-appendix/04-ontology-atlas/04-lenses-and-visualizations.md) diagnostic lens in the Living Ontology Atlas.
+> See the live `@bumps/ontology@4.5.0` specifications for [`situation`](../06-appendix/04-ontology-atlas/01-classes.md#situation), [`perspective`](../06-appendix/04-ontology-atlas/01-classes.md#perspective), and the [`boundary_critique`](../06-appendix/04-ontology-atlas/04-lenses-and-visualizations.md) diagnostic lens in the Living Ontology Atlas.

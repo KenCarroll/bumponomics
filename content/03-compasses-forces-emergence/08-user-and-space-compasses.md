@@ -9,7 +9,7 @@ If you do not know what you stand for — and what you refuse to accept — ever
 
 Traditional organizations try to solve this with framed "mission statements" and five-year strategic plans. Too often, those documents sit in a drawer, disconnected from daily decisions, because they are written as vague slogans rather than living navigation tools.
 
-In `@bumps/ontology@4.4.0`, navigation is lightweight, personal, and executable: every **Participant** (user) and every shared **Space** carries a living **Compass**.
+In `@bumps/ontology@4.5.0`, navigation is lightweight, personal, and executable: every **Participant** (user) and every shared **Space** carries a living **Compass**.
 
 ---
 
@@ -50,7 +50,7 @@ When a Space proposes an Action, every participant can check it against both the
 
 One of the biggest barriers when people adopt a new framework is feeling forced to throw away familiar words like **"Direction"** and **"Mission."**
 
-`@bumps/ontology@4.4.0` solves this directly through the **Fractal Work Model** (`BUMPS_FRACTAL_WORK_MODEL`):
+`@bumps/ontology@4.5.0` solves this directly through the **Fractal Work Model** (`BUMPS_FRACTAL_WORK_MODEL`):
 
 1. **Direction = Your Living Compass:** Your experienced Situations, Perspectives, and Problems shape your self-authored Compass (`direction`, `anti_direction`, `boundary`). Direction is not invented in a vacuum; it grows out of real lived contact with BUMPS®.
 2. **Mission = Your Root BUMPS Space:** A **Mission** is simply the coherent set of root Problems a Space and its Participants choose to stand in front of, anchored by their Compass and the desired Results they want to bring into the world.
@@ -68,4 +68,4 @@ And in the real world, the terrain *is* always moving — pushed by larger force
 ---
 
 > [!NOTE] Ontology Reference
-> See the live `@bumps/ontology@4.4.0` specifications for [`space`](../06-appendix/04-ontology-atlas/01-classes.md#space) (`compassItems`), [`participant`](../06-appendix/04-ontology-atlas/01-classes.md#participant), and the [Fractal Work Model](../06-appendix/04-ontology-atlas/05-mental-models-and-holons.md#fractal-work-model-bumps_fractal_work_model) in the Living Ontology Atlas.
+> See the live `@bumps/ontology@4.5.0` specifications for [`space`](../06-appendix/04-ontology-atlas/01-classes.md#space) (`compassItems`), [`participant`](../06-appendix/04-ontology-atlas/01-classes.md#participant), and the [Fractal Work Model](../06-appendix/04-ontology-atlas/05-mental-models-and-holons.md#fractal-work-model-bumps_fractal_work_model) in the Living Ontology Atlas.
