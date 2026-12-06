@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "4.1 The Self-Correcting SPARRING Engine"
+title: "4.2 The Self-Correcting SPARRING Engine"
 ---
 
-# 4.1 The Self-Correcting SPARRING Engine
+# 4.2 The Self-Correcting SPARRING Engine
 
 An economic operating system only works if ordinary human beings can actually run it — in daily life, inside businesses, and across public institutions.
 
@@ -77,8 +77,8 @@ flowchart TD
 
 Because the SPARRING loop applies recursively, participants do not merely use it to solve external problems — they apply it to **the rules, incentives, and boundaries of the economic system itself**. Whenever a policy, pricing rule, or institutional habit begins producing unintended harm, the Review stage flags it early — allowing the system to self-correct long before crisis forces collapse.
 
-Yet running a self-correcting loop requires an honest way to weigh what every move truly costs and creates. That is what we examine next in **Chapter 4.2**.
+Yet running a self-correcting loop requires an honest way to weigh what every move truly costs and creates. That is what we examine next in **Chapter 4.3**.
 
 ---
 
-Continue to: **[4.2 Beyond the Single Bottom Line](./02-beyond-the-single-bottom-line.md)**
+Continue to: **[4.3 Beyond the Single Bottom Line](./03-beyond-the-single-bottom-line.md)**

@@ -1,0 +1,63 @@
+---
+layout: doc
+title: "4.1 Qualifying Problems: The 4Ds & Proof-of-Problem"
+---
+
+# 4.1 Qualifying Problems: The 4Ds & Proof-of-Problem
+
+Before an economic system can run a self-correcting loop, it faces a basic triage problem: **how do individuals, enterprises, and public institutions distinguish real, escalating harm from everyday complaints, lobbying noise, or optional wish lists?**
+
+Applying **SPARRING** to problem qualification itself shows what earlier frameworks solved — and why a plain-English escalation scale is needed.
+
+---
+
+## The Situation & Problem: Uncalibrated Noise vs. Ignored Signals
+
+In modern markets and politics, scarce human attention and capital are pulled in two destructive directions at once:
+- **Early, unpriced breakdowns** — rising staff burnout, thinning soil, eroding trust — are routinely ignored until they erupt into expensive emergencies.
+- **Loud, well-funded complaints** or vanity initiatives routinely capture budgets even when no real living harm is at stake.
+
+Mapping **WHO'S ARSED** around problem prioritization reveals the structural trap:
+- **Suffering:** Households, frontline workers, and ecosystems whose early warnings go unheard until breakdown becomes undeniable.
+- **Orchestrating & Hindering:** Institutions and managers drowning in unprioritized issues, forced to fight today's loudest fires rather than address root causes early.
+- **Weaponizing:** Special interests and media dynamics that amplify minor grievances into manufactured outrage while keeping deeper systemic breakdowns off the agenda.
+
+---
+
+## Existing Options Considered — and Their Results
+
+Economics and psychology have built several influential models of human motivation and prioritization:
+
+| Existing Option | What It Gets Right | Where It Falls Short |
+| :--- | :--- | :--- |
+| **Utility Maximization (*Homo economicus*)**<br>*(Jevons, 1871; von Neumann & Morgenstern, 1944)* | Offers mathematical tractability for modeling price responses and continuous trade-offs. | Assumes smooth rational optimization; fails to capture why people tolerate quiet drag before mobilizing suddenly at breakdown. |
+| **Maslow's Hierarchy of Needs**<br>*(Abraham Maslow, 1943)* | Captures intuitively that survival and safety take priority over higher aspirations. | Static and individual-focused; does not provide an operational scale for organizational, civic, or ecological breakdowns. |
+| **Prospect Theory & Loss Aversion**<br>*(Kahneman & Tversky, 1979)* | Proved empirically that humans react far more strongly to felt losses and threats than to equivalent abstract gains. | Focuses on individual risk choices in experimental settings rather than a shared, plain-English escalation ladder for collective economic action. |
+
+---
+
+## Why the 4Ds & Proof-of-Problem Earn Their Place
+
+Building on Kahneman and Tversky's empirical insight that felt strain and loss move people into action far more reliably than abstract utility, **BUMPONOMICS®** introduces a practical, cross-scale rule of thumb for qualifying severity — **the 4Ds**:
+
+| Escalation Level | Plain Meaning | Illustrative Priority Weight | Economic Reality |
+| :--- | :--- | :---: | :--- |
+| **1. Discomfort** | Annoying or awkward | **1×** | Early signal. People work around it, though it quietly drains time and energy. |
+| **2. Disadvantage** | Unfair or holding people back | **2×** | Structural drag. Capable people, firms, or regions fall behind due to missing access or broken rules. |
+| **3. Dysfunction** | Broken and failing | **4×** | Core systems stop working reliably; effort shifts from creating value to fighting constant fires. |
+| **4. Demise** | Serious harm or collapse | **8×** | Irreversible breakdown — insolvency, severe burnout, institutional failure, or ecological collapse. |
+
+The **1× → 2× → 4× → 8×** progression above is not an empirical claim that human urgency literally doubles at each threshold. Rather, it is an **illustrative BUMPS® prioritization convention** — an example of how a deployed system can model non-linear escalation so that everyday discomfort is weighed honestly without crowding out structural disadvantage, systemic dysfunction, or imminent collapse.
+
+### Proof-of-Problem: Separating Signal from Noise
+
+Before mobilizing scarce people, time, or capital, a reported issue must pass **Proof-of-Problem**:
+1. **Is it observable in reality**, rather than speculation or ideological rhetoric?
+2. **Is it meaningful**, carrying genuine 4D impact on living participants, shared systems, or the environment?
+3. **Is it worth transforming now**, given finite human time, energy, and resources?
+
+Once a problem is honestly qualified through the **4Ds** and **Proof-of-Problem**, participants need a disciplined, self-correcting loop to act on it and verify real results. That is **Chapter 4.2**.
+
+---
+
+Continue to: **[4.2 The Self-Correcting SPARRING Engine](./02-the-self-correcting-sparring-engine.md)**

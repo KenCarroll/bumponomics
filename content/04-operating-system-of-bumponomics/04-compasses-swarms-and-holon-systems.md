@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "4.3 Compasses, Swarms & Holon Systems"
+title: "4.4 Compasses, Swarms & Holon Systems"
 ---
 
-# 4.3 Compasses, Swarms & Holon Systems
+# 4.4 Compasses, Swarms & Holon Systems
 
 Every economic theory eventually collides with the **coordination problem**: how do millions of independent households, enterprises, communities, and public institutions steer together without either collapsing into chaotic selfishness or freezing under central control?
 

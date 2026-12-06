@@ -16,5 +16,5 @@ Yet **BUMPONOMICS®** refuses to treat problems as embarrassing failures to hide
 ## What Part II Covers
 
 * **[2.1 The Compounding Problems of Our Era](./01-the-compounding-problems-of-our-era.md):** Five interlocking structural breakdowns — ecological carrying-capacity breach, human bandwidth and demographic decline, financialization, cognitive automation, and global commons paralysis.
-* **[2.2 The 4Ds & What Drives Economic Action](./02-the-4ds-and-what-drives-action.md):** Why a real problem is never just an optional "challenge," how the **4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*) serve as the behavioural rule of thumb driving economic action, and how **Proof-of-Problem** separates real signals from noise.
+* **[2.2 What a Problem Actually Is](./02-what-a-problem-actually-is.md):** Why a real problem is never just an optional "challenge," why felt strain drives economic action far more reliably than abstract utility, and why every viable enterprise exists to transform real problems.
 * **[2.3 Evolutionary Limits of Dominant Systems](./03-evolutionary-limits-of-dominant-systems.md):** Why even historically successful economic operating systems hit diminishing returns, overshoot their host environment, and are eventually superseded by more adaptive rivals.

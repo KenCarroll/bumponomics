@@ -27,7 +27,7 @@ flowchart TD
 
 ### [Part II — Problems as the Engine of Value](./02-problems-engine-of-value/00-part-2-summary.md)
 * **[2.1 The Compounding Problems of Our Era](./02-problems-engine-of-value/01-the-compounding-problems-of-our-era.md):** Ecological carrying-capacity breach, human bandwidth and demographic decline, financialization, cognitive automation, and global commons paralysis.
-* **[2.2 The 4Ds & What Drives Economic Action](./02-problems-engine-of-value/02-the-4ds-and-what-drives-action.md):** Problems vs. challenges, the **4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*), and **Proof-of-Problem**.
+* **[2.2 What a Problem Actually Is](./02-problems-engine-of-value/02-what-a-problem-actually-is.md):** Problems vs. challenges, societal magnetism, and why real problems are the engine of economic value.
 * **[2.3 Evolutionary Limits of Dominant Systems](./02-problems-engine-of-value/03-evolutionary-limits-of-dominant-systems.md):** Diminishing marginal returns, overshoot of the host environment, sensory blindness, and evolutionary succession.
 
 ---
@@ -40,9 +40,10 @@ flowchart TD
 ---
 
 ### [Part IV — The Operating System of Bumponomics](./04-operating-system-of-bumponomics/00-part-4-summary.md)
-* **[4.1 The Self-Correcting SPARRING Engine](./04-operating-system-of-bumponomics/01-the-self-correcting-sparring-engine.md):** Observed human adaptive behaviour, falsifiability before commitment, and stopping cleanly at negligible gains.
-* **[4.2 Beyond the Single Bottom Line](./04-operating-system-of-bumponomics/02-beyond-the-single-bottom-line.md):** Embedding market prices inside **TRADES**, multi-party accounting (*self, others, shared systems, living ecosystems*), **Fairness & Reciprocity**, and exploratory **TRADE-OFFS**.
-* **[4.3 Compasses, Swarms & Holon Systems](./04-operating-system-of-bumponomics/03-compasses-swarms-and-holon-systems.md):** Self-authored Compasses (*Direction → Mission → Sub-Domain → Project*), dynamic Swarms, polycentric governance, and nested Holon emergence.
+* **[4.1 Qualifying Problems: The 4Ds & Proof-of-Problem](./04-operating-system-of-bumponomics/01-qualifying-problems-4ds-and-pop.md):** Separating real, escalating harm from everyday noise using the **4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*) and **Proof-of-Problem**.
+* **[4.2 The Self-Correcting SPARRING Engine](./04-operating-system-of-bumponomics/02-the-self-correcting-sparring-engine.md):** Observed human adaptive behaviour, falsifiability before commitment, and stopping cleanly at negligible gains.
+* **[4.3 Beyond the Single Bottom Line](./04-operating-system-of-bumponomics/03-beyond-the-single-bottom-line.md):** Embedding market prices inside **TRADES**, multi-party accounting (*self, others, shared systems, living ecosystems*), **Fairness & Reciprocity**, and exploratory **TRADE-OFFS**.
+* **[4.4 Compasses, Swarms & Holon Systems](./04-operating-system-of-bumponomics/04-compasses-swarms-and-holon-systems.md):** Self-authored Compasses (*Direction → Mission → Sub-Domain → Project*), dynamic Swarms, polycentric governance, and nested Holon emergence.
 
 ---
 

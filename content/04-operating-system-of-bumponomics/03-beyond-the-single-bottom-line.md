@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "4.2 Beyond the Single Bottom Line"
+title: "4.3 Beyond the Single Bottom Line"
 ---
 
-# 4.2 Beyond the Single Bottom Line
+# 4.3 Beyond the Single Bottom Line
 
 Running a self-correcting loop raises an immediate economic question: **what happens to prices, markets, and how we measure what an action truly costs and creates?**
 
@@ -85,8 +85,8 @@ In BUMPONOMICS, repeated exchanges across all four boundaries are evaluated thro
 > [!NOTE] Exploratory Concept in Testing: TRADE-OFFS
 > Alongside **TRADES**, we are actively testing a clearer split called **TRADE-OFFS** — separating the five currencies you allocate (**T**ime, **R**esources, **A**ttention, **D**irection, **E**nergy) from the four systemic outcomes you trade against: **O**perating Environment (ecological & social variety), **F**uture (long-term optionality), **F**airness (multi-party equity), and **S**tates-of-Beings (lived health, dignity, and vitality).
 
-With an honest multi-dimensional ledger in place, one practical question remains: **how do millions of independent people, businesses, and institutions actually steer and organize together without a central planner?** That is **Chapter 4.3**.
+With an honest multi-dimensional ledger in place, one practical question remains: **how do millions of independent people, businesses, and institutions actually steer and organize together without a central planner?** That is **Chapter 4.4**.
 
 ---
 
-Continue to: **[4.3 Compasses, Swarms & Holon Systems](./03-compasses-swarms-and-holon-systems.md)**
+Continue to: **[4.4 Compasses, Swarms & Holon Systems](./04-compasses-swarms-and-holon-systems.md)**
