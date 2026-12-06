@@ -5,7 +5,7 @@ title: "1.2 Actors, Perspectives & System Boundaries"
 
 # 1.2 Actors, Perspectives & System Boundaries
 
-A foundational principle of **BUMPONOMICS™** is that **The Outcome of the System is What It Does (OOSIWID)**. You do not judge an economic theory by its stated intentions, political promises, or textbook elegance; you judge it by the real outcomes it produces for the living participants inside and around it.
+A foundational principle of **BUMPONOMICS®** is that **The Outcome of the System is What It Does (OOSIWID)**. You do not judge an economic theory by its stated intentions, political promises, or textbook elegance; you judge it by the real outcomes it produces for the living participants inside and around it.
 
 Every person, household, enterprise, institution, and ecosystem occupies a distinct place in the economy. From that vantage point, each participant carries a unique **Perspective** — shaped by their constraints, responsibilities, and lived **State-of-Being**.
 
@@ -52,7 +52,7 @@ Look closely at the mismatch exposed by that boundary:
 * **Inside the Boundary:** The economic machine operates on abstract financial signals — transaction volume (GDP), price discovery, credit expansion, and quarterly margin optimization. Everything crossing the boundary is reduced to either a billable input or a product to sell.
 * **Outside the Boundary:** Living human beings, communities, civic trust, the physical biosphere, and future generations exist in a real world of biological limits, thermodynamic constraints, and dignity.
 
-When an economic system draws its boundary around financial transactions alone, it cannot see — let alone self-correct — the damage it pushes across that line. It pulls in human energy, natural capital, and social trust, while pushing back burnout, unpriced emissions, fragile debt, and eroding communities.
+When an economic system draws its boundary around market transactions alone, it cannot see — let alone self-correct — the damage it pushes across that line. Equally important, **not all participants hold equal power to draw that boundary**: actors with capital or rule-making authority shape what gets counted, while less powerful communities, ecosystems, and future generations absorb the unpriced spillovers. It pulls in human energy, natural capital, and social trust, while pushing back burnout, unpriced emissions, fragile debt, and eroding communities.
 
 ---
 
