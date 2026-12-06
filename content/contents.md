@@ -18,14 +18,14 @@ title: "Table of Contents"
 * **[Chapter 1: Situations & Perspectives](./01-core-spar-loop/01-situations-and-perspectives.md):** Seeing reality before jumping to fixes (`same_for_me`, `different_for_me`, `new_for_me`) and drawing honest boundaries (`BoundaryJudgement`).
 * **[Chapter 2: Problems & 4D Severity](./01-core-spar-loop/02-problems-and-4d-severity.md):** Naming problems plainly, weighing 4D Severity (`discomfort` → `disadvantage` → `dysfunction` → `demise`), and passing Proof-of-Problem.
 * **[Chapter 3: Actions, Solutions & Results](./01-core-spar-loop/03-actions-solutions-and-results.md):** Deliberate moves vs. reusable blueprints, the six Strategic Modes, Popperian falsification, and observing real results.
-* **Chapter 4: Review & Iterate Until Negligible Gains (ING)** *(Upcoming)*
+* **[Chapter 4: Review & Iterate Until Negligible Gains (ING)](./01-core-spar-loop/04-review-and-iterate.md):** Honest navigation checks (Iterate, Pivot, Escalate, Stop) and the stopping discipline of `negligible_gains`.
 
 ---
 
-### Part II — Bumponomics: TRADES & GIVE *(Upcoming)*
-* **Chapter 5: Every Move Is a TRADE** — Time, Resources, Attention, Direction, Energy, and States-of-Beings.
-* **Chapter 6: Beyond the Single Bottom Line** — Multi-party externalities (`self`, `others`, `shared_system`, `ecosystem`) and Boundary Critique.
-* **Chapter 7: GIVE & Progress Traps** — Why short-term wins that contract variety (`-GIVE`) backfire.
+### [Part II — Bumponomics: TRADES & GIVE](./02-trades-and-give/00-part-2-summary.md)
+* **[Chapter 5: Every Move Is a TRADE](./02-trades-and-give/05-every-move-is-a-trade.md):** Accounting across Time, Resources, Attention, Direction, Energy, and States-of-Beings.
+* **[Chapter 6: Beyond the Single Bottom Line](./02-trades-and-give/06-beyond-the-single-bottom-line.md):** Multi-party externalities (`self`, `others`, `shared_system`, `ecosystem`) and Ulrich's Boundary Critique.
+* **Chapter 7: GIVE & Progress Traps** *(Upcoming)* — Why short-term wins that contract variety (`-GIVE`) backfire.
 
 ---
 

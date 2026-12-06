@@ -48,7 +48,7 @@ In `@bumps/ontology@4.2.1`, these four core elements — **Situation, Problem, A
 1. **[Chapter 1: Situations & Perspectives](./01-situations-and-perspectives.md)** — Aligning with reality first: sensing individual, collective, and environmental States-of-Beings through multiple perspectives (`same_for_me`, `different_for_me`, `new_for_me`).
 2. **[Chapter 2: Problems & 4D Severity](./02-problems-and-4d-severity.md)** — How the **4Ds** (`discomfort` → `disadvantage` → `dysfunction` → `demise`) act as our rule of thumb for what drives action, and how Proof-of-Problem keeps us grounded.
 3. **[Chapter 3: Actions, Solutions & Results](./03-actions-solutions-and-results.md)** — Separating concrete moves from reusable blueprints, choosing the right Strategic Mode, setting a falsification test before acting, and measuring real Results.
-4. **Chapter 4: Review & Iterate Until Negligible Gains (ING)** *(Upcoming)* — Knowing when to iterate, when to pivot, when to escalate, and when to stop.
+4. **[Chapter 4: Review & Iterate Until Negligible Gains (ING)](./04-review-and-iterate.md)** — Knowing when to iterate, when to pivot, when to escalate, and when to stop cleanly.
 
 > [!TIP] Formal Specification
 > Looking for the exact classes, fields, and W3C mappings behind Part I? Explore the auto-generated [Living Ontology Atlas](../06-appendix/04-ontology-atlas/00-ontology-atlas-summary.md).

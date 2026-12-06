@@ -133,6 +133,7 @@ export default withPwa(defineConfig({
     nav: [
       { text: 'Home', link: '/' },
       { text: 'Part I: Core SPAR Loop', link: '/01-core-spar-loop/00-part-1-summary' },
+      { text: 'Part II: TRADES & GIVE', link: '/02-trades-and-give/00-part-2-summary' },
       { text: 'Ontology Atlas', link: '/06-appendix/04-ontology-atlas/00-ontology-atlas-summary' },
       { text: 'Appendix', link: '/06-appendix/00-appendix-summary' },
       { text: 'Table of Contents', link: '/contents' },
