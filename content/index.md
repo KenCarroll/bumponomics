@@ -28,7 +28,7 @@ hero:
   <div class="section-eyebrow">TOWARD A VIABLE ECONOMY</div>
   <h2 class="section-heading">What makes an economic system viable over the long run?</h2>
   <p class="section-lead">
-    Today's economic system has delivered remarkable abundance, yet its primary scoreboard leaves vital human, social, and ecological realities outside the frame. BUMPONOMICS explores a self-correcting alternative.
+    Today's economic system has delivered remarkable abundance, yet its primary measure of progress leaves vital human, social, and ecological realities outside the frame. BUMPONOMICS explores a self-correcting alternative.
   </p>
 
 <div class="shift-table" role="region" aria-label="Comparison between Today's GDP Economy and BUMPONOMICS">

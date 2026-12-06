@@ -7,7 +7,7 @@ title: "5.2 Human Sovereignty in an AI Economy"
 
 Every powerful technology amplifies the economic operating system that directs it.
 
-Plug artificial intelligence into a narrow scoreboard focused purely on short-term extraction, and machines will optimize extraction faster than human institutions can respond — accelerating workforce dislocation, attention capture, and ecological overshoot.
+Plug artificial intelligence into a narrow measure focused purely on short-term extraction, and machines will optimize extraction faster than human institutions can respond — accelerating workforce dislocation, attention capture, and ecological overshoot.
 
 Plug artificial intelligence into a **self-correcting, problem-transforming economy**, and a completely different partnership becomes possible: **Human + AI Co-Intelligence**, where machines carry heavy analytical scale while living humans retain absolute sovereignty over values, truth, and decisions.
 

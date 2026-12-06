@@ -1,13 +1,13 @@
 ---
 layout: doc
-title: "Part V — The New Scoreboard & Future Horizons"
+title: "Part V — Measuring Progress"
 ---
 
-# Part V — The New Scoreboard & Future Horizons
+# Part V — Measuring Progress
 
 Every economic system ultimately becomes what it measures. If you measure only aggregate market output, the economy will reliably optimize transaction volume — even when doing so strains human vitality and draws down the living biosphere.
 
-Part V completes the architecture of **BUMPONOMICS®** by introducing a new viability scoreboard (**GIVE over GDP**), establishing strict human sovereignty in an AI-accelerated economy, and conducting an honest macroeconomic appraisal of what it takes to transition toward a more viable economic system.
+Part V completes the architecture of **BUMPONOMICS®** by introducing a new measure of viability (**GIVE over GDP**), establishing strict human sovereignty in an AI-accelerated economy, and conducting an honest macroeconomic appraisal of what it takes to transition toward a more viable economic system.
 
 ---
 

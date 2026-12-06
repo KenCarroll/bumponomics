@@ -27,7 +27,7 @@ As the system matures and grows more complex, the curve flattens. Maintaining th
 
 No economic system exists in a vacuum. Every economy lives inside a host environment made up of healthy human participants, trustworthy civic institutions, and a regenerating biosphere.
 
-When an economy's internal incentives reward continuous throughput without feeding back the cost of regeneration, it can temporarily grow *past* the carrying capacity of its host environment. Because biological and social systems have delayed feedback loops, the scoreboard can keep climbing even while the underlying reserves are being drawn down.
+When an economy's internal incentives reward continuous throughput without feeding back the cost of regeneration, it can temporarily grow *past* the carrying capacity of its host environment. Because biological and social systems have delayed feedback loops, headline output can keep climbing even while the underlying reserves are being drawn down.
 
 <OvershootCollapseDiagram />
 

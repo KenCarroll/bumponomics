@@ -44,7 +44,7 @@ Millions of people, businesses, and institutions interact inside this system eve
 When millions of participants interact under rules that measure success primarily through transaction volume and financial return, three structural weaknesses emerge automatically:
 
 1. **Short-Term Horizons Crowd Out Long-Term Health:** When enterprises and nations compete for immediate quarterly returns, the collective system develops a short attention span. An organization can post record profits today by exhausting its workforce or depleting a finite resource, even if doing so undermines its own survival a decade from now. No single person voted to discount tomorrow; short-termism emerges from the daily pressure to compete today.
-2. **The Living Environment Disappears from the Scoreboard:** Because the rules only count what carries a price tag, the living biosphere — clean water, fertile soil, stable air, and ecological variety — sits off the balance sheet. The system treats the natural world as a free quarry and an unpriced dumping ground, not out of malice, but because unpriced realities are invisible to a transaction counter.
+2. **The Living Environment Disappears from the Ledger:** Because the rules only count what carries a price tag, the living biosphere — clean water, fertile soil, stable air, and ecological variety — sits off the balance sheet. The system treats the natural world as a free quarry and an unpriced dumping ground, not out of malice, but because unpriced realities are invisible to a transaction counter.
 3. **Uneven Outcomes Compound Across Participants:** Capital, technology, and market incentives naturally concentrate returns in certain hubs and roles while leaving others behind. Without any central planner intending it, some actors flourish, some strain to keep up, and some are pushed toward breakdown.
 
 ---
@@ -53,7 +53,7 @@ When millions of participants interact under rules that measure success primaril
 
 Notice the deeper flaw beneath all three weaknesses: **the dominant economic system lacks an internal self-correction mechanism aligned with living reality.**
 
-When the engine damages the health of its participants or shrinks the carrying capacity of its operating environment, the financial scoreboard often keeps flashing green — because repairing damage, treating burnout, and extracting scarcer resources all count as *more* GDP transactions.
+When the engine damages the health of its participants or shrinks the carrying capacity of its operating environment, the financial headline often keeps flashing green — because repairing damage, treating burnout, and extracting scarcer resources all count as *more* GDP transactions.
 
 A system that rewards its own side effects cannot heal itself. To understand what is actually happening across every layer of society — and where the boundary of economic accounting breaks down — we have to look past the aggregate averages and examine the real actors, their perspectives, and the system in context.
 

@@ -25,7 +25,7 @@ flowchart TB
 
 ## 1. Dissolve the Obsolete Boundaries
 
-To **dissolve** a systemic problem does not mean demolishing everything that works — decentralized trade, specialized skill, and local innovation remain vital. It means **redesigning the baseline rules, boundaries, and scoreboards** that manufacture synthetic crises.
+To **dissolve** a systemic problem does not mean demolishing everything that works — decentralized trade, specialized skill, and local innovation remain vital. It means **redesigning the baseline rules, boundaries, and measures of progress** that manufacture synthetic crises.
 
 When an economic system stops treating clean water, stable climate, human rest, and intergenerational fairness as unpriced "externalities," entire categories of self-inflicted breakdown begin to dissolve. The rules no longer reward short-term extraction at the expense of long-term viability.
 

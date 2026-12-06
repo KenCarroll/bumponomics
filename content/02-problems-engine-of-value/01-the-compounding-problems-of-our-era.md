@@ -17,7 +17,7 @@ Five interlocking problematic situations define our economic era:
 
 Living ecosystems operate under hard physical and biological limits — rates at which topsoil rebuilds, aquifers recharge, oceans buffer acidity, and forests regenerate (formalized in the *Planetary Boundaries* framework by Rockström et al. at the Stockholm Resilience Centre, 2009/2023). When market prices capture the cost of *extracting* a resource without capturing the cost of *regenerating* its host system, throughput accelerates past biological carrying capacity.
 
-Even as renewable technologies advance rapidly, aggregate material consumption, biodiversity loss, and climate volatility show that a scoreboard anchored strictly in market output cannot sense when the underlying natural capital is being liquidated.
+Even as renewable technologies advance rapidly, aggregate material consumption, biodiversity loss, and climate volatility show that a measure anchored strictly in market output cannot sense when the underlying natural capital is being liquidated.
 
 ---
 

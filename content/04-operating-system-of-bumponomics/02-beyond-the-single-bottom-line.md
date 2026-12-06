@@ -20,7 +20,7 @@ To make real economic choices visible across every scale, BUMPONOMICS embeds mon
 | **E — Energy** | Physical stamina, human morale, and literal energy throughput. |
 | **S — States-of-Beings** | Lived health, safety, dignity, institutional trust, and ecological vitality. |
 
-Notice where money sits: **inside Resources** — vital, respected, and fast, yet no longer allowed to masquerade as the entire scoreboard. A move that looks cheap in currency while exhausting human Energy, scattering Attention, and closing future Direction is exposed immediately before the hidden bill comes due.
+Notice where money sits: **inside Resources** — vital, respected, and fast, yet no longer allowed to masquerade as the entire ledger. A move that looks cheap in currency while exhausting human Energy, scattering Attention, and closing future Direction is exposed immediately before the hidden bill comes due.
 
 ---
 

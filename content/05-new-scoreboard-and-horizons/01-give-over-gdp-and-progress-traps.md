@@ -7,9 +7,9 @@ title: "5.1 GIVE Over GDP & Avoiding Progress Traps"
 
 In 1934, economist **Simon Kuznets** (*National Income, 1929–1932*, report to the U.S. Congress) helped establish national income accounting to measure production during the Great Depression — while explicitly warning that *"the welfare of a nation can scarcely be inferred from a measurement of national income."*
 
-Yet over the following century, GDP quietly became civilization's master scoreboard. Because it counts final market expenditure regardless of whether that spending builds lasting resilience or repairs preventable damage, an economy can post rising GDP while its social fabric and natural capital steadily thin out.
+Yet over the following century, GDP quietly became civilization's master measure of progress. Because it counts final market expenditure regardless of whether that spending builds lasting resilience or repairs preventable damage, an economy can post rising GDP while its social fabric and natural capital steadily thin out.
 
-**BUMPONOMICS®** introduces a viability scoreboard grounded in living systems: **GIVE** — **Gross Increased Variety of Environment**.
+**BUMPONOMICS®** introduces a measure of viability grounded in living systems: **GIVE** — **Gross Increased Variety of Environment**.
 
 ---
 
