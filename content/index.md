@@ -53,6 +53,10 @@ hero:
 <div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>Embrace all real problems — priced or unpriced — as necessary stepping stones to progress</strong>, turning today's problems into better problems through a self-correcting system. <strong>No problems, no progress.</strong></div>
 </div>
 </div>
+<div class="closing-cta">
+<a class="closing-btn closing-btn-primary" href="/01-the-economic-situation/00-part-1-summary">Read Part I →</a>
+<a class="closing-btn closing-btn-alt" href="/contents">Table of Contents</a>
+</div>
 </section>
 
 </div>
@@ -181,6 +185,51 @@ hero:
   color: var(--vp-c-text-1);
   background: color-mix(in srgb, var(--vp-c-brand-soft) 45%, var(--vp-c-bg));
   border-left: 1px solid var(--vp-c-divider);
+}
+
+.closing-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 2rem;
+}
+
+.closing-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 24px;
+  height: 44px;
+  border-radius: 22px;
+  font-size: 0.98rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: color 0.2s, background-color 0.2s, border-color 0.2s;
+}
+
+.closing-btn-primary {
+  background: var(--vp-button-brand-bg);
+  color: var(--vp-button-brand-text) !important;
+  border: 1px solid var(--vp-button-brand-border);
+}
+
+.closing-btn-primary:hover {
+  background: var(--vp-button-brand-hover-bg);
+  color: var(--vp-button-brand-hover-text) !important;
+  border-color: var(--vp-button-brand-hover-border);
+}
+
+.closing-btn-alt {
+  background: var(--vp-button-alt-bg);
+  color: var(--vp-button-alt-text) !important;
+  border: 1px solid var(--vp-button-alt-border);
+}
+
+.closing-btn-alt:hover {
+  background: var(--vp-button-alt-hover-bg);
+  color: var(--vp-button-alt-hover-text) !important;
+  border-color: var(--vp-button-alt-hover-border);
 }
 
 .mobile-label {

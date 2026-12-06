@@ -85,7 +85,7 @@ function toggleTheme() {
 <template>
   <Layout>
     <template #nav-bar-title-before>
-      <button class="custom-hamburger" @click="toggleDrawer" aria-label="Open book menu" title="Chapters & Menu">
+      <button type="button" class="custom-hamburger" @click.stop.prevent="toggleDrawer" aria-label="Open book menu" title="Chapters & Menu">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
           <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
         </svg>
