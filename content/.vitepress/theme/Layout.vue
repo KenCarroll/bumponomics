@@ -188,6 +188,12 @@ function hasActiveChild(items) {
             </a>
           </div>
         </template>
+
+        <div class="drawer-group">
+          <a href="/conclusion" class="drawer-standalone-link" :class="{ 'is-active': isActive('/conclusion') }" @click="toggleDrawer">
+            Conclusion &amp; Next Steps
+          </a>
+        </div>
       </div>
       
       <!-- Quiet Navigation Footer -->

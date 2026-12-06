@@ -33,17 +33,4 @@ Consistent with its own falsifiability discipline, **BUMPONOMICS** does not clai
 
 ---
 
-## Future Horizons: An Economy That Works for Life
-
-We began with a practical, demanding question: **how do we steer economics toward long-term viability so that it works for living systems — and endures for our lifetimes?**
-
-Across these five parts, we have traced a clear path:
-* **Part I** looked squarely at our economic situation — crediting the dominant system's strengths while exposing the boundary mismatch between financial rules and living reality.
-* **Part II** showed how five compounding problems signal evolutionary limits, and how the **4Ds** drive real human action.
-* **Part III** audited economic history, mapped power through **WHO'S R-ARSED**, and established the Dual Dynamic of **Dissolve to Solve**.
-* **Part IV** built the self-correcting operating system — **4Ds & Proof-of-Problem**, **SPARRING**, multi-party **TRADE-OFFS**, **Fairness & Reciprocity**, **Compasses**, **Swarms**, and **Holon Systems**.
-* **Part V** established **GIVE over GDP**, protected **Human Sovereignty** in an AI era, and laid out an honest balance sheet for transition.
-
-You do not need to wait for global consensus to test whether this framework holds up. **BUMPONOMICS®** invites rigorous challenge — test these ideas against real problems in your own domain, question every assumption that fails to hold up in reality, and share your critique on the **[Contact](/connect)** page.
-
-No problems, no progress. The work of building a more viable economy begins with the real problems right in front of us.
+Continue to: **[Conclusion & Next Steps](../conclusion.md)**

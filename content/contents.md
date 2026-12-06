@@ -42,3 +42,7 @@ title: "Table of Contents"
 * **[5.1 GIVE Over GDP & Avoiding Progress Traps](./05-new-scoreboard-and-horizons/01-give-over-gdp-and-progress-traps.md):** **GIVE** (*Gross Increased Variety of Environment*) as a distributed viability check respecting hard biophysical limits and catching progress traps early.
 * **[5.2 Human Sovereignty in an AI Economy](./05-new-scoreboard-and-horizons/02-human-sovereignty-in-an-ai-economy.md):** Human-only sanctuaries, quarantined AI proposals, human-only attestations, and privacy-preserving collective sensing.
 * **[5.3 The Balance Sheet & Future Horizons](./05-new-scoreboard-and-horizons/03-the-balance-sheet-and-future-horizons.md):** Open macroeconomic questions for transition (jobs, tax base, credit), honest strengths and risks, and the expanding horizon ahead.
+
+---
+
+* **[Conclusion & Next Steps](./conclusion.md):** Bringing the five parts together and putting **BUMPONOMICS®** into practice — from everyday SPARRING to **[bumps.app](https://bumps.app)** and **BUMPSKILLS™**.
