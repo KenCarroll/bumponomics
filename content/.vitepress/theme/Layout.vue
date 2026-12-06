@@ -86,6 +86,12 @@ function hasActiveChild(items) {
         </svg>
       </button>
     </template>
+    <template #nav-bar-title-after>
+      <span class="navbar-brand-stack">
+        <span class="navbar-brand-main">BUMPONOMICS®</span>
+        <span class="navbar-brand-sub">An Economy That Works for Life.</span>
+      </span>
+    </template>
     <template #nav-bar-content-after>
       <BookmarkButton v-if="!isHome" />
       <button
@@ -122,8 +128,11 @@ function hasActiveChild(items) {
     <div class="left-drawer" :class="{ open: isDrawerOpen }" role="dialog" aria-label="Book navigation">
       <div class="drawer-header">
         <a href="/" class="drawer-brand" @click="toggleDrawer">
-          <img src="/bumps-logo.svg" alt="" class="drawer-brand-logo" width="24" height="24" />
-          <span>BUMPONOMICS®</span>
+          <img src="/bumps-logo.svg" alt="" class="drawer-brand-logo" width="28" height="28" />
+          <span class="drawer-brand-stack">
+            <span class="drawer-brand-main">BUMPONOMICS®</span>
+            <span class="drawer-brand-sub">An Economy That Works for Life.</span>
+          </span>
         </a>
         <button type="button" class="close-btn" @click="toggleDrawer" aria-label="Close menu">&times;</button>
       </div>
@@ -286,6 +295,40 @@ function hasActiveChild(items) {
   background-color: var(--vp-c-bg-soft);
 }
 
+/* Replace default single-line navbar title text with two-line brand + subtitle stack */
+:global(.VPNavBarTitle .title > span:not(.navbar-brand-stack)) {
+  display: none !important;
+}
+
+.navbar-brand-stack {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  line-height: 1.15;
+  text-align: left;
+}
+
+.navbar-brand-main {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--vp-c-text-1);
+}
+
+.navbar-brand-sub {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--vp-c-text-2);
+  margin-top: 1px;
+  white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+  .navbar-brand-sub {
+    display: none;
+  }
+}
+
 .reader-panel-btn {
   position: relative;
   display: inline-flex;
@@ -386,18 +429,35 @@ function hasActiveChild(items) {
 .drawer-brand {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  font-size: 15px;
-  font-weight: 700;
-  letter-spacing: 0.03em;
+  gap: 10px;
   color: var(--vp-c-text-1);
   text-decoration: none;
 }
 
 .drawer-brand-logo {
-  width: 24px;
-  height: 24px;
+  width: 28px;
+  height: 28px;
   flex-shrink: 0;
+}
+
+.drawer-brand-stack {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.drawer-brand-main {
+  font-size: 14.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--vp-c-text-1);
+}
+
+.drawer-brand-sub {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--vp-c-text-2);
+  margin-top: 2px;
 }
 
 .drawer-section-label {
