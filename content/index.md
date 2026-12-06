@@ -1,7 +1,7 @@
 ---
 id: 3c889597-fdeb-4e10-ae8c-9c1d0f520b50
 title: "BUMPONOMICS® — Progress Starts With Problems"
-description: "A new economic theory where transforming problems into better problems drives human, organizational, and ecological progress."
+description: "A new direction for economics — turning today's problems into better problems that expand what makes life thrive."
 order: 0
 status: active
 layout: home
@@ -9,7 +9,7 @@ layout: home
 hero:
   name: "BUMPONOMICS®"
   text: "Progress Starts With Problems."
-  tagline: "BUMPONOMICS is a new economic theory built on a simple truth: we don't advance by merely fixing what breaks — we advance by transforming problems into better problems that expand our collective operating environment."
+  tagline: "A new direction for economics — turning today's problems into better problems that expand what makes life thrive."
   image:
     src: /bumps-logo.svg
     alt: BUMPS Logo

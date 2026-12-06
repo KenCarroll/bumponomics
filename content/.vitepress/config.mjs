@@ -85,7 +85,7 @@ function getSidebar(dir, basePath = '') {
 
 export default withPwa(defineConfig({
   title: "BUMPONOMICS®",
-  description: "Progress Starts With Problems — A New Economic Theory",
+  description: "Progress Starts With Problems — A New Direction for Economics",
   lastUpdated: true,
   head: [
     ['link', { rel: 'icon', href: '/bumps-logo.svg', type: 'image/svg+xml' }],
