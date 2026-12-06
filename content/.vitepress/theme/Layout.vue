@@ -7,6 +7,7 @@ import UserAuthButton from './components/UserAuthButton.vue'
 import BookmarkButton from './components/BookmarkButton.vue'
 import BookmarksModal from './components/BookmarksModal.vue'
 import ChapterInteractions from './components/ChapterInteractions.vue'
+import ReadAloudBar from './components/ReadAloudBar.vue'
 import { currentUser, initFirebase } from './firebase.js'
 import { initBookmarks, syncBookmarksWithUser } from './bookmarks.js'
 
@@ -16,6 +17,10 @@ const route = useRoute()
 const isDrawerOpen = ref(false)
 const isBookmarksModalOpen = ref(false)
 const isHome = computed(() => route.path === '/' || route.path === '/index.html')
+const showReadAloud = computed(() => {
+  const p = route.path.replace(/\.html$/, '').replace(/\/$/, '') || '/'
+  return !['/', '/contents', '/connect'].includes(p)
+})
 
 function toggleDrawer() {
   isDrawerOpen.value = !isDrawerOpen.value
@@ -83,6 +88,9 @@ function hasActiveChild(items) {
     <template #nav-bar-content-after>
       <BookmarkButton v-if="!isHome" />
       <UserAuthButton @open-bookmarks="openBookmarks" />
+    </template>
+    <template #doc-before>
+      <ReadAloudBar v-if="showReadAloud" />
     </template>
     <template #doc-after>
       <ChapterInteractions />
