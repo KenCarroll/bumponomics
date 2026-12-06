@@ -134,6 +134,7 @@ export default withPwa(defineConfig({
       { text: 'Home', link: '/' },
       { text: 'Part I: The Situation', link: '/01-the-economic-situation/00-part-1-summary' },
       { text: 'Part II: Problems', link: '/02-problems-engine-of-value/00-part-2-summary' },
+      { text: 'Part III: Transforming Theory', link: '/03-transforming-economic-theory/00-part-3-summary' },
       { text: 'Appendix', link: '/06-appendix/00-appendix-summary' },
       { text: 'Ontology Atlas', link: '/06-appendix/04-ontology-atlas/00-ontology-atlas-summary' },
       { text: 'Table of Contents', link: '/contents' },

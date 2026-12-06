@@ -22,8 +22,10 @@ title: "Table of Contents"
 
 ---
 
-### Part III — Transforming Economic Theory *(Upcoming)*
-* Auditing economic history through the **Six Strategic Response Classes**, **WHO'S R-ARSED**, and the **Dual Dynamic (Dissolve to Solve)**.
+### [Part III — Transforming Economic Theory](./03-transforming-economic-theory/00-part-3-summary.md)
+* **[3.1 Mapping Economic History](./03-transforming-economic-theory/01-mapping-economic-history.md):** Auditing major schools of economic thought (from Smith, Marx, and Keynes to Ostrom, Daly, and Raworth) through the Six Response Classes.
+* **[3.2 Power, Incentives & WHO'S R-ARSED](./03-transforming-economic-theory/02-whos-r-arsed.md):** Contextual actor mapping (*Weaponizing, Hindering, Orchestrating, Suffering*) and the Six Strategic Response Classes (*Absolve, Dissolve, Resolve, Solve, Revolve, Evolve*).
+* **[3.3 The Dual Dynamic (Dissolve to Solve)](./03-transforming-economic-theory/03-the-dual-dynamic.md):** Dissolving obsolete accounting boundaries at the macro level so human agency and enterprise can solve what truly matters.
 
 ---
 

@@ -47,4 +47,4 @@ In nature, when a dominant system becomes rigid, depletes its niche, and loses t
 
 A rival economic approach does not succeed merely by criticizing the old machine or endlessly patching its symptoms. It succeeds because it is **more viable** — able to sense earlier, learn faster, align incentives across personal, organizational, and planetary scales, and enrich its host environment rather than exhausting it.
 
-This brings us to the pivotal question of **Part III**: *when an economic operating system reaches its evolutionary limits, how have past schools of economic thought tried to respond — and what does it actually take to transform economic theory itself?*
+This brings us to the pivotal question of **[Part III — Transforming Economic Theory](../03-transforming-economic-theory/00-part-3-summary.md)**: *when an economic operating system reaches its evolutionary limits, how have past schools of economic thought tried to respond — and what does it actually take to transform economic theory itself?*
