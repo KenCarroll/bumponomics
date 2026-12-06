@@ -38,6 +38,21 @@ Individuals, problem-organised businesses, civic coalitions, and public institut
 
 ---
 
+## Solutions as the Action of Last Resort
+
+This Dual Dynamic flips one of modern management's deepest habits on its head: **building a new "solution" should not be our default reflex — it should be our action of last resort.**
+
+Today's economy suffers from chronic **solutionism** (a pattern technology critic **Evgeny Morozov** documented in *To Save Everything, Click Here*, 2013): rushing to launch new products, apps, regulations, or programmes on top of broken incentives. Every new solution carries ongoing maintenance, cognitive overhead, resource throughput, and fresh second-order side effects.
+
+Inside **R-A-R-S-E-D**, building a brand-new solution is justified *only* after testing whether the problem can first be:
+* **Dissolved** by removing the broken rule, boundary, or perverse incentive that keeps generating it;
+* **Absolved** cleanly if it sits below meaningful harm; or
+* **Evolved** out of existence as surrounding conditions mature.
+
+Only when an organically emerging problem still persists after those paths are tested does society commit scarce time, energy, and capital to **Solving** it.
+
+---
+
 ## From Critique to Operating System
 
 A compelling critique of economic history is only half the journey. Earlier ecological and post-growth thinkers saw the boundary problem clearly, yet struggled to offer a practical, day-to-day operational engine that aligns individual choices, business decisions, and national policy.

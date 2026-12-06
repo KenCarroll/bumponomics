@@ -7,7 +7,22 @@ title: "5.3 The Balance Sheet & Future Horizons"
 
 Any honest economic framework must apply its own scepticism to itself. Shifting a civilisation away from narrow transaction growth toward a self-correcting, viability-aligned economy is not painless, automatic, or free of risk.
 
-A rigorous macroeconomic appraisal must confront both **the real transition trade-offs** and **the genuine strengths** of the BUMPONOMICS® pathway.
+A rigorous macroeconomic appraisal must confront both **how capital markets themselves must evolve** and **the real transition trade-offs** of the BUMPONOMICS® pathway.
+
+---
+
+## A Marketplace That Rewards the Destruction of Problems
+
+Because today's economic system is not built around making real problems visible, accessible, and actionable as first-class economic objects, modern capital markets do the next-best thing: they trade **stocks and shares in organisations**.
+
+That creates a quiet, structural trap. Once capital invests in an organisation's perpetual revenue stream rather than the permanent resolution of a problem, the enterprise faces relentless pressure to **maintain, sustain, or manage the problem** rather than end it — favouring recurring symptom treatment over cure, subscription lock-in over durability, and revolving churn over permanent dissolution.
+
+**BUMPONOMICS** asks a more direct question: ***what if capital invested in problems rather than perpetual corporate ownership — creating an open marketplace that rewards the verifiable destruction of problems?***
+
+In institutional economics, early precursors already exist — from outcome-based municipal bonds to **Advance Market Commitments** (**Michael Kremer & Rachel Glennerster**, *Strong Medicine*, 2004), where funders commit capital that pays out *only* upon verified real-world delivery. A **Problem Marketplace** generalises this principle across Micro, Meso, and Macro scales:
+* **Visible, Accessible, Actionable Problems:** Qualified, corroborated problems sit openly in shared landscapes (such as **[www.bumps.app](https://www.bumps.app)**) rather than hidden inside corporate silos.
+* **Rewarding Problem Destruction:** Capital, public budgets, and coalitions fund verified **Proof-of-Solution** and **Dissolution** — paying actors when a real problem is permanently transformed or ended, not for keeping it alive.
+* **The Cobra Effect Guardrail:** Paying to destroy problems carries one classic risk — the **Cobra Effect** (**Horst Siebert**, 2001), where opportunistic actors *manufacture* problems just to collect the reward. Pairing multi-party **Proof-of-Problem** corroboration with the rule of **organic emergence** (Chapter 2.2) closes that loophole: payouts require independent verification that the problem emerged organically and was genuinely transformed without shifting harm elsewhere.
 
 ---
 

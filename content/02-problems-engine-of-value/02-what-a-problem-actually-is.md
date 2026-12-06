@@ -34,9 +34,19 @@ Mainstream economics often models human decisions as smooth, abstract calculatio
 
 Every viable enterprise and civic institution in history exists for one practical reason: **to absorb, simplify, or transform a real problem for others** (*no problems, no business; no problems, no progress*).
 
+---
+
+## Organic Emergence vs. Manufactured Demand
+
+Saying that real problems drive economic value carries an essential boundary: **an economy must never manufacture problems just to generate growth.**
+
+In a GDP-driven system that requires perpetual expansion in transaction volume, marketing and "innovation" are routinely deployed to invent unnecessary market demand — breeding artificial dissatisfaction, status anxiety, and planned obsolescence so people keep buying solutions to problems they did not naturally have. Economist **John Kenneth Galbraith** diagnosed this dynamic decades ago as the **"Dependence Effect"** (*The Affluent Society*, 1958): production itself actively manufactures the wants it claims to satisfy.
+
+In **BUMPONOMICS**, real problems are never engineered to keep factories or quarterly revenue spinning. They must **emerge organically** from living human States-of-Beings, communities, and the operating environment — and be corroborated honestly before society commits scarce energy to transforming them.
+
 Yet this leaves two urgent questions for any economic system:
 1. Why do historically successful economic systems eventually stop transforming the biggest problems in front of them? *(Chapter 2.3)*
-2. How can society separate real, escalating harm from everyday complaints and noise before committing scarce resources? *(Part IV)*
+2. How can society separate organically emerging, escalating harm from everyday noise and manufactured demand before committing scarce resources? *(Part IV)*
 
 ---
 

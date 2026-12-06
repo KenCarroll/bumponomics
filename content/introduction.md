@@ -41,6 +41,16 @@ No economic design stays fit forever. Conditions shift, populations change, tech
 
 ---
 
+## Three Radical Inversions
+
+To break free from the traps of today's operating system, **BUMPONOMICS** challenges three assumptions conventional economics takes for granted:
+
+1. **Invest in Problems — Reward Their Destruction:** Today's capital markets invest in stocks and shares of organisations often incentivised to *maintain* revolving problems. Making qualified problems visible, accessible, and actionable opens a marketplace that rewards **ending** problems rather than sustaining them.
+2. **Treat Solutions as the Action of Last Resort:** Building a new product, law, or programme should never be the default reflex; every solution adds cost and complexity. First test whether the problem can be **Dissolved** by fixing a broken rule, **Absolved**, or **Evolved** away.
+3. **Organic Emergence — Never Manufactured Demand:** Real problems must emerge organically from lived reality, never be engineered through artificial "innovation" or marketing just to manufacture unnecessary demand for GDP growth.
+
+---
+
 ## How This Book Is Structured
 
 This book practices what it argues. Rather than asserting a framework from the top down, it moves through four clear stages across six parts:
