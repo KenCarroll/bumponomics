@@ -19,7 +19,7 @@ function getSidebar(dir, basePath = '') {
   for (const file of files) {
     // Skip static assets and raw manifests to ensure a clean structural menu
     const skipList = [
-      'index.md', 'contents.md', 'public', 'images', 'connect.md'
+      'index.md', 'contents.md', 'public', 'images', 'connect.md', 'about.md'
     ];
     if (file.startsWith('.') || skipList.includes(file)) continue;
     
@@ -127,7 +127,7 @@ export default withPwa(defineConfig({
       next: 'Next Concept'
     },
     footer: {
-      message: 'Licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-ND 4.0</a> · <a href="https://bumps.app" target="_blank" rel="noopener noreferrer">BUMPS® Platform</a> · <a href="/connect">Contact</a> · <a href="https://bumps.app/terms" target="_blank" rel="noopener noreferrer">Terms</a> · <a href="https://bumps.app/privacy" target="_blank" rel="noopener noreferrer">Privacy</a>',
+      message: 'Licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-ND 4.0</a> · <a href="/about">About</a> · <a href="https://bumps.app" target="_blank" rel="noopener noreferrer">BUMPS® Platform</a> · <a href="/connect">Contact</a> · <a href="https://bumps.app/terms" target="_blank" rel="noopener noreferrer">Terms</a> · <a href="https://bumps.app/privacy" target="_blank" rel="noopener noreferrer">Privacy</a>',
       copyright: '© 2026 Bumpconductor B.V. All rights reserved. BUMPS® is a registered trade mark of Bumpconductor B.V. in the EU, UK, and Benelux. BUMPONOMICS® is a registered trade mark of Bumpconductor B.V. in the EU and UK. BUMPS Big Unsolved Meaningful Problems worth Solving™ and Big UnTransformed Meaningful Problematic Situations™ are trade marks of Bumpconductor B.V. Created by Ken Carroll.'
     },
     nav: [
@@ -140,6 +140,7 @@ export default withPwa(defineConfig({
       { text: 'Appendix', link: '/06-appendix/00-appendix-summary' },
       { text: 'Ontology Atlas', link: '/06-appendix/04-ontology-atlas/00-ontology-atlas-summary' },
       { text: 'Table of Contents', link: '/contents' },
+      { text: 'About', link: '/about' },
       { text: 'Contact', link: '/connect' }
     ],
     sidebar: getSidebar(path.resolve(__dirname, '../'))

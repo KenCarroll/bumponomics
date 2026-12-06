@@ -154,6 +154,9 @@ function hasActiveChild(items) {
       
       <!-- Quiet Navigation Footer -->
       <div class="drawer-footer">
+        <a href="/about" @click="toggleDrawer" class="drawer-footer-link" :class="{ 'is-active': isActive('/about') }">
+          About
+        </a>
         <a href="/connect" @click="toggleDrawer" class="drawer-footer-link" :class="{ 'is-active': isActive('/connect') }">
           Contact
         </a>
@@ -471,6 +474,9 @@ details[open] .nested-summary::before {
 .drawer-footer {
   padding: 14px 24px;
   border-top: 1px solid var(--vp-c-divider);
+  display: flex;
+  align-items: center;
+  gap: 20px;
 }
 
 .drawer-footer-link {
