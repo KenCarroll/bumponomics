@@ -14,6 +14,7 @@ import ProofOfProblem from './components/ProofOfProblem.vue'
 import SystemContextDiagram from './components/SystemContextDiagram.vue'
 import OvershootCollapseDiagram from './components/OvershootCollapseDiagram.vue'
 import MermaidDiagram from './components/MermaidDiagram.vue'
+import ContactCards from './components/ContactCards.vue'
 import './style.css'
 
 export default {
@@ -34,5 +35,6 @@ export default {
     app.component('SystemContextDiagram', SystemContextDiagram)
     app.component('OvershootCollapseDiagram', OvershootCollapseDiagram)
     app.component('MermaidDiagram', MermaidDiagram)
+    app.component('ContactCards', ContactCards)
   }
 }

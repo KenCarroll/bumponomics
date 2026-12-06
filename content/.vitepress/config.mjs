@@ -84,8 +84,8 @@ function getSidebar(dir, basePath = '') {
 }
 
 export default withPwa(defineConfig({
-  title: "BUMPONOMICS™",
-  description: "The Playbook for Turbulent Worlds",
+  title: "BUMPONOMICS®",
+  description: "An Economy Built to Heal Itself — A New Economic Theory",
   lastUpdated: true,
   head: [
     ['link', { rel: 'icon', href: '/bumps-logo.svg', type: 'image/svg+xml' }],
@@ -127,22 +127,13 @@ export default withPwa(defineConfig({
       next: 'Next Concept'
     },
     footer: {
-      message: 'This work is licensed under a CC BY-NC-ND 4.0 International License.',
-      copyright: '© 2026 Bumpconductor BV. BUMPONOMICS™ and BUMPS™ are official trademarks. Created by Ken Carroll.'
+      message: 'Licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-ND 4.0</a> · <a href="https://bumps.app" target="_blank" rel="noopener noreferrer">BUMPS® Platform</a> · <a href="/connect">Contact</a> · <a href="https://bumps.app/terms" target="_blank" rel="noopener noreferrer">Terms</a> · <a href="https://bumps.app/privacy" target="_blank" rel="noopener noreferrer">Privacy</a>',
+      copyright: '© 2026 Bumpconductor B.V. All rights reserved. BUMPS® is a registered trade mark of Bumpconductor B.V. in the EU, UK, and Benelux. BUMPONOMICS® is a registered trade mark of Bumpconductor B.V. in the EU and UK. BUMPS Big Unsolved Meaningful Problems worth Solving™ and Big UnTransformed Meaningful Problematic Situations™ are trade marks of Bumpconductor B.V. Created by Ken Carroll.'
     },
     nav: [
       { text: 'Home', link: '/' },
-      { text: 'Introduction', link: '/00-introduction' },
-      {
-        text: 'The Book',
-        items: [
-          { text: 'Part I — The Core SPAR Loop (Ch. 1–4)', link: '/01-core-spar-loop/00-part-1-summary' },
-          { text: 'Part II — TRADES & GIVE (Ch. 5–7)', link: '/02-trades-and-give/00-part-2-summary' },
-          { text: 'Part III — Compasses, Forces & Emergence (Ch. 8–10)', link: '/03-compasses-forces-emergence/00-part-3-summary' },
-          { text: 'Part IV — Micro, Meso & Macro Playbooks (Ch. 11–14)', link: '/04-playbooks/00-part-4-summary' },
-          { text: 'Part V — Human + AI Centaur Governance (Ch. 15)', link: '/05-centaur-governance/00-part-5-summary' }
-        ]
-      },
+      { text: 'Part I: The Situation', link: '/01-the-economic-situation/00-part-1-summary' },
+      { text: 'Appendix', link: '/06-appendix/00-appendix-summary' },
       { text: 'Ontology Atlas', link: '/06-appendix/04-ontology-atlas/00-ontology-atlas-summary' },
       { text: 'Table of Contents', link: '/contents' },
       { text: 'Connect', link: '/connect' }

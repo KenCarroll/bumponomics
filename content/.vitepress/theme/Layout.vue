@@ -289,18 +289,22 @@ function toggleTheme() {
 .right-drawer {
   position: fixed;
   top: 0;
-  right: -320px;
-  width: 320px;
+  right: 0;
+  transform: translateX(100%);
+  visibility: hidden;
+  width: min(320px, 90vw);
   height: 100vh;
   background: var(--vp-c-bg);
-  box-shadow: -4px 0 20px rgba(0,0,0,0.1);
-  transition: right 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+  box-shadow: none;
+  transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1), visibility 0.3s ease;
   z-index: 101;
   display: flex;
   flex-direction: column;
 }
 .right-drawer.open {
-  right: 0;
+  transform: translateX(0);
+  visibility: visible;
+  box-shadow: -4px 0 20px rgba(0,0,0,0.12);
 }
 
 .drawer-header {

@@ -1,5 +1,11 @@
 /* Custom VitePress Overrides for Bumponomics */
 
+html,
+body {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
 
 
 /* Move the logo to the left of the text on desktop */
@@ -188,4 +194,30 @@
   margin-top: 1.5rem !important;
   padding-top: 0 !important;
 }
+
+/* Mobile-first navbar ergonomics: prevent horizontal overflow at 360px-390px */
+@media (max-width: 480px) {
+  .VPNavBar .wrapper {
+    padding: 0 10px !important;
+  }
+  .VPNavBarTitle .title {
+    font-size: 13.5px !important;
+    gap: 4px !important;
+  }
+  .VPNavBarTitle .logo {
+    height: 20px !important;
+    margin-right: 4px !important;
+  }
+  .VPNavBarSearch {
+    padding-left: 4px !important;
+  }
+  .DocSearch-Button,
+  .VPNavBarSearchButton {
+    padding: 0 6px !important;
+  }
+  .VPNavBarHamburger {
+    width: 34px !important;
+  }
+}
+
 

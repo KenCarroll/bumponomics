@@ -2,7 +2,7 @@
   <div class="triad-container">
     <div class="triad-header">
       <span class="triad-badge">Changing the Conversation</span>
-      <p class="triad-lead">In Bumponomics, problem transformation becomes our:</p>
+      <p class="triad-lead">In BUMPONOMICS, problem transformation becomes our:</p>
     </div>
 
     <div class="triad-grid">
@@ -21,7 +21,7 @@
           <h3 class="card-title">Focus</h3>
           <span class="card-num">01</span>
         </div>
-        <p class="card-desc">Problems concentrate our attention on what matters</p>
+        <p class="card-desc">Problems concentrate our attention on what truly matters.</p>
       </div>
 
       <!-- Card 2: Fuel -->
@@ -35,7 +35,7 @@
           <h3 class="card-title">Fuel</h3>
           <span class="card-num">02</span>
         </div>
-        <p class="card-desc">Problems mobilise our time, energy, and resources to take action</p>
+        <p class="card-desc">Problems mobilise our time, energy, and resources into action.</p>
       </div>
 
       <!-- Card 3: Future -->
@@ -98,7 +98,7 @@
   box-sizing: border-box;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 960px) {
   .triad-grid {
     grid-template-columns: 1fr;
     gap: 0.85rem;
@@ -115,12 +115,7 @@
   flex-direction: column;
   min-width: 0;
   box-sizing: border-box;
-  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-}
-
-.triad-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 10px 24px -4px rgba(0, 0, 0, 0.08);
+  transition: border-color 0.2s ease;
 }
 
 .focus-card:hover {
