@@ -132,12 +132,9 @@ export default withPwa(defineConfig({
     },
     nav: [
       { text: 'Home', link: '/' },
-      { text: '1. The Situation', link: '/01-the-situation' },
-      { text: '2. Problems', link: '/02-problems' },
-      { text: '3. Transforming Economics', link: '/03-transforming-economics/00-transforming-economics-summary' },
-      { text: '4. BUMPONOMICS', link: '/04-bumponomics/00-bumponomics-summary' },
-      { text: '5. The Outcomes', link: '/05-the-outcomes' },
+      { text: 'Part I: Core SPAR Loop', link: '/01-core-spar-loop/00-part-1-summary' },
       { text: 'Ontology Atlas', link: '/06-appendix/04-ontology-atlas/00-ontology-atlas-summary' },
+      { text: 'Appendix', link: '/06-appendix/00-appendix-summary' },
       { text: 'Table of Contents', link: '/contents' },
       { text: 'Connect', link: '/connect' }
     ],

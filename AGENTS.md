@@ -1,89 +1,79 @@
 # 🚨 BUMPOnomics AI Directives & Governance
 
 ## 1. Role & Context
-- **Role**: You are helping author a new economic system based on problem transformation.
-- **Purpose**: Assist the author in drafting, refining, and maintaining the *Bumponomics* book, website, and ontology. You are an assistant and editor; the author retains total vision and editorial authority.
+- **Role**: You are helping author *Bumponomics* — a practical, ontology-driven economic playbook grounded in `@bumps/ontology@4.1.0` and the **SPAR** framework (*Situations, Problems, Actions, Results, Review, Iterate until Negligible Gains*).
+- **Purpose**: Assist the author in drafting, refining, and maintaining the *Bumponomics* book, website (`www.bumponomics.com`), and Living Ontology Atlas. You are an assistant and editor; the author retains total vision and editorial authority.
 
 ---
 
 ## 2. Language & Tone
-- **Simple CEFR A1/A2 Language by Default**: Write in clear, simple, and direct language that anyone can easily read.
-- **Clear & Brief**: Keep sentences concise, punchy, and to the point. Avoid fluff and filler.
-- **Zero Unnecessary Jargon**: Avoid academic jargon, corporate buzzwords, and overly complex prose. Speak plainly.
+- **Plain, Vivid CEFR B1/B2 English**: Write in clear, natural, vivid English that any thoughtful reader can follow easily — accessible, direct, and rich enough for real-world stories and systemic nuance.
+- **Clear & Punchy**: Keep prose crisp and active (~900–1,500 words per chapter). Avoid fluff, filler, academic stiffness, and corporate buzzwords.
+- **Invisible Scaffolding**: Let the SPAR loop and `@bumps/ontology@4.1.0` grammar govern the causal structure under the hood. Never dump raw schema tables into narrative prose — link directly to the [Living Ontology Atlas](./content/06-appendix/04-ontology-atlas/00-ontology-atlas-summary.md) for formal definitions.
 
 ---
 
 ## 3. Directives & Grounding
-- **Zero External Frameworks or Academic Bias**: Do not import outside consulting models, external academic frameworks, or unrelated philosophical theories.
-- **Rely Solely on Author Context & Native BUMPS**: Base all content strictly on the author's verified text, explicit prompt instructions, and native concepts from `content/` and `bumps.app`.
-- **Zero Creative Fabrication (Anti-Hallucination)**: Never invent origin stories, personal anecdotes, family folklore, or historical parables. If backstory is needed, it must come verbatim from the author.
-- **Verbatim Reporting**: When summarizing updates or proposing edits, cite actual file contents and verbatim excerpts. Do not use creative paraphrasing.
+- **Native `@bumps/ontology@4.1.0` Grounding**: Base all terminology, concepts, and diagnostic lenses strictly on the author's verified text and `@bumps/ontology@4.1.0` (`SPAR`, `TRADES`, `4D Severity`, `GIVE`, `Compasses`, `Trends/Forces`, `Emergence`, `BUMPSKILL_LENSES`, `GRAPH_LENS_PROJECTIONS`).
+- **Zero Legacy Terminology**: The **SPAR** framework has superseded **PTO**. Never use retired `TEA` / `teaCommitment` or legacy lifecycle labels (`start`, `grow`, `peak`, `stagnate`, `decline`, `end`) in new or generated content.
+- **Zero Creative Fabrication (Anti-Hallucination)**: Never invent origin stories, personal anecdotes, family folklore, or historical parables. Author-specific anchor stories (such as the pine staircase, Dutch Works Councils / WOR, and Broadband Forum) must come verbatim from the author before being woven into chapters.
+- **Verbatim Reporting**: When summarizing updates or proposing edits, cite actual file contents and verbatim excerpts.
 
 ---
 
 ## 4. Canonical Nomenclature & Trademarks
-- **Primary Registered Trademark**: **Big Unsolved Meaningful Problems worth Solving®**
+- **Primary Registered Trademark**: **Big Unsolved Meaningful Problems worth Solving®** (`BUMPS®`)
 - **Systemic Realization**: **Big UnTransformed Meaningful Problematic Situations™**
+- **Book & Framework**: **BUMPONOMICS™** / **BUMPSPARRING**
 - **No Invented Acronyms**: The acronym BUMPS has strict, legally protected meanings. Never generate alternative or humorous expansions.
 - **No Euphemistic Softening**: Never soften "problem" into corporate euphemisms like *"challenges"*, *"learning opportunities"*, or *"areas for growth"*. Call a problem a problem.
 - **Problems Are NOT Exclusively "Friction Points" (Anti-Leading Mechanical Metaphors)**:
-  - Do not conflate or reduce problems to "friction" or "friction points". Friction is merely one possible characteristic or symptom of certain physical problems, not an ontological definition of a problem itself.
-  - Never impose physical or mechanical metaphors (such as *friction*, *momentum*, *inertia*, or *pressure*) as the universal default lens across human, social, cognitive, or economic systems.
-  - When describing systemic breakdowns, anchor on neutral, foundational terms: *"observable conditions"*, *"unaddressed needs"*, *"problematic situations"*, *"structural voids"*, *"constraints"*, *"dilemmas"*, or *"emergent evolutionary boundaries"*.
-  - Physical and mechanical terms remain completely valid in engineering, logistics, and material systems where they describe literal physical phenomena. Call a problem a problem.
+  - Do not conflate or reduce problems to "friction" or "friction points".
+  - Anchor systemic breakdowns in neutral, foundational terms: *"observable conditions"*, *"unaddressed needs"*, *"problematic situations"*, *"structural voids"*, *"constraints"*, *"dilemmas"*, or *"emergent boundaries"*.
+  - Physical and mechanical terms remain valid in engineering, logistics, and material systems where they describe literal physical phenomena.
 
 ---
 
 ## 5. Quality & Verification Gates
+- **Deterministic Ontology Sync**: Run `npm run generate:ontology` whenever `@bumps/ontology` updates so the Living Ontology Atlas and downloadable W3C artifacts (`bumps-context.jsonld`, `bumps-ontology.ttl`) never drift.
 - **Automated Governance Linting**: All content and code must pass `npm run test:governance` before staging or committing.
-- **Rule 8 — Mandatory Empirical Verification**: Verify changes with a clean production build (`npx vitepress build content`) and inspect output files. Never declare completion on theory alone.
+- **Rule 8 — Mandatory Empirical Verification**: Verify changes with a clean production build (`npm run build`) and inspect built output files. Never declare completion on theory alone.
 - **Rule 9 — Process Hygiene & Resource Protection**: To protect Mac memory (8GB RAM bounds), run `pkill -f "vue-tsc" || true` before and after test/build tasks, and never leave orphaned background worker processes.
-- **Rule 37 — Ephemeral Prompt Lifecycle & Scratchpad-First Verification Gate**: Before outputting any prompt in chat, markdown artifacts, or delivering to another repository:
-  - (a) **Scratchpad-First Mandate**: Authoring agents MUST write prompt drafts to `scratch/temp_prompt.md` (which is strictly gitignored).
-  - (b) **Mechanical Verification**: Run `npm run prompt:verify scratch/temp_prompt.md` to guarantee 0 parameter discrepancies, 0 domain mismatches, 0 banned tokens (`pov*`, `_to_`, `contentNode`), and achieve a score of **100/100** before handoff.
-  - (c) **Mandatory Terminal Proof**: Agents are strictly forbidden from outputting prompts in chat or artifacts without embedding the literal terminal output of `npm run prompt:verify` showing the 100/100 score.
-  - (d) **Scratchpad Cleanup**: Once verified and output, delete the temporary scratchpad file (`rm scratch/temp_prompt.md`).
-  - (e) **4-Backtick Raw Transport Protocol**: When outputting prompts in chat, authoring agents MUST wrap the entire deliverable in a 4-backtick ````markdown ... ```` block to prevent chat UI markdown renderers from stripping heading hashes (`###`) and code fences on copy-paste.
-- **The Boy Scout Rule**: Leave every file cleaner, clearer, and more grounded than you found it.
+- **Rule 37 — Ephemeral Prompt Lifecycle & Scratchpad-First Verification Gate**: Before outputting any cross-repo prompt, draft to `scratch/temp_prompt.md`, verify with `npm run prompt:verify scratch/temp_prompt.md` (100/100), embed literal terminal proof, clean up the scratchpad, and wrap in a 4-backtick block.
+- **Incremental Editorial Batches**: Draft Layer B chapters in small, reviewable batches (`<= 3` chapters per pass) so the author can review voice and tone before publishing.
 
 ---
 
-## 6. Architectural Delivery: The Fractal PTO Directed Graph
-- **The Book as a Coherent Directed Graph**: The manuscript is governed by causal loops. The entire book represents a single **Macro PTO** (The Default Extractive OS as the Problem &rarr; BUMPONOMICS ontology and agency as the Transformation &rarr; GIVE and systemic fitness as the Outcome). Each chapter contains multiple **Meso and Micro PTO cycles** (Problematic situation &rarr; Transformation strategy &rarr; Outcome pros/cons & feedback loops).
-- **Invisible Scaffolding (Crucial Editorial Rule)**: The fractal PTO graph is our internal architectural discipline—**it must NOT be mechanically signposted to the reader**. 
-  - Do not clutter chapters with rigid labels or clinical headers (e.g., never write *"Micro-PTO 1: Problem Node"* or *"Outcome Node"*).
-  - This is a serious proposal for how humans think, organise, and act—not a novel or crime thriller. The prose must remain lucid, authoritative, and direct. The PTO engine operates under the hood to ensure rigorous causal continuity and practical clarity without clinical boilerplate.
-- **Causal Momentum**: Every chapter and section must have causal momentum. The outcome of one problematic situation or intervention naturally creates the practical environment and choices for the next, keeping the logical progression seamless.
+## 6. Canonical Book Architecture (SPAR Edition — Parts I–V, Chapters 1–15)
+
+- **Introduction — No Problem, No Progress** (`content/00-introduction.md`)
+- **Part I — The Core SPAR Loop** (`content/01-core-spar-loop/`)
+  - Chapter 1: **Situations & Perspectives**
+  - Chapter 2: **Problems & 4D Severity**
+  - Chapter 3: **Actions, Solutions & Results**
+  - Chapter 4: **Review & Iterate Until Negligible Gains (ING)**
+- **Part II — Bumponomics: TRADES & GIVE** (`content/02-trades-and-give/`)
+  - Chapter 5: **Every Move Is a TRADE**
+  - Chapter 6: **Beyond the Single Bottom Line**
+  - Chapter 7: **GIVE & Progress Traps**
+- **Part III — Compasses, Forces & Emergence** (`content/03-compasses-forces-emergence/`)
+  - Chapter 8: **User & Space Compasses**
+  - Chapter 9: **Trends & Forces**
+  - Chapter 10: **Parts, Participants, Attributes & Emergence**
+- **Part IV — Micro, Meso & Macro Playbooks** (`content/04-playbooks/`)
+  - Chapter 11: **Micro — Personal & Family Life**
+  - Chapter 12: **Meso — Entrepreneurs, Problem-Organised Businesses & Boards**
+  - Chapter 13: **Meso — Co-Determination & Coalitions**
+  - Chapter 14: **Macro — Urban Planning & National Bumpscapes**
+- **Part V — Human + AI Centaur Governance** (`content/05-centaur-governance/`)
+  - Chapter 15: **Human Sovereignty in an AI Era**
+- **Appendix** (`content/06-appendix/`)
+  - The Standing Open Challenge
+  - The Six BUMPS Response Classes
+  - The WHO'S Framework
+  - Living Ontology Atlas (Auto-Generated from `@bumps/ontology@4.1.0`)
 
 ---
 
-## 7. Canonical Numbering & Structural Hierarchy Rules
-
-- **Decimal Hierarchical Standard**: All book parts, chapters, sub-chapters, and sections must adhere to a strict decimal numbering standard:
-  - **Level 1 (Part / Macro-PTO)**: Single integer representing the core PTO movement.
-    - `1. The Situation` (Problematic Situation / P)
-    - `2. Problems` (Emerging Breakdowns & Evolutionary Pressures)
-    - `3. Transforming Economics` (Response Strategies / T)
-    - `4. BUMPONOMICS` (Living Architecture & Engine)
-    - `5. The Outcomes` (Outcomes & Scoreboard / O)
-  - **Level 2 (Sub-Chapter / Meso-PTO)**: Decimal number (`X.Y`) representing a distinct modular concept:
-    - Chapter 1: `1.1 The Dominant Economic System`, `1.2 Actors, Perspectives, and Desired Outcomes (OOSIWID)`, `1.3 The Economic System in Context`.
-    - Chapter 2: `2.1 Ecological Carrying-Capacity Breach`, `2.2 Human Bandwidth & Demographic Collapse`, `2.3 Financialization & Debt Decoupling`, `2.4 Cognitive Automation & Machine Disruption`, `2.5 Geopolitical Rivalry & Global Commons Paralysis`, `2.6 Evolutionary Pressures: Why Dominant Systems Get Out-Performed`.
-    - Chapter 3: `3.1 The Nature of Problems`, `3.2 WHO'S R-ARSED`, `3.3 Mapping Economic History`, `3.4 The Dual Dynamic (Dissolve to Solve)`.
-    - Chapter 4: `4.1 Planet (Places & Spaces)`, `4.2 Participants (People & Organizations)`, `4.3 Organising for Action`, `4.4 Progress (The Engine of Transformation)`.
-    - Chapter 5: `5.1 The Balance Sheet of Dissolution`, `5.2 Avoiding Progress Traps`, `5.3 The New Scoreboard (GIVE over GDP)`, `5.4 Future Horizons`.
-  - **Level 3 (Section / Micro-PTO)**: Two decimals (`X.Y.Z`) for specific breakdowns:
-    - `1.2.1 Personal Level (Micro)`
-    - `1.2.2 Organizational Level (Meso)`
-    - `1.2.3 Societal & Planetary Level (Macro)`
-  - **Level 4 (Detailed Points)**: Descriptive unnumbered bold points or subheadings (e.g. `*The Frontline Worker*`). Never use 4-tier numbers (never write `1.3.1.1`).
-- **Predictable Continuity**: Never invent alternate schemes (e.g. Roman numerals, arbitrary letters, or un-numbered floating chapters). The hierarchy must remain consistent across markdown files, sidebar navigation, and the table of contents.
-- **Mandatory Automated Renumbering on Refactoring**: Whenever creating, splitting, editing, or deleting sections or chapters, the agent MUST immediately audit and sequentially renumber all downstream sibling and child headings (`X.Y` and `X.Y.Z`) within affected files, and synchronize all updates across sidebar navigations, chapter summary landing pages, and `content/contents.md`. Never leave unnumbered headings or broken sequence gaps.
-
----
-
-## 8. The Rule of Three (Cognitive Bandwidth Directive)
-- **Protect Human Cognitive Bandwidth**: To prevent cognitive overload and maintain intuitive clarity, every page, chapter, sub-chapter, and section should be structured around a triad ("Rule of Three") of core concepts, pillars, or movements wherever feasible.
-- **Triadic Chunking**: Anchor complex systemic dynamics in clean 3-part models (e.g., Focus / Fuel / Future; LUMPS / BUMPS / HUMPS; Disadvantage / Dysfunction / Demise; Swarms / WoO / SoO; Problem / Transformation / Outcome).
-- **Concise Scaffolding**: Avoid sprawling lists that exceed biological working memory limits. Group detailed sub-points under three primary pillars.
-
+## 7. The Rule of Three (Cognitive Bandwidth Directive)
+- **Protect Human Cognitive Bandwidth**: Structure sections and conceptual groupings around clean triads wherever natural, avoiding sprawling lists that exceed working memory limits.

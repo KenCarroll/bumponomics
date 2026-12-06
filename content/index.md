@@ -9,7 +9,7 @@ layout: home
 hero:
   name: "BUMPONOMICS"
   text: "The Economics of Progress"
-  tagline: "A scalable, practical playbook to help individuals, organizations, and societies transform their problems into progress.<br><br><span class='version-stamp'>version: October 2026 <span class='version-tooltip' data-text='Bumponomics is under continuous development!'><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22' width='22' height='22' fill='currentColor'><path d='M13,9H11V7H13M13,17H11V11H13M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2Z' /></svg></span></span>"
+  tagline: "A scalable, practical playbook to help individuals, organizations, and societies transform their problems into progress.<br><br><span class='version-stamp'>version: December 2026 · @bumps/ontology v4.1.0 <span class='version-tooltip' data-text='Bumponomics is under continuous development!'><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22' width='22' height='22' fill='currentColor'><path d='M13,9H11V7H13M13,17H11V11H13M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2Z' /></svg></span></span>"
   image:
     src: /bumps-logo.svg
     alt: BUMPS Logo
@@ -38,7 +38,7 @@ This is a fundamentally optimistic approach to progress. It acknowledges the man
 BUMPONOMICS will change how you think, decide, and act. And it will drastically improve your ability to make progress and succeed.
 
 <div class="bottom-cta-wrap">
-  <a href="/01-the-situation" class="bottom-brand-btn"><svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24"><path fill="currentColor" d="M19 2L14 6.5V17.5L19 13V2M6.5 5C4.55 5 2.45 5.4 1 6.5V21.16C1 21.41 1.25 21.66 1.5 21.66C1.6 21.66 1.65 21.59 1.75 21.59C3.1 20.94 5.05 20.5 6.5 20.5C8.45 20.5 10.55 20.9 12 22C13.35 21.15 15.8 20.5 17.5 20.5C19.15 20.5 20.85 20.81 22.25 21.56C22.35 21.61 22.4 21.59 22.5 21.59C22.75 21.59 23 21.34 23 21.09V6.5C22.4 6.05 21.75 5.75 21 5.5V19C19.9 18.65 18.7 18.5 17.5 18.5C15.8 18.5 13.35 19.15 12 20V6.5C10.55 5.4 8.45 5 6.5 5Z" /></svg> Enter Bumponomics &rarr;</a>
+  <a href="/01-core-spar-loop/00-part-1-summary" class="bottom-brand-btn"><svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24"><path fill="currentColor" d="M19 2L14 6.5V17.5L19 13V2M6.5 5C4.55 5 2.45 5.4 1 6.5V21.16C1 21.41 1.25 21.66 1.5 21.66C1.6 21.66 1.65 21.59 1.75 21.59C3.1 20.94 5.05 20.5 6.5 20.5C8.45 20.5 10.55 20.9 12 22C13.35 21.15 15.8 20.5 17.5 20.5C19.15 20.5 20.85 20.81 22.25 21.56C22.35 21.61 22.4 21.59 22.5 21.59C22.75 21.59 23 21.34 23 21.09V6.5C22.4 6.05 21.75 5.75 21 5.5V19C19.9 18.65 18.7 18.5 17.5 18.5C15.8 18.5 13.35 19.15 12 20V6.5C10.55 5.4 8.45 5 6.5 5Z" /></svg> Enter Bumponomics &rarr;</a>
   <a href="/contents" class="bottom-toc-link">Contents &rarr;</a>
 </div>
 
