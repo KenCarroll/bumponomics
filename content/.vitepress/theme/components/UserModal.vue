@@ -1,5 +1,6 @@
 <script setup>
 import { ref } from 'vue'
+import { useData } from 'vitepress'
 import { 
   currentUser, 
   authLoading, 
@@ -12,6 +13,18 @@ import {
   logoutUser 
 } from '../firebase.js'
 import { bookmarks } from '../bookmarks.js'
+import PwaInstallButton from './PwaInstallButton.vue'
+
+const { isDark } = useData()
+
+function toggleTheme() {
+  isDark.value = !isDark.value
+  if (isDark.value) {
+    document.documentElement.classList.add('dark')
+  } else {
+    document.documentElement.classList.remove('dark')
+  }
+}
 
 defineProps({
   isOpen: {
@@ -102,7 +115,7 @@ function handleOpenBookmarks() {
         <!-- Unauthenticated View -->
         <div v-if="!currentUser" class="auth-box">
           <div class="modal-brand-badge">
-            <span class="pwa-dot"></span> BUMPONOMICS™ Reader Account
+            <span class="pwa-dot"></span> BUMPONOMICS® Reader Hub
           </div>
           <h2 class="modal-title">Sign in to BUMPONOMICS</h2>
           <p class="modal-desc">
@@ -260,12 +273,28 @@ function handleOpenBookmarks() {
           </div>
 
           <div class="profile-actions">
-            <button class="action-btn-secondary" @click="handleOpenBookmarks">
-              🔖 View Bookmarks
-            </button>
             <button class="action-btn-danger" @click="handleSignOut">
               Sign Out
             </button>
+          </div>
+        </div>
+
+        <!-- Reader Tools & Preferences (Shared for Guest & Signed-in Readers) -->
+        <div class="reader-preferences">
+          <div class="prefs-heading">Reading Tools &amp; Preferences</div>
+          <div class="prefs-list">
+            <button type="button" class="pref-row-btn" @click="handleOpenBookmarks">
+              <span class="pref-label">Saved Bookmarks</span>
+              <span class="pref-meta">
+                <span v-if="bookmarks.length" class="pref-badge">{{ bookmarks.length }}</span>
+                <span v-else class="pref-value">None yet</span>
+              </span>
+            </button>
+            <button type="button" class="pref-row-btn" @click="toggleTheme">
+              <span class="pref-label">Appearance</span>
+              <span class="pref-value">{{ isDark ? 'Dark Mode' : 'Light Mode' }}</span>
+            </button>
+            <PwaInstallButton />
           </div>
         </div>
       </div>
@@ -685,5 +714,69 @@ function handleOpenBookmarks() {
 
 .action-btn-danger:hover {
   background: rgba(239, 68, 68, 0.08);
+}
+
+/* Reader Tools & Preferences */
+.reader-preferences {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid var(--vp-c-divider, #e2e8f0);
+}
+
+.prefs-heading {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--vp-c-text-3, #94a3b8);
+  margin-bottom: 10px;
+}
+
+.prefs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pref-row-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--vp-c-bg-mute, #f8fafc);
+  border: 1px solid var(--vp-c-divider, #e2e8f0);
+  color: var(--vp-c-text-1, #0f172a);
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.pref-row-btn:hover {
+  border-color: var(--vp-c-brand-1, #10b981);
+  background: var(--vp-c-bg-soft, #f1f5f9);
+}
+
+.pref-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pref-value {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--vp-c-text-2, #64748b);
+}
+
+.pref-badge {
+  background: #f59e0b;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 1px 7px;
+  border-radius: 10px;
 }
 </style>

@@ -7,12 +7,11 @@ import UserAuthButton from './components/UserAuthButton.vue'
 import BookmarkButton from './components/BookmarkButton.vue'
 import BookmarksModal from './components/BookmarksModal.vue'
 import ChapterInteractions from './components/ChapterInteractions.vue'
-import PwaInstallButton from './components/PwaInstallButton.vue'
 import { currentUser, initFirebase } from './firebase.js'
-import { initBookmarks, syncBookmarksWithUser, bookmarks } from './bookmarks.js'
+import { initBookmarks, syncBookmarksWithUser } from './bookmarks.js'
 
 const { Layout } = DefaultTheme
-const { theme, isDark } = useData()
+const { theme } = useData()
 const route = useRoute()
 const isDrawerOpen = ref(false)
 const isBookmarksModalOpen = ref(false)
@@ -70,16 +69,6 @@ function hasActiveChild(items) {
   if (!items) return false
   return items.some(i => isActive(i.link) || hasActiveChild(i.items))
 }
-
-function toggleTheme() {
-  isDark.value = !isDark.value
-  // Force adding/removing dark class to HTML
-  if (isDark.value) {
-    document.documentElement.classList.add('dark')
-  } else {
-    document.documentElement.classList.remove('dark')
-  }
-}
 </script>
 
 <template>
@@ -114,15 +103,10 @@ function toggleTheme() {
       </div>
       
       <div class="drawer-content">
-        <div class="drawer-section-label">Navigation</div>
+        <div class="drawer-section-label">Contents</div>
         <div class="drawer-top-actions">
           <a href="/" @click="toggleDrawer" class="drawer-standalone-link" :class="{ 'is-active': isHome }">Home</a>
           <a href="/contents" @click="toggleDrawer" class="drawer-standalone-link" :class="{ 'is-active': isActive('/contents') }">Table of Contents</a>
-          <a href="/connect" @click="toggleDrawer" class="drawer-standalone-link" :class="{ 'is-active': isActive('/connect') }">Contact &amp; Ecosystem</a>
-          <button class="drawer-bookmark-btn" @click="() => { toggleDrawer(); openBookmarks(); }">
-            <span>Saved Bookmarks</span>
-            <span v-if="bookmarks.length" class="drawer-badge">{{ bookmarks.length }}</span>
-          </button>
         </div>
 
         <div class="drawer-section-label">The Book</div>
@@ -165,13 +149,11 @@ function toggleTheme() {
         </template>
       </div>
       
-      <!-- Bottom Appearance Switcher & PWA Install -->
+      <!-- Quiet Navigation Footer -->
       <div class="drawer-footer">
-        <button class="theme-toggle" @click="toggleTheme">
-          <span v-if="isDark">Light Mode</span>
-          <span v-else>Dark Mode</span>
-        </button>
-        <PwaInstallButton />
+        <a href="/connect" @click="toggleDrawer" class="drawer-footer-link" :class="{ 'is-active': isActive('/connect') }">
+          Contact &amp; Ecosystem
+        </a>
       </div>
     </div>
   </Teleport>
@@ -362,39 +344,8 @@ function toggleTheme() {
 .drawer-top-actions {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 8px;
   margin-bottom: 24px;
-}
-
-.drawer-bookmark-btn {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  width: 100%;
-  padding: 10px 12px;
-  border-radius: 8px;
-  background: var(--vp-c-bg-mute, rgba(0, 0, 0, 0.04));
-  border: 1px solid var(--vp-c-divider, rgba(0, 0, 0, 0.1));
-  font-weight: 700;
-  font-size: 13px;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  color: var(--vp-c-text-1);
-  cursor: pointer;
-  transition: all 0.2s;
-}
-
-.drawer-bookmark-btn:hover {
-  border-color: #f59e0b;
-  background: rgba(245, 158, 11, 0.08);
-}
-
-.drawer-badge {
-  background: #f59e0b;
-  color: white;
-  font-size: 11px;
-  padding: 2px 7px;
-  border-radius: 10px;
 }
 
 .drawer-standalone-link {
@@ -506,29 +457,22 @@ details[open] .nested-summary::before {
 }
 
 .drawer-footer {
-  padding: 16px 20px;
+  padding: 14px 24px;
   border-top: 1px solid var(--vp-c-divider);
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
 }
 
-.theme-toggle {
-  width: 100%;
-  padding: 12px;
-  background: var(--vp-c-bg-mute);
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 8px;
-  color: var(--vp-c-text-1);
-  font-family: inherit;
+.drawer-footer-link {
+  display: block;
   font-size: 14px;
   font-weight: 600;
-  cursor: pointer;
-  transition: background 0.2s, border-color 0.2s;
+  color: var(--vp-c-text-2);
+  text-decoration: none;
+  transition: color 0.2s;
 }
-.theme-toggle:hover {
-  background: var(--vp-c-bg-alt);
-  border-color: var(--vp-c-brand);
+
+.drawer-footer-link:hover,
+.drawer-footer-link.is-active {
+  color: var(--vp-c-brand);
 }
 
 /* ====================================

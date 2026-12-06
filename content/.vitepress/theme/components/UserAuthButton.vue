@@ -3,6 +3,7 @@ import { ref } from 'vue'
 import { currentUser, authLoading } from '../firebase.js'
 import UserModal from './UserModal.vue'
 
+const emit = defineEmits(['open-bookmarks'])
 const showModal = ref(false)
 
 function openModal() {
@@ -20,8 +21,8 @@ function closeModal() {
       type="button"
       class="auth-trigger-btn" 
       @click="openModal" 
-      :title="currentUser ? currentUser.displayName || 'Profile' : 'Sign in'"
-      :aria-label="currentUser ? 'Account and Settings' : 'Sign in'"
+      :title="currentUser ? (currentUser.displayName || 'Account & Preferences') : 'Sign in, bookmarks & preferences'"
+      :aria-label="currentUser ? 'Account and Preferences' : 'Sign in, bookmarks and preferences'"
     >
       <div v-if="authLoading" class="avatar-skeleton"></div>
       <div v-else-if="currentUser" class="user-avatar-badge">
@@ -45,7 +46,7 @@ function closeModal() {
       </div>
     </button>
 
-    <UserModal :is-open="showModal" @close="closeModal" />
+    <UserModal :is-open="showModal" @close="closeModal" @open-bookmarks="emit('open-bookmarks')" />
   </div>
 </template>
 

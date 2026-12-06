@@ -39,47 +39,45 @@ async function installPwa() {
 
 <template>
   <div v-if="canInstall" class="pwa-install-container">
-    <button class="install-pwa-btn" @click="installPwa">
-      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+    <button type="button" class="install-pwa-btn" @click="installPwa">
+      <span class="install-label">Install Offline App</span>
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
         <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
         <polyline points="7 10 12 15 17 10"/>
         <line x1="12" y1="15" x2="12" y2="3"/>
       </svg>
-      <span>Install BUMPONOMICS App</span>
     </button>
   </div>
 </template>
 
 <style scoped>
 .pwa-install-container {
-  padding: 8px 0;
   width: 100%;
 }
 
 .install-pwa-btn {
   display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 8px;
+  justify-content: space-between;
   width: 100%;
-  padding: 10px 14px;
-  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
-  color: white;
-  border: none;
+  padding: 10px 12px;
+  background: var(--vp-c-bg-mute, #f8fafc);
+  color: var(--vp-c-text-1, #0f172a);
+  border: 1px solid var(--vp-c-divider, #e2e8f0);
   border-radius: 8px;
-  font-weight: 700;
-  font-size: 14px;
+  font-weight: 600;
+  font-size: 13.5px;
   cursor: pointer;
-  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
-  transition: transform 0.15s, filter 0.2s;
+  transition: border-color 0.2s, background-color 0.2s, color 0.2s;
 }
 
 .install-pwa-btn:hover {
-  filter: brightness(1.08);
-  transform: translateY(-1px);
+  border-color: var(--vp-c-brand-1, #10b981);
+  background: var(--vp-c-bg-soft, #f1f5f9);
+  color: var(--vp-c-brand-1, #059669);
 }
 
 .install-pwa-btn:active {
-  transform: scale(0.98);
+  transform: scale(0.99);
 }
 </style>
