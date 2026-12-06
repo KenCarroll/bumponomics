@@ -49,8 +49,8 @@ hero:
 </div>
 <div class="shift-row">
 <div class="shift-col-dim">How do we get there?</div>
-<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Patch symptoms after the damage is done while the underlying incentives stay broken.</div>
-<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>Transform today's problems into better problems</strong> through a <strong>self-correcting</strong> system that excels at transforming <strong>itself</strong>, <strong>its participants</strong>, and <strong>its environment</strong>.</div>
+<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Treat problems as "externalities" to push off the books and make go away — patching symptoms only after the damage is done.</div>
+<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>Embrace problems as necessary stepping stones to progress</strong> — turning today's problems into better problems through a self-correcting system. <strong>No problems, no progress.</strong></div>
 </div>
 </div>
 </section>
