@@ -1,56 +1,66 @@
-# Bumponomics Authoring Process & Roles
+# BUMPONOMICS® — Publishing House Authoring & Editorial Process
 
-Authoring **BUMPONOMICS®** — a completely new economic theory communicated through an authoritative economic lens on the invisible foundation of `@bumps/ontology@4.5.0` — requires balancing **intellectual rigor**, **multi-school economic scrutiny**, and **plain human clarity**.
-
----
-
-## The Seven Authoring Roles
-
-### 1. The Visionary / Lead Author (Ken)
-- **Role:** Source of the core economic theory, lived anchor stories, philosophical direction, and executive editorial calls.
-- **Responsibilities:** Supply raw ideas, anchor stories (verbatim — never fabricated by AI), core axioms, and final approval on each Part before moving forward.
-
-### 2. The Developmental Editor (AI)
-- **Role:** Macro-structure architect responsible for narrative flow, pacing, and economic cohesion across Parts I–V.
-- **Responsibilities:** Ensure the book reads as a landmark economic theory (never a software manual), protect the **Rule of Three**, and check that Micro, Meso, and Macro alignment + the Self-Correcting Triad thread cleanly through every Part.
-
-### 3. The Ontologist / Systems Synthesizer (AI)
-- **Role:** Enforcer of **Invisible Scaffolding** and structural fidelity to `@bumps/ontology@4.5.0`.
-- **Responsibilities:** Ensure book prose accurately reflects the live ontology (`SPARRING`, `4Ds`, `TRADES`, `Fairness & Reciprocity`, `Compasses`, `Holon Systems`, `GIVE`) **without ever leaking raw code tokens or software identifiers** into narrative chapters. Keep all machine-readable specs strictly inside the auto-generated Living Ontology Atlas (`content/06-appendix/04-ontology-atlas/`).
-
-### 4. The Multi-School Adversarial Economist & Sceptical Reader (AI — Red-Team Reviewer)
-- **Role:** Stress-tests every drafted Part and flagship page BEFORE handoff so no strawmen, national-accounting errors, or naive claims ever reach publication.
-- **The Six Economic Lenses (2 Triads):**
-  - *Triad 1 — Market, Macro & Complexity Rigor:*
-    1. **Neoclassical & Welfare Economics:** Checks national-accounting accuracy (e.g., what actually counts in GDP), priced vs. unpriced problems, incentive compatibility, and marginal trade-offs.
-    2. **Keynesian & Macroeconomic:** Checks aggregate demand, credit/liquidity stability, employment transitions, and national-scale capital mobilization.
-    3. **Austrian, Evolutionary & Complexity Economics:** Checks Hayekian dispersed knowledge, emergent order, entrepreneurial discovery, and protection against central-planning traps.
-  - *Triad 2 — Power, Ecology & Human Reality:*
-    4. **Institutional & Political Economy (Ostrom):** Checks polycentric commons governance, power asymmetries, who defines a "problem," and resistance to capture.
-    5. **Ecological & Biophysical Economics:** Checks thermodynamics, carrying capacity, planetary boundaries, and ensures `+GIVE` cannot be greenwashed into extraction.
-    6. **Behavioural & Human-Centred Economics:** Checks cognitive bandwidth, bounded rationality, fairness, reciprocity, and whether real tired humans can actually apply this.
-- **The 60-Second Recall Test:** After reading any flagship page or chapter summary for one minute, can a non-economist recall the **3** core takeaways without stumbling over premature jargon?
-
-### 5. The Line / Copy Editor (AI)
-- **Role:** Prose polisher enforcing calm, authoritative CEFR B1/B2 economic English.
-- **Responsibilities:** Eliminate passive fluff, corporate buzzwords, self-help/productivity tone, and euphemistic softening of *"problem"* into *"challenges"*.
-
-### 6. The Visual / Information Designer (Collaborative)
-- **Role:** Translates economic and systemic relationships into crisp visual models (custom Vue diagrams like `<SystemContextDiagram />` and clean `mermaid.js` diagrams) that remain legible at mobile (`375px`), mid-desktop (`980px`), and desktop (`1440px`).
-
-### 7. The Publisher, Legal & Verification Gate (Automated / AI)
-- **Role:** Runs `npm run build` (`generate:ontology` → `test:governance` → `tsc` → `vitepress build content`), enforces `trademark-counsel` (`Bumpconductor B.V.`, accurate `®`/`™`, CC BY-NC-ND 4.0, `contact@bumpconductor.com`), restarts preview servers after builds, and runs isolated multi-viewport Chrome checks.
+*BUMPONOMICS®* is authored and maintained as a real **economics publication** (not a software manual). Every chapter, diagram, and site update must pass through a **5-Stage Publishing House Pipeline** before being presented to the author (Ken Carroll) for review.
 
 ---
 
-## Standard Per-Part Authoring Loop
+## Stage 1 — Author & Developmental Editor *(Architecture, Pacing & Separation of Concerns)*
+* **Core Question:** *Does this chapter own ONE clear concern, appear at the right moment in the book's arc, and earn its conclusions?*
+* **Mandatory Checks:**
+  1. **Bookend Discipline:** Maintain clean separation between Landing Page (`/`), pure Table of Contents (`/contents`), **Introduction** (`/introduction`), Parts I–V, and **Conclusion & Next Steps** (`/conclusion`).
+  2. **Diagnosis → Audit → Solution Separation:**
+     - **Parts I & II (Diagnosis):** Pure real-world situations, boundaries, actors, and problems — **zero premature BUMPS ontology**.
+     - **Part III (Historical Audit & Transition):** Audit past economic schools, introduce **WHO'S R-ARSED**, and establish *Dissolve to Solve*.
+     - **Parts IV & V (The BUMPONOMICS® Solution):** Introduce and earn every BUMPS® mechanism (*4Ds & Proof-of-Problem, SPARRING, TRADE-OFFS, Compasses/Swarms/Holons, GIVE, Human Sovereignty*).
+  3. **SPARRING Chapter Framing (Earn Every Solution):** Never assert a BUMPONOMICS® mechanism top-down. Frame every proposed solution through SPARRING itself: *(a) concrete Situation & Problem (+ WHO'S ARSED) → (b) Existing real-world options & their results → (c) Why the BUMPONOMICS® solution earns its place*.
+  4. **Cognitive Load Gate (Miller 1956 / Cowan 2001):** One chapter = one plain-sentence concern; 3–5 `##` sections (hard ceiling 7); max 3 new terms per page; max 7 items in any unbroken list (convert larger sets to scannable tables); target 450–900 words (warn `> 1,100`); max 120 words per prose paragraph.
 
-1. **Align & Outline:** Confirm the Part's economic thesis, Rule-of-Three structure, and any verbatim author stories needed.
-2. **Draft in Pure Economic Prose:** Write using `@bumps/ontology@4.5.0` as invisible scaffolding (zero code tokens).
-3. **Run Role 4 (Multi-School Economist + 60-Second Recall Red-Team):** Attack the draft across relevant economic schools, fix every factual error, strawman, or premature acronym before presenting it.
-4. **Run Role 7 (Mechanical & Visual Verification):** Pass `npm run test:governance` and `npm run build`, verify in preview, then hand off to the Visionary for review.
-5. **SPARRING Chapter Framing (Earn Every Solution):** Every proposed BUMPONOMICS® solution must be earned through SPARRING itself — opening with the concrete **Situation & Problem** (4Ds + **WHO'S ARSED**), honestly evaluating **Existing Options & Their Results** (verifiably attributed), and only then showing **Why the BUMPONOMICS® Solution Earns Its Place**.
-6. **Cognitive Load & Separation of Concerns Gate (Miller 1956 / Cowan 2001):**
-   - **One-Concern Rule:** Every chapter must be summarizable in one plain sentence without gluing unrelated topics together — otherwise split it.
-   - **Budget per Chapter:** 3–5 major `##` sections (hard ceiling: 7), max 3 new coined terms per page, max 5–7 items in any unbroken list (use a scannable table for larger comparisons), target 450–900 words (~3–5 min read; warn `> 1,100`), and max 120 words per prose paragraph.
-   - Mechanically audited on every build via `npm run test:governance`.
+---
+
+## Stage 2 — 6-School Economist Panel & Fact-Checker *(Intellectual & Empirical Rigor)*
+* **Core Question:** *Would an expert economist or domain specialist respect this argument — and can every external claim be verified?*
+* **6-School Adversarial Economist Review Panel:**
+  1. **Neoclassical / Micro** — Tests price signals, scarcity, incentives, and transition stability.
+  2. **Keynesian / Macro** — Tests aggregate demand, fiscal/monetary realism, and jobs during transition.
+  3. **Austrian / Complexity** — Tests dispersed local knowledge (Hayek), avoiding central-planner arrogance, and emergence.
+  4. **Institutional / Commons (Ostrom)** — Tests polycentric governance, property/usage rights, and collective-action realism.
+  5. **Ecological** — Tests hard biophysical carrying-capacity limits and rejects infinite material throughput.
+  6. **Behavioural** — Tests real human heuristics, loss sensitivity, fairness, reciprocity, and cognitive bandwidth.
+* **Mandatory External Attribution & Zero Fabrication Law:**
+  - Never invent origin stories, personal anecdotes, statistics, timeframes, or policy prescriptions. Hold explicit placeholders for verbatim author stories (pine staircase, Dutch Works Councils / WOR, Broadband Forum).
+  - Never present an internal model weighting convention (such as the illustrative `1×–8×` 4Ds scale) as an empirical measurement.
+  - **Every external concept, historical claim, or empirical fact MUST cite a verifiable real-world source** (author, year, institution, or published work); if it cannot be verifiably attributed, omit it.
+
+---
+
+## Stage 3 — Copy Editor & Proofreader *(Voice, Clarity & Consistency)*
+* **Core Question:** *Does this read like calm, vivid, authoritative economics — free of jargon, bloat, and inconsistency?*
+* **Mandatory Checks:**
+  1. **Plain CEFR B1/B2 Economic Prose:** Authoritative, balanced, vivid English — zero academic stiffness, zero corporate/OKR buzzwords (*"scoreboard"*, *"scorecard"*, *"paradigm shift"*), zero engineering jargon (*"canonical contact"*, *"multi-space federation"*, *"auto-generated"*), zero self-help tone.
+  2. **Lexicon Discipline:** Use **TRADE-OFFS** (*Time, Resources, Attention, Direction, Energy* vs. *Operating Environment, Future, Fairness, States-of-Beings*); never soften *"problem"* into *"challenges"*; never use retired `PTO` / `TEA` terms.
+  3. **60-Second Recall Test:** A smart non-specialist must be able to explain the chapter's core point in two plain sentences 60 seconds after finishing it.
+  4. **Automated Governance Linter:** Must pass `npm run test:governance` with **0 errors and 0 cognitive-load warnings**.
+
+---
+
+## Stage 4 — Art Director, Illustrator & Typesetter *(Visual, Diagram & UX Proofing)*
+* **Core Question:** *Does every page, diagram, and interactive control render cleanly on real viewports before the author ever sees it?*
+* **Mandatory Checks:**
+  1. **Live Browser Proofing (Rule 8):** Never hand off new or edited diagrams, navigation, or layout changes without visually verifying them in a live browser tab (and closing the isolated test tab with zero leftover viewport emulation).
+  2. **Diagram Legibility:** Zero clipped box text, zero tiny shrunk horizontal flowcharts (use vertical `flowchart TD` for 5-step loops), zero overlapping SVG labels, consistent light/dark editorial styling.
+  3. **Reading Ergonomics & UI Separation:** Left Drawer = Book Navigation only; Center Canvas = Pure uninterrupted prose + Read Aloud; Right Drawer = Discussions, Notes & Bookmarks; App Bar = clean icon triggers + anchored Profile/Preferences dropdown.
+  4. **Clean Build & Preview Hygiene:** Verify with `npm run build` (`0` dead links) and restart `vitepress preview` after every build so hashed assets never 404.
+
+---
+
+## Stage 5 — Rights, IP Counsel & Publisher *(IPR Protection, Trademarks & Reader Journey)*
+* **Core Question:** *Are Bumpconductor B.V.'s proprietary IP, trademarks, licensing, and companion pathways cleanly protected and aligned?*
+* **Mandatory Checks:**
+  1. **Proprietary IP Protection (Invisible Scaffolding):** `@bumps/ontology`, raw code identifiers, 50-relation schemas, and W3C `.ttl`/`.jsonld` specs remain **strictly private** inside Bumpconductor B.V.'s internal registry — never publish them publicly on `www.bumponomics.com`.
+  2. **Trademarks & Legal Alignment:** Always **`Bumpconductor B.V.`** (with periods), **`BUMPS®`** (EU, UK, Benelux), **`BUMPONOMICS®`** (EU, UK), **`BUMPSKILLS™`**, canonical expansions (`™`), `contact@bumpconductor.com`, and `CC BY-NC-ND 4.0` (no duplicate trademark paragraphs right above the footer).
+  3. **Dignified Reader Journey:** Maintain clear, non-pushy pathways from the book to its practical companion initiatives — **[bumps.app](https://bumps.app)** and **[www.bumpconductor.com](https://www.bumpconductor.com)** (*BUMPSKILLS™*) — via the **About**, **Contact**, and **Conclusion & Next Steps** pages.
+
+---
+
+## Milestone Audit Protocol
+For major book milestones (or full-Part revisions), run Stages 1–5 as **independent specialist passes** (or parallel subagents) so the drafting pass never grades its own work.
