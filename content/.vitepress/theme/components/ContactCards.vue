@@ -1,169 +1,142 @@
-<template>
-  <div class="contact-shell">
-    <div class="contact-email-bar">
-      <div class="contact-email-meta">
-        <span class="contact-eyebrow">Canonical Contact</span>
-        <a href="mailto:contact@bumpconductor.com" class="contact-email-link">contact@bumpconductor.com</a>
-      </div>
-      <button type="button" class="copy-email-btn" @click="copyEmail">
-        {{ copied ? 'Copied!' : 'Copy Email' }}
-      </button>
-    </div>
-
-    <div class="contact-grid">
-      <a
-        v-for="channel in channels"
-        :key="channel.title"
-        :href="channel.href"
-        class="contact-card"
-      >
-        <div class="contact-card-title">{{ channel.title }}</div>
-        <p class="contact-card-desc">{{ channel.description }}</p>
-        <span class="contact-card-action">Email this channel &rarr;</span>
-      </a>
-    </div>
-  </div>
-</template>
-
 <script setup>
 import { ref } from 'vue'
 
+const email = 'contact@bumpconductor.com'
 const copied = ref(false)
-
-const channels = [
-  {
-    title: 'Support & Feedback',
-    description: 'Manuscript feedback, Living Ontology Atlas questions, BUMPS® platform accounts, or bug reports.',
-    href: 'mailto:contact@bumpconductor.com?subject=BUMPS%20Support'
-  },
-  {
-    title: 'Enterprise & Partnerships',
-    description: 'Speaking, research collaborations, multi-space federation, industry coalitions, and enterprise plans.',
-    href: 'mailto:contact@bumpconductor.com?subject=BUMPS%20Enterprise%20%26%20Partnerships'
-  },
-  {
-    title: 'Billing, Privacy & Legal',
-    description: 'GDPR and data requests, trademark inquiries, CC BY-NC-ND 4.0 licensing, invoicing, and policy questions.',
-    href: 'mailto:contact@bumpconductor.com?subject=BUMPS%20Billing%20%26%20Legal'
-  }
-]
 
 async function copyEmail() {
   try {
-    await navigator.clipboard.writeText('contact@bumpconductor.com')
+    await navigator.clipboard.writeText(email)
     copied.value = true
     setTimeout(() => {
       copied.value = false
     }, 2000)
   } catch {
-    copied.value = false
+    const input = document.createElement('input')
+    input.value = email
+    document.body.appendChild(input)
+    input.select()
+    document.execCommand('copy')
+    document.body.removeChild(input)
+    copied.value = true
+    setTimeout(() => {
+      copied.value = false
+    }, 2000)
   }
 }
 </script>
 
+<template>
+  <div class="contact-card">
+    <div class="contact-main">
+      <div class="contact-info">
+        <span class="contact-label">Direct Email</span>
+        <a :href="`mailto:${email}`" class="contact-email">{{ email }}</a>
+      </div>
+      <div class="contact-actions">
+        <a :href="`mailto:${email}?subject=BUMPONOMICS%20Inquiry`" class="action-btn action-btn-primary">
+          Send Email
+        </a>
+        <button type="button" class="action-btn action-btn-secondary" @click="copyEmail">
+          {{ copied ? 'Copied' : 'Copy' }}
+        </button>
+      </div>
+    </div>
+    <p class="contact-topics">
+      Manuscript critique &amp; research &middot; Speaking &amp; collaborations &middot; Licensing &amp; privacy
+    </p>
+  </div>
+</template>
+
 <style scoped>
-.contact-shell {
+.contact-card {
   margin: 1.5rem 0 2rem;
+  padding: 1.25rem 1.5rem;
+  border-radius: 12px;
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg-soft);
 }
 
-.contact-email-bar {
+.contact-main {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.75rem;
-  padding: 1rem 1.25rem;
-  border-radius: 12px;
-  border: 1px solid var(--vp-c-divider);
-  background: var(--vp-c-bg-soft);
-  margin-bottom: 1.25rem;
+  gap: 1rem;
 }
 
-.contact-email-meta {
+.contact-info {
   display: flex;
   flex-direction: column;
-  gap: 0.15rem;
+  gap: 0.2rem;
 }
 
-.contact-eyebrow {
-  font-size: 0.75rem;
-  font-weight: 600;
+.contact-label {
+  font-size: 0.72rem;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--vp-c-text-2);
+  letter-spacing: 0.08em;
+  color: var(--vp-c-text-3);
 }
 
-.contact-email-link {
-  font-size: 1.05rem;
-  font-weight: 600;
+.contact-email {
+  font-size: 1.15rem;
+  font-weight: 700;
   color: var(--vp-c-brand-1);
   text-decoration: none;
 }
 
-.copy-email-btn {
-  padding: 0.5rem 1rem;
-  border-radius: 999px;
-  border: 1px solid var(--vp-c-brand-1);
-  background: var(--vp-c-brand-soft);
-  color: var(--vp-c-brand-1);
-  font-size: 0.875rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: background 0.2s ease, color 0.2s ease;
+.contact-email:hover {
+  text-decoration: underline;
 }
 
-.copy-email-btn:hover {
-  background: var(--vp-c-brand-1);
-  color: #ffffff;
-}
-
-.contact-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1rem;
-}
-
-.contact-card {
+.contact-actions {
   display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 1.25rem;
-  border-radius: 12px;
-  border: 1px solid var(--vp-c-divider);
-  background: var(--vp-c-bg-soft);
-  text-decoration: none !important;
-  color: inherit !important;
-  transition: border-color 0.2s ease, transform 0.2s ease;
+  align-items: center;
+  gap: 0.6rem;
 }
 
-.contact-card:hover {
-  border-color: var(--vp-c-brand-1);
-  transform: translateY(-2px);
-}
-
-.contact-card-title {
-  font-size: 1rem;
-  font-weight: 700;
-  color: var(--vp-c-text-1);
-  margin-bottom: 0.5rem;
-}
-
-.contact-card-desc {
-  font-size: 0.9rem;
-  line-height: 1.5;
-  color: var(--vp-c-text-2);
-  margin: 0 0 1rem;
-}
-
-.contact-card-action {
-  font-size: 0.875rem;
+.action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  font-size: 0.88rem;
   font-weight: 600;
+  text-decoration: none !important;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.action-btn-primary {
+  background: var(--vp-button-brand-bg);
+  color: var(--vp-button-brand-text) !important;
+  border: 1px solid var(--vp-button-brand-border);
+}
+
+.action-btn-primary:hover {
+  background: var(--vp-button-brand-hover-bg);
+  color: var(--vp-button-brand-hover-text) !important;
+}
+
+.action-btn-secondary {
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-1);
+  border: 1px solid var(--vp-c-divider);
+}
+
+.action-btn-secondary:hover {
+  border-color: var(--vp-c-brand-1);
   color: var(--vp-c-brand-1);
 }
 
-@media (max-width: 768px) {
-  .contact-grid {
-    grid-template-columns: 1fr;
-  }
+.contact-topics {
+  margin: 0.9rem 0 0;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--vp-c-divider);
+  font-size: 0.88rem;
+  color: var(--vp-c-text-2);
+  line-height: 1.5;
 }
 </style>
