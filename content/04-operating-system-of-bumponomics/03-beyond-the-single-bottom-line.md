@@ -39,20 +39,23 @@ Each of these frameworks captures a real slice of truth — yet **none of them i
 
 ---
 
-## Why TRADES & Multi-Party Accounting Earn Their Place
+## Why TRADE-OFFS & Multi-Party Accounting Earn Their Place
 
-To keep market prices fast while making hidden costs impossible to ignore, **BUMPONOMICS®** embeds monetary prices inside a wider six-dimensional ledger called **TRADES**:
+To keep market prices fast while making hidden costs impossible to ignore, **BUMPONOMICS®** embeds monetary prices inside a wider multi-dimensional ledger called **TRADE-OFFS** — pairing the **five finite currencies you spend or allocate** (**TRADE**) against the **four living systemic outcomes you must protect and expand** (**OFFS**):
 
-| Pillar | What It Accounts For |
-| :--- | :--- |
-| **T — Time** | Clock hours, lead time, and irreversible windows of opportunity. |
-| **R — Resources** | Money, market prices, physical materials, tools, operational assets, and natural inputs. |
-| **A — Attention** | Human focus, cognitive bandwidth, and coordination load. |
-| **D — Direction** | Strategic alignment and optionality — whether a move opens or closes future doors. |
-| **E — Energy** | Physical stamina, human morale, and literal energy throughput. |
-| **S — States-of-Beings** | Lived health, safety, dignity, institutional trust, and ecological vitality. |
+| Side | Pillar | What It Accounts For |
+| :--- | :--- | :--- |
+| **TRADE**<br>*(Inputs Allocated)* | **T — Time** | Clock hours, lead time, and irreversible windows of opportunity. |
+| **TRADE** | **R — Resources** | Money, market prices, physical materials, tools, operational assets, and natural inputs. |
+| **TRADE** | **A — Attention** | Human focus, cognitive bandwidth, and coordination load. |
+| **TRADE** | **D — Direction** | Strategic alignment and optionality — whether a move opens or closes future doors. |
+| **TRADE** | **E — Energy** | Physical stamina, human morale, and literal energy throughput. |
+| **OFFS**<br>*(Outcomes Tested)* | **O — Operating Environment** | Ecological carrying capacity, natural capital, and shared social variety. |
+| **OFFS** | **F — Future** | Long-term optionality and resilience across time and generations. |
+| **OFFS** | **F — Fairness** | Multi-party equity across self, others, shared systems, and living ecosystems. |
+| **OFFS** | **S — States-of-Beings** | Lived health, safety, dignity, institutional trust, and vitality. |
 
-Notice where money sits: **inside Resources** — vital, respected, and fast, yet no longer allowed to masquerade as the entire ledger. A move that looks cheap in currency while exhausting human Energy, scattering Attention, and closing future Direction is exposed immediately before the hidden bill comes due.
+Notice where money sits: **inside Resources** — vital, respected, and fast, yet no longer allowed to masquerade as the entire ledger. A move that looks cheap in currency while exhausting human Energy, scattering Attention, degrading the Operating Environment, or borrowing from the Future is exposed immediately before the hidden bill comes due.
 
 ---
 
@@ -67,23 +70,20 @@ Knowing *what* a move trades is only half the equation. A viable economy must al
 
 ```mermaid
 flowchart LR
-  ACT["Economic Action"] --> TR["6 TRADES Pillars<br/>Time · Resources · Attention<br/>Direction · Energy · States-of-Beings"]
-  TR --> SC["4 Accounting Boundaries<br/>Self · Others · Shared · Ecosystems"]
-  SC --> FR["Fairness & Viability<br/>Equitable · Strained · Extractive"]
+  ACT["Economic Action"] --> TR["TRADE (5 Inputs)<br/>Time · Resources · Attention<br/>Direction · Energy"]
+  TR --> OF["OFFS (4 Outcomes)<br/>Operating Env · Future<br/>Fairness · States-of-Beings"]
+  OF --> SC["4 Accounting Boundaries<br/>Self · Others · Shared · Ecosystems"]
 ```
 
 Through **Boundary Critique**, participants explicitly audit who and what sits inside their accounting frame — preventing one actor from posting a local gain by quietly shifting unpriced harm onto neighbors or the biosphere.
 
 ---
 
-## Fairness, Reciprocity & Exploratory TRADE-OFFS
+## Fairness & Reciprocity in Repeated Exchange
 
 Behavioural and institutional economics show that real markets do not run on narrow self-interest alone; they stall whenever trust and perceived fairness break down.
 
 In BUMPONOMICS, repeated exchanges across all four boundaries are evaluated through **Fairness** — distinguishing whether an arrangement is **equitable**, **asymmetrically strained**, or **extractive and unfair** — and guided by **forgiving reciprocity** in repeated relationships. Fair exchanges compound trust and lower transaction costs; extractive exchanges breed resistance, regulatory backlash, and fragility.
-
-> [!NOTE] Exploratory Concept in Testing: TRADE-OFFS
-> Alongside **TRADES**, we are actively testing a clearer split called **TRADE-OFFS** — separating the five currencies you allocate (**T**ime, **R**esources, **A**ttention, **D**irection, **E**nergy) from the four systemic outcomes you trade against: **O**perating Environment (ecological & social variety), **F**uture (long-term optionality), **F**airness (multi-party equity), and **S**tates-of-Beings (lived health, dignity, and vitality).
 
 With an honest multi-dimensional ledger in place, one practical question remains: **how do millions of independent people, businesses, and institutions actually steer and organize together without a central planner?** That is **Chapter 4.4**.
 

@@ -11,7 +11,7 @@ This book practices what it argues. Framed through **SPARRING**, the entire manu
 flowchart TD
   P1["DIAGNOSIS · Part I — The Economic Situation<br/>Today's GDP engine, system boundaries, and participants"] --> P2["DIAGNOSIS · Part II — Problems as the Engine of Value<br/>Compounding breakdowns, what a problem is, and evolutionary limits"]
   P2 --> P3["AUDIT & TRANSITION · Part III — Transforming Economic Theory<br/>15 economic schools · WHO'S R-ARSED · Dissolve to Solve"]
-  P3 --> P4["BUMPONOMICS® SOLUTION · Part IV — The Operating System<br/>4Ds & Proof-of-Problem · SPARRING · TRADES · Compasses & Holons"]
+  P3 --> P4["BUMPONOMICS® SOLUTION · Part IV — The Operating System<br/>4Ds & Proof-of-Problem · SPARRING · TRADE-OFFS · Compasses & Holons"]
   P4 --> P5["BUMPONOMICS® SOLUTION · Part V — Measuring Progress<br/>GIVE over GDP · Human Sovereignty · Transition questions"]
   P5 -.->|"Self-correcting feedback"| P1
 ```
@@ -42,7 +42,7 @@ flowchart TD
 ### [Part IV — The Operating System of Bumponomics](./04-operating-system-of-bumponomics/00-part-4-summary.md)
 * **[4.1 Qualifying Problems: The 4Ds & Proof-of-Problem](./04-operating-system-of-bumponomics/01-qualifying-problems-4ds-and-pop.md):** Separating real, escalating harm from everyday noise using the **4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*) and **Proof-of-Problem**.
 * **[4.2 The Self-Correcting SPARRING Engine](./04-operating-system-of-bumponomics/02-the-self-correcting-sparring-engine.md):** Observed human adaptive behaviour, falsifiability before commitment, and stopping cleanly at negligible gains.
-* **[4.3 Beyond the Single Bottom Line](./04-operating-system-of-bumponomics/03-beyond-the-single-bottom-line.md):** Embedding market prices inside **TRADES**, multi-party accounting (*self, others, shared systems, living ecosystems*), **Fairness & Reciprocity**, and exploratory **TRADE-OFFS**.
+* **[4.3 Beyond the Single Bottom Line](./04-operating-system-of-bumponomics/03-beyond-the-single-bottom-line.md):** Embedding market prices inside **TRADE-OFFS**, multi-party accounting (*self, others, shared systems, living ecosystems*), and **Fairness & Reciprocity**.
 * **[4.4 Compasses, Swarms & Holon Systems](./04-operating-system-of-bumponomics/04-compasses-swarms-and-holon-systems.md):** Self-authored Compasses (*Direction → Mission → Sub-Domain → Project*), dynamic Swarms, polycentric governance, and nested Holon emergence.
 
 ---

@@ -46,7 +46,7 @@ In any living system — a forest, a neighborhood, a skilled workforce, or a res
 
 ### Two Guardrails That Separate GIVE from Top-Down Indices
 
-1. **A Distributed Viability Check — Never a Central Planner's Dashboard:** Unlike GDP, HDI, or GPI, **GIVE** is not a single top-down number calculated by a central bureau to dictate what citizens must produce. Individuals, enterprises, and communities steer by their own **self-authored Compasses** (*Direction, Anti-Direction, Boundary*). **GIVE** operates as a **distributed viability check** across local multi-party TRADES ledgers — alerting participants in real time when a local move is quietly hollowing out the shared environment they rely on.
+1. **A Distributed Viability Check — Never a Central Planner's Dashboard:** Unlike GDP, HDI, or GPI, **GIVE** is not a single top-down number calculated by a central bureau to dictate what citizens must produce. Individuals, enterprises, and communities steer by their own **self-authored Compasses** (*Direction, Anti-Direction, Boundary*). **GIVE** operates as a **distributed viability check** across local multi-party TRADE-OFFS ledgers — alerting participants in real time when a local move is quietly hollowing out the shared environment they rely on.
 2. **Variety Does Not Mean Infinite Material Throughput:** Expanding variety does **not** mean consuming ever more physical matter or energy. A regenerative watershed, a repairable circular product, a deeper local skill base, and cleaner distributed energy all *increase* functional variety while *reducing* raw ecological depletion. Hard biophysical carrying-capacity limits act as non-negotiable **Boundaries**, not tradable preferences.
 
 ---
@@ -65,7 +65,7 @@ flowchart TD
 
 History is filled with progress traps: intensive monoculture that boosts short-term yields while stripping topsoil; debt-fueled housing booms that inflate paper wealth while locking younger generations out of stability; or cost-cutting that boosts quarterly margins while eroding institutional trust.
 
-By pairing local **Compasses** with honest multi-party **TRADES** and **+GIVE** reviews, a self-correcting economy spots `-GIVE` contractions at *Discomfort* or *Disadvantage* — while society still has the energy and optionality to change course.
+By pairing local **Compasses** with honest multi-party **TRADE-OFFS** and **+GIVE** reviews, a self-correcting economy spots `-GIVE` contractions at *Discomfort* or *Disadvantage* — while society still has the energy and optionality to change course.
 
 ---
 

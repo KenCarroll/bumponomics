@@ -36,7 +36,7 @@ Society is currently testing three main approaches to AI governance:
 
 Plug artificial intelligence into a **self-correcting, problem-transforming economy**, and a different partnership becomes possible: **Human + AI Co-Intelligence**, where machines carry heavy analytical scale while living humans retain structural sovereignty over values, truth, and decisions.
 
-Artificial intelligence excels at pattern recognition across complexity that overwhelms human working memory: clustering thousands of citizen perspectives across a city, scanning macro trends across regions, checking multi-party TRADES consistency, and flagging hidden progress traps early.
+Artificial intelligence excels at pattern recognition across complexity that overwhelms human working memory: clustering thousands of citizen perspectives across a city, scanning macro trends across regions, checking multi-party TRADE-OFFS consistency, and flagging hidden progress traps early.
 
 Yet artificial intelligence does **not** feel pain, does **not** raise children, does **not** breathe the air, and does **not** bear moral responsibility for the consequences of an economic choice. Because machines do not experience States-of-Beings, **machines must never hold sovereign authority over human values or economic truth.**
 

@@ -18,7 +18,7 @@ Macroeconomists — particularly in the Keynesian and institutional traditions �
 Consistent with its own falsifiability discipline, **BUMPONOMICS** does not claim to possess one pre-baked, universal fiscal formula for every nation. Instead, it treats transition macroeconomics as **three open, testable design problems** to be explored iteratively through local and regional SPARRING:
 
 1. **Employment & Meaningful Work:** How to channel human effort freed by cognitive automation and reduced wasteful throughput into high-value problem transformation — care, ecological restoration, durable infrastructure, and local resilience.
-2. **Public Finance & Incentives:** How jurisdictions can test shifting public revenue away from taxing productive human labor toward pricing verifiable ecological depletion and rent-seeking — measuring real multi-party TRADES and `+GIVE` outcomes at every step.
+2. **Public Finance & Incentives:** How jurisdictions can test shifting public revenue away from taxing productive human labor toward pricing verifiable ecological depletion and rent-seeking — measuring real multi-party TRADE-OFFS and `+GIVE` outcomes at every step.
 3. **Orderly Financial Stability:** How problem-organised enterprises, cooperative finance, municipal budgets, and regional coalitions can build resilience incrementally alongside legacy credit systems rather than triggering abrupt financial shocks.
 
 ---
@@ -28,7 +28,7 @@ Consistent with its own falsifiability discipline, **BUMPONOMICS** does not clai
 | Genuine Strengths | Real Risks to Manage Honestly |
 | :--- | :--- |
 | **Aligns Micro, Meso & Macro:** Personal well-being, enterprise resilience, and ecological health reinforce one another instead of colliding. | **Incumbent Resistance:** Actors currently profiting from revolving problems will actively hinder or weaponize transition efforts. |
-| **Self-Correcting by Design:** Falsifiable actions, multi-party TRADES, and early 4D sensing catch breakdowns before collapse. | **Coordination Overhead:** Multi-party accounting requires discipline; if poorly designed, it could bog down in bureaucracy unless protected by the *Negligible Gains* stopping rule. |
+| **Self-Correcting by Design:** Falsifiable actions, multi-party TRADE-OFFS, and early 4D sensing catch breakdowns before collapse. | **Coordination Overhead:** Multi-party accounting requires discipline; if poorly designed, it could bog down in bureaucracy unless protected by the *Negligible Gains* stopping rule. |
 | **Preserves Market Discovery:** Keeps fast price signals and decentralized entrepreneurship while adding the viability boundaries prices alone cannot see. | **Uneven Adoption Across Borders:** Regions that internalize ecological and social costs early face short-term competitive pressure from jurisdictions that do not — requiring real-world coalition and trade coordination. |
 
 ---
@@ -41,7 +41,7 @@ Across these five parts, we have traced a clear path:
 * **Part I** looked squarely at our economic situation — crediting the dominant system's strengths while exposing the boundary mismatch between financial rules and living reality.
 * **Part II** showed how five compounding problems signal evolutionary limits, and how the **4Ds** drive real human action.
 * **Part III** audited economic history, mapped power through **WHO'S R-ARSED**, and established the Dual Dynamic of **Dissolve to Solve**.
-* **Part IV** built the self-correcting operating system — **SPARRING**, multi-party **TRADES**, **Fairness & Reciprocity**, **Compasses**, **Swarms**, and **Holon Systems**.
+* **Part IV** built the self-correcting operating system — **4Ds & Proof-of-Problem**, **SPARRING**, multi-party **TRADE-OFFS**, **Fairness & Reciprocity**, **Compasses**, **Swarms**, and **Holon Systems**.
 * **Part V** established **GIVE over GDP**, protected **Human Sovereignty** in an AI era, and laid out an honest balance sheet for transition.
 
 You do not need to wait for global consensus to test whether this framework holds up. **BUMPONOMICS®** invites rigorous challenge — test these ideas against real problems in your own domain, question every assumption that fails to hold up in reality, and share your critique on the **[Contact](/connect)** page.
