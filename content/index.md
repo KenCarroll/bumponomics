@@ -1,15 +1,15 @@
 ---
 id: 3c889597-fdeb-4e10-ae8c-9c1d0f520b50
-title: "BUMPONOMICS® — Progress Starts With Problems"
-description: "A new direction for economics — turning today's problems into better problems that expand what makes life thrive."
+title: "BUMPONOMICS® — An Economy That Works for Life"
+description: "A new direction for economics — moving beyond price tags alone to turn today's problems into lasting progress for people and planet."
 order: 0
 status: active
 layout: home
 
 hero:
   name: "BUMPONOMICS®"
-  text: "Progress Starts With Problems."
-  tagline: "A new direction for economics — turning today's problems into better problems that expand what makes life thrive."
+  text: "An Economy That Works for Life."
+  tagline: "A new direction for economics — moving beyond price tags alone to turn today's problems into lasting progress for people and planet."
   image:
     src: /bumps-logo.svg
     alt: BUMPS Logo
