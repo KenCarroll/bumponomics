@@ -50,3 +50,7 @@ Authoring **BUMPONOMICS®** — a completely new economic theory communicated th
 3. **Run Role 4 (Multi-School Economist + 60-Second Recall Red-Team):** Attack the draft across relevant economic schools, fix every factual error, strawman, or premature acronym before presenting it.
 4. **Run Role 7 (Mechanical & Visual Verification):** Pass `npm run test:governance` and `npm run build`, verify in preview, then hand off to the Visionary for review.
 5. **SPARRING Chapter Framing (Earn Every Solution):** Every proposed BUMPONOMICS® solution must be earned through SPARRING itself — opening with the concrete **Situation & Problem** (4Ds + **WHO'S ARSED**), honestly evaluating **Existing Options & Their Results** (verifiably attributed), and only then showing **Why the BUMPONOMICS® Solution Earns Its Place**.
+6. **Cognitive Load & Separation of Concerns Gate (Miller 1956 / Cowan 2001):**
+   - **One-Concern Rule:** Every chapter must be summarizable in one plain sentence without gluing unrelated topics together — otherwise split it.
+   - **Budget per Chapter:** 3–5 major `##` sections (hard ceiling: 7), max 3 new coined terms per page, max 5–7 items in any unbroken list (use a scannable table for larger comparisons), target 450–900 words (~3–5 min read; warn `> 1,100`), and max 120 words per prose paragraph.
+   - Mechanically audited on every build via `npm run test:governance`.

@@ -76,7 +76,9 @@ const PROSE_CODE_TOKEN_PATTERNS = [
 const BUMPS_ACRONYM_REGEX = /\b(B[a-z]+)\s+(U[a-z]+)\s+(M[a-z]+)\s+(P[a-z]+)\s+(S[a-z]+)\b/gi;
 
 let totalErrors = 0;
+let totalWarnings = 0;
 let filesChecked = 0;
+const cognitiveAuditRows = [];
 
 function getAllFiles(dir, extensions = ['.md', '.vue']) {
   let results = [];
@@ -165,6 +167,91 @@ function checkFile(filePath) {
       }
     }
   }
+
+  // Check 4: Cognitive Load & Separation of Concerns Audit (narrative book chapters)
+  const isNarrativeChapter =
+    /^content\/0[1-5]-/.test(relPath) &&
+    relPath.endsWith('.md') &&
+    !path.basename(relPath).startsWith('00-');
+
+  if (isNarrativeChapter) {
+    let body = content.replace(/^---[\s\S]*?---\n?/, '');
+    body = body.replace(/```[\s\S]*?```/g, '');
+    const bodyLines = body.split('\n');
+
+    const h2Count = bodyLines.filter((l) => /^##\s+/.test(l)).length;
+
+    let maxListRun = 0;
+    let currentListRun = 0;
+    for (const l of bodyLines) {
+      if (/^\s*([-*]|\d+\.)\s+/.test(l)) {
+        currentListRun++;
+        if (currentListRun > maxListRun) maxListRun = currentListRun;
+      } else if (l.trim() !== '') {
+        currentListRun = 0;
+      }
+    }
+
+    const plainWords = body
+      .replace(/<[^>]+>/g, ' ')
+      .replace(/[#>*_`|\[\]()]/g, ' ')
+      .trim()
+      .split(/\s+/)
+      .filter(Boolean).length;
+
+    let maxParaWords = 0;
+    let paraBuf = [];
+    const flushPara = () => {
+      if (!paraBuf.length) return;
+      const w = paraBuf.join(' ').trim().split(/\s+/).filter(Boolean).length;
+      if (w > maxParaWords) maxParaWords = w;
+      paraBuf = [];
+    };
+    for (const l of bodyLines) {
+      const t = l.trim();
+      if (!t || /^#{1,6}\s/.test(t) || /^[-*]\s/.test(t) || /^\d+\.\s/.test(t) || t.startsWith('|') || t.startsWith('>') || t.startsWith('<') || t === '---') {
+        flushPara();
+      } else {
+        paraBuf.push(t);
+      }
+    }
+    flushPara();
+
+    const flags = [];
+    if (h2Count > 7) {
+      console.error(`❌ [COGNITIVE LOAD VIOLATION] ${relPath}: ${h2Count} top-level ## sections (hard max 7 — split concerns).`);
+      totalErrors++;
+      flags.push(`H2:${h2Count}❌`);
+    } else if (h2Count > 5) {
+      flags.push(`H2:${h2Count}⚠️`);
+      totalWarnings++;
+    }
+
+    if (maxListRun > 7) {
+      console.error(`❌ [COGNITIVE LOAD VIOLATION] ${relPath}: unbroken list has ${maxListRun} items (hard max 7 — group into triads or use a table).`);
+      totalErrors++;
+      flags.push(`List:${maxListRun}❌`);
+    }
+
+    if (plainWords > 1100) {
+      flags.push(`Words:${plainWords}⚠️`);
+      totalWarnings++;
+    }
+
+    if (maxParaWords > 120) {
+      flags.push(`Para:${maxParaWords}w⚠️`);
+      totalWarnings++;
+    }
+
+    cognitiveAuditRows.push({
+      file: relPath.replace(/^content\//, ''),
+      h2Count,
+      maxListRun,
+      plainWords,
+      maxParaWords,
+      status: flags.length ? flags.join(' ') : 'OK'
+    });
+  }
 }
 
 console.log('🛡️  Running BUMPOnomics AI Governance Verification...\n');
@@ -175,11 +262,22 @@ for (const file of filesToInspect) {
   checkFile(file);
 }
 
+if (cognitiveAuditRows.length) {
+  console.log('🧠 Cognitive Load & Separation of Concerns Audit (Narrative Chapters):');
+  console.log('   Limits: H2 ≤ 5 (fail > 7) | List ≤ 7 | Words ≤ 1100 | Max Para ≤ 120w\n');
+  for (const r of cognitiveAuditRows.sort((a, b) => a.file.localeCompare(b.file))) {
+    const padFile = r.file.padEnd(64);
+    console.log(`   ${padFile} H2:${String(r.h2Count).padStart(2)}  List:${String(r.maxListRun).padStart(2)}  Words:${String(r.plainWords).padStart(4)}  MaxPara:${String(r.maxParaWords).padStart(3)}w  [${r.status}]`);
+  }
+  console.log('');
+}
+
 if (totalErrors > 0) {
   console.error(`\n🚨 Governance check FAILED with ${totalErrors} violation(s) across ${filesChecked} files.`);
   console.error('AI agents must correct these non-canonical terms before proceeding.\n');
   process.exit(1);
 } else {
-  console.log(`✅ Governance check PASSED! All ${filesChecked} files conform to canonical BUMPS directives.\n`);
+  const warnNote = totalWarnings > 0 ? ` (${totalWarnings} cognitive-load warning(s) to review)` : '';
+  console.log(`✅ Governance check PASSED! All ${filesChecked} files conform to canonical BUMPS directives.${warnNote}\n`);
   process.exit(0);
 }
