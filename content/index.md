@@ -1,7 +1,7 @@
 ---
 id: 3c889597-fdeb-4e10-ae8c-9c1d0f520b50
 title: "BUMPONOMICS® — An Economy That Works for Life"
-description: "Exploring practical options to steer economics toward long-term viability — by turning today's problems into lasting progress."
+description: "Exploring practical options for a more viable economic system — by turning today's problems into lasting progress."
 order: 0
 status: active
 layout: home
@@ -9,7 +9,7 @@ layout: home
 hero:
   name: "BUMPONOMICS®"
   text: "An Economy That Works for Life."
-  tagline: "Exploring practical options to steer economics toward long-term viability — by turning today's problems into lasting progress."
+  tagline: "Exploring practical options for a more viable economic system — by turning today's problems into lasting progress."
   image:
     src: /bumps-logo.svg
     alt: BUMPS Logo
