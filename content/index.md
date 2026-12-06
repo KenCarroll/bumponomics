@@ -40,12 +40,12 @@ hero:
 <div class="shift-row">
 <div class="shift-col-dim">What's important?</div>
 <div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>More financial transactions (GDP) — even disasters, debt, and burnout count as growth.</div>
-<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>States-of-Beings &amp; GIVE</strong> (<em>Gross Increased Variety of Environment</em>) — expanding real options, resilience, and living variety for people and planet.</div>
+<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>States of beings and the state of our environment</strong> — expanding real options, resilience, and what makes life thrive for people and planet.</div>
 </div>
 <div class="shift-row">
 <div class="shift-col-dim">Why is it important?</div>
 <div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Unpriced human and ecological damage stays off the books until crisis forces a costly bailout.</div>
-<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span>Personal, business, and planetary survival are linked — aligning <strong>Micro, Meso, and Macro</strong> is the only game that makes sense.</div>
+<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span>Personal, business, and planetary survival are linked — aligning our individual, organizational, and societal layers is the only game that makes sense.</div>
 </div>
 <div class="shift-row">
 <div class="shift-col-dim">How do we get there?</div>
