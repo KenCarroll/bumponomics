@@ -5,23 +5,42 @@ title: "5.2 Human Sovereignty in an AI Economy"
 
 # 5.2 Human Sovereignty in an AI Economy
 
-Every powerful technology amplifies the economic operating system that directs it.
-
-Plug artificial intelligence into a narrow measure focused purely on short-term extraction, and machines will optimize extraction faster than human institutions can respond — accelerating workforce dislocation, attention capture, and ecological overshoot.
-
-Plug artificial intelligence into a **self-correcting, problem-transforming economy**, and a completely different partnership becomes possible: **Human + AI Co-Intelligence**, where machines carry heavy analytical scale while living humans retain absolute sovereignty over values, truth, and decisions.
+Every powerful technology amplifies the economic operating system that directs it. Applying **SPARRING** to cognitive automation clarifies why current AI governance approaches fall short — and what structural guardrails are required.
 
 ---
 
-## What Machines Can Do — and What Only Humans Can Do
+## The Situation & Problem: Speed Without Accountability
+
+Plug artificial intelligence into a narrow measure focused purely on short-term extraction, and machines will optimize extraction faster than human institutions can respond — accelerating workforce dislocation, attention capture, and ecological overshoot.
+
+Mapping **WHO'S ARSED** around AI deployment exposes the structural tension:
+- **Suffering:** Workers facing opaque algorithmic management or displacement, citizens exposed to synthetic manipulation, and communities whose local realities are flattened by centralized models.
+- **Orchestrating & Hindering:** Regulators and public institutions struggling to audit black-box systems whose capabilities shift faster than legislative cycles.
+- **Weaponizing:** Platforms and actors deploying automated persuasion, surveillance pricing, or opaque scoring to capture value while diffusing human accountability ("the algorithm decided").
+
+---
+
+## Existing Options Considered — and Their Results
+
+Society is currently testing three main approaches to AI governance:
+
+| Existing Option | What It Gets Right | Where It Falls Short |
+| :--- | :--- | :--- |
+| **Unrestricted Market Deployment** | Drives rapid technical breakthroughs and fast diffusion of useful tools. | Lets short-term attention capture and cost-cutting outrun social trust, displacing human accountability. |
+| **Voluntary Corporate Ethics Pledges** | Signals shared awareness of safety and fairness concerns. | Non-binding — routinely overridden whenever competitive pressure or quarterly targets tighten. |
+| **Compliance-Only Regulation**<br>*(e.g., EU AI Act, 2024)* | Establishes essential legal red lines and risk tiers for high-impact AI systems. | Necessary as a legal floor, yet reactive and compliance-heavy — cannot by itself redesign everyday economic workflows to protect human agency. |
+
+---
+
+## Why Structural Human Sovereignty Earns Its Place
+
+Plug artificial intelligence into a **self-correcting, problem-transforming economy**, and a different partnership becomes possible: **Human + AI Co-Intelligence**, where machines carry heavy analytical scale while living humans retain structural sovereignty over values, truth, and decisions.
 
 Artificial intelligence excels at pattern recognition across complexity that overwhelms human working memory: clustering thousands of citizen perspectives across a city, scanning macro trends across regions, checking multi-party TRADES consistency, and flagging hidden progress traps early.
 
 Yet artificial intelligence does **not** feel pain, does **not** raise children, does **not** breathe the air, and does **not** bear moral responsibility for the consequences of an economic choice. Because machines do not experience States-of-Beings, **machines must never hold sovereign authority over human values or economic truth.**
 
----
-
-## Four Structural Guardrails for Human Sovereignty
+### Four Structural Guardrails for Human Sovereignty
 
 To keep AI firmly in service of human agency across Micro, Meso, and Macro economies, **BUMPONOMICS®** builds four clear boundaries directly into its governance architecture:
 
