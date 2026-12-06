@@ -16,6 +16,7 @@ const { theme, isDark } = useData()
 const route = useRoute()
 const isDrawerOpen = ref(false)
 const isBookmarksModalOpen = ref(false)
+const isHome = computed(() => route.path === '/' || route.path === '/index.html')
 
 function toggleDrawer() {
   isDrawerOpen.value = !isDrawerOpen.value
@@ -83,14 +84,16 @@ function toggleTheme() {
 
 <template>
   <Layout>
-    <template #nav-bar-content-after>
-      <BookmarkButton />
-      <UserAuthButton @open-bookmarks="openBookmarks" />
-      <button class="custom-hamburger" @click="toggleDrawer" aria-label="Toggle menu">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+    <template #nav-bar-title-before>
+      <button class="custom-hamburger" @click="toggleDrawer" aria-label="Open book menu" title="Chapters & Menu">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
           <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
         </svg>
       </button>
+    </template>
+    <template #nav-bar-content-after>
+      <BookmarkButton v-if="!isHome" />
+      <UserAuthButton @open-bookmarks="openBookmarks" />
     </template>
     <template #doc-after>
       <ChapterInteractions />
@@ -102,26 +105,31 @@ function toggleTheme() {
   </Layout>
 
   <Teleport to="body">
-    <div class="right-drawer-overlay" :class="{ open: isDrawerOpen }" @click="toggleDrawer"></div>
+    <div class="left-drawer-overlay" :class="{ open: isDrawerOpen }" @click="toggleDrawer"></div>
     
-    <div class="right-drawer" :class="{ open: isDrawerOpen }">
+    <div class="left-drawer" :class="{ open: isDrawerOpen }" role="dialog" aria-label="Book navigation">
       <div class="drawer-header">
-        <button class="close-btn" @click="toggleDrawer">&times;</button>
+        <a href="/" class="drawer-brand" @click="toggleDrawer">BUMPONOMICS®</a>
+        <button class="close-btn" @click="toggleDrawer" aria-label="Close menu">&times;</button>
       </div>
       
       <div class="drawer-content">
+        <div class="drawer-section-label">Navigation</div>
         <div class="drawer-top-actions">
+          <a href="/" @click="toggleDrawer" class="drawer-standalone-link" :class="{ 'is-active': isHome }">Home</a>
           <a href="/contents" @click="toggleDrawer" class="drawer-standalone-link" :class="{ 'is-active': isActive('/contents') }">Table of Contents</a>
+          <a href="/connect" @click="toggleDrawer" class="drawer-standalone-link" :class="{ 'is-active': isActive('/connect') }">Contact &amp; Ecosystem</a>
           <button class="drawer-bookmark-btn" @click="() => { toggleDrawer(); openBookmarks(); }">
-            <span>🔖 Saved Bookmarks</span>
+            <span>Saved Bookmarks</span>
             <span v-if="bookmarks.length" class="drawer-badge">{{ bookmarks.length }}</span>
           </button>
         </div>
+
+        <div class="drawer-section-label">The Book</div>
         
-        <!-- Render Sidebar Contents -->
+        <!-- Render Sidebar Contents (expanded by default for instant scannability) -->
         <template v-for="(group, idx) in theme.sidebar" :key="idx">
-          <!-- If group has child items, render as collapsible details -->
-          <details v-if="group.items && group.items.length" class="drawer-group" :open="hasActiveChild(group.items) || isActive(group.link)">
+          <details v-if="group.items && group.items.length" class="drawer-group" :open="true">
             <summary class="drawer-main-summary" :class="{ 'has-active-child': hasActiveChild(group.items) }">
               <span class="group-title">{{ group.text }}</span>
             </summary>
@@ -131,7 +139,7 @@ function toggleTheme() {
               </li>
               <li v-for="item in group.items" :key="item.text || item.link">
                 <template v-if="item.items && item.items.length">
-                   <details class="nested-details" :open="!item.collapsed || hasActiveChild(item.items) || isActive(item.link)">
+                   <details class="nested-details" :open="hasActiveChild(item.items) || isActive(item.link)">
                      <summary class="nested-summary" :class="{ 'has-active-child': hasActiveChild(item.items) }">
                         <span class="nested-title">{{ item.text }}</span>
                      </summary>
@@ -149,7 +157,6 @@ function toggleTheme() {
               </li>
             </ul>
           </details>
-          <!-- If group has NO child items, render as a direct link -->
           <div v-else class="drawer-group">
             <a :href="group.link" class="drawer-standalone-link" :class="{ 'is-active': isActive(group.link) }" @click="toggleDrawer">
               {{ group.text }}
@@ -160,11 +167,11 @@ function toggleTheme() {
       
       <!-- Bottom Appearance Switcher & PWA Install -->
       <div class="drawer-footer">
-        <PwaInstallButton />
         <button class="theme-toggle" @click="toggleTheme">
-          <span v-if="isDark">☀️ Light Mode</span>
-          <span v-else>🌙 Dark Mode</span>
+          <span v-if="isDark">Light Mode</span>
+          <span v-else>Dark Mode</span>
         </button>
+        <PwaInstallButton />
       </div>
     </div>
   </Teleport>
@@ -255,65 +262,82 @@ function toggleTheme() {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 48px;
-  height: 48px;
+  width: 40px;
+  height: 40px;
   color: var(--vp-c-text-1);
-  margin-left: 12px;
+  margin-right: 8px;
+  border-radius: 8px;
   cursor: pointer;
-  transition: color 0.2s;
+  transition: color 0.2s, background-color 0.2s;
 }
 .custom-hamburger:hover {
   color: var(--vp-c-brand);
+  background-color: var(--vp-c-bg-soft);
 }
 
-
-
-.right-drawer-overlay {
+.left-drawer-overlay {
   position: fixed;
   top: 0;
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba(0, 0, 0, 0.4);
+  background: rgba(0, 0, 0, 0.35);
   opacity: 0;
   visibility: hidden;
-  transition: opacity 0.3s ease;
+  transition: opacity 0.25s ease;
   z-index: 100;
   backdrop-filter: blur(2px);
 }
-.right-drawer-overlay.open {
+.left-drawer-overlay.open {
   opacity: 1;
   visibility: visible;
 }
 
-.right-drawer {
+.left-drawer {
   position: fixed;
   top: 0;
-  right: 0;
-  transform: translateX(100%);
+  left: 0;
+  transform: translateX(-100%);
   visibility: hidden;
-  width: min(320px, 90vw);
+  width: min(330px, 88vw);
   height: 100vh;
   background: var(--vp-c-bg);
   box-shadow: none;
-  transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1), visibility 0.3s ease;
+  transition: transform 0.28s cubic-bezier(0.25, 1, 0.5, 1), visibility 0.28s ease;
   z-index: 101;
   display: flex;
   flex-direction: column;
 }
-.right-drawer.open {
+.left-drawer.open {
   transform: translateX(0);
   visibility: visible;
-  box-shadow: -4px 0 20px rgba(0,0,0,0.12);
+  box-shadow: 4px 0 24px rgba(0, 0, 0, 0.12);
 }
 
 .drawer-header {
   height: var(--vp-nav-height);
   display: flex;
   align-items: center;
-  justify-content: flex-end;
-  padding: 0 24px;
+  justify-content: space-between;
+  padding: 0 20px;
   border-bottom: 1px solid var(--vp-c-divider);
+}
+
+.drawer-brand {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--vp-c-text-1);
+  text-decoration: none;
+}
+
+.drawer-section-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--vp-c-text-3);
+  margin: 4px 0 10px;
 }
 
 .close-btn {
@@ -374,13 +398,12 @@ function toggleTheme() {
 }
 
 .drawer-standalone-link {
-  font-weight: 700;
+  font-weight: 600;
   color: var(--vp-c-text-1) !important;
-  font-size: 14px;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
+  font-size: 14.5px;
   display: block;
   text-decoration: none !important;
+  padding: 4px 0;
   transition: color 0.2s;
 }
 .drawer-standalone-link:hover {
@@ -388,21 +411,20 @@ function toggleTheme() {
 }
 .drawer-standalone-link.is-active {
   color: var(--vp-c-brand) !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
   background-color: var(--vp-c-brand-soft);
-  padding: 6px 12px 6px 4px !important;
-  margin-left: -4px;
-  border-left: 4px solid var(--vp-c-brand);
+  padding: 6px 12px 6px 8px !important;
+  margin-left: -8px;
+  border-left: 3px solid var(--vp-c-brand);
   border-radius: 0 6px 6px 0;
 }
 
 .drawer-main-summary {
   font-weight: 700;
   color: var(--vp-c-text-1);
-  margin-bottom: 8px;
-  font-size: 14px;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+  font-size: 14.5px;
+  line-height: 1.35;
   cursor: pointer;
   display: flex;
   align-items: center;
@@ -484,8 +506,11 @@ details[open] .nested-summary::before {
 }
 
 .drawer-footer {
-  padding: 24px;
+  padding: 16px 20px;
   border-top: 1px solid var(--vp-c-divider);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 
 .theme-toggle {
