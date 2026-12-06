@@ -15,11 +15,8 @@ hero:
     alt: BUMPS Logo
   actions:
     - theme: brand
-      text: Start Reading →
+      text: Enter →
       link: /introduction
-    - theme: alt
-      text: Table of Contents
-      link: /contents
 ---
 
 <div class="landing-sections">
@@ -72,12 +69,6 @@ hero:
       <p>Never engineer artificial problems or unnecessary demand to chase growth. Act on real problems emerging organically from living reality.</p>
     </div>
   </div>
-</div>
-
-<div class="closing-cta">
-<a class="closing-btn closing-btn-primary" href="/introduction">Start Reading →</a>
-<a class="closing-btn closing-btn-alt" href="/06-the-pragmatic-playbook/00-part-6-summary">The Pragmatic Playbook</a>
-<a class="closing-btn closing-btn-alt" href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">Explore bumps.app ↗</a>
 </div>
 </section>
 
@@ -253,51 +244,6 @@ hero:
   .inversions-grid {
     grid-template-columns: 1fr;
   }
-}
-
-.closing-cta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 12px;
-  margin-top: 2rem;
-}
-
-.closing-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0 24px;
-  height: 44px;
-  border-radius: 22px;
-  font-size: 0.98rem;
-  font-weight: 600;
-  text-decoration: none !important;
-  transition: color 0.2s, background-color 0.2s, border-color 0.2s;
-}
-
-.closing-btn-primary {
-  background: var(--vp-button-brand-bg);
-  color: var(--vp-button-brand-text) !important;
-  border: 1px solid var(--vp-button-brand-border);
-}
-
-.closing-btn-primary:hover {
-  background: var(--vp-button-brand-hover-bg);
-  color: var(--vp-button-brand-hover-text) !important;
-  border-color: var(--vp-button-brand-hover-border);
-}
-
-.closing-btn-alt {
-  background: var(--vp-button-alt-bg);
-  color: var(--vp-button-alt-text) !important;
-  border: 1px solid var(--vp-button-alt-border);
-}
-
-.closing-btn-alt:hover {
-  background: var(--vp-button-alt-hover-bg);
-  color: var(--vp-button-alt-hover-text) !important;
-  border-color: var(--vp-button-alt-hover-border);
 }
 
 .mobile-label {
