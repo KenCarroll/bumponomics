@@ -29,13 +29,17 @@ title: "Table of Contents"
 
 ---
 
-### Part IV — The Operating System of Bumponomics *(Upcoming)*
-* The executable **SPARRING** engine, multi-party **TRADES** (and testing **TRADE-OFFS**), **Fairness & Reciprocity**, self-authored **Compasses** (*Direction → Mission → Sub-Domain → Project*), dynamic **Swarms**, and **Holon Systems & Emergence**.
+### [Part IV — The Operating System of Bumponomics](./04-operating-system-of-bumponomics/00-part-4-summary.md)
+* **[4.1 The Self-Correcting SPARRING Engine](./04-operating-system-of-bumponomics/01-the-self-correcting-sparring-engine.md):** Observed human adaptive behaviour, falsifiability before commitment, and stopping cleanly at negligible gains.
+* **[4.2 Beyond the Single Bottom Line](./04-operating-system-of-bumponomics/02-beyond-the-single-bottom-line.md):** Embedding market prices inside **TRADES**, multi-party accounting (*self, others, shared systems, living ecosystems*), **Fairness & Reciprocity**, and exploratory **TRADE-OFFS**.
+* **[4.3 Compasses, Swarms & Holon Systems](./04-operating-system-of-bumponomics/03-compasses-swarms-and-holon-systems.md):** Self-authored Compasses (*Direction → Mission → Sub-Domain → Project*), dynamic Swarms, polycentric governance, and nested Holon emergence.
 
 ---
 
-### Part V — The New Scoreboard & Future Horizons *(Upcoming)*
-* **GIVE over GDP**, avoiding **Progress Traps**, **Human Sovereignty in an AI Economy**, and the **Balance Sheet of Dissolution**.
+### [Part V — The New Scoreboard & Future Horizons](./05-new-scoreboard-and-horizons/00-part-5-summary.md)
+* **[5.1 GIVE Over GDP & Avoiding Progress Traps](./05-new-scoreboard-and-horizons/01-give-over-gdp-and-progress-traps.md):** **GIVE** (*Gross Increased Variety of Environment*) as a distributed viability check respecting hard biophysical limits and catching progress traps early.
+* **[5.2 Human Sovereignty in an AI Economy](./05-new-scoreboard-and-horizons/02-human-sovereignty-in-an-ai-economy.md):** Human-only sanctuaries, quarantined AI proposals, human-only attestations, and privacy-preserving collective sensing.
+* **[5.3 The Balance Sheet & Future Horizons](./05-new-scoreboard-and-horizons/03-the-balance-sheet-and-future-horizons.md):** Macroeconomic transition stability (jobs, tax base, credit), honest strengths and risks, and the expanding horizon ahead.
 
 ---
 

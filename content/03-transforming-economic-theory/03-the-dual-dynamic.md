@@ -43,4 +43,4 @@ Individuals, problem-organised businesses, civic coalitions, and public institut
 
 A compelling critique of economic history is only half the journey. Earlier ecological and post-growth thinkers saw the boundary problem clearly, yet struggled to offer a practical, day-to-day operational engine that aligns individual choices, business decisions, and national policy.
 
-That operational engine — **the self-correcting operating system of BUMPONOMICS** — is what we build in **Part IV**.
+That operational engine — **the self-correcting operating system of BUMPONOMICS** — is what we build in **[Part IV — The Operating System of Bumponomics](../04-operating-system-of-bumponomics/00-part-4-summary.md)**.
