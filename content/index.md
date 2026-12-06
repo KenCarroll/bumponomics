@@ -1,7 +1,7 @@
 ---
 id: 3c889597-fdeb-4e10-ae8c-9c1d0f520b50
 title: "BUMPONOMICS® — An Economy That Works for Life"
-description: "A new direction for economics — moving beyond price tags alone to turn today's problems into lasting progress for people and planet."
+description: "Exploring practical options to steer economics toward long-term viability — by turning today's problems into lasting progress."
 order: 0
 status: active
 layout: home
@@ -9,7 +9,7 @@ layout: home
 hero:
   name: "BUMPONOMICS®"
   text: "An Economy That Works for Life."
-  tagline: "A new direction for economics — moving beyond price tags alone to turn today's problems into lasting progress for people and planet."
+  tagline: "Exploring practical options to steer economics toward long-term viability — by turning today's problems into lasting progress."
   image:
     src: /bumps-logo.svg
     alt: BUMPS Logo
@@ -40,7 +40,7 @@ hero:
 <div class="shift-row">
 <div class="shift-col-dim">What's important?</div>
 <div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Aggregate output and market transactions (GDP) — where rebuilding after disasters and treating preventable harm both register as growth.</div>
-<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>States of beings and the state of our environment</strong> — expanding real options, resilience, and what makes life thrive for people and planet.</div>
+<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>States of beings and the state of our environment</strong> — expanding real options, resilience, and long-term viability across every layer of society.</div>
 </div>
 <div class="shift-row">
 <div class="shift-col-dim">Why is it important?</div>
