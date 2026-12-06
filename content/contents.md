@@ -52,4 +52,4 @@ title: "Table of Contents"
 
 ---
 
-* **[Conclusion & Next Steps](./conclusion.md):** Bringing the six parts together and putting **BUMPONOMICS®** into practice — from everyday SPARRING to **[www.bumps.app](https://www.bumps.app)** and **BUMPSKILLS™**.
+* **[Conclusion & Next Steps](./conclusion.md):** Bringing the six parts together, **The Nine Rules of BUMPONOMICS®**, and putting the playbook into practice — from everyday SPARRING to **[www.bumps.app](https://www.bumps.app)** and **BUMPSKILLS™**.

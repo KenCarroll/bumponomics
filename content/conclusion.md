@@ -12,9 +12,30 @@ Across six parts, this book traced a self-correcting path from economic diagnosi
 * **Part I** looked squarely at today's economic situation — crediting the dominant system's strengths while exposing the boundary mismatch between financial rules, the living operating environment, and human incentives.
 * **Part II** examined five interlocking breakdowns, distinguished real problems from optional challenges, and showed why dominant systems eventually overshoot their host environment.
 * **Part III** audited fifteen schools of economic thought, mapped power and vested incentives through **WHO'S R-ARSED**, and established the Dual Dynamic of **Dissolve to Solve**.
-* **Part IV** laid out the operating system of **BUMPONOMICS®** — qualifying real harm through the **4Ds & Proof-of-Problem**, running the **SPARRING** loop, accounting honestly across **TRADE-OFFS**, and coordinating through **Compasses, Swarms, Polycentric Governance, and Holon Systems**.
+* **Part IV** laid out the operating system of **BUMPONOMICS** — qualifying real harm through the **4Ds & Proof-of-Problem**, running the **SPARRING** loop, accounting honestly across **TRADE-OFFS**, and coordinating through **Compasses, Swarms, Polycentric Governance, and Holon Systems**.
 * **Part V** established **GIVE over GDP** as a distributed viability check, protected **Human Sovereignty** in an AI economy, and faced the open macroeconomic questions of transition honestly.
 * **Part VI** turned the theory into a **Pragmatic Playbook** — walking an illustrative everyday problem end-to-end and laying out concrete Day 1, 30-day, and 90-day moves from paper to **[www.bumps.app](https://www.bumps.app)**.
+
+---
+
+## The Nine Rules of BUMPONOMICS®
+
+For everyday practice — whether in a household, an enterprise, a works council, or a city — the entire framework distils into **nine working rules** grouped in three triads:
+
+### I. Reality & Emergence
+1. **Align with States-of-Beings & the Operating Environment:** Every economic rule must serve individual, collective, and environmental viability across Micro, Meso, and Macro layers — never blind transaction volume alone.
+2. **Organic Emergence Only — Never Manufacture Demand:** Real problems must emerge organically from lived reality; never engineer artificial problems or unnecessary demand just to chase growth.
+3. **Corroborate Before You Commit (4Ds & Proof-of-Problem):** Separate escalating harm (*Discomfort → Disadvantage → Dysfunction → Demise*) from everyday noise through observable, multi-party evidence — never unilateral lobbying.
+
+### II. Action & Self-Correction
+4. **Treat Solutions as the Action of Last Resort:** Before building a new product, law, or programme, test whether the problem can be **Dissolved** by fixing a broken rule, **Absolved**, or **Evolved** away.
+5. **Run Falsifiable Loops & Stop at Negligible Gains (SPARRING):** State upfront what observable signal and deadline would prove a move wrong, reward honest early stops, and stop cleanly once extra effort outweighs real gain — never while an affected party remains at *Dysfunction* or *Demise*.
+6. **Account Honestly Across All Four Boundaries (TRADE-OFFS):** Keep money inside *Resources*, weigh *Time, Resources, Attention, Direction, and Energy* against *Operating Environment, Future, Fairness, and States-of-Beings*, and expose costs shifted onto *Self, Others, Shared Systems,* or *Living Ecosystems*.
+
+### III. Rewards, Viability & Sovereignty
+7. **Reward the Destruction of Problems, Not Their Maintenance:** Make qualified problems visible, accessible, and actionable in open marketplaces that reward verified transformation and dissolution rather than perpetual symptom management — guarded against manufactured-problem gaming.
+8. **Steer by Distributed Compasses Toward +GIVE:** Pair self-authored Compasses, dynamic Swarms, and auditable polycentric governance with **+GIVE** (*Gross Increased Variety of Environment*) checked against hard biophysical boundaries.
+9. **Protect Living Human Sovereignty:** Use AI for analytical scale while keeping living humans strictly sovereign — Human-Only Sanctuaries, quarantined AI drafts, privacy-preserving collective sensing, and human-only attestations on consequential reviews.
 
 ---
 
