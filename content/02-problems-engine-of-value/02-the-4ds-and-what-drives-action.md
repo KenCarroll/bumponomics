@@ -15,22 +15,35 @@ In nature, living organisms do not treat environmental strain as a mistake. A tr
 
 ---
 
-## Problems vs. Challenges: Why Language Matters
+## The Situation & Problem: Why Economic Models Miss What Moves People
 
-Modern corporate culture often softens the word *problem* into *"challenge."* That habit blurs a critical distinction in **framing** and **consequence**:
+Modern economics and organizational life struggle with a basic practical question: **what actually moves individuals, enterprises, and societies from passive awareness into deliberate action?**
 
-* **A Challenge is optional.** We choose to take it on for personal growth or enjoyment. If we walk away from it, nothing essential breaks.
-* **A Problem is not optional.** It is encountered in reality, carries objective consequences if ignored, and directly affects the **States-of-Beings** of real people, organizations, or living environments.
+In practice, two distortions obscure that answer:
+1. **Abstract behavioural assumptions:** Standard economic models assume people smoothly calculate marginal gains across every choice, leaving policymakers surprised by real-world inertia, sudden tipping points, and collective resistance.
+2. **Softening language ("challenges"):** Modern corporate culture routinely renames real *problems* as *"challenges."* That habit blurs a critical distinction in **framing** and **consequence**:
+   * **A Challenge is optional.** We choose to take it on for personal growth or enjoyment. If we walk away from it, nothing essential breaks.
+   * **A Problem is not optional.** It is encountered in reality, carries objective consequences if ignored, and directly affects the **States-of-Beings** of real people, organizations, or living environments.
 
-Consider climbing a mountain. For most people, climbing a mountain is a **challenge** — an optional test chosen freely. Yet if you are halfway up that mountain and a storm rolls in, your gear fails, or someone is injured, you no longer have a challenge. You have a **problem**.
-
-The practical test is simple: ***What happens to you, your organization, or your environment if this is left unaddressed?*** If the answer is real harm or decline, call it a problem.
+Consider climbing a mountain. For most people, climbing a mountain is a **challenge** — an optional test chosen freely. Yet if you are halfway up that mountain and a storm rolls in, your gear fails, or someone is injured, you no longer have a challenge. You have a **problem**. The practical test is simple: ***What happens to you, your organization, or your environment if this is left unaddressed?*** If the answer is real harm or decline, call it a problem.
 
 ---
 
-## The 4Ds: What Actually Drives Human Action
+## Existing Options Considered — and Their Results
 
-Mainstream economics often models human decisions through abstract utility curves. Observing real human behaviour reveals a far more practical rule of thumb for what actually moves individuals, organizations, and societies into action — **the 4Ds**:
+Economists and psychologists have proposed several influential models of what drives human economic action:
+
+| Existing Option | What It Gets Right | Where It Falls Short |
+| :--- | :--- | :--- |
+| **Utility Maximization (*Homo economicus*)**<br>*(Jevons, 1871; von Neumann & Morgenstern, 1944)* | Offers clean mathematical tractability for modeling price responses and trade-offs. | Assumes continuous rational optimization; fails to explain why real people tolerate quiet drag for years before mobilizing suddenly at breakdown. |
+| **Maslow's Hierarchy of Needs**<br>*(Abraham Maslow, 1943)* | Captures intuitively that survival and safety take priority over higher aspirations. | Static and individual-focused; does not provide an operational scale for organizational, civic, or ecological breakdowns. |
+| **Prospect Theory & Loss Aversion**<br>*(Kahneman & Tversky, 1979)* | Proved empirically that humans react far more strongly to felt losses and threats than to equivalent abstract gains. | Focuses on individual risk choices in experimental settings rather than a shared, plain-English escalation ladder for collective economic action. |
+
+---
+
+## Why the 4Ds & Proof-of-Problem Earn Their Place
+
+Building on Kahneman and Tversky's empirical insight that felt strain and loss drive human movement far more reliably than abstract utility, **BUMPONOMICS®** offers a plain-English, cross-scale rule of thumb for what actually moves individuals, organizations, and societies into action — **the 4Ds**:
 
 | Escalation Level | Plain Meaning | Illustrative Priority Weight | Economic Reality |
 | :--- | :--- | :---: | :--- |
