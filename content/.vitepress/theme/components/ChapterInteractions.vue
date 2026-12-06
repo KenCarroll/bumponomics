@@ -12,8 +12,20 @@ import {
   savePrivateNote 
 } from '../discussions.js'
 
+const props = defineProps({
+  inDrawer: {
+    type: Boolean,
+    default: false
+  },
+  externalTab: {
+    type: String,
+    default: null
+  }
+})
+
 const route = useRoute()
 const activeTab = ref('discussions') // 'discussions' | 'notes'
+const effectiveTab = computed(() => props.externalTab || activeTab.value)
 const showAuthModal = ref(false)
 
 // Comments state
@@ -226,10 +238,10 @@ function isAuthor(item) {
 </script>
 
 <template>
-  <div v-if="isDocPage" class="chapter-interactions-wrapper">
+  <div v-if="isDocPage" class="chapter-interactions-wrapper" :class="{ 'in-drawer': inDrawer }">
     <div class="interactions-container">
-      <!-- Tabs Navigation -->
-      <div class="tabs-header">
+      <!-- Tabs Navigation (hidden when hosted inside RightReaderDrawer) -->
+      <div v-if="!inDrawer" class="tabs-header">
         <button 
           class="tab-btn" 
           :class="{ active: activeTab === 'discussions' }"
@@ -252,7 +264,7 @@ function isAuthor(item) {
       </div>
 
       <!-- Discussions Tab Content -->
-      <div v-if="activeTab === 'discussions'" class="tab-content">
+      <div v-if="effectiveTab === 'discussions'" class="tab-content">
         <!-- New Comment Box -->
         <div v-if="currentUser" class="comment-input-card">
           <div class="user-row">
@@ -467,7 +479,7 @@ function isAuthor(item) {
       </div>
 
       <!-- Private Notes Tab Content -->
-      <div v-else-if="activeTab === 'notes'" class="tab-content">
+      <div v-else-if="effectiveTab === 'notes'" class="tab-content">
         <div class="private-note-card">
           <div class="note-info-bar">
             <span>🔒 Only you can see these notes. Saved in your browser & synced to your account.</span>
@@ -950,5 +962,21 @@ function isAuthor(item) {
 @keyframes fadeIn {
   from { opacity: 0; transform: translateY(-4px); }
   to { opacity: 1; transform: translateY(0); }
+}
+.chapter-interactions-wrapper.in-drawer {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+}
+
+.chapter-interactions-wrapper.in-drawer .interactions-container {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.chapter-interactions-wrapper.in-drawer .tab-content {
+  padding: 0;
 }
 </style>

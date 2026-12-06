@@ -5,8 +5,7 @@ import DefaultTheme from 'vitepress/theme'
 import ReloadPrompt from './components/ReloadPrompt.vue'
 import UserAuthButton from './components/UserAuthButton.vue'
 import BookmarkButton from './components/BookmarkButton.vue'
-import BookmarksModal from './components/BookmarksModal.vue'
-import ChapterInteractions from './components/ChapterInteractions.vue'
+import RightReaderDrawer from './components/RightReaderDrawer.vue'
 import ReadAloudBar from './components/ReadAloudBar.vue'
 import { currentUser, initFirebase } from './firebase.js'
 import { initBookmarks, syncBookmarksWithUser } from './bookmarks.js'
@@ -15,7 +14,8 @@ const { Layout } = DefaultTheme
 const { theme } = useData()
 const route = useRoute()
 const isDrawerOpen = ref(false)
-const isBookmarksModalOpen = ref(false)
+const isRightDrawerOpen = ref(false)
+const rightDrawerTab = ref('discussions')
 const isHome = computed(() => route.path === '/' || route.path === '/index.html')
 const showReadAloud = computed(() => {
   const p = route.path.replace(/\.html$/, '').replace(/\/$/, '') || '/'
@@ -30,12 +30,13 @@ function openDrawer() {
   isDrawerOpen.value = true
 }
 
-function openBookmarks() {
-  isBookmarksModalOpen.value = true
+function openRightDrawer(tab = 'discussions') {
+  rightDrawerTab.value = tab
+  isRightDrawerOpen.value = true
 }
 
-function closeBookmarks() {
-  isBookmarksModalOpen.value = false
+function closeRightDrawer() {
+  isRightDrawerOpen.value = false
 }
 
 function handleGlobalClick(e) {
@@ -87,17 +88,31 @@ function hasActiveChild(items) {
     </template>
     <template #nav-bar-content-after>
       <BookmarkButton v-if="!isHome" />
-      <UserAuthButton @open-bookmarks="openBookmarks" />
+      <button
+        v-if="!isHome"
+        type="button"
+        class="reader-panel-btn"
+        @click="openRightDrawer('discussions')"
+        title="Discussions, notes & bookmarks"
+        data-tooltip="Discussions & Notes"
+        aria-label="Open discussions, notes and bookmarks"
+      >
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+        </svg>
+      </button>
+      <UserAuthButton @open-bookmarks="openRightDrawer('bookmarks')" />
     </template>
     <template #doc-before>
       <ReadAloudBar v-if="showReadAloud" />
     </template>
-    <template #doc-after>
-      <ChapterInteractions />
-    </template>
     <template #layout-bottom>
       <ReloadPrompt />
-      <BookmarksModal :is-open="isBookmarksModalOpen" @close="closeBookmarks" />
+      <RightReaderDrawer
+        :is-open="isRightDrawerOpen"
+        :initial-tab="rightDrawerTab"
+        @close="closeRightDrawer"
+      />
     </template>
   </Layout>
 
@@ -269,6 +284,55 @@ function hasActiveChild(items) {
 .custom-hamburger:hover {
   color: var(--vp-c-brand);
   background-color: var(--vp-c-bg-soft);
+}
+
+.reader-panel-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  margin-right: 6px;
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  color: var(--vp-c-text-1);
+  cursor: pointer;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.reader-panel-btn:hover {
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-brand-1);
+}
+
+.reader-panel-btn::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%) translateY(-2px);
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: var(--vp-c-text-1);
+  color: var(--vp-c-bg);
+  font-size: 11.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+  z-index: 200;
+}
+
+.reader-panel-btn:hover::after,
+.reader-panel-btn:focus-visible::after {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
 }
 
 .left-drawer-overlay {
