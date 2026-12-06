@@ -25,7 +25,7 @@ hero:
 <div class="landing-sections">
 
 <section class="shift-section">
-  <div class="section-eyebrow">TOWARD A VIABLE ECONOMY</div>
+  <div class="section-eyebrow">TOWARDS A VIABLE ECONOMY</div>
   <h2 class="section-heading">What makes an economic system viable over the long run?</h2>
   <p class="section-lead">
     Today's economic system has delivered remarkable abundance, yet its primary measure of progress leaves vital human, social, and ecological realities outside the frame. BUMPONOMICS is both a self-correcting economic theory and a pragmatic playbook for real change — already translated into a live Problem Transformation Network at <a href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">www.bumps.app</a>.
@@ -49,13 +49,35 @@ hero:
 </div>
 <div class="shift-row">
 <div class="shift-col-dim">How do we get there?</div>
-<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Acts primarily on problems that can be priced and monetised; unpriced breakdowns sit outside the ledger as "externalities," addressed reactively after damage is done.</div>
+<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Acts primarily on problems that can be priced and monetised; unpriced breakdowns sit outside the ledger as "externalities", addressed reactively after damage is done.</div>
 <div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>Embrace all real problems — priced or unpriced — as necessary stepping stones to progress</strong>, turning today's problems into better problems through a self-correcting system. <strong>No problems, no progress.</strong></div>
 </div>
 </div>
+<div class="inversions-block">
+  <div class="section-eyebrow">THREE RADICAL INVERSIONS</div>
+  <div class="inversions-grid">
+    <div class="inversion-card">
+      <div class="inversion-num">01</div>
+      <h3>Invest in Problems</h3>
+      <p>Reward the verifiable destruction of problems in an open marketplace — rather than investing in organisations incentivised to maintain them.</p>
+    </div>
+    <div class="inversion-card">
+      <div class="inversion-num">02</div>
+      <h3>Solutions as Last Resort</h3>
+      <p>Stop defaulting to new products, laws, or programmes. First test whether a problem can be <strong>Dissolved</strong>, <strong>Absolved</strong>, or <strong>Evolved</strong> away.</p>
+    </div>
+    <div class="inversion-card">
+      <div class="inversion-num">03</div>
+      <h3>Organic Emergence Only</h3>
+      <p>Never engineer artificial problems or unnecessary demand to chase growth. Act on real problems emerging organically from living reality.</p>
+    </div>
+  </div>
+</div>
+
 <div class="closing-cta">
 <a class="closing-btn closing-btn-primary" href="/introduction">Start Reading →</a>
-<a class="closing-btn closing-btn-alt" href="/contents">Table of Contents</a>
+<a class="closing-btn closing-btn-alt" href="/06-the-pragmatic-playbook/00-part-6-summary">The Pragmatic Playbook</a>
+<a class="closing-btn closing-btn-alt" href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">Explore bumps.app ↗</a>
 </div>
 </section>
 
@@ -66,10 +88,10 @@ hero:
   padding-bottom: 24px !important;
 }
 
-@media (min-width: 960px) and (max-width: 1180px) {
+@media (min-width: 960px) {
   .VPHero .image-src {
-    max-width: min(240px, 100%) !important;
-    max-height: min(240px, 100%) !important;
+    max-width: min(260px, 100%) !important;
+    max-height: min(260px, 100%) !important;
   }
 }
 
@@ -185,6 +207,52 @@ hero:
   color: var(--vp-c-text-1);
   background: color-mix(in srgb, var(--vp-c-brand-soft) 45%, var(--vp-c-bg));
   border-left: 1px solid var(--vp-c-divider);
+}
+
+.inversions-block {
+  margin-top: 2.5rem;
+}
+
+.inversions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 0.75rem;
+}
+
+.inversion-card {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 14px;
+  padding: 1.25rem 1.3rem;
+  background: var(--vp-c-bg-soft);
+}
+
+.inversion-num {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--vp-c-brand-1);
+  margin-bottom: 0.35rem;
+}
+
+.inversion-card h3 {
+  margin: 0 0 0.45rem !important;
+  font-size: 1.05rem;
+  line-height: 1.3;
+  color: var(--vp-c-text-1);
+}
+
+.inversion-card p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--vp-c-text-2);
+}
+
+@media (max-width: 768px) {
+  .inversions-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .closing-cta {
