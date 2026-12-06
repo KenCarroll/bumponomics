@@ -32,14 +32,14 @@ The practical test is simple: ***What happens to you, your organization, or your
 
 Mainstream economics often models human decisions through abstract utility curves. Observing real human behaviour reveals a far more practical rule of thumb for what actually moves individuals, organizations, and societies into action — **the 4Ds**:
 
-| Escalation Level | Plain Meaning | Relative Urgency | Economic Reality |
+| Escalation Level | Plain Meaning | Illustrative Priority Weight | Economic Reality |
 | :--- | :--- | :---: | :--- |
 | **1. Discomfort** | Annoying or awkward | **1×** | Early signal. People work around it, though it quietly drains time and energy. |
 | **2. Disadvantage** | Unfair or holding people back | **2×** | Structural drag. Capable people, firms, or regions fall behind due to missing access or broken rules. |
 | **3. Dysfunction** | Broken and failing | **4×** | Core systems stop working reliably; effort shifts from creating value to fighting constant fires. |
 | **4. Demise** | Serious harm or collapse | **8×** | Irreversible breakdown — insolvency, severe burnout, institutional failure, or ecological collapse. |
 
-Notice the escalating curve (**1× → 2× → 4× → 8×**): urgency doubles at every threshold.
+The **1× → 2× → 4× → 8×** progression above is not an empirical claim that human urgency literally doubles at each threshold. Rather, it is an **illustrative BUMPS® prioritization convention** — an example of how a deployed system can model non-linear escalation so that everyday discomfort is weighed honestly without crowding out structural disadvantage, systemic dysfunction, or imminent collapse.
 
 This reveals a costly blind spot in conventional markets and politics. Addressing a problem at **Discomfort** or **Disadvantage** is dramatically cheaper and preserves far more options than rescuing a system at **Dysfunction** or **Demise**. Yet institutions routinely ignore unpriced early signals until breakdown forces expensive emergency intervention.
 
