@@ -38,10 +38,10 @@ When we read the history of economic thought through the **Six Strategic Respons
 Looking across this timeline reveals why economic policy so often feels trapped in a swinging pendulum:
 
 ```mermaid
-flowchart TD
-  AB["Absolve (Laissez-Faire)<br/>Unleashes innovation, yet leaves unpriced ecological & social costs"] --> RE["Resolve (Stimulus & Regulation)<br/>Stabilizes crises, yet layers debt and administrative complexity"]
-  RE --> SO["Solve (Technocratic Optimization)<br/>Refines models, yet struggles with non-linear living complexity"]
-  SO --> RV["Revolve (Entrenched Rent-Seeking)<br/>Incumbent incentives profit from recurring scarcity & dysfunction"]
+flowchart LR
+  AB["1. Absolve (Laissez-Faire)<br/>Innovation, unpriced costs"] --> RE["2. Resolve (Rules & Stimulus)<br/>Stabilizes, adds complexity"]
+  RE --> SO["3. Solve (Technocratic Models)<br/>Optimizes, misses living systems"]
+  SO --> RV["4. Revolve (Rent-Seeking)<br/>Profits from recurring scarcity"]
   RV --> AB
 ```
 

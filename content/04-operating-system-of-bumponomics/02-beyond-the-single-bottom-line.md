@@ -35,9 +35,9 @@ Knowing *what* a move trades is only half the equation. A viable economy must al
 
 ```mermaid
 flowchart LR
-  ACT["Economic Action"] --> TR["6 TRADES Pillars<br/>(Time · Resources · Attention<br/>Direction · Energy · States-of-Beings)"]
-  TR --> SC["4 Accounting Boundaries<br/>(Self · Others · Shared Systems · Ecosystems)"]
-  SC --> FR["Fairness & Viability Check<br/>(Equitable · Strained · Extractive)"]
+  ACT["Economic Action"] --> TR["6 TRADES Pillars<br/>Time · Resources · Attention<br/>Direction · Energy · States-of-Beings"]
+  TR --> SC["4 Accounting Boundaries<br/>Self · Others · Shared · Ecosystems"]
+  SC --> FR["Fairness & Viability<br/>Equitable · Strained · Extractive"]
 ```
 
 Through **Boundary Critique**, participants explicitly audit who and what sits inside their accounting frame — preventing one actor from posting a local gain by quietly shifting unpriced harm onto neighbors or the biosphere.

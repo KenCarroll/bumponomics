@@ -48,8 +48,8 @@ Every part of an economy is a **holon** — simultaneously a whole made of small
 
 ```mermaid
 flowchart LR
-  Z1["1. Zoom In<br/>See interacting parts<br/>(flows · bottlenecks · dependencies)"] --> Z2["2. Observe Emergence<br/>Spot whole-system dynamics<br/>(loops · oscillation · commons traps)"]
-  Z2 --> Z3["3. Zoom Out<br/>Treat the system as one part<br/>inside a larger economy & biosphere"]
+  Z1["1. Zoom In<br/>Inspect parts & bottlenecks"] --> Z2["2. Observe Emergence<br/>Spot loops & commons traps"]
+  Z2 --> Z3["3. Zoom Out<br/>See the wider economy & biosphere"]
 ```
 
 When interacting parts produce emergent dynamics — reinforcing spirals, bottlenecks, policy oscillations, or tragedies of the commons — treating them as nested holons lets participants intervene at the right scale instead of blaming individuals for structural traps.

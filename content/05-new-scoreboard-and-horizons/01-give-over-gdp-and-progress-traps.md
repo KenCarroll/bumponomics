@@ -36,10 +36,10 @@ A **Progress Trap** — a term popularized by historian **Ronald Wright** (*A Sh
 
 ```mermaid
 flowchart LR
-  W["Short-Term Local Win<br/>(Immediate output or convenience)"] --> C["Hidden Contraction (-GIVE)<br/>(Soil, trust, skills, or options shrink)"]
-  C --> L["Structural Lock-In<br/>(Reversing course becomes costlier each cycle)"]
-  L --> D["4D Escalation<br/>(Dysfunction → Demise)"]
-  D -.->|"Early multi-party Review<br/>& Boundary Critique"| R["+GIVE Course Correction<br/>(Dissolve trap & restore variety)"]
+  W["Short-Term Win<br/>Immediate local gain"] --> C["Hidden Contraction<br/>-GIVE (options shrink)"]
+  C --> L["Lock-In<br/>Costlier to reverse"]
+  L --> D["4D Escalation<br/>Dysfunction → Demise"]
+  D -.->|"Early Review"| R["+GIVE Course Correction<br/>Dissolve trap"]
 ```
 
 History is filled with progress traps: intensive monoculture that boosts short-term yields while stripping topsoil; debt-fueled housing booms that inflate paper wealth while locking younger generations out of stability; or cost-cutting that boosts quarterly margins while eroding institutional trust.

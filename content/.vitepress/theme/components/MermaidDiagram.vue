@@ -31,11 +31,44 @@ async function renderDiagram() {
   try {
     const mermaidModule = await import('mermaid')
     const mermaid = mermaidModule.default || mermaidModule
+    const dark = isDark.value
     mermaid.initialize({
       startOnLoad: false,
       securityLevel: 'loose',
-      theme: isDark.value ? 'dark' : 'default',
-      flowchart: { htmlLabels: true, curve: 'basis' }
+      theme: 'base',
+      themeVariables: dark
+        ? {
+            background: 'transparent',
+            primaryColor: '#1b2430',
+            primaryTextColor: '#e2e8f0',
+            primaryBorderColor: '#34d399',
+            lineColor: '#64748b',
+            secondaryColor: '#1e293b',
+            tertiaryColor: '#0f172a',
+            edgeLabelBackground: '#161b22',
+            fontFamily: 'Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
+            fontSize: '14px'
+          }
+        : {
+            background: 'transparent',
+            primaryColor: '#ffffff',
+            primaryTextColor: '#1e293b',
+            primaryBorderColor: '#10b981',
+            lineColor: '#64748b',
+            secondaryColor: '#f8fafc',
+            tertiaryColor: '#f1f5f9',
+            edgeLabelBackground: '#f8fafc',
+            fontFamily: 'Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
+            fontSize: '14px'
+          },
+      flowchart: {
+        htmlLabels: true,
+        curve: 'basis',
+        padding: 16,
+        nodeSpacing: 32,
+        rankSpacing: 44,
+        wrappingWidth: 280
+      }
     })
     const id = `mermaid-${Math.random().toString(36).slice(2, 10)}`
     const { svg: rendered } = await mermaid.render(id, decodedCode.value)
@@ -56,9 +89,9 @@ watch(isDark, () => {
 
 <style scoped>
 .mermaid-diagram {
-  margin: 1.5rem 0;
-  padding: 1rem;
-  border-radius: 10px;
+  margin: 1.75rem 0;
+  padding: 1.5rem 1.25rem;
+  border-radius: 12px;
   border: 1px solid var(--vp-c-divider);
   background: var(--vp-c-bg-soft);
   overflow-x: auto;
@@ -67,12 +100,31 @@ watch(isDark, () => {
 }
 
 .mermaid-svg {
-  max-width: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
 }
 
 .mermaid-svg :deep(svg) {
   max-width: 100%;
   height: auto;
+}
+
+.mermaid-svg :deep(.node rect),
+.mermaid-svg :deep(.node polygon) {
+  rx: 8px;
+  ry: 8px;
+  stroke-width: 1.5px;
+}
+
+/* Prevent VitePress .vp-doc p (margin: 16px 0; line-height: 28px) from clipping Mermaid labels */
+.mermaid-svg :deep(p),
+.mermaid-svg :deep(.nodeLabel),
+.mermaid-svg :deep(.edgeLabel) {
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.35 !important;
+  font-size: 13.5px !important;
 }
 
 .mermaid-fallback {

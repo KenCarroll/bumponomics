@@ -32,9 +32,9 @@ To keep AI firmly in service of human agency across Micro, Meso, and Macro econo
 
 ```mermaid
 flowchart LR
-  AI["AI Analytical Scale<br/>(Pattern Sensing · Trend Scanning · Trap Alerts)"] -->|"Clearly Marked Proposals<br/>(Attention-Budgeted)"| GATE["Human Sovereignty Gate<br/>(Living Humans Attest PoP, PoS & Reviews)"]
-  HI["Living Participants<br/>(Self-Authored Compasses & States-of-Beings)"] --> GATE
-  GATE --> ACT["Ratified Economic Action → +GIVE"]
+  AI["AI Analytical Scale<br/>Patterns · Trends · Alerts"] -->|"Quarantined proposals"| GATE["Human Sovereignty Gate<br/>Living human attestation"]
+  HI["Living Participants<br/>Self-authored Compasses"] --> GATE
+  GATE --> ACT["Ratified Action → +GIVE"]
 ```
 
 When human sovereignty is protected structurally rather than left to voluntary corporate promises, cognitive automation shifts from a threat that displaces human agency into an instrument that helps humanity navigate complexity with unprecedented clarity.

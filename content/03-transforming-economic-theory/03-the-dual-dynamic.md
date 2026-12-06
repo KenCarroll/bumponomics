@@ -16,9 +16,8 @@ Civilization cannot secure long-term viability by continuing to rotate through t
 Yet abandoning markets, enterprise, or human ingenuity is not the answer either. What we need is a **Dual Dynamic**: **dissolve the obsolete accounting boundaries and blind incentives at the macro level, so human agency and enterprise can finally solve the meaningful problems that matter.**
 
 ```mermaid
-flowchart TB
-  MAC["Macro & Structural Layer: DISSOLVE<br/>Redesign blind accounting boundaries & perverse incentives<br/>(Bring human & ecological realities inside the economic frame)"]
-  MAC -->|"Removes synthetic, self-inflicted crises"| MES["Meso & Micro Layers: SOLVE & EVOLVE<br/>Free entrepreneurs, communities, and institutions<br/>to transform real problems into lasting progress"]
+flowchart LR
+  MAC["Macro Layer: DISSOLVE<br/>Fix blind boundaries & rules"] -->|"Removes synthetic crises"| MES["Meso & Micro: SOLVE & EVOLVE<br/>Free people to transform real problems"]
 ```
 
 ---
