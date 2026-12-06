@@ -21,6 +21,8 @@ import {
   BUMPS_ONTOLOGY_NAMESPACE,
   BUMPS_BRAND_IDENTITY,
   BUMPS_FIRST_PRINCIPLES,
+  BUMPS_FRACTAL_WORK_MODEL,
+  BUMPS_HOLON_SYSTEM_MODEL,
   ONTOLOGY_CLASSES,
   ONTOLOGY_TIERS,
   ONTOLOGY_RELATIONS,
@@ -155,6 +157,7 @@ ${firstPrinciplesSections}
 | **Progressive-Disclosure Tiers** | ${tiersList.length} | See below |
 | **TRADES Pillars & Affected Scopes** | ${CANONICAL_TRADES_PILLARS.length} / ${CANONICAL_TRADES_AFFECTED_SCOPES.length} | [TRADES, 4D Severity & Strata](./03-trades-and-strata.md) |
 | **Diagnostic & Visual Lenses** | ${bumpskillList.length} / ${graphLensList.length} | [Diagnostic & Visual Lenses](./04-lenses-and-visualizations.md) |
+| **Mental Models (Mission, Project, System)** | ${BUMPS_FRACTAL_WORK_MODEL.length} levels + Holon | [Mental Models & Holon Systems](./05-mental-models-and-holons.md) |
 
 ## Progressive-Disclosure Tiers
 
@@ -562,6 +565,67 @@ ${graphLensRows}
 `;
 
 fs.writeFileSync(path.join(atlasDir, '04-lenses-and-visualizations.md'), lensesMd, 'utf8');
+
+// ---------------------------------------------------------------------------
+// 7. Mental Models & Holon Systems: 05-mental-models-and-holons.md
+// ---------------------------------------------------------------------------
+
+const fractalRows = BUMPS_FRACTAL_WORK_MODEL.map(
+  (lvl) =>
+    `| ${lvl.order} | **${escapeCell(lvl.label)}** (\`${lvl.id}\`) | ${escapeCell(lvl.summary)} | ${codeList(lvl.primaryClasses)} | ${codeList(lvl.keyRelations)} | ${codeList(lvl.graphLenses)} |`
+).join('\n');
+
+const holonSteps = BUMPS_HOLON_SYSTEM_MODEL.mentalModelSteps
+  .map(
+    (step) =>
+      `### ${step.order}. ${escapeCell(step.title)} (\`${step.id}\`)\n\n${step.statement}`
+  )
+  .join('\n\n');
+
+const mentalModelsMd = `---
+layout: doc
+title: "Mental Models & Holon Systems"
+---
+
+${GENERATED_BANNER}
+
+# Mental Models: Mapping Direction, Mission, Sub-Domain, Project & System
+
+${versionBadgeBlock()}
+
+To lower barriers to adoption, \`@bumps/ontology@${ONTOLOGY_PACKAGE_VERSION}\` explicitly maps everyday work and systems-thinking concepts — **Direction**, **Mission**, **Sub-Domain**, **Project**, and **System** — directly onto canonical BUMPS® classes, relations, and graph lenses.
+
+## Fractal Work Model (\`BUMPS_FRACTAL_WORK_MODEL\`)
+
+\`\`\`mermaid
+flowchart LR
+  L1["1. Direction<br/>(Compass)"] --> L2["2. Mission<br/>(Root BUMPS Space)"]
+  L2 --> L3["3. Sub-Domain<br/>(System / Place Parts)"]
+  L3 --> L4["4. Project<br/>(Scoped Cluster → Moves)"]
+  L4 -->|"Results & +GIVE"| L1
+\`\`\`
+
+| # | Everyday Concept | BUMPS® Mapping | Primary Classes | Key Relations | Graph Lenses |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+${fractalRows}
+
+---
+
+## Holon System Model (\`BUMPS_HOLON_SYSTEM_MODEL\`)
+
+> [!NOTE] Holon Principle
+> ${BUMPS_HOLON_SYSTEM_MODEL.principle}
+
+- **Holon Class:** \`${BUMPS_HOLON_SYSTEM_MODEL.holonClassId}\` (\`partType: "${BUMPS_HOLON_SYSTEM_MODEL.systemPartType}"\`)
+- **Composition Predicate:** \`${BUMPS_HOLON_SYSTEM_MODEL.compositionPredicate}\`
+- **Interaction Predicates:** ${codeList(BUMPS_HOLON_SYSTEM_MODEL.interactionPredicates)}
+- **Emergence Fields:** ${codeList(BUMPS_HOLON_SYSTEM_MODEL.emergenceFields)}
+- **System Graph Lenses:** ${codeList(BUMPS_HOLON_SYSTEM_MODEL.systemGraphLenses)}
+
+${holonSteps}
+`;
+
+fs.writeFileSync(path.join(atlasDir, '05-mental-models-and-holons.md'), mentalModelsMd, 'utf8');
 
 console.log(`✅ Generated Living Ontology Atlas from @bumps/ontology@${ONTOLOGY_PACKAGE_VERSION} (W3C v${BUMPS_ONTOLOGY_VERSION})`);
 console.log(`   - Classes: ${classesList.length}`);

@@ -9,7 +9,7 @@ There is no such thing as a free action. Even choosing to do nothing (`absolve`)
 
 When conventional economics asks *"What does this cost?"*, it almost always answers in euros or dollars. Yet think about your own week. Some of the most expensive decisions you have ever made cost almost zero money — they cost you months of **Time**, drained your **Energy**, scattered your **Attention**, pulled you off your **Direction**, or quietly damaged your **State-of-Being**.
 
-In **BUMPONOMICS™**, we stop pretending that money is the only currency that counts. Every Action you take in the SPARRING loop is a **TRADE** across six real-world pillars defined in `@bumps/ontology@4.2.1`.
+In **BUMPONOMICS™**, we stop pretending that money is the only currency that counts. Every Action you take in the SPARRING loop is a **TRADE** across six real-world pillars defined in `@bumps/ontology@4.4.0`.
 
 ---
 
@@ -37,7 +37,7 @@ flowchart TB
   ACT --> S["States-of-Beings"]
 ```
 
-Notice how immediately practical this is. You do not need an army of accountants to use TRADES. `@bumps/ontology@4.2.1` starts with three simple commitment levels — **`low`**, **`medium`**, and **`high`** — so you can compare two candidate Actions in two minutes flat.
+Notice how immediately practical this is. You do not need an army of accountants to use TRADES. `@bumps/ontology@4.4.0` starts with three simple commitment levels — **`low`**, **`medium`**, and **`high`** — so you can compare two candidate Actions in two minutes flat.
 
 ---
 
@@ -78,4 +78,4 @@ That is why **Chapter 6** expands the TRADES ledger **beyond the single bottom l
 ---
 
 > [!NOTE] Ontology Reference
-> See the live `@bumps/ontology@4.2.1` specifications for [`CANONICAL_TRADES_PILLARS`](../06-appendix/04-ontology-atlas/03-trades-and-strata.md#trades-pillars-dimension-mappings) and commitment levels in the Living Ontology Atlas.
+> See the live `@bumps/ontology@4.4.0` specifications for [`CANONICAL_TRADES_PILLARS`](../06-appendix/04-ontology-atlas/03-trades-and-strata.md#trades-pillars-dimension-mappings) and commitment levels in the Living Ontology Atlas.

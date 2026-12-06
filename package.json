@@ -43,7 +43,7 @@
     "vue": "^3.5.32"
   },
   "dependencies": {
-    "@bumps/ontology": "^4.2.1",
+    "@bumps/ontology": "^4.4.0",
     "firebase": "^13.1.0"
   }
 }

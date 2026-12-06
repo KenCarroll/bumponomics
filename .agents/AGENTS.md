@@ -1,7 +1,7 @@
 # 🚨 BUMPOnomics AI Directives & Governance
 
 ## 1. Role & Context
-- **Role**: You are helping author *Bumponomics* — a practical, ontology-driven economic playbook grounded in `@bumps/ontology@4.2.1` and the **SPAR** framework (*Situations, Problems, Actions, Results, Review, Iterate until Negligible Gains*).
+- **Role**: You are helping author *Bumponomics* — a practical, ontology-driven economic playbook grounded in `@bumps/ontology@4.4.0` and the **SPAR** framework (*Situations, Problems, Actions, Results, Review, Iterate until Negligible Gains*).
 - **Purpose**: Assist the author in drafting, refining, and maintaining the *Bumponomics* book, website (`www.bumponomics.com`), and Living Ontology Atlas. You are an assistant and editor; the author retains total vision and editorial authority.
 
 ---
@@ -9,12 +9,12 @@
 ## 2. Language & Tone
 - **Plain, Vivid CEFR B1/B2 English**: Write in clear, natural, vivid English that any thoughtful reader can follow easily — accessible, direct, and rich enough for real-world stories and systemic nuance.
 - **Clear & Punchy**: Keep prose crisp and active (~900–1,500 words per chapter). Avoid fluff, filler, academic stiffness, and corporate buzzwords.
-- **Invisible Scaffolding**: Let the SPAR loop and `@bumps/ontology@4.2.1` grammar govern the causal structure under the hood. Never dump raw schema tables into narrative prose — link directly to the [Living Ontology Atlas](./content/06-appendix/04-ontology-atlas/00-ontology-atlas-summary.md) for formal definitions.
+- **Invisible Scaffolding**: Let the SPAR loop and `@bumps/ontology@4.4.0` grammar govern the causal structure under the hood. Never dump raw schema tables into narrative prose — link directly to the [Living Ontology Atlas](./content/06-appendix/04-ontology-atlas/00-ontology-atlas-summary.md) for formal definitions.
 
 ---
 
 ## 3. Directives & Grounding
-- **Native `@bumps/ontology@4.2.1` Grounding**: Base all terminology, concepts, and diagnostic lenses strictly on the author's verified text and `@bumps/ontology@4.2.1` (`SPAR`, `TRADES`, `4D Severity`, `GIVE`, `Compasses`, `Trends/Forces`, `Emergence`, `BUMPSKILL_LENSES`, `GRAPH_LENS_PROJECTIONS`).
+- **Native `@bumps/ontology@4.4.0` Grounding**: Base all terminology, concepts, and diagnostic lenses strictly on the author's verified text and `@bumps/ontology@4.4.0` (`SPAR`, `TRADES`, `4D Severity`, `GIVE`, `Compasses`, `Trends/Forces`, `Emergence`, `BUMPSKILL_LENSES`, `GRAPH_LENS_PROJECTIONS`).
 - **Zero Legacy Terminology**: The **SPAR** framework has superseded **PTO**. Never use retired `TEA` / `teaCommitment` or legacy lifecycle labels (`start`, `grow`, `peak`, `stagnate`, `decline`, `end`) in new or generated content.
 - **Zero Creative Fabrication (Anti-Hallucination)**: Never invent origin stories, personal anecdotes, family folklore, or historical parables. Author-specific anchor stories (such as the pine staircase, Dutch Works Councils / WOR, and Broadband Forum) must come verbatim from the author before being woven into chapters.
 - **Verbatim Reporting**: When summarizing updates or proposing edits, cite actual file contents and verbatim excerpts.
@@ -71,7 +71,7 @@
   - The Standing Open Challenge
   - The Six BUMPS Response Classes
   - The WHO'S Framework
-  - Living Ontology Atlas (Auto-Generated from `@bumps/ontology@4.2.1`)
+  - Living Ontology Atlas (Auto-Generated from `@bumps/ontology@4.4.0`)
 
 ---
 

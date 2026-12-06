@@ -26,8 +26,8 @@ function getSidebar(dir, basePath = '') {
     const fullPath = path.join(dir, file)
     const stat = fs.statSync(fullPath)
     
-    // Crucial: Skip the 00- summary files here so they don't appear as duplicate children!
-    if (!stat.isDirectory() && file.startsWith('00-')) continue;
+    // Crucial: Skip the 00-*-summary.md files here so they don't appear as duplicate children!
+    if (!stat.isDirectory() && file.startsWith('00-') && file.endsWith('-summary.md')) continue;
 
     if (stat.isDirectory()) {
       let text = file.replace(/-/g, ' ').toUpperCase();
@@ -132,10 +132,18 @@ export default withPwa(defineConfig({
     },
     nav: [
       { text: 'Home', link: '/' },
-      { text: 'Part I: Core SPAR Loop', link: '/01-core-spar-loop/00-part-1-summary' },
-      { text: 'Part II: TRADES & GIVE', link: '/02-trades-and-give/00-part-2-summary' },
+      { text: 'Introduction', link: '/00-introduction' },
+      {
+        text: 'The Book',
+        items: [
+          { text: 'Part I — The Core SPAR Loop (Ch. 1–4)', link: '/01-core-spar-loop/00-part-1-summary' },
+          { text: 'Part II — TRADES & GIVE (Ch. 5–7)', link: '/02-trades-and-give/00-part-2-summary' },
+          { text: 'Part III — Compasses, Forces & Emergence (Ch. 8–10)', link: '/03-compasses-forces-emergence/00-part-3-summary' },
+          { text: 'Part IV — Micro, Meso & Macro Playbooks (Ch. 11–14)', link: '/04-playbooks/00-part-4-summary' },
+          { text: 'Part V — Human + AI Centaur Governance (Ch. 15)', link: '/05-centaur-governance/00-part-5-summary' }
+        ]
+      },
       { text: 'Ontology Atlas', link: '/06-appendix/04-ontology-atlas/00-ontology-atlas-summary' },
-      { text: 'Appendix', link: '/06-appendix/00-appendix-summary' },
       { text: 'Table of Contents', link: '/contents' },
       { text: 'Connect', link: '/connect' }
     ],
