@@ -45,7 +45,7 @@
   - **Chrome DevTools Tab Hygiene**: Run viewport emulation (`375x812`, `980x768`, `1440x700`) in an isolated tab/context, or explicitly clear `emulate` on any user tab before finishing.
 - **Rule 9 — Process Hygiene & Resource Protection**: Run `pkill -f "vue-tsc" || true` before and after test/build tasks, and never leave orphaned background worker processes.
 - **Rule 37 — Ephemeral Prompt Lifecycle & Scratchpad-First Verification Gate**: Before outputting any cross-repo prompt, draft to `scratch/temp_prompt.md`, verify with `npm run prompt:verify scratch/temp_prompt.md` (100/100), embed literal terminal proof, clean up the scratchpad, and wrap in a 4-backtick block.
-- **Incremental Editorial Passes**: Build one Part at a time so the author can verify economic voice and structure before proceeding.
+- **Incremental Editorial Passes & Multi-School Economist Gate**: Build one Part at a time. Before presenting any drafted Part or flagship page to the author, run the **6-School Adversarial Economist Review Panel** (Neoclassical, Keynesian, Austrian/Complexity, Institutional/Ostrom, Ecological, Behavioural) and the **60-Second Recall Test** defined in [AUTHORING_PROCESS.md](./AUTHORING_PROCESS.md) and `.agents/skills/bumponomics-authoring/SKILL.md`.
 
 ---
 
