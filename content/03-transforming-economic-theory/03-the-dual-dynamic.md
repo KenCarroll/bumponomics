@@ -33,7 +33,7 @@ When an economic system stops treating clean water, stable climate, human rest, 
 
 ## 2. Solve and Evolve What Truly Matters
 
-Dissolution is not retreat or contraction. Once obsolete incentives no longer pull personal, organizational, and planetary goals apart, enormous reserves of human **Focus, Fuel, and Future** are freed.
+Dissolution is not retreat or contraction. Once obsolete incentives no longer pull personal, organizational, and planetary goals apart, enormous reserves of human **time, energy, attention, and resources** are freed.
 
 Individuals, problem-organised businesses, civic coalitions, and public institutions can direct their energy toward **BUMPS Big Unsolved Meaningful Problems worth Solving™** — clean energy, resilient food systems, preventive health, meaningful work in an AI era, and regenerating living ecosystems.
 

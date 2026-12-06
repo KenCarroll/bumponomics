@@ -50,19 +50,7 @@ Not every complaint deserves scarce societal resources. Before mobilizing people
 2. **Is it meaningful**, carrying genuine 4D impact on living participants, shared systems, or the environment?
 3. **Is it worth transforming now**, given finite human time, energy, and resources?
 
----
-
-## Focus, Fuel, and Future
-
-When a real problem is seen clearly and honestly, it generates three conditions essential for purposeful economic action:
-
-<FocusFuelFuture />
-
-1. **Problems Concentrate Our Focus (Attention):** Human attention is strictly finite. A clear, proven problem cuts through vanity metrics and political noise like an alarm bell, aligning observers across personal, organizational, and societal scales around shared reality.
-2. **Problems Mobilise Our Fuel (Energy & Resources):** Work requires a gradient. An unsolved problem unlocks dormant capital, tools, and human talent that would otherwise sit idle. *No problems, no business:* every viable enterprise in history exists to absorb, simplify, or transform a real problem for others.
-3. **Problems Shape Our Future (Trajectory):** Societies that evade their problems stagnate and grow brittle. Societies that confront and transform their problems upgrade their capacity — moving from basic survival struggles toward higher-order stewardship.
-
-Yet if problems are the engine of value, why do historically successful economic systems eventually fail to transform the biggest problems in front of them? That is the evolutionary question we examine next.
+When a problem passes this test, it becomes the real engine of economic value: every viable enterprise and civic institution exists to absorb, simplify, or transform a meaningful problem for others (*no problems, no business; no problems, no progress*). Yet if problems are the engine of value, why do historically successful economic systems eventually fail to transform the biggest problems in front of them? That is the evolutionary question we examine next.
 
 ---
 

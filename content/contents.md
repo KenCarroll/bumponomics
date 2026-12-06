@@ -17,7 +17,7 @@ title: "Table of Contents"
 
 ### [Part II — Problems as the Engine of Value](./02-problems-engine-of-value/00-part-2-summary.md)
 * **[2.1 The Compounding Problems of Our Era](./02-problems-engine-of-value/01-the-compounding-problems-of-our-era.md):** Ecological carrying-capacity breach, human bandwidth and demographic decline, financialization, cognitive automation, and global commons paralysis.
-* **[2.2 The 4Ds & What Drives Economic Action](./02-problems-engine-of-value/02-the-4ds-and-what-drives-action.md):** Problems vs. challenges, the **4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*), Proof-of-Problem, and **Focus, Fuel, and Future**.
+* **[2.2 The 4Ds & What Drives Economic Action](./02-problems-engine-of-value/02-the-4ds-and-what-drives-action.md):** Problems vs. challenges, the **4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*), and **Proof-of-Problem**.
 * **[2.3 Evolutionary Limits of Dominant Systems](./02-problems-engine-of-value/03-evolutionary-limits-of-dominant-systems.md):** Diminishing marginal returns, overshoot of the host environment, sensory blindness, and evolutionary succession.
 
 ---
