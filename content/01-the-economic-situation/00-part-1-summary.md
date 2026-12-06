@@ -41,7 +41,7 @@ For that reason, a core requirement of **BUMPONOMICS** is that the economic syst
 
 ## How This Book Is Framed
 
-This book uses its own framework to make its case. At the highest level, the entire manuscript runs a single **SPARRING** loop: we begin with the real-world **situations** created by today's economic thinking, examine the massive systemic **problem** those situations produce, audit what past economic schools have tried, and present **BUMPONOMICS®** as a testable **solution**.
+This book uses its own framework to make its case. At the highest level, the entire manuscript runs a single self-correcting loop (formalized as **SPARRING** in Part IV): we begin with the real-world **situations** created by today's economic thinking, examine the massive systemic **problem** those situations produce, audit what past economic schools have tried, and present **BUMPONOMICS®** as a testable **solution**.
 
 In subsequent chapters, that massive economic breakdown is decomposed into smaller, concrete **sub-problems** — from why plans fail to self-correct, to valuation blindness, coordination failure, progress traps, and AI accountability — where each proposed BUMPONOMICS® mechanism must earn its place against existing real-world alternatives.
 

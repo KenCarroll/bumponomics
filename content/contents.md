@@ -9,10 +9,10 @@ This book practices what it argues. Framed through **SPARRING**, the entire manu
 
 ```mermaid
 flowchart TD
-  P1["Part I — The Economic Situation<br/>Sense the situations created by today's GDP thinking"] --> P2["Part II — Problems as the Engine of Value<br/>Break the massive economic breakdown into qualified sub-problems"]
-  P2 --> P3["Part III — Transforming Economic Theory<br/>Audit past economic options · WHO'S ARSED · Dissolve to Solve"]
-  P3 --> P4["Part IV — The Operating System<br/>BUMPONOMICS® responses: SPARRING · TRADES · Compasses & Holons"]
-  P4 --> P5["Part V — Measuring Progress<br/>GIVE over GDP · Human Sovereignty · Transition questions"]
+  P1["DIAGNOSIS · Part I — The Economic Situation<br/>Today's GDP engine, system boundaries, and participants"] --> P2["DIAGNOSIS · Part II — Problems as the Engine of Value<br/>Compounding breakdowns, what a problem is, and evolutionary limits"]
+  P2 --> P3["AUDIT & TRANSITION · Part III — Transforming Economic Theory<br/>15 economic schools · WHO'S R-ARSED · Dissolve to Solve"]
+  P3 --> P4["BUMPONOMICS® SOLUTION · Part IV — The Operating System<br/>4Ds & Proof-of-Problem · SPARRING · TRADES · Compasses & Holons"]
+  P4 --> P5["BUMPONOMICS® SOLUTION · Part V — Measuring Progress<br/>GIVE over GDP · Human Sovereignty · Transition questions"]
   P5 -.->|"Self-correcting feedback"| P1
 ```
 
