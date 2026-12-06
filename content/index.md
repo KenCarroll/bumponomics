@@ -1,15 +1,15 @@
 ---
 id: 3c889597-fdeb-4e10-ae8c-9c1d0f520b50
-title: "BUMPONOMICS® — An Economy Built to Self-Correct"
-description: "A new economic theory that turns real problems into lasting progress across people, organizations, and the living environment."
+title: "BUMPONOMICS® — The Economy That Fixes What Breaks"
+description: "A new economic theory built to align human lives, organizations, and our living environment by putting real problems at the center of how we create value."
 order: 0
 status: active
 layout: home
 
 hero:
   name: "BUMPONOMICS®"
-  text: "An Economy Built to Self-Correct."
-  tagline: "Today's economy grows by ignoring what it breaks. BUMPONOMICS is a new economic theory that turns real problems into lasting progress."
+  text: "The Economy That Fixes What Breaks."
+  tagline: "A new economic theory built to align human lives, organizations, and our living environment — by putting real problems at the center of how we create value."
   image:
     src: /bumps-logo.svg
     alt: BUMPS Logo
@@ -24,27 +24,40 @@ hero:
 
 <div class="landing-sections">
 
-<section class="pillars-section">
-  <div class="section-eyebrow">A NEW ECONOMIC THEORY</div>
-  <h2 class="section-heading">Why economics needs a new operating system</h2>
+<section class="shift-section">
+  <div class="section-eyebrow">THE SHIFT</div>
+  <h2 class="section-heading">What changes when problems become the engine of economics</h2>
   <p class="section-lead">
-    Today's economic engine measures transaction volume while remaining blind to human burnout, institutional fragility, and ecological decline. BUMPONOMICS places real problems at the heart of a self-correcting economy.
+    Today's economic engine measures transaction volume while remaining blind to human burnout, institutional fragility, and ecological decline. BUMPONOMICS replaces that blind scoreboard with a self-correcting operating system.
   </p>
 
-  <div class="pillars-grid">
-    <div class="pillar-card">
-      <h3>People, Businesses &amp; Planet Aligned</h3>
-      <p>End the collision between daily life, enterprise incentives, and planetary limits so progress at the micro, meso, and macro layers reinforces each other.</p>
-    </div>
-    <div class="pillar-card">
-      <h3>A Self-Correcting System</h3>
-      <p>Built as a problem-transforming economy that excels at transforming <strong>itself</strong>, <strong>those participating in it</strong>, and <strong>its operating environment</strong>.</p>
-    </div>
-    <div class="pillar-card">
-      <h3>Beyond GDP: Expanding What Thrives</h3>
-      <p>Judge economic health by whether we expand our collective operating environment (<strong>GIVE</strong>) — real options, resilience, and living variety.</p>
-    </div>
-  </div>
+<div class="shift-table" role="region" aria-label="Comparison between Today's GDP Economy and BUMPONOMICS">
+<div class="shift-header">
+<div class="shift-col-dim">Dimension</div>
+<div class="shift-col-old">Today's GDP Economy</div>
+<div class="shift-col-new">BUMPONOMICS</div>
+</div>
+<div class="shift-row">
+<div class="shift-col-dim">Primary Scoreboard</div>
+<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Transaction volume (GDP) — counts disasters, debt, and burnout as growth.</div>
+<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>GIVE</strong> — expanding our collective operating environment, real options, and living variety.</div>
+</div>
+<div class="shift-row">
+<div class="shift-col-dim">How Layers Interact</div>
+<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Micro, Meso, and Macro collide; one actor's short-term profit becomes another's fallout.</div>
+<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>Aligned across scales</strong> — personal, organizational, and planetary health reinforce each other.</div>
+</div>
+<div class="shift-row">
+<div class="shift-col-dim">Error Handling</div>
+<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Blind to unpriced damage until crisis or collapse forces a costly bailout.</div>
+<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>Self-correcting</strong> — continuously transforms <strong>itself</strong>, <strong>those participating in it</strong>, and <strong>its operating environment</strong>.</div>
+</div>
+<div class="shift-row">
+<div class="shift-col-dim">View of Problems</div>
+<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Pushed off the balance sheet as unpriced externalities until they erupt into crises.</div>
+<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>The engine of value</strong> — real problems drive honest action, fair exchange, and lasting progress.</div>
+</div>
+</div>
 </section>
 
 </div>
@@ -83,7 +96,7 @@ hero:
   box-sizing: border-box;
 }
 
-.pillars-section {
+.shift-section {
   padding: 1.5rem 0 0;
 }
 
@@ -111,40 +124,114 @@ hero:
   margin: 0 0 1.75rem;
 }
 
-.pillars-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.25rem;
+.shift-table {
   width: 100%;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--vp-c-bg);
   box-sizing: border-box;
 }
 
-.pillar-card {
-  padding: 1.5rem;
-  border-radius: 14px;
-  border: 1px solid var(--vp-c-divider);
+.shift-header,
+.shift-row {
+  display: grid;
+  grid-template-columns: minmax(150px, 0.85fr) minmax(0, 1.1fr) minmax(0, 1.25fr);
+}
+
+.shift-header {
   background: var(--vp-c-bg-soft);
+  border-bottom: 1px solid var(--vp-c-divider);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--vp-c-text-2);
+}
+
+.shift-header > div,
+.shift-row > div {
+  padding: 1.1rem 1.25rem;
   min-width: 0;
   box-sizing: border-box;
 }
 
-.pillar-card h3 {
-  margin: 0 0 0.5rem !important;
-  font-size: 1.08rem;
-  line-height: 1.35;
-  color: var(--vp-c-text-1);
+.shift-header .shift-col-new {
+  color: var(--vp-c-brand-1);
+  background: var(--vp-c-brand-soft);
 }
 
-.pillar-card p {
-  margin: 0;
-  font-size: 0.94rem;
+.shift-row {
+  border-bottom: 1px solid var(--vp-c-divider);
+  font-size: 0.95rem;
   line-height: 1.6;
-  color: var(--vp-c-text-2);
 }
 
-@media (max-width: 960px) {
-  .pillars-grid {
+.shift-row:last-child {
+  border-bottom: none;
+}
+
+.shift-row .shift-col-dim {
+  font-weight: 700;
+  color: var(--vp-c-text-1);
+  background: var(--vp-c-bg-soft);
+}
+
+.shift-row .shift-col-old {
+  color: var(--vp-c-text-2);
+  border-left: 1px solid var(--vp-c-divider);
+}
+
+.shift-row .shift-col-new {
+  color: var(--vp-c-text-1);
+  background: color-mix(in srgb, var(--vp-c-brand-soft) 45%, var(--vp-c-bg));
+  border-left: 1px solid var(--vp-c-divider);
+}
+
+.mobile-label {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .shift-header {
+    display: none;
+  }
+
+  .shift-row {
     grid-template-columns: 1fr;
+  }
+
+  .shift-row > div {
+    padding: 0.9rem 1.1rem;
+  }
+
+  .shift-row .shift-col-dim {
+    font-size: 0.95rem;
+    padding-bottom: 0.65rem;
+    border-bottom: 1px solid var(--vp-c-divider);
+  }
+
+  .shift-row .shift-col-old,
+  .shift-row .shift-col-new {
+    border-left: none;
+  }
+
+  .shift-row .shift-col-new {
+    border-top: 1px solid var(--vp-c-divider);
+  }
+
+  .mobile-label {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 0.25rem;
+    color: var(--vp-c-text-3);
+  }
+
+  .shift-row .shift-col-new .mobile-label {
+    color: var(--vp-c-brand-1);
   }
 }
 
