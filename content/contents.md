@@ -20,7 +20,8 @@ flowchart TD
 
 ### [Part I — The Economic Situation](./01-the-economic-situation/00-part-1-summary.md)
 * **[1.1 The Dominant Economic System](./01-the-economic-situation/01-the-dominant-economic-system.md):** What the modern GDP-driven operating system gets right, why its emerging weaknesses happen without central malice, and why it cannot self-correct on its own.
-* **[1.2 Actors, Perspectives & System Boundaries](./01-the-economic-situation/02-actors-perspectives-and-boundaries.md):** Evaluating the economy by what it actually produces in practice, mapping Micro, Meso, and Macro participants, and exposing the boundary mismatch between financial rules and living reality.
+* **[1.2 System Boundaries & The Operating Environment](./01-the-economic-situation/02-system-boundaries-and-operating-environment.md):** Exposing the boundary mismatch between what the financial ledger counts and what sits outside it in the living operating environment.
+* **[1.3 Actors, Perspectives & Incentives](./01-the-economic-situation/03-actors-perspectives-and-incentives.md):** Mapping Micro, Meso, and Macro participants, why their incentives collide, and why differing perspectives are vital early-warning signals.
 
 ---
 

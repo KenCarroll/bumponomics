@@ -59,4 +59,4 @@ A system that rewards its own side effects cannot heal itself. To understand wha
 
 ---
 
-Continue to: **[1.2 Actors, Perspectives & System Boundaries](./02-actors-perspectives-and-boundaries.md)**
+Continue to: **[1.2 System Boundaries & The Operating Environment](./02-system-boundaries-and-operating-environment.md)**

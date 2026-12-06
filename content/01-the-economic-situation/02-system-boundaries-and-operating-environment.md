@@ -1,0 +1,41 @@
+---
+layout: doc
+title: "1.2 System Boundaries & The Operating Environment"
+---
+
+# 1.2 System Boundaries & The Operating Environment
+
+A foundational principle of **BUMPONOMICS®** is simple: **judge an economic system by what it actually produces in practice** — not by its textbook elegance, political promises, or stated intentions.
+
+To understand why today's economy keeps producing unintended harm alongside remarkable abundance, we have to look at **where the system draws its boundary** — what it counts inside the ledger, and what it leaves outside in the **Operating Environment**.
+
+---
+
+## The Economic System in Context
+
+A **System Context Diagram** places the dominant economic engine inside the boundary circle, surrounded by the living participants, civic institutions, and ecological baselines that actually sustain it:
+
+<SystemContextDiagram />
+
+Look closely at the mismatch exposed by that boundary:
+
+* **Inside the Boundary (Financial Reality):** The economic machine tracks abstract financial signals — transaction volume (GDP), market prices, credit expansion, and quarterly margins. Anything crossing the boundary is reduced to either a billable input or a product to sell.
+* **Outside the Boundary (The Living Operating Environment):** Human biology, mental bandwidth, family care, civic trust, fertile soil, clean water, stable climate, and future generations exist in a physical world of biological limits, thermodynamic constraints, and dignity.
+
+---
+
+## Why the Boundary Blind Spot Matters
+
+When an economic system draws its boundary around market transactions alone, **it cannot sense — let alone self-correct — the damage it pushes across that line.**
+
+It pulls in human energy, natural capital, and social trust from the operating environment, while pushing back burnout, unpriced emissions, fragile debt, and eroding communities. Because those spillovers sit outside the accounting frame, economists historically labeled them *"externalities"* — a word that quietly treats the living world as optional background scenery.
+
+Equally important, **not everyone holds equal power to draw that boundary**:
+- Actors with capital, market scale, or rule-making authority decide what gets priced, measured, and protected inside the ledger.
+- Less powerful communities, ecosystems, and future generations absorb the unpriced costs pushed outside it.
+
+Seeing the boundary clearly raises the next practical question: **who are the living actors operating across these layers, what incentives pull them apart, and why do their differing perspectives matter?** That is **Chapter 1.3**.
+
+---
+
+Continue to: **[1.3 Actors, Perspectives & Incentives](./03-actors-perspectives-and-incentives.md)**

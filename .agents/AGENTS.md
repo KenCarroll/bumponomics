@@ -53,7 +53,8 @@
 
 - **Part I — The Economic Situation** (`content/01-the-economic-situation/`)
   - 1.1 The Dominant Economic System
-  - 1.2 Actors, Perspectives & System Boundaries
+  - 1.2 System Boundaries & The Operating Environment
+  - 1.3 Actors, Perspectives & Incentives
 - **Part II — Problems as the Engine of Value** (`content/02-problems-engine-of-value/`)
 - **Part III — Transforming Economic Theory** (`content/03-transforming-economic-theory/`)
 - **Part IV — The Operating System of Bumponomics** (`content/04-operating-system-of-bumponomics/`)

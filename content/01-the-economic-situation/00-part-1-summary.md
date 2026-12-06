@@ -52,4 +52,5 @@ Before we propose any new economic engine, we must first look squarely at the ec
 ## Chapters in Part I
 
 * **[1.1 The Dominant Economic System](./01-the-dominant-economic-system.md):** What the modern economic operating system gets right, why its emerging weaknesses happen without central malice, and why transaction volume alone cannot steer civilization.
-* **[1.2 Actors, Perspectives & System Boundaries](./02-actors-perspectives-and-boundaries.md):** Evaluating the economy by what it actually produces in practice, viewing the system across Micro, Meso, and Macro participants, and exposing the boundary mismatch between financial rules and living reality.
+* **[1.2 System Boundaries & The Operating Environment](./02-system-boundaries-and-operating-environment.md):** Exposing the boundary mismatch between what the financial ledger counts and what sits outside it in the living operating environment.
+* **[1.3 Actors, Perspectives & Incentives](./03-actors-perspectives-and-incentives.md):** Mapping Micro, Meso, and Macro participants, why their incentives collide, and why differing perspectives are vital economic signals.
