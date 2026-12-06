@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "Contact & Ecosystem"
+title: "Contact"
 ---
 
-# Contact & Ecosystem
+# Contact
 
 Have feedback on the **BUMPONOMICS®** manuscript, questions about the **Living Ontology Atlas**, or want to collaborate on applying the **BUMPS®** platform across your organization or community? Reach the **Bumpconductor B.V.** team directly through the canonical contact channels below.
 
@@ -11,7 +11,7 @@ Have feedback on the **BUMPONOMICS®** manuscript, questions about the **Living 
 
 ---
 
-## Bumpconductor B.V. Ecosystem
+## Across Bumpconductor B.V.
 
 - **BUMPS® Platform:** [bumps.app](https://bumps.app/intro) — Put problem transformation into practice with living Spaces, Compasses, and collaborative workflows ([Why BUMPS](https://bumps.app/why-bumps) · [Pricing](https://bumps.app/pricing) · [Contact](https://bumps.app/contact)).
 - **BUMPONOMICS®:** [www.bumponomics.com](https://www.bumponomics.com) — The economic theory manuscript and auto-generated Living Ontology Atlas.

@@ -98,8 +98,11 @@ function hasActiveChild(items) {
     
     <div class="left-drawer" :class="{ open: isDrawerOpen }" role="dialog" aria-label="Book navigation">
       <div class="drawer-header">
-        <a href="/" class="drawer-brand" @click="toggleDrawer">BUMPONOMICS®</a>
-        <button class="close-btn" @click="toggleDrawer" aria-label="Close menu">&times;</button>
+        <a href="/" class="drawer-brand" @click="toggleDrawer">
+          <img src="/bumps-logo.svg" alt="" class="drawer-brand-logo" width="24" height="24" />
+          <span>BUMPONOMICS®</span>
+        </a>
+        <button type="button" class="close-btn" @click="toggleDrawer" aria-label="Close menu">&times;</button>
       </div>
       
       <div class="drawer-content">
@@ -111,9 +114,9 @@ function hasActiveChild(items) {
 
         <div class="drawer-section-label">The Book</div>
         
-        <!-- Render Sidebar Contents (expanded by default for instant scannability) -->
+        <!-- Render Sidebar Contents (collapsed by default; active Part auto-expands) -->
         <template v-for="(group, idx) in theme.sidebar" :key="idx">
-          <details v-if="group.items && group.items.length" class="drawer-group" :open="true">
+          <details v-if="group.items && group.items.length" class="drawer-group" :open="hasActiveChild(group.items) || isActive(group.link)">
             <summary class="drawer-main-summary" :class="{ 'has-active-child': hasActiveChild(group.items) }">
               <span class="group-title">{{ group.text }}</span>
             </summary>
@@ -152,7 +155,7 @@ function hasActiveChild(items) {
       <!-- Quiet Navigation Footer -->
       <div class="drawer-footer">
         <a href="/connect" @click="toggleDrawer" class="drawer-footer-link" :class="{ 'is-active': isActive('/connect') }">
-          Contact &amp; Ecosystem
+          Contact
         </a>
       </div>
     </div>
@@ -306,11 +309,20 @@ function hasActiveChild(items) {
 }
 
 .drawer-brand {
-  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
   font-weight: 700;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
   color: var(--vp-c-text-1);
   text-decoration: none;
+}
+
+.drawer-brand-logo {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
 }
 
 .drawer-section-label {
