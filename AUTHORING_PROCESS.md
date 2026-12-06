@@ -17,15 +17,22 @@
 
 ---
 
-## Stage 2 — 6-School Economist Panel & Fact-Checker *(Intellectual & Empirical Rigor)*
-* **Core Question:** *Would an expert economist or domain specialist respect this argument — and can every external claim be verified?*
-* **6-School Adversarial Economist Review Panel:**
+## Stage 2 — Cross-Domain Review Panels & Fact-Checker *(Intellectual & Empirical Rigor)*
+* **Core Question:** *Would an expert economist, systems scientist, governance practitioner, or working citizen respect this argument — and can every external claim be verified?*
+* **Panel A — 6-School Economist Panel:**
   1. **Neoclassical / Micro** — Tests price signals, scarcity, incentives, and transition stability.
   2. **Keynesian / Macro** — Tests aggregate demand, fiscal/monetary realism, and jobs during transition.
   3. **Austrian / Complexity** — Tests dispersed local knowledge (Hayek), avoiding central-planner arrogance, and emergence.
   4. **Institutional / Commons (Ostrom)** — Tests polycentric governance, property/usage rights, and collective-action realism.
   5. **Ecological** — Tests hard biophysical carrying-capacity limits and rejects infinite material throughput.
   6. **Behavioural** — Tests real human heuristics, loss sensitivity, fairness, reciprocity, and cognitive bandwidth.
+* **Panel B — Cross-Domain Specialist Panel:**
+  1. **Systems Scientist & Cybernetician** *(Ashby, Meadows, Koestler)* — Tests Requisite Variety (`GIVE`), feedback delays, holon emergence, and non-circularity.
+  2. **Political Scientist & Governance / Legal Practitioner** — Tests how polycentric rules, blocking rights, and multi-party fairness survive capture, lobbying, and polarization.
+  3. **Cognitive / Organizational Psychologist** — Tests whether busy humans can actually run `SPARRING` and `TRADE-OFFS` on a Tuesday afternoon without abandonment.
+  4. **AI / Sociotechnical Safety Reviewer** — Tests Human Sovereignty guardrails against algorithmic nudging, metric gaming (Goodhart's Law), and privacy de-anonymization.
+* **Panel C — Skeptical Practitioner & Everyday Citizen *(The "So What?" Test)*:**
+  - Tests every chapter through a working entrepreneur, frontline employee, and household parent asking: *"How does this help me survive next quarter without going broke while competitors cut corners?"*
 * **Mandatory External Attribution & Zero Fabrication Law:**
   - Never invent origin stories, personal anecdotes, statistics, timeframes, or policy prescriptions. Hold explicit placeholders for verbatim author stories (pine staircase, Dutch Works Councils / WOR, Broadband Forum).
   - Never present an internal model weighting convention (such as the illustrative `1×–8×` 4Ds scale) as an empirical measurement.

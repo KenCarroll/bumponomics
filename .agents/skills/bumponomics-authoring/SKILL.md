@@ -16,14 +16,11 @@ Activate this skill whenever drafting, editing, restructuring, or reviewing any 
 3. **SPARRING Chapter Framing:** Never assert a BUMPONOMICS® mechanism top-down. Earn every proposed solution by opening with the concrete **Situation & Problem** (+ **WHO'S ARSED**), fairly evaluating **Existing Real-World Options & Their Results** (verifiably attributed), and only then showing **Why the BUMPONOMICS® Solution Earns Its Place**.
 4. **Cognitive Load Gate (Miller 1956 / Cowan 2001):** One chapter = one plain-sentence concern; 3–5 `##` sections (hard fail `> 7`); max 3 new terms per page; max 7 items in an unbroken list (use scannable tables for larger sets); target 450–900 words (warn `> 1,100`); max 120 words per prose paragraph.
 
-## Stage 2 — 6-School Economist Panel & Fact-Checker (Rigor & Attribution)
-Stress-test every economic argument against six lenses:
-1. **Neoclassical / Micro** (prices, scarcity, incentives)
-2. **Keynesian / Macro** (demand, jobs, fiscal/monetary transition)
-3. **Austrian / Complexity** (Hayekian dispersed knowledge, emergence, no central planner)
-4. **Institutional / Commons** (Ostrom polycentric governance, rules)
-5. **Ecological** (hard biophysical limits, no infinite throughput)
-6. **Behavioural** (real heuristics, loss sensitivity, fairness, cognitive load)
+## Stage 2 — Cross-Domain Review Panels & Fact-Checker (Rigor & Attribution)
+Stress-test every argument across three complementary panels:
+- **Panel A — 6-School Economist Panel:** Neoclassical/Micro (prices, scarcity) · Keynesian/Macro (demand, jobs, transition) · Austrian/Complexity (Hayekian local knowledge, emergence) · Institutional/Commons (Ostrom polycentric governance) · Ecological (hard biophysical limits) · Behavioural (heuristics, loss sensitivity, fairness).
+- **Panel B — Cross-Domain Specialist Panel:** Systems Scientist & Cybernetician (Requisite Variety/`GIVE`, feedback loops, holons) · Political Scientist & Governance/Legal Practitioner (capture, blocking rights, polarization) · Cognitive/Organizational Psychologist (Tuesday-afternoon usability & cognitive load) · AI/Sociotechnical Safety Reviewer (Goodhart's Law, nudging, privacy floors).
+- **Panel C — Skeptical Practitioner & Everyday Citizen:** Working entrepreneur, frontline employee, and household parent asking *"How does this help me survive next quarter without going broke while competitors cut corners?"*
 
 **Mandatory External Attribution & Zero Fabrication Law:**
 - Never invent anecdotes, stats, timeframes, or policy prescriptions; preserve explicit placeholders for verbatim author stories (pine staircase, Dutch Works Councils / WOR, Broadband Forum).
