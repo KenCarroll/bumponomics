@@ -60,4 +60,4 @@ When an economic system draws its boundary around market transactions alone, it 
 
 An economic theory that ignores what happens outside its financial boundary is incomplete by design. To become truly self-correcting — excelling at transforming **(1) Itself**, **(2) Those participating in it**, and **(3) Its operating environment** — economics must put **real, observable Problems** at the very center of its operating system.
 
-In **Part II**, we examine the compounding structural problems confronting our era — and why the **4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*) act as the true behavioural force that drives human economic action.
+In **[Part II — Problems as the Engine of Value](../02-problems-engine-of-value/00-part-2-summary.md)**, we examine the compounding structural problems confronting our era — and why the **4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*) act as the true behavioural force that drives human economic action.
