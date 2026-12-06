@@ -28,7 +28,7 @@ Stress-test every argument across three complementary panels:
 - **Every external concept, historical claim, or empirical fact MUST cite a verifiable source** (author, year, institution, or published work) or be omitted.
 
 ## Stage 3 — Copy Editor & Proofreader (Voice & Governance)
-- Plain, authoritative CEFR B1/B2 economic prose — zero corporate/OKR jargon (*"scoreboard"*, *"scorecard"*, *"paradigm shift"*), zero engineering jargon (*"canonical contact"*, *"multi-space federation"*), zero euphemistic softening of *"problem"* into *"challenges"*, zero legacy `PTO`/`TEA` terms.
+- Plain, authoritative CEFR B1/B2 **UK English** economic prose (*organisation, behaviour, labour, optimise, prioritise, neighbourhood*) — zero corporate/OKR jargon (*"scoreboard"*, *"scorecard"*, *"paradigm shift"*), zero engineering jargon (*"canonical contact"*, *"multi-space federation"*), zero euphemistic softening of *"problem"* into *"challenges"*, zero legacy `PTO`/`TEA` terms.
 - Canonical ledger name: **TRADE-OFFS** (*Time, Resources, Attention, Direction, Energy* vs. *Operating Environment, Future, Fairness, States-of-Beings*).
 - Pass the **60-Second Recall Test** and `npm run test:governance` (**0 errors, 0 cognitive-load warnings**).
 
@@ -41,3 +41,4 @@ Stress-test every argument across three complementary panels:
 - **Strict IP Protection (Invisible Scaffolding):** Never publish `@bumps/ontology`, raw code identifiers, 50-relation schemas, or downloadable `.ttl`/`.jsonld` files publicly on `www.bumponomics.com`.
 - **Canonical Marks & Legal:** `Bumpconductor B.V.` (with periods), `BUMPS®`, `BUMPONOMICS®`, `BUMPSKILLS™`, `contact@bumpconductor.com`, `CC BY-NC-ND 4.0`.
 - **Dignified Reader Journey:** Keep clean, non-pushy links to **[bumps.app](https://bumps.app)** and **[www.bumpconductor.com](https://www.bumpconductor.com)** on **About**, **Contact**, and **Conclusion & Next Steps**.
+- **5-Journalist Press Review Test:** Before major milestones, test positioning against ***The Economist***, ***Financial Times***, ***The Guardian***, ***Wired***, and ***Harvard Business Review*** to catch acronym fatigue, missing human stories, and soft enforcement claims.

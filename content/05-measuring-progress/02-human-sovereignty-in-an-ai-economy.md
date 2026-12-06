@@ -11,12 +11,12 @@ Every powerful technology amplifies the economic operating system that directs i
 
 ## The Situation & Problem: Speed Without Accountability
 
-Plug artificial intelligence into a narrow measure focused purely on short-term extraction, and machines will optimize extraction faster than human institutions can respond — accelerating workforce dislocation, attention capture, and ecological overshoot.
+Plug artificial intelligence into a narrow measure focused purely on short-term extraction, and machines will optimise extraction faster than human institutions can respond — accelerating workforce dislocation, attention capture, and ecological overshoot.
 
 Mapping **WHO'S ARSED** around AI deployment exposes the structural tension:
-- **Suffering:** Workers facing opaque algorithmic management or displacement, citizens exposed to synthetic manipulation, and communities whose local realities are flattened by centralized models.
+- **Suffering:** Workers facing opaque algorithmic management or displacement, citizens exposed to synthetic manipulation, and communities whose local realities are flattened by centralised models.
 - **Orchestrating & Hindering:** Regulators and public institutions struggling to audit black-box systems whose capabilities shift faster than legislative cycles.
-- **Weaponizing:** Platforms and actors deploying automated persuasion, surveillance pricing, or opaque scoring to capture value while diffusing human accountability ("the algorithm decided").
+- **Weaponising:** Platforms and actors deploying automated persuasion, surveillance pricing, or opaque scoring to capture value while diffusing human accountability ("the algorithm decided").
 
 ---
 
@@ -44,10 +44,10 @@ Yet artificial intelligence does **not** feel pain, does **not** raise children,
 
 To keep AI firmly in service of human agency across Micro, Meso, and Macro economies, **BUMPONOMICS®** builds four clear boundaries directly into its governance architecture:
 
-1. **Human-Only Sanctuaries:** Every community, family, or organization has the absolute right to declare a space strictly human-only — with zero AI synthesis, zero automated inference, and zero algorithmic nudging.
-2. **Quarantined AI Proposals:** Even where humans invite AI collaboration, every machine-generated summary, pattern, or proposal is clearly marked as an AI-synthesized draft — never disguised as lived human testimony — and budgeted tightly so it respects finite human attention.
-3. **Human-Only Attestations:** AI can gather evidence and highlight where severity appears to be climbing, yet **only living humans can certify Proof-of-Problem, attest Proof-of-Solution, or ratify consequential economic reviews.**
-4. **Privacy-Preserving Collective Sensing:** For citizens, workers, and small businesses to report real problems honestly without fear of retaliation or surveillance, aggregate economic maps suppress small cohorts below strict anonymity floors and strip personal identifiers while preserving the systemic evidence needed for self-correction.
+1. **Human-Only Sanctuaries:** Every community, family, or organisation has the absolute right to declare a space strictly human-only — with zero AI synthesis, zero automated inference, and zero algorithmic nudging.
+2. **Quarantined AI Proposals:** Even where humans invite AI collaboration, every machine-generated summary, pattern, or proposal is clearly marked as an AI-synthesised draft — never disguised as lived human testimony — and budgeted tightly so it respects finite human attention.
+3. **Human-Only Attestations (Against Rubber-Stamping):** AI can gather evidence and highlight where severity appears to be climbing, yet **only living humans can certify Proof-of-Problem, attest Proof-of-Solution, or ratify consequential economic reviews.** Research on automation bias (**M. L. Cummings**, 2004) and human "moral crumple zones" (**Madeleine Clare Elish**, 2019) shows that fatigued humans routinely rubber-stamp confident machine outputs — and any metric can be gamed once targeted (**Charles Goodhart**, 1975). Consequential reviews therefore require active human friction: surfacing dissenting perspectives, forcing explicit falsification checks, and verifying physical evidence rather than one-click approval.
+4. **Privacy-Preserving & Sybil-Resistant Collective Sensing:** Honest reporting faces a real design tension: without identity verification, bad actors can flood systems with synthetic "Sybil" accounts; without strong privacy, workers and citizens fear retaliation. Collective sensing separates verified human membership from unlinkable problem reporting, suppresses small cohorts below strict anonymity floors, and applies stronger privacy protections where simple cohort suppression would still expose individuals in small teams.
 
 ```mermaid
 flowchart LR

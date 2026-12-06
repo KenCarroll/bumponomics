@@ -5,7 +5,7 @@ title: "2.2 What a Problem Actually Is"
 
 # 2.2 What a Problem Actually Is
 
-Problems are not merely inconveniences or minor annoyances to brush aside. In reality, problems are fundamental to living systems — structural voids, unaddressed needs, evolutionary boundaries, and untransformed conditions: **Big UnTransformed Meaningful Problematic Situations™**.
+Problems are not merely inconveniences or minor annoyances to brush aside. In reality, problems are fundamental to living systems — structural voids, unaddressed needs, evolutionary boundaries, and untransformed problematic situations.
 
 The English word *problem* traces back to the Ancient Greek **próblēma** (*πρόβλημα*), combining *pro-* ("forward") and *ballein* ("to throw") — literally **"something thrown out in front of you."**
 
@@ -20,17 +20,17 @@ In nature, living organisms do not treat environmental strain as a mistake. A tr
 Modern corporate culture often softens the word *problem* into *"challenge."* That habit blurs a critical distinction in **framing** and **consequence**:
 
 * **A Challenge is optional.** We choose to take it on for personal growth or enjoyment. If we walk away from it, nothing essential breaks.
-* **A Problem is not optional.** It is encountered in reality, carries objective consequences if ignored, and directly affects the **States-of-Beings** of real people, organizations, or living environments.
+* **A Problem is not optional.** It is encountered in reality, carries objective consequences if ignored, and directly affects the **States-of-Beings** of real people, organisations, or living environments.
 
 Consider climbing a mountain. For most people, climbing a mountain is a **challenge** — an optional test chosen freely. Yet if you are halfway up that mountain and a storm rolls in, your gear fails, or someone is injured, you no longer have a challenge. You have a **problem**.
 
-The practical test is simple: ***What happens to you, your organization, or your environment if this is left unaddressed?*** If the answer is real harm or decline, call it a problem.
+The practical test is simple: ***What happens to you, your organisation, or your environment if this is left unaddressed?*** If the answer is real harm or decline, call it a problem.
 
 ---
 
 ## Why Problems Are the Engine of Economic Value
 
-Mainstream economics often models human decisions as smooth, abstract calculations of marginal gain. Yet empirical work in behavioural economics — most famously **Daniel Kahneman and Amos Tversky's** *Prospect Theory* (1979) — demonstrated that human beings respond far more powerfully to felt strain, loss, and threat than to equivalent abstract gains.
+Mainstream economics often models human decisions as smooth, abstract calculations of marginal gain. Yet empirical work in behavioural economics — most famously **Daniel Kahneman and Amos Tversky's** *Prospect Theory* (1979) — demonstrated that human beings respond far more powerfully to felt strain, loss, and threat than to equivalent abstract gains (a double-edged force that both mobilises people against harm and fuels incumbent resistance to change).
 
 Every viable enterprise and civic institution in history exists for one practical reason: **to absorb, simplify, or transform a real problem for others** (*no problems, no business; no problems, no progress*).
 

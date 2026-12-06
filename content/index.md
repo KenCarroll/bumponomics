@@ -40,16 +40,16 @@ hero:
 <div class="shift-row">
 <div class="shift-col-dim">What's important?</div>
 <div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Aggregate output and market transactions (GDP) — where rebuilding after disasters and treating preventable harm both register as growth.</div>
-<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>States of beings and the state of our environment</strong> — expanding real options, resilience, and long-term viability across every layer of society.</div>
+<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>States-of-Beings and the state of our environment</strong> — expanding real options, resilience, and long-term viability across every layer of society.</div>
 </div>
 <div class="shift-row">
 <div class="shift-col-dim">Why is it important?</div>
 <div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Unpriced human, social, and ecological costs accumulate outside the price signal until breakdown forces costly intervention.</div>
-<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span>Individual, organizational, and ecological viability are linked — aligning all three layers lets progress at one scale strengthen the others.</div>
+<div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span>Individual, organisational, and ecological viability are linked — aligning all three layers lets progress at one scale strengthen the others.</div>
 </div>
 <div class="shift-row">
 <div class="shift-col-dim">How do we get there?</div>
-<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Acts primarily on problems that can be priced and monetized; unpriced breakdowns sit outside the ledger as "externalities," addressed reactively after damage is done.</div>
+<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Acts primarily on problems that can be priced and monetised; unpriced breakdowns sit outside the ledger as "externalities," addressed reactively after damage is done.</div>
 <div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>Embrace all real problems — priced or unpriced — as necessary stepping stones to progress</strong>, turning today's problems into better problems through a self-correcting system. <strong>No problems, no progress.</strong></div>
 </div>
 </div>

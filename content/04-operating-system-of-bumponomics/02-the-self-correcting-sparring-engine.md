@@ -11,21 +11,14 @@ Rather than simply asserting a new framework from the top down, **BUMPONOMICS®*
 
 ---
 
-## The Situation: Endless Plans, Broken Self-Correction
+## The Situation & Problem: Endless Plans, Broken Self-Correction
 
-Modern households, enterprises, and governments are not short on plans, strategies, or performance dashboards. Yet across both private and public life, the same failure pattern repeats:
-- Public policies and corporate programs continue consuming budgets long after real-world evidence shows they have stopped working.
-- Everyday breakdowns sit unaddressed until they escalate into expensive emergencies.
-- When organizations *do* act, they frequently optimize an internal metric while quietly shifting new costs onto workers, customers, communities, or the living environment.
+Modern households, enterprises, and governments are not short on plans, strategies, or performance dashboards. Yet across both private and public life, policies continue consuming budgets long after evidence shows they have failed, everyday breakdowns escalate into emergencies, and internal targets quietly export unpriced harm.
 
-### The Problem — Who Has It, and Who's ARSED?
-
-In **4D** terms, this is not minor *Discomfort* — it is structural *Dysfunction*. Without a shared, honest feedback loop between lived reality and economic action, systems lose the ability to self-correct before *Demise*.
-
-Mapping the actors around this failure (**WHO'S**) shows why it persists even when smart people are in the room:
+In **4D** terms, this is structural *Dysfunction*. Mapping the actors around this failure (**WHO'S R-ARSED**) shows why it persists even when capable people are in the room:
 - **Suffering:** Households, frontline workers, small enterprises, and local ecosystems that absorb the fallout of stalled projects and unaddressed breakdowns.
 - **Orchestrating & Hindering:** Leaders, ministries, and managers whose careers, reputations, or departmental budgets are tied to defending the original plan rather than admitting it failed in practice.
-- **Weaponizing:** Entrenched bureaucracies, advisory industries, and rent-seeking incumbents that profit from perpetual "transformation initiatives" and recurring crises without ever closing the underlying loop.
+- **Weaponising:** Entrenched bureaucracies, advisory industries, and rent-seeking incumbents that profit from perpetual "transformation initiatives" and recurring crises without ever closing the underlying loop.
 
 ---
 
@@ -35,10 +28,10 @@ Humanity has already built several respected frameworks for structured action an
 
 | Existing Option | What It Gets Right | Where It Falls Short as an Economic Engine |
 | :--- | :--- | :--- |
-| **PDCA / PDSA**<br>*(Shewhart, 1939; Deming, 1986)* | Pioneered disciplined, iterative quality improvement (*Plan–Do–Study–Act*) in manufacturing and operations. | Assumes the goal is already agreed; lacks a built-in way to test *whose* problem matters across boundaries, weigh 4D urgency, or stop cleanly when gains become negligible. |
+| **PDCA / PDSA**<br>*(Shewhart, 1939; Deming, 1986 / 1993)* | Pioneered disciplined, iterative quality improvement (*Plan–Do–Study–Act*) in manufacturing and operations. | Assumes the goal is already agreed; lacks a built-in way to test *whose* problem matters across boundaries, weigh 4D urgency, or stop cleanly when gains become negligible. |
 | **OODA Loop**<br>*(John Boyd, 1970s–90s)* | Brilliant for rapid adaptation (*Observe–Orient–Decide–Act*) under fast-moving uncertainty. | Designed for competitive speed and tactical advantage rather than multi-party viability, reusable public solutions, or ecological limits. |
-| **STAR / STARR**<br>*(Structured reflective method)* | Gives individuals a clear, human sequence (*Situation, Task, Action, Result, Reflection*) for examining lived experience. | Retrospective and task-oriented — useful for individual storytelling and coaching, not as a live, falsifiable coordination loop across firms and institutions. |
-| **OKRs**<br>*(Andy Grove, 1983; John Doerr, 2018)* | Aligns internal teams around measurable, time-bound quarterly targets (*Objectives and Key Results*). | Optimizes top-down internal targets regardless of whether they solve real 4D problems or quietly export unpriced harm outside the organization's boundary. |
+| **STAR / STARR**<br>*(DDI, 1970s; reflective learning)* | Gives individuals a clear, human sequence (*Situation, Task, Action, Result, Reflection*) for examining lived experience. | Retrospective and task-oriented — useful for individual storytelling and coaching, not as a live, falsifiable coordination loop across firms and institutions. |
+| **OKRs**<br>*(Andy Grove, 1983; John Doerr, 2018)* | Aligns internal teams around measurable, time-bound quarterly targets (*Objectives and Key Results*). | Optimises top-down internal targets regardless of whether they solve real 4D problems or quietly export unpriced harm outside the organisation's boundary. |
 
 None of these tools are "wrong." All four remain useful inside their proper domains. The gap is that **none of them was built to serve as a cross-scale, multi-party economic operating loop** — one that starts from verified human and ecological problems, tests moves falsifiably, shares reusable solutions, and stops cleanly when extra effort stops paying off.
 
@@ -46,7 +39,7 @@ None of these tools are "wrong." All four remain useful inside their proper doma
 
 ## Why SPARRING Earns Its Place
 
-**BUMPONOMICS®** does not invent an artificial bureaucracy to replace human judgment. Instead, it codifies the adaptive loop humans naturally use whenever they face reality squarely and make lasting progress — **SPARRING**:
+**BUMPONOMICS®** does not invent an artificial bureaucracy to replace human judgement. Instead, it codifies the adaptive loop humans naturally use whenever they face reality squarely and make lasting progress — **SPARRING**:
 
 * **S — Situations:** Sense what is actually happening to individual, collective, and environmental **States-of-Beings** before jumping to fixes.
 * **P — Problems:** Name real breakdowns plainly, weigh them across the **4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*), and verify **Proof-of-Problem**.
@@ -65,11 +58,13 @@ flowchart TD
 
 ### What SPARRING Adds That Earlier Loops Miss
 
-1. **Starts with Qualified Reality, Not Arbitrary Tasks:** Unlike OKRs or Task lists that can optimize the wrong goal efficiently, SPARRING requires **Proof-of-Problem** and **4D** grounding before scarce resources are committed.
-2. **Separates Moves from Reusable Blueprints:** An **Action** is a concrete, time-bound commitment in a specific place and moment. A **Solution** is a reusable pattern, method, or technology that an Action tests or applies. Separating the two prevents organizations from confusing strategy decks with real change — and lets local breakthroughs be shared and adapted elsewhere.
-3. **Falsifiability Before Commitment:** Drawing on philosopher of science **Karl Popper's** principle of falsifiability (*The Logic of Scientific Discovery*, 1959), participants state in plain English *before* committing significant time, capital, or ecological resources **what observable signal and deadline would prove the bet wrong**. This lowers the ego cost of course-correction and ends zombie projects early.
-4. **An Explicit Stopping Rule (ING):** Conventional optimization often burns vast resources chasing tiny marginal gains on an already solved problem while starving urgent breakdowns elsewhere. **Iterate until Negligible Gains** tells participants to stop cleanly once extra effort outweighs the remaining gain, freeing human attention for the next meaningful problem.
-5. **Progressive Disclosure (Simple to Start, Deep When Needed):** To protect human cognitive bandwidth, SPARRING starts with just **four plain steps** (*Situation, Problem, Action, Result*) usable in five minutes without software. Shared perspectives, evidence, blueprints, trends, and cross-scale coordination unlock only when real-world complexity demands them.
+1. **Starts with Qualified Reality, Not Arbitrary Tasks:** Unlike OKRs or Task lists that can optimise the wrong goal efficiently, SPARRING requires **Proof-of-Problem** and **4D** grounding before scarce resources are committed.
+2. **Separates Moves from Reusable Blueprints:** An **Action** is a concrete, time-bound commitment in a specific place and moment. A **Solution** is a reusable pattern, method, or technology that an Action tests or applies. Separating the two prevents organisations from confusing strategy decks with real change — and lets local breakthroughs be shared and adapted elsewhere.
+3. **Falsifiability Paired with Psychological Safety:** Drawing on **Karl Popper's** principle of falsifiability (*The Logic of Scientific Discovery*, 1959), participants state *before* committing significant resources **what observable signal and deadline would prove the bet wrong**. As **Amy Edmondson's** research on psychological safety (1999) shows, pre-committed falsification only works when institutions reward teams for stopping failing bets early rather than punishing honest admissions.
+4. **An Explicit Stopping Rule (ING):** **Iterate until Negligible Gains** tells participants to stop cleanly once extra effort outweighs the remaining gain, freeing human attention for the next meaningful problem — with one clear guardrail: *negligible* may never be declared while an affected party remains at **Dysfunction** or **Demise**.
+5. **Two-Tier Progressive Disclosure:** To avoid cognitive overload, SPARRING operates at two distinct speeds:
+   - *Everyday Micro Habit (2 minutes, no software):* What is actually broken? What is the smallest reversible move? What will tell us by Friday if it failed?
+   - *Institutional Meso/Macro Review (quarterly or major bets):* Unlocks shared perspectives, reusable blueprints, evidence, and multi-party reviews only when real-world complexity demands them.
 
 ---
 
@@ -77,7 +72,7 @@ flowchart TD
 
 Because the SPARRING loop applies recursively, participants do not merely use it to solve external problems — they apply it to **the rules, incentives, and boundaries of the economic system itself**. Whenever a policy, pricing rule, or institutional habit begins producing unintended harm, the Review stage flags it early — allowing the system to self-correct long before crisis forces collapse.
 
-Yet running a self-correcting loop requires an honest way to weigh what every move truly costs and creates. That is what we examine next in **Chapter 4.3**.
+Yet running a self-correcting loop requires an honest way to weigh what every move truly costs and creates.
 
 ---
 

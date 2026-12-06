@@ -17,7 +17,7 @@ Every complex adaptive system — whether a biological species, a forest ecosyst
 
 In its early expansion phase, an economic operating system yields massive gains from relatively simple moves: opening trade routes, mechanizing basic production, expanding credit, and tapping abundant low-cost energy.
 
-As the system matures and grows more complex, the curve flattens. Maintaining the same increment of real human well-being requires ever-larger inputs of energy, debt, compliance bureaucracy, and ecological extraction. Effort rises while real progress slows.
+As the system matures and grows more complex, the curve flattens — a pattern documented historically by anthropologist **Joseph Tainter** (*The Collapse of Complex Societies*, 1988) as diminishing marginal returns to sociopolitical complexity. Maintaining the same increment of real human well-being requires ever-larger inputs of energy, debt, compliance bureaucracy, and ecological extraction. Effort rises while real progress slows.
 
 <SCurveDiagram />
 
@@ -27,7 +27,7 @@ As the system matures and grows more complex, the curve flattens. Maintaining th
 
 No economic system exists in a vacuum. Every economy lives inside a host environment made up of healthy human participants, trustworthy civic institutions, and a regenerating biosphere.
 
-When an economy's internal incentives reward continuous throughput without feeding back the cost of regeneration, it can temporarily grow *past* the carrying capacity of its host environment. Because biological and social systems have delayed feedback loops, headline output can keep climbing even while the underlying reserves are being drawn down.
+When an economy's internal incentives reward continuous throughput without feeding back the cost of regeneration, it can temporarily grow *past* the carrying capacity of its host environment — the dynamic modelled by **Donella Meadows et al.** (*The Limits to Growth*, 1972; *Thinking in Systems*, 2008) and analysed ecologically by **William Catton** (*Overshoot*, 1980). Because biological and social systems have delayed feedback loops, headline output can keep climbing even while the underlying reserves are being drawn down.
 
 <OvershootCollapseDiagram />
 
@@ -45,6 +45,6 @@ In a densely connected, ecologically constrained world of cognitive automation, 
 
 In nature, when a dominant system becomes rigid, depletes its niche, and loses the ability to adapt, life does not simply end. **A more adaptive rival emerges.**
 
-A rival economic approach does not succeed merely by criticizing the old machine or endlessly patching its symptoms. It succeeds because it is **more viable** — able to sense earlier, learn faster, align incentives across personal, organizational, and planetary scales, and enrich its host environment rather than exhausting it.
+A rival economic approach does not succeed merely by criticising the old machine or endlessly patching its symptoms. It succeeds because it is **more viable** — able to sense earlier, learn faster, align incentives across personal, organisational, and planetary scales, and enrich its host environment rather than exhausting it.
 
 This brings us to the pivotal question of **[Part III — Transforming Economic Theory](../03-transforming-economic-theory/00-part-3-summary.md)**: *when an economic operating system reaches its evolutionary limits, how have past schools of economic thought tried to respond — and what does it actually take to transform economic theory itself?*

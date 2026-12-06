@@ -43,7 +43,7 @@
 ## Stage 3 — Copy Editor & Proofreader *(Voice, Clarity & Consistency)*
 * **Core Question:** *Does this read like calm, vivid, authoritative economics — free of jargon, bloat, and inconsistency?*
 * **Mandatory Checks:**
-  1. **Plain CEFR B1/B2 Economic Prose:** Authoritative, balanced, vivid English — zero academic stiffness, zero corporate/OKR buzzwords (*"scoreboard"*, *"scorecard"*, *"paradigm shift"*), zero engineering jargon (*"canonical contact"*, *"multi-space federation"*, *"auto-generated"*), zero self-help tone.
+  1. **Plain CEFR B1/B2 Economic Prose (UK English):** Authoritative, balanced, vivid **UK English** (*organisation, behaviour, labour, optimise, prioritise, neighbourhood*) — zero academic stiffness, zero corporate/OKR buzzwords (*"scoreboard"*, *"scorecard"*, *"paradigm shift"*), zero engineering jargon (*"canonical contact"*, *"multi-space federation"*, *"auto-generated"*), zero self-help tone.
   2. **Lexicon Discipline:** Use **TRADE-OFFS** (*Time, Resources, Attention, Direction, Energy* vs. *Operating Environment, Future, Fairness, States-of-Beings*); never soften *"problem"* into *"challenges"*; never use retired `PTO` / `TEA` terms.
   3. **60-Second Recall Test:** A smart non-specialist must be able to explain the chapter's core point in two plain sentences 60 seconds after finishing it.
   4. **Automated Governance Linter:** Must pass `npm run test:governance` with **0 errors and 0 cognitive-load warnings**.
@@ -66,6 +66,7 @@
   1. **Proprietary IP Protection (Invisible Scaffolding):** `@bumps/ontology`, raw code identifiers, 50-relation schemas, and W3C `.ttl`/`.jsonld` specs remain **strictly private** inside Bumpconductor B.V.'s internal registry — never publish them publicly on `www.bumponomics.com`.
   2. **Trademarks & Legal Alignment:** Always **`Bumpconductor B.V.`** (with periods), **`BUMPS®`** (EU, UK, Benelux), **`BUMPONOMICS®`** (EU, UK), **`BUMPSKILLS™`**, canonical expansions (`™`), `contact@bumpconductor.com`, and `CC BY-NC-ND 4.0` (no duplicate trademark paragraphs right above the footer).
   3. **Dignified Reader Journey:** Maintain clear, non-pushy pathways from the book to its practical companion initiatives — **[bumps.app](https://bumps.app)** and **[www.bumpconductor.com](https://www.bumpconductor.com)** (*BUMPSKILLS™*) — via the **About**, **Contact**, and **Conclusion & Next Steps** pages.
+  4. **5-Journalist Press Review Test:** Stress-test every major release through five public-media lenses — ***The Economist*** (market/macro skepticism), ***Financial Times*** (boardroom & lived-case realism), ***The Guardian*** (power, ecology & enforcement), ***Wired*** (idea stickiness & acronym/UX fatigue), and ***Harvard Business Review*** (Tuesday-afternoon executive utility) — asking what each would praise and what 1-sentence barb it would print.
 
 ---
 

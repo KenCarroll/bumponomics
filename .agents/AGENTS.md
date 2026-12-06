@@ -58,7 +58,7 @@
 - **Part II — Problems as the Engine of Value** (`content/02-problems-engine-of-value/`)
 - **Part III — Transforming Economic Theory** (`content/03-transforming-economic-theory/`)
 - **Part IV — The Operating System of Bumponomics** (`content/04-operating-system-of-bumponomics/`)
-- **Part V — Measuring Progress** (`content/05-new-scoreboard-and-horizons/`)
+- **Part V — Measuring Progress** (`content/05-measuring-progress/`)
 
 ---
 

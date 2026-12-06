@@ -7,7 +7,7 @@ title: "4.1 Qualifying Problems: The 4Ds & Proof-of-Problem"
 
 Before an economic system can run a self-correcting loop, it faces a basic triage problem: **how do individuals, enterprises, and public institutions distinguish real, escalating harm from everyday complaints, lobbying noise, or optional wish lists?**
 
-Applying **SPARRING** to problem qualification itself shows what earlier frameworks solved — and why a plain-English escalation scale is needed.
+Examining problem qualification squarely shows what earlier frameworks solved — and why a plain-English escalation scale is needed.
 
 ---
 
@@ -20,7 +20,7 @@ In modern markets and politics, scarce human attention and capital are pulled in
 Mapping **WHO'S ARSED** around problem prioritization reveals the structural trap:
 - **Suffering:** Households, frontline workers, and ecosystems whose early warnings go unheard until breakdown becomes undeniable.
 - **Orchestrating & Hindering:** Institutions and managers drowning in unprioritized issues, forced to fight today's loudest fires rather than address root causes early.
-- **Weaponizing:** Special interests and media dynamics that amplify minor grievances into manufactured outrage while keeping deeper systemic breakdowns off the agenda.
+- **Weaponising:** Special interests and media dynamics that amplify minor grievances into manufactured outrage while keeping deeper systemic breakdowns off the agenda.
 
 ---
 
@@ -30,8 +30,8 @@ Economics and psychology have built several influential models of human motivati
 
 | Existing Option | What It Gets Right | Where It Falls Short |
 | :--- | :--- | :--- |
-| **Utility Maximization (*Homo economicus*)**<br>*(Jevons, 1871; von Neumann & Morgenstern, 1944)* | Offers mathematical tractability for modeling price responses and continuous trade-offs. | Assumes smooth rational optimization; fails to capture why people tolerate quiet drag before mobilizing suddenly at breakdown. |
-| **Maslow's Hierarchy of Needs**<br>*(Abraham Maslow, 1943)* | Captures intuitively that survival and safety take priority over higher aspirations. | Static and individual-focused; does not provide an operational scale for organizational, civic, or ecological breakdowns. |
+| **Utility Maximisation (*Homo economicus*)**<br>*(Jevons, 1871; von Neumann & Morgenstern, 1944)* | Offers mathematical tractability for modelling price responses and continuous trade-offs. | Assumes smooth rational optimisation; fails to capture why people tolerate quiet drag before mobilising suddenly at breakdown. |
+| **Maslow's Hierarchy of Needs**<br>*(Abraham Maslow, 1943)* | Captures intuitively that survival and safety take priority over higher aspirations. | Static and individual-focused; does not provide an operational scale for organisational, civic, or ecological breakdowns. |
 | **Prospect Theory & Loss Aversion**<br>*(Kahneman & Tversky, 1979)* | Proved empirically that humans react far more strongly to felt losses and threats than to equivalent abstract gains. | Focuses on individual risk choices in experimental settings rather than a shared, plain-English escalation ladder for collective economic action. |
 
 ---
@@ -51,12 +51,12 @@ The **1× → 2× → 4× → 8×** progression above is not an empirical claim 
 
 ### Proof-of-Problem: Separating Signal from Noise
 
-Before mobilizing scarce people, time, or capital, a reported issue must pass **Proof-of-Problem**:
+Before mobilising scarce people, time, or capital, a reported issue must pass **Proof-of-Problem**:
 1. **Is it observable in reality**, rather than speculation or ideological rhetoric?
 2. **Is it meaningful**, carrying genuine 4D impact on living participants, shared systems, or the environment?
 3. **Is it worth transforming now**, given finite human time, energy, and resources?
 
-Once a problem is honestly qualified through the **4Ds** and **Proof-of-Problem**, participants need a disciplined, self-correcting loop to act on it and verify real results. That is **Chapter 4.2**.
+To guard against severity inflation — where every faction lobbies to rate its own discomfort as an emergency — Proof-of-Problem relies on **multi-party corroboration and observable evidence**, not unilateral self-scoring. Once a problem is honestly qualified, participants need a disciplined, self-correcting loop to act on it and verify real results.
 
 ---
 

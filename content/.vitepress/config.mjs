@@ -127,8 +127,8 @@ export default withPwa(defineConfig({
       next: 'Next Concept'
     },
     footer: {
-      message: 'Licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-ND 4.0</a> · <a href="/about">About</a> · <a href="https://bumps.app" target="_blank" rel="noopener noreferrer">BUMPS® Platform</a> · <a href="/connect">Contact</a> · <a href="https://bumps.app/terms" target="_blank" rel="noopener noreferrer">Terms</a> · <a href="https://bumps.app/privacy" target="_blank" rel="noopener noreferrer">Privacy</a>',
-      copyright: '© 2026 Bumpconductor B.V. All rights reserved. BUMPS® is a registered trade mark of Bumpconductor B.V. in the EU, UK, and Benelux. BUMPONOMICS® is a registered trade mark of Bumpconductor B.V. in the EU and UK. BUMPS Big Unsolved Meaningful Problems worth Solving™ and Big UnTransformed Meaningful Problematic Situations™ are trade marks of Bumpconductor B.V. Created by Ken Carroll.'
+      message: 'Licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-ND 4.0</a> · <a href="/about">About</a> · <a href="https://www.bumpconductor.com" target="_blank" rel="noopener noreferrer">Bumpconductor B.V.</a> · <a href="https://bumps.app" target="_blank" rel="noopener noreferrer">BUMPS® Platform</a> · <a href="/connect">Contact</a> · <a href="https://bumps.app/terms" target="_blank" rel="noopener noreferrer">Terms</a> · <a href="https://bumps.app/privacy" target="_blank" rel="noopener noreferrer">Privacy</a>',
+      copyright: '© 2026 Bumpconductor B.V. All rights reserved. BUMPS® is a registered trade mark of Bumpconductor B.V. in the EU, UK, and Benelux. BUMPONOMICS® is a registered trade mark of Bumpconductor B.V. in the EU and UK. BUMPS Big Unsolved Meaningful Problems worth Solving™, Big UnTransformed Meaningful Problematic Situations™, and BUMPSKILLS™ are trade marks of Bumpconductor B.V. Created by Ken Carroll.'
     },
     nav: [
       { text: 'Home', link: '/' },
@@ -137,7 +137,7 @@ export default withPwa(defineConfig({
       { text: 'Part II: Problems', link: '/02-problems-engine-of-value/00-part-2-summary' },
       { text: 'Part III: Transforming Theory', link: '/03-transforming-economic-theory/00-part-3-summary' },
       { text: 'Part IV: Operating System', link: '/04-operating-system-of-bumponomics/00-part-4-summary' },
-      { text: 'Part V: Measuring Progress', link: '/05-new-scoreboard-and-horizons/00-part-5-summary' },
+      { text: 'Part V: Measuring Progress', link: '/05-measuring-progress/00-part-5-summary' },
       { text: 'Conclusion', link: '/conclusion' },
       { text: 'Table of Contents', link: '/contents' },
       { text: 'About', link: '/about' },

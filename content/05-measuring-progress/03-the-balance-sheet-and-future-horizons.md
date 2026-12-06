@@ -5,7 +5,7 @@ title: "5.3 The Balance Sheet & Future Horizons"
 
 # 5.3 The Balance Sheet & Future Horizons
 
-Any honest economic framework must apply its own skepticism to itself. Shifting a civilization away from narrow transaction growth toward a self-correcting, viability-aligned economy is not painless, automatic, or free of risk.
+Any honest economic framework must apply its own scepticism to itself. Shifting a civilisation away from narrow transaction growth toward a self-correcting, viability-aligned economy is not painless, automatic, or free of risk.
 
 A rigorous macroeconomic appraisal must confront both **the real transition trade-offs** and **the genuine strengths** of the BUMPONOMICS® pathway.
 
@@ -18,7 +18,7 @@ Macroeconomists — particularly in the Keynesian and institutional traditions �
 Consistent with its own falsifiability discipline, **BUMPONOMICS** does not claim to possess one pre-baked, universal fiscal formula for every nation. Instead, it treats transition macroeconomics as **three open, testable design problems** to be explored iteratively through local and regional SPARRING:
 
 1. **Employment & Meaningful Work:** How to channel human effort freed by cognitive automation and reduced wasteful throughput into high-value problem transformation — care, ecological restoration, durable infrastructure, and local resilience.
-2. **Public Finance & Incentives:** How jurisdictions can test shifting public revenue away from taxing productive human labor toward pricing verifiable ecological depletion and rent-seeking — measuring real multi-party TRADE-OFFS and `+GIVE` outcomes at every step.
+2. **Public Finance & Incentives:** How jurisdictions can test shifting public revenue away from taxing productive human labour toward pricing verifiable ecological depletion and rent-seeking — measuring real multi-party TRADE-OFFS and `+GIVE` outcomes at every step.
 3. **Orderly Financial Stability:** How problem-organised enterprises, cooperative finance, municipal budgets, and regional coalitions can build resilience incrementally alongside legacy credit systems rather than triggering abrupt financial shocks.
 
 ---
@@ -27,9 +27,9 @@ Consistent with its own falsifiability discipline, **BUMPONOMICS** does not clai
 
 | Genuine Strengths | Real Risks to Manage Honestly |
 | :--- | :--- |
-| **Aligns Micro, Meso & Macro:** Personal well-being, enterprise resilience, and ecological health reinforce one another instead of colliding. | **Incumbent Resistance:** Actors currently profiting from revolving problems will actively hinder or weaponize transition efforts. |
+| **Aligns Micro, Meso & Macro:** Personal well-being, enterprise resilience, and ecological health reinforce one another instead of colliding. | **Incumbent Resistance:** Actors currently profiting from revolving problems will actively hinder or weaponise transition efforts. |
 | **Self-Correcting by Design:** Falsifiable actions, multi-party TRADE-OFFS, and early 4D sensing catch breakdowns before collapse. | **Coordination Overhead:** Multi-party accounting requires discipline; if poorly designed, it could bog down in bureaucracy unless protected by the *Negligible Gains* stopping rule. |
-| **Preserves Market Discovery:** Keeps fast price signals and decentralized entrepreneurship while adding the viability boundaries prices alone cannot see. | **Uneven Adoption Across Borders:** Regions that internalize ecological and social costs early face short-term competitive pressure from jurisdictions that do not — requiring real-world coalition and trade coordination. |
+| **Preserves Market Discovery:** Keeps fast price signals and decentralised entrepreneurship while adding the viability boundaries prices alone cannot see. | **Uneven Adoption Across Borders:** Regions that internalise ecological and social costs early face short-term competitive pressure from jurisdictions that do not — requiring real-world coalition and trade coordination. |
 
 ---
 

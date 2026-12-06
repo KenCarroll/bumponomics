@@ -17,7 +17,7 @@ Every participant occupies a distinct place in the economy, facing real constrai
 | :--- | :--- | :--- | :--- |
 | **Micro**<br>*(Personal)* | **Workers & Professionals** | Fair pay, security, mastery, and finite biological energy (health, sleep, family time). | Pushed toward burnout when output targets ignore human bandwidth. |
 | **Micro**<br>*(Personal)* | **Households & Families** | Reliable access to essentials (housing, food, care, education) and stability to plan ahead. | Absorb inflation, job volatility, and unpaid care burdens shifted off corporate ledgers. |
-| **Meso**<br>*(Institutional)* | **Enterprises & Entrepreneurs** | Solve customer problems, earn healthy margins, and survive market competition. | Pressured to cut corners whenever rivals profit by externalizing social or ecological costs. |
+| **Meso**<br>*(Institutional)* | **Enterprises & Entrepreneurs** | Solve customer problems, earn healthy margins, and survive market competition. | Pressured to cut corners whenever rivals profit by externalising social or ecological costs. |
 | **Meso**<br>*(Institutional)* | **Financial & Capital Allocators** | Risk-adjusted financial return, liquidity, and compounding monetary yield. | Capital flows toward fastest paper returns even when decoupled from physical or ecological health. |
 | **Meso**<br>*(Institutional)* | **Civic & Regulatory Institutions** | Public infrastructure, legal fairness, democratic mandates, and social cohesion. | Struggle to keep pace when global capital and technology move faster than local rules. |
 | **Macro**<br>*(Societal)* | **Nation-States** | Fiscal stability, security, and headline GDP growth under geopolitical rivalry. | Pressured to favour short-term national advantage over shared planetary limits. |
@@ -32,7 +32,7 @@ From their distinct positions in the table above, each participant carries a uni
 
 In a healthy, self-correcting economy, differing perspectives are **not** awkward noise to be smoothed away into a single national average. Comparing how different participants experience the exact same economic condition reveals three essential signals:
 
-1. **Where perspectives align**, we see a shared structural condition that everyone recognizes.
+1. **Where perspectives align**, we see a shared structural condition that everyone recognises.
 2. **Where perspectives diverge**, we expose hidden asymmetries — places where one actor's short-term gain is quietly coming at another's expense.
 3. **Where someone surfaces something unseen**, we catch an early blind spot before it compounds into crisis.
 
@@ -40,6 +40,6 @@ In a healthy, self-correcting economy, differing perspectives are **not** awkwar
 
 ## Setting Up the Real Question
 
-An economic theory that ignores what happens outside its financial boundary — or averages away the lived perspectives of its participants — is incomplete by design. To become truly self-correcting — excelling at transforming **(1) Itself**, **(2) Those participating in it**, and **(3) Its operating environment** — economics must put **real, observable Problems** at the very center of its operating system.
+An economic theory that ignores what happens outside its financial boundary — or averages away the lived perspectives of its participants — is incomplete by design. To become truly self-correcting — excelling at transforming **(1) Itself**, **(2) Those participating in it**, and **(3) Its operating environment** — economics must put **real, observable Problems** at the very centre of its operating system.
 
 In **[Part II — Problems as the Engine of Value](../02-problems-engine-of-value/00-part-2-summary.md)**, we examine the compounding structural problems confronting our era — and why real problems are the true engine of economic value.

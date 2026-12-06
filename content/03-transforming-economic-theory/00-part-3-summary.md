@@ -16,5 +16,5 @@ Part III answers both questions by mapping three centuries of economic history o
 ## What Part III Covers
 
 * **[3.1 Mapping Economic History](./01-mapping-economic-history.md):** Auditing major schools of economic thought — from Adam Smith and Keynes to Ostrom, Daly, and Raworth — to see what each solved brilliantly and where each hit its boundary.
-* **[3.2 Power, Incentives & WHO'S R-ARSED](./02-whos-r-arsed.md):** Mapping contextual actor positions (*Weaponizing, Hindering, Orchestrating, Suffering*) alongside the six strategic response classes (*Absolve, Dissolve, Resolve, Solve, Revolve, Evolve*).
+* **[3.2 Power, Incentives & WHO'S R-ARSED](./02-whos-r-arsed.md):** Mapping contextual actor positions (*Weaponising, Hindering, Orchestrating, Suffering*) alongside the six strategic response classes (**R-ARSED**: *Revolve, Absolve, Resolve, Solve, Evolve, Dissolve*).
 * **[3.3 The Dual Dynamic (Dissolve to Solve)](./03-the-dual-dynamic.md):** Why patching an obsolete accounting boundary feeds recurring crises — and how dissolving structural blind spots frees human agency to transform what truly matters.

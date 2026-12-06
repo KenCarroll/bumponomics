@@ -25,7 +25,7 @@ Management science, political economy, and systems thinking have already produce
 
 | Existing Option | What It Gets Right | Where It Falls Short |
 | :--- | :--- | :--- |
-| **Stakeholder Mapping / Power–Interest Grids**<br>*(R. Edward Freeman, 1984)* | Forces organizations to identify who holds influence and who is affected by a decision. | Static and generic — classifies people by abstract "interest" rather than what they are actually *doing* to a specific problem. |
+| **Stakeholder Mapping / Power–Interest Grids**<br>*(Freeman, 1984; Mendelow, 1981; Eden & Ackermann, 1998)* | Forces organisations to identify who holds influence and who is affected by a decision. | Static and generic — classifies people by abstract "interest" rather than what they are actually *doing* to a specific problem. |
 | **Public Choice Theory**<br>*(Buchanan & Tullock, 1962)* | Exposed rent-seeking, regulatory capture, and self-interested incentives inside public institutions. | Often assumes actors are permanently self-serving, missing protective resistance and shifting contextual roles. |
 | **Ackoff's Four Problem Treatments**<br>*(Russell Ackoff, 1978)* | Distinguished cleanly between **Absolve**, **Resolve**, **Solve**, and **Dissolve** — showing why redesigning conditions beats endless patching. | Stops at four categories; does not explicitly name **Revolve** (actors profiting from reproducing a problem) or **Evolve** (turning a constraint into a new living capability). |
 
@@ -33,9 +33,9 @@ Management science, political economy, and systems thinking have already produce
 
 ## Why WHO'S R-ARSED Earns Its Place
 
-To map the real political economy around any breakdown without falling into simplistic blame, **BUMPONOMICS®** asks a direct question: **Who's ARSED?**
+To map the real political economy around any breakdown without falling into simplistic blame, **BUMPONOMICS®** asks a direct colloquial question: **WHO'S R-ARSED?**
 
-That question links the four contextual power postures actors occupy (**WHO'S**) directly to the six strategic response classes they deploy (**R-ARSED**).
+That question links the four contextual power postures actors occupy (**WHO'S**) directly to the six strategic response classes they deploy (**R-ARSED** — *Revolve, Absolve, Resolve, Solve, Evolve, Dissolve*).
 
 ### The WHO'S Positions of Power
 
@@ -43,14 +43,14 @@ Rather than labeling people as permanent heroes or villains, the **WHO'S** frame
 
 | Position | Stance | Core Dynamic | Key Question |
 | :--- | :--- | :--- | :--- |
-| **W — Weaponizing** | Exploiting | Capturing advantage, budget, or leverage from an unresolved problem. | *Who benefits from this problem continuing — and are they actively sustaining it?* |
+| **W — Weaponising** | Exploiting | Capturing advantage, budget, or leverage from an unresolved problem. | *Who benefits from this problem continuing — and are they actively sustaining it?* |
 | **H — Hindering** | Obstructing | Slowing or blocking change — sometimes out of self-interest, sometimes to protect safety, standards, or stability. | *What is blocking transformation, and is that resistance protective or entrenched?* |
 | **O — Orchestrating** | Coordinating | Actively shaping resources, rules, and relationships around the situation. | *Who holds the levers to steer change — or defend the status quo?* |
 | **S — Suffering** | Carrying | Absorbing the physical, financial, emotional, or ecological cost of the breakdown. | *Who pays the real price, and do they have a voice in the decision?* |
 
 #### Four Rules of Honest Actor Mapping
 
-1. **Positions, Not Personalities:** A hospital director can simultaneously *suffer* from staff shortages, *orchestrate* a new care model, *hinder* a rushed protocol change for patient safety, and *weaponize* the crisis to win emergency funding.
+1. **Positions, Not Personalities:** A hospital director can simultaneously *suffer* from staff shortages, *orchestrate* a new care model, *hinder* a rushed protocol change for patient safety, and *weaponise* the crisis to win emergency funding.
 2. **Evidence Over Assumption:** Record observed behaviour rather than guessing hidden motives.
 3. **Conditional Alignment:** A hindering actor may support the larger goal while opposing the timing, risk, or unfair cost distribution of a specific proposal.
 4. **Power & Agency:** Always trace who holds decision authority, who controls resources, and who absorbs the fallout without a seat at the table.
@@ -59,16 +59,16 @@ Rather than labeling people as permanent heroes or villains, the **WHO'S** frame
 
 ### The Six Strategic Response Classes (R-ARSED)
 
-Building directly on systems theorist **Russell Ackoff's** four problem treatments (*The Art of Problem Solving*, 1978: *Absolve, Resolve, Solve, Dissolve*) and adding evolutionary renewal (**Evolve**) and self-perpetuating cycles (**Revolve**), **BUMPONOMICS** classifies every strategic move into six response classes:
+Building directly on systems theorist **Russell Ackoff's** four problem treatments (*The Art of Problem Solving*, 1978: *Absolve, Resolve, Solve, Dissolve*) and adding self-perpetuating cycles (**Revolve**) and evolutionary renewal (**Evolve**), **BUMPONOMICS** classifies every strategic move into six response classes spelling **R-ARSED**:
 
 | Class | Core Question | What It Does to the Problem |
 | :--- | :--- | :--- |
-| **Absolve** | Can responsibility be relinquished or transferred? | Steps away or hands off ownership; the underlying problem may still exist elsewhere. |
-| **Resolve** | Can we reach a workable settlement or patch? | Brings the situation to an acceptable temporary state without removing root causes. |
-| **Solve** | Can we directly fix the obstacle inside current rules? | Engineers an operational fix to overcome a well-defined breakdown. |
-| **Revolve** | What keeps reproducing or amplifying this problem? | Sustains or feeds the problem — either intentionally for profit/power or unintentionally through perverse incentives. |
-| **Evolve** | Can this constraint become a new capability? | Adapts the actor or system so the former obstacle becomes an integrated strength. |
-| **Dissolve** | Can we redesign the conditions that generate the problem? | Changes the underlying rules, boundaries, or assumptions so the problem ceases to exist in its old form. |
+| **R — Revolve** | What keeps reproducing or amplifying this problem? | Sustains or feeds the problem — either intentionally for profit/power or unintentionally through perverse incentives. |
+| **A — Absolve** | Can responsibility be relinquished or transferred? | Steps away or hands off ownership; the underlying problem may still exist elsewhere. |
+| **R — Resolve** | Can we reach a workable settlement or patch? | Brings the situation to an acceptable temporary state without removing root causes. |
+| **S — Solve** | Can we directly fix the obstacle inside current rules? | Engineers an operational fix to overcome a well-defined breakdown. |
+| **E — Evolve** | Can this constraint become a new capability? | Adapts the actor or system so the former obstacle becomes an integrated strength. |
+| **D — Dissolve** | Can we redesign the conditions that generate the problem? | Changes the underlying rules, boundaries, or assumptions so the problem ceases to exist in its old form. |
 
 #### Key Principles of Response
 

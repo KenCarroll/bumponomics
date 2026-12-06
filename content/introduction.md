@@ -9,6 +9,8 @@ Economics has become humanity's master operating system. It coordinates how bill
 
 Today's dominant economic system serves its own expansion — measured primarily by aggregate market output. Even when that expansion delivers remarkable material abundance, it remains structurally blind to whether human lives are flourishing, whether communities are holding together, or whether the living biosphere is regenerating or collapsing.
 
+That leaves a practical, demanding question: **how do we steer economics toward long-term viability so that it works for living systems — and endures for our lifetimes?**
+
 **BUMPONOMICS®** proposes a new economic theory, beginning from a simpler, more demanding premise:
 
 > **An economic system must be aligned with our individual and collective States-of-Beings — including the States-of-Beings of our operating environment.**
@@ -25,7 +27,7 @@ One of the deepest failures of conventional economics is that its layers pull ag
 * At the **Meso** layer, enterprises and institutions chase quarterly returns and competitive survival — often offloading stress onto workers, communities, and local environments.
 * At the **Macro** layer, nations and the living biosphere absorb the compounding ecological, financial, and social fallout.
 
-**BUMPONOMICS** is built to align all three layers — so what improves life at the personal level strengthens healthy organizations at the meso level and expands the living carrying capacity of society and the planet at the macro level.
+**BUMPONOMICS** is built to align all three layers — so what improves life at the personal level strengthens healthy organisations at the meso level and expands the living carrying capacity of society and the planet at the macro level.
 
 ---
 

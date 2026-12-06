@@ -13,14 +13,14 @@ Rather than declaring a new accounting framework by fiat, let us apply **SPARRIN
 
 ## The Situation & Problem: One Number Asked to Carry Everything
 
-Market prices are an extraordinarily fast, decentralized signal for coordinating scarce physical goods and services. **BUMPONOMICS®** does not abolish prices. The problematic situation is not that modern economies use money — it is that they ask **a single monetary number** to carry information about human health, cognitive bandwidth, institutional trust, fairness, and ecological regeneration that prices alone cannot see.
+Market prices are an extraordinarily fast, decentralised signal for coordinating scarce physical goods and services. **BUMPONOMICS®** does not abolish prices. The problematic situation is not that modern economies use money — it is that they ask **a single monetary number** to carry information about human health, cognitive bandwidth, institutional trust, fairness, and ecological regeneration that prices alone cannot see.
 
 In **4D** terms, this blindness turns quiet *Discomfort* (stretched staff, thinning topsoil, eroding trust) into sudden *Dysfunction* and *Demise* — because the hidden bill stays off the books until breakdown forces costly intervention.
 
 Mapping **WHO'S ARSED** shows why single-bottom-line accounting stays entrenched:
 - **Suffering:** Workers absorbing burnout, communities absorbing pollution or infrastructure decay, and future generations inheriting depleted ecological and fiscal buffers.
 - **Orchestrating & Hindering:** Financial reporting standards, quarterly capital markets, and procurement rules that legally or culturally reward short-term monetary margins even when wider costs are obvious.
-- **Weaponizing:** Extractive business models that generate high private profit specifically by pushing unpriced health, attention, or environmental costs onto outsiders.
+- **Weaponising:** Extractive business models that generate high private profit specifically by pushing unpriced health, attention, or environmental costs onto outsiders.
 
 ---
 
@@ -32,7 +32,7 @@ Economists, management theorists, and neuroscientists have repeatedly tried to w
 | :--- | :--- | :--- |
 | **Cost–Benefit Analysis (CBA)**<br>*(Dupuit, 1844; Kaldor–Hicks, 1939)* | Forces disciplined comparison of expected gains against costs before major projects. | Compresses non-monetary realities (health, dignity, ecosystems) into contested dollar estimates — and ignores *who* wins versus *who* absorbs the loss. |
 | **Balanced Scorecard**<br>*(Kaplan & Norton, 1992)* | Broadened corporate management beyond pure financials to customers, internal processes, and learning. | Built for internal corporate strategy execution; does not account for multi-party community or ecological boundaries outside the firm. |
-| **Triple Bottom Line & ESG**<br>*(John Elkington, 1994 / 1997)* | Put *People, Planet, Profit* into mainstream boardroom vocabulary. | Frequently devolves into voluntary PR checklists or compliance reporting disconnected from daily operational trade-offs and real-time incentives. |
+| **Triple Bottom Line & ESG**<br>*(Elkington, 1994/1997; UN Global Compact, 2004)* | Put *People, Planet, Profit* and environmental/social/governance risk into mainstream boardroom vocabulary. | Frequently devolves into voluntary PR checklists or compliance reporting disconnected from daily operational trade-offs and real-time incentives. |
 | **SCARF Model**<br>*(David Rock, 2008)* | Grounded in social neuroscience (*Status, Certainty, Autonomy, Relatedness, Fairness*), explaining why people resist unfair or threatening change. | Illuminates individual psychological threat and reward, yet does not account for physical Time, Resources, Energy, or living ecosystems. |
 
 Each of these frameworks captures a real slice of truth — yet **none of them integrates money, human bandwidth, lived fairness, and ecological boundaries inside one operational ledger** that ordinary participants can actually use before making a move.
@@ -64,7 +64,7 @@ Notice where money sits: **inside Resources** — vital, respected, and fast, ye
 Knowing *what* a move trades is only half the equation. A viable economy must also track **where those effects land** across four explicit boundaries:
 
 1. **Self:** Direct impacts on the individual or enterprise taking the action.
-2. **Others:** Effects on customers, workers, suppliers, families, and neighbors.
+2. **Others:** Effects on customers, workers, suppliers, families, and neighbours.
 3. **Shared Systems:** Effects on public infrastructure, industry trust, civic institutions, and local communities.
 4. **Living Ecosystems:** Effects on soil, water, air, climate stability, and biological diversity.
 
@@ -75,18 +75,23 @@ flowchart LR
   OF --> SC["4 Accounting Boundaries<br/>Self · Others · Shared · Ecosystems"]
 ```
 
-Through **Boundary Critique**, participants explicitly audit who and what sits inside their accounting frame — preventing one actor from posting a local gain by quietly shifting unpriced harm onto neighbors or the biosphere.
+Through **Boundary Critique** (developed by systems theorist **Werner Ulrich**, *Critical Heuristics of Social Planning*, 1983), participants explicitly audit who and what sits inside their accounting frame — exposing when a local gain shifts unpriced harm onto neighbours or the biosphere.
 
 ---
 
-## Fairness & Reciprocity in Repeated Exchange
+## Fairness, Reciprocity & Next-Quarter Reality
 
-Behavioural and institutional economics show that real markets do not run on narrow self-interest alone; they stall whenever trust and perceived fairness break down.
+Empirical work in behavioural and institutional economics (**Kahneman, Knetsch & Thaler**, 1986; **Fehr & Schmidt**, 1999) shows that real markets do not run on narrow self-interest alone; they stall whenever trust and perceived fairness break down.
 
-In BUMPONOMICS, repeated exchanges across all four boundaries are evaluated through **Fairness** — distinguishing whether an arrangement is **equitable**, **asymmetrically strained**, or **extractive and unfair** — and guided by **forgiving reciprocity** in repeated relationships. Fair exchanges compound trust and lower transaction costs; extractive exchanges breed resistance, regulatory backlash, and fragility.
+In BUMPONOMICS, repeated exchanges across all four boundaries are recorded transparently across perspectives — distinguishing whether affected parties experience an arrangement as **equitable**, **asymmetrically strained**, or **extractive and unfair** — and guided in repeated visible relationships by **forgiving reciprocity** (**Robert Axelrod**, *The Evolution of Cooperation*, 1984). Where markets are anonymous or global, reciprocity alone cannot stop defectors; binding legal floors, liability rules, and procurement standards remain essential.
 
-With an honest multi-dimensional ledger in place, one practical question remains: **how do millions of independent people, businesses, and institutions actually steer and organize together without a central planner?** That is **Chapter 4.4**.
+For a working enterprise asking *"how does this help me survive next quarter while rivals cut corners?"*, TRADE-OFFS offers three immediate advantages:
+1. **Cutting internal Dysfunction waste:** Eliminating rework, burnout turnover, and zombie projects improves cash flow immediately.
+2. **Winning durable buyers:** Public and B2B buyers increasingly prefer suppliers who surface hidden operational risks honestly rather than dumping failure costs after signing.
+3. **Pre-competitive coopetition:** Peer enterprises can align on shared ecological and quality standards so honest firms are not undercut alone.
+
+With an honest multi-dimensional ledger in place, one practical question remains: **how do millions of independent people, businesses, and institutions actually steer and organise together without a central planner?**
 
 ---
 
-Continue to: **[4.4 Compasses, Swarms & Holon Systems](./04-compasses-swarms-and-holon-systems.md)**
+Continue to: **[4.4 Compasses, Swarms & Polycentric Governance](./04-compasses-swarms-and-polycentric-governance.md)**

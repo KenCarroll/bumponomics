@@ -139,19 +139,18 @@ function checkFile(filePath) {
         console.error(`❌ [GOVERNANCE VIOLATION] ${relPath}:${i + 1}`);
         console.error(`   Unauthorized B.U.M.P.S expansion: "${matchedPhrase}"`);
         console.error(`   Approved expansions are:`);
-        console.error(`   1. "Big Unsolved Meaningful Problems worth Solving®"`);
+        console.error(`   1. "BUMPS Big Unsolved Meaningful Problems worth Solving™"`);
         console.error(`   2. "Big UnTransformed Meaningful Problematic Situations™"\n`);
         totalErrors++;
       }
     }
   }
 
-  // Check 3: Invisible Scaffolding — zero raw software/ontology code tokens in narrative book prose
+  // Check 3: Invisible Scaffolding — zero raw software/ontology code tokens in public content or Vue components
   const isTechnicalAtlasOrAppendix =
     relPath.includes('06-appendix/04-ontology-atlas/') ||
     relPath.includes('06-appendix/00-appendix-summary.md') ||
-    relPath.endsWith('contents.md') ||
-    relPath.endsWith('.vue');
+    relPath.endsWith('contents.md');
 
   if (!isTechnicalAtlasOrAppendix) {
     for (let i = 0; i < lines.length; i++) {
