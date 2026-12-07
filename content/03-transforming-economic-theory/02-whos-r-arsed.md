@@ -33,9 +33,7 @@ Management science, political economy, and systems thinking have already produce
 
 ## Why WHO'S R-ARSED Earns Its Place
 
-To map the real political economy around any breakdown without falling into simplistic blame, **BUMPONOMICS®** asks a direct colloquial question: **WHO'S R-ARSED?**
-
-That question links the four contextual power postures actors occupy (**WHO'S**) directly to the six strategic response classes they deploy (**R-ARSED** — *Revolve, Absolve, Resolve, Solve, Evolve, Dissolve*).
+To map the real political economy around any breakdown without simplistic blame, **BUMPONOMICS®** asks a direct colloquial question: **WHO'S R-ARSED?** The collective answer to *"Can we be arsed?"* measures the real energy available for change — linking four contextual power postures (**WHO'S**) to six strategic response classes (**R-ARSED**).
 
 ### The WHO'S Positions of Power
 

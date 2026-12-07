@@ -43,8 +43,8 @@ Unlike **stakeholder capitalism** or voluntary corporate ESG pledges — which l
 
 ## III. Innovation, Cross-Domain Patterns & Collective Intelligence
 
-### 7. Innovation & TRIZ (Cross-Domain Problem-Solution Patterns)
-**Genrich Altshuller's** **TRIZ** (*Theory of Inventive Problem Solving*, developed from 1946 onwards) demonstrated empirically across thousands of domains that **seemingly unrelated problems share recurring structural patterns — and solutions proven in one field can unlock breakthroughs in another**. BUMPONOMICS operationalises that insight economically by separating local **Actions** from reusable **Solutions**, letting breakthroughs discovered in one town, sector, or discipline transfer cleanly across boundaries on **[the BUMPS Platform](https://www.bumps.app)**.
+### 7. Innovation, TRIZ & Problem Complexity (Cynefin & Wicked Problems)
+**Genrich Altshuller's** **TRIZ** (*Theory of Inventive Problem Solving*, developed from 1946 onwards) demonstrated empirically across thousands of domains that **seemingly unrelated problems share recurring structural patterns — and solutions proven in one field can unlock breakthroughs in another**. Equally, **Horst Rittel & Melvin Webber** (*Wicked Problems*, 1973) and **Dave Snowden** (*Cynefin*, 1999) showed that problems span four distinct domains — **Clear** (well-defined), **Complicated** (trade-offs requiring expertise), **Complex / Wicked** (framing-dependent, shifting, interconnected), and **Chaotic** (acute emergencies). BUMPONOMICS distinguishes genuine **problem-driven innovation** from solutionism (inventing products without a real problem and then manufacturing demand) by separating local **Actions** from reusable **Solutions** on **[the BUMPS Platform](https://www.bumps.app)**.
 *Explore in:* **[3.3 Dissolve to Solve](/03-transforming-economic-theory/03-the-dual-dynamic)** · **[4.2 Actions vs. Reusable Solutions](/04-operating-system-of-bumponomics/02-the-self-correcting-sparring-engine)** · **[6.1 Worked Example](/06-the-pragmatic-playbook/01-a-worked-example-end-to-end)**
 
 ### 8. Collective Intelligence & Network Effects
