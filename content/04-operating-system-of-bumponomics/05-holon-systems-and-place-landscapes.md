@@ -48,11 +48,13 @@ flowchart LR
   Z2 --> Z3["3. Zoom Out<br/>See the wider economy & biosphere"]
 ```
 
-### Place Grounding, Historical Strata & Cultural Pluralism
+### Fitness Landscapes, Visual Bumps & Historical Strata
 
-When interacting parts produce emergent dynamics — reinforcing debt spirals, supply-chain bottlenecks, or tragedies of the commons (**Garrett Hardin**, 1968) — zooming across holon scales lets participants diagnose the structural loop rather than scapegoating individuals.
+When interacting parts produce emergent dynamics — debt spirals, supply-chain bottlenecks, or tragedies of the commons (**Garrett Hardin**, 1968) — zooming across holon scales lets participants diagnose the structural loop rather than scapegoating individuals.
 
-Economic problems occur in real streets, watersheds, and regions, not abstract spreadsheets. **BUMPONOMICS** anchors situations in real places through **BUMPSCAPES™** (privacy-preserving spatial problem landscapes weighted by 4D severity) and **Bumpstrata™** (layered views showing how Micro, Meso, and Macro dynamics ripple across scale and time).
+Drawing on evolutionary biologist **Sewall Wright's** *fitness landscapes* (1932) and complexity scientist **Stuart Kauffman's** *adjacent possible* (2000), **BUMPONOMICS** anchors real-world breakdowns in geographic **BUMPSCAPES™** (privacy-preserving spatial landscapes weighted by 4D severity) and **Bumpstrata™** (layered causal views across scale and time).
+
+Like the ancient parable of the **blind men and the elephant** — replacing the elephant with a living visual *bump* — viewing problems as contours, ridges, and shared roots immediately triggers questions flat spreadsheets never ask: ***how did this form and why, who is forming it, what is inside it, what sits outside its boundary, and what do we do about it?*** Seeing the wider topography exposes deceptive local optima (progress traps) before societies exhaust themselves climbing dead ends — and shows how transforming a problem reshapes the landscape itself, expanding the adjacent possible (**+GIVE**) for everyone.
 
 <figure class="editorial-figure">
   <img src="/images/bumpscape-ecosystem.jpg" alt="Editorial illustration of a Living BUMPSCAPE showing an interconnected topographic problem terrain surrounded by diverse human roles: Seekers, Communicators, Connectors, Carers, Solvers, Domain Experts, Monitors, Funders, and Visionaries." loading="lazy" />
