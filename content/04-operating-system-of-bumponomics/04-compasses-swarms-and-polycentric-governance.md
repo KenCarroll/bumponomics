@@ -47,6 +47,8 @@ Organisations are **temporary by nature** — forming around live problems, diss
 
 Beneath any org chart, every organisation is a **swarm of humans around live problem attractors** (**Craig Reynolds**, *Flocks, Herds, and Schools*, 1987). **People come and go — the problems remain.**
 
+<DynamicLandscape />
+
 Unlike one-shot games, real life is a repeated game (**Robert Axelrod**, 1984): once a Swarm dissolves a problem, the trust built and the emerging next problem decide whether participants stay together, shift posture, or disband — choosing across five **Ways of Organising (WoO)**: <BumpsIcon name="cooperate" :size="15" /> **Cooperate** (shared goodwill), <BumpsIcon name="coordinate" :size="15" /> **Coordinate** (harmonise schedules), <BumpsIcon name="collaborate" :size="15" /> **Collaborate** (joint creation), <BumpsIcon name="coopete" :size="15" /> **Coopete** (shared baseline, rival services), or <BumpsIcon name="compete" :size="15" /> **Compete** (fair rivalry).
 
 Two operational rules — backed by strict labour guardrails — govern how Swarms restructure:

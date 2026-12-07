@@ -13,6 +13,7 @@ import OvershootCollapseDiagram from './components/OvershootCollapseDiagram.vue'
 import MermaidDiagram from './components/MermaidDiagram.vue'
 import ContactCards from './components/ContactCards.vue'
 import BumpsIcon from './components/BumpsIcon.vue'
+import DynamicLandscape from './components/DynamicLandscape.vue'
 import './style.css'
 
 export default {
@@ -32,5 +33,6 @@ export default {
     app.component('MermaidDiagram', MermaidDiagram)
     app.component('ContactCards', ContactCards)
     app.component('BumpsIcon', BumpsIcon)
+    app.component('DynamicLandscape', DynamicLandscape)
   }
 }
