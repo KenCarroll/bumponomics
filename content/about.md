@@ -34,7 +34,7 @@ This online book — examining how an economy can align Micro, Meso, and Macro l
 A practical set of problem-transforming skills designed to help individuals and organisations improve their States-of-Beings — usable offline in human-to-human collaboration, independently online, or integrated into digital workflows. Explore more at **[www.bumpconductor.com](https://www.bumpconductor.com)**.
 
 ### 3. The BUMPS® App *(Problem Transformation Network)*
-A collaborative platform combining Human Intelligence (HI) and Artificial Intelligence (AI) to help people map and transform **BUMPS Big Unsolved Meaningful Problems worth Solving™** at scale. Visit **[www.bumps.app](https://www.bumps.app)**.
+A collaborative platform shifting from extractive attention feeds to a problem-transforming network — combining Human Intelligence (HI) and Artificial Intelligence (AI) so micro actions build towards macro movements around **BUMPS Big Unsolved Meaningful Problems worth Solving™**. Visit **[www.bumps.app](https://www.bumps.app)**.
 
 ---
 
