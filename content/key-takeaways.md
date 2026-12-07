@@ -27,7 +27,7 @@ This companion reference distils the core economic arguments of **BUMPONOMICS®*
 ---
 
 ## Part III — Transforming Economic Theory
-- **[3.1 Mapping Economic History](/03-transforming-economic-theory/01-mapping-economic-history):** Sixteen schools of thought built indispensable tools (price discovery, demand stabilisation, embedded markets, commons governance, capabilities, biophysical limits), yet none united them into a self-correcting operating system across all scales.
+- **[3.1 Mapping Economic History](/03-transforming-economic-theory/01-mapping-economic-history):** Seventeen schools of thought built indispensable tools (price discovery, Post-Keynesian stability, embedded markets, Feminist/care economics, commons governance, biophysical limits) — united through a pluralist operating interface.
 - **[3.2 WHO'S R-ARSED & The Six Response Classes](/03-transforming-economic-theory/02-whos-r-arsed):** Entrenched problems persist because real actors hold conflicting stakes (*Weaponising, Hindering, Orchestrating, Suffering*); trouble strikes when institutions patch symptoms instead of dissolving broken rules.
 - **[3.3 The Dual Dynamic (Dissolve to Solve)](/03-transforming-economic-theory/03-the-dual-dynamic):** Treat solutions as the action of last resort — first test whether a problem can be dissolved, absolved, or evolved into a lasting enabler without permanent solution scaffolding.
 

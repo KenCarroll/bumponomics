@@ -27,8 +27,8 @@ Building on **Henry George's** recognition of land and nature as a shared common
 
 ## II. Economics, Incentives & Governance
 
-### 4. Evolutionary, Institutional, Historical & Behavioural Economics
-Integrating **Karl Polanyi** (*The Great Transformation*, 1944), **Friedrich Hayek** (1945), **Ronald Coase** (1937), **Elinor Ostrom** (*Governing the Commons*, 1990), **James C. Scott** (*Seeing Like a State*, 1998), and behavioural findings from **Kahneman, Knetsch & Thaler** (1986) and **Mullainathan & Shafir** (2013), BUMPONOMICS replaces the fiction of *homo economicus* with observed human adaptation (**SPARRING** + **4Ds**), polycentric self-governance, and respect for local *mētis*.
+### 4. Pluralist, Institutional, Care & Behavioural Economics
+Practising theoretical and methodological pluralism, BUMPONOMICS integrates **Karl Polanyi** (*The Great Transformation*, 1944), **Friedrich Hayek** (1945), **Ronald Coase** (1937), **Hyman Minsky** (1986), **Marilyn Waring** (*If Women Counted*, 1988), **Elinor Ostrom** (*Governing the Commons*, 1990), **James C. Scott** (*Seeing Like a State*, 1998), **Nancy Folbre** (*The Invisible Heart*, 2001), and behavioural findings from **Kahneman, Knetsch & Thaler** (1986) and **Mullainathan & Shafir** (2013) — replacing *homo economicus* with observed human adaptation (**SPARRING** + **4Ds**), visible care, polycentric self-governance, and respect for local *mētis*.
 *Explore in:* **[3.1 Mapping Economic History](/03-transforming-economic-theory/01-mapping-economic-history)** · **[4.1 The 4Ds & Proof-of-Problem](/04-operating-system-of-bumponomics/01-qualifying-problems-4ds-and-pop)** · **[4.4 Polycentric Governance](/04-operating-system-of-bumponomics/04-compasses-swarms-and-polycentric-governance)**
 
 ### 5. Game Theory, Mechanism Design & Incentive Design

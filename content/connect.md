@@ -9,6 +9,12 @@ Questions, critique, or feedback on **BUMPONOMICS®**? Reach Ken Carroll and the
 
 <ContactCards />
 
+## For Reading Groups, Students & Economics Seminars
+
+*BUMPONOMICS®* is an open, pluralist work built to be stress-tested in university chapters, reading groups, and policy seminars:
+- **45-Minute Seminar Format:** Pick one local real-world breakdown, test our **[Six Foundational Assumptions](/introduction#our-foundational-assumptions-open-to-test)** against your own economic tradition, and map **WHO'S R-ARSED** + **TRADE-OFFS** on a whiteboard.
+- **Send Us Your Sharpest Critique:** Email `contact@bumpconductor.com` with your group's toughest objections — strong empirical and theoretical critiques directly shape future updates of this Living Edition.
+
 ## The BUMPS® Ecosystem
 
 - **The BUMPS® App:** Put problem transformation into practice at **[www.bumps.app](https://www.bumps.app)** ([Why BUMPS](https://www.bumps.app/why-bumps) · [Pricing](https://www.bumps.app/pricing) · [Platform Contact](https://www.bumps.app/contact)).

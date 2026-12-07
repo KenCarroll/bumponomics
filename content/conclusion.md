@@ -11,7 +11,7 @@ Across six parts, this book traced a self-correcting path from economic diagnosi
 
 * **Part I** looked squarely at today's economic situation — crediting the dominant system's strengths while exposing the boundary mismatch between financial rules, the living operating environment, and human incentives.
 * **Part II** examined five interlocking breakdowns, distinguished real problems from optional challenges, and showed why dominant systems eventually overshoot their host environment.
-* **Part III** audited sixteen schools of economic thought, mapped power and vested incentives through **WHO'S R-ARSED**, and established the Dual Dynamic of **Dissolve to Solve**.
+* **Part III** audited seventeen schools of economic thought, mapped power and vested incentives through **WHO'S R-ARSED**, and established the Dual Dynamic of **Dissolve to Solve**.
 * **Part IV** laid out the operating system of **BUMPONOMICS** — qualifying real harm through the **4Ds & Proof-of-Problem**, running the **SPARRING** loop, accounting honestly across **TRADE-OFFS**, and coordinating through **Compasses, Swarms, Polycentric Governance, and Holon Systems**.
 * **Part V** established **GIVE over GDP** as a distributed viability check, protected **Human Sovereignty** in an AI economy, and faced the open macroeconomic questions of transition honestly.
 * **Part VI** turned the theory into a **Pragmatic Playbook** — walking an illustrative everyday problem end-to-end and laying out concrete Day 1, 30-day, and 90-day moves from paper to **[the BUMPS® Platform](https://www.bumps.app)**.
