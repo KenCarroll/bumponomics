@@ -3,6 +3,8 @@ layout: doc
 title: "Part V — Measuring Progress"
 ---
 
+<div style="margin-bottom: 0.75rem"><BumpsIcon name="give" :size="22" badge /></div>
+
 # Part V — Measuring Progress
 
 Every economic system ultimately becomes what it measures. If you measure only aggregate market output, the economy will reliably optimise transaction volume — even when doing so strains human vitality and draws down the living biosphere.

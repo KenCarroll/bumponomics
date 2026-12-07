@@ -45,9 +45,9 @@ No economic design stays fit forever. Conditions shift, populations change, tech
 
 To break free from the traps of today's operating system, **BUMPONOMICS** challenges three assumptions conventional economics takes for granted:
 
-1. **Problems as Stepping Stones:** Problems are the true engine of progress. Instead of hiding them or investing in organisations incentivised to maintain them, make meaningful problems visible, accessible, and actionable — rewarding genuine transformation so society moves into better problems.
-2. **Fluid Swarms Over Static Businesses:** Dynamic, cross-boundary problems cannot be solved by rigid hierarchies built to perpetuate themselves. Organise like living swarms — converging around real problems as they emerge and dispersing cleanly once they are transformed.
-3. **Expand the Living Operating Space:** Our capacity to develop depends on a rich, living operating environment. Direct economic effort towards regenerating and widening our shared living operating space (**+GIVE**) rather than depleting it.
+1. <BumpsIcon name="problem" :size="17" /> **Problems as Stepping Stones:** Problems are the true engine of progress. Instead of hiding them or investing in organisations incentivised to maintain them, make meaningful problems visible, accessible, and actionable — rewarding genuine transformation so society moves into better problems.
+2. <BumpsIcon name="swarm" :size="17" /> **Fluid Swarms Over Static Businesses:** Dynamic, cross-boundary problems cannot be solved by rigid hierarchies built to perpetuate themselves. Organise like living swarms — converging around real problems as they emerge and dispersing cleanly once they are transformed.
+3. <BumpsIcon name="give" :size="17" /> **Expand the Living Operating Space:** Our capacity to develop depends on a rich, living operating environment. Direct economic effort towards regenerating and widening our shared living operating space (**+GIVE**) rather than depleting it.
 
 ---
 

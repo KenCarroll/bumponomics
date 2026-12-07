@@ -3,6 +3,8 @@ layout: doc
 title: "Part II — Problems as the Engine of Value"
 ---
 
+<div style="margin-bottom: 0.75rem"><BumpsIcon name="problem" :size="22" badge /></div>
+
 # Part II — Problems as the Engine of Value
 
 In Part I, we looked squarely at the modern economic situation: a powerful operating system that generates remarkable material abundance while drawing its accounting boundary around priced market transactions — leaving vital human, social, and ecological realities outside the frame.

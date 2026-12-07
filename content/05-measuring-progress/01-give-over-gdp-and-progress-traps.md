@@ -3,6 +3,8 @@ layout: doc
 title: "5.1 GIVE Over GDP & Avoiding Progress Traps"
 ---
 
+<BumpsIcon name="give" :size="20" badge />
+
 # 5.1 GIVE Over GDP & Avoiding Progress Traps
 
 In 1934, standing before the U.S. Congress during the depths of the Great Depression, economist **Simon Kuznets** (*National Income, 1929–1932*) delivered the foundational blueprint for modern national income accounting — and immediately attached a stark warning: *"the welfare of a nation can scarcely be inferred from a measurement of national income."*

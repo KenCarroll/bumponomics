@@ -54,17 +54,26 @@ hero:
   <div class="section-eyebrow">THREE RADICAL INVERSIONS</div>
   <div class="inversions-grid">
     <div class="inversion-card">
-      <div class="inversion-num">01</div>
+      <div class="inversion-head">
+        <BumpsIcon name="problem" :size="20" badge />
+        <span class="inversion-num">01</span>
+      </div>
       <h3>Problems as Stepping Stones</h3>
       <p>Problems are the true engine of progress. Make meaningful problems visible, accessible, and actionable — rewarding real transformation so society moves into better problems rather than sustaining old ones.</p>
     </div>
     <div class="inversion-card">
-      <div class="inversion-num">02</div>
+      <div class="inversion-head">
+        <BumpsIcon name="swarm" :size="20" badge />
+        <span class="inversion-num">02</span>
+      </div>
       <h3>Fluid Swarms Over Static Businesses</h3>
       <p>Dynamic problems cannot be met by rigid hierarchies alone. Organise like living swarms — converging around real problems as they emerge and dispersing cleanly once they are transformed.</p>
     </div>
     <div class="inversion-card">
-      <div class="inversion-num">03</div>
+      <div class="inversion-head">
+        <BumpsIcon name="give" :size="20" badge />
+        <span class="inversion-num">03</span>
+      </div>
       <h3>Expand the Living Operating Space</h3>
       <p>Human development depends on a rich, living environment. Direct economic effort towards regenerating and widening our shared living operating space rather than depleting it.</p>
     </div>
@@ -218,12 +227,18 @@ hero:
   background: var(--vp-c-bg-soft);
 }
 
+.inversion-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+
 .inversion-num {
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.08em;
-  color: var(--vp-c-brand-1);
-  margin-bottom: 0.35rem;
+  color: var(--vp-c-text-3);
 }
 
 .inversion-card h3 {

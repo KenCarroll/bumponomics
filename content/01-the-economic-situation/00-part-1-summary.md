@@ -3,6 +3,8 @@ layout: doc
 title: "Part I — The Economic Situation"
 ---
 
+<div style="margin-bottom: 0.75rem"><BumpsIcon name="situation" :size="22" badge /></div>
+
 # Part I — The Economic Situation
 
 Before proposing any new economic operating system, we must look squarely at the economic situation we actually inhabit today — without caricature, without villains, and without blind spots.

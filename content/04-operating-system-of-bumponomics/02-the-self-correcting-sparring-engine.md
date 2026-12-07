@@ -3,6 +3,8 @@ layout: doc
 title: "4.2 The Self-Correcting SPARRING Engine"
 ---
 
+<BumpsIcon name="sparring" :size="20" badge />
+
 # 4.2 The Self-Correcting SPARRING Engine
 
 Picture an ordinary Saturday morning at home: **removing old carpet from a wooden staircase.** You do not write a forty-page strategy deck. You naturally assess the **Situation**, spot the real **Problems** (pulling up the old carpet, stripping dried glue, getting the right tools, prepping the surface for new carpet, and keeping the stairs usable for the household while doing it), try an **Action**, check the **Result**, **Review** what worked, and **Iterate until Negligible Gains** — stopping cleanly once the steps are flat enough for underlay and new carpet, rather than wasting hours scraping every microscopic speck of glue.

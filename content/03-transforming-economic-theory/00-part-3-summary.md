@@ -3,6 +3,8 @@ layout: doc
 title: "Part III — Transforming Economic Theory"
 ---
 
+<div style="margin-bottom: 0.75rem"><BumpsIcon name="perspective" :size="22" badge /></div>
+
 # Part III — Transforming Economic Theory
 
 In Part II, we saw why the compounding problems of our era are not isolated glitches — they are predictable signs that the dominant economic operating system has reached its evolutionary limits.

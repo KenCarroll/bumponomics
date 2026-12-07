@@ -3,6 +3,8 @@ layout: doc
 title: "Part IV — The Operating System of BUMPONOMICS"
 ---
 
+<div style="margin-bottom: 0.75rem"><BumpsIcon name="sparring" :size="22" badge /></div>
+
 # Part IV — The Operating System of BUMPONOMICS
 
 In Part III, we saw why three centuries of economic schools each captured a vital piece of reality while falling short of a unified, self-correcting whole. Market thinkers protected decentralised discovery; Keynesians cushioned demand shocks; institutionalists showed how communities govern commons; ecological thinkers proved the economy lives inside a finite biosphere.

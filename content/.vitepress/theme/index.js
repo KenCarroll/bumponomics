@@ -12,6 +12,7 @@ import SystemContextDiagram from './components/SystemContextDiagram.vue'
 import OvershootCollapseDiagram from './components/OvershootCollapseDiagram.vue'
 import MermaidDiagram from './components/MermaidDiagram.vue'
 import ContactCards from './components/ContactCards.vue'
+import BumpsIcon from './components/BumpsIcon.vue'
 import './style.css'
 
 export default {
@@ -30,5 +31,6 @@ export default {
     app.component('OvershootCollapseDiagram', OvershootCollapseDiagram)
     app.component('MermaidDiagram', MermaidDiagram)
     app.component('ContactCards', ContactCards)
+    app.component('BumpsIcon', BumpsIcon)
   }
 }

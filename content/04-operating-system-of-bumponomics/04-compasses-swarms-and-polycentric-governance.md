@@ -3,6 +3,8 @@ layout: doc
 title: "4.4 Compasses, Swarms & Polycentric Governance"
 ---
 
+<BumpsIcon name="swarm" :size="20" badge />
+
 # 4.4 Compasses, Swarms & Polycentric Governance
 
 Every economic theory eventually collides with the **coordination problem**: how do millions of independent households, enterprises, communities, and public institutions steer together without either collapsing into chaotic selfishness or freezing under central control?

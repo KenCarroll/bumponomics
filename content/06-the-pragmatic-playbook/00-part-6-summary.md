@@ -3,6 +3,8 @@ layout: doc
 title: "Part VI — The Pragmatic Playbook"
 ---
 
+<div style="margin-bottom: 0.75rem"><BumpsIcon name="playbook" :size="22" badge /></div>
+
 # Part VI — The Pragmatic Playbook
 
 An economic theory only earns its keep when ordinary people, teams, enterprises, and communities can pick it up on a Monday morning and use it to change a real situation.

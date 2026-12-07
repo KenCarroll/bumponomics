@@ -3,6 +3,8 @@ layout: doc
 title: "4.3 Beyond the Single Bottom Line"
 ---
 
+<BumpsIcon name="tradeoffs" :size="20" badge />
+
 # 4.3 Beyond the Single Bottom Line
 
 Running a self-correcting loop raises an immediate economic question: **what happens to prices, markets, and how we measure what an action truly costs and creates?**

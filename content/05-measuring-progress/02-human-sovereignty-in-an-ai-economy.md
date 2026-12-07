@@ -3,6 +3,8 @@ layout: doc
 title: "5.2 Human Sovereignty in an AI Economy"
 ---
 
+<BumpsIcon name="sovereignty" :size="20" badge />
+
 # 5.2 Human Sovereignty in an AI Economy
 
 Every powerful technology amplifies the economic operating system that directs it. Applying **SPARRING** to cognitive automation clarifies why current AI governance approaches fall short — and what structural guardrails are required.

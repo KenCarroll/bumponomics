@@ -22,17 +22,17 @@ Across six parts, this book traced a self-correcting path from economic diagnosi
 
 For everyday practice — whether in a household, an enterprise, a works council, or a city — the entire framework distils into **nine working rules** grouped in three triads:
 
-### I. Reality & Emergence
+### <BumpsIcon name="problem" :size="19" /> I. Reality & Emergence
 1. **Align with States-of-Beings & the Operating Environment:** Every economic rule must serve individual, collective, and environmental viability across Micro, Meso, and Macro layers — never blind transaction volume alone.
 2. **Organic Emergence Only — Never Manufacture Demand:** Real problems must emerge organically from lived reality; never engineer artificial problems or unnecessary demand just to chase growth.
 3. **Corroborate Before You Commit (4Ds & Proof-of-Problem):** Separate escalating harm (*Discomfort → Disadvantage → Dysfunction → Demise*) from everyday noise through observable, multi-party evidence — never unilateral lobbying.
 
-### II. Action & Self-Correction
+### <BumpsIcon name="sparring" :size="19" /> II. Action & Self-Correction
 4. **Treat Solutions as the Action of Last Resort:** Before building a new product, law, or programme, test whether the problem can be **Dissolved** by fixing a broken rule, **Absolved**, or **Evolved** away.
 5. **Run Falsifiable Loops & Stop at Negligible Gains (SPARRING):** State upfront what observable signal and deadline would prove a move wrong, reward honest early stops, and stop cleanly once extra effort outweighs real gain — never while an affected party remains at *Dysfunction* or *Demise*.
 6. **Account Honestly Across All Four Boundaries (TRADE-OFFS):** Keep money inside *Resources*, weigh *Time, Resources, Attention, Direction, and Energy* against *Operating Environment, Future, Fairness, and States-of-Beings*, and expose costs shifted onto *Self, Others, Shared Systems,* or *Living Ecosystems*.
 
-### III. Rewards, Viability & Sovereignty
+### <BumpsIcon name="give" :size="19" /> III. Rewards, Viability & Sovereignty
 7. **Reward the Destruction of Problems, Not Their Maintenance:** Make qualified problems visible, accessible, and actionable in open marketplaces that reward verified transformation and dissolution rather than perpetual symptom management — guarded against manufactured-problem gaming.
 8. **Steer by Distributed Compasses Toward +GIVE:** Pair self-authored Compasses, dynamic Swarms, and auditable polycentric governance with **+GIVE** (*Gross Increased Variety of Environment*) checked against hard biophysical boundaries.
 9. **Protect Living Human Sovereignty:** Use AI for analytical scale while keeping living humans strictly sovereign — Human-Only Sanctuaries, quarantined AI drafts, privacy-preserving collective sensing, and human-only attestations on consequential reviews.

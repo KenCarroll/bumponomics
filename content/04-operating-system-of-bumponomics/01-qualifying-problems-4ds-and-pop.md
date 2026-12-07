@@ -3,6 +3,8 @@ layout: doc
 title: "4.1 Qualifying Problems: The 4Ds & Proof-of-Problem"
 ---
 
+<BumpsIcon name="fourds" :size="20" badge />
+
 # 4.1 Qualifying Problems: The 4Ds & Proof-of-Problem
 
 Before an economic system can run a self-correcting loop, it faces a basic triage problem: **how do individuals, enterprises, and public institutions distinguish real, escalating harm from everyday complaints, lobbying noise, or optional wish lists?**

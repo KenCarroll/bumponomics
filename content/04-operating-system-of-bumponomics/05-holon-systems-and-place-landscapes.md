@@ -3,6 +3,8 @@ layout: doc
 title: "4.5 Holon Systems, Emergence & Place Landscapes"
 ---
 
+<BumpsIcon name="holon" :size="20" badge />
+
 # 4.5 Holon Systems, Emergence & Place Landscapes
 
 Even when individuals steer by honest Compasses and enterprises track multi-party TRADE-OFFS, economies still fail whenever actors intervene at the **wrong scale** — blaming individuals for structural traps, or imposing blunt national rules on diverse local realities.
