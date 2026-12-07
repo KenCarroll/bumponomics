@@ -99,6 +99,7 @@ function hasActiveChild(items) {
       <ReaderDock
         v-if="showReaderDock"
         @open-discussions="openRightDrawer('discussions')"
+        @open-chapters="openDrawer"
       />
       <RightReaderDrawer
         :is-open="isRightDrawerOpen"
@@ -276,7 +277,10 @@ function hasActiveChild(items) {
   padding-left: 0 !important;
 }
 :global(.VPDoc) {
-  padding-bottom: 84px !important;
+  padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px)) !important;
+}
+:global(.VPDocFooter .prev-next) {
+  display: none !important;
 }
 
 .custom-hamburger {

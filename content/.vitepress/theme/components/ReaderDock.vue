@@ -3,7 +3,7 @@ import { ref, computed, watch, onMounted, onUnmounted, nextTick } from 'vue'
 import { useData, useRoute } from 'vitepress'
 import BookmarkButton from './BookmarkButton.vue'
 
-const emit = defineEmits(['open-discussions'])
+const emit = defineEmits(['open-discussions', 'open-chapters'])
 const { theme } = useData()
 const route = useRoute()
 
@@ -255,9 +255,16 @@ onUnmounted(() => {
 
         <!-- Centre: Page counter + Audio + Bookmark + Discussions -->
         <div class="dock-center">
-          <span v-if="currentIndex >= 0" class="dock-page-num" :title="`Page ${currentIndex + 1} of ${bookPages.length}`">
+          <button
+            v-if="currentIndex >= 0"
+            type="button"
+            class="dock-page-btn"
+            @click="emit('open-chapters')"
+            :title="`Chapters · Page ${currentIndex + 1} of ${bookPages.length}`"
+            :aria-label="`Open chapters menu, page ${currentIndex + 1} of ${bookPages.length}`"
+          >
             {{ currentIndex + 1 }} <span class="dock-page-sep">/</span> {{ bookPages.length }}
-          </span>
+          </button>
 
           <span v-if="currentIndex >= 0" class="dock-divider" aria-hidden="true"></span>
 
@@ -270,11 +277,11 @@ onUnmounted(() => {
               :title="status === 'playing' ? 'Pause audio' : status === 'paused' ? 'Resume audio' : 'Listen to page'"
               :aria-label="status === 'playing' ? 'Pause audio' : status === 'paused' ? 'Resume audio' : 'Listen to page'"
             >
-              <svg v-if="status === 'playing'" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+              <svg v-if="status === 'playing'" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
                 <rect x="6" y="4" width="4" height="16" rx="1"/>
                 <rect x="14" y="4" width="4" height="16" rx="1"/>
               </svg>
-              <svg v-else viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg v-else viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
                 <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
                 <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
@@ -318,7 +325,7 @@ onUnmounted(() => {
             title="Discussions, notes & bookmarks"
             aria-label="Open discussions, notes and bookmarks"
           >
-            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
             </svg>
           </button>
@@ -356,8 +363,9 @@ onUnmounted(() => {
   left: 0;
   right: 0;
   bottom: 0;
-  height: 52px;
-  background: color-mix(in srgb, var(--vp-c-bg) 90%, transparent);
+  min-height: 52px;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  background: color-mix(in srgb, var(--vp-c-bg) 92%, transparent);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-top: 1px solid var(--vp-c-divider);
@@ -384,7 +392,7 @@ onUnmounted(() => {
 .dock-inner {
   width: 100%;
   max-width: 960px;
-  height: 100%;
+  height: 52px;
   margin: 0 auto;
   padding: 0 16px;
   display: flex;
@@ -397,6 +405,11 @@ onUnmounted(() => {
   display: flex;
   align-items: center;
   flex-shrink: 0;
+  min-width: 76px;
+}
+
+.dock-right {
+  justify-content: flex-end;
 }
 
 .dock-center {
@@ -431,13 +444,27 @@ onUnmounted(() => {
   cursor: default;
 }
 
-.dock-page-num {
+.dock-page-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 32px;
+  padding: 0 8px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
   font-size: 12.5px;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
   color: var(--vp-c-text-2);
-  padding: 0 4px;
   white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.dock-page-btn:hover {
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-brand-1);
 }
 
 .dock-page-sep {
@@ -503,6 +530,10 @@ onUnmounted(() => {
   .dock-nav-label,
   .dock-audio-label {
     display: none;
+  }
+
+  .dock-side {
+    min-width: 38px;
   }
 
   .dock-inner {
