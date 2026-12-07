@@ -19,7 +19,7 @@ function getSidebar(dir, basePath = '') {
   for (const file of files) {
     // Skip static assets and raw manifests to ensure a clean structural menu
     const skipList = [
-      'index.md', 'contents.md', 'public', 'images', 'connect.md', 'about.md', 'introduction.md', 'conclusion.md'
+      'index.md', 'contents.md', 'public', 'images', 'connect.md', 'about.md', 'changelog.md', 'introduction.md', 'conclusion.md'
     ];
     if (file.startsWith('.') || skipList.includes(file)) continue;
     
@@ -146,7 +146,7 @@ export default withPwa(defineConfig({
       next: 'Next Concept'
     },
     footer: {
-      message: 'Licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-ND 4.0</a> · <a href="/about">About</a> · <a href="https://www.bumpconductor.com" target="_blank" rel="noopener noreferrer">Bumpconductor B.V.</a> · <a href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">BUMPS® Platform</a> · <a href="/connect">Contact</a> · <a href="https://www.bumps.app/terms" target="_blank" rel="noopener noreferrer">Terms</a> · <a href="https://www.bumps.app/privacy" target="_blank" rel="noopener noreferrer">Privacy</a>',
+      message: 'Licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-ND 4.0</a> · <a href="/about">About</a> · <a href="/changelog">Change Log</a> · <a href="https://www.bumpconductor.com" target="_blank" rel="noopener noreferrer">Bumpconductor B.V.</a> · <a href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">BUMPS® Platform</a> · <a href="/connect">Contact</a> · <a href="https://www.bumps.app/terms" target="_blank" rel="noopener noreferrer">Terms</a> · <a href="https://www.bumps.app/privacy" target="_blank" rel="noopener noreferrer">Privacy</a>',
       copyright: '© 2026 Bumpconductor B.V. All rights reserved. BUMPS® is a registered trade mark of Bumpconductor B.V. in the EU, UK, and Benelux. BUMPONOMICS® is a registered trade mark of Bumpconductor B.V. in the EU and UK. BUMPS Big Unsolved Meaningful Problems worth Solving™, Big UnTransformed Meaningful Problematic Situations™, and BUMPSKILLS™ are trade marks of Bumpconductor B.V. Created by Ken Carroll.'
     },
     nav: [

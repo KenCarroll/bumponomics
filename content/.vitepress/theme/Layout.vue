@@ -18,7 +18,7 @@ const rightDrawerTab = ref('discussions')
 const isHome = computed(() => route.path === '/' || route.path === '/index.html')
 const showReaderDock = computed(() => {
   const p = route.path.replace(/\.html$/, '').replace(/\/$/, '') || '/'
-  return !['/', '/contents', '/about', '/connect'].includes(p)
+  return !['/', '/contents', '/about', '/connect', '/changelog'].includes(p)
 })
 
 function toggleDrawer() {
@@ -93,6 +93,25 @@ function hasActiveChild(items) {
     </template>
     <template #nav-bar-content-after>
       <UserAuthButton @open-bookmarks="openRightDrawer('bookmarks')" />
+    </template>
+    <template #home-hero-actions-after>
+      <div v-if="theme.bookMeta" class="hero-edition-bar">
+        <span>{{ theme.bookMeta.edition }}</span>
+        <span class="hero-edition-dot" aria-hidden="true">·</span>
+        <span>Updated {{ theme.bookMeta.updated }}</span>
+        <a
+          href="/changelog"
+          class="hero-edition-info"
+          title="View version history and change log"
+          aria-label="View version history and change log"
+        >
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" />
+            <line x1="12" y1="16" x2="12" y2="12" />
+            <line x1="12" y1="8" x2="12.01" y2="8" />
+          </svg>
+        </a>
+      </div>
     </template>
     <template #layout-bottom>
       <ReloadPrompt />
@@ -188,6 +207,9 @@ function hasActiveChild(items) {
         <a href="/about" @click="toggleDrawer" class="drawer-footer-link" :class="{ 'is-active': isActive('/about') }">
           About
         </a>
+        <a href="/changelog" @click="toggleDrawer" class="drawer-footer-link" :class="{ 'is-active': isActive('/changelog') }">
+          Change Log
+        </a>
         <a href="/connect" @click="toggleDrawer" class="drawer-footer-link" :class="{ 'is-active': isActive('/connect') }">
           Contact
         </a>
@@ -281,6 +303,37 @@ function hasActiveChild(items) {
 }
 :global(.VPDocFooter .prev-next) {
   display: none !important;
+}
+
+.hero-edition-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 14px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--vp-c-text-3);
+}
+
+.hero-edition-dot {
+  opacity: 0.6;
+}
+
+.hero-edition-info {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  margin-left: 1px;
+  border-radius: 50%;
+  color: var(--vp-c-text-3);
+  transition: color 0.15s, background-color 0.15s;
+}
+
+.hero-edition-info:hover {
+  color: var(--vp-c-brand-1);
+  background: var(--vp-c-brand-soft);
 }
 
 .custom-hamburger {

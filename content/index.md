@@ -19,11 +19,6 @@ hero:
       link: /introduction
 ---
 
-<script setup>
-import { useData } from 'vitepress'
-const { theme } = useData()
-</script>
-
 <div class="landing-sections">
 
 <section class="shift-section">
@@ -92,12 +87,6 @@ const { theme } = useData()
       <p>AI brings unmatched analytical scale, yet standalone Large Language Models flatten diverse human voices into synthetic consensus. BUMPONOMICS puts <strong>Human Intelligence over AI</strong> — building <strong>Large Living Networks (LLNs)</strong> where living people preserve genuine dissent, provenance, and sovereignty over values and truth. <a href="/05-measuring-progress/02-human-sovereignty-in-an-ai-economy">Read Chapter 5.2 →</a></p>
     </div>
   </div>
-</div>
-
-<div v-if="theme.bookMeta" class="edition-stamp" aria-label="Publication version and last updated date">
-  <span>{{ theme.bookMeta.edition }}</span>
-  <span class="edition-dot" aria-hidden="true">·</span>
-  <span>Updated {{ theme.bookMeta.updated }}</span>
 </div>
 </section>
 
@@ -336,20 +325,6 @@ const { theme } = useData()
     gap: 0.9rem;
     padding: 1.2rem;
   }
-}
-
-.edition-stamp {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin-top: 2rem;
-  font-size: 0.82rem;
-  font-weight: 500;
-  color: var(--vp-c-text-3);
-}
-
-.edition-dot {
-  opacity: 0.6;
 }
 
 .mobile-label {
