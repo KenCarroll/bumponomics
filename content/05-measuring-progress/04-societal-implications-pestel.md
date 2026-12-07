@@ -46,7 +46,7 @@ The volume of disposable, contrived goods and manipulative software we produce w
 ### Environmental — Integration Over Control
 Dominant industrial economics has treated nature as a warehouse of inputs and a dumping ground for waste — attempting to **separate humanity from nature in order to control it**.
 
-Under **BUMPONOMICS**, **TRADE-OFFS** and **+GIVE** invert that posture. Capital and human effort shift toward **nurturing and developing organic lifeforms and living ecosystems** rather than exploiting them. Humanity moves from insulating itself behind brittle, non-regenerative buffers toward **integrating actively with living nature** — expanding biological and ecological variety as the foundation of lasting prosperity.
+Under **BUMPONOMICS**, **TRADE-OFFS** and **+GIVE** invert that posture. Capital and human effort shift toward **nurturing and developing organic lifeforms and living ecosystems** rather than exploiting them. Humanity moves from insulating itself inside artificial enclosures of inanimate, non-adapting objects (Chapter 2.3) toward **integrating actively with living nature** — turning daily interaction back into living co-evolution and expanding biological variety as the foundation of lasting prosperity.
 
 ### Legal — Adaptive Law Grounded in What Actually Works
 Modern legal systems accumulate layers of static statutes designed largely to protect legacy property claims, perpetual corporate charters, and yesterday's institutional compromises.

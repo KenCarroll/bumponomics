@@ -51,6 +51,12 @@ Why do humans keep stacking solutions so relentlessly? Neuroscientist **Karl Fri
 
 Here lies the deeper paradox — and arguably a recurring **evolutionary error** in human behaviour. When we push that drive for predictability too far, building **non-regenerative, feedback-suppressing lock-in buffers** (monocultures, opaque bureaucracies, rigid extractive infrastructure) to insulate ourselves from an unpredictable world, we **trade away living biological variety for brittle, non-living variety** that cannot regenerate itself. Over time, destroying living variety to buy artificial certainty hollows out the very host environment we depend on — which is why viable systems treat new solutions as a last resort and measure progress by expanding living variety.
 
+### Look Around You: Three Observations
+Pause for a moment and test this directly against your own surroundings:
+1. **Shielded Dependency:** Look at your immediate environment. In most cases, you are physically separated and shielded from the living world inside an artificial enclosure — one that makes you *more* dependent upon it the longer you spend inside it.
+2. **Wasted Evolutionary Opportunity:** Manufactured products cannot learn from their surroundings and hold zero agency to self-adapt. Surrounded by inanimate ("dead") objects, every interaction we have with them is a missed evolutionary opportunity — an exchange that could otherwise have been alive, reciprocal, and co-evolving with living systems that possess their own agency.
+3. **A Cosmic Thought Experiment:** Pushing this logic to its horizon, one might argue that if humanity ever encountered truly mature, intelligent life on another planet, it would be **indistinguishable from its living nature** — having outgrown heavy, extractive non-living technology as a long-term survival strategy.
+
 ---
 
 ## Evolutionary Succession: Why More Fit Systems Emerge
