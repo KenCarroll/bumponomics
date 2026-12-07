@@ -8,19 +8,19 @@ description: 5-Stage Publishing House editorial, economic red-team, visual proof
 Activate this skill whenever drafting, editing, restructuring, or reviewing any chapter, diagram, or site page for *BUMPONOMICS®*. No milestone is presented to the author until it clears all five publishing stages.
 
 ## Stage 1 — Author & Developmental Editor (Structure & Pacing)
-1. **Bookend Symmetry:** Keep clear separation between Landing Page (`/`), pure Table of Contents (`/contents`), **Introduction** (`/introduction`), Parts I–V, and **Conclusion & Next Steps** (`/conclusion`).
+1. **Bookend Symmetry:** Keep clear separation between Landing Page (`/`), pure Table of Contents (`/contents`), **Introduction** (`/introduction`), Parts I–VI, and **Conclusion & Next Steps** (`/conclusion`).
 2. **Diagnosis → Audit → Solution Discipline:**
    - **Parts I & II** = Pure diagnosis (Situations, Boundaries, Actors, Problems) — **zero premature BUMPS ontology**.
    - **Part III** = Historical audit of economic schools, **WHO'S R-ARSED**, and *Dissolve to Solve*.
-   - **Parts IV & V** = The **BUMPONOMICS® Solution** (*4Ds & Proof-of-Problem, SPARRING, TRADE-OFFS, Compasses/Swarms/Holons, GIVE, Human Sovereignty*).
+   - **Parts IV, V & VI** = The **BUMPONOMICS® Solution, Progress & Playbook** (*4Ds & Proof-of-Problem, SPARRING, TRADE-OFFS, Compasses/Swarms/Holons, GIVE, Human Sovereignty, Worked Examples & 90-Day Playbook*).
 3. **SPARRING Chapter Framing:** Never assert a BUMPONOMICS® mechanism top-down. Earn every proposed solution by opening with the concrete **Situation & Problem** (+ **WHO'S ARSED**), fairly evaluating **Existing Real-World Options & Their Results** (verifiably attributed), and only then showing **Why the BUMPONOMICS® Solution Earns Its Place**.
 4. **Cognitive Load Gate (Miller 1956 / Cowan 2001):** One chapter = one plain-sentence concern; 3–5 `##` sections (hard fail `> 7`); max 3 new terms per page; max 7 items in an unbroken list (use scannable tables for larger sets); target 450–900 words (warn `> 1,100`); max 120 words per prose paragraph.
 
 ## Stage 2 — Cross-Domain Review Panels & Fact-Checker (Rigor & Attribution)
 Stress-test every argument across three complementary panels:
-- **Panel A — 6-School Economist Panel:** Neoclassical/Micro (prices, scarcity) · Keynesian/Macro (demand, jobs, transition) · Austrian/Complexity (Hayekian local knowledge, emergence) · Institutional/Commons (Ostrom polycentric governance) · Ecological (hard biophysical limits) · Behavioural (heuristics, loss sensitivity, fairness).
-- **Panel B — Cross-Domain Specialist Panel:** Systems Scientist & Cybernetician (Requisite Variety/`GIVE`, feedback loops, holons) · Political Scientist & Governance/Legal Practitioner (capture, blocking rights, polarization) · Cognitive/Organizational Psychologist (Tuesday-afternoon usability & cognitive load) · AI/Sociotechnical Safety Reviewer (Goodhart's Law, nudging, privacy floors).
-- **Panel C — Skeptical Practitioner & Everyday Citizen:** Working entrepreneur, frontline employee, and household parent asking *"How does this help me survive next quarter without going broke while competitors cut corners?"*
+- **Panel A — 6-School Economist Panel:** Neoclassical/Micro (prices, scarcity) · Keynesian/Macro (demand, jobs, transition) · Austrian (Hayekian local knowledge, spontaneous order) · Institutional/Commons (Ostrom polycentric governance) · Ecological (hard biophysical limits) · Behavioural (heuristics, loss sensitivity, fairness).
+- **Panel B — Cross-Domain Specialist Panel:** Cybernetician (Ashby, Beer VSM/VEM, Koestler holons) · Soft-Systems Thinker (Ackoff, Checkland, Senge, Meadows — problem dissolution, mental models, leverage points) · Complexity Scientist (Arthur, Kauffman, Snowden — tipping points, path dependence, lock-in, fitness landscapes) · Political Scientist & Governance/Legal Practitioner (capture, blocking rights, liability, polarization) · Economic Historian & Anthropologist (Polanyi, Scott — cultural pluralism & *"Seeing Like a State"* legibility traps) · Cognitive/Organizational Psychologist (Tuesday-afternoon usability & acronym load) · AI/Sociotechnical Safety Reviewer (Goodhart's Law, nudging, Sybil attacks, small-team privacy).
+- **Panel C — Skeptical Practitioners, Decision-Makers & Everyday Citizens:** Working SME entrepreneur, frontline employee & household parent (*"survive next quarter"*) · Practising Politician / Elected Mayor or Minister (*"4-year election cycle & Treasury sign-off"*) · Institutional Financier / Pension Trustee (*"paying retirees in 2045 without perpetual equities"*) · Trade Union / Works Council Representative (*"worker security & 4D Consequence Test protection"*).
 
 **Mandatory External Attribution & Zero Fabrication Law:**
 - Never invent anecdotes, stats, timeframes, or policy prescriptions; preserve explicit placeholders for verbatim author stories (pine staircase, Dutch Works Councils / WOR, Broadband Forum).

@@ -45,20 +45,20 @@ In a densely connected, ecologically constrained world of cognitive automation, 
 
 ## The Evolutionary Error of Solution Buffers
 
-Viewed over centuries, human cultural and technological evolution looks like a **recursive stack of adaptive loops** (which Part IV formalises as **SPARRING**): we encounter a situation and a problem, take action — usually by building a **solution** — and that solution reshapes our world, creating new situations and new second-order problems, over and over again.
+Viewed over centuries, human cultural and technological evolution looks like a **recursive stack of adaptive loops**: we encounter a situation and a problem, take action — usually by building a **solution** — and that solution reshapes our world, creating new situations and new second-order problems, over and over again.
 
 Why do humans keep stacking solutions so relentlessly? Neuroscientist **Karl Friston's** *Free Energy Principle* (2010) suggests a deep biological driver: living organisms act continuously to **minimise surprise and uncertainty** while exploring and shaping their niche. Enabling non-living tools — shelter, sanitation, eyewear, books, clean energy grids — have vastly expanded human survival and freedom.
 
 > [!IMPORTANT] What If This Is an Evolutionary Error?
 > Pause on the magnitude of this possibility. When we push our drive for predictability too far — building **non-regenerative, feedback-suppressing lock-in buffers** (monocultures, opaque bureaucracies, rigid extractive infrastructure) to insulate ourselves from an unpredictable world — we **trade away living biological variety for brittle, non-living variety** that cannot regenerate itself.
 >
-> **What if that habit is a genuine evolutionary error in human behaviour?** The implication is staggering: *if that hypothesis holds true, and humanity learns to evolve past it — shifting from inanimate control toward living co-evolution — the majority of our current man-made problems would not need to be endlessly patched or "solved". They would simply be **absolved**.*
+> **What if that habit is a genuine evolutionary error in human behaviour?** The implication is profound: *if that hypothesis holds true, and humanity learns to evolve past it — shifting from inanimate insulation towards living co-evolution — a large share of our man-made breakdowns would not need to be endlessly patched or "solved". They would simply stop arising.*
 
 ### Look Around You: Three Observations
 Pause for a moment and test this directly against your own surroundings:
 1. **Shielded Dependency:** Look at your immediate environment. In most cases, you are physically separated and shielded from the living world inside an artificial enclosure — one that makes you *more* dependent upon it the longer you spend inside it.
 2. **Wasted Evolutionary Opportunity:** Manufactured products cannot learn from their surroundings and hold zero agency to self-adapt. Surrounded by inanimate ("dead") objects, every interaction we have with them is a missed evolutionary opportunity — an exchange that could otherwise have been alive, reciprocal, and co-evolving with living systems that possess their own agency.
-3. **A Cosmic Thought Experiment:** Pushing this logic to its horizon, one might argue that if humanity ever encountered truly mature, intelligent life on another planet, it would be **indistinguishable from its living nature** — having outgrown heavy, extractive non-living technology as a long-term survival strategy.
+3. **Enabling Tools vs. Insulating Enclosures:** The distinction is practical, not anti-technology. Non-living infrastructure — hospitals, sanitation, clean water pipes, and resilient energy grids — prevents real harm and expands human capability, whereas extractive lock-in buffers sever living feedback and trade long-term resilience for brittle control.
 
 ---
 

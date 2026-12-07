@@ -19,7 +19,7 @@ function getSidebar(dir, basePath = '') {
   for (const file of files) {
     // Skip static assets and raw manifests to ensure a clean structural menu
     const skipList = [
-      'index.md', 'contents.md', 'public', 'images', 'connect.md', 'about.md', 'changelog.md', 'introduction.md', 'conclusion.md'
+      'index.md', 'contents.md', 'public', 'images', 'connect.md', 'about.md', 'changelog.md', 'introduction.md', 'conclusion.md', 'foundations.md', 'key-takeaways.md'
     ];
     if (file.startsWith('.') || skipList.includes(file)) continue;
     
@@ -98,6 +98,7 @@ export default withPwa(defineConfig({
     ['link', { rel: 'icon', href: '/bumps-logo.svg', type: 'image/svg+xml' }],
     ['link', { rel: 'apple-touch-icon', href: '/pwa-192x192.png' }],
     ['meta', { name: 'theme-color', content: '#3451b2' }],
+    ['meta', { name: 'mobile-web-app-capable', content: 'yes' }],
     ['meta', { name: 'apple-mobile-web-app-capable', content: 'yes' }],
     ['meta', { name: 'apple-mobile-web-app-status-bar-style', content: 'black-translucent' }],
     ['meta', { property: 'og:type', content: 'website' }],
@@ -125,7 +126,7 @@ export default withPwa(defineConfig({
   },
   themeConfig: {
     bookMeta: {
-      edition: 'Living Edition v1.0',
+      edition: 'Living Edition',
       updated: BUILD_UPDATED
     },
     sidebarMenuLabel: 'Chapters',
@@ -146,8 +147,8 @@ export default withPwa(defineConfig({
       next: 'Next Concept'
     },
     footer: {
-      message: 'Licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-ND 4.0</a> · <a href="/key-takeaways">Key Takeaways</a> · <a href="/foundations">Foundations</a> · <a href="/about">About</a> · <a href="/changelog">Change Log</a> · <a href="https://www.bumpconductor.com" target="_blank" rel="noopener noreferrer">Bumpconductor B.V.</a> · <a href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">BUMPS® Platform</a> · <a href="/connect">Contact</a> · <a href="https://www.bumps.app/terms" target="_blank" rel="noopener noreferrer">Terms</a> · <a href="https://www.bumps.app/privacy" target="_blank" rel="noopener noreferrer">Privacy</a>',
-      copyright: '© 2026 Bumpconductor B.V. All rights reserved. BUMPS® is a registered trade mark of Bumpconductor B.V. in the EU, UK, and Benelux. BUMPONOMICS® is a registered trade mark of Bumpconductor B.V. in the EU and UK. BUMPS Big Unsolved Meaningful Problems worth Solving™, Big UnTransformed Meaningful Problematic Situations™, and BUMPSKILLS™ are trade marks of Bumpconductor B.V. Created by Ken Carroll.'
+      message: '<a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer" title="Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License" style="display:inline-flex;align-items:center;gap:4px;padding:2px 7px;border:1px solid var(--vp-c-divider);border-radius:4px;font-size:11px;font-weight:700;letter-spacing:0.03em;text-decoration:none;vertical-align:middle;margin-right:4px;">CC BY-NC-ND 4.0</a> · <a href="/key-takeaways">Key Takeaways</a> · <a href="/foundations">Foundations</a> · <a href="/about">About</a> · <a href="/changelog">Change Log</a> · <a href="https://www.bumpconductor.com" target="_blank" rel="noopener noreferrer">Bumpconductor B.V.</a> · <a href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">BUMPS® Platform</a> · <a href="/connect">Contact</a> · <a href="https://www.bumps.app/terms" target="_blank" rel="noopener noreferrer">Terms</a> · <a href="https://www.bumps.app/privacy" target="_blank" rel="noopener noreferrer">Privacy</a>',
+      copyright: '© 2026 Bumpconductor B.V. All rights reserved. BUMPS® is a registered trade mark of Bumpconductor B.V. in the EU, UK, and Benelux. BUMPONOMICS® is a registered trade mark of Bumpconductor B.V. in the EU and UK. BUMPS Big Unsolved Meaningful Problems worth Solving™, Big UnTransformed Meaningful Problematic Situations™, BUMPSKILLS™, BUMPSCAPES™, and Bumpstrata™ are trade marks of Bumpconductor B.V. Created by Ken Carroll.'
     },
     nav: [
       { text: 'Home', link: '/' },

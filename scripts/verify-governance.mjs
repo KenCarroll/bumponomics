@@ -56,19 +56,30 @@ const BLACKLISTED_PATTERNS = [
   {
     pattern: /Bumpconductor\s+BV\b/,
     reason: 'Entity name must include periods: "Bumpconductor B.V." per trademark-counsel & AGENTS.md Section 4.'
+  },
+  {
+    pattern: /\bscoreboards?\b/i,
+    reason: 'Corporate/OKR buzzword prohibited by Stage 3 Copy Editor rules. Use plain economic English (e.g., "headline measure", "ledger", "yardstick").'
+  },
+  {
+    pattern: /\bBUMPSkills\b/,
+    reason: 'Canonical casing is all-caps "BUMPSKILLS™" (never "BUMPSkills", which visually reads as "BUMPS-kills").'
   }
 ];
 
-// Raw software/ontology identifiers prohibited in narrative book prose
-// (Allowed ONLY inside the auto-generated Living Ontology Atlas and Appendix technical specs)
+// Raw software/ontology identifiers prohibited anywhere in public content/
 const PROSE_CODE_TOKEN_PATTERNS = [
   {
+    pattern: /@bumps\/ontology/,
+    reason: 'Strict IP Protection (Invisible Scaffolding): never reference @bumps/ontology in public content or UI components.'
+  },
+  {
     pattern: /\b(ONTOLOGY_TIERS|CANONICAL_[A-Z0-9_]+|BUMPSKILL_LENSES|GRAPH_LENS_PROJECTIONS|BUMPS_FIRST_PRINCIPLES|BUMPS_FRACTAL_WORK_MODEL|BUMPS_HOLON_SYSTEM_MODEL)\b/,
-    reason: 'Invisible Scaffolding violation: raw ontology export identifier leaked into narrative book prose. Keep formal identifiers inside 06-appendix/04-ontology-atlas/.'
+    reason: 'Invisible Scaffolding violation: raw ontology export identifier leaked into public content. Keep formal identifiers strictly private.'
   },
   {
     pattern: /\b(same_for_me|different_for_me|new_for_me|BoundaryJudgement|falsificationCriteria|teaCommitment)\b/,
-    reason: 'Invisible Scaffolding violation: raw schema/code token leaked into narrative book prose. Express in plain economic English.'
+    reason: 'Invisible Scaffolding violation: raw schema/code token leaked into public content. Express in plain economic English.'
   }
 ];
 
@@ -146,23 +157,16 @@ function checkFile(filePath) {
     }
   }
 
-  // Check 3: Invisible Scaffolding — zero raw software/ontology code tokens in public content or Vue components
-  const isTechnicalAtlasOrAppendix =
-    relPath.includes('06-appendix/04-ontology-atlas/') ||
-    relPath.includes('06-appendix/00-appendix-summary.md') ||
-    relPath.endsWith('contents.md');
-
-  if (!isTechnicalAtlasOrAppendix) {
-    for (let i = 0; i < lines.length; i++) {
-      const line = lines[i];
-      for (const rule of PROSE_CODE_TOKEN_PATTERNS) {
-        if (rule.pattern.test(line)) {
-          console.error(`❌ [GOVERNANCE VIOLATION] ${relPath}:${i + 1}`);
-          console.error(`   Found leaked code/ontology token: ${rule.pattern}`);
-          console.error(`   Reason: ${rule.reason}`);
-          console.error(`   Line content: "${line.trim()}"\n`);
-          totalErrors++;
-        }
+  // Check 3: Invisible Scaffolding — zero raw software/ontology code tokens anywhere in public content or Vue components
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    for (const rule of PROSE_CODE_TOKEN_PATTERNS) {
+      if (rule.pattern.test(line)) {
+        console.error(`❌ [GOVERNANCE VIOLATION] ${relPath}:${i + 1}`);
+        console.error(`   Found leaked code/ontology token: ${rule.pattern}`);
+        console.error(`   Reason: ${rule.reason}`);
+        console.error(`   Line content: "${line.trim()}"\n`);
+        totalErrors++;
       }
     }
   }
@@ -256,6 +260,14 @@ function checkFile(filePath) {
 console.log('🛡️  Running BUMPOnomics AI Governance Verification...\n');
 
 const filesToInspect = getAllFiles(contentDir);
+
+// Check 0: Strictly ban private W3C ontology artifacts (.ttl, .jsonld) anywhere in content/
+const forbiddenPrivateArtifacts = getAllFiles(contentDir, ['.ttl', '.jsonld']);
+for (const forbiddenPath of forbiddenPrivateArtifacts) {
+  console.error(`❌ [IP PROTECTION VIOLATION] ${path.relative(rootDir, forbiddenPath)}`);
+  console.error('   Private W3C ontology artifact (.ttl / .jsonld) must never be published in content/.\n');
+  totalErrors++;
+}
 
 for (const file of filesToInspect) {
   checkFile(file);

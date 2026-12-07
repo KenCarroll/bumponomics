@@ -12,7 +12,6 @@
     "./content/*": "./content/*"
   },
   "scripts": {
-    "generate:ontology": "node scripts/generate-ontology-atlas.mjs",
     "preview": "vitepress dev content",
     "build:docs": "vitepress build content",
     "build:pkg": "tsc",

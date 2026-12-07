@@ -5,16 +5,16 @@ title: "Conclusion & Next Steps"
 
 # Conclusion & Next Steps
 
-We began with a practical, demanding question: **how do we steer economics toward long-term viability so that it works for living systems — and endures for our lifetimes?**
+We began with a practical, demanding question: **how do we steer economics towards long-term viability so that it works for living systems — and endures for our lifetimes?**
 
 Across six parts, this book traced a self-correcting path from economic diagnosis to daily practice:
 
 * **Part I** looked squarely at today's economic situation — crediting the dominant system's strengths while exposing the boundary mismatch between financial rules, the living operating environment, and human incentives.
 * **Part II** examined five interlocking breakdowns, distinguished real problems from optional challenges, and showed why dominant systems eventually overshoot their host environment.
-* **Part III** audited fifteen schools of economic thought, mapped power and vested incentives through **WHO'S R-ARSED**, and established the Dual Dynamic of **Dissolve to Solve**.
+* **Part III** audited sixteen schools of economic thought, mapped power and vested incentives through **WHO'S R-ARSED**, and established the Dual Dynamic of **Dissolve to Solve**.
 * **Part IV** laid out the operating system of **BUMPONOMICS** — qualifying real harm through the **4Ds & Proof-of-Problem**, running the **SPARRING** loop, accounting honestly across **TRADE-OFFS**, and coordinating through **Compasses, Swarms, Polycentric Governance, and Holon Systems**.
 * **Part V** established **GIVE over GDP** as a distributed viability check, protected **Human Sovereignty** in an AI economy, and faced the open macroeconomic questions of transition honestly.
-* **Part VI** turned the theory into a **Pragmatic Playbook** — walking an illustrative everyday problem end-to-end and laying out concrete Day 1, 30-day, and 90-day moves from paper to **[the BUMPS Platform](https://www.bumps.app)**.
+* **Part VI** turned the theory into a **Pragmatic Playbook** — walking an illustrative everyday problem end-to-end and laying out concrete Day 1, 30-day, and 90-day moves from paper to **[the BUMPS® Platform](https://www.bumps.app)**.
 
 ---
 
@@ -34,16 +34,16 @@ For everyday practice — whether in a household, an enterprise, a works council
 
 ### <BumpsIcon name="give" :size="19" /> III. Rewards, Viability & Sovereignty
 7. **Reward Transforming Problems into Enablers, Not Maintaining Them:** Make qualified problems visible, accessible, and actionable in open marketplaces that reward evolving or dissolving problems into lasting enablers — rather than sustaining symptoms or bolting on permanent solution scaffolding we must live with forever.
-8. **Steer by Distributed Compasses Toward +GIVE:** Pair self-authored Compasses, dynamic Swarms, and auditable polycentric governance with **+GIVE** (*Gross Increased Variety of Environment*) checked against hard biophysical boundaries.
+8. **Steer by Distributed Compasses Towards +GIVE:** Pair self-authored Compasses, dynamic Swarms, and auditable polycentric governance with **+GIVE** (*Gross Increased Variety of Environment*) checked against hard biophysical boundaries.
 9. **Protect Living Human Sovereignty:** Use AI for analytical scale while keeping living humans strictly sovereign — Human-Only Sanctuaries, quarantined AI drafts, privacy-preserving collective sensing, and human-only attestations on consequential reviews.
 
 ---
 
-## Becoming a Bumpivore
+## A Closing Image: Becoming a Conscious Bumpivore
 
-In nature, **herbivores** are adapted to eating plants, **carnivores** to meat (*Latin: vorare* — "to devour"), and **omnivores** to both. In that sense, **every human being is a Bumpivore by nature** — a *"problem eater"* who derives energy, growth, and vitality from transforming meaningful problems into lasting progress.
+In nature, **herbivores** are adapted to eating plants, **carnivores** to meat (*Latin: vorare* — "to devour"), and **omnivores** to both. As a closing metaphor for human agency, **every human being is a Bumpivore by nature** — a *"problem eater"* who derives energy, growth, and vitality from transforming meaningful problems into lasting progress.
 
-In economic life, this marks the next evolution of the **entrepreneur**: moving beyond building perpetual corporations to capture private profit, toward becoming a **conscious Bumpivore** — spotting consequential problems early, rallying a temporary swarm, evolving the problem into a lasting enabler (`+GIVE`), and dispersing cleanly to tackle the next one.
+In economic life, this marks the next evolution of the **entrepreneur**: moving beyond building perpetual corporations to capture private profit, towards becoming a **conscious Bumpivore** — spotting consequential problems early, rallying a temporary swarm, evolving the problem into a lasting enabler (`+GIVE`), and dispersing cleanly to tackle the next one.
 
 Just like food, **not all problems are healthy**. Today, humanity spends most of its finite energy climbing over a growing **mountain range of man-made problems** — self-inflicted friction, broken rules, manufactured outrage, and yesterday's leftover "solutions" that drain wellness rather than nourish growth. By dissolving those man-made barriers, we free ourselves for **nature's own problems** — the genuine, nourishing questions presented to our minds, bodies, and communities by the living world and the universe itself. There is an endless supply of them; we can only see as far as our current horizon, and every problem we transform widens our view to richer problems beyond it.
 
@@ -59,14 +59,14 @@ Bumpivores therefore take care which problems they cultivate and consume, guided
 
 An economic theory is only as useful as what it changes in practice. You do not need to wait for global consensus to test whether these ideas hold up:
 
-### 1. Practice It Immediately — No Software Required
+### 1. Practise It Immediately — No Software Required
 Pick one real, recurring problem in your household, team, or local community and run the two-minute **SPARRING** check from Chapter 4.2: *What is actually getting worse (and for whom)? What will we try next? What signal will tell us we are wrong?*
 
 ### 2. Put BUMPONOMICS into Practice with the BUMPS® App & BUMPSKILLS™
 When problems span teams, organisations, or communities, paper notes quickly hit cognitive limits. **[the BUMPS® Platform](https://www.bumps.app)** is the practical software implementation of **BUMPONOMICS** — a Problem Transformation Network built by **Bumpconductor B.V.** where participants map living situations, qualify meaningful problems, weigh multi-party trade-offs, and pair Human Intelligence with quarantined AI scale while preserving human sovereignty. Alongside the platform, **BUMPSKILLS™** packages these problem-transforming habits into practical training usable offline or online.
 
 <div class="conclusion-cta">
-<a class="conclusion-btn conclusion-btn-primary" href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">Visit BUMPS ↗</a>
+<a class="conclusion-btn conclusion-btn-primary" href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">Explore the BUMPS® Platform ↗</a>
 <a class="conclusion-btn conclusion-btn-alt" href="https://www.bumpconductor.com" target="_blank" rel="noopener noreferrer">Explore BUMPSKILLS™</a>
 </div>
 

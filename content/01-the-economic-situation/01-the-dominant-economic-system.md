@@ -32,8 +32,8 @@ Millions of people, businesses, and institutions interact inside this system eve
 
 ### The System's Real Strengths
 
-* **Global Scale & Mobilization:** It mobilises people, physical materials, and capital to produce complex goods and services at worldwide scale.
-* **Incentivizing Efficiency:** It rewards technical innovation, productive speed, and lower unit costs.
+* **Global Scale & Mobilisation:** It mobilises people, physical materials, and capital to produce complex goods and services at worldwide scale.
+* **Incentivising Efficiency:** It rewards technical innovation, productive speed, and lower unit costs.
 * **Decentralised Coordination:** It coordinates billions of daily choices without requiring a central planner.
 * **Material Flourishing:** Across global historical series (World Bank; Maddison Project; UN), humanity lives longer, healthier, and more materially comfortable lives inside this system than at any earlier point in history.
 
@@ -45,7 +45,7 @@ When millions of participants interact under rules that measure success primaril
 
 1. **Short-Term Horizons Crowd Out Long-Term Health:** When enterprises and nations compete for immediate quarterly returns, the collective system develops a short attention span. An organisation can post record profits today by exhausting its workforce or depleting a finite resource, even if doing so undermines its own survival a decade from now. No single person voted to discount tomorrow; short-termism emerges from the daily pressure to compete today.
 2. **The Living Environment Disappears from the Ledger:** Because the rules only count what carries a price tag, the living biosphere — clean water, fertile soil, stable air, and ecological variety — sits off the balance sheet. The system treats the natural world as a free quarry and an unpriced dumping ground, not out of malice, but because unpriced realities are invisible to a transaction counter.
-3. **Uneven Outcomes Compound Across Participants:** Capital, technology, and market incentives naturally concentrate returns in certain hubs and roles while leaving others behind. Without any central planner intending it, some actors flourish, some strain to keep up, and some are pushed toward breakdown.
+3. **Uneven Outcomes Compound Across Participants:** Capital, technology, and market incentives naturally concentrate returns in certain hubs and roles while leaving others behind. Without any central planner intending it, some actors flourish, some strain to keep up, and some are pushed towards breakdown.
 
 ---
 
@@ -59,5 +59,5 @@ A system that rewards its own side effects cannot heal itself. To understand wha
 
 > [!IMPORTANT] Key Takeaways
 > - Today's GDP-driven economy excels at mobilising capital and scaling priced goods, without requiring central malice to produce harm.
-> - Because repair, burnout, and defensive spending all raise GDP, the headline scoreboard keeps flashing green even as living systems degrade.
+> - Because repair, burnout, and defensive spending all raise GDP, the headline measure keeps flashing green even as living systems degrade.
 > - Without an internal feedback loop tied to living reality, a volume-driven economy cannot self-correct.

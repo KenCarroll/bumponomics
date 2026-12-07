@@ -38,11 +38,11 @@ A collaborative platform combining Human Intelligence (HI) and Artificial Intell
 
 ---
 
-## Self-Correcting Governance (Dogfooding BUMPONOMICS)
+## Self-Correcting Governance (Applying BUMPONOMICS to Itself)
 
 A legitimate question for any platform is: *how does it avoid becoming a rent-seeking monopoly or drifting away from the people it serves?*
 
-Rather than relying on static corporate pledges, **the BUMPS® platform applies BUMPONOMICS recursively to itself**. Any concern about anti-capture, governance, or how `www.bumps.app` must evolve to meet the needs of its users and its operating environment can be raised, corroborated, weighed across multi-party **TRADE-OFFS**, and transformed **openly inside the BUMPS® platform itself** — backed by an open CC BY-NC-ND 4.0 methodology so anyone can practice BUMPONOMICS offline with zero lock-in.
+Rather than relying on static corporate pledges, **the BUMPS® platform applies BUMPONOMICS recursively to itself**. Any concern about anti-capture, governance, or how `www.bumps.app` must evolve to meet the needs of its users and its operating environment can be raised, corroborated, weighed across multi-party **TRADE-OFFS**, and transformed **openly inside the BUMPS® platform itself** — backed by an open CC BY-NC-ND 4.0 methodology so anyone can practise BUMPONOMICS offline with zero lock-in.
 
 ---
 

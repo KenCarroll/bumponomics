@@ -15,7 +15,7 @@ This companion reference distils the core economic arguments of **BUMPONOMICS®*
 ## Part I — The Economic Situation
 - **[1.1 The Dominant Economic System](/01-the-economic-situation/01-the-dominant-economic-system):** Today's GDP-driven economy scales priced goods well, yet counts repair and burnout as growth — lacking any internal feedback loop tied to living reality.
 - **[1.2 System Boundaries & The Operating Environment](/01-the-economic-situation/02-system-boundaries-and-operating-environment):** The economy is a nested subsystem of society and the biosphere; actors with power draw the financial boundary while less powerful communities and ecosystems absorb the unpriced costs.
-- **[1.3 Actors, Perspectives & Incentives](/01-the-economic-situation/03-actors-perspectives-and-incentives):** Micro, Meso, and Macro layers collide because they optimise conflicting scoreboards; differing lived perspectives are vital economic signals, not noise.
+- **[1.3 Actors, Perspectives & Incentives](/01-the-economic-situation/03-actors-perspectives-and-incentives):** Micro, Meso, and Macro layers collide because they optimise conflicting yardsticks; differing lived perspectives are vital economic signals, not noise.
 
 ---
 
@@ -27,7 +27,7 @@ This companion reference distils the core economic arguments of **BUMPONOMICS®*
 ---
 
 ## Part III — Transforming Economic Theory
-- **[3.1 Mapping Economic History](/03-transforming-economic-theory/01-mapping-economic-history):** Fifteen schools of thought built indispensable tools (price discovery, demand stabilisation, commons governance, capabilities, biophysical limits), yet none united them into a self-correcting operating system across all scales.
+- **[3.1 Mapping Economic History](/03-transforming-economic-theory/01-mapping-economic-history):** Sixteen schools of thought built indispensable tools (price discovery, demand stabilisation, embedded markets, commons governance, capabilities, biophysical limits), yet none united them into a self-correcting operating system across all scales.
 - **[3.2 WHO'S R-ARSED & The Six Response Classes](/03-transforming-economic-theory/02-whos-r-arsed):** Entrenched problems persist because real actors hold conflicting stakes (*Weaponising, Hindering, Orchestrating, Suffering*); trouble strikes when institutions patch symptoms instead of dissolving broken rules.
 - **[3.3 The Dual Dynamic (Dissolve to Solve)](/03-transforming-economic-theory/03-the-dual-dynamic):** Treat solutions as the action of last resort — first test whether a problem can be dissolved, absolved, or evolved into a lasting enabler without permanent solution scaffolding.
 
@@ -45,14 +45,14 @@ This companion reference distils the core economic arguments of **BUMPONOMICS®*
 ## Part V — Measuring Progress
 - **[5.1 GIVE Over GDP & Avoiding Progress Traps](/05-measuring-progress/01-give-over-gdp-and-progress-traps):** **GIVE** (*Gross Increased Variety of Environment*) is a distributed viability check that respects biophysical ceilings and catches progress traps early.
 - **[5.2 Human Sovereignty in an AI Economy](/05-measuring-progress/02-human-sovereignty-in-an-ai-economy):** **Human Intelligence (HI) over AI** — build **Large Living Networks** where AI drafts are quarantined, Human-Only Sanctuaries and Pure HI mode exist by design, and only living humans attest real outcomes.
-- **[5.3 The Balance Sheet & Future Horizons](/05-measuring-progress/03-the-balance-sheet-and-future-horizons):** Because organisations are temporary by nature, **a stock market invested in perpetual corporations makes no structural sense** — capital belongs in a **Marketplace of Problems** that rewards dissolving or evolving problems into enablers.
-- **[5.4 Societal Implications: A PESTEL Outlook](/05-measuring-progress/04-societal-implications-pestel):** Across Political, Economic, Social, Technological, Environmental, and Legal dimensions, exposing problems as visible social magnets alters power, ends perpetual corporate stock markets, drastically reduces contrived technological output, integrates humanity with living nature, and grounds law in what actually works.
+- **[5.3 The Balance Sheet & Future Horizons](/05-measuring-progress/03-the-balance-sheet-and-future-horizons):** A **three-sleeve transition asset stack** protects 2045 pension solvency and 30-year CAPEX via Stewardship Bonds and Outcome Funds while isolating binary **Marketplace of Problems** risk — backed by a 4-year Political Shield.
+- **[5.4 Societal Implications: A PESTEL Outlook](/05-measuring-progress/04-societal-implications-pestel):** Across Political, Economic, Social, Technological, Environmental, and Legal dimensions, exposing problems alongside collective leverage alters power, shifts capital from perpetual equity speculation towards Stewardship Bonds and Problem Marketplaces, cuts contrived output, integrates humanity with living nature, and grounds law in what works.
 
 ---
 
 ## Part VI — The Pragmatic Playbook
 - **[6.1 A Worked Example — End-to-End](/06-the-pragmatic-playbook/01-a-worked-example-end-to-end):** Every mechanism connects in a single 6-week loop — from corroborated 4D harm and falsifiable action to verified **+GIVE** review and clean Swarm dissolution.
-- **[6.2 The 90-Day Adoption Playbook](/06-the-pragmatic-playbook/02-the-90-day-adoption-playbook):** Start today on paper (Day 1 SPARRING → Day 30 Compass → Day 90 multi-party TRADE-OFFS), stepping up to **[the BUMPS Platform](https://www.bumps.app)** once multi-stakeholder coordination outgrows offline notes.
+- **[6.2 The 90-Day Adoption Playbook](/06-the-pragmatic-playbook/02-the-90-day-adoption-playbook):** Start today on paper (Day 1 SPARRING → Day 30 Compass → Day 90 multi-party TRADE-OFFS), stepping up to **[the BUMPS® Platform](https://www.bumps.app)** once multi-stakeholder coordination outgrows offline notes.
 
 ---
 

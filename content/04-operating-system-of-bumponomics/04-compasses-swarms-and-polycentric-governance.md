@@ -26,14 +26,12 @@ Mapping **WHO'S R-ARSED** reveals why coordination breaks down across scales:
 
 ## Existing Options Considered — and Their Results
 
-History offers four major answers to economic and organisational coordination:
-
 | Existing Option | What It Gets Right | Where It Falls Short |
 | :--- | :--- | :--- |
-| **Central Planning & Static Hierarchies** | Clear chain of command for uniform, predictable tasks and long-lived capital assets (**Ronald Coase**, 1937). | Fails the knowledge problem (**Friedrich Hayek**, *The Use of Knowledge in Society*, 1945): no central authority can hold dispersed local reality, so plans turn brittle and slow. |
-| **Pure Market Price Signals**<br>*(Smith, 1776; Hayek, 1945)* | Unmatched speed for coordinating decentralised local trade of priced goods. | Blind to unpriced shared commons, long-term tipping points, and cross-scale structural problems that require pre-competitive cooperation. |
-| **Sociocracy & Holacracy**<br>*(Endenburg, 1970s; Robertson, 2007)* | Replaces rigid command pyramids inside firms with explicit roles, consent governance, and nested circles. | Operates mostly inside single organisations; lacks a multi-party economic ledger or cross-scale link to regional and ecological boundaries. |
-| **Polycentric Commons Governance**<br>*(Elinor Ostrom, 1990)* | Proved empirically (*Governing the Commons*) that communities can self-govern shared resources through overlapping local rules and graduated sanctions. | Historically studied case-by-case; lacked a lightweight, shared operating grammar connecting personal autonomy, enterprise action, and regional landscapes. |
+| **Central Planning & Hierarchies** | Clear command for predictable tasks and long-lived assets (**Ronald Coase**, 1937). | Fails **Friedrich Hayek's** knowledge problem (1945): no centre holds dispersed local reality, so plans turn brittle. |
+| **Pure Price Signals**<br>*(Smith, 1776; Hayek, 1945)* | Unmatched speed for decentralised trade of priced goods. | Blind to unpriced commons, long-term tipping points, and pre-competitive cooperation. |
+| **Sociocracy & Holacracy**<br>*(Endenburg, 1970s; Robertson, 2007)* | Replaces rigid pyramids with consent roles and nested circles. | Stays inside single firms; lacks a multi-party economic ledger or ecological boundaries. |
+| **Polycentric Commons**<br>*(Elinor Ostrom, 1990)* | Proved communities self-govern shared resources via local rules and graduated sanctions. | Studied case-by-case; lacked a shared grammar linking personal, enterprise, and regional scales. |
 
 ---
 
@@ -42,33 +40,30 @@ History offers four major answers to economic and organisational coordination:
 **BUMPONOMICS®** builds directly on Hayek's local knowledge and Ostrom's polycentric governance, uniting them through three practical organising mechanisms:
 
 ### 1. Self-Authored Compasses & Collective Voice
-Rather than imposing one master plan from above, every participant and shared space steers with a living **Compass** built on three anchors: **Direction** (what we build toward), **Anti-Direction** (broken patterns we refuse to drift into), and **Boundary** (hard safety, ethical, financial, or ecological guardrails). Organisational work maps cleanly across four fractal layers: *Direction → Mission → Sub-Domains → Projects*.
+Every participant and shared space steers with a living **Compass** built on three anchors: **Direction** (what we build towards), **Anti-Direction** (broken patterns we refuse), and **Boundary** (hard safety, ethical, financial, or ecological guardrails), mapping cleanly across *Direction → Mission → Sub-Domains → Projects*. Because a frontline worker cannot hold a safety boundary alone under unequal power, personal Compasses must pair with collective voice — works councils, unions, and protected reporting channels.
 
-An individual Compass is *necessary but not sufficient* under unequal power: a frontline worker cannot hold a safety boundary alone without risking retaliation. Personal Compasses must therefore pair with collective voice — works councils, unions, and protected reporting channels.
+### 2. Temporary Organisations, Problem-Attractor Swarms & Labour Guardrails
+Organising around a problem makes sense only while **TRADE-OFFS** justify it; **organisations are temporary by nature** — forming around live problems, dissolving cleanly at negligible gains, and reforming around new ones.
 
-### 2. Temporary Organisations, Problem-Attractor Swarms & The 4D Consequence Test
-If problems drive progress, organising around a problem only makes sense while **TRADE-OFFS** (*Time, Resources, Attention, Direction, Energy*) justify staying there; clinging to old problems blocks progress. **Organisations are therefore temporary by nature** — forming around live problems, dissolving at negligible gains, and reforming around new ones.
+In cybernetic terms, **BUMPONOMICS** acts as a **Viable Economic Model (VEM)** — the counterpart to **Stafford Beer's** *Viable System Model (VSM)* (1972). Rather than eliminating policy persistence altogether, VEM **relocates System 5 identity up one recursive level**: temporary Swarms dissolve once their problem moves on (ending the stress of keeping obsolete firms on life support), while durable stewardship charters (grids, water, hospitals, watersheds) hold continuous memory and long-tail liability handoffs (escrow and tail insurance).
 
-In cybernetic terms, **BUMPONOMICS** acts as a **Viable Economic Model (VEM)** — the counterpart to **Stafford Beer's** *Viable System Model (VSM)* (1972). Whereas VSM preserves a firm's permanent identity (System 5), in a VEM an organisation stays viable *only* while its problems remain live — after which radical metamorphosis or clean dissolution breaks VSM's identity loop. Trying to keep any system or business alive beyond its usefulness is therefore deeply counterproductive and stressful for everyone concerned.
+Beneath any org chart, every organisation is a **swarm of humans around live problem attractors** (**Craig Reynolds**, *Flocks, Herds, and Schools*, 1987). **People come and go — the problems remain.** Two practical rules — backed by strict labour guardrails — follow:
+* **Transform the problems to transform the organisation:** Restructuring underlying problems restructures the firm honestly, choosing across *Independent Action*, *Cooperation/Coopetition*, or *Fair Competition*.
+* **The 4D Consequence Test (Co-Determined, Never Unilateral):** Test what 4D harm follows if a role's problem is removed — explicitly auditing *delayed preventive harm* (safety, maintenance, apprenticeships). It must **never** be run unilaterally by management as a layoff pretext; it requires **joint Works Council or union co-determination** (as under Dutch WOR Art. 25/27) and **paid release time** (WOR Art. 18).
+* **Decoupling Worker Security from Swarm Lifespan:** To prevent gig-economy precarity, temporary Swarms draw workers from **durable Employment Cooperatives, Sectoral Guilds, or Portable Social-Security/CAO wrappers** so income, sick pay, pension accrual, and collective bargaining standing never dissolve when a Swarm closes.
 
-Beneath any formal org chart, **every human organisation is best understood as a swarm of humans organised around a collection of problems acting as centres of energy (attractors)** (**Craig Reynolds**, 1987). **People come and go — the problems remain.** That reframing yields two practical rules:
-* **To transform any organisation, transform its problems:** Restructuring the underlying problems restructures the organisation itself — cleanly and honestly, rather than shuffling reporting lines.
-* **The 4D Consequence Test:** Remove the problem a person or team is working on and test what happens against the **4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*). If removing it produces no real 4D harm, that work is not consequential.
-
-Long-lived stewardship charters (grids, water, hospitals) endure *only* because their underlying stewardship problem stays active. Depending on context, swarms choose across three **Ways of Organising**: *Independent Action*, *Cooperation, Coordination & Coopetition*, or *Fair Competition* inside clear boundaries.
-
-### 3. Auditable Polycentric Governance (Preventing Vetocracy & Capture)
-Decentralised swarming is **not** anarchy. Polycentric governance pairs explicit decision roles (*advise, approve, block*) with three real-world safeguards:
-* **Anti-Vetocracy Guardrails:** A blocking right must cite an auditable Boundary criterion (safety, legal, or constitutional) and carry a time-bound appeal and review path so incumbents cannot weaponise endless delays.
-* **Graduated Sanctions & Legal Floors:** Following **Elinor Ostrom's** Design Principles (1990), shared charters back up voluntary norms with graduated sanctions and binding legal/contractual accountability.
-* **Fiduciary Proxies for Voiceless Actors:** Ecosystems and future generations cannot vote in markets; polycentric spaces recognise statutory trustees and independent commissioners (such as Wales's *Well-being of Future Generations Act*, 2015) to speak and hold standing on their behalf.
+### 3. Auditable Polycentric Governance (Preventing Vetocracy, Herding & Capture)
+Decentralised swarming is **not** anarchy. Polycentric governance pairs explicit decision roles (*advise, approve, block*) with three safeguards:
+* **Anti-Vetocracy & Anti-Herding Guardrails:** Blocking rights must cite an auditable Boundary criterion with a time-bound appeal, while open landscapes flag **attention herding** so Swarms do not pile onto headline peaks while starving quieter systemic bottlenecks.
+* **Graduated Sanctions & Legal Floors:** Following **Elinor Ostrom** (1990), shared charters back voluntary norms with graduated sanctions, binding liability escrows, and enforceable legal floors.
+* **Fiduciary Proxies for Voiceless Actors:** Ecosystems and future generations cannot vote in markets; polycentric spaces recognise statutory trustees (such as Wales's *Well-being of Future Generations Act*, 2015) to hold standing on their behalf.
 
 > [!NOTE] Real-World Meso Case Studies — Coming Soon
 > First-hand accounts of polycentric governance and pre-competitive coopetition in action — including **Dutch Works Councils (OR under the WOR)** and **Industry Standards Bodies (Broadband Forum)** — are coming soon.
 
 > [!TIP] In Practice — Set a Compass & Form a Swarm
 > - **Offline (10 minutes):** Draft a one-page **Compass** (*Direction, Anti-Direction, Non-Negotiable Boundary*) for your team or household and agree who holds *advise*, *approve*, or *block* authority.
-> - **On [the BUMPS Platform](https://www.bumps.app):** Publish a shared Space Compass, invite a cross-boundary Swarm around a qualified problem, and disperse cleanly once it reaches negligible gains.
+> - **On [the BUMPS® Platform](https://www.bumps.app):** Publish a shared Space Compass, invite a cross-boundary Swarm around a qualified problem, and disperse cleanly once it reaches negligible gains.
 
 > [!IMPORTANT] Key Takeaways
 > - Organisations are **temporary by nature** — forming around live problems, dissolving cleanly at negligible gains, and reforming around new ones.

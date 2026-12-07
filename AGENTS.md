@@ -37,7 +37,7 @@
 ---
 
 ## 5. Quality, Verification & Dev Process Gates
-- **Deterministic Ontology Sync**: Run `npm run generate:ontology` whenever `@bumps/ontology` updates so the Living Ontology Atlas and downloadable W3C artifacts (`bumps-context.jsonld`, `bumps-ontology.ttl`) never drift.
+- **Strict Private Ontology Guard (Invisible Scaffolding)**: Never publish `@bumps/ontology`, raw code identifiers, or W3C `.ttl`/`.jsonld` files into `content/` or `content/public/` (mechanically enforced by `npm run test:governance`).
 - **Automated Governance Linting**: All content and code must pass `npm run test:governance` before staging or committing.
 - **Rule 8 — Mandatory Empirical Verification & Preview Hygiene**:
   - Verify changes with a clean production build (`npm run build`).

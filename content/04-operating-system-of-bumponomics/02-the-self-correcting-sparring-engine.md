@@ -26,16 +26,16 @@ Mapping **WHO'S R-ARSED** around this structural *Dysfunction* shows why it pers
 
 ## Existing Options Considered — and Their Results
 
-Humanity has already built several respected frameworks for structured action and learning. Each solved a real piece of the puzzle — and each reveals a specific structural gap when scaled to an entire economic system:
+Four respected frameworks each solved part of structured learning — and each shows a specific gap as an economic engine:
 
 | Existing Option | What It Gets Right | Where It Falls Short as an Economic Engine |
 | :--- | :--- | :--- |
-| **PDCA / PDSA**<br>*(Shewhart, 1939; Deming, 1986 / 1993)* | Pioneered disciplined, iterative quality improvement (*Plan–Do–Study–Act*) in manufacturing and operations. | Assumes the goal is already agreed; lacks a built-in way to test *whose* problem matters across boundaries, weigh 4D urgency, or stop cleanly when gains become negligible. |
-| **OODA Loop**<br>*(John Boyd, 1970s–90s)* | Brilliant for rapid adaptation (*Observe–Orient–Decide–Act*) under fast-moving uncertainty. | Designed for competitive speed and tactical advantage rather than multi-party viability, reusable public solutions, or ecological limits. |
-| **STAR / STARR**<br>*(DDI, 1970s; reflective learning)* | Gives individuals a clear, human sequence (*Situation, Task, Action, Result, Reflection*) for examining lived experience. | Retrospective and task-oriented — useful for individual storytelling and coaching, not as a live, falsifiable coordination loop across firms and institutions. |
-| **OKRs**<br>*(Andy Grove, 1983; John Doerr, 2018)* | Aligns internal teams around measurable, time-bound quarterly targets (*Objectives and Key Results*). | Optimises top-down internal targets regardless of whether they solve real 4D problems or quietly export unpriced harm outside the organisation's boundary. |
+| **PDCA / PDSA**<br>*(Shewhart, 1939; Deming, 1986)* | Disciplined iterative quality improvement (*Plan–Do–Study–Act*) in operations. | Assumes the goal is already agreed; lacks multi-party 4D triage or an explicit stopping rule. |
+| **OODA Loop**<br>*(John Boyd, 1970s–90s)* | Rapid adaptation (*Observe–Orient–Decide–Act*) under fast-moving uncertainty. | Built for tactical speed rather than multi-party viability, reusable public solutions, or ecological limits. |
+| **STAR / STARR**<br>*(DDI, 1970s)* | Clear personal sequence (*Situation, Task, Action, Result, Reflection*) for lived experience. | Retrospective coaching tool — not a live, falsifiable coordination loop across firms and institutions. |
+| **OKRs**<br>*(Grove, 1983; Doerr, 2018)* | Aligns internal teams around measurable quarterly targets. | Optimises top-down targets regardless of whether they solve real 4D harm or export unpriced costs. |
 
-None of these tools are "wrong." All four remain useful inside their proper domains. The gap is that **none of them was built to serve as a cross-scale, multi-party economic operating loop** — one that starts from verified human and ecological problems, tests moves falsifiably, shares reusable solutions, and stops cleanly when extra effort stops paying off.
+None of these tools are "wrong" inside their own domains. The gap is that **none was built as a cross-scale, multi-party economic loop** anchored in verified problems, falsifiable testing, and clean stopping.
 
 ---
 
@@ -61,13 +61,18 @@ flowchart TD
 
 ### What SPARRING Adds That Earlier Loops Miss
 
-1. **Starts with Qualified Reality, Not Arbitrary Tasks:** Unlike OKRs or Task lists that can optimise the wrong goal efficiently, SPARRING requires **Proof-of-Problem** and **4D** grounding before scarce resources are committed.
-2. **Separates Moves from Reusable Blueprints:** An **Action** is a time-bound move in one place; a **Solution** is a reusable pattern or method an Action tests — letting local breakthroughs transfer cleanly elsewhere.
-3. **Falsifiability Paired with Psychological Safety:** Following **Karl Popper** (1959), participants state upfront what observable signal and deadline will prove a bet wrong. As **Amy Edmondson** (1999) showed, falsification works only when institutions reward stopping failing bets early rather than punishing honest admissions.
-4. **An Explicit Stopping Rule (ING) — Ending Zombie Projects:** **Iterate until Negligible Gains** stops work cleanly once extra effort outweighs gain (never while an affected party remains at **Dysfunction** or **Demise**). Keeping a settled problem on life support after ING exposes **Revolving by resuscitation** — alongside **Revolving by fabrication** (inventing problems to justify budgets).
-5. **Two-Tier Progressive Disclosure:** To avoid cognitive overload, SPARRING operates at two distinct speeds:
-   - *Everyday Micro Habit (2 minutes, no software):* What is actually broken? What is the smallest reversible move? What will tell us by Friday if it failed?
-   - *Institutional Meso/Macro Review (quarterly or major bets):* Unlocks shared perspectives, reusable blueprints, evidence, and multi-party reviews only when real-world complexity demands them.
+1. **Starts with Qualified Reality, Not Arbitrary Tasks:** Requires **Proof-of-Problem** and **4D** grounding before scarce resources are committed.
+2. **Separates Moves from Reusable Blueprints (With a Capability Check):** An **Action** is a local move; a **Solution** is a reusable pattern. Every Review applies **Peter Senge's** *Shifting the Burden* test (*The Fifth Discipline*, 1990) to ensure imported solutions do not quietly erode local human capability.
+3. **Falsifiability Paired with Psychological Safety:** Following **Karl Popper** (1959) and **Amy Edmondson** (1999), participants state upfront what signal and date will prove a bet wrong — rewarding honest early stops without blame.
+4. **Cynefin-Matched Testing & Avoiding Local Optima:** Following **Dave Snowden's** *Cynefin* framework (1999), SPARRING matches its move to problem complexity — and uses bounded exploration budgets so **ING** (*Iterate until Negligible Gains*) never traps teams on local optima (**Stuart Kauffman**, 1993) or stops while anyone remains at **Dysfunction** or **Demise**:
+
+| Cynefin Domain | SPARRING Move | Guardrail |
+| :--- | :--- | :--- |
+| **Clear / Complicated** | Single falsifiable Action + reusable Solution blueprint. | Stop at *ING*; expose *Revolving* by resuscitation or fabrication. |
+| **Complex / Wicked** | Parallel **safe-to-fail probes**; amplify what works, dampen what fails. | Reserve exploration budget so *ING* does not lock onto local optima. |
+| **Chaotic** | Immediate stabilising action (*act–sense–respond*). | Stabilise *Demise* first; run formal corroboration once bleeding stops. |
+
+5. **Two-Tier Progressive Disclosure:** *Everyday Micro Habit (2 minutes, on paper):* What is broken, what is the smallest reversible move, and what signal proves it wrong by Friday? *Institutional Meso/Macro Review:* Unlocks multi-party evidence, reusable blueprints, and quarterly Reviews only when complexity demands them.
 
 ---
 
@@ -77,7 +82,7 @@ Because the SPARRING loop applies recursively, participants also apply it to **t
 
 > [!TIP] In Practice — Run a Loop This Week
 > - **Offline (2 minutes):** Pick one stuck issue, choose the smallest reversible Action, and name the signal and date that would prove it wrong.
-> - **On [the BUMPS Platform](https://www.bumps.app):** Track the live SPARRING loop, separate Actions from reusable Solutions, and record honest Reviews until Negligible Gains.
+> - **On [the BUMPS® Platform](https://www.bumps.app):** Track the live SPARRING loop, separate Actions from reusable Solutions, and record honest Reviews until Negligible Gains.
 
 > [!IMPORTANT] Key Takeaways
 > - **SPARRING** turns observed human adaptation into a shared operating loop.

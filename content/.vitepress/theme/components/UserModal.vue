@@ -215,6 +215,13 @@ async function handleForgotPassword() {
             </button>
           </form>
 
+          <p class="auth-legal-note">
+            By continuing, you agree to Bumpconductor B.V.’s
+            <a href="https://www.bumps.app/terms" target="_blank" rel="noopener noreferrer">Terms of Service</a>
+            and
+            <a href="https://www.bumps.app/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy (EU GDPR)</a>.
+          </p>
+
           <p v-if="authError" class="auth-error-msg">{{ authError }}</p>
           <p v-if="successNotice" class="auth-success-msg">{{ successNotice }}</p>
         </div>
@@ -476,6 +483,20 @@ async function handleForgotPassword() {
 .submit-email-btn:disabled {
   opacity: 0.6;
   cursor: not-allowed;
+}
+
+.auth-legal-note {
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: var(--vp-c-text-2, #64748b);
+  text-align: center;
+  margin: 12px 0 0;
+}
+
+.auth-legal-note a {
+  color: var(--vp-c-brand-1, #3451b2);
+  text-decoration: underline;
+  font-weight: 500;
 }
 
 .auth-error-msg {

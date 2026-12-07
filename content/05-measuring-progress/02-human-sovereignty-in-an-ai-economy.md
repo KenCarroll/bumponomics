@@ -54,10 +54,10 @@ Because machines do not feel pain, do not raise children, do not breathe the air
 
 To keep AI firmly in service of human agency across Micro, Meso, and Macro economies, **BUMPONOMICS®** builds four clear boundaries directly into its governance architecture:
 
-1. **Human-Only Sanctuaries & Model-Neutral Sovereignty:** Every community, family, or organisation has the absolute right to operate in **100% Pure HI Mode** — strictly human-only with zero AI synthesis, zero automated inference, and zero algorithmic nudging. Where participants *do* invite AI assistance, **Bring-Your-Own-Key (BYOK)** model neutrality avoids single-vendor lock-in and ensures private human testimony is never pooled to train third-party models.
+1. **Human-Only Sanctuaries & Model-Neutral Sovereignty:** Every community, family, or organisation has the absolute right to operate in **100% Pure HI Mode** — strictly human-only with zero AI synthesis, zero automated inference, and zero algorithmic nudging. Where participants *do* invite AI assistance, **user-owned AI access keys** preserve model neutrality, avoid single-vendor lock-in, and ensure private human testimony is never pooled to train third-party models.
 2. **Quarantined AI Proposals:** Even where humans invite AI collaboration, every machine-generated summary, pattern, or proposal is clearly marked as an AI-synthesised draft — never disguised as lived human testimony — and budgeted tightly so it respects finite human attention.
 3. **Human-Only Attestations (Against Rubber-Stamping):** AI can gather evidence and highlight where severity appears to be climbing, yet **only living humans can certify Proof-of-Problem, attest Proof-of-Solution, or ratify consequential economic reviews.** Research on automation bias (**M. L. Cummings**, 2004) and human "moral crumple zones" (**Madeleine Clare Elish**, 2019) shows that fatigued humans routinely rubber-stamp confident machine outputs — and any metric can be gamed once targeted (**Charles Goodhart**, 1975). Consequential reviews therefore require active human friction: surfacing dissenting perspectives, forcing explicit falsification checks, and verifying physical evidence rather than one-click approval.
-4. **Privacy-Preserving & Sybil-Resistant Collective Sensing:** Honest reporting faces a real design tension: without identity verification, bad actors can flood systems with synthetic "Sybil" accounts; without strong privacy, workers and citizens fear retaliation. Collective sensing separates verified human membership from unlinkable problem reporting, suppresses small cohorts below strict anonymity floors, and applies stronger privacy protections where simple cohort suppression would still expose individuals in small teams.
+4. **Privacy-Preserving & Fake-Account-Resistant Collective Sensing:** Honest reporting faces a real design tension: without identity verification, bad actors can flood systems with synthetic "Sybil" accounts (**John R. Douceur**, *The Sybil Attack*, 2002); without strong privacy, workers and citizens fear retaliation. Collective sensing separates verified human membership from unlinkable problem reporting, suppresses small cohorts below strict anonymity floors, and pairs privacy safeguards with institutional whistleblower protections where small teams cannot rely on anonymity alone.
 
 ```mermaid
 flowchart LR
@@ -70,9 +70,9 @@ When human sovereignty is protected structurally rather than left to voluntary c
 
 > [!TIP] In Practice — Keep Humans Sovereign
 > - **Offline (team rule):** Use AI to cluster evidence and draft options, never to declare a problem solved or override living stakeholder testimony.
-> - **On [the BUMPS Platform](https://www.bumps.app):** Every AI synthesis is quarantined as a draft, communities can set Human-Only Sanctuaries, and only living participants can attest Proof-of-Problem or Proof-of-Solution.
+> - **On [the BUMPS® Platform](https://www.bumps.app):** Every AI synthesis is quarantined as a draft, communities can set Human-Only Sanctuaries, and only living participants can attest Proof-of-Problem or Proof-of-Solution.
 
 > [!IMPORTANT] Key Takeaways
 > - **Human Intelligence (HI) over AI:** build **Large Living Networks** grounded in real-world feedback rather than surrendering judgement to probabilistic Large Language Models.
 > - AI serves at analytical scale only — quarantined as drafts, never holding standing to attest Proof-of-Problem or Proof-of-Solution.
-> - Structural safeguards — Human-Only Sanctuaries, 100% Pure HI mode, and BYOK — protect agency by design rather than corporate promise.
+> - Structural safeguards — Human-Only Sanctuaries, 100% Pure HI mode, and user-owned AI access — protect agency by design rather than corporate promise.

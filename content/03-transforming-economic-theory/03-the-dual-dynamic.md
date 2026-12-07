@@ -26,9 +26,9 @@ flowchart LR
 
 ## 1. Dissolve the Obsolete Boundaries
 
-To **dissolve** a systemic problem does not mean demolishing everything that works — decentralised trade, specialised skill, and local innovation remain vital. It means **redesigning the baseline rules, boundaries, and measures of progress** that manufacture synthetic crises.
+To **dissolve** a systemic problem does not mean demolishing everything that works — decentralised trade, specialised skill, and local innovation remain vital. Drawing on **Russell Ackoff's** concept of *idealised redesign* (1978) and **Donella Meadows's** hierarchy of system leverage points (*Leverage Points*, 1999), while *Resolve* and *Solve* tweak surface parameters and buffers, *Evolve* and *Dissolve* redesign the deeper **rules, goals, and accounting boundaries** that manufacture synthetic crises.
 
-When an economic system stops treating clean water, stable climate, human rest, and intergenerational fairness as unpriced "externalities," entire categories of self-inflicted breakdown begin to dissolve. The rules no longer reward short-term extraction at the expense of long-term viability.
+When an economic system stops treating clean water, stable climate, human rest, and intergenerational fairness as unpriced "externalities," entire categories of self-inflicted breakdown dissolve. And where purposeful human groups hold genuinely conflicting worldviews below acute harm, **Peter Checkland's** *Soft Systems Methodology* (1981) reminds us that progress depends on **accommodation** — finding culturally feasible, systemically desirable changes rather than forcing artificial consensus.
 
 ---
 
@@ -36,7 +36,7 @@ When an economic system stops treating clean water, stable climate, human rest, 
 
 Dissolution is not retreat or contraction. Once obsolete incentives no longer pull personal, organisational, and planetary goals apart, enormous reserves of human **time, energy, attention, and resources** are freed.
 
-Individuals, problem-organised businesses, civic coalitions, and public institutions can direct their energy toward **BUMPS Big Unsolved Meaningful Problems worth Solving™** — clean energy, resilient food systems, preventive health, meaningful work in an AI era, and regenerating living ecosystems.
+Individuals, problem-organised businesses, civic coalitions, and public institutions can direct their energy towards **BUMPS Big Unsolved Meaningful Problems worth Solving™** — clean energy, resilient food systems, preventive health, meaningful work in an AI era, and regenerating living ecosystems.
 
 ---
 
@@ -57,11 +57,11 @@ Only when an organically emerging problem still persists after those paths are t
 
 ## Our Theory of Change
 
-Most economic reform stalls because it waits for top-down political conversion or moral persuasion. **BUMPONOMICS** relies on a different, empirical **theory of change** built on three compounding stages:
+Most economic reform stalls because it waits for top-down political conversion, yet superior ideas do not automatically displace entrenched incumbents either — complexity economist **W. Brian Arthur** (*Increasing Returns and Path Dependence*, 1994) showed how network lock-in can sustain inferior systems indefinitely until a coordinated tipping point shifts the basin of attraction. **BUMPONOMICS®** relies on a three-stage empirical **theory of change** (operationalised in Parts IV–V):
 
-1. **Surface Reality Where It Hurts (Micro → Meso):** Start wherever real 4D harm is felt — without waiting for permission — by making organically emerging problems, diverse perspectives, and honest multi-party **TRADE-OFFS** visible on paper or on **[the BUMPS Platform](https://www.bumps.app)**.
-2. **Out-Learn & Dissolve Through SPARRING:** Temporary problem-attractor swarms run fast, falsifiable loops — dissolving broken rules and evolving problems into lasting enablers (`+GIVE`) faster and at lower human cost than static hierarchies can patch symptoms.
-3. **Evolutionary Succession Without Central Command (Meso → Macro):** As enough households, teams, enterprises, and regions prove higher real-world viability, human attention, capital (**Marketplace of Problems**), and adaptive law migrate organically from the brittle old system to the more viable one.
+1. **Surface Reality Where It Hurts (Micro → Meso):** Start wherever escalating harm is felt — without waiting for permission — by making organically emerging problems, diverse perspectives, and hidden multi-party costs visible on paper or on **[the BUMPS® Platform](https://www.bumps.app)**.
+2. **Out-Learn & Dissolve Through Fast Iteration:** Temporary, problem-focused coalitions run rapid, falsifiable experiments — dissolving broken rules and evolving problems into lasting enablers faster and at lower human cost than static hierarchies can patch symptoms.
+3. **Pre-Competitive Tipping Coalitions (Meso → Macro):** Once households, honest enterprises, buyers, and municipalities prove higher real-world viability together, coordinated procurement, outcome-linked capital, and adaptive law break legacy lock-in and shift the wider system towards long-term viability.
 
 ---
 

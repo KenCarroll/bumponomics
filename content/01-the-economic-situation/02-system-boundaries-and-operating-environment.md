@@ -5,7 +5,7 @@ title: "1.2 System Boundaries & The Operating Environment"
 
 # 1.2 System Boundaries & The Operating Environment
 
-A simple principle guides this entire inquiry: **judge an economic system by what it actually produces in practice** — not by its textbook elegance, political promises, or stated intentions.
+A simple principle guides this entire enquiry: **judge an economic system by what it actually produces in practice** — not by its textbook elegance, political promises, or stated intentions.
 
 To understand why today's economy keeps producing unintended harm alongside remarkable abundance, we have to look at **where the system draws its boundary** — what it counts inside the ledger, and what it leaves outside in the **Operating Environment**.
 

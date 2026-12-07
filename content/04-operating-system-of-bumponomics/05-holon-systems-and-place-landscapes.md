@@ -11,7 +11,28 @@ Even when individuals steer by honest Compasses and enterprises track multi-part
 
 ---
 
-## Nested Holons: Seeing Both the Whole and the Part
+## The Situation & Problem: Wrong-Scale Interventions & Blind Maps
+
+Modern institutions repeatedly misdiagnose cross-scale problems. National ministries impose uniform templates that crush local adaptation, while isolated municipal or corporate dashboards miss upstream regional causes until crisis strikes.
+
+Mapping **WHO'S R-ARSED** explains why scale blindness endures:
+* **Suffering:** Households, neighbourhoods, and regional ecosystems absorbing cascading shocks that no single local actor caused.
+* **Orchestrating & Hindering:** Central statistical bureaus and siloed ministries that flatten place-specific reality into aggregate averages.
+* **Weaponising:** Extractive operators who exploit jurisdictional gaps between local, national, and ecological boundaries.
+
+---
+
+## Existing Options Considered — and Their Results
+
+| Existing Option | What It Gets Right | Where It Falls Short |
+| :--- | :--- | :--- |
+| **National Statistical Offices** | Consistent macro baselines for national accounts and demographics. | Averages away local lived breakdowns and arrives months or years too late for early intervention. |
+| **Smart-City & GIS Dashboards** | Rich real-time sensor and spatial data across urban infrastructure. | Top-down and technical; rarely captures multi-party human perspectives, trade-offs, or historical policy causes. |
+| **Siloed Municipal & Sector Plans** | Respects local jurisdiction and operational detail. | Blind to upstream supply chains, neighbouring towns, and shared watersheds across boundaries. |
+
+---
+
+## Why Holon Systems, BUMPSCAPES™ & Bumpstrata™ Earn Their Place
 
 Drawing on **Arthur Koestler's** concept of the **holon** (*The Ghost in the Machine*, 1967), every part of an economy is simultaneously a whole made of smaller interacting parts *and* a part inside a larger whole. A household sits inside a neighbourhood; a supplier sits inside an industry; an industry sits inside a watershed and a nation.
 
@@ -27,32 +48,28 @@ flowchart LR
   Z2 --> Z3["3. Zoom Out<br/>See the wider economy & biosphere"]
 ```
 
----
+### Place Grounding, Historical Strata & Cultural Pluralism
 
-## Observing Emergence Before Crisis Strikes
+When interacting parts produce emergent dynamics — reinforcing debt spirals, supply-chain bottlenecks, or tragedies of the commons (**Garrett Hardin**, 1968) — zooming across holon scales lets participants diagnose the structural loop rather than scapegoating individuals.
 
-When interacting parts produce emergent dynamics — reinforcing debt spirals, supply-chain bottlenecks, policy oscillations, or tragedies of the commons (**Garrett Hardin**, 1968) — zooming across holon scales lets participants diagnose the structural loop rather than scapegoating individuals trapped inside it.
-
-### Place Grounding & Multi-Scale Landscapes
-
-Economic problems do not occur in abstract spreadsheets; they occur in real streets, watersheds, industrial corridors, and regions. **BUMPONOMICS** anchors situations and systems in **real geographic places** — using privacy-preserving spatial precision so communities can see regional patterns without exposing individuals.
-
-Across cities and nations, participants navigate this multi-scale reality through **BUMPSCAPES™** (spatial problem landscapes weighted by 4D severity) and **Bumpstrata™** (layered views showing how Micro, Meso, and Macro dynamics ripple into one another — **both across scale and across time**).
+Economic problems occur in real streets, watersheds, and regions, not abstract spreadsheets. **BUMPONOMICS** anchors situations in real places through **BUMPSCAPES™** (privacy-preserving spatial problem landscapes weighted by 4D severity) and **Bumpstrata™** (layered views showing how Micro, Meso, and Macro dynamics ripple across scale and time).
 
 <figure class="editorial-figure">
   <img src="/images/bumpscape-ecosystem.jpg" alt="Editorial illustration of a Living BUMPSCAPE showing an interconnected topographic problem terrain surrounded by diverse human roles: Seekers, Communicators, Connectors, Carers, Solvers, Domain Experts, Monitors, Funders, and Visionaries." loading="lazy" />
-  <figcaption>A living <strong>BUMPSCAPE™</strong>: diverse participants view different slices of the same interconnected terrain — turning fragmented perspectives into shared situational awareness.</figcaption>
+  <figcaption>A living <strong>BUMPSCAPE</strong>: diverse participants view different slices of the same interconnected terrain — turning fragmented perspectives into shared situational awareness.</figcaption>
 </figure>
 
-Just as geological strata record how landscapes formed over millennia, **Bumpstrata™** visualises how successive generations of human actions and built solutions stack on top of one another — revealing how yesterday's solution buffers became today's new situations and second-order problems (Chapter 2.3). Inside **[the BUMPS Platform](https://www.bumps.app)**, paired with quarantined AI historical analysis, communities and researchers can generate **hypothesised causal SPARRING loops across human historical journeys** — always subject to living human and empirical scrutiny — to spot which past choices expanded living variety and which locked societies into progress traps.
+Just as geological strata record how landscapes formed over millennia, **Bumpstrata** visualises how successive generations of human actions and built solutions stack on top of one another — revealing how yesterday's solution buffers became today's stuck situations (Chapter 2.3). Inside **[the BUMPS® Platform](https://www.bumps.app)**, paired with quarantined AI historical analysis, communities and researchers can generate **hypothesised causal SPARRING loops across human historical journeys** — always subject to living human and empirical scrutiny.
+
+**Protecting Local *Mētis* & Cultural Pluralism:** Political scientist **James C. Scott** (*Seeing Like a State*, 1998) warned that universal legibility grids fail whenever they flatten *mētis* — tacit, oral, culturally situated local knowledge. **BUMPONOMICS** therefore operates strictly as a **boundary-translation interface between scales**, never replacing local *mētis*, oral governance, or kinship and gift traditions inside their own holon.
 
 > [!TIP] In Practice — Zoom In, Zoom Out
 > - **Offline (5 minutes):** For one recurring problem, draw three nested circles (*Individual/Team → Organisation/Neighbourhood → Region/Ecosystem*) and ask: *which earlier "solution" created the boundary leaking cost today?*
-> - **On [the BUMPS Platform](https://www.bumps.app):** Anchor local problems to real places so neighbourhood, enterprise, and regional patterns surface on **BUMPSCAPES™**, and use AI-assisted **Bumpstrata™** views to trace the historical causal loops behind today's stuck situations.
+> - **On [the BUMPS Platform](https://www.bumps.app):** Anchor local problems to real places so neighbourhood, enterprise, and regional patterns surface on **BUMPSCAPES**, and use AI-assisted **Bumpstrata** views to trace the historical causal loops behind today's stuck situations.
 
 With the operating system of BUMPONOMICS now in view, **[Part V — Measuring Progress](../05-measuring-progress/00-part-5-summary.md)** turns to the ultimate economic question: **how do we measure real progress, avoid progress traps, protect human sovereignty in an AI era, and navigate the open macroeconomic questions of transition?**
 
 > [!IMPORTANT] Key Takeaways
 > - **Holon Systems** connect nested scales — from households and teams to cities and watersheds — without collapsing local autonomy into top-down control.
-> - **BUMPSCAPES™** anchor problems to real places so privacy-preserving patterns surface before isolated breakdowns turn systemic.
-> - **Bumpstrata™** trace the historical causal layers behind stuck situations, revealing which old "solutions" created today's problems.
+> - **BUMPSCAPES** anchor problems to real places so privacy-preserving patterns surface before isolated breakdowns turn systemic.
+> - **Bumpstrata** trace the historical causal layers behind stuck situations, revealing which old "solutions" created today's problems.

@@ -41,15 +41,15 @@ Economists and institutions have already built serious alternatives to GDP. Each
 
 In any living system — a forest, a neighbourhood, a skilled workforce, or a resilient regional economy — long-term viability depends on **variety**: the range of healthy options, capabilities, biological diversity, and adaptive pathways available when shocks arrive. As cybernetician **W. Ross Ashby** established in his *Law of Requisite Variety* (*An Introduction to Cybernetics*, 1956), a system can only stay stable in a changing world if its internal adaptive variety matches the variety of disturbances it faces.
 
-Crucially, **GIVE** distinguishes **functional, living variety** (adaptive biological, social, and skill diversity per unit of material throughput) from **entropic or non-living variety** (bureaucratic bloat, speculative derivatives, or rigid solution buffers that destroy living biological variety to buy short-term predictability — the evolutionary error introduced in Chapter 2.3).
+Crucially, **GIVE** is not a single composite ratio to be gamed by trading away ecology for abstract skill counts. It operates as a **two-part viability check**: (1) staying strictly inside hard, non-tradable biophysical ceilings, while (2) expanding **functional, living variety** (adaptive biological, social, and skill options) rather than **entropic non-living variety** (bureaucratic bloat, speculative derivatives, or brittle solution buffers — Chapter 2.3).
 
 * **Positive Progress (+GIVE):** An economic move improves individual and collective States-of-Beings *while expanding* functional future options, resilience, and living variety.
 * **Negative Progress (-GIVE):** A move produces a short-term local gain by narrowing future options, stripping away resilience, or depleting the ecological and social base everyone depends on.
 
 ### Three Guardrails That Separate GIVE from Top-Down Indices
 
-1. **A Distributed Viability Check — Never a Central Planner's Dashboard:** Unlike GDP, HDI, or GPI, **GIVE** is not a single top-down number calculated by a central bureau to dictate what citizens must produce. Individuals, enterprises, and communities steer by their own **self-authored Compasses** (*Direction, Anti-Direction, Boundary*). **GIVE** operates as a **distributed viability check** across local multi-party TRADE-OFFS ledgers — alerting participants via leading stock-and-flow indicators (early biophysical and social depletion signals, even where full system lag exists) when a local move is quietly hollowing out the shared environment they rely on.
-2. **Variety Within Absolute Biophysical Caps:** Expanding living variety does **not** mean consuming ever more physical matter or energy. A regenerative watershed, circular product, or deeper local skill base expands variety while reducing depletion — and because efficiency gains alone can trigger higher total consumption (**Jevons Paradox**), hard absolute biophysical caps (including digital and AI energy footprints) act as non-negotiable **Boundaries**, not tradable preferences.
+1. **A Distributed Viability Check — Never a Central Planner's Dashboard:** Unlike GDP, HDI, or GPI, **GIVE** is not a top-down number calculated by a central bureau to dictate production. Individuals, enterprises, and communities steer by **self-authored Compasses** (*Direction, Anti-Direction, Boundary*), while **GIVE** acts as a distributed check across local **TRADE-OFFS** ledgers — flagging early biophysical and social depletion before lag hides collapse.
+2. **Variety Within Absolute Biophysical Caps:** Expanding living variety does **not** mean consuming ever more physical matter or energy. A regenerative watershed, circular product, or deeper local skill base expands variety while reducing depletion — and because efficiency gains alone can trigger higher total consumption (**Jevons Paradox**, **William Stanley Jevons**, *The Coal Question*, 1865), hard absolute biophysical caps (including digital and AI energy footprints) act as non-negotiable **Boundaries**, not tradable preferences.
 3. **Defending Against Metric Gaming (Goodhart's Law):** Economist **Charles Goodhart** warned in 1975 that statistical regularities collapse under control pressure — distilled by anthropologist **Marilyn Strathern** (1997) as *"when a measure becomes a target, it ceases to be a good measure."* To stop greenwashing `+GIVE`, viability attestations rely on physical boundary units (water quality, soil carbon, worker retention, ecological diversity) verified across multiple affected perspectives.
 
 ---
@@ -72,7 +72,7 @@ By pairing local **Compasses** with honest multi-party **TRADE-OFFS** and **+GIV
 
 > [!TIP] In Practice — Run a +GIVE Check
 > - **Offline (2 minutes):** Ask of any "win": *Did this expand future options and resilience (+GIVE), or did it create a hidden dependency that narrows choices later (-GIVE)?*
-> - **On [the BUMPS Platform](https://www.bumps.app):** Pair multi-party Reviews with physical boundary indicators so local progress traps trigger early warnings before lock-in.
+> - **On [the BUMPS® Platform](https://www.bumps.app):** Pair multi-party Reviews with physical boundary indicators so local progress traps trigger early warnings before lock-in.
 
 > [!IMPORTANT] Key Takeaways
 > - **GIVE** (*Gross Increased Variety of Environment*) is a distributed viability check asking whether our actions widen or narrow future living options.

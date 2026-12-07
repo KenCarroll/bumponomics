@@ -51,7 +51,7 @@ title: "Table of Contents"
 
 ### <BumpsIcon name="playbook" :size="20" /> [Part VI — The Pragmatic Playbook](./06-the-pragmatic-playbook/00-part-6-summary.md)
 * **[6.1 A Worked Example End-to-End](./06-the-pragmatic-playbook/01-a-worked-example-end-to-end.md):** Walking a transparently illustrative everyday problem through every step of BUMPONOMICS — from raw Situation and 4Ds to SPARRING, TRADE-OFFS, Swarms, and +GIVE.
-* **[6.2 The 90-Day Adoption Playbook](./06-the-pragmatic-playbook/02-the-90-day-adoption-playbook.md):** Concrete Day 1, 30-day, and 90-day moves across Micro, Meso, and Macro scales — bridging offline habits on paper to collaborative transformation on **[the BUMPS Platform](https://www.bumps.app)**.
+* **[6.2 The 90-Day Adoption Playbook](./06-the-pragmatic-playbook/02-the-90-day-adoption-playbook.md):** Concrete Day 1, 30-day, and 90-day moves across Micro, Meso, and Macro scales — bridging offline habits on paper to collaborative transformation on **[the BUMPS® Platform](https://www.bumps.app)**.
 
 ---
 

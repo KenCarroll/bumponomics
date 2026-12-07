@@ -7,11 +7,11 @@
 ## Stage 1 — Author & Developmental Editor *(Architecture, Pacing & Separation of Concerns)*
 * **Core Question:** *Does this chapter own ONE clear concern, appear at the right moment in the book's arc, and earn its conclusions?*
 * **Mandatory Checks:**
-  1. **Bookend Discipline:** Maintain clean separation between Landing Page (`/`), pure Table of Contents (`/contents`), **Introduction** (`/introduction`), Parts I–V, and **Conclusion & Next Steps** (`/conclusion`).
+  1. **Bookend Discipline:** Maintain clean separation between Landing Page (`/`), pure Table of Contents (`/contents`), **Introduction** (`/introduction`), Parts I–VI, and **Conclusion & Next Steps** (`/conclusion`).
   2. **Diagnosis → Audit → Solution Separation:**
      - **Parts I & II (Diagnosis):** Pure real-world situations, boundaries, actors, and problems — **zero premature BUMPS ontology**.
      - **Part III (Historical Audit & Transition):** Audit past economic schools, introduce **WHO'S R-ARSED**, and establish *Dissolve to Solve*.
-     - **Parts IV & V (The BUMPONOMICS® Solution):** Introduce and earn every BUMPS® mechanism (*4Ds & Proof-of-Problem, SPARRING, TRADE-OFFS, Compasses/Swarms/Holons, GIVE, Human Sovereignty*).
+     - **Parts IV, V & VI (The BUMPONOMICS® Solution, Progress & Playbook):** Introduce and earn every BUMPS® mechanism (*4Ds & Proof-of-Problem, SPARRING, TRADE-OFFS, Compasses/Swarms/Holons, GIVE, Human Sovereignty*) and ground them in worked examples and a 90-day adoption playbook.
   3. **SPARRING Chapter Framing (Earn Every Solution):** Never assert a BUMPONOMICS® mechanism top-down. Frame every proposed solution through SPARRING itself: *(a) concrete Situation & Problem (+ WHO'S ARSED) → (b) Existing real-world options & their results → (c) Why the BUMPONOMICS® solution earns its place*.
   4. **Cognitive Load Gate (Miller 1956 / Cowan 2001):** One chapter = one plain-sentence concern; 3–5 `##` sections (hard ceiling 7); max 3 new terms per page; max 7 items in any unbroken list (convert larger sets to scannable tables); target 450–900 words (warn `> 1,100`); max 120 words per prose paragraph.
 
@@ -22,17 +22,23 @@
 * **Panel A — 6-School Economist Panel:**
   1. **Neoclassical / Micro** — Tests price signals, scarcity, incentives, and transition stability.
   2. **Keynesian / Macro** — Tests aggregate demand, fiscal/monetary realism, and jobs during transition.
-  3. **Austrian / Complexity** — Tests dispersed local knowledge (Hayek), avoiding central-planner arrogance, and emergence.
+  3. **Austrian** — Tests dispersed local knowledge (Hayek), avoiding central-planner arrogance, and spontaneous order.
   4. **Institutional / Commons (Ostrom)** — Tests polycentric governance, property/usage rights, and collective-action realism.
   5. **Ecological** — Tests hard biophysical carrying-capacity limits and rejects infinite material throughput.
   6. **Behavioural** — Tests real human heuristics, loss sensitivity, fairness, reciprocity, and cognitive bandwidth.
 * **Panel B — Cross-Domain Specialist Panel:**
-  1. **Systems Scientist & Cybernetician** *(Ashby, Meadows, Koestler)* — Tests Requisite Variety (`GIVE`), feedback delays, holon emergence, and non-circularity.
-  2. **Political Scientist & Governance / Legal Practitioner** — Tests how polycentric rules, blocking rights, and multi-party fairness survive capture, lobbying, and polarization.
-  3. **Cognitive / Organizational Psychologist** — Tests whether busy humans can actually run `SPARRING` and `TRADE-OFFS` on a Tuesday afternoon without abandonment.
-  4. **AI / Sociotechnical Safety Reviewer** — Tests Human Sovereignty guardrails against algorithmic nudging, metric gaming (Goodhart's Law), and privacy de-anonymization.
-* **Panel C — Skeptical Practitioner & Everyday Citizen *(The "So What?" Test)*:**
-  - Tests every chapter through a working entrepreneur, frontline employee, and household parent asking: *"How does this help me survive next quarter without going broke while competitors cut corners?"*
+  1. **Cybernetician** *(Ashby, Beer, Koestler)* — Tests Requisite Variety (`GIVE`), Viable System Model (VSM) vs. Viable Economic Model (VEM) recursion, feedback control, and holon emergence.
+  2. **Soft-Systems Thinker** *(Ackoff, Checkland, Senge, Meadows)* — Tests purposeful human systems, problem dissolution (*Dissolve to Solve*), mental models, leverage points, and unintended second-order effects.
+  3. **Complexity Scientist** *(Arthur, Kauffman, Snowden)* — Tests non-linear tipping points, path dependence, lock-in, fitness landscapes, Cynefin domain transitions, and emergent Swarm failure modes.
+  4. **Political Scientist & Governance / Legal Practitioner** — Tests how polycentric rules, blocking rights, tort/contract liability, and multi-party fairness survive capture, lobbying, and polarization.
+  5. **Economic Historian & Anthropologist** *(Polanyi, Scott)* — Tests civilisational transitions, cultural pluralism, and *"Seeing Like a State"* legibility traps against a universal coordination grammar.
+  6. **Cognitive / Organizational Psychologist** — Tests whether busy humans can actually run `SPARRING` and `TRADE-OFFS` on a Tuesday afternoon without abandonment or acronym fatigue.
+  7. **AI / Sociotechnical Safety Reviewer** — Tests Human Sovereignty guardrails against algorithmic nudging, metric gaming (Goodhart's Law), Sybil attacks, and small-team privacy de-anonymization.
+* **Panel C — Skeptical Practitioners, Decision-Makers & Everyday Citizens *(The "So What?" Test)*:**
+  1. **Working SME Entrepreneur, Frontline Employee & Household Parent** — Asks: *"How does this help me survive next quarter without going broke while competitors cut corners?"*
+  2. **Practising Politician *(Elected Mayor, MP, or Minister)*** — Asks: *"How do I champion this inside a 4-year election cycle, get Treasury sign-off, survive hostile media, and not lose my seat before long-term `+GIVE` payoffs arrive?"*
+  3. **Institutional Financier & Pension Fund Trustee** — Asks: *"I have a fiduciary duty to pay 400,000 retirees in 2045; if perpetual equities shrink, what exact investable instrument replaces them?"*
+  4. **Trade Union / Works Council Representative** — Asks: *"How are workers protected from retaliation, unpaid civic labour, or layoffs disguised as the 4D Consequence Test?"*
 * **Mandatory External Attribution & Zero Fabrication Law:**
   - Never invent origin stories, personal anecdotes, statistics, timeframes, or policy prescriptions. Hold explicit placeholders for verbatim author stories (pine staircase, Dutch Works Councils / WOR, Broadband Forum).
   - Never present an internal model weighting convention (such as the illustrative `1×–8×` 4Ds scale) as an empirical measurement.

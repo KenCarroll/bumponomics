@@ -46,6 +46,13 @@ function handleGlobalClick(e) {
   }
 }
 
+function handleGlobalKeydown(e) {
+  if (e.key === 'Escape') {
+    if (isDrawerOpen.value) isDrawerOpen.value = false
+    if (isRightDrawerOpen.value) isRightDrawerOpen.value = false
+  }
+}
+
 function annotateResponsiveTables() {
   if (typeof document === 'undefined') return
   document.querySelectorAll('.vp-doc table').forEach((table) => {
@@ -81,11 +88,13 @@ onMounted(() => {
 
   window.addEventListener('open-drawer', openDrawer)
   window.addEventListener('click', handleGlobalClick)
+  window.addEventListener('keydown', handleGlobalKeydown)
 })
 
 onUnmounted(() => {
   window.removeEventListener('open-drawer', openDrawer)
   window.removeEventListener('click', handleGlobalClick)
+  window.removeEventListener('keydown', handleGlobalKeydown)
 })
 
 function isActive(link) {

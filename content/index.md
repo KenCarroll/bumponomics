@@ -9,13 +9,13 @@ layout: home
 hero:
   name: "BUMPONOMICS®"
   text: "An Economy That Works for Life."
-  tagline: "A new economic theory and pragmatic playbook for real change — turning today's problems into lasting progress, powered in practice by <a href=\"https://www.bumps.app\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"hero-inline-link\">the BUMPS® Platform</a>."
+  tagline: "A new economic theory and pragmatic playbook for real change — turning today's real-world problems into lasting progress."
   image:
     src: /bumps-logo.svg
     alt: BUMPS Logo
   actions:
     - theme: brand
-      text: Enter →
+      text: Read the Book →
       link: /introduction
 ---
 
@@ -88,24 +88,25 @@ hero:
     </div>
   </div>
 </div>
+</section>
 
 <section class="reality-section">
   <div class="section-eyebrow">FROM THEORY TO REALITY</div>
-  <h2 class="section-heading">Transforming Theory into Reality</h2>
+  <h2 class="section-heading">Already Being Tested in the Real World</h2>
   <p class="section-lead">
-    This open online book lays out the economic foundations and theory of change behind BUMPONOMICS. To put those ideas to the test, the thinking has already been translated into a live Problem Transformation Network — enabling individuals and organisations to test it against real-world <strong>Situations, Problems, Actions, and Results</strong> across <strong>Micro, Meso, and Macro</strong> scales.
+    This open online book sets out the economic theory and playbook behind BUMPONOMICS. To put those ideas under real pressure, the methodology is already running as a live Problem Transformation Network on <strong>the BUMPS® Platform</strong>.
   </p>
   <div class="reality-actions">
-    <a class="reality-btn reality-btn-primary" href="/introduction">Start Reading →</a>
-    <a class="reality-btn reality-btn-alt" href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">Visit BUMPS ↗</a>
+    <a class="reality-btn reality-btn-primary" href="/contents">Browse Table of Contents →</a>
+    <a class="reality-btn reality-btn-alt" href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">Explore the BUMPS® Platform ↗</a>
   </div>
-</section>
 </section>
 
 </div>
 
 <style>
 .VPHero {
+  padding-top: calc(var(--vp-nav-height) + var(--vp-layout-top-height, 0px) + 28px) !important;
   padding-bottom: 24px !important;
 }
 
@@ -462,6 +463,22 @@ hero:
 }
 
 @media (max-width: 639px) {
+  .VPHero {
+    padding-top: calc(var(--vp-nav-height) + var(--vp-layout-top-height, 0px) + 20px) !important;
+  }
+  .VPHero .image {
+    margin: 0 auto 12px !important;
+  }
+  .VPHero .image-container {
+    width: 140px !important;
+    height: 140px !important;
+    margin: 0 auto !important;
+    transform: none !important;
+  }
+  .VPHero .image-src {
+    max-width: 136px !important;
+    max-height: 136px !important;
+  }
   .VPHero .name {
     font-size: clamp(30px, 9.5vw, 44px) !important;
     line-height: 1.1 !important;

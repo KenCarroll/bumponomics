@@ -12,7 +12,7 @@ title: "Part VI — The Pragmatic Playbook"
 
 An economic theory only earns its keep when ordinary people, teams, enterprises, and communities can pick it up on a Monday morning and use it to change a real situation.
 
-Because **BUMPONOMICS®** is designed as a **pragmatic playbook for real change** — and has already been translated into a working Problem Transformation Network (social network) on **[the BUMPS Platform](https://www.bumps.app)** — Part VI moves from architecture to hands-on execution.
+Because **BUMPONOMICS®** is designed as a **pragmatic playbook for real change** — and has already been translated into a working Problem Transformation Network (social network) on **[the BUMPS® Platform](https://www.bumps.app)** — Part VI moves from architecture to hands-on execution.
 
 > [!NOTE] Illustrative Scenarios vs. Live Real-World Cases
 > To stay strictly honest and avoid inventing retrospective case statistics, this Part uses **transparently illustrative everyday scenarios** to show how every mechanism connects in practice. Live, corroborated real-world use-cases will be captured openly inside **[the BUMPS Platform](https://www.bumps.app)** as communities and organisations put the network to work.

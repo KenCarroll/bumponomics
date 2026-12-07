@@ -92,7 +92,7 @@ For a working enterprise asking *"how does this help next quarter?"*, TRADE-OFFS
 
 > [!TIP] In Practice — Audit One Decision
 > - **Offline (5 minutes):** Score your next commitment across **TRADE** and **OFFS** for *Self, Others, Shared Systems, and Living Ecosystems*.
-> - **On [the BUMPS Platform](https://www.bumps.app):** Log multi-party TRADE-OFFS transparently so stakeholders flag hidden costs early.
+> - **On [the BUMPS® Platform](https://www.bumps.app):** Log multi-party TRADE-OFFS transparently so stakeholders flag hidden costs early.
 
 > [!IMPORTANT] Key Takeaways
 > - **TRADE-OFFS** keeps money inside *Resources* and weighs five inputs against four living outcomes.
