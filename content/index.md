@@ -1,7 +1,7 @@
 ---
 id: 3c889597-fdeb-4e10-ae8c-9c1d0f520b50
 title: "BUMPONOMICS® — An Economy That Works for Life"
-description: "A new economic theory and pragmatic playbook for real change — turning today's problems into lasting progress, powered in practice by the BUMPS® Platform."
+description: "A new direction for economics and a pragmatic playbook for real change — turning today's real-world problems into viable progress."
 order: 0
 status: active
 layout: home
@@ -9,7 +9,7 @@ layout: home
 hero:
   name: "BUMPONOMICS®"
   text: "An Economy That Works for Life."
-  tagline: "A new economic theory and pragmatic playbook for real change — turning today's real-world problems into lasting progress."
+  tagline: "A new direction for economics and a pragmatic playbook for real change — turning today's real-world problems into viable progress."
   image:
     src: /bumps-logo.svg
     alt: BUMPS Logo

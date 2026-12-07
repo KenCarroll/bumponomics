@@ -11,7 +11,7 @@ Today's dominant economic system serves its own expansion — measured primarily
 
 That leaves a practical, demanding question: **how do we steer economics towards long-term viability so that it works for living systems — and endures for our lifetimes?**
 
-**BUMPONOMICS®** is both a new economic theory and a **pragmatic playbook for real change**, beginning from a simpler, more demanding premise:
+**BUMPONOMICS®** is both **a new direction for economics** and a **pragmatic playbook for real change**, beginning from a simpler, more demanding premise:
 
 > **An economic system must be aligned with our individual and collective States-of-Beings — including the States-of-Beings of our operating environment.**
 

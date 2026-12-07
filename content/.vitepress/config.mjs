@@ -104,11 +104,11 @@ export default withPwa(defineConfig({
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:site_name', content: 'BUMPONOMICS®' }],
     ['meta', { property: 'og:title', content: 'BUMPONOMICS® — An Economy That Works for Life' }],
-    ['meta', { property: 'og:description', content: 'A new economic theory and pragmatic playbook for real change — turning today\'s problems into lasting progress, powered in practice by the BUMPS® Platform.' }],
+    ['meta', { property: 'og:description', content: 'A new direction for economics and a pragmatic playbook for real change — turning today\'s real-world problems into viable progress.' }],
     ['meta', { property: 'og:image', content: 'https://www.bumponomics.com/pwa-512x512.png' }],
     ['meta', { name: 'twitter:card', content: 'summary' }],
     ['meta', { name: 'twitter:title', content: 'BUMPONOMICS® — An Economy That Works for Life' }],
-    ['meta', { name: 'twitter:description', content: 'A new economic theory and pragmatic playbook for real change — powered in practice by the BUMPS® Platform.' }]
+    ['meta', { name: 'twitter:description', content: 'A new direction for economics and a pragmatic playbook for real change — turning today\'s real-world problems into viable progress.' }]
   ],
   markdown: {
     math: true,
