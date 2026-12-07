@@ -37,6 +37,8 @@ Modern corporate culture often softens the word *problem* into *"challenge"*. Th
 
 Consider climbing a mountain. For most people, climbing a mountain is a **challenge** — an optional test chosen freely. Yet if you are halfway up that mountain and a storm rolls in, your gear fails, or someone is injured, you no longer have a challenge. You have a **problem**.
 
+Why do so many individuals and organisations still reach for the word *"challenge"*? Because polite language hides all sorts of bad behaviour. Mention **problems**, and a room quickly turns uncomfortable — **because real problems demand honesty**, opening a line of questioning that cuts to the real meaning of things and often leads straight to uncomfortable truths.
+
 The practical test is simple: ***What happens to you, your organisation, or your environment if this is left unaddressed?*** If the answer is real harm or decline, call it a problem.
 
 ---

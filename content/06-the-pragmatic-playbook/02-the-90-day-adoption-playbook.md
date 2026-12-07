@@ -7,6 +7,9 @@ title: "6.2 The 90-Day Adoption Playbook"
 
 Real economic change does not wait for a global treaty. Putting our **[Theory of Change](../03-transforming-economic-theory/03-the-dual-dynamic.md#our-theory-of-change)** into daily motion, it starts wherever a person, team, or community refuses to keep funding a broken loop — and scales only as fast as real results earn trust.
 
+> [!NOTE] From the Field — The Biggest Surprise in Building BUMPS®
+> Across ten years of taking the BUMPS® platform from concept to reality, the single biggest surprise was discovering that **individuals (Micro), businesses and organisations (Meso), and societal institutions (Macro) are simply not problem-transforming.** Problems exist everywhere, hiding in plain sight — we simply cannot seem to see them, **yet they define everything we do.** Treated as a negative stigma or almost *"not a thing"*, most people and organisations genuinely lack any practical method for dealing with them. That is why adoption must begin with a simple, stigma-free habit on paper before touching software.
+
 This playbook breaks adoption into **three practical horizons** across Micro, Meso, and Macro scales.
 
 ---
