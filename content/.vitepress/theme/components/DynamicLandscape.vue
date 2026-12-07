@@ -5,7 +5,8 @@ import { useData } from 'vitepress'
 const { isDark } = useData()
 const canvasRef = ref(null)
 const isPlaying = ref(true)
-const phaseLabel = ref('Swarm converging on active problem peak')
+const multiMode = ref(true)
+const phaseLabel = ref('3 dynamic peaks — actors dividing and uniting into swarms')
 
 let rafId = null
 let resizeObs = null
@@ -13,37 +14,62 @@ let simTime = 0
 let lastTs = 0
 let manualPeak = null
 
-const GRID = 26
-const AGENT_COUNT = 95
+const GRID = 28
+const AGENT_COUNT = 128
+
+const SWARM_COLORS_LIGHT = ['#1d63c6', '#0f766e', '#b45309', '#be123c']
+const SWARM_COLORS_DARK = ['#60a5fa', '#2dd4bf', '#fbbf24', '#fb7185']
 
 const agents = Array.from({ length: AGENT_COUNT }, (_, i) => {
   const angle = (i / AGENT_COUNT) * Math.PI * 2
-  const r = 0.15 + (i % 7) * 0.055
+  const r = 0.14 + (i % 8) * 0.048
   return {
     x: 0.5 + Math.cos(angle) * r,
     y: 0.5 + Math.sin(angle) * r,
     vx: (Math.random() - 0.5) * 0.004,
-    vy: (Math.random() - 0.5) * 0.004
+    vy: (Math.random() - 0.5) * 0.004,
+    cluster: i % 3
   }
 })
 
 function getPeaks(t) {
-  const cycle = t * 0.22
-  const p1Strength = Math.max(0, Math.sin(cycle))
-  const p2Strength = Math.max(0, Math.sin(cycle + Math.PI * 0.78))
+  const c = t * 0.24
+  if (!multiMode.value) {
+    const p1 = {
+      id: 0,
+      x: 0.5 + 0.22 * Math.cos(c * 0.55),
+      y: 0.5 + 0.2 * Math.sin(c * 0.42),
+      h: 0.35 + 0.72 * (0.5 + 0.5 * Math.sin(c)),
+      sigma: 0.165
+    }
+    const list = [p1]
+    if (manualPeak && manualPeak.h > 0.04) list.push(manualPeak)
+    return list
+  }
+
+  // Three staggered dynamic peaks that rise, drift, dissolve, and pull actors into shifting swarms
   const p1 = {
-    x: 0.34 + 0.16 * Math.cos(cycle * 0.45),
-    y: 0.38 + 0.18 * Math.sin(cycle * 0.35),
-    h: 0.25 + 0.75 * p1Strength,
-    sigma: 0.155
+    id: 0,
+    x: 0.27 + 0.11 * Math.cos(c * 0.52),
+    y: 0.34 + 0.12 * Math.sin(c * 0.41),
+    h: 0.12 + 0.92 * Math.max(0, Math.sin(c)),
+    sigma: 0.135
   }
   const p2 = {
-    x: 0.68 + 0.14 * Math.sin(cycle * 0.4 + 1.1),
-    y: 0.62 + 0.16 * Math.cos(cycle * 0.38 + 0.6),
-    h: 0.2 + 0.8 * p2Strength,
-    sigma: 0.15
+    id: 1,
+    x: 0.73 + 0.1 * Math.sin(c * 0.47 + 0.9),
+    y: 0.33 + 0.12 * Math.cos(c * 0.39 + 0.5),
+    h: 0.12 + 0.92 * Math.max(0, Math.sin(c + (Math.PI * 2) / 3)),
+    sigma: 0.135
   }
-  const list = [p1, p2]
+  const p3 = {
+    id: 2,
+    x: 0.5 + 0.15 * Math.cos(c * 0.44 + 2.1),
+    y: 0.73 + 0.09 * Math.sin(c * 0.5 + 1.4),
+    h: 0.12 + 0.92 * Math.max(0, Math.sin(c + (Math.PI * 4) / 3)),
+    sigma: 0.14
+  }
+  const list = [p1, p2, p3]
   if (manualPeak && manualPeak.h > 0.04) {
     list.push(manualPeak)
   }
@@ -67,7 +93,7 @@ function project(x, y, z, w, h) {
   const nx = x - 0.5
   const ny = y - 0.5
   const sx = cx + (nx - ny) * scale * 0.92
-  const sy = cy + (nx + ny) * scale * 0.46 - z * scale * 0.44
+  const sy = cy + (nx + ny) * scale * 0.46 - z * scale * 0.42
   return [sx, sy]
 }
 
@@ -92,7 +118,7 @@ function heightColor(z, dark) {
 function stepSimulation(dt, peaks) {
   const eps = 0.012
   if (manualPeak) {
-    manualPeak.h *= Math.pow(0.86, dt)
+    manualPeak.h *= Math.pow(0.88, dt)
     if (manualPeak.h < 0.04) manualPeak = null
   }
 
@@ -101,7 +127,20 @@ function stepSimulation(dt, peaks) {
     const gx = (evalHeight(a.x + eps, a.y, peaks) - evalHeight(a.x - eps, a.y, peaks)) / (2 * eps)
     const gy = (evalHeight(a.x, a.y + eps, peaks) - evalHeight(a.x, a.y - eps, peaks)) / (2 * eps)
 
-    // Boids separation & mild alignment
+    // Assign nearest strongest attractor for visual swarm tinting
+    let bestId = 0
+    let bestPull = -1
+    for (const p of peaks) {
+      const d = Math.hypot(a.x - p.x, a.y - p.y) + 0.08
+      const pull = p.h / d
+      if (pull > bestPull) {
+        bestPull = pull
+        bestId = p.id
+      }
+    }
+    a.cluster = bestId
+
+    // Boids separation & alignment
     let sepX = 0
     let sepY = 0
     let aliX = 0
@@ -113,45 +152,45 @@ function stepSimulation(dt, peaks) {
       const dx = a.x - b.x
       const dy = a.y - b.y
       const d2 = dx * dx + dy * dy
-      if (d2 > 0 && d2 < 0.0022) {
+      if (d2 > 0 && d2 < 0.0018) {
         const inv = 1 / Math.sqrt(d2)
-        sepX += dx * inv * 0.00055
-        sepY += dy * inv * 0.00055
+        sepX += dx * inv * 0.00052
+        sepY += dy * inv * 0.00052
       }
-      if (d2 < 0.012) {
+      if (d2 < 0.01) {
         aliX += b.vx
         aliY += b.vy
         near++
       }
     }
     if (near > 0) {
-      aliX = (aliX / near - a.vx) * 0.06
-      aliY = (aliY / near - a.vy) * 0.06
+      aliX = (aliX / near - a.vx) * 0.055
+      aliY = (aliY / near - a.vy) * 0.055
     }
 
-    a.vx += gx * 0.0028 * dt + sepX + aliX + (Math.random() - 0.5) * 0.0009
-    a.vy += gy * 0.0028 * dt + sepY + aliY + (Math.random() - 0.5) * 0.0009
+    a.vx += gx * 0.003 * dt + sepX + aliX + (Math.random() - 0.5) * 0.001
+    a.vy += gy * 0.003 * dt + sepY + aliY + (Math.random() - 0.5) * 0.001
 
     const speed = Math.hypot(a.vx, a.vy)
-    const maxSpeed = 0.011
+    const maxSpeed = 0.012
     if (speed > maxSpeed) {
       a.vx = (a.vx / speed) * maxSpeed
       a.vy = (a.vy / speed) * maxSpeed
     }
-    a.vx *= 0.94
-    a.vy *= 0.94
+    a.vx *= 0.93
+    a.vy *= 0.93
 
     a.x = Math.max(0.06, Math.min(0.94, a.x + a.vx * dt * 16))
     a.y = Math.max(0.06, Math.min(0.94, a.y + a.vy * dt * 16))
   }
 
-  const maxH = Math.max(...peaks.map((p) => p.h))
+  const activePeaks = peaks.filter((p) => p.h > 0.42).length
   if (manualPeak && manualPeak.h > 0.45) {
-    phaseLabel.value = 'New problem peak spawned — Swarm re-orienting'
-  } else if (maxH > 0.78) {
-    phaseLabel.value = 'Swarm converging on active problem peak'
+    phaseLabel.value = `New peak spawned (${activePeaks} active) — swarms re-aligning`
+  } else if (activePeaks >= 2) {
+    phaseLabel.value = `${activePeaks} active peaks — actors dividing into competing & parallel swarms`
   } else {
-    phaseLabel.value = 'Peak dissolving at Negligible Gains — Swarm migrating'
+    phaseLabel.value = '1 dominant peak — dispersed actors uniting into one swarm'
   }
 }
 
@@ -176,10 +215,9 @@ function drawFrame() {
   const dark = isDark.value
   const peaks = getPeaks(simTime)
 
-  // Draw isometric quads back-to-front
   const step = 1 / GRID
-  ctx.lineWidth = 0.65
-  ctx.strokeStyle = dark ? 'rgba(148, 163, 184, 0.22)' : 'rgba(29, 99, 198, 0.22)'
+  ctx.lineWidth = 0.6
+  ctx.strokeStyle = dark ? 'rgba(148, 163, 184, 0.22)' : 'rgba(29, 99, 198, 0.2)'
 
   for (let iy = 0; iy < GRID; iy++) {
     for (let ix = 0; ix < GRID; ix++) {
@@ -211,16 +249,16 @@ function drawFrame() {
     }
   }
 
-  // Draw living swarm agents on surface
+  const palette = dark ? SWARM_COLORS_DARK : SWARM_COLORS_LIGHT
   for (const a of agents) {
     const z = evalHeight(a.x, a.y, peaks)
     const [sx, sy] = project(a.x, a.y, z + 0.035, w, h)
     ctx.beginPath()
     ctx.arc(sx, sy, 2.5, 0, Math.PI * 2)
-    ctx.fillStyle = dark ? '#f8fafc' : '#0f172a'
+    ctx.fillStyle = palette[a.cluster % palette.length]
     ctx.fill()
     ctx.lineWidth = 0.9
-    ctx.strokeStyle = dark ? '#1d63c6' : '#ffffff'
+    ctx.strokeStyle = dark ? '#0f172a' : '#ffffff'
     ctx.stroke()
   }
 }
@@ -242,6 +280,10 @@ function togglePlay() {
   isPlaying.value = !isPlaying.value
 }
 
+function toggleMode() {
+  multiMode.value = !multiMode.value
+}
+
 function handleCanvasClick(e) {
   const canvas = canvasRef.value
   if (!canvas) return
@@ -254,10 +296,11 @@ function handleCanvasClick(e) {
   const nx = 0.5 * (rx + ry) + 0.5
   const ny = 0.5 * (ry - rx) + 0.5
   manualPeak = {
+    id: 3,
     x: Math.max(0.15, Math.min(0.85, nx)),
     y: Math.max(0.15, Math.min(0.85, ny)),
     h: 1.05,
-    sigma: 0.145
+    sigma: 0.14
   }
   if (!isPlaying.value) {
     isPlaying.value = true
@@ -268,7 +311,7 @@ onMounted(() => {
   const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches
   if (reduced) {
     isPlaying.value = false
-    simTime = 3.2
+    simTime = 1.6
     stepSimulation(0.05, getPeaks(simTime))
     drawFrame()
   }
@@ -286,15 +329,20 @@ onUnmounted(() => {
 </script>
 
 <template>
-  <figure class="dynamic-landscape-card" aria-label="Interactive Dynamic Problem-Attractor Fitness Landscape">
+  <figure class="dynamic-landscape-card" aria-label="Interactive Dynamic Multi-Bump Problem-Attractor Landscape">
     <div class="dl-header">
-      <div>
+      <div class="dl-title-wrap">
         <div class="dl-title">Dynamic Problem-Attractor Landscape</div>
         <div class="dl-status">{{ phaseLabel }}</div>
       </div>
-      <button type="button" class="dl-btn" @click="togglePlay">
-        {{ isPlaying ? 'Pause' : 'Play' }}
-      </button>
+      <div class="dl-controls">
+        <button type="button" class="dl-btn" @click="toggleMode" title="Switch between 3+ simultaneous bumps and 1 shifting bump">
+          {{ multiMode ? '3+ Bumps' : '1 Bump' }}
+        </button>
+        <button type="button" class="dl-btn" @click="togglePlay">
+          {{ isPlaying ? 'Pause' : 'Play' }}
+        </button>
+      </div>
     </div>
 
     <div class="dl-canvas-wrap">
@@ -302,12 +350,12 @@ onUnmounted(() => {
         ref="canvasRef"
         class="dl-canvas"
         @click="handleCanvasClick"
-        title="Click or tap anywhere on the landscape to spawn a temporary problem peak"
+        title="Click or tap anywhere on the landscape to spawn an extra problem peak"
       />
     </div>
 
     <figcaption class="dl-caption">
-      A shifting fitness landscape (<strong>Sewall Wright</strong>, 1932) paired with a living <strong>Boids Swarm</strong> (<strong>Craig Reynolds</strong>, 1987): participants converge around rising problem peaks, disperse as problems dissolve at negligible gains, and reform around new ones. <em>Click or tap anywhere on the terrain to trigger a new problem peak.</em>
+      Multiple shifting problem peaks on a dynamic fitness landscape (<strong>Sewall Wright</strong>, 1932) moving living <strong>Boids Swarms</strong> (<strong>Craig Reynolds</strong>, 1987): as three or more bumps rise and dissolve across the terrain, actors continually <strong>divide into parallel swarms</strong> or <strong>unite around dominant attractors</strong>. <em>Click or tap anywhere on the terrain to spawn a fourth peak.</em>
     </figcaption>
   </figure>
 </template>
@@ -325,9 +373,13 @@ onUnmounted(() => {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  padding: 0.85rem 1.1rem 0.6rem;
+  gap: 10px;
+  padding: 0.85rem 1.1rem 0.65rem;
   border-bottom: 1px solid var(--vp-c-divider);
+}
+
+.dl-title-wrap {
+  min-width: 0;
 }
 
 .dl-title {
@@ -343,16 +395,23 @@ onUnmounted(() => {
   margin-top: 2px;
 }
 
+.dl-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
 .dl-btn {
-  padding: 5px 14px;
+  padding: 5px 12px;
   border-radius: 999px;
   border: 1px solid var(--vp-c-divider);
   background: var(--vp-c-bg);
   color: var(--vp-c-text-1);
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   font-weight: 600;
   cursor: pointer;
-  flex-shrink: 0;
+  white-space: nowrap;
   transition: border-color 0.2s, color 0.2s;
 }
 
@@ -385,6 +444,11 @@ onUnmounted(() => {
 }
 
 @media (max-width: 599px) {
+  .dl-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
   .dl-canvas-wrap {
     aspect-ratio: 4 / 3;
     max-height: 290px;
