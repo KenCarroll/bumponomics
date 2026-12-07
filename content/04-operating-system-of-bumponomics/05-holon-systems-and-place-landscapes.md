@@ -39,6 +39,11 @@ Economic problems do not occur in abstract spreadsheets; they occur in real stre
 
 Across cities and nations, participants navigate this multi-scale reality through **BUMPSCAPES™** (spatial problem landscapes weighted by 4D severity) and **Bumpstrata™** (layered views showing how Micro, Meso, and Macro dynamics ripple into one another — **both across scale and across time**).
 
+<figure class="editorial-figure">
+  <img src="/images/bumpscape-ecosystem.jpg" alt="Editorial illustration of a Living BUMPSCAPE showing an interconnected topographic problem terrain surrounded by diverse human roles: Seekers, Communicators, Connectors, Carers, Solvers, Domain Experts, Monitors, Funders, and Visionaries." loading="lazy" />
+  <figcaption>A living <strong>BUMPSCAPE™</strong>: diverse participants view different slices of the same interconnected terrain — turning fragmented perspectives into shared situational awareness.</figcaption>
+</figure>
+
 Just as geological strata record how landscapes formed over millennia, **Bumpstrata™** visualises how successive generations of human actions and built solutions stack on top of one another — revealing how yesterday's solution buffers became today's new situations and second-order problems (Chapter 2.3). Inside **[the BUMPS Platform](https://www.bumps.app)**, paired with quarantined AI historical analysis, communities and researchers can generate **hypothesised causal SPARRING loops across human historical journeys** — always subject to living human and empirical scrutiny — to spot which past choices expanded living variety and which locked societies into progress traps.
 
 > [!TIP] In Practice — Zoom In, Zoom Out

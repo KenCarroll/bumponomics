@@ -9,6 +9,11 @@ When the internal rules of an economic system pull away from the biological, soc
 
 These breakdowns are not random accidents caused by a handful of bad actors. They are predictable structural consequences of an operating system whose primary signals reward short-term output and asset appreciation while leaving unpriced ecological and human costs outside the ledger.
 
+<figure class="editorial-figure">
+  <img src="/images/one-planet-landscape.jpg" alt="Editorial illustration titled Living on One Planet showing interconnected mountain ridges labelled Climate Change, Clean Water, Food Security, Inequality, Biodiversity Loss, Energy Security, Education, and Solutionism." loading="lazy" />
+  <figcaption>Living on one planet: our era's major breakdowns form a single interconnected landscape — none can be solved cleanly in isolation.</figcaption>
+</figure>
+
 ## Five Interlocking Breakdowns
 
 ### 1. Ecological Carrying-Capacity Breach

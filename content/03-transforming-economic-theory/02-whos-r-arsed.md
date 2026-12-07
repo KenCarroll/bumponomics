@@ -5,7 +5,7 @@ title: "3.2 Power, Incentives & WHO'S R-ARSED"
 
 # 3.2 Power, Incentives & WHO'S R-ARSED
 
-A serious economic problem rarely persists simply because society lacks the intelligence or technology to address it. In human systems, a problem often persists because **it is quietly functioning as a revenue stream, a source of leverage, or a protective routine for someone else.**
+A serious economic problem rarely persists from lack of intelligence or technology. In human systems, **a problem often persists because it is, in fact, a solution for someone else** — quietly functioning as a revenue stream, leverage, or protective routine.
 
 ---
 
@@ -60,6 +60,11 @@ Rather than labelling people as permanent heroes or villains, the **WHO'S** fram
 ### The Six Strategic Response Classes (R-ARSED)
 
 Building directly on systems theorist **Russell Ackoff's** four problem treatments (*The Art of Problem Solving*, 1978: *Absolve, Resolve, Solve, Dissolve*) and adding self-perpetuating cycles (**Revolve**) and evolutionary renewal (**Evolve**), **BUMPONOMICS** classifies every strategic move into six response classes spelling **R-ARSED**:
+
+<figure class="editorial-figure">
+  <img src="/images/whos-r-arsed.jpg" alt="Editorial illustration of WHO'S R-ARSED showing the six strategic response paths around a problem: Revolving, Absolving, Resolving, Solving, Evolving, and Dissolving." loading="lazy" />
+  <figcaption>The six strategic response paths around any problem — from walking in circles (<strong>Revolving</strong>) and sticking on bandages (<strong>Resolving</strong>) to crossing via stepping stones (<strong>Solving</strong>), building new capability (<strong>Evolving</strong>), or clearing the road entirely (<strong>Dissolving</strong>).</figcaption>
+</figure>
 
 | Class | Core Question | What It Does to the Problem |
 | :--- | :--- | :--- |

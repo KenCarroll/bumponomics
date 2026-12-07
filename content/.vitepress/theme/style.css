@@ -191,4 +191,29 @@ body {
   }
 }
 
+/* Editorial illustrations (crisp light frame on both light and dark themes) */
+.vp-doc .editorial-figure {
+  margin: 1.5rem 0;
+  padding: 12px;
+  border-radius: 14px;
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg-soft);
+}
+
+.vp-doc .editorial-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.vp-doc .editorial-figure figcaption {
+  margin-top: 10px;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--vp-c-text-2);
+  text-align: center;
+}
+
 

@@ -13,6 +13,11 @@ In nature, living organisms do not treat environmental strain as a mistake. A tr
 
 > **"Problems act as a societal magnetism — drawing us together to coordinate, collaborate, and cooperate, or pushing us apart to compete. Because these magnetic fields of tension compel us to act, they determine our progress."**
 
+<figure class="editorial-figure">
+  <img src="/images/five-p-cycle.jpg" alt="Editorial illustration of the 5-P living economic cycle: People form Partnerships, Partnerships produce Products, Products change the Planet, Planet creates Problems, and Problems move People." loading="lazy" />
+  <figcaption>The living cycle of human action: <strong>People</strong> form <strong>Partnerships</strong> to produce <strong>Products</strong> that change the <strong>Planet</strong>, creating new <strong>Problems</strong> that move <strong>People</strong> to adapt again.</figcaption>
+</figure>
+
 Yet look around modern society and run four simple tests:
 1. Walk into any bookshop and ask for their section on **problem solving**.
 2. Ask any child what problem-solving skills or tools they are being taught at school.
