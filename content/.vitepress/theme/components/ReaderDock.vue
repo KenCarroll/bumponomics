@@ -231,8 +231,8 @@ onUnmounted(() => {
       </div>
 
       <div class="dock-inner">
-        <!-- Left: Previous chapter -->
-        <div class="dock-side dock-left">
+        <!-- Left zone: Book pagination (Prev · Page · Next) -->
+        <div class="dock-group dock-nav-group">
           <a
             v-if="prevPage"
             :href="prevPage.link"
@@ -251,10 +251,7 @@ onUnmounted(() => {
             </svg>
             <span class="dock-nav-label">Prev</span>
           </span>
-        </div>
 
-        <!-- Centre: Page counter + Audio + Bookmark + Discussions -->
-        <div class="dock-center">
           <button
             v-if="currentIndex >= 0"
             type="button"
@@ -266,8 +263,28 @@ onUnmounted(() => {
             {{ currentIndex + 1 }} <span class="dock-page-sep">/</span> {{ bookPages.length }}
           </button>
 
-          <span v-if="currentIndex >= 0" class="dock-divider" aria-hidden="true"></span>
+          <a
+            v-if="nextPage"
+            :href="nextPage.link"
+            class="dock-nav-btn"
+            :title="`Next: ${nextPage.text}`"
+            aria-label="Next chapter"
+          >
+            <span class="dock-nav-label">Next</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </a>
+          <span v-else class="dock-nav-btn is-disabled" aria-disabled="true">
+            <span class="dock-nav-label">Next</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </span>
+        </div>
 
+        <!-- Right zone: Reader tools (Audio · Bookmark · Discussions) -->
+        <div class="dock-group dock-tools-group">
           <template v-if="supported">
             <button
               type="button"
@@ -314,8 +331,6 @@ onUnmounted(() => {
             </button>
           </template>
 
-          <span class="dock-divider" aria-hidden="true"></span>
-
           <BookmarkButton />
 
           <button
@@ -329,28 +344,6 @@ onUnmounted(() => {
               <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
             </svg>
           </button>
-        </div>
-
-        <!-- Right: Next chapter -->
-        <div class="dock-side dock-right">
-          <a
-            v-if="nextPage"
-            :href="nextPage.link"
-            class="dock-nav-btn"
-            :title="`Next: ${nextPage.text}`"
-            aria-label="Next chapter"
-          >
-            <span class="dock-nav-label">Next</span>
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <polyline points="9 18 15 12 9 6" />
-            </svg>
-          </a>
-          <span v-else class="dock-nav-btn is-disabled" aria-disabled="true">
-            <span class="dock-nav-label">Next</span>
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <polyline points="9 18 15 12 9 6" />
-            </svg>
-          </span>
         </div>
       </div>
     </nav>
@@ -394,30 +387,24 @@ onUnmounted(() => {
   max-width: 960px;
   height: 52px;
   margin: 0 auto;
-  padding: 0 16px;
+  padding: 0 20px;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 16px;
+}
+
+.dock-group {
+  display: flex;
+  align-items: center;
+}
+
+.dock-nav-group {
   gap: 8px;
 }
 
-.dock-side {
-  display: flex;
-  align-items: center;
-  flex-shrink: 0;
-  min-width: 76px;
-}
-
-.dock-right {
-  justify-content: flex-end;
-}
-
-.dock-center {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  min-width: 0;
+.dock-tools-group {
+  gap: 12px;
 }
 
 .dock-nav-btn {
@@ -532,12 +519,16 @@ onUnmounted(() => {
     display: none;
   }
 
-  .dock-side {
-    min-width: 38px;
+  .dock-inner {
+    padding: 0 12px;
   }
 
-  .dock-inner {
-    padding: 0 8px;
+  .dock-nav-group {
+    gap: 4px;
+  }
+
+  .dock-tools-group {
+    gap: 8px;
   }
 
   .dock-icon-btn,
