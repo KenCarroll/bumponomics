@@ -11,6 +11,18 @@ Its purpose is straightforward: to explore practical options for a more viable, 
 
 ---
 
+## Where This Began
+
+*BUMPS®* — and the economic theory that grew out of it — was conceived not in a boardroom or an academic seminar, but in the quiet space of family.
+
+The catalyst came whilst Ken Carroll was **parenting his two young children and recovering from a cancer operation**, raising a family abroad and navigating health, language, work, and everyday life far from extended family. Watching two young lives adapt to their environment brought a sharp awareness of how every person's progress — and every society's progress — depends on how well it meets the obstacles in its path.
+
+Through everyday play and problem-solving with his children, a simple spatial insight took hold: *a bump is only a bump if it lies directly in our path; if we change our course, the obstacle ceases to exist for us.* That small observation sparked years of enquiry across systems thinking and complexity theory — guided by a single enduring aim: to **"problem-solve problem solving"**, turning problems from hidden sources of frustration into stepping stones for shared progress.
+
+Read the full origin story on **[Our Journey at www.bumps.app](https://www.bumps.app/about)**.
+
+---
+
 ## Three Pillars of Bumpconductor B.V.
 
 **Bumpconductor B.V.** develops three complementary initiatives built around problem transformation. Learn more at **[www.bumpconductor.com](https://www.bumpconductor.com)**.
