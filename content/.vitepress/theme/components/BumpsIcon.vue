@@ -92,7 +92,12 @@ const MDI_MAP = {
   revolve: mdiRotate3dVariant
 }
 
-const isBrandProblemMark = computed(() => props.name === 'problem')
+const customBrandImg = computed(() => {
+  if (props.name === 'problem') return '/bumps-logo.svg'
+  if (props.name === 'hiAiChat') return '/chat-hi-ai.svg'
+  return ''
+})
+const invertInDark = computed(() => props.name === 'problem')
 const pathData = computed(() => MDI_MAP[props.name] || mdiCompassOutline)
 const px = computed(() => (typeof props.size === 'number' ? `${props.size}px` : props.size))
 </script>
@@ -101,11 +106,12 @@ const px = computed(() => (typeof props.size === 'number' ? `${props.size}px` : 
   <div v-if="eyebrow" class="bumps-eyebrow">
     <span class="bumps-icon-wrap" aria-hidden="true">
       <img
-        v-if="isBrandProblemMark"
-        src="/bumps-logo.svg"
+        v-if="customBrandImg"
+        :src="customBrandImg"
         alt=""
         class="bumps-brand-mark"
-        style="width: 16px; height: 16px"
+        :class="{ 'invert-dark': invertInDark }"
+        style="width: 18px; height: 18px"
       />
       <svg
         v-else
@@ -129,10 +135,11 @@ const px = computed(() => (typeof props.size === 'number' ? `${props.size}px` : 
     :aria-hidden="!label"
   >
     <img
-      v-if="isBrandProblemMark"
-      src="/bumps-logo.svg"
+      v-if="customBrandImg"
+      :src="customBrandImg"
       alt=""
       class="bumps-brand-mark"
+      :class="{ 'invert-dark': invertInDark }"
       :style="{ width: px, height: px }"
     />
     <svg
@@ -173,7 +180,7 @@ const px = computed(() => (typeof props.size === 'number' ? `${props.size}px` : 
   display: block;
 }
 
-.dark .bumps-brand-mark {
+.dark .bumps-brand-mark.invert-dark {
   filter: invert(1) brightness(1.1);
 }
 

@@ -3,7 +3,7 @@ layout: doc
 title: "5.2 Human Sovereignty in an AI Economy"
 ---
 
-<BumpsIcon name="sovereignty" eyebrow="Part V · Human Sovereignty" />
+<BumpsIcon name="hiAiChat" eyebrow="Part V · Human Intelligence (HI) Over AI" />
 
 # 5.2 Human Sovereignty in an AI Economy
 
@@ -40,7 +40,12 @@ Plug artificial intelligence into a **self-correcting, problem-transforming econ
 
 Artificial intelligence excels at pattern recognition across complexity that overwhelms human working memory: clustering thousands of citizen perspectives across a city, scanning macro trends across regions, checking multi-party TRADE-OFFS consistency, flagging hidden progress traps early, and **running historical analysis to generate hypothesised causal SPARRING loops and Bumpstrata™ layers across human journeys** (always subject to living human and empirical scrutiny).
 
-Yet standalone **Large Language Models (LLMs)** carry a hidden structural flaw: by compressing diverse voices into a single statistical average, they flatten nuance, mask dissent, and manufacture synthetic consensus. **BUMPONOMICS** therefore shifts the architecture from isolated LLMs to **Large Living Networks (LLNs)** — human-anchored networks that preserve diverse perspectives, genuine disagreement, and living provenance while keeping AI strictly in a supporting role.
+Yet standalone **Large Language Models (LLMs)** carry clear strengths alongside serious structural limits. **BUMPONOMICS** pairs what LLMs do well with **Large Living Networks (LLNs)** — human-anchored networks that preserve diverse perspectives, genuine disagreement, and living provenance:
+
+| What LLMs Do Well (Pros) | Where Standalone LLMs Fail (Cons) | What Large Living Networks (LLNs) Add |
+| :--- | :--- | :--- |
+| Fast pattern recognition, clustering thousands of reports, and drafting options across scales. | Flatten nuance and minority dissent into a single statistical average ("synthetic consensus"). | Preserve every lived perspective, dissent, and human provenance across a shared graph. |
+| Synthesising historical archives and spotting recurring correlations quickly. | Hallucinate plausibility without experiencing pain, moral stakes, or physical reality. | Keep living humans strictly sovereign over Proof-of-Problem, values, and final attestations. |
 
 Because machines do not feel pain, do not raise children, do not breathe the air, and do not bear moral responsibility for the consequences of an economic choice, **machines must never hold sovereign authority over human values or economic truth.**
 

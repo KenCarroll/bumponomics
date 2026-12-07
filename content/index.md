@@ -83,6 +83,15 @@ const { theme } = useData()
       <p>Human development depends on a rich, living environment. Direct economic effort towards regenerating and widening our shared living operating space rather than depleting it.</p>
     </div>
   </div>
+
+  <div class="hiai-banner">
+    <img src="/chat-hi-ai.svg" alt="Human Intelligence over Artificial Intelligence" class="hiai-emblem" width="54" height="54" />
+    <div class="hiai-content">
+      <div class="hiai-eyebrow">HUMAN INTELLIGENCE (HI) OVER AI</div>
+      <h3>Large Living Networks Over Large Language Models</h3>
+      <p>AI brings unmatched analytical scale, yet standalone Large Language Models flatten diverse human voices into synthetic consensus. BUMPONOMICS puts <strong>Human Intelligence over AI</strong> — building <strong>Large Living Networks (LLNs)</strong> where living people preserve genuine dissent, provenance, and sovereignty over values and truth. <a href="/05-measuring-progress/02-human-sovereignty-in-an-ai-economy">Read Chapter 5.2 →</a></p>
+    </div>
+  </div>
 </div>
 
 <div v-if="theme.bookMeta" class="edition-stamp" aria-label="Publication version and last updated date">
@@ -266,9 +275,66 @@ const { theme } = useData()
   color: var(--vp-c-text-2);
 }
 
+.hiai-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+  margin-top: 1rem;
+  padding: 1.35rem 1.5rem;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--vp-c-brand-soft) 35%, var(--vp-c-bg-soft));
+}
+
+.hiai-emblem {
+  width: 54px;
+  height: 54px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(29, 99, 198, 0.22);
+}
+
+.hiai-content {
+  min-width: 0;
+  flex: 1;
+}
+
+.hiai-eyebrow {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--vp-c-brand-1);
+  margin-bottom: 0.3rem;
+}
+
+.hiai-content h3 {
+  margin: 0 0 0.45rem !important;
+  font-size: 1.08rem;
+  line-height: 1.3;
+  color: var(--vp-c-text-1);
+}
+
+.hiai-content p {
+  margin: 0;
+  font-size: 0.93rem;
+  line-height: 1.6;
+  color: var(--vp-c-text-2);
+}
+
+.hiai-content a {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
 @media (max-width: 768px) {
   .inversions-grid {
     grid-template-columns: 1fr;
+  }
+
+  .hiai-banner {
+    flex-direction: column;
+    gap: 0.9rem;
+    padding: 1.2rem;
   }
 }
 
