@@ -29,7 +29,23 @@ import {
   mdiCreationOutline,
   mdiHandshakeOutline,
   mdiWrenchOutline,
-  mdiRotate3dVariant
+  mdiRotate3dVariant,
+  mdiClockOutline,
+  mdiPackageVariantClosed,
+  mdiEyeOutline,
+  mdiBatteryChargingOutline,
+  mdiEarth,
+  mdiTelescope,
+  mdiAlertCircleOutline,
+  mdiTrendingDown,
+  mdiCogOffOutline,
+  mdiAlertOctagonOutline,
+  mdiHandHeartOutline,
+  mdiBankOutline,
+  mdiChartAreaspline,
+  mdiAccountGroupOutline,
+  mdiChip,
+  mdiGavel
 } from '@mdi/js'
 
 const props = defineProps({
@@ -75,7 +91,7 @@ const MDI_MAP = {
   holon: mdiLayersTripleOutline,
   bumpstrata: mdiLayersTripleOutline,
   bumpscape: mdiTerrain,
-  give: mdiSproutOutline,
+  give: mdiHandHeartOutline,
   evolve: mdiSproutOutline,
   sovereignty: mdiShieldCheckOutline,
   boundary: mdiShieldCheckOutline,
@@ -89,7 +105,24 @@ const MDI_MAP = {
   dissolve: mdiCreationOutline,
   resolve: mdiHandshakeOutline,
   solve: mdiWrenchOutline,
-  revolve: mdiRotate3dVariant
+  revolve: mdiRotate3dVariant,
+  time: mdiClockOutline,
+  resources: mdiPackageVariantClosed,
+  attention: mdiEyeOutline,
+  direction: mdiCompassOutline,
+  energy: mdiBatteryChargingOutline,
+  environment: mdiEarth,
+  future: mdiTelescope,
+  fairness: mdiScaleBalance,
+  discomfort: mdiAlertCircleOutline,
+  disadvantage: mdiTrendingDown,
+  dysfunction: mdiCogOffOutline,
+  demise: mdiAlertOctagonOutline,
+  political: mdiBankOutline,
+  economic: mdiChartAreaspline,
+  social: mdiAccountGroupOutline,
+  technological: mdiChip,
+  legal: mdiGavel
 }
 
 const customBrandImg = computed(() => {
@@ -98,6 +131,7 @@ const customBrandImg = computed(() => {
   return ''
 })
 const invertInDark = computed(() => props.name === 'problem')
+const isSpiral = computed(() => props.name === 'ing' || props.name === 'spiral')
 const pathData = computed(() => MDI_MAP[props.name] || mdiCompassOutline)
 const px = computed(() => (typeof props.size === 'number' ? `${props.size}px` : props.size))
 </script>
@@ -142,6 +176,20 @@ const px = computed(() => (typeof props.size === 'number' ? `${props.size}px` : 
       :class="{ 'invert-dark': invertInDark }"
       :style="{ width: px, height: px }"
     />
+    <svg
+      v-else-if="isSpiral"
+      class="bumps-icon-svg"
+      :width="size"
+      :height="size"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2.1"
+      stroke-linecap="round"
+      aria-hidden="true"
+    >
+      <path d="M12.5 12.2c0-.9-.7-1.6-1.6-1.6-1.4 0-2.4 1.1-2.4 2.5 0 2.1 1.7 3.7 3.8 3.7 2.8 0 5-2.3 5-5.1 0-3.7-3-6.6-6.7-6.6-4.5 0-8.1 3.7-8.1 8.2 0 4.6 3.5 8.2 8.2 8.7" />
+    </svg>
     <svg
       v-else
       class="bumps-icon-svg"

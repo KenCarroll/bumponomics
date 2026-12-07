@@ -46,10 +46,10 @@ Building on Kahneman and Tversky's empirical insight that felt strain and loss m
 
 | Escalation Level | Plain Meaning | Illustrative Priority Weight | Economic Reality |
 | :--- | :--- | :---: | :--- |
-| **1. Discomfort** | Annoying or awkward | **1×** | Early signal. People work around it, though it quietly drains time and energy. |
-| **2. Disadvantage** | Unfair or holding people back | **2×** | Structural drag. Capable people, firms, or regions fall behind due to missing access or broken rules. |
-| **3. Dysfunction** | Broken and failing | **4×** | Core systems stop working reliably; effort shifts from creating value to fighting constant fires. |
-| **4. Demise** | Serious harm or collapse | **8×** | Irreversible breakdown — insolvency, severe burnout, institutional failure, or ecological collapse. |
+| <BumpsIcon name="discomfort" :size="16" /> **1. Discomfort** | Annoying or awkward | **1×** | Early signal. People work around it, though it quietly drains time and energy. |
+| <BumpsIcon name="disadvantage" :size="16" /> **2. Disadvantage** | Unfair or holding people back | **2×** | Structural drag. Capable people, firms, or regions fall behind due to missing access or broken rules. |
+| <BumpsIcon name="dysfunction" :size="16" /> **3. Dysfunction** | Broken and failing | **4×** | Core systems stop working reliably; effort shifts from creating value to fighting constant fires. |
+| <BumpsIcon name="demise" :size="16" /> **4. Demise** | Serious harm or collapse | **8×** | Irreversible breakdown — insolvency, severe burnout, institutional failure, or ecological collapse. |
 
 The **1× → 2× → 4× → 8×** progression above is not an empirical claim that human urgency literally doubles at each threshold. Rather, it is an **illustrative BUMPS® prioritisation convention** — an example of how a deployed system can model non-linear escalation so that everyday discomfort is weighed honestly without crowding out structural disadvantage, systemic dysfunction, or imminent collapse.
 

@@ -47,15 +47,15 @@ To keep market prices fast while making hidden costs impossible to ignore, **BUM
 
 | Side | Pillar | What It Accounts For |
 | :--- | :--- | :--- |
-| **TRADE**<br>*(Inputs Allocated)* | **T — Time** | Clock hours, lead time, and irreversible windows of opportunity. |
-| **TRADE** | **R — Resources** | Money, market prices, physical materials, tools, operational assets, and natural inputs. |
-| **TRADE** | **A — Attention** | Human focus, cognitive bandwidth, and coordination load. |
-| **TRADE** | **D — Direction** | Strategic alignment and optionality — whether a move opens or closes future doors. |
-| **TRADE** | **E — Energy** | Physical stamina, human morale, and literal energy throughput. |
-| **OFFS**<br>*(Outcomes Tested)* | **O — Operating Environment** | Ecological carrying capacity, natural capital, and shared social variety. |
-| **OFFS** | **F — Future** | Long-term optionality and resilience across time and generations. |
-| **OFFS** | **F — Fairness** | Multi-party equity across self, others, shared systems, and living ecosystems. |
-| **OFFS** | **S — States-of-Beings** | Lived health, safety, dignity, institutional trust, and vitality. |
+| **TRADE**<br>*(Inputs Allocated)* | <BumpsIcon name="time" :size="16" /> **T — Time** | Clock hours, lead time, and irreversible windows of opportunity. |
+| **TRADE** | <BumpsIcon name="resources" :size="16" /> **R — Resources** | Money, market prices, physical materials, tools, operational assets, and natural inputs. |
+| **TRADE** | <BumpsIcon name="attention" :size="16" /> **A — Attention** | Human focus, cognitive bandwidth, and coordination load. |
+| **TRADE** | <BumpsIcon name="direction" :size="16" /> **D — Direction** | Strategic alignment and optionality — whether a move opens or closes future doors. |
+| **TRADE** | <BumpsIcon name="energy" :size="16" /> **E — Energy** | Physical stamina, human morale, and literal energy throughput. |
+| **OFFS**<br>*(Outcomes Tested)* | <BumpsIcon name="environment" :size="16" /> **O — Operating Environment** | Ecological carrying capacity, natural capital, and shared social variety. |
+| **OFFS** | <BumpsIcon name="future" :size="16" /> **F — Future** | Long-term optionality and resilience across time and generations. |
+| **OFFS** | <BumpsIcon name="fairness" :size="16" /> **F — Fairness** | Multi-party equity across self, others, shared systems, and living ecosystems. |
+| **OFFS** | <BumpsIcon name="stateOfBeing" :size="16" /> **S — States-of-Beings** | Lived health, safety, dignity, institutional trust, and vitality. |
 
 Notice where money sits: **inside Resources** — vital and fast, yet no longer allowed to masquerade as the entire ledger. When two legitimate **OFFS** collide (for example, affordable housing vs. local habitat), a clear **lexicographic tie-breaker** applies: hard biophysical and *Demise* boundaries are non-tradable floors (direct *Demise*-vs.-*Demise* collisions require explicit democratic or fiduciary arbitration); above those floors, local Compasses and transparent multi-party pricing decide.
 

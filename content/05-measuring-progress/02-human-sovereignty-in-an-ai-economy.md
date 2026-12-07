@@ -17,6 +17,7 @@ Plug artificial intelligence into a narrow measure focused purely on short-term 
 
 Mapping **WHO'S R-ARSED** around AI deployment exposes the structural tension:
 - **Suffering:** Workers facing opaque algorithmic management or displacement, citizens exposed to synthetic manipulation, and communities whose local realities are flattened by centralised models.
+- **Solving:** Affected workers, open-source researchers, and civic teams acting as **Sufferer/Solvers** and external **Solvers** to build auditable, human-sovereign tools rather than waiting for platforms to self-regulate.
 - **Orchestrating & Hindering:** Regulators and public institutions struggling to audit black-box systems whose capabilities shift faster than legislative cycles.
 - **Weaponising:** Platforms and actors deploying automated persuasion, surveillance pricing, or opaque scoring to capture value while diffusing human accountability ("the algorithm decided").
 

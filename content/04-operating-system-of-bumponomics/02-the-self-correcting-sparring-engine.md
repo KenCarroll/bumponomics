@@ -43,11 +43,12 @@ None of these tools are "wrong." All four remain useful inside their proper doma
 
 **BUMPONOMICS®** does not invent an artificial bureaucracy to replace human judgement. We do not "manage" problems as shameful failures; we **spar** with them as high-energy events where humans direct their finite time, attention, and resources — codifying natural human adaptation into **SPARRING**:
 
-* **S — Situations:** Sense what is actually happening to individual, collective, and environmental **States-of-Beings** before jumping to fixes.
-* **P — Problems:** Name real breakdowns plainly, weigh them across the **4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*), and verify **Proof-of-Problem**.
-* **A — Actions (paired with Solutions):** Choose a deliberate, time-bound move using the right Strategic Response Class, grounded in a reusable Solution blueprint where one exists.
-* **R — Results:** Measure what genuinely changed in physical reality — following **Stafford Beer's** **POSIWID** principle (2002): *the purpose of a system is what it does*, never its intentions or slogans.
-* **R — Review & Iterate until Negligible Gains (ING):** Learn honestly from the result, adjust course, and stop cleanly once extra effort stops producing meaningful gain.
+* <BumpsIcon name="situation" :size="17" /> **S — Situations:** Sense what is actually happening to individual, collective, and environmental **States-of-Beings** before jumping to fixes.
+* <BumpsIcon name="problem" :size="17" /> **P — Problems:** Name real breakdowns plainly, weigh them across the **4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*), and verify **Proof-of-Problem**.
+* <BumpsIcon name="action" :size="17" /> **A — Actions** *(paired with <BumpsIcon name="solution" :size="15" /> Solutions)*: Choose a deliberate, time-bound move using the right Strategic Response Class, grounded in a reusable Solution blueprint where one exists.
+* <BumpsIcon name="result" :size="17" /> **R — Results:** Measure what genuinely changed in physical reality — following **Stafford Beer's** **POSIWID** principle (2002): *the purpose of a system is what it does*, never its intentions or slogans.
+* <BumpsIcon name="review" :size="17" /> **R — Review:** Learn honestly from the real result across all affected perspectives, adjusting course without blame.
+* <BumpsIcon name="ing" :size="17" /> **ING — Iterate until Negligible Gains:** Spiral inward cleanly and stop once extra effort stops producing meaningful gain, freeing energy for the next consequential problem.
 
 ```mermaid
 flowchart TD

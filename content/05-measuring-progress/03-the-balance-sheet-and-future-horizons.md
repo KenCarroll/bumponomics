@@ -19,6 +19,11 @@ Because today's economy does not treat real problems as first-class economic obj
 
 **BUMPONOMICS** replaces perpetual corporate equity speculation with a **Marketplace of Problems**: ***an open marketplace where capital invests directly in dissolving or evolving corroborated problems into lasting enablers, rather than funding permanent organisations or solution scaffolding we must pay to maintain forever.***
 
+<figure class="editorial-figure">
+  <img src="/images/marketplace-of-problems.jpg" alt="Isometric topographic map titled A Marketplace of Problems with legend Peak Height = Severity and Peak Breadth = Demand, showing Declining Sector, Housing and Cities, Energy and Climate, Healthcare, and Emerging Frontier with human swarms converging on active peaks." loading="lazy" />
+  <figcaption>A <strong>Marketplace of Problems</strong> as a living topographic terrain: peak height reflects 4D severity, peak breadth reflects collective demand, and temporary human swarms converge across domains where real transformation matters most.</figcaption>
+</figure>
+
 In institutional economics, early precursors already exist — from outcome-based municipal bonds to **Advance Market Commitments** (**Michael Kremer & Rachel Glennerster**, *Strong Medicine*, 2004), where funders commit capital that pays out *only* upon verified real-world delivery. A **Problem Marketplace** generalises this into a clear **three-party architecture**:
 * **Outcome Payers** (municipalities, insurers, affected coalitions, or public funds) pre-commit verifiable payouts tied to dissolving or evolving a corroborated problem into an enabler rather than paying indefinitely for symptom management.
 * **Risk Investors & Problem Transformers** deploy upfront capital and skill to deliver verified **Dissolution**, **Evolution**, or **Proof-of-Solution** on open landscapes (such as **[the BUMPS Platform](https://www.bumps.app)**), earning their return when the problem is genuinely transformed without leaving permanent dependency behind.
