@@ -3,7 +3,7 @@ layout: doc
 title: "4.3 Beyond the Single Bottom Line"
 ---
 
-<BumpsIcon name="tradeoffs" :size="20" badge />
+<BumpsIcon name="tradeoffs" eyebrow="Part IV · TRADE-OFFS Ledger" />
 
 # 4.3 Beyond the Single Bottom Line
 

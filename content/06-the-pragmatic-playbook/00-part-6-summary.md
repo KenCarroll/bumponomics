@@ -3,7 +3,7 @@ layout: doc
 title: "Part VI — The Pragmatic Playbook"
 ---
 
-<div style="margin-bottom: 0.75rem"><BumpsIcon name="playbook" :size="22" badge /></div>
+<BumpsIcon name="playbook" eyebrow="Part VI · Field Playbook & Adoption" />
 
 # Part VI — The Pragmatic Playbook
 

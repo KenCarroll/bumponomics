@@ -3,7 +3,7 @@ layout: doc
 title: "Part V — Measuring Progress"
 ---
 
-<div style="margin-bottom: 0.75rem"><BumpsIcon name="give" :size="22" badge /></div>
+<BumpsIcon name="give" eyebrow="Part V · Living Variety & Viability" />
 
 # Part V — Measuring Progress
 

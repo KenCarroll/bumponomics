@@ -3,7 +3,7 @@ layout: doc
 title: "4.4 Compasses, Swarms & Polycentric Governance"
 ---
 
-<BumpsIcon name="swarm" :size="20" badge />
+<BumpsIcon name="swarm" eyebrow="Part IV · Compasses & Swarms" />
 
 # 4.4 Compasses, Swarms & Polycentric Governance
 

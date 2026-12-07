@@ -3,7 +3,7 @@ layout: doc
 title: "4.5 Holon Systems, Emergence & Place Landscapes"
 ---
 
-<BumpsIcon name="holon" :size="20" badge />
+<BumpsIcon name="holon" eyebrow="Part IV · Holons & Bumpstrata™" />
 
 # 4.5 Holon Systems, Emergence & Place Landscapes
 

@@ -3,7 +3,7 @@ layout: doc
 title: "4.2 The Self-Correcting SPARRING Engine"
 ---
 
-<BumpsIcon name="sparring" :size="20" badge />
+<BumpsIcon name="sparring" eyebrow="Part IV · SPARRING Engine" />
 
 # 4.2 The Self-Correcting SPARRING Engine
 

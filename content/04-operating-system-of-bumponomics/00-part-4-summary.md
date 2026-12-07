@@ -3,7 +3,7 @@ layout: doc
 title: "Part IV — The Operating System of BUMPONOMICS"
 ---
 
-<div style="margin-bottom: 0.75rem"><BumpsIcon name="sparring" :size="22" badge /></div>
+<BumpsIcon name="sparring" eyebrow="Part IV · Self-Correcting Operating System" />
 
 # Part IV — The Operating System of BUMPONOMICS
 

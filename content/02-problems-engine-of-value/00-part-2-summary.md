@@ -3,7 +3,7 @@ layout: doc
 title: "Part II — Problems as the Engine of Value"
 ---
 
-<div style="margin-bottom: 0.75rem"><BumpsIcon name="problem" :size="22" badge /></div>
+<BumpsIcon name="problem" eyebrow="Part II · Problems as Value Engine" />
 
 # Part II — Problems as the Engine of Value
 

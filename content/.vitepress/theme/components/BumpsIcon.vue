@@ -48,6 +48,10 @@ const props = defineProps({
   label: {
     type: String,
     default: ''
+  },
+  eyebrow: {
+    type: String,
+    default: ''
   }
 })
 
@@ -94,7 +98,31 @@ const px = computed(() => (typeof props.size === 'number' ? `${props.size}px` : 
 </script>
 
 <template>
+  <div v-if="eyebrow" class="bumps-eyebrow">
+    <span class="bumps-icon-wrap" aria-hidden="true">
+      <img
+        v-if="isBrandProblemMark"
+        src="/bumps-logo.svg"
+        alt=""
+        class="bumps-brand-mark"
+        style="width: 16px; height: 16px"
+      />
+      <svg
+        v-else
+        class="bumps-icon-svg"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="currentColor"
+        aria-hidden="true"
+      >
+        <path :d="pathData" />
+      </svg>
+    </span>
+    <span class="bumps-eyebrow-text">{{ eyebrow }}</span>
+  </div>
   <span
+    v-else
     class="bumps-icon-wrap"
     :class="{ 'is-badge': badge }"
     :aria-label="label || undefined"
@@ -147,5 +175,21 @@ const px = computed(() => (typeof props.size === 'number' ? `${props.size}px` : 
 
 .dark .bumps-brand-mark {
   filter: invert(1) brightness(1.1);
+}
+
+.bumps-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 0.55rem;
+  color: var(--vp-c-brand-1, #3451b2);
+}
+
+.bumps-eyebrow-text {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.2;
 }
 </style>

@@ -4,9 +4,8 @@ import { useData, useRoute } from 'vitepress'
 import DefaultTheme from 'vitepress/theme'
 import ReloadPrompt from './components/ReloadPrompt.vue'
 import UserAuthButton from './components/UserAuthButton.vue'
-import BookmarkButton from './components/BookmarkButton.vue'
 import RightReaderDrawer from './components/RightReaderDrawer.vue'
-import ReadAloudBar from './components/ReadAloudBar.vue'
+import ReaderDock from './components/ReaderDock.vue'
 import { currentUser, initFirebase } from './firebase.js'
 import { initBookmarks, syncBookmarksWithUser } from './bookmarks.js'
 
@@ -17,9 +16,9 @@ const isDrawerOpen = ref(false)
 const isRightDrawerOpen = ref(false)
 const rightDrawerTab = ref('discussions')
 const isHome = computed(() => route.path === '/' || route.path === '/index.html')
-const showReadAloud = computed(() => {
+const showReaderDock = computed(() => {
   const p = route.path.replace(/\.html$/, '').replace(/\/$/, '') || '/'
-  return !['/', '/contents', '/connect'].includes(p)
+  return !['/', '/contents', '/about', '/connect'].includes(p)
 })
 
 function toggleDrawer() {
@@ -93,27 +92,14 @@ function hasActiveChild(items) {
       </span>
     </template>
     <template #nav-bar-content-after>
-      <BookmarkButton v-if="!isHome" />
-      <button
-        v-if="!isHome"
-        type="button"
-        class="reader-panel-btn"
-        @click="openRightDrawer('discussions')"
-        title="Discussions, notes & bookmarks"
-        data-tooltip="Discussions & Notes"
-        aria-label="Open discussions, notes and bookmarks"
-      >
-        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
-        </svg>
-      </button>
       <UserAuthButton @open-bookmarks="openRightDrawer('bookmarks')" />
-    </template>
-    <template #doc-before>
-      <ReadAloudBar v-if="showReadAloud" />
     </template>
     <template #layout-bottom>
       <ReloadPrompt />
+      <ReaderDock
+        v-if="showReaderDock"
+        @open-discussions="openRightDrawer('discussions')"
+      />
       <RightReaderDrawer
         :is-open="isRightDrawerOpen"
         :initial-tab="rightDrawerTab"
@@ -288,6 +274,9 @@ function hasActiveChild(items) {
 }
 :global(.VPContent) {
   padding-left: 0 !important;
+}
+:global(.VPDoc) {
+  padding-bottom: 84px !important;
 }
 
 .custom-hamburger {

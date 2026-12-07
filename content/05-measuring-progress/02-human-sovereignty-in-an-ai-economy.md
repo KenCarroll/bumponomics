@@ -3,7 +3,7 @@ layout: doc
 title: "5.2 Human Sovereignty in an AI Economy"
 ---
 
-<BumpsIcon name="sovereignty" :size="20" badge />
+<BumpsIcon name="sovereignty" eyebrow="Part V · Human Sovereignty" />
 
 # 5.2 Human Sovereignty in an AI Economy
 

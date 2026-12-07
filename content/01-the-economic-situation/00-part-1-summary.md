@@ -3,7 +3,7 @@ layout: doc
 title: "Part I — The Economic Situation"
 ---
 
-<div style="margin-bottom: 0.75rem"><BumpsIcon name="situation" :size="22" badge /></div>
+<BumpsIcon name="situation" eyebrow="Part I · Situation & Context" />
 
 # Part I — The Economic Situation
 

@@ -3,7 +3,7 @@ layout: doc
 title: "Part III — Transforming Economic Theory"
 ---
 
-<div style="margin-bottom: 0.75rem"><BumpsIcon name="perspective" :size="22" badge /></div>
+<BumpsIcon name="perspective" eyebrow="Part III · Perspectives & Transformation" />
 
 # Part III — Transforming Economic Theory
 

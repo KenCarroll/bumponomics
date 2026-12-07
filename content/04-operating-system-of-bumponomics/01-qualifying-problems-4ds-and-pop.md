@@ -3,7 +3,7 @@ layout: doc
 title: "4.1 Qualifying Problems: The 4Ds & Proof-of-Problem"
 ---
 
-<BumpsIcon name="fourds" :size="20" badge />
+<BumpsIcon name="fourds" eyebrow="Part IV · 4Ds & Proof-of-Problem" />
 
 # 4.1 Qualifying Problems: The 4Ds & Proof-of-Problem
 

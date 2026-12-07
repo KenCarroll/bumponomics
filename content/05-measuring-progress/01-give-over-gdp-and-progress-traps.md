@@ -3,7 +3,7 @@ layout: doc
 title: "5.1 GIVE Over GDP & Avoiding Progress Traps"
 ---
 
-<BumpsIcon name="give" :size="20" badge />
+<BumpsIcon name="give" eyebrow="Part V · +GIVE Viability" />
 
 # 5.1 GIVE Over GDP & Avoiding Progress Traps
 

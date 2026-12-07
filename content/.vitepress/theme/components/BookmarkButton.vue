@@ -45,10 +45,10 @@ async function handleClick() {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 36px;
-  height: 36px;
+  width: 34px;
+  height: 34px;
   padding: 0;
-  margin-right: 6px;
+  margin-right: 0;
   background: transparent;
   border: none;
   border-radius: 8px;
@@ -69,9 +69,9 @@ async function handleClick() {
 .bookmark-toggle-btn::after {
   content: attr(data-tooltip);
   position: absolute;
-  top: calc(100% + 6px);
+  bottom: calc(100% + 8px);
   left: 50%;
-  transform: translateX(-50%) translateY(-2px);
+  transform: translateX(-50%) translateY(2px);
   padding: 4px 8px;
   border-radius: 6px;
   background: var(--vp-c-text-1);
