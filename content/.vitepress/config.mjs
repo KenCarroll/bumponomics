@@ -83,6 +83,12 @@ function getSidebar(dir, basePath = '') {
   return items
 }
 
+const BUILD_UPDATED = new Intl.DateTimeFormat('en-GB', {
+  day: 'numeric',
+  month: 'short',
+  year: 'numeric'
+}).format(new Date())
+
 export default withPwa(defineConfig({
   title: "BUMPONOMICS®",
   description: "An Economy That Works for Life — A New Direction for Economics",
@@ -109,6 +115,10 @@ export default withPwa(defineConfig({
     }
   },
   themeConfig: {
+    bookMeta: {
+      edition: 'Living Edition v1.0',
+      updated: BUILD_UPDATED
+    },
     sidebarMenuLabel: 'Chapters',
     logo: '/bumps-logo.svg',
     outline: 'deep',

@@ -19,6 +19,11 @@ hero:
       link: /introduction
 ---
 
+<script setup>
+import { useData } from 'vitepress'
+const { theme } = useData()
+</script>
+
 <div class="landing-sections">
 
 <section class="shift-section">
@@ -78,6 +83,12 @@ hero:
       <p>Human development depends on a rich, living environment. Direct economic effort towards regenerating and widening our shared living operating space rather than depleting it.</p>
     </div>
   </div>
+</div>
+
+<div v-if="theme.bookMeta" class="edition-stamp" aria-label="Publication version and last updated date">
+  <span>{{ theme.bookMeta.edition }}</span>
+  <span class="edition-dot" aria-hidden="true">·</span>
+  <span>Updated {{ theme.bookMeta.updated }}</span>
 </div>
 </section>
 
@@ -259,6 +270,20 @@ hero:
   .inversions-grid {
     grid-template-columns: 1fr;
   }
+}
+
+.edition-stamp {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 2rem;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--vp-c-text-3);
+}
+
+.edition-dot {
+  opacity: 0.6;
 }
 
 .mobile-label {
