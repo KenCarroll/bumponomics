@@ -90,6 +90,7 @@ const BUILD_UPDATED = new Intl.DateTimeFormat('en-GB', {
 }).format(new Date())
 
 export default withPwa(defineConfig({
+  lang: 'en-GB',
   title: "BUMPONOMICS®",
   description: "An Economy That Works for Life — A New Direction for Economics",
   lastUpdated: true,
