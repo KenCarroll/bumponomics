@@ -74,6 +74,16 @@ Civic pilots are one thing; commercial survival is another. Picture a **30-perso
 1. **Cut Internal Dysfunction First (Immediate Cash Flow):** Running a 2-minute weekly **SPARRING** loop with frontline crews exposes recurring scheduling and defect-rework waste — recovering margin internally without squeezing wages.
 2. **Raise the Buyer Floor Pre-Competitively:** Rather than fighting the corner-cutter alone, three honest local contractors and two regional insurers corroborate a shared **Proof-of-Problem** on hidden defect costs and agree transparent quality and safety **Boundaries** in tender contracts — stripping the corner-cutter of its hidden subsidy while winning durable clients.
 
+### One Loop, Every Scale: How Every Action Creates the Next Problem
+
+| Scale | Situation & Core Problem | SPARRING Move | Emergent Next Problem *(Next Loop)* |
+| :--- | :--- | :--- | :--- |
+| **Micro**<br>*(Personal)* | **Parenting & Screen Time:** Excessive teenage screen use erodes sleep and family communication. | Converge on a shared kitchen charging station after sunset. | School-wide social FOMO and peer isolation — prompting parent-school coordination. |
+| **Meso**<br>*(Enterprise)* | **Failing Local Retailer:** E-commerce competition drains footfall and cash flow. | Pivot spare storefront hours into paid local community workshops. | Rapid workshop demand creates retail scheduling and local zoning clashes. |
+| **Macro**<br>*(Societal)* | **Regional Carbon Emissions:** Rising industrial emissions overshoot ecological boundaries. | Launch a regional cap-and-trade network with verified ceilings. | Cross-border carbon tariff disputes with high-emission trading partners. |
+
+*Explore nine full cross-scale landscapes on **[the BUMPS® Platform (Why BUMPS)](https://www.bumps.app/why-bumps)**.*
+
 > [!IMPORTANT] Key Takeaways
 > - Every mechanism in BUMPONOMICS connects in a single 6-week loop — from corroborated 4D harm to verified **+GIVE** review.
 > - Pre-agreed falsification triggers stop failed moves early without blame, protecting trust and scarce capital.
