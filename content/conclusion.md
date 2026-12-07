@@ -71,7 +71,7 @@ When problems span teams, organisations, or communities, paper notes quickly hit
 </div>
 
 ### 3. Challenge, Critique & Collaborate
-**BUMPONOMICS** is an open, living economic theory published under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Test every assumption against reality in your own domain — and send your critique, research questions, or collaboration ideas via the **[Contact](/connect)** page.
+**BUMPONOMICS** is an open, living economic framework published under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Here is an open challenge to readers, students, and economists: **apply Proof-of-Problem to economics itself** — test every assumption in this book against reality, share and corroborate real breakdowns in today's economic systems on **[the BUMPS Platform](https://www.bumps.app)**, and send your sharpest critique or seminar questions via the **[Contact](/connect)** page.
 
 ---
 
