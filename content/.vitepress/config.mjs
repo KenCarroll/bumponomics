@@ -90,7 +90,7 @@ export default withPwa(defineConfig({
   head: [
     ['link', { rel: 'icon', href: '/bumps-logo.svg', type: 'image/svg+xml' }],
     ['link', { rel: 'apple-touch-icon', href: '/pwa-192x192.png' }],
-    ['meta', { name: 'theme-color', content: '#10b981' }],
+    ['meta', { name: 'theme-color', content: '#3451b2' }],
     ['meta', { name: 'apple-mobile-web-app-capable', content: 'yes' }],
     ['meta', { name: 'apple-mobile-web-app-status-bar-style', content: 'black-translucent' }]
   ],
@@ -154,7 +154,7 @@ export default withPwa(defineConfig({
       name: 'BUMPONOMICS®',
       short_name: 'Bumponomics',
       description: 'An Economy That Works for Life — A New Direction for Economics',
-      theme_color: '#10b981',
+      theme_color: '#3451b2',
       background_color: '#ffffff',
       display: 'standalone',
       orientation: 'portrait',

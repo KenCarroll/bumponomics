@@ -48,3 +48,10 @@ Thumbs.db
 *.mov
 *.wmv
 
+# Firebase & VitePress local build/deploy caches
+.firebase/
+.vitepress/cache/
+content/.vitepress/cache/
+content/.vitepress/dist/
+
+
