@@ -5,15 +5,13 @@ title: "5.1 GIVE Over GDP & Avoiding Progress Traps"
 
 # 5.1 GIVE Over GDP & Avoiding Progress Traps
 
-Every economic system becomes what it measures. Applying **SPARRING** to our headline measure of progress exposes why modern economies keep mistaking depletion for growth — and what alternatives have already been tested.
+In 1934, standing before the U.S. Congress during the depths of the Great Depression, economist **Simon Kuznets** (*National Income, 1929–1932*) delivered the foundational blueprint for modern national income accounting — and immediately attached a stark warning: *"the welfare of a nation can scarcely be inferred from a measurement of national income."*
 
 ---
 
 ## The Situation & Problem: Counting Transactions Instead of Viability
 
-In 1934, economist **Simon Kuznets** (*National Income, 1929–1932*, report to the U.S. Congress) helped establish national income accounting to measure production during the Great Depression — while explicitly warning that *"the welfare of a nation can scarcely be inferred from a measurement of national income."*
-
-Yet over the following century, GDP quietly became civilisation's master measure of progress. Because it counts final market expenditure regardless of whether that spending builds lasting resilience or repairs preventable damage, an economy can post rising GDP while its social fabric, mental health, and natural capital steadily thin out.
+Over the following century, Kuznets's warning was quietly forgotten as GDP became civilisation's master measure of progress. Because it counts final market expenditure regardless of whether that spending builds lasting resilience or repairs preventable damage, an economy can post rising GDP while its social fabric, mental health, and natural capital steadily thin out.
 
 Mapping **WHO'S R-ARSED** around GDP shows why it survives despite decades of criticism:
 - **Suffering:** Households facing rising living costs and burnout, and ecological systems depleted off-balance-sheet while national figures look healthy.

@@ -52,6 +52,9 @@ When a problem spans neighbourhoods, supply chains, watersheds, or industry stan
 | **Meso (Teams, SMEs, Works Councils)** | Good for drafting your first 1-page Compass in a room together. | Essential once multiple perspectives, evidence trails, multi-party TRADE-OFFS, and quarterly Reviews need shared memory. |
 | **Macro (Cities, Watersheds, Coalitions)** | Useful for local town-hall listening sessions and Human-Only Sanctuaries. | Essential for privacy-preserving **BUMPSCAPES™**, corroborated Proof-of-Problem at scale, and quarantined AI pattern clustering with human-only attestations. |
 
+> [!NOTE] Live Platform Showcase & Real-World Cases — Coming Soon
+> Annotated screenshots, live public Spaces, corroborated real-world cases, and historical **Bumpstrata™** traces from **[www.bumps.app](https://www.bumps.app)** will be added here upon platform launch.
+
 ---
 
 Continue to: **[Conclusion & Next Steps](../conclusion.md)**

@@ -58,7 +58,8 @@ Decentralised swarming is **not** anarchy. Polycentric governance pairs explicit
 * **Graduated Sanctions & Legal Floors:** Following **Elinor Ostrom's** Design Principles (1990), shared charters back up voluntary norms with graduated sanctions and binding legal/contractual accountability.
 * **Fiduciary Proxies for Voiceless Actors:** Ecosystems and future generations cannot vote in markets; polycentric spaces recognise statutory trustees and independent commissioners (such as Wales's *Well-being of Future Generations Act*, 2015) to speak and hold standing on their behalf.
 
-<!-- Author Case Studies pending verbatim notes: Dutch Works Councils (OR under the WOR) & Industry Standards Bodies (Broadband Forum) -->
+> [!NOTE] Real-World Meso Case Studies — Coming Soon
+> First-hand accounts of polycentric governance and pre-competitive coopetition in action — including **Dutch Works Councils (OR under the WOR)** and **Industry Standards Bodies (Broadband Forum)** — are coming soon.
 
 > [!TIP] In Practice — Set a Compass & Form a Swarm
 > - **Offline (10 minutes):** Draft a one-page **Compass** (*Direction, Anti-Direction, Non-Negotiable Boundary*) for your team or household and agree who holds *advise*, *approve*, or *block* authority.

@@ -5,20 +5,20 @@ title: "4.2 The Self-Correcting SPARRING Engine"
 
 # 4.2 The Self-Correcting SPARRING Engine
 
-An economic operating system only works if ordinary human beings can actually run it — in daily life, inside businesses, and across public institutions.
+Picture an ordinary Saturday morning at home: **removing old carpet from a wooden staircase.** You do not write a forty-page strategy deck. You naturally assess the **Situation**, spot the real **Problems** (pulling up the old carpet, stripping dried glue, getting the right tools, prepping the surface for new carpet, and keeping the stairs usable for the household while doing it), try an **Action**, check the **Result**, **Review** what worked, and **Iterate until Negligible Gains** — stopping cleanly once the steps are flat enough for underlay and new carpet, rather than wasting hours scraping every microscopic speck of glue.
 
-Rather than simply asserting a new framework from the top down, **BUMPONOMICS®** puts its own proposed engine to the test: **what is the recurring problematic situation, who is affected, what options has humanity already tried, and why is a different operating loop needed?**
+Humans already know how to self-correct in everyday life. Yet inside large organisations and governments, that natural loop breaks down.
 
 ---
 
 ## The Situation & Problem: Endless Plans, Broken Self-Correction
 
-Modern households, enterprises, and governments are not short on plans, strategies, or performance dashboards. Yet across both private and public life, policies continue consuming budgets long after evidence shows they have failed, everyday breakdowns escalate into emergencies, and internal targets quietly export unpriced harm.
+Across private and public life, policies keep consuming budgets long after evidence shows they have failed, everyday breakdowns escalate into emergencies, and internal targets quietly export unpriced harm.
 
-In **4D** terms, this is structural *Dysfunction*. Mapping the actors around this failure (**WHO'S R-ARSED**) shows why it persists even when capable people are in the room:
-- **Suffering:** Households, frontline workers, small enterprises, and local ecosystems that absorb the fallout of stalled projects and unaddressed breakdowns.
-- **Orchestrating & Hindering:** Leaders, ministries, and managers whose careers, reputations, or departmental budgets are tied to defending the original plan rather than admitting it failed in practice.
-- **Weaponising:** Entrenched bureaucracies, advisory industries, and rent-seeking incumbents that profit from perpetual "transformation initiatives" and recurring crises without ever closing the underlying loop.
+Mapping **WHO'S R-ARSED** around this structural *Dysfunction* shows why it persists:
+- **Suffering:** Households, frontline workers, small enterprises, and local ecosystems absorbing the fallout of stalled projects and unaddressed breakdowns.
+- **Orchestrating & Hindering:** Leaders, ministries, and managers whose careers or departmental budgets are tied to defending the original plan rather than admitting it failed.
+- **Weaponising:** Entrenched bureaucracies, advisory industries, and rent-seeking incumbents profiting from perpetual "transformation initiatives" without ever closing the underlying loop.
 
 ---
 
