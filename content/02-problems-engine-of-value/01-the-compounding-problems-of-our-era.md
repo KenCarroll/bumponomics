@@ -53,7 +53,12 @@ Yet sovereign states remain locked in classic collective-action dilemmas (**Manc
 
 ## A Connected System Shaped by Larger Currents
 
-Notice what all five situations have in common: **none of them can be solved cleanly inside a single silo.** Housing affordability ties to financialisation; financialisation ties to demographic decline; energy and AI tie directly to ecological limits and geopolitical competition.
+Notice what all five situations have in common: **none of them can be solved cleanly inside a single silo.** Systems theorist **Russell L. Ackoff** (*Redesigning the Future*, 1974) called such interlocking clusters a **"mess"** — a **system of problems**, where fixing one peak in isolation pushes strain underground through shared roots into a rising neighbouring problem.
+
+<figure class="editorial-figure">
+  <img src="/images/system-of-bumps.jpg" alt="Editorial illustration titled A System of Bumps — Interconnected Problems in Motion, showing four interconnected topographic bumps cut across by System A, System B, and System C, where an Isolated Fix pushes energy underground through Shared Roots into a rising neighbouring bump." loading="lazy" />
+  <figcaption>A <strong>system of bumps</strong> in motion (Ackoff's <em>"mess"</em>): when an isolated fix pushes down one peak without addressing shared roots, unresolved tension shifts across overlapping systems and raises a new bump next door.</figcaption>
+</figure>
 
 Moreover, these situations do not sit still — they are continuously reshaped by broader demographic, technological, and ecological currents moving at different speeds and time horizons, acting as tailwinds for some actors and headwinds for others. Reading those larger currents clearly helps participants distinguish temporary turbulence from structural shifts.
 
