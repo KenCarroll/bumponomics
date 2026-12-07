@@ -21,6 +21,8 @@ As the system matures and grows more complex, the curve flattens — a pattern d
 
 <SCurveDiagram />
 
+Across living and economic systems alike, every operating curve follows a recognisable lifecycle: **Form → Survive → Thrive → Metamorphose (Curve Jump) → Demise → Die**. Waiting until *Demise* before attempting change is fatal; viable systems must execute a **Curve Jump** while they still hold energy and surplus — launching a healthier operating model before diminishing returns harden into collapse.
+
 ---
 
 ## 2. Overshoot of the Host Environment
