@@ -69,10 +69,10 @@ At Week 6, living participants — never an automated dashboard alone — attest
 
 **Offline vs. on [the BUMPS Platform](https://www.bumps.app):** Six neighbours can run Week 1 on a single whiteboard. Once thirty shops, multiple couriers, parents, and council departments need to corroborate evidence, weigh multi-party TRADE-OFFS, and publish a reusable Solution for other towns without losing track of dissenting voices, **[the BUMPS Platform](https://www.bumps.app)** provides the shared Problem Transformation Network where live real-world cases are actually captured and coordinated.
 
-### How Does This Help an Honest SME Survive Next Quarter?
-Civic pilots are one thing; commercial survival is another. Picture a **30-person specialist contractor** being underbid by 15% by a rival that cuts corners on safety and defect repair. Waiting for global policy change would bankrupt the firm. Instead, the SME makes two immediate **BUMPONOMICS** moves inside one quarter:
+### How Does This Help a Competitive SME Survive Next Quarter?
+Civic pilots are one thing; commercial survival is another. Picture a **30-person specialist contractor** being underbid by 15% by a rival that cuts corners on safety and defect repair. Waiting for global policy change would bankrupt the firm. Instead, the SME makes two sharp **BUMPONOMICS** moves inside one quarter:
 1. **Cut Internal Dysfunction First (Immediate Cash Flow):** Running a 2-minute weekly **SPARRING** loop with frontline crews exposes recurring scheduling and defect-rework waste — recovering margin internally without squeezing wages.
-2. **Raise the Buyer Floor Pre-Competitively:** Rather than fighting the corner-cutter alone, three honest local contractors and two regional insurers corroborate a shared **Proof-of-Problem** on hidden defect costs and agree transparent quality and safety **Boundaries** in tender contracts — stripping the corner-cutter of its hidden subsidy while winning durable clients.
+2. **Use Visibility as a Competitive Edge (or Surface a Bigger Shared Problem):** The contractor surfaces corroborated **Proof-of-Problem** on real defect costs to buyers and insurers — prompting buyers to write quality and safety **Boundaries** into open tenders, stripping the corner-cutter's hidden cost advantage. Where a bigger shared problem threatens the sector (soaring insurance or common standards), self-interest compels rivals to coopete.
 
 ### One Loop, Every Scale: How Every Action Creates the Next Problem
 

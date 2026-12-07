@@ -10,7 +10,7 @@ Real economic change does not wait for a global treaty. Putting our **[Theory of
 > [!NOTE] From the Field — The Biggest Surprise in Building BUMPS®
 > Across ten years of taking the BUMPS® platform from concept to reality, the single biggest surprise was discovering that **individuals (Micro), businesses and organisations (Meso), and societal institutions (Macro) are simply not problem-transforming.** Problems exist everywhere, hiding in plain sight — we simply cannot seem to see them, **yet they define everything we do.** Treated as a negative stigma or almost *"not a thing"*, most people and organisations genuinely lack any practical method for dealing with them. That is why adoption must begin with a simple, stigma-free habit on paper before touching software.
 
-This playbook breaks adoption into **three practical horizons** across Micro, Meso, and Macro scales.
+Because people have finite time, energy, and resources, no one is expected to govern everything — people naturally focus on problems within their own circle of control and influence. Engaging wider communities in larger, harder-to-grasp problems works only when those problems are made **(1) visible, (2) accessible, and (3) actionable** for the people directly impacted. This playbook therefore breaks adoption into **three practical horizons** across Micro, Meso, and Macro scales.
 
 ---
 
@@ -47,13 +47,13 @@ When a problem spans neighbourhoods, supply chains, watersheds, or industry stan
 
 ## Paper vs. the BUMPS Platform: Using the Right Tool for the Scale
 
-**Open Method vs. Commercial Tooling:** Anyone can practise the full **BUMPONOMICS®** method offline — in a household, business, works council, or city — with zero software lock-in or fees. The manuscript itself is published under **CC BY-NC-ND 4.0** solely to protect the integrity of the text against commercial repackaging without permission, while **Bumpconductor B.V.** builds **[the BUMPS Platform](https://www.bumps.app)** and **BUMPSKILLS™** as optional, transparent commercial tooling. To guard against platform capture, **the BUMPS Platform** applies BUMPONOMICS recursively to itself — using its own spaces openly to surface, corroborate, and transform user concerns about governance, anti-capture, and platform evolution. Match the tool to the coordination load:
+**Open Method vs. One Optional Solution:** Anyone can practise the full **BUMPONOMICS®** method offline — in a household, business, works council, or city — with zero software lock-in or fees. The manuscript itself is published under **CC BY-NC-ND 4.0** solely to protect the integrity of the text against commercial repackaging without permission, while **Bumpconductor B.V.** builds **[the BUMPS Platform](https://www.bumps.app)** and **BUMPSKILLS™** as one optional Solution designed to *connect people with problems*. To guard against platform capture, **the BUMPS Platform** is never mandatory and applies BUMPONOMICS recursively to itself — using its own spaces openly to surface, corroborate, and transform user concerns about governance, anti-capture, and platform evolution. Match the tool to the coordination load:
 
-| Scale & Coordination Load | Start Offline (Paper / Whiteboard) | Move to **[the BUMPS Platform](https://www.bumps.app)** |
+| Scale & Coordination Load | Start Offline (Paper / Whiteboard) | Consider **[the BUMPS Platform](https://www.bumps.app)** *(Optional)* |
 | :--- | :--- | :--- |
 | **Micro (1–5 people)** | Ideal for personal habits, family decisions, and 2-minute weekly SPARRING checks. | Optional — useful when you want to learn from reusable Solutions shared by others facing the same Situation. |
-| **Meso (Teams, SMEs, Works Councils)** | Good for drafting your first 1-page Compass in a room together. | Essential once multiple perspectives, evidence trails, multi-party TRADE-OFFS, and quarterly Reviews need shared memory. |
-| **Macro (Cities, Watersheds, Coalitions)** | Useful for local town-hall listening sessions and Human-Only Sanctuaries. | Essential for privacy-preserving **BUMPSCAPES™**, corroborated Proof-of-Problem at scale, and quarantined AI pattern clustering with human-only attestations. |
+| **Meso (Teams, SMEs, Works Councils)** | Good for drafting your first 1-page Compass in a room together. | A purpose-built option once multiple perspectives, evidence trails, multi-party TRADE-OFFS, and quarterly Reviews need shared memory. |
+| **Macro (Cities, Watersheds, Coalitions)** | Useful for local town-hall listening sessions and Human-Only Sanctuaries. | A purpose-built option for privacy-preserving **BUMPSCAPES™**, corroborated Proof-of-Problem at scale, and quarantined AI pattern clustering with human-only attestations. |
 
 > [!NOTE] Live Platform Showcase & Real-World Cases — Coming Soon
 > Annotated screenshots, live public Spaces, corroborated real-world cases, and historical **Bumpstrata™** traces from **[the BUMPS Platform](https://www.bumps.app)** will be added here upon platform launch.

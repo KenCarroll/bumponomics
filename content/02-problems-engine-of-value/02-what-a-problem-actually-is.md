@@ -59,6 +59,11 @@ In a GDP-driven system that requires perpetual expansion in transaction volume, 
 
 A viable economic system never engineers artificial problems just to keep factories or quarterly revenue spinning. Genuine problems **emerge organically** from living human States-of-Beings, communities, and the operating environment — and must be corroborated honestly before society commits scarce energy to transforming them. (This boundary rules out manufacturing artificial lack to chase volume; it never restricts human curiosity, art, basic science, or preventative discovery, which freely expand living variety without inventing false suffering.)
 
+> [!NOTE] From the Field — When the Problem Is Solved, You Stop
+> In an economics simulation game built around central banks, material extraction, railways, and house builders, players were assigned fixed roles to borrow, price, and trade until everyone had a house. One team ignored money entirely — swapping roles freely based on capability, building every house faster than any team before them, and then immediately stopping all mining, transport, and building to relax and play.
+>
+> When the economists running the game asked why they stopped — and suggested building restaurants next — the answer was simple: *"We have our houses. If a new need arises, we will start up again."* No central referee is needed to separate organic from manufactured demand; manufactured problems appear only when other members of society are forced to create problems for you so they themselves do not end up with a problem.
+
 Yet this leaves two urgent questions for any economic system:
 1. Why do historically successful economic systems eventually stop transforming the biggest problems in front of them? *(Chapter 2.3)*
 2. How can society separate organically emerging, escalating harm from everyday noise and manufactured demand before committing scarce resources? *(Part IV)*
