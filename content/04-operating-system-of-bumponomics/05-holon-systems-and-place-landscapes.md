@@ -57,6 +57,11 @@ Drawing on evolutionary biologist **Sewall Wright's** *fitness landscapes* (1932
 Like the ancient parable of the **blind men and the elephant** — replacing the elephant with a living visual *bump* — viewing problems as contours, ridges, and shared roots immediately triggers questions flat spreadsheets never ask: ***how did this form and why, who is forming it, what is inside it, what sits outside its boundary, and what do we do about it?*** Seeing the wider topography exposes deceptive local optima (progress traps) before societies exhaust themselves climbing dead ends — and shows how transforming a problem reshapes the landscape itself, expanding the adjacent possible (**+GIVE**) for everyone.
 
 <figure class="editorial-figure">
+  <img src="/images/visual-bump-anatomy.jpg" alt="Editorial cutaway illustration titled The Visual Bump — A Building Block for Problematic Situations, showing External Forces & Events, a porous Boundary, internal Patterns & Behaviour and Structure & Internal Forces, underground Foundations & Shared Roots linking to a neighbouring bump, three observers casting Perspective cones, and five diagnostic questions." loading="lazy" />
+  <figcaption>The anatomy of a visual <strong>bump</strong> — and why there is <em>never</em> just one. Every problem arises from earlier problems and gives birth to new ones; energy shifts across connected roots and neighbouring <em>bumps</em> rather than disappearing, turning isolated fixes into endless whack-a-mole.</figcaption>
+</figure>
+
+<figure class="editorial-figure">
   <img src="/images/bumpscape-ecosystem.jpg" alt="Editorial illustration of a Living BUMPSCAPE showing an interconnected topographic problem terrain surrounded by diverse human roles: Seekers, Communicators, Connectors, Carers, Solvers, Domain Experts, Monitors, Funders, and Visionaries." loading="lazy" />
   <figcaption>A living <strong>BUMPSCAPE</strong>: diverse participants view different slices of the same interconnected terrain — turning fragmented perspectives into shared situational awareness.</figcaption>
 </figure>
