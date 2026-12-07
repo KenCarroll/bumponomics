@@ -168,7 +168,7 @@ export default withPwa(defineConfig({
   },
   pwa: {
     outDir: '.vitepress/dist',
-    registerType: 'prompt',
+    registerType: 'autoUpdate',
     includeAssets: ['bumps-logo.svg', 'pwa-192x192.png', 'pwa-512x512.png', 'pwa-maskable-512x512.png'],
     manifest: {
       name: 'BUMPONOMICS®',
@@ -205,7 +205,10 @@ export default withPwa(defineConfig({
       ]
     },
     workbox: {
-      globPatterns: ['**/*.{css,js,html,svg,png,ico,txt,woff2}']
+      globPatterns: ['**/*.{css,js,html,svg,png,ico,txt,woff2}'],
+      skipWaiting: true,
+      clientsClaim: true,
+      cleanupOutdatedCaches: true
     }
   }
 }))
