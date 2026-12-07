@@ -33,7 +33,7 @@ For everyday practice — whether in a household, an enterprise, a works council
 6. **Account Honestly Across All Four Boundaries (TRADE-OFFS):** Keep money inside *Resources*, weigh *Time, Resources, Attention, Direction, and Energy* against *Operating Environment, Future, Fairness, and States-of-Beings*, and expose costs shifted onto *Self, Others, Shared Systems,* or *Living Ecosystems*.
 
 ### <BumpsIcon name="give" :size="19" /> III. Rewards, Viability & Sovereignty
-7. **Reward the Destruction of Problems, Not Their Maintenance:** Make qualified problems visible, accessible, and actionable in open marketplaces that reward verified transformation and dissolution rather than perpetual symptom management — guarded against manufactured-problem gaming.
+7. **Reward Transforming Problems into Enablers, Not Maintaining Them:** Make qualified problems visible, accessible, and actionable in open marketplaces that reward evolving or dissolving problems into lasting enablers — rather than sustaining symptoms or bolting on permanent solution scaffolding we must live with forever.
 8. **Steer by Distributed Compasses Toward +GIVE:** Pair self-authored Compasses, dynamic Swarms, and auditable polycentric governance with **+GIVE** (*Gross Increased Variety of Environment*) checked against hard biophysical boundaries.
 9. **Protect Living Human Sovereignty:** Use AI for analytical scale while keeping living humans strictly sovereign — Human-Only Sanctuaries, quarantined AI drafts, privacy-preserving collective sensing, and human-only attestations on consequential reviews.
 

@@ -11,17 +11,17 @@ A rigorous macroeconomic appraisal must confront both **how capital markets them
 
 ---
 
-## A Marketplace That Rewards the Destruction of Problems
+## A Marketplace That Rewards Transforming Problems into Enablers
 
 Because today's economic system is not built around making real problems visible, accessible, and actionable as first-class economic objects, modern capital markets do the next-best thing: they trade **stocks and shares in organisations**.
 
 That creates a quiet, structural trap. Once capital invests in an organisation's perpetual revenue stream rather than the permanent resolution of a problem, the enterprise faces relentless pressure to **maintain, sustain, or manage the problem** rather than end it — favouring recurring symptom treatment over cure, subscription lock-in over durability, and revolving churn over permanent dissolution.
 
-**BUMPONOMICS** asks a more direct question: ***what if capital invested in problems rather than perpetual corporate ownership — creating an open marketplace that rewards the verifiable destruction of problems?***
+**BUMPONOMICS** asks a more direct question: ***what if capital invested in problems rather than perpetual corporate ownership — creating an open marketplace that rewards transforming problems so they dissolve or evolve into lasting enablers, rather than bolting on permanent solution scaffolding we must pay to maintain forever?***
 
 In institutional economics, early precursors already exist — from outcome-based municipal bonds to **Advance Market Commitments** (**Michael Kremer & Rachel Glennerster**, *Strong Medicine*, 2004), where funders commit capital that pays out *only* upon verified real-world delivery. A **Problem Marketplace** generalises this into a clear **three-party architecture**:
-* **Outcome Payers** (municipalities, insurers, affected coalitions, or public funds) pre-commit verifiable payouts tied to ending a corroborated problem rather than paying indefinitely for symptom management.
-* **Risk Investors & Problem Transformers** deploy upfront capital and skill to deliver verified **Proof-of-Solution** or **Dissolution** on open landscapes (such as **[www.bumps.app](https://www.bumps.app)**), earning their return when the problem is genuinely ended.
+* **Outcome Payers** (municipalities, insurers, affected coalitions, or public funds) pre-commit verifiable payouts tied to dissolving or evolving a corroborated problem into an enabler rather than paying indefinitely for symptom management.
+* **Risk Investors & Problem Transformers** deploy upfront capital and skill to deliver verified **Dissolution**, **Evolution**, or **Proof-of-Solution** on open landscapes (such as **[www.bumps.app](https://www.bumps.app)**), earning their return when the problem is genuinely transformed without leaving permanent dependency behind.
 * **Guardrails Against Gaming & Overreach:** Two boundaries keep this honest. First, to defeat both the **Cobra Effect** (**Horst Siebert**, 2001) and *dynamic escalation gaming* (letting a 1× *Discomfort* rot into an 8× *Demise* for a bigger bounty), payouts require corroborated organic emergence and early-intervention schedules. Second, Problem Marketplaces target *extinguishable* breakdowns — whereas essential recurring stewardship (clean water, power grids, food, eldercare) continues to earn steady operational cash flow tied to reliability and `+GIVE`.
 
 ---

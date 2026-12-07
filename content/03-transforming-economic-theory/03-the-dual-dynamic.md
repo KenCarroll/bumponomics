@@ -44,12 +44,12 @@ Individuals, problem-organised businesses, civic coalitions, and public institut
 
 This Dual Dynamic flips one of modern management's deepest habits on its head: **building a new "solution" should not be our default reflex — it should be our action of last resort.**
 
-Today's economy suffers from chronic **solutionism** (a pattern technology critic **Evgeny Morozov** documented in *To Save Everything, Click Here*, 2013): rushing to launch new products, apps, regulations, or programmes on top of broken incentives. Every new solution carries ongoing maintenance, cognitive overhead, resource throughput, and fresh second-order side effects.
+Today's economy suffers from chronic **solutionism** (a pattern technology critic **Evgeny Morozov** documented in *To Save Everything, Click Here*, 2013): rushing to bolt permanent artificial **solution scaffolding** — new products, apps, laws, or programmes — on top of broken incentives, leaving society stuck living with and maintaining that scaffolding forever.
 
 Inside **R-ARSED**, while no response class is inherently "good" or "bad" in isolation (Chapter 3.2), building a standalone *patch* solution is justified *only* after testing whether the problem can first be:
-* **Dissolved** by removing the broken rule, boundary, or perverse incentive that keeps generating it (often paired with an enabling tool);
-* **Absolved** cleanly if it sits below meaningful harm; or
-* **Evolved** out of existence as surrounding conditions mature.
+* **Evolved** into a natural **enabler** — just as living organisms evolved to breathe air effortlessly without artificial ventilators (unless injured or disabled), or a windmill turns the wind itself into its enabler rather than burning fuel in an engine to drive the mill;
+* **Dissolved** by removing the broken rule, boundary, or perverse incentive that keeps generating it; or
+* **Absolved** cleanly if it sits below meaningful harm.
 
 Only when an organically emerging problem still persists after those paths are tested does society commit scarce time, energy, and capital to **Solving** it.
 
