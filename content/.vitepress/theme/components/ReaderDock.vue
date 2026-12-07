@@ -1,10 +1,10 @@
 <script setup>
 import { ref, computed, watch, onMounted, onUnmounted, nextTick } from 'vue'
 import { useData, useRoute } from 'vitepress'
-import BookmarkButton from './BookmarkButton.vue'
+import { isBookmarked, toggleBookmark } from '../bookmarks.js'
 
 const emit = defineEmits(['open-discussions', 'open-chapters'])
-const { theme } = useData()
+const { theme, page } = useData()
 const route = useRoute()
 
 // Build ordered flat reading list from Introduction -> sidebar Parts & Chapters -> Conclusion
@@ -12,14 +12,10 @@ const bookPages = computed(() => {
   const pages = [{ text: 'Introduction', link: '/introduction' }]
   const sidebar = theme.value.sidebar || []
   for (const group of sidebar) {
-    if (group.link) {
-      pages.push({ text: group.text, link: group.link })
-    }
+    if (group.link) pages.push({ text: group.text, link: group.link })
     if (group.items && group.items.length) {
       for (const item of group.items) {
-        if (item.link) {
-          pages.push({ text: item.text, link: item.link })
-        }
+        if (item.link) pages.push({ text: item.text, link: item.link })
         if (item.items && item.items.length) {
           for (const sub of item.items) {
             if (sub.link) pages.push({ text: sub.text, link: sub.link })
@@ -47,6 +43,104 @@ const nextPage = computed(() =>
     ? bookPages.value[currentIndex.value + 1]
     : null
 )
+
+// Overflow (...) menu state
+const moreOpen = ref(false)
+const moreWrapRef = ref(null)
+const copied = ref(false)
+const hasNativeShare = ref(false)
+
+const bookmarked = computed(() => isBookmarked(route.path))
+const currentTitle = computed(() => page.value?.title || 'BUMPONOMICS®')
+
+function toggleMore() {
+  moreOpen.value = !moreOpen.value
+}
+
+function closeMore() {
+  moreOpen.value = false
+}
+
+async function handleBookmark() {
+  await toggleBookmark(route.path, currentTitle.value)
+  closeMore()
+}
+
+function handleDiscussions() {
+  closeMore()
+  emit('open-discussions')
+}
+
+async function handleShare() {
+  if (typeof window === 'undefined') return
+  const url = window.location.href
+  const title = `${currentTitle.value} — BUMPONOMICS®`
+  if (navigator.share) {
+    try {
+      await navigator.share({ title, url })
+      closeMore()
+      return
+    } catch {
+      // User cancelled share sheet
+      return
+    }
+  }
+  await handleCopyLink()
+}
+
+async function handleCopyLink() {
+  if (typeof window === 'undefined') return
+  try {
+    await navigator.clipboard.writeText(window.location.href)
+    copied.value = true
+    setTimeout(() => {
+      copied.value = false
+      closeMore()
+    }, 950)
+  } catch {
+    closeMore()
+  }
+}
+
+function shareLinkedIn() {
+  if (typeof window === 'undefined') return
+  const u = encodeURIComponent(window.location.href)
+  window.open(`https://www.linkedin.com/sharing/share-offsite/?url=${u}`, '_blank', 'noopener,noreferrer')
+  closeMore()
+}
+
+function shareX() {
+  if (typeof window === 'undefined') return
+  const u = encodeURIComponent(window.location.href)
+  const t = encodeURIComponent(`${currentTitle.value} — BUMPONOMICS®`)
+  window.open(`https://twitter.com/intent/tweet?url=${u}&text=${t}`, '_blank', 'noopener,noreferrer')
+  closeMore()
+}
+
+function handleReportFeedback() {
+  if (typeof window === 'undefined') return
+  const subject = encodeURIComponent(`Feedback on "${currentTitle.value}" (BUMPONOMICS®)`)
+  const body = encodeURIComponent(`Page: ${window.location.href}\n\nFeedback / Issue:\n`)
+  window.location.href = `mailto:contact@bumpconductor.com?subject=${subject}&body=${body}`
+  closeMore()
+}
+
+function handlePrint() {
+  closeMore()
+  if (typeof window !== 'undefined') window.print()
+}
+
+function handleOutsideClick(e) {
+  if (moreOpen.value && moreWrapRef.value && !moreWrapRef.value.contains(e.target)) {
+    moreOpen.value = false
+  }
+}
+
+function handleKeydown(e) {
+  if (e.key === 'Escape' && moreOpen.value) {
+    moreOpen.value = false
+  }
+}
 
 // Web Speech Read-Aloud engine
 const supported = ref(false)
@@ -203,23 +297,33 @@ watch(
   () => route.path,
   async () => {
     stopPlayback()
+    moreOpen.value = false
     await nextTick()
   }
 )
 
 onMounted(() => {
-  if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-    synth = window.speechSynthesis
-    supported.value = true
-    preferredVoice = pickBestVoice()
-    synth.onvoiceschanged = () => {
+  if (typeof window !== 'undefined') {
+    hasNativeShare.value = Boolean(navigator.share)
+    if ('speechSynthesis' in window) {
+      synth = window.speechSynthesis
+      supported.value = true
       preferredVoice = pickBestVoice()
+      synth.onvoiceschanged = () => {
+        preferredVoice = pickBestVoice()
+      }
     }
+    document.addEventListener('click', handleOutsideClick)
+    document.addEventListener('keydown', handleKeydown)
   }
 })
 
 onUnmounted(() => {
   stopPlayback()
+  if (typeof document !== 'undefined') {
+    document.removeEventListener('click', handleOutsideClick)
+    document.removeEventListener('keydown', handleKeydown)
+  }
 })
 </script>
 
@@ -283,7 +387,7 @@ onUnmounted(() => {
           </span>
         </div>
 
-        <!-- Right zone: Reader tools (Audio · Bookmark · Discussions) -->
+        <!-- Right zone: Listen + Overflow (...) menu -->
         <div class="dock-group dock-tools-group">
           <template v-if="supported">
             <button
@@ -331,19 +435,91 @@ onUnmounted(() => {
             </button>
           </template>
 
-          <BookmarkButton />
+          <!-- Clean (...) Overflow Menu -->
+          <div ref="moreWrapRef" class="dock-more-wrap">
+            <button
+              type="button"
+              class="dock-icon-btn dock-more-btn"
+              :class="{ 'is-active': moreOpen }"
+              @click.stop="toggleMore"
+              :aria-expanded="moreOpen"
+              aria-haspopup="menu"
+              title="More options (Bookmark, Discuss, Share, Feedback)"
+              aria-label="More reader options"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <circle cx="5" cy="12" r="1.8" />
+                <circle cx="12" cy="12" r="1.8" />
+                <circle cx="19" cy="12" r="1.8" />
+              </svg>
+              <span v-if="bookmarked" class="dock-bm-dot" aria-hidden="true"></span>
+            </button>
 
-          <button
-            type="button"
-            class="dock-icon-btn"
-            @click="emit('open-discussions')"
-            title="Discussions, notes & bookmarks"
-            aria-label="Open discussions, notes and bookmarks"
-          >
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
-            </svg>
-          </button>
+            <div v-if="moreOpen" class="dock-more-menu" role="menu">
+              <button type="button" class="dm-item" role="menuitem" @click="handleBookmark">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"
+                    :fill="bookmarked ? '#f59e0b' : 'none'"
+                    :stroke="bookmarked ? '#f59e0b' : 'currentColor'"
+                  />
+                </svg>
+                <span>{{ bookmarked ? 'Remove bookmark' : 'Bookmark page' }}</span>
+              </button>
+
+              <button type="button" class="dm-item" role="menuitem" @click="handleDiscussions">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                </svg>
+                <span>Discussions &amp; Notes</span>
+              </button>
+
+              <div class="dm-divider"></div>
+
+              <button v-if="hasNativeShare" type="button" class="dm-item" role="menuitem" @click="handleShare">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="18" cy="5" r="3"/>
+                  <circle cx="6" cy="12" r="3"/>
+                  <circle cx="18" cy="19" r="3"/>
+                  <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+                  <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+                </svg>
+                <span>Share page</span>
+              </button>
+
+              <button type="button" class="dm-item" role="menuitem" @click="handleCopyLink">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                  <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+                </svg>
+                <span>{{ copied ? 'Link copied ✓' : 'Copy link' }}</span>
+              </button>
+
+              <div class="dm-social-row">
+                <button type="button" class="dm-social-pill" role="menuitem" @click="shareLinkedIn">LinkedIn</button>
+                <button type="button" class="dm-social-pill" role="menuitem" @click="shareX">X</button>
+              </div>
+
+              <div class="dm-divider"></div>
+
+              <button type="button" class="dm-item" role="menuitem" @click="handlePrint">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 6 2 18 2 18 9"/>
+                  <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+                  <rect x="6" y="14" width="12" height="8"/>
+                </svg>
+                <span>Print / Save PDF</span>
+              </button>
+
+              <button type="button" class="dm-item" role="menuitem" @click="handleReportFeedback">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/>
+                  <line x1="4" y1="22" x2="4" y2="15"/>
+                </svg>
+                <span>Report issue / Feedback</span>
+              </button>
+            </div>
+          </div>
         </div>
       </div>
     </nav>
@@ -404,7 +580,7 @@ onUnmounted(() => {
 }
 
 .dock-tools-group {
-  gap: 12px;
+  gap: 8px;
 }
 
 .dock-nav-btn {
@@ -459,14 +635,8 @@ onUnmounted(() => {
   margin: 0 1px;
 }
 
-.dock-divider {
-  width: 1px;
-  height: 18px;
-  background: var(--vp-c-divider);
-  margin: 0 2px;
-}
-
 .dock-icon-btn {
+  position: relative;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -513,6 +683,109 @@ onUnmounted(() => {
   color: var(--vp-c-brand-1);
 }
 
+.dock-more-wrap {
+  position: relative;
+}
+
+.dock-bm-dot {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #f59e0b;
+}
+
+.dock-more-menu {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  right: 0;
+  width: 230px;
+  padding: 6px;
+  border-radius: 12px;
+  background: var(--vp-c-bg, #ffffff);
+  border: 1px solid var(--vp-c-divider);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.16);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  z-index: 120;
+  animation: dmPop 0.14s ease-out;
+}
+
+@keyframes dmPop {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dm-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 8px 10px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--vp-c-text-1);
+  font-size: 13px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.dm-item:hover {
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-brand-1);
+}
+
+.dm-item svg {
+  flex-shrink: 0;
+  color: var(--vp-c-text-2);
+}
+
+.dm-item:hover svg {
+  color: var(--vp-c-brand-1);
+}
+
+.dm-divider {
+  height: 1px;
+  background: var(--vp-c-divider);
+  margin: 4px 6px;
+}
+
+.dm-social-row {
+  display: flex;
+  gap: 6px;
+  padding: 2px 8px 4px;
+}
+
+.dm-social-pill {
+  flex: 1;
+  padding: 5px 8px;
+  border-radius: 7px;
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-2);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.dm-social-pill:hover {
+  border-color: var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1);
+}
+
 @media (max-width: 560px) {
   .dock-nav-label,
   .dock-audio-label {
@@ -528,7 +801,7 @@ onUnmounted(() => {
   }
 
   .dock-tools-group {
-    gap: 8px;
+    gap: 6px;
   }
 
   .dock-icon-btn,

@@ -98,7 +98,15 @@ export default withPwa(defineConfig({
     ['link', { rel: 'apple-touch-icon', href: '/pwa-192x192.png' }],
     ['meta', { name: 'theme-color', content: '#3451b2' }],
     ['meta', { name: 'apple-mobile-web-app-capable', content: 'yes' }],
-    ['meta', { name: 'apple-mobile-web-app-status-bar-style', content: 'black-translucent' }]
+    ['meta', { name: 'apple-mobile-web-app-status-bar-style', content: 'black-translucent' }],
+    ['meta', { property: 'og:type', content: 'website' }],
+    ['meta', { property: 'og:site_name', content: 'BUMPONOMICS®' }],
+    ['meta', { property: 'og:title', content: 'BUMPONOMICS® — An Economy That Works for Life' }],
+    ['meta', { property: 'og:description', content: 'A new economic theory and pragmatic playbook for real change — turning today\'s problems into lasting progress, powered in practice by www.bumps.app.' }],
+    ['meta', { property: 'og:image', content: 'https://www.bumponomics.com/pwa-512x512.png' }],
+    ['meta', { name: 'twitter:card', content: 'summary' }],
+    ['meta', { name: 'twitter:title', content: 'BUMPONOMICS® — An Economy That Works for Life' }],
+    ['meta', { name: 'twitter:description', content: 'A new economic theory and pragmatic playbook for real change — powered in practice by www.bumps.app.' }]
   ],
   markdown: {
     math: true,
