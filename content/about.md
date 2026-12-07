@@ -22,7 +22,15 @@ This online book — examining how an economy can align Micro, Meso, and Macro l
 A practical set of problem-transforming skills designed to help individuals and organisations improve their States-of-Beings — usable offline in human-to-human collaboration, independently online, or integrated into digital workflows. Explore more at **[www.bumpconductor.com](https://www.bumpconductor.com)**.
 
 ### 3. The BUMPS® App *(Problem Transformation Network)*
-A collaborative platform combining Human Intelligence (HI) and Artificial Intelligence (AI) to help people map and transform **BUMPS Big Unsolved Meaningful Problems worth Solving™** at scale. Visit **[bumps.app](https://bumps.app)**.
+A collaborative platform combining Human Intelligence (HI) and Artificial Intelligence (AI) to help people map and transform **BUMPS Big Unsolved Meaningful Problems worth Solving™** at scale. Visit **[www.bumps.app](https://www.bumps.app)**.
+
+---
+
+## Self-Correcting Governance (Dogfooding BUMPONOMICS)
+
+A legitimate question for any platform is: *how does it avoid becoming a rent-seeking monopoly or drifting away from the people it serves?*
+
+Rather than relying on static corporate pledges, **the BUMPS® platform applies BUMPONOMICS recursively to itself**. Any concern about anti-capture, governance, or how `www.bumps.app` must evolve to meet the needs of its users and its operating environment can be raised, corroborated, weighed across multi-party **TRADE-OFFS**, and transformed **openly inside the BUMPS® platform itself** — backed by an open CC BY-NC-ND 4.0 methodology so anyone can practice BUMPONOMICS offline with zero lock-in.
 
 ---
 
