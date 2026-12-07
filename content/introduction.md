@@ -59,7 +59,3 @@ This book practices what it argues. Rather than asserting a framework from the t
 2. **Part III (Historical Audit & Transition):** Test what fifteen major economic schools have already solved, expose why broken incentives persist, and map the transition from diagnosing to redesigning.
 3. **Parts IV & V (The BUMPONOMICS® Operating System & Measurement):** Decompose the economic breakdown into concrete sub-problems — earning each mechanism (*4Ds & Proof-of-Problem, SPARRING, TRADE-OFFS, Compasses & Holons, GIVE, and Human Sovereignty*) directly against existing real-world alternatives.
 4. **Part VI (The Pragmatic Playbook):** Walk an illustrative everyday problem end-to-end through the whole framework and lay out a concrete 90-day adoption playbook — from a two-minute offline habit on paper to collaborative problem transformation on **[www.bumps.app](https://www.bumps.app)**.
-
----
-
-Continue to: **[Part I — The Economic Situation](./01-the-economic-situation/00-part-1-summary.md)**

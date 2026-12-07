@@ -56,7 +56,3 @@ Notice the deeper flaw beneath all three weaknesses: **the dominant economic sys
 When the engine damages the health of its participants or shrinks the carrying capacity of its operating environment, the financial headline often keeps flashing green — because repairing damage, treating burnout, and extracting scarcer resources all count as *more* GDP transactions.
 
 A system that rewards its own side effects cannot heal itself. To understand what is actually happening across every layer of society — and where the boundary of economic accounting breaks down — we have to look past the aggregate averages and examine the real actors, their perspectives, and the system in context.
-
----
-
-Continue to: **[1.2 System Boundaries & The Operating Environment](./02-system-boundaries-and-operating-environment.md)**

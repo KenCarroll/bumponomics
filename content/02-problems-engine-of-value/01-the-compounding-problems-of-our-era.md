@@ -50,7 +50,3 @@ Notice what all five situations have in common: **none of them can be solved cle
 Moreover, these situations do not sit still — they are continuously reshaped by broader demographic, technological, and ecological currents moving at different speeds and time horizons, acting as tailwinds for some actors and headwinds for others. Reading those larger currents clearly helps participants distinguish temporary turbulence from structural shifts.
 
 Before we can redesign how economics responds to these interconnected realities, we need to understand **what a problem actually is** — and why real problems are the very force that drives human beings to organise and act.
-
----
-
-Continue to: **[2.2 What a Problem Actually Is](./02-what-a-problem-actually-is.md)**

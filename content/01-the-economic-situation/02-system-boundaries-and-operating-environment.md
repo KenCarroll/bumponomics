@@ -35,7 +35,3 @@ Equally important, **not everyone holds equal power to draw that boundary**:
 - Less powerful communities, ecosystems, and future generations absorb the unpriced costs pushed outside it.
 
 Seeing the boundary clearly raises the next practical question: **who are the living actors operating across these layers, what incentives pull them apart, and why do their differing perspectives matter?**
-
----
-
-Continue to: **[1.3 Actors, Perspectives & Incentives](./03-actors-perspectives-and-incentives.md)**

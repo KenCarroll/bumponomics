@@ -77,7 +77,3 @@ Because the SPARRING loop applies recursively, participants also apply it to **t
 > [!TIP] In Practice — Run a Loop This Week
 > - **Offline (2 minutes):** Pick one stuck issue, pick the smallest reversible Action, and write down the exact signal and date that will prove it wrong.
 > - **On [www.bumps.app](https://www.bumps.app):** Track the live SPARRING loop across participants, separate local Actions from reusable Solutions, and record honest Reviews until Negligible Gains.
-
----
-
-Continue to: **[4.3 Beyond the Single Bottom Line](./03-beyond-the-single-bottom-line.md)**

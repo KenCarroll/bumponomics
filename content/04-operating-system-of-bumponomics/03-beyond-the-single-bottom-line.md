@@ -95,7 +95,3 @@ For a working enterprise asking *"how does this help next quarter?"*, TRADE-OFFS
 > [!TIP] In Practice — Audit One Decision
 > - **Offline (5 minutes):** Before your next major commitment, score it quickly across **TRADE** (inputs) and **OFFS** (outcomes) for *Self, Others, Shared Systems, and Living Ecosystems*.
 > - **On [www.bumps.app](https://www.bumps.app):** Record multi-party TRADE-OFFS transparently so affected stakeholders can flag hidden costs before they compound.
-
----
-
-Continue to: **[4.4 Compasses, Swarms & Polycentric Governance](./04-compasses-swarms-and-polycentric-governance.md)**

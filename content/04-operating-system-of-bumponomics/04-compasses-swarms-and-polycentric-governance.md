@@ -66,7 +66,3 @@ Decentralised swarming is **not** anarchy. Polycentric governance pairs explicit
 > [!TIP] In Practice — Set a Compass & Form a Swarm
 > - **Offline (10 minutes):** Draft a one-page **Compass** (*Direction, Anti-Direction, Non-Negotiable Boundary*) for your team or household and agree who holds *advise*, *approve*, or *block* authority.
 > - **On [www.bumps.app](https://www.bumps.app):** Publish a shared Space Compass, invite a cross-boundary Swarm around a qualified problem, and disperse cleanly once it reaches negligible gains.
-
----
-
-Continue to: **[4.5 Holon Systems, Emergence & Place Landscapes](./05-holon-systems-and-place-landscapes.md)**

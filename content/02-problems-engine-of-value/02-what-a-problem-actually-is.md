@@ -47,7 +47,3 @@ In **BUMPONOMICS**, real problems are never engineered to keep factories or quar
 Yet this leaves two urgent questions for any economic system:
 1. Why do historically successful economic systems eventually stop transforming the biggest problems in front of them? *(Chapter 2.3)*
 2. How can society separate organically emerging, escalating harm from everyday noise and manufactured demand before committing scarce resources? *(Part IV)*
-
----
-
-Continue to: **[2.3 Evolutionary Limits of Dominant Systems](./03-evolutionary-limits-of-dominant-systems.md)**

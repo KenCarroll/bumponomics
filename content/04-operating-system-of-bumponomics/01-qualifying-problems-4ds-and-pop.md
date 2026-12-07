@@ -63,7 +63,3 @@ To guard against severity inflation — where every faction lobbies to rate its 
 > [!TIP] In Practice — Qualify Before You Commit
 > - **Offline (2 minutes):** Write down one recurring pain, classify it honestly on the 4Ds (*Discomfort → Demise*), and name one observable fact anyone else can verify.
 > - **On [www.bumps.app](https://www.bumps.app):** Log the Situation, invite affected perspectives to corroborate Proof-of-Problem, and let shared 4D evidence surface what truly warrants action.
-
----
-
-Continue to: **[4.2 The Self-Correcting SPARRING Engine](./02-the-self-correcting-sparring-engine.md)**

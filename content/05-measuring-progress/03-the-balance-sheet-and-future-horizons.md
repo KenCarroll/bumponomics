@@ -54,7 +54,3 @@ To see why slowing wasteful churn need not bankrupt public budgets, compare two 
 | **Aligns Micro, Meso & Macro:** Personal well-being, enterprise resilience, and ecological health reinforce one another instead of colliding. | **Incumbent Resistance:** Actors currently profiting from revolving problems will actively hinder or weaponise transition efforts. |
 | **Self-Correcting by Design:** Falsifiable actions, multi-party TRADE-OFFS, and early 4D sensing catch breakdowns before collapse. | **Coordination Overhead:** Multi-party accounting requires discipline; if poorly designed, it could bog down in bureaucracy unless protected by the *Negligible Gains* stopping rule. |
 | **Preserves Market Discovery:** Keeps fast price signals and decentralised entrepreneurship while adding the viability boundaries prices alone cannot see. | **Uneven Adoption Across Borders:** Regions that internalise ecological and social costs early face short-term competitive pressure from jurisdictions that do not — requiring real-world coalition and trade coordination. |
-
----
-
-Continue to: **[Part VI — The Pragmatic Playbook](../06-the-pragmatic-playbook/00-part-6-summary.md)**

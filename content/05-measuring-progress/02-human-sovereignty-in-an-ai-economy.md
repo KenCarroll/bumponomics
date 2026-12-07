@@ -70,7 +70,3 @@ When human sovereignty is protected structurally rather than left to voluntary c
 > [!TIP] In Practice — Keep Humans Sovereign
 > - **Offline (team rule):** Use AI to cluster evidence and draft options, never to declare a problem solved or override living stakeholder testimony.
 > - **On [www.bumps.app](https://www.bumps.app):** Every AI synthesis is quarantined as a draft, communities can set Human-Only Sanctuaries, and only living participants can attest Proof-of-Problem or Proof-of-Solution.
-
----
-
-Continue to: **[5.3 The Balance Sheet & Future Horizons](./03-the-balance-sheet-and-future-horizons.md)**

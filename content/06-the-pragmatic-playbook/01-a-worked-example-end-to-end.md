@@ -68,7 +68,3 @@ At Week 6, living participants — never an automated dashboard alone — attest
 * **If it fails:** The pre-agreed falsification trigger stops the move early without blame, preserving trust and capital for the next iteration.
 
 **Offline vs. on [www.bumps.app](https://www.bumps.app):** Six neighbours can run Week 1 on a single whiteboard. Once thirty shops, multiple couriers, parents, and council departments need to corroborate evidence, weigh multi-party TRADE-OFFS, and publish a reusable Solution for other towns without losing track of dissenting voices, **[www.bumps.app](https://www.bumps.app)** provides the shared Problem Transformation Network where live real-world cases are actually captured and coordinated.
-
----
-
-Continue to: **[6.2 The 90-Day Adoption Playbook](./02-the-90-day-adoption-playbook.md)**

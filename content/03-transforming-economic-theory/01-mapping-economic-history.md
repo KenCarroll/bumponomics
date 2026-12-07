@@ -48,7 +48,3 @@ flowchart LR
 Each generation of economists built genuine tools that humanity still needs — decentralised price discovery (Smith, Hayek), demand stabilisation (Keynes), polycentric commons governance (Ostrom), human capabilities (Sen), and biophysical boundaries (Daly, Raworth).
 
 Yet none of these schools alone produced a **self-correcting economic operating system** capable of aligning personal, organisational, and planetary scales simultaneously. To see why broken patterns persist even when better ideas already exist, we have to look honestly at **power, incentives, and who benefits from the status quo**.
-
----
-
-Continue to: **[3.2 Power, Incentives & WHO'S R-ARSED](./02-whos-r-arsed.md)**
