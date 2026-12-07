@@ -39,6 +39,22 @@ For everyday practice — whether in a household, an enterprise, a works council
 
 ---
 
+## Becoming a Bumpivore
+
+In nature, **herbivores** are adapted to eating plants, **carnivores** to meat (*Latin: vorare* — "to devour"), and **omnivores** to both. In that sense, **every human being is a Bumpivore by nature** — a *"problem eater"* who derives energy, growth, and vitality from transforming meaningful problems into lasting progress.
+
+In economic life, this marks the next evolution of the **entrepreneur**: moving beyond building perpetual corporations to capture private profit, toward becoming a **conscious Bumpivore** — spotting consequential problems early, rallying a temporary swarm, evolving the problem into a lasting enabler (`+GIVE`), and dispersing cleanly to tackle the next one.
+
+Just like food, **not all problems are healthy**. Today, humanity spends most of its finite energy climbing over a growing **mountain range of man-made problems** — self-inflicted friction, broken rules, manufactured outrage, and yesterday's leftover "solutions" that drain wellness rather than nourish growth. By dissolving those man-made barriers, we free ourselves for **nature's own problems** — the genuine, nourishing questions presented to our minds, bodies, and communities by the living world and the universe itself. There is an endless supply of them; we can only see as far as our current horizon, and every problem we transform widens our view to richer problems beyond it.
+
+Bumpivores therefore take care which problems they cultivate and consume, guided by four plain value inversions:
+* **Being free to grow** *over* being confined to making a living
+* **Addressing our real needs** *over* overindulging manufactured wants
+* **Advancing our species and living environment** *over* accumulating isolated private wealth
+* **Collaboration** *over* zero-sum competition
+
+---
+
 ## Three Practical Next Steps
 
 An economic theory is only as useful as what it changes in practice. You do not need to wait for global consensus to test whether these ideas hold up:

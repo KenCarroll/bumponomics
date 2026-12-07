@@ -19,6 +19,8 @@ In modern markets and politics, scarce human attention and capital are pulled in
 - **Early, unpriced breakdowns** — rising staff burnout, thinning soil, eroding trust — are routinely ignored until they erupt into expensive emergencies.
 - **Loud, well-funded complaints** or vanity initiatives routinely capture budgets even when no real living harm is at stake.
 
+Inside organisations, this blindness is structural. In his famous **Iceberg of Ignorance** study at Calsonic (**Sidney Yoshida**, 1989), only **4%** of frontline problems were known to senior executives, **9%** to middle managers, and **74%** to team leaders — while **100%** were known to frontline staff. Any system that relies on top-down visibility misses almost all of living reality.
+
 Mapping **WHO'S R-ARSED** around problem prioritisation reveals the structural trap:
 - **Suffering:** Households, frontline workers, and ecosystems whose early warnings go unheard until breakdown becomes undeniable.
 - **Orchestrating & Hindering:** Institutions and managers drowning in unprioritised issues, forced to fight today's loudest fires rather than address root causes early.

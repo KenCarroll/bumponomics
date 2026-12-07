@@ -13,6 +13,14 @@ In nature, living organisms do not treat environmental strain as a mistake. A tr
 
 > **"Problems act as a societal magnetism — drawing us together to coordinate, collaborate, and cooperate, or pushing us apart to compete. Because these magnetic fields of tension compel us to act, they determine our progress."**
 
+Yet look around modern society and run four simple tests:
+1. Walk into any bookshop and ask for their section on **problem solving**.
+2. Ask any child what problem-solving skills or tools they are being taught at school.
+3. Ask any organisation to show you its formal problem-solving capability.
+4. Ask your friends and colleagues: *what real problems are you solving?*
+
+Most people can describe their job title, their processes, or the products they ship — yet ask them to define the real problems they are solving, and you often get a blank look. We live in a world driven by problems, yet almost devoid of a conscious problem-solving culture.
+
 ---
 
 ## Problems vs. Challenges: Why Language Matters

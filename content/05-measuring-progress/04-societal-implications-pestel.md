@@ -23,7 +23,7 @@ Under **BUMPONOMICS**, public governance centres on a **socially shared marketpl
 ### Social — Problems as Visible Social Magnets
 Most people experience organisational and civic power as an opaque game whose real rules are never spoken aloud.
 
-Once humans recognise that **problems act like social magnets — attracting and repelling people, energy, and coalitions** — the game changes completely. The underlying rules of coordination become known and openly communicated. Power shifts away from static titles and gatekeepers toward those who genuinely transform consequential harm — tested openly against the **4D Consequence Test** rather than institutional inertia.
+Once humans recognise that **problems act like social magnets — attracting and repelling people, energy, and coalitions** — the game changes completely. The underlying rules of coordination become known and openly communicated. Power shifts away from static titles and gatekeepers toward those who genuinely transform consequential harm — tested openly against the **4D Consequence Test** rather than institutional inertia. Even **education** shifts its purpose: from training children as future inputs for GDP growth to raising capable, resilient problem solvers.
 
 ---
 

@@ -20,7 +20,7 @@ Grounded in **W. Ross Ashby's** *Law of Requisite Variety* (1956) and **Stafford
 *Explore in:* **[4.2 The SPARRING Engine](/04-operating-system-of-bumponomics/02-the-self-correcting-sparring-engine)** · **[5.1 GIVE Over GDP](/05-measuring-progress/01-give-over-gdp-and-progress-traps)**
 
 ### 3. Ecological Economics, Thermodynamics, Circular & Doughnut Economics
-Building on **Nicholas Georgescu-Roegen's** thermodynamic limits (1971), **Herman Daly's** steady-state economics (1977), **Kate Raworth's** *Doughnut Economics* (2017), **circular economy** design, and **post-growth** research, BUMPONOMICS nests the financial ledger strictly inside hard biophysical floors and planetary boundaries — going further by shifting investment from inanimate product churn toward living co-evolution.
+Building on **Henry George's** recognition of land and nature as a shared commons (*Progress and Poverty*, 1879), **Nicholas Georgescu-Roegen's** thermodynamic limits (1971), **Herman Daly's** steady-state economics (1977), **Kate Raworth's** *Doughnut Economics* (2017), **circular economy** design, and **post-growth** research, BUMPONOMICS nests the financial ledger strictly inside hard biophysical floors and planetary boundaries — going further by shifting investment from inanimate product churn toward living co-evolution.
 *Explore in:* **[2.3 Evolutionary Limits](/02-problems-engine-of-value/03-evolutionary-limits-of-dominant-systems)** · **[3.1 Mapping Economic History](/03-transforming-economic-theory/01-mapping-economic-history)** · **[5.4 PESTEL Outlook](/05-measuring-progress/04-societal-implications-pestel)**
 
 ---
