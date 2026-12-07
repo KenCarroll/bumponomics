@@ -48,7 +48,7 @@ import {
   mdiHeadQuestionOutline,
   mdiSwordCross,
   mdiHandBackRightOutline,
-  mdiSitemapOutline,
+  mdiAccountMusicOutline,
   mdiHeartBrokenOutline
 } from '@mdi/js'
 
@@ -113,7 +113,7 @@ const MDI_MAP = {
   deciding: mdiHeadQuestionOutline,
   weaponising: mdiSwordCross,
   hindering: mdiHandBackRightOutline,
-  orchestrating: mdiSitemapOutline,
+  orchestrating: mdiAccountMusicOutline,
   suffering: mdiHeartBrokenOutline,
   time: mdiClockOutline,
   resources: mdiPackageVariantClosed,
