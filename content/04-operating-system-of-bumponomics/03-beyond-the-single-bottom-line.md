@@ -55,7 +55,7 @@ To keep market prices fast while making hidden costs impossible to ignore, **BUM
 | **OFFS** | **F — Fairness** | Multi-party equity across self, others, shared systems, and living ecosystems. |
 | **OFFS** | **S — States-of-Beings** | Lived health, safety, dignity, institutional trust, and vitality. |
 
-Notice where money sits: **inside Resources** — vital and fast, yet no longer allowed to masquerade as the entire ledger. When two legitimate `OFFS` collide (for example, affordable housing vs. local habitat), a clear **lexicographic tie-breaker** applies: hard biophysical and *Demise* boundaries are non-tradable floors; above those floors, local Compasses and transparent multi-party pricing decide.
+Notice where money sits: **inside Resources** — vital and fast, yet no longer allowed to masquerade as the entire ledger. When two legitimate **OFFS** collide (for example, affordable housing vs. local habitat), a clear **lexicographic tie-breaker** applies: hard biophysical and *Demise* boundaries are non-tradable floors (direct *Demise*-vs.-*Demise* collisions require explicit democratic or fiduciary arbitration); above those floors, local Compasses and transparent multi-party pricing decide.
 
 ---
 

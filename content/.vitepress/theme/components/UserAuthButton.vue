@@ -49,12 +49,6 @@ async function handleSignOut() {
   await logoutUser()
 }
 
-function handleOutsideClick(e) {
-  if (showMenu.value && wrapperRef.value && !wrapperRef.value.contains(e.target)) {
-    showMenu.value = false
-  }
-}
-
 function handleKeydown(e) {
   if (e.key === 'Escape' && showMenu.value) {
     showMenu.value = false
@@ -62,12 +56,10 @@ function handleKeydown(e) {
 }
 
 onMounted(() => {
-  document.addEventListener('click', handleOutsideClick)
   document.addEventListener('keydown', handleKeydown)
 })
 
 onUnmounted(() => {
-  document.removeEventListener('click', handleOutsideClick)
   document.removeEventListener('keydown', handleKeydown)
 })
 </script>
@@ -105,69 +97,105 @@ onUnmounted(() => {
       </div>
     </button>
 
-    <!-- Anchored Profile & Preferences Dropdown -->
-    <div v-if="showMenu" class="profile-dropdown" role="menu">
-      <template v-if="currentUser">
-        <div class="dropdown-identity">
-          <div class="identity-name">{{ currentUser.displayName || 'BUMPONOMICS Reader' }}</div>
-          <div class="identity-email">{{ currentUser.email }}</div>
+    <!-- Right-Side Account & Preferences Drawer -->
+    <Teleport to="body">
+      <div class="account-drawer-overlay" :class="{ open: showMenu }" @click="closeMenu"></div>
+      <aside
+        class="account-drawer"
+        :class="{ open: showMenu }"
+        role="dialog"
+        aria-label="Account and preferences"
+      >
+        <div class="ad-header">
+          <span class="ad-title">{{ currentUser ? 'Account' : 'Account & Preferences' }}</span>
+          <button type="button" class="ad-close-btn" @click="closeMenu" aria-label="Close account panel">&times;</button>
         </div>
-        <div class="dropdown-divider"></div>
-      </template>
 
-      <template v-else>
-        <button type="button" class="dropdown-item dropdown-item-primary" role="menuitem" @click="openAuthModal">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/>
-            <polyline points="10 17 15 12 10 7"/>
-            <line x1="15" y1="12" x2="3" y2="12"/>
-          </svg>
-          <span>Sign in</span>
-        </button>
-        <div class="dropdown-divider"></div>
-      </template>
+        <div class="ad-body">
+          <template v-if="currentUser">
+            <div class="ad-identity-card">
+              <div class="ad-identity-avatar">
+                <img
+                  v-if="currentUser.photoURL"
+                  :src="currentUser.photoURL"
+                  :alt="currentUser.displayName || 'User'"
+                  class="user-avatar-img"
+                />
+                <div v-else class="user-avatar-fallback">
+                  {{ (currentUser.displayName || currentUser.email || 'U')[0].toUpperCase() }}
+                </div>
+              </div>
+              <div class="ad-identity-text">
+                <div class="identity-name">{{ currentUser.displayName || 'BUMPONOMICS Reader' }}</div>
+                <div class="identity-email">{{ currentUser.email }}</div>
+              </div>
+            </div>
+          </template>
 
-      <button type="button" class="dropdown-item" role="menuitem" @click="handleOpenBookmarks">
-        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
-        </svg>
-        <span class="item-label">Saved Bookmarks</span>
-        <span v-if="bookmarks.length" class="item-badge">{{ bookmarks.length }}</span>
-      </button>
+          <template v-else>
+            <div class="ad-signin-card">
+              <p class="ad-signin-desc">
+                Sign in to sync your saved bookmarks, chapter notes, and discussions across devices.
+              </p>
+              <button type="button" class="ad-signin-cta" @click="openAuthModal">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/>
+                  <polyline points="10 17 15 12 10 7"/>
+                  <line x1="15" y1="12" x2="3" y2="12"/>
+                </svg>
+                <span>Sign in</span>
+              </button>
+            </div>
+          </template>
 
-      <button type="button" class="dropdown-item" role="menuitem" @click="toggleTheme">
-        <svg v-if="isDark" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="12" cy="12" r="5"/>
-          <line x1="12" y1="1" x2="12" y2="3"/>
-          <line x1="12" y1="21" x2="12" y2="23"/>
-          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
-          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
-          <line x1="1" y1="12" x2="3" y2="12"/>
-          <line x1="21" y1="12" x2="23" y2="12"/>
-          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
-          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
-        </svg>
-        <svg v-else viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-        </svg>
-        <span class="item-label">Appearance</span>
-        <span class="item-value">{{ isDark ? 'Dark' : 'Light' }}</span>
-      </button>
+          <div class="ad-section-label">Reader Preferences</div>
 
-      <PwaInstallButton @installed="closeMenu" />
+          <div class="ad-menu-list">
+            <button type="button" class="dropdown-item" @click="handleOpenBookmarks">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+              </svg>
+              <span class="item-label">Saved Bookmarks</span>
+              <span v-if="bookmarks.length" class="item-badge">{{ bookmarks.length }}</span>
+            </button>
 
-      <template v-if="currentUser">
-        <div class="dropdown-divider"></div>
-        <button type="button" class="dropdown-item dropdown-item-danger" role="menuitem" @click="handleSignOut">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
-            <polyline points="16 17 21 12 16 7"/>
-            <line x1="21" y1="12" x2="9" y2="12"/>
-          </svg>
-          <span>Sign out</span>
-        </button>
-      </template>
-    </div>
+            <button type="button" class="dropdown-item" @click="toggleTheme">
+              <svg v-if="isDark" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="5"/>
+                <line x1="12" y1="1" x2="12" y2="3"/>
+                <line x1="12" y1="21" x2="12" y2="23"/>
+                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                <line x1="1" y1="12" x2="3" y2="12"/>
+                <line x1="21" y1="12" x2="23" y2="12"/>
+                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+              </svg>
+              <svg v-else viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+              </svg>
+              <span class="item-label">Appearance</span>
+              <span class="item-value">{{ isDark ? 'Dark' : 'Light' }}</span>
+            </button>
+
+            <PwaInstallButton @installed="closeMenu" />
+          </div>
+
+          <template v-if="currentUser">
+            <div class="ad-footer">
+              <button type="button" class="dropdown-item dropdown-item-danger" @click="handleSignOut">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+                  <polyline points="16 17 21 12 16 7"/>
+                  <line x1="21" y1="12" x2="9" y2="12"/>
+                </svg>
+                <span>Sign out</span>
+              </button>
+            </div>
+          </template>
+        </div>
+      </aside>
+    </Teleport>
 
     <UserModal :is-open="showAuthModal" @close="closeAuthModal" />
   </div>
@@ -197,22 +225,32 @@ onUnmounted(() => {
   transform: scale(1.05);
 }
 
+.auth-trigger-btn:focus {
+  outline: none;
+}
+
+.auth-trigger-btn:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 2px;
+}
+
 .signin-pill {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 4px 10px;
-  background: rgba(16, 185, 129, 0.1);
-  border: 1px solid rgba(16, 185, 129, 0.3);
+  padding: 5px 12px;
+  background: var(--vp-c-brand-soft, rgba(52, 81, 178, 0.1));
+  border: 1px solid var(--vp-c-brand-1, #3451b2);
   border-radius: 20px;
   font-size: 13px;
   font-weight: 600;
-  color: var(--vp-c-text-1, #1e293b);
-  transition: background-color 0.2s;
+  color: var(--vp-c-brand-1, #3451b2);
+  transition: background-color 0.2s, color 0.2s;
 }
 
 .signin-pill:hover {
-  background: rgba(16, 185, 129, 0.2);
+  background: var(--vp-c-brand-1, #3451b2);
+  color: #ffffff;
 }
 
 .user-avatar-badge {
@@ -228,14 +266,14 @@ onUnmounted(() => {
   height: 100%;
   border-radius: 50%;
   object-fit: cover;
-  border: 2px solid #10b981;
+  border: 2px solid var(--vp-c-brand-1, #3451b2);
 }
 
 .user-avatar-fallback {
   width: 100%;
   height: 100%;
   border-radius: 50%;
-  background: linear-gradient(135deg, #10b981, #059669);
+  background: linear-gradient(135deg, #3451b2, #5672cd);
   color: white;
   font-weight: 700;
   font-size: 14px;
@@ -269,34 +307,160 @@ onUnmounted(() => {
   50% { opacity: 0.9; }
 }
 
-/* Anchored Profile Dropdown */
-.profile-dropdown {
-  position: absolute;
-  top: calc(100% + 8px);
+/* Right-Side Account & Preferences Drawer */
+.account-drawer-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s ease;
+  z-index: 190;
+  backdrop-filter: blur(2px);
+}
+
+.account-drawer-overlay.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.account-drawer {
+  position: fixed;
+  top: 0;
   right: 0;
-  width: 248px;
+  transform: translateX(100%);
+  visibility: hidden;
+  width: min(340px, 90vw);
+  height: 100vh;
   background: var(--vp-c-bg, #ffffff);
-  border: 1px solid var(--vp-c-divider, rgba(0, 0, 0, 0.12));
+  box-shadow: none;
+  transition: transform 0.26s cubic-bezier(0.25, 1, 0.5, 1), visibility 0.26s ease;
+  z-index: 191;
+  display: flex;
+  flex-direction: column;
+}
+
+.account-drawer.open {
+  transform: translateX(0);
+  visibility: visible;
+  box-shadow: -4px 0 24px rgba(0, 0, 0, 0.14);
+}
+
+.ad-header {
+  height: var(--vp-nav-height, 64px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  border-bottom: 1px solid var(--vp-c-divider);
+  flex-shrink: 0;
+}
+
+.ad-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--vp-c-text-1);
+}
+
+.ad-close-btn {
+  background: none;
+  border: none;
+  font-size: 28px;
+  line-height: 1;
+  color: var(--vp-c-text-1);
+  cursor: pointer;
+  padding: 4px;
+}
+
+.ad-close-btn:hover {
+  color: var(--vp-c-brand-1);
+}
+
+.ad-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 18px 18px 24px;
+  overflow-y: auto;
+}
+
+.ad-identity-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
   border-radius: 12px;
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.14);
-  padding: 6px;
-  z-index: 200;
-  animation: dropdownIn 0.14s ease-out;
+  background: var(--vp-c-bg-soft);
+  border: 1px solid var(--vp-c-divider);
+  margin-bottom: 20px;
 }
 
-@keyframes dropdownIn {
-  from {
-    opacity: 0;
-    transform: translateY(-4px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+.ad-identity-avatar {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
 }
 
-.dropdown-identity {
-  padding: 8px 10px 6px;
+.ad-identity-text {
+  min-width: 0;
+  flex: 1;
+}
+
+.ad-signin-card {
+  padding: 16px;
+  border-radius: 12px;
+  background: var(--vp-c-bg-soft);
+  border: 1px solid var(--vp-c-divider);
+  margin-bottom: 22px;
+}
+
+.ad-signin-desc {
+  margin: 0 0 14px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--vp-c-text-2);
+}
+
+.ad-signin-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  height: 40px;
+  border-radius: 20px;
+  border: none;
+  background: var(--vp-c-brand-1, #3451b2);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.ad-signin-cta:hover {
+  background: var(--vp-c-brand-2, #3a5ccc);
+}
+
+.ad-section-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--vp-c-text-3);
+  padding: 0 8px 8px;
+}
+
+.ad-menu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ad-footer {
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid var(--vp-c-divider);
 }
 
 .identity-name {

@@ -9,7 +9,7 @@ layout: home
 hero:
   name: "BUMPONOMICS®"
   text: "An Economy That Works for Life."
-  tagline: "A new economic theory and pragmatic playbook for real change — turning today's problems into lasting progress, powered in practice by bumps.app."
+  tagline: "A new economic theory and pragmatic playbook for real change — turning today's problems into lasting progress, powered in practice by www.bumps.app."
   image:
     src: /bumps-logo.svg
     alt: BUMPS Logo
