@@ -2,6 +2,9 @@
 import { ref, computed, watch, onMounted, onUnmounted, nextTick } from 'vue'
 import { useData, useRoute } from 'vitepress'
 import { isBookmarked, toggleBookmark } from '../bookmarks.js'
+import { currentUser } from '../firebase.js'
+import UserModal from './UserModal.vue'
+import FeedbackModal from './FeedbackModal.vue'
 
 const emit = defineEmits(['open-discussions', 'open-chapters'])
 const { theme, page } = useData()
@@ -49,6 +52,8 @@ const moreOpen = ref(false)
 const moreWrapRef = ref(null)
 const copied = ref(false)
 const hasNativeShare = ref(false)
+const showAuthModal = ref(false)
+const showFeedbackModal = ref(false)
 
 const bookmarked = computed(() => isBookmarked(route.path))
 const currentTitle = computed(() => page.value?.title || 'BUMPONOMICS®')
@@ -62,8 +67,12 @@ function closeMore() {
 }
 
 async function handleBookmark() {
-  await toggleBookmark(route.path, currentTitle.value)
   closeMore()
+  if (!currentUser.value) {
+    showAuthModal.value = true
+    return
+  }
+  await toggleBookmark(route.path, currentTitle.value)
 }
 
 function handleDiscussions() {
@@ -118,11 +127,8 @@ function shareX() {
 }
 
 function handleReportFeedback() {
-  if (typeof window === 'undefined') return
-  const subject = encodeURIComponent(`Feedback on "${currentTitle.value}" (BUMPONOMICS®)`)
-  const body = encodeURIComponent(`Page: ${window.location.href}\n\nFeedback / Issue:\n`)
-  window.location.href = `mailto:contact@bumpconductor.com?subject=${subject}&body=${body}`
   closeMore()
+  showFeedbackModal.value = true
 }
 
 function handleTranslate() {
@@ -541,6 +547,8 @@ onUnmounted(() => {
         </div>
       </div>
     </nav>
+    <UserModal :is-open="showAuthModal" @close="showAuthModal = false" />
+    <FeedbackModal :is-open="showFeedbackModal" @close="showFeedbackModal = false" />
   </Teleport>
 </template>
 

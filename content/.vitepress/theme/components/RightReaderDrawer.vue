@@ -2,7 +2,9 @@
 import { ref, computed, watch, onMounted, onUnmounted } from 'vue'
 import { useRoute } from 'vitepress'
 import { bookmarks, toggleBookmark } from '../bookmarks.js'
+import { currentUser } from '../firebase.js'
 import ChapterInteractions from './ChapterInteractions.vue'
+import UserModal from './UserModal.vue'
 
 const props = defineProps({
   isOpen: {
@@ -17,6 +19,7 @@ const props = defineProps({
 
 const emit = defineEmits(['close'])
 const route = useRoute()
+const showAuthModal = ref(false)
 
 const isDocPage = computed(() => {
   const p = route.path.replace(/\.html$/, '').replace(/\/$/, '')
@@ -114,10 +117,19 @@ onUnmounted(() => {
 
       <div class="rd-body">
         <template v-if="activeTab === 'bookmarks'">
-          <div v-if="bookmarks.length === 0" class="rd-empty">
+          <div v-if="!currentUser" class="rd-empty">
+            <p class="rd-empty-title">Sign in to save bookmarks</p>
+            <p class="rd-empty-desc">
+              Save chapters to your account and access them across devices.
+            </p>
+            <button type="button" class="rd-signin-btn" @click="showAuthModal = true">
+              Sign in for Bookmarks
+            </button>
+          </div>
+          <div v-else-if="bookmarks.length === 0" class="rd-empty">
             <p class="rd-empty-title">No bookmarks saved yet</p>
             <p class="rd-empty-desc">
-              Click the bookmark icon in the app bar on any chapter to save it here for quick access.
+              Use the ⋯ menu in the bottom reader bar on any chapter to bookmark it here.
             </p>
           </div>
           <div v-else class="rd-bookmarks-list">
@@ -150,6 +162,7 @@ onUnmounted(() => {
         </template>
       </div>
     </aside>
+    <UserModal :is-open="showAuthModal" @close="showAuthModal = false" />
   </Teleport>
 </template>
 
@@ -286,6 +299,22 @@ onUnmounted(() => {
   line-height: 1.5;
   color: var(--vp-c-text-2);
   margin: 0;
+}
+
+.rd-signin-btn {
+  margin-top: 16px;
+  padding: 9px 18px;
+  border-radius: 9999px;
+  border: none;
+  background: var(--vp-c-brand-1, #3451b2);
+  color: #ffffff;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.rd-signin-btn:hover {
+  background: var(--vp-c-brand-2, #3a5ccc);
 }
 
 .rd-bookmarks-list {

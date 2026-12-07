@@ -44,6 +44,8 @@ const expandedReplies = ref({})
 // Private notes state
 const noteContent = ref('')
 const noteSaveStatus = ref('')
+const noteDirty = ref(false)
+const isSavingNote = ref(false)
 let noteSaveTimeout = null
 
 let unsubscribeComments = null
@@ -89,6 +91,7 @@ function setupSubscriptions() {
 
   unsubscribeNote = subscribePrivateNote(chapterSlug.value, (content) => {
     noteContent.value = content || ''
+    noteDirty.value = false
   })
 }
 
@@ -193,15 +196,38 @@ async function removeComment(commentId) {
 }
 
 function handleNoteInput() {
-  noteSaveStatus.value = 'Saving...'
+  if (!currentUser.value) return
+  noteDirty.value = true
+  noteSaveStatus.value = 'Unsaved changes'
   if (noteSaveTimeout) clearTimeout(noteSaveTimeout)
-  noteSaveTimeout = setTimeout(async () => {
+  noteSaveTimeout = setTimeout(() => {
+    saveNoteNow()
+  }, 1500)
+}
+
+async function saveNoteNow() {
+  if (!currentUser.value) {
+    showAuthModal.value = true
+    return
+  }
+  if (noteSaveTimeout) {
+    clearTimeout(noteSaveTimeout)
+    noteSaveTimeout = null
+  }
+  isSavingNote.value = true
+  noteSaveStatus.value = 'Saving...'
+  try {
     await savePrivateNote(chapterSlug.value, noteContent.value)
-    noteSaveStatus.value = 'Saved offline & cloud'
+    noteDirty.value = false
+    noteSaveStatus.value = 'Saved ✓'
     setTimeout(() => {
-      noteSaveStatus.value = ''
+      if (!noteDirty.value) noteSaveStatus.value = ''
     }, 2500)
-  }, 800)
+  } catch (err) {
+    noteSaveStatus.value = 'Could not save — try again'
+  } finally {
+    isSavingNote.value = false
+  }
 }
 
 function formatDate(ts) {
@@ -480,9 +506,19 @@ function isAuthor(item) {
 
       <!-- Private Notes Tab Content -->
       <div v-else-if="effectiveTab === 'notes'" class="tab-content">
-        <div class="private-note-card">
+        <div v-if="!currentUser" class="signin-prompt-card">
+          <div class="prompt-text">
+            <strong>Sign in to save private notes</strong>
+            <p>Keep personal takeaways and study notes synced securely to your account across devices.</p>
+          </div>
+          <button type="button" class="google-btn-small" @click="showAuthModal = true">
+            Sign in for Notes
+          </button>
+        </div>
+
+        <div v-else class="private-note-card">
           <div class="note-info-bar">
-            <span>🔒 Only you can see these notes. Saved in your browser & synced to your account.</span>
+            <span>🔒 Private to your account — synced across your devices.</span>
           </div>
           <textarea
             v-model="noteContent"
@@ -491,6 +527,17 @@ function isAuthor(item) {
             rows="8"
             class="note-textarea"
           ></textarea>
+          <div class="note-actions-bar">
+            <span class="note-status-text">{{ noteSaveStatus }}</span>
+            <button
+              type="button"
+              class="note-save-btn"
+              :disabled="isSavingNote || !noteDirty"
+              @click="saveNoteNow"
+            >
+              {{ isSavingNote ? 'Saving...' : noteDirty ? 'Save Note' : 'Saved ✓' }}
+            </button>
+          </div>
         </div>
       </div>
     </div>
@@ -948,10 +995,48 @@ function isAuthor(item) {
 
 .note-info-bar {
   font-size: 12px;
-  color: #10b981;
-  background: rgba(16, 185, 129, 0.08);
+  color: var(--vp-c-brand-1, #3451b2);
+  background: var(--vp-c-brand-soft, rgba(52, 81, 178, 0.08));
   padding: 8px 12px;
   border-radius: 8px;
+}
+
+.note-textarea:focus {
+  border-color: var(--vp-c-brand-1, #3451b2) !important;
+  box-shadow: 0 0 0 2px var(--vp-c-brand-soft, rgba(52, 81, 178, 0.15)) !important;
+}
+
+.note-actions-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.note-status-text {
+  font-size: 12px;
+  color: var(--vp-c-text-2);
+}
+
+.note-save-btn {
+  padding: 7px 16px;
+  border-radius: 9999px;
+  border: none;
+  background: var(--vp-c-brand-1, #3451b2);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s, opacity 0.15s;
+}
+
+.note-save-btn:hover:not(:disabled) {
+  background: var(--vp-c-brand-2, #3a5ccc);
+}
+
+.note-save-btn:disabled {
+  opacity: 0.55;
+  cursor: default;
 }
 
 .error-text {

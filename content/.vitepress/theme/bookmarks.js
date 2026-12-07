@@ -36,11 +36,7 @@ function saveLocalBookmarks(list) {
 
 export function initBookmarks() {
   if (typeof window === 'undefined') return
-  
-  // 1. Initial local load for instant PWA offline availability
-  bookmarks.value = getLocalBookmarks()
-
-  // 2. Setup watcher on currentUser
+  bookmarks.value = []
   initFirebase()
 }
 
@@ -51,7 +47,7 @@ export function syncBookmarksWithUser(user) {
   }
 
   if (!user) {
-    bookmarks.value = getLocalBookmarks()
+    bookmarks.value = []
     return
   }
 
@@ -102,12 +98,15 @@ export function isBookmarked(path) {
 }
 
 export async function toggleBookmark(path, title, chapter = '') {
-  if (!path) return
+  if (!path) return { ok: false }
+  const user = currentUser.value
+  if (!user) {
+    return { ok: false, requiresAuth: true }
+  }
   const id = sanitizePathToId(path)
   const existingIndex = bookmarks.value.findIndex(b => b.id === id)
 
   const db = getDb()
-  const user = currentUser.value
 
   if (existingIndex >= 0) {
     // Remove

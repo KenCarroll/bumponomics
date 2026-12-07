@@ -1,7 +1,62 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    
+
+    // ===============================================================
+    // Assumed Data Model (Feedback)
+    // ===============================================================
+    // Collection: feedback
+    // Document ID: auto-generated
+    // Fields (all required on create; read/update/delete strictly denied):
+    //   - pagePath: string (1..300 chars)
+    //   - pageTitle: string (1..300 chars)
+    //   - pageUrl: string (1..500 chars)
+    //   - category: string ('content' | 'critique' | 'bug' | 'general')
+    //   - message: string (5..2000 chars)
+    //   - email: string (0..200 chars, optional reply address)
+    //   - userId: null | string (must match request.auth.uid if non-null)
+    //   - createdAt: positive number (epoch ms) | timestamp
+    // ===============================================================
+
+    function isValidFeedback(data) {
+      let allowedFields = [
+        'pagePath',
+        'pageTitle',
+        'pageUrl',
+        'category',
+        'message',
+        'email',
+        'userId',
+        'createdAt'
+      ];
+      return data.keys().hasOnly(allowedFields)
+        && data.keys().hasAll(allowedFields)
+        && data.pagePath is string
+        && data.pagePath.size() >= 1
+        && data.pagePath.size() <= 300
+        && data.pageTitle is string
+        && data.pageTitle.size() >= 1
+        && data.pageTitle.size() <= 300
+        && data.pageUrl is string
+        && data.pageUrl.size() >= 1
+        && data.pageUrl.size() <= 500
+        && data.category is string
+        && data.category in ['content', 'critique', 'bug', 'general']
+        && data.message is string
+        && data.message.size() >= 5
+        && data.message.size() <= 2000
+        && data.email is string
+        && data.email.size() <= 200
+        && (
+          data.userId == null
+          || (request.auth != null && data.userId is string && data.userId == request.auth.uid)
+        )
+        && (
+          (data.createdAt is number && data.createdAt > 0)
+          || data.createdAt is timestamp
+        );
+    }
+
     // User private data (bookmarks and reader study notes)
     match /users/{userId} {
       allow read, write: if request.auth != null && request.auth.uid == userId;
@@ -32,6 +87,12 @@ service cloud.firestore {
       
       // Allow author to edit, or any authenticated reader to toggle like reaction
       allow update: if request.auth != null;
+    }
+
+    // Reader page issue reports & feedback (write-only dropbox; no client reads/edits/deletes)
+    match /feedback/{feedbackId} {
+      allow create: if isValidFeedback(request.resource.data);
+      allow read, update, delete: if false;
     }
   }
 }
