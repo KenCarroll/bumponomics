@@ -44,6 +44,7 @@ title: "Table of Contents"
 * **[5.1 GIVE Over GDP & Avoiding Progress Traps](./05-measuring-progress/01-give-over-gdp-and-progress-traps.md):** **GIVE** (*Gross Increased Variety of Environment*) as a distributed viability check respecting hard biophysical limits and catching progress traps early.
 * **[5.2 Human Sovereignty in an AI Economy](./05-measuring-progress/02-human-sovereignty-in-an-ai-economy.md):** Human-only sanctuaries, quarantined AI proposals, human-only attestations, and privacy-preserving collective sensing.
 * **[5.3 The Balance Sheet & Future Horizons](./05-measuring-progress/03-the-balance-sheet-and-future-horizons.md):** Open macroeconomic questions for transition (jobs, tax base, credit), honest strengths and risks, and the expanding horizon ahead.
+* **[5.4 Societal Implications: A PESTEL Outlook](./05-measuring-progress/04-societal-implications-pestel.md):** Mapping how a successful transition reshapes Political, Economic, Social, Technological, Environmental, and Legal reality — from power and pensions to technology, law, and living integration with nature.
 
 ---
 

@@ -46,6 +46,7 @@ This companion reference distils the core economic arguments of **BUMPONOMICS®*
 - **[5.1 GIVE Over GDP & Avoiding Progress Traps](/05-measuring-progress/01-give-over-gdp-and-progress-traps):** **GIVE** (*Gross Increased Variety of Environment*) is a distributed viability check that respects biophysical ceilings and catches progress traps early.
 - **[5.2 Human Sovereignty in an AI Economy](/05-measuring-progress/02-human-sovereignty-in-an-ai-economy):** **Human Intelligence (HI) over AI** — build **Large Living Networks** where AI drafts are quarantined, Human-Only Sanctuaries and Pure HI mode exist by design, and only living humans attest real outcomes.
 - **[5.3 The Balance Sheet & Future Horizons](/05-measuring-progress/03-the-balance-sheet-and-future-horizons):** Because organisations are temporary by nature, **a stock market invested in perpetual corporations makes no structural sense** — capital belongs in a **Marketplace of Problems** that rewards dissolving or evolving problems into enablers.
+- **[5.4 Societal Implications: A PESTEL Outlook](/05-measuring-progress/04-societal-implications-pestel):** Across Political, Economic, Social, Technological, Environmental, and Legal dimensions, exposing problems as visible social magnets alters power, ends perpetual corporate stock markets, drastically reduces contrived technological output, integrates humanity with living nature, and grounds law in what actually works.
 
 ---
 
