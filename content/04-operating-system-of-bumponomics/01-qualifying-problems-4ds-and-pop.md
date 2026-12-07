@@ -21,6 +21,9 @@ In modern markets and politics, scarce human attention and capital are pulled in
 
 Inside organisations, this blindness is structural. In his famous **Iceberg of Ignorance** study at Calsonic (**Sidney Yoshida**, 1989), only **4%** of frontline problems were known to senior executives, **9%** to middle managers, and **74%** to team leaders — while **100%** were known to frontline staff. Any system that relies on top-down visibility misses almost all of living reality.
 
+> [!NOTE] From the Field — Executive Disconnects & Failed PMOs
+> Across large European delivery transformations, repeated organisational realignments and heavyweight programme-management offices (PMOs) failed for one plain reason: **executives and workfloors were looking at completely different realities.** Without corroborated frontline **Proof-of-Problem**, governance layers tracked green status reports while real operational *Dysfunction* compounded underneath.
+
 Mapping **WHO'S R-ARSED** around problem prioritisation reveals the structural trap:
 - **Suffering:** Households, frontline workers, and ecosystems whose early warnings go unheard until breakdown becomes undeniable.
 - **Orchestrating & Hindering:** Institutions and managers drowning in unprioritised issues, forced to fight today's loudest fires rather than address root causes early.

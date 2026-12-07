@@ -33,11 +33,14 @@ Economists, management theorists, and neuroscientists have repeatedly tried to w
 | Existing Option | What It Gets Right | Where It Falls Short |
 | :--- | :--- | :--- |
 | **Cost–Benefit Analysis (CBA)**<br>*(Dupuit, 1844; Kaldor–Hicks, 1939)* | Forces disciplined comparison of expected gains against costs before major projects. | Compresses non-monetary realities (health, dignity, ecosystems) into contested dollar estimates — and ignores *who* wins versus *who* absorbs the loss. |
-| **Balanced Scorecard**<br>*(Kaplan & Norton, 1992)* | Broadened corporate management beyond pure financials to customers, internal processes, and learning. | Built for internal corporate strategy execution; does not account for multi-party community or ecological boundaries outside the firm. |
-| **Triple Bottom Line & ESG**<br>*(Elkington, 1994/1997; UN Global Compact, 2004)* | Put *People, Planet, Profit* and environmental/social/governance risk into mainstream boardroom vocabulary. | Frequently devolves into voluntary PR checklists or compliance reporting disconnected from daily operational trade-offs and real-time incentives. |
-| **SCARF Model**<br>*(David Rock, 2008)* | Grounded in social neuroscience (*Status, Certainty, Autonomy, Relatedness, Fairness*), explaining why people resist unfair or threatening change. | Illuminates individual psychological threat and reward, yet does not account for physical Time, Resources, Energy, or living ecosystems. |
+| **Balanced Scorecard**<br>*(Kaplan & Norton, 1992)* | Broadened corporate management beyond pure financials to customers, processes, and learning. | Built for internal strategy; ignores multi-party community or ecological boundaries outside the firm. |
+| **Triple Bottom Line & ESG**<br>*(Elkington, 1994; UN, 2004)* | Put *People, Planet, Profit* and ESG risk into mainstream boardroom vocabulary. | Often devolves into voluntary compliance checklists disconnected from daily operational trade-offs. |
+| **SCARF Model**<br>*(David Rock, 2008)* | Grounded in social neuroscience (*Status, Certainty, Autonomy, Relatedness, Fairness*). | Explains psychological threat, yet omits physical Time, Resources, Energy, and living ecosystems. |
 
-Each of these frameworks captures a real slice of truth — yet **none of them integrates money, human bandwidth, lived fairness, and ecological boundaries inside one operational ledger** that ordinary participants can actually use before making a move.
+> [!NOTE] From the Field — Metric Theatre Without Proof-of-Problem
+> Inside a major pan-European telecom operator, a finance-led delivery team was tasked with improving programme effectiveness across diverse European operations. Lacking real problem-focus or organisation-design grounding, the team poured enormous time and energy into bolting on popular management tools — **Balanced Scorecards, KPIs, and OKRs** — to fix *assumed* problems they had never actually verified on the ground.
+
+None of these tools integrate money, human bandwidth, lived fairness, and ecological boundaries inside one operational ledger before a move is made.
 
 ---
 

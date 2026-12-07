@@ -30,5 +30,5 @@ title: "Version History & Change Log"
 ---
 
 ### Coming Next (v1.1 Horizon)
-* First-hand Meso case studies (**Dutch Works Councils / OR under the WOR** and **Industry Standards Bodies / Broadband Forum**) in Chapter 4.4.
+* Additional first-hand Meso case studies (including **Dutch Works Councils / OR under the WOR** and further anonymised organisational transformations).
 * Live annotated screenshots, corroborated real-world cases, and historical **Bumpstrata™** traces from **[the BUMPS Platform](https://www.bumps.app)** upon platform launch.

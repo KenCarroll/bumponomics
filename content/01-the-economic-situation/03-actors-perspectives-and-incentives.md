@@ -11,7 +11,7 @@ Once we see the boundary between the financial ledger and the living operating e
 
 ## Participants Across Micro, Meso & Macro Layers
 
-Every participant occupies a distinct place in the economy, facing real constraints and incentives that rarely align automatically:
+Every participant occupies a distinct place in the economy, facing real constraints and incentives that rarely align automatically. A parent steering two young children across nutrition, sleep, air quality, mobility, screens, schools, and bullying — or a family member caring across borders for elderly relatives living with dementia — feels all three layers collide at once: daily household care (Micro) absorbing the fallout of commercial incentives (Meso) and public infrastructure or policy gaps (Macro) that headline GDP barely registers.
 
 | Layer | Participant | Core Incentive & Constraint | Where Strain & Misalignment Hit |
 | :--- | :--- | :--- | :--- |

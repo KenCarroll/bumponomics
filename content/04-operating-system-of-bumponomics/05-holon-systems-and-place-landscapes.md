@@ -63,6 +63,9 @@ Just as geological strata record how landscapes formed over millennia, **Bumpstr
 
 **Protecting Local *Mētis* & Cultural Pluralism:** Political scientist **James C. Scott** (*Seeing Like a State*, 1998) warned that universal legibility grids fail whenever they flatten *mētis* — tacit, oral, culturally situated local knowledge. **BUMPONOMICS** therefore operates strictly as a **boundary-translation interface between scales**, never replacing local *mētis*, oral governance, or kinship and gift traditions inside their own holon.
 
+> [!NOTE] From the Field — Merging Siloed Technical Domains
+> When a major pan-European operator merged architects from separate video, voice, data, network, and IT domains into one end-to-end group, capable specialists literally could not communicate across boundaries — each domain spoke its own technical vocabulary and ran incompatible ways of working. Only a shared, plain-language focus on the **cross-boundary problems** customers actually experienced bridged those silos without erasing domain expertise.
+
 > [!TIP] In Practice — Zoom In, Zoom Out
 > - **Offline (5 minutes):** For one recurring problem, draw three nested circles (*Individual/Team → Organisation/Neighbourhood → Region/Ecosystem*) and ask: *which earlier "solution" created the boundary leaking cost today?*
 > - **On [the BUMPS Platform](https://www.bumps.app):** Anchor local problems to real places so neighbourhood, enterprise, and regional patterns surface on **BUMPSCAPES**, and use AI-assisted **Bumpstrata** views to trace the historical causal loops behind today's stuck situations.

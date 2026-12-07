@@ -17,10 +17,10 @@ Across modern economies, capable people are trapped between two opposite coordin
 - **Rigid hierarchies and departmental silos** that outlive the problems they were created to solve, slowing local adaptation to a crawl.
 - **Fragmented, uncoordinated markets** where local actors optimise in isolation until shared commons — grids, watersheds, civic trust, or industry standards — break down.
 
-Mapping **WHO'S R-ARSED** reveals why coordination breaks down across scales:
-- **Suffering:** Frontline teams, local communities, and smaller firms caught between contradictory rules from above and uncoordinated shocks from peers.
-- **Orchestrating & Hindering:** Departmental gatekeepers, turf-protecting agencies, and compliance silos that defend static org charts even when real problems cut straight across boundaries.
-- **Weaponising:** Monopolistic intermediaries and rent-seeking platforms that capture leverage precisely because fragmented participants cannot coordinate directly.
+Mapping **WHO'S R-ARSED** explains why coordination fails across scales:
+- **Suffering:** Frontline teams, communities, and smaller firms caught between contradictory rules above and uncoordinated shocks from peers.
+- **Orchestrating & Hindering:** Siloed agencies and gatekeepers defending static org charts even when real problems cut across boundaries.
+- **Weaponising:** Monopolistic intermediaries capturing leverage precisely because fragmented participants cannot coordinate directly.
 
 ---
 
@@ -58,8 +58,9 @@ Decentralised swarming is **not** anarchy. Polycentric governance pairs explicit
 * **Graduated Sanctions & Legal Floors:** Following **Elinor Ostrom** (1990), shared charters back voluntary norms with graduated sanctions, binding liability escrows, and enforceable legal floors.
 * **Fiduciary Proxies for Voiceless Actors:** Ecosystems and future generations cannot vote in markets; polycentric spaces recognise statutory trustees (such as Wales's *Well-being of Future Generations Act*, 2015) to hold standing on their behalf.
 
-> [!NOTE] Real-World Meso Case Studies — Coming Soon
-> First-hand accounts of polycentric governance and pre-competitive coopetition in action — including **Dutch Works Councils (OR under the WOR)** and **Industry Standards Bodies (Broadband Forum)** — are coming soon.
+> [!NOTE] From the Field — Organisational Plumbing & Industry Standards Swarms
+> - **Connecting Silos (6+ Million Routers):** At a major UK broadband and satellite TV operator, disconnected hardware, embedded-software, ISP, TV, and cloud teams had no live telemetry on over six million home routers — even though satellite TV depended on home WiFi. Amid classic *WHO'S R-ARSED* data-weaponising and resource hoarding, end-to-end "organisational plumbing" linked those silos onto an existing cloud pipeline so leaders could finally see physical reality.
+> - **Industry Standards Forums as Boids Swarms:** Across international broadband, WiFi, mobile, satellite, and home-automation forums, rival operators and suppliers with vested interests produce overlapping, competing standards. Like Craig Reynolds's *Boids*, whole ecosystems spanning multiple forums succeed only when they avoid turf collisions, move at compatible speeds, gravitate around a shared centre — **and stay anchored to corroborated real-world problems.**
 
 > [!TIP] In Practice — Set a Compass & Form a Swarm
 > - **Offline (10 minutes):** Draft a one-page **Compass** (*Direction, Anti-Direction, Non-Negotiable Boundary*) for your team or household and agree who holds *advise*, *approve*, or *block* authority.

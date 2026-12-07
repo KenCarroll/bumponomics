@@ -13,13 +13,13 @@ Its purpose is straightforward: to explore practical options for a more viable, 
 
 ## Where This Began
 
-*BUMPS®* — and the economic theory that grew out of it — was conceived not in a boardroom or an academic seminar, but in the quiet space of family.
+*BUMPS®* — and the economic theory that grew out of it — was conceived not in a boardroom or an academic seminar, but in the quiet, demanding space of real life.
 
-The catalyst came whilst Ken Carroll was **parenting his two young children and recovering from a cancer operation**, raising a family abroad and navigating health, language, work, and everyday life far from extended family. Watching two young lives adapt to their environment brought a sharp awareness of how every person's progress — and every society's progress — depends on how well it meets the obstacles in its path.
+After starting out as an electronics engineering apprentice and spending three decades across systems architecture and pan-European telecom leadership, Ken Carroll underwent major cancer surgery (HIPEC) in Amsterdam in 2010, followed by a year with a stoma, months of treatment, and years of physical and mental recovery. Stepping out of corporate leadership to become a full-time parent to his two young daughters in the Netherlands became the true catalyst for **BUMPS**: trying to steer two children safely through food, sleep, exercise, air quality, mobility, screens, education, and bullying showed how Micro, Meso, and Macro systems collide on every household at once.
 
-Through everyday play and problem-solving with his children, a simple spatial insight took hold: *a bump is only a bump if it lies directly in our path; if we change our course, the obstacle ceases to exist for us.* That small observation sparked years of enquiry across systems thinking and complexity theory — guided by a single enduring aim: to **"problem-solve problem solving"**, turning problems from hidden sources of frustration into stepping stones for shared progress.
+While developing the early stages of the platform, Ken also lived through separation, serious depression, and the weight of caring across borders for his elderly mother, aunt, and uncle (including dementia and Alzheimer's) in the UK until their passing. Those lived years — alongside decades of watching corporate silos, KPI theatre, and overlapping industry standards bodies struggle to solve real breakdowns — shaped a single enduring aim: to **"problem-solve problem solving"**, grounding economics in lived **States-of-Beings** rather than abstract spreadsheets.
 
-Read the full origin story on **[Our Journey at www.bumps.app](https://www.bumps.app/about)**.
+Read more on **[Our Journey at www.bumps.app](https://www.bumps.app/about)**.
 
 ---
 
