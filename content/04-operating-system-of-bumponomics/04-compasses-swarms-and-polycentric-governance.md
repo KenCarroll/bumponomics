@@ -44,10 +44,10 @@ Rather than imposing one master plan from above, every participant and shared sp
 
 Crucially, an individual Compass is *necessary but not sufficient* under unequal employment power: a frontline worker cannot hold a safety boundary alone without risking retaliation. That is why personal Compasses must pair with collective-voice institutions — such as works councils, unions, and protected reporting channels.
 
-### 2. Dynamic Swarms & Choosing the Right Way of Organising
-For long-lived, irreversible capital infrastructure (grids, hospitals, rail), durable firms and legal charters remain essential. Around emergent, cross-boundary problems, however, participants form dynamic **Swarms** — converging through local alignment, fusion, and fission (analogous to **Craig Reynolds's** *Boids* model, 1987) when severity rises and dispersing cleanly once a problem reaches negligible gains.
+### 2. Organisations as Problem-Attractor Swarms & Ways of Organising
+Beneath any formal org chart, **every human organisation — regardless of its Way of Organising — can be viewed as a swarm of humans interconnected through their shared problems.** Those problems act as dynamic **attractors**: following local, *Boids*-like rules of alignment, cohesion, and separation (**Craig Reynolds**, 1987), people converge as a problem's severity climbs, fuse across boundaries when problems overlap, and disperse cleanly once a problem reaches negligible gains.
 
-Participants consciously choose across three broad **Ways of Organising** depending on trust and context:
+While durable firms and legal charters remain essential for long-lived capital infrastructure (grids, hospitals, rail), seeing organisations as living **problem-attractor swarms** explains why static hierarchies fall behind reality — and lets participants consciously choose across three broad **Ways of Organising** depending on trust and context:
 * **Independent or Solo Action** — fast local moves when no cross-party coordination is required.
 * **Cooperation, Coordination & Coopetition** — clean handoffs, deep collaboration on high-uncertainty problems, or rivals cooperating on shared pre-competitive standards.
 * **Fair Competition** — testing competing solutions openly inside clear ecological and social boundaries.

@@ -13,7 +13,9 @@ Civilisation cannot secure long-term viability by continuing to rotate through t
 * Narrow technical optimisation (**Solve**) cannot rescue a system whose own accounting boundaries ignore human and biological limits.
 * And allowing perverse incentives to monetise recurring breakdowns (**Revolve**) traps everyone inside worsening crises.
 
-Yet abandoning markets, enterprise, or human ingenuity is not the answer either. What we need is a **Dual Dynamic**: **dissolve the obsolete accounting boundaries and blind incentives at the macro level, so human agency and enterprise can finally solve the meaningful problems that matter.**
+Yet abandoning markets, enterprise, or human ingenuity is not the answer either. To transform any complex system — **including an economic system** — you cannot simply repaint its institutions or issue new slogans from the outside; **you must focus on transforming its problems.**
+
+What we need is a **Dual Dynamic**: **dissolve the obsolete accounting boundaries and blind incentives at the macro level, so human agency and enterprise can finally solve the meaningful problems that matter.**
 
 ```mermaid
 flowchart LR

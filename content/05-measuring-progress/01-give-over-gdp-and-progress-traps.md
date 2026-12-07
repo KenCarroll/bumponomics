@@ -41,7 +41,7 @@ Economists and institutions have already built serious alternatives to GDP. Each
 
 In any living system — a forest, a neighbourhood, a skilled workforce, or a resilient regional economy — long-term viability depends on **variety**: the range of healthy options, capabilities, biological diversity, and adaptive pathways available when shocks arrive. As cybernetician **W. Ross Ashby** established in his *Law of Requisite Variety* (*An Introduction to Cybernetics*, 1956), a system can only stay stable in a changing world if its internal adaptive variety matches the variety of disturbances it faces.
 
-Crucially, **GIVE** distinguishes **functional, regenerative variety** (new adaptive options, skills, and ecological resilience per unit of material throughput) from **entropic or pathological variety** (bureaucratic bloat, speculative financial derivatives, or disposable product churn that consume resources while narrowing real resilience).
+Crucially, **GIVE** distinguishes **functional, living variety** (adaptive biological, social, and skill diversity per unit of material throughput) from **entropic or non-living variety** (bureaucratic bloat, speculative derivatives, or rigid solution buffers that destroy living biological variety to buy short-term predictability — the evolutionary error introduced in Chapter 2.3).
 
 * **Positive Progress (+GIVE):** An economic move improves individual and collective States-of-Beings *while expanding* functional future options, resilience, and living variety.
 * **Negative Progress (-GIVE):** A move produces a short-term local gain by narrowing future options, stripping away resilience, or depleting the ecological and social base everyone depends on.

@@ -15,7 +15,7 @@ Every complex adaptive system — whether a biological species, a forest ecosyst
 
 ## 1. Diminishing Marginal Returns
 
-In its early expansion phase, an economic operating system yields massive gains from relatively simple moves: opening trade routes, mechanizing basic production, expanding credit, and tapping abundant low-cost energy.
+In its early expansion phase, an economic operating system yields massive gains from relatively simple moves: opening trade routes, mechanising basic production, expanding credit, and tapping abundant low-cost energy.
 
 As the system matures and grows more complex, the curve flattens — a pattern documented historically by anthropologist **Joseph Tainter** (*The Collapse of Complex Societies*, 1988) as diminishing marginal returns to sociopolitical complexity. Maintaining the same increment of real human well-being requires ever-larger inputs of energy, debt, compliance bureaucracy, and ecological extraction. Effort rises while real progress slows.
 
@@ -38,6 +38,16 @@ When an economy's internal incentives reward continuous throughput without feedi
 Every operating system is built around the signals it was designed to measure. The industrial-era economic model was designed to measure physical output and market exchange — signals that were extraordinarily useful in an era of material scarcity and abundant ecological slack.
 
 In a densely connected, ecologically constrained world of cognitive automation, those narrow signals miss the exact variables that now govern long-term viability: mental bandwidth, institutional trust, fairness across generations, and biophysical carrying capacity. A system cannot self-correct for breakdowns it cannot even perceive.
+
+---
+
+## The Evolutionary Error of Solution Buffers
+
+Viewed over centuries, human cultural and technological evolution looks like a **recursive stack of adaptive loops** (which Part IV formalises as **SPARRING**): we encounter a situation and a problem, take action — usually by building a **solution** — and that solution reshapes our world, creating new situations and new second-order problems, over and over again.
+
+Why do humans keep stacking solutions so relentlessly? Neuroscientist **Karl Friston's** *Free Energy Principle* (2010) suggests a deep biological driver: living organisms act continuously to **minimise surprise and uncertainty** in their environment. Humans scale that instinct through engineering, laws, supply chains, and algorithms — building ever thicker layers of **solutions as a protective buffer** to separate ourselves from an unpredictable world.
+
+Here lies a profound paradox — and arguably a recurring **evolutionary error** in human behaviour. Unlike living organisms, built **solutions have no living agency** and cannot regenerate themselves. Every time we pave over a living ecosystem or replace adaptive human judgement with rigid, non-living buffers to buy short-term predictability, we **trade away living biological variety for non-living, brittle variety**. Over time, destroying biological variety to build artificial certainty hollows out the very host environment we depend on — which is why viable systems must treat new solutions as a last resort and measure progress by expanding living variety.
 
 ---
 
