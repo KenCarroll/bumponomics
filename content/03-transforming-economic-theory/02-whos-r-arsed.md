@@ -41,10 +41,10 @@ Rather than labelling people as permanent heroes or villains, the **WHO'S** fram
 
 | Position | Stance | Core Dynamic | Key Question |
 | :--- | :--- | :--- | :--- |
-| **W — Weaponising** | Exploiting | Capturing advantage, budget, or leverage from an unresolved problem. | *Who benefits from this problem continuing — and are they actively sustaining it?* |
-| **H — Hindering** | Obstructing | Slowing or blocking change — sometimes out of self-interest, sometimes to protect safety, standards, or stability. | *What is blocking transformation, and is that resistance protective or entrenched?* |
-| **O — Orchestrating** | Coordinating | Actively shaping resources, rules, and relationships around the situation. | *Who holds the levers to steer change — or defend the status quo?* |
-| **S — Suffering (and/or Solving)** | Carrying / Acting | Absorbing the cost of the breakdown — the **only mandatory position** (*without a sufferer, there is no problem*). Activates *Solving* when the Sufferer acts directly (**Sufferer/Solver**) or recruits an external **Solver**. | *Who pays the real price, and are they solving it themselves or hiring help?* |
+| <BumpsIcon name="weaponising" :size="18" /> **W — Weaponising** | Exploiting | Capturing advantage, budget, or leverage from an unresolved problem. | *Who benefits from this problem continuing — and are they actively sustaining it?* |
+| <BumpsIcon name="hindering" :size="18" /> **H — Hindering** | Obstructing | Slowing or blocking change — sometimes out of self-interest, sometimes to protect safety, standards, or stability. | *What is blocking transformation, and is that resistance protective or entrenched?* |
+| <BumpsIcon name="orchestrating" :size="18" /> **O — Orchestrating** | Coordinating | Actively shaping resources, rules, and relationships around the situation. | *Who holds the levers to steer change — or defend the status quo?* |
+| <BumpsIcon name="suffering" :size="18" /> **S — Suffering (and/or Solving)** | Carrying / Acting | Absorbing the cost of the breakdown — the **only mandatory position** (*without a sufferer, there is no problem*). Activates *Solving* when the Sufferer acts directly (**Sufferer/Solver**) or recruits an external **Solver**. | *Who pays the real price, and are they solving it themselves or hiring help?* |
 
 #### Four Rules of Honest Actor Mapping
 
@@ -66,12 +66,12 @@ Building directly on systems theorist **Russell Ackoff's** four problem treatmen
 
 | Class | Core Question | What It Does to the Problem |
 | :--- | :--- | :--- |
-| **R — Revolve** | What keeps reproducing or amplifying this problem? | Sustains or feeds the problem — either intentionally for profit/power or unintentionally through perverse incentives. |
-| **A — Absolve** *(adapted from Ackoff)* | Can this be set aside or cleanly handed off? | Steps away from a below-threshold issue or transfers ownership cleanly to a better-placed actor rather than hoarding it. |
-| **R — Resolve** | Can we reach a workable settlement or patch? | Brings the situation to an acceptable temporary state without removing root causes. |
-| **S — Solve** | Can we directly fix the obstacle inside current rules? | Engineers an operational fix to overcome a well-defined breakdown. |
-| **E — Evolve** | Can this constraint become a new capability? | Adapts the actor or system so the former obstacle becomes an integrated strength. |
-| **D — Dissolve** | Can we redesign the conditions that generate the problem? | Changes the underlying rules, boundaries, or assumptions so the problem ceases to exist in its old form. |
+| <BumpsIcon name="revolve" :size="18" /> **R — Revolve** | What keeps reproducing or amplifying this problem? | Sustains or feeds the problem — either intentionally for profit/power or unintentionally through perverse incentives. |
+| <BumpsIcon name="absolve" :size="18" /> **A — Absolve** *(adapted from Ackoff)* | Can this be set aside or cleanly handed off? | Steps away from a below-threshold issue or transfers ownership cleanly to a better-placed actor rather than hoarding it. |
+| <BumpsIcon name="resolve" :size="18" /> **R — Resolve** | Can we reach a workable settlement or patch? | Brings the situation to an acceptable temporary state without removing root causes. |
+| <BumpsIcon name="solve" :size="18" /> **S — Solve** | Can we directly fix the obstacle inside current rules? | Engineers an operational fix to overcome a well-defined breakdown. |
+| <BumpsIcon name="evolve" :size="18" /> **E — Evolve** | Can this constraint become a new capability? | Adapts the actor or system so the former obstacle becomes an integrated strength. |
+| <BumpsIcon name="dissolve" :size="18" /> **D — Dissolve** | Can we redesign the conditions that generate the problem? | Changes the underlying rules, boundaries, or assumptions so the problem ceases to exist in its old form. |
 
 #### Key Principles of Response
 
