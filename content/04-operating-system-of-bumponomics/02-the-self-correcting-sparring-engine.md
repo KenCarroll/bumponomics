@@ -41,13 +41,13 @@ None of these tools are "wrong." All four remain useful inside their proper doma
 
 ## Why SPARRING Earns Its Place
 
-**BUMPONOMICS®** does not invent an artificial bureaucracy to replace human judgement. Instead, it codifies the adaptive loop humans naturally use whenever they face reality squarely and make lasting progress — **SPARRING**:
+**BUMPONOMICS®** does not invent an artificial bureaucracy to replace human judgement. We do not "manage" problems as shameful failures; we **spar** with them as high-energy events where humans direct their finite time, attention, and resources — codifying natural human adaptation into **SPARRING**:
 
 * **S — Situations:** Sense what is actually happening to individual, collective, and environmental **States-of-Beings** before jumping to fixes.
 * **P — Problems:** Name real breakdowns plainly, weigh them across the **4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*), and verify **Proof-of-Problem**.
 * **A — Actions (paired with Solutions):** Choose a deliberate, time-bound move using the right Strategic Response Class, grounded in a reusable Solution blueprint where one exists.
-* **R — Results:** Measure what genuinely changed in the real world — not intentions, slogans, or activity volume.
-* **R — Review & Iterate until Negligible Gains (ING):** Learn honestly from the result, adjust course, and stop cleanly once extra effort stops producing meaningful improvement.
+* **R — Results:** Measure what genuinely changed in physical reality — following **Stafford Beer's** **POSIWID** principle (2002): *the purpose of a system is what it does*, never its intentions or slogans.
+* **R — Review & Iterate until Negligible Gains (ING):** Learn honestly from the result, adjust course, and stop cleanly once extra effort stops producing meaningful gain.
 
 ```mermaid
 flowchart TD
@@ -61,9 +61,9 @@ flowchart TD
 ### What SPARRING Adds That Earlier Loops Miss
 
 1. **Starts with Qualified Reality, Not Arbitrary Tasks:** Unlike OKRs or Task lists that can optimise the wrong goal efficiently, SPARRING requires **Proof-of-Problem** and **4D** grounding before scarce resources are committed.
-2. **Separates Moves from Reusable Blueprints:** An **Action** is a concrete, time-bound commitment in a specific place and moment. A **Solution** is a reusable pattern, method, or technology that an Action tests or applies. Separating the two prevents organisations from confusing strategy decks with real change — and lets local breakthroughs be shared and adapted elsewhere.
-3. **Falsifiability Paired with Psychological Safety:** Drawing on **Karl Popper's** principle of falsifiability (*The Logic of Scientific Discovery*, 1959), participants state *before* committing significant resources **what observable signal and deadline would prove the bet wrong**. As **Amy Edmondson's** research on psychological safety (1999) shows, pre-committed falsification only works when institutions reward teams for stopping failing bets early rather than punishing honest admissions.
-4. **An Explicit Stopping Rule (ING):** **Iterate until Negligible Gains** tells participants to stop cleanly once extra effort outweighs the remaining gain, freeing human attention for the next meaningful problem — with one clear guardrail: *negligible* may never be declared while an affected party remains at **Dysfunction** or **Demise**.
+2. **Separates Moves from Reusable Blueprints:** An **Action** is a time-bound move in one place; a **Solution** is a reusable pattern or method an Action tests — letting local breakthroughs transfer cleanly elsewhere.
+3. **Falsifiability Paired with Psychological Safety:** Following **Karl Popper** (1959), participants state upfront what observable signal and deadline will prove a bet wrong. As **Amy Edmondson** (1999) showed, falsification works only when institutions reward stopping failing bets early rather than punishing honest admissions.
+4. **An Explicit Stopping Rule (ING) — Ending Zombie Projects:** **Iterate until Negligible Gains** stops work cleanly once extra effort outweighs gain (never while an affected party remains at **Dysfunction** or **Demise**). Keeping a settled problem on life support after ING exposes **Revolving by resuscitation** — alongside **Revolving by fabrication** (inventing problems to justify budgets).
 5. **Two-Tier Progressive Disclosure:** To avoid cognitive overload, SPARRING operates at two distinct speeds:
    - *Everyday Micro Habit (2 minutes, no software):* What is actually broken? What is the smallest reversible move? What will tell us by Friday if it failed?
    - *Institutional Meso/Macro Review (quarterly or major bets):* Unlocks shared perspectives, reusable blueprints, evidence, and multi-party reviews only when real-world complexity demands them.

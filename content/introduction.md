@@ -69,9 +69,11 @@ Every economic theory rests on underlying assumptions — most leave them hidden
 
 ## How This Book Is Structured
 
-This book practices what it argues. Rather than asserting a framework from the top down, it moves through four clear stages across six parts:
+This book practices what it argues. Rather than asserting a framework from the top down, the six Parts themselves follow the **SPARRING** loop — treating **BUMPONOMICS®** as one transparent, falsifiable macro **Action** open to real-world review:
 
-1. **Parts I & II (Diagnosis):** Examine the real-world situations created by today's economic thinking, the system boundaries it draws, and the compounding problems those boundaries produce.
-2. **Part III (Historical Audit & Transition):** Test what fifteen major economic schools have already solved, expose why broken incentives persist, and map the transition from diagnosing to redesigning.
-3. **Parts IV & V (The BUMPONOMICS® Operating System & Measurement):** Decompose the economic breakdown into concrete sub-problems — earning each mechanism (*4Ds & Proof-of-Problem, SPARRING, TRADE-OFFS, Compasses & Holons, GIVE, and Human Sovereignty*) directly against existing real-world alternatives.
-4. **Part VI (The Pragmatic Playbook):** Walk an illustrative everyday problem end-to-end through the whole framework and lay out a concrete 90-day adoption playbook — from a two-minute offline habit on paper to collaborative problem transformation on **[the BUMPS Platform](https://www.bumps.app)**.
+1. **Part I — The Economic Situation *(Situations & Perspectives)*:** Examines today's dominant economic system, the accounting boundaries it draws, and the colliding perspectives of Micro, Meso, and Macro actors.
+2. **Part II — Problems as the Engine of Value *(Problems, Trends & Forces)*:** Maps five compounding structural breakdowns, the demographic, technological, and ecological currents reshaping them, and the evolutionary limits of dominant systems.
+3. **Part III — Transforming Economic Theory *(Prior Actions & Results)*:** Audits what fifteen major economic schools have already tried, exposes why broken incentives persist (**WHO'S R-ARSED**), and sets out our **Theory of Change** (*Dissolve to Solve*).
+4. **Part IV — The Operating System of BUMPONOMICS *(Macro Action)*:** Decomposes the economic breakdown into concrete sub-problems — earning each mechanism (*4Ds & Proof-of-Problem, SPARRING, TRADE-OFFS, Compasses & Swarms, and Holon Systems*) against existing real-world alternatives.
+5. **Part V — Measuring Progress *(Results & Review)*:** Establishes **GIVE over GDP** as a distributed viability check, protects Human Sovereignty in an AI economy, and weighs the macro Balance Sheet and **PESTEL** societal implications honestly.
+6. **Part VI — The Pragmatic Playbook *(Iterate until Negligible Gains)*:** Walks an illustrative everyday problem end-to-end and lays out a concrete 90-day adoption playbook — from a two-minute offline habit on paper to collaborative problem transformation on **[the BUMPS Platform](https://www.bumps.app)**.

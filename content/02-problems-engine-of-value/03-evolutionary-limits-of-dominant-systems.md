@@ -49,7 +49,10 @@ Viewed over centuries, human cultural and technological evolution looks like a *
 
 Why do humans keep stacking solutions so relentlessly? Neuroscientist **Karl Friston's** *Free Energy Principle* (2010) suggests a deep biological driver: living organisms act continuously to **minimise surprise and uncertainty** while exploring and shaping their niche. Enabling non-living tools — shelter, sanitation, eyewear, books, clean energy grids — have vastly expanded human survival and freedom.
 
-Here lies the deeper paradox — and arguably a recurring **evolutionary error** in human behaviour. When we push that drive for predictability too far, building **non-regenerative, feedback-suppressing lock-in buffers** (monocultures, opaque bureaucracies, rigid extractive infrastructure) to insulate ourselves from an unpredictable world, we **trade away living biological variety for brittle, non-living variety** that cannot regenerate itself. Over time, destroying living variety to buy artificial certainty hollows out the very host environment we depend on — which is why viable systems treat new solutions as a last resort and measure progress by expanding living variety.
+> [!IMPORTANT] What If This Is an Evolutionary Error?
+> Pause on the magnitude of this possibility. When we push our drive for predictability too far — building **non-regenerative, feedback-suppressing lock-in buffers** (monocultures, opaque bureaucracies, rigid extractive infrastructure) to insulate ourselves from an unpredictable world — we **trade away living biological variety for brittle, non-living variety** that cannot regenerate itself.
+>
+> **What if that habit is a genuine evolutionary error in human behaviour?** The implication is staggering: *if that hypothesis holds true, and humanity learns to evolve past it — shifting from inanimate control toward living co-evolution — the majority of our current man-made problems would not need to be endlessly patched or "solved". They would simply be **absolved**.*
 
 ### Look Around You: Three Observations
 Pause for a moment and test this directly against your own surroundings:

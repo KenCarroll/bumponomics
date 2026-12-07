@@ -1,5 +1,5 @@
 <script setup>
-import { ref, computed, watch, onMounted, onUnmounted } from 'vue'
+import { ref, computed, watch, onMounted, onUnmounted, nextTick } from 'vue'
 import { useData, useRoute } from 'vitepress'
 import DefaultTheme from 'vitepress/theme'
 import ReloadPrompt from './components/ReloadPrompt.vue'
@@ -46,12 +46,38 @@ function handleGlobalClick(e) {
   }
 }
 
+function annotateResponsiveTables() {
+  if (typeof document === 'undefined') return
+  document.querySelectorAll('.vp-doc table').forEach((table) => {
+    const headers = Array.from(table.querySelectorAll('thead th')).map((th) =>
+      (th.textContent || '').replace(/\s+/g, ' ').trim()
+    )
+    if (!headers.length) return
+    table.querySelectorAll('tbody tr').forEach((tr) => {
+      Array.from(tr.children).forEach((cell, idx) => {
+        if (cell.tagName === 'TD' && headers[idx]) {
+          cell.setAttribute('data-label', headers[idx])
+        }
+      })
+    })
+  })
+}
+
 onMounted(() => {
   initFirebase()
   initBookmarks()
   watch(currentUser, (u) => {
     syncBookmarksWithUser(u)
   }, { immediate: true })
+
+  annotateResponsiveTables()
+  watch(
+    () => route.path,
+    async () => {
+      await nextTick()
+      annotateResponsiveTables()
+    }
+  )
 
   window.addEventListener('open-drawer', openDrawer)
   window.addEventListener('click', handleGlobalClick)

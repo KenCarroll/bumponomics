@@ -352,8 +352,8 @@ onUnmounted(() => {
       </div>
 
       <div class="dock-inner">
-        <!-- Left zone: Book pagination (Prev · Page · Next) -->
-        <div class="dock-group dock-nav-group">
+        <!-- Left corner: Previous page -->
+        <div class="dock-group dock-left">
           <a
             v-if="prevPage"
             :href="prevPage.link"
@@ -372,7 +372,10 @@ onUnmounted(() => {
             </svg>
             <span class="dock-nav-label">Prev</span>
           </span>
+        </div>
 
+        <!-- Center zone: Page indicator · Listen · Overflow (...) menu -->
+        <div class="dock-group dock-center">
           <button
             v-if="currentIndex >= 0"
             type="button"
@@ -384,28 +387,6 @@ onUnmounted(() => {
             {{ currentIndex + 1 }} <span class="dock-page-sep">/</span> {{ bookPages.length }}
           </button>
 
-          <a
-            v-if="nextPage"
-            :href="nextPage.link"
-            class="dock-nav-btn"
-            :title="`Next: ${nextPage.text}`"
-            aria-label="Next chapter"
-          >
-            <span class="dock-nav-label">Next</span>
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <polyline points="9 18 15 12 9 6" />
-            </svg>
-          </a>
-          <span v-else class="dock-nav-btn is-disabled" aria-disabled="true">
-            <span class="dock-nav-label">Next</span>
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <polyline points="9 18 15 12 9 6" />
-            </svg>
-          </span>
-        </div>
-
-        <!-- Right zone: Listen + Overflow (...) menu -->
-        <div class="dock-group dock-tools-group">
           <template v-if="supported">
             <button
               type="button"
@@ -547,6 +528,28 @@ onUnmounted(() => {
             </div>
           </div>
         </div>
+
+        <!-- Right corner: Next page -->
+        <div class="dock-group dock-right">
+          <a
+            v-if="nextPage"
+            :href="nextPage.link"
+            class="dock-nav-btn"
+            :title="`Next: ${nextPage.text}`"
+            aria-label="Next chapter"
+          >
+            <span class="dock-nav-label">Next</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </a>
+          <span v-else class="dock-nav-btn is-disabled" aria-disabled="true">
+            <span class="dock-nav-label">Next</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </span>
+        </div>
       </div>
     </nav>
     <UserModal :is-open="showAuthModal" @close="showAuthModal = false" />
@@ -603,12 +606,13 @@ onUnmounted(() => {
   align-items: center;
 }
 
-.dock-nav-group {
+.dock-center {
   gap: 8px;
 }
 
-.dock-tools-group {
-  gap: 8px;
+.dock-left,
+.dock-right {
+  flex: 0 0 auto;
 }
 
 .dock-nav-btn {
@@ -728,7 +732,8 @@ onUnmounted(() => {
 .dock-more-menu {
   position: absolute;
   bottom: calc(100% + 10px);
-  right: 0;
+  left: 50%;
+  transform: translateX(-50%);
   width: 230px;
   padding: 6px;
   border-radius: 12px;
@@ -745,11 +750,11 @@ onUnmounted(() => {
 @keyframes dmPop {
   from {
     opacity: 0;
-    transform: translateY(4px);
+    transform: translate(-50%, 4px);
   }
   to {
     opacity: 1;
-    transform: translateY(0);
+    transform: translate(-50%, 0);
   }
 }
 

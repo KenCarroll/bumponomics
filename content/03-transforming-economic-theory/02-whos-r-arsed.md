@@ -46,7 +46,7 @@ Rather than labelling people as permanent heroes or villains, the **WHO'S** fram
 | **W — Weaponising** | Exploiting | Capturing advantage, budget, or leverage from an unresolved problem. | *Who benefits from this problem continuing — and are they actively sustaining it?* |
 | **H — Hindering** | Obstructing | Slowing or blocking change — sometimes out of self-interest, sometimes to protect safety, standards, or stability. | *What is blocking transformation, and is that resistance protective or entrenched?* |
 | **O — Orchestrating** | Coordinating | Actively shaping resources, rules, and relationships around the situation. | *Who holds the levers to steer change — or defend the status quo?* |
-| **S — Suffering** | Carrying | Absorbing the physical, financial, emotional, or ecological cost of the breakdown. | *Who pays the real price, and do they have a voice in the decision?* |
+| **S — Suffering (and/or Solving)** | Carrying / Acting | Absorbing the cost of the breakdown — the **only mandatory position** (*without a sufferer, there is no problem*). Activates *Solving* when the Sufferer acts directly (**Sufferer/Solver**) or recruits an external **Solver**. | *Who pays the real price, and are they solving it themselves or hiring help?* |
 
 #### Four Rules of Honest Actor Mapping
 
@@ -72,11 +72,10 @@ Building directly on systems theorist **Russell Ackoff's** four problem treatmen
 
 #### Key Principles of Response
 
-* **No Rigid Hierarchy:** None of these classes is automatically "good" or "bad" in isolation. *Resolve* can stop urgent bleeding; *Solve* fixes real engineering defects; *Absolve* can legitimately release an unpayable burden. Trouble strikes when institutions choose the **wrong class** — patching with *Resolve* when the underlying rules demand *Dissolve*.
-* **Responses Can Combine:** Redesigning a supply chain can *dissolve* a recurring bottleneck, *solve* immediate delays, and *evolve* stronger local resilience at the same time.
-* **Bridge to Action:** Identifying **WHO'S** involved and which **Response Class** fits informs the concrete moves an economy takes in Part IV — where real-world results are tested and reviewed honestly against their multi-party consequences.
+* **No Rigid Hierarchy:** No class is automatically "good" or "bad" in isolation; trouble strikes when institutions patch with *Resolve* when broken rules demand *Dissolve*. Responses also combine (e.g., dissolving a bottleneck while evolving local resilience).
+* **From Drama Triangle to Empowerment Dynamic:** Mapping **Stephen Karpman's** *Drama Triangle* (1968) and **David Emerald's** *Empowerment Dynamic* (2005) onto **WHO'S R-ARSED** exposes why systems get stuck in *Revolve*: passive **Victims** (*Suffering + Absolving*), **Persecutors** (*Weaponising + destructive Hindering*), and codependent **Rescuers** (*Orchestrating/Solvers* applying temporary bandages to keep Sufferers dependent). Shifting into **Creators** (*Sufferer/Solvers + Orchestrating*), **Challengers** (*constructive Hindering* protecting safety), and **Coaches** (*empowering Orchestrating*) unlocks *Solve, Evolve,* and *Dissolve*.
 
 > [!IMPORTANT] Key Takeaways
-> - Entrenched problems persist not from ignorance alone, but because real actors hold conflicting stakes (**WHO'S**: *Weaponising, Hindering, Orchestrating, Suffering*).
-> - Institutions have six distinct **Response Classes** (*Resolve, Absolve, Solve, Evolve, Dissolve*) — trouble strikes when they patch symptoms instead of dissolving broken rules.
-> - Naming who benefits and who absorbs harm turns vague frustration into actionable economic diagnosis.
+> - Entrenched problems persist because real actors hold conflicting stakes (**WHO'S**: *Weaponising, Hindering, Orchestrating, Suffering/Solving* — with *Suffering* as the only mandatory role).
+> - Six **Response Classes** (*Revolve, Absolve, Resolve, Solve, Evolve, Dissolve*) distinguish symptom-sustaining traps from genuine transformation.
+> - Shifting from Drama Triangle traps (*Victim, Persecutor, Rescuer*) to Empowerment roles (*Creator, Challenger, Coach*) unlocks *Solve, Evolve,* and *Dissolve*.
