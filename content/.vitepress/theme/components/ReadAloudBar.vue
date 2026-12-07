@@ -1,6 +1,7 @@
 <script setup>
 import { ref, computed, watch, onMounted, onUnmounted, nextTick } from 'vue'
 import { useRoute } from 'vitepress'
+import { normalizeForSpeech } from '../speechNormalize.js'
 
 const route = useRoute()
 
@@ -71,10 +72,11 @@ function extractReadableChunks() {
     if (el.parentElement && el.parentElement.closest('blockquote, li') && el.tagName === 'P') {
       return
     }
-    const text = (el.textContent || '').replace(/\s+/g, ' ').trim()
-    if (!text) return
-    if (/^Continue to:/i.test(text)) return
-    blocks.push(text)
+    const rawText = (el.textContent || '').replace(/\s+/g, ' ').trim()
+    if (!rawText) return
+    if (/^Continue to:/i.test(rawText)) return
+    const text = normalizeForSpeech(rawText)
+    if (text) blocks.push(text)
   })
 
   const fullText = blocks.join(' ')

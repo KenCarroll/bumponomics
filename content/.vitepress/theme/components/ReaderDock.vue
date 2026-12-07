@@ -3,6 +3,7 @@ import { ref, computed, watch, onMounted, onUnmounted, nextTick } from 'vue'
 import { useData, useRoute } from 'vitepress'
 import { isBookmarked, toggleBookmark } from '../bookmarks.js'
 import { currentUser } from '../firebase.js'
+import { normalizeForSpeech } from '../speechNormalize.js'
 import UserModal from './UserModal.vue'
 import FeedbackModal from './FeedbackModal.vue'
 
@@ -217,9 +218,10 @@ function extractReadableChunks() {
     if (el.parentElement && el.parentElement.closest('blockquote, li') && el.tagName === 'P') {
       return
     }
-    const text = (el.textContent || '').replace(/\s+/g, ' ').trim()
-    if (!text || /^Continue to:/i.test(text)) return
-    blocks.push(text)
+    const rawText = (el.textContent || '').replace(/\s+/g, ' ').trim()
+    if (!rawText || /^Continue to:/i.test(rawText)) return
+    const text = normalizeForSpeech(rawText)
+    if (text) blocks.push(text)
   })
 
   const parts = []
