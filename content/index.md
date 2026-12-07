@@ -1,7 +1,7 @@
 ---
 id: 3c889597-fdeb-4e10-ae8c-9c1d0f520b50
 title: "BUMPONOMICS® — An Economy That Works for Life"
-description: "A new economic theory and pragmatic playbook for real change — turning today's problems into lasting progress, powered in practice by www.bumps.app."
+description: "A new economic theory and pragmatic playbook for real change — turning today's problems into lasting progress, powered in practice by the BUMPS® Platform."
 order: 0
 status: active
 layout: home
@@ -9,7 +9,7 @@ layout: home
 hero:
   name: "BUMPONOMICS®"
   text: "An Economy That Works for Life."
-  tagline: "A new economic theory and pragmatic playbook for real change — turning today's problems into lasting progress, powered in practice by www.bumps.app."
+  tagline: "A new economic theory and pragmatic playbook for real change — turning today's problems into lasting progress, powered in practice by <a href=\"https://www.bumps.app\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"hero-inline-link\">the BUMPS® Platform</a>."
   image:
     src: /bumps-logo.svg
     alt: BUMPS Logo
@@ -93,11 +93,11 @@ hero:
   <div class="section-eyebrow">FROM THEORY TO REALITY</div>
   <h2 class="section-heading">Transforming Theory into Reality</h2>
   <p class="section-lead">
-    This open online book lays out the economic foundations and theory of change behind BUMPONOMICS. To put those ideas to the test, the thinking has already been translated into a live Problem Transformation Network at <a href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">www.bumps.app</a> — enabling individuals and organisations to test it against real-world <strong>Situations, Problems, Actions, and Results</strong> across <strong>Micro, Meso, and Macro</strong> scales.
+    This open online book lays out the economic foundations and theory of change behind BUMPONOMICS. To put those ideas to the test, the thinking has already been translated into a live Problem Transformation Network — enabling individuals and organisations to test it against real-world <strong>Situations, Problems, Actions, and Results</strong> across <strong>Micro, Meso, and Macro</strong> scales.
   </p>
   <div class="reality-actions">
     <a class="reality-btn reality-btn-primary" href="/introduction">Start Reading →</a>
-    <a class="reality-btn reality-btn-alt" href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">Explore www.bumps.app ↗</a>
+    <a class="reality-btn reality-btn-alt" href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">Visit BUMPS ↗</a>
   </div>
 </section>
 </section>
@@ -107,6 +107,17 @@ hero:
 <style>
 .VPHero {
   padding-bottom: 24px !important;
+}
+
+.hero-inline-link {
+  color: var(--vp-c-brand-1);
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.hero-inline-link:hover {
+  color: var(--vp-c-brand-2);
 }
 
 @media (min-width: 960px) {

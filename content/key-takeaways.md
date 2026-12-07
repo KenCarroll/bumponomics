@@ -52,7 +52,7 @@ This companion reference distils the core economic arguments of **BUMPONOMICS®*
 
 ## Part VI — The Pragmatic Playbook
 - **[6.1 A Worked Example — End-to-End](/06-the-pragmatic-playbook/01-a-worked-example-end-to-end):** Every mechanism connects in a single 6-week loop — from corroborated 4D harm and falsifiable action to verified **+GIVE** review and clean Swarm dissolution.
-- **[6.2 The 90-Day Adoption Playbook](/06-the-pragmatic-playbook/02-the-90-day-adoption-playbook):** Start today on paper (Day 1 SPARRING → Day 30 Compass → Day 90 multi-party TRADE-OFFS), stepping up to **[www.bumps.app](https://www.bumps.app)** once multi-stakeholder coordination outgrows offline notes.
+- **[6.2 The 90-Day Adoption Playbook](/06-the-pragmatic-playbook/02-the-90-day-adoption-playbook):** Start today on paper (Day 1 SPARRING → Day 30 Compass → Day 90 multi-party TRADE-OFFS), stepping up to **[the BUMPS Platform](https://www.bumps.app)** once multi-stakeholder coordination outgrows offline notes.
 
 ---
 

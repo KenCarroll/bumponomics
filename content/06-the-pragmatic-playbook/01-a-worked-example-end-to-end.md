@@ -59,7 +59,7 @@ Before spending serious capital, they run a **TRADE-OFFS** check on a small, **r
 
 ---
 
-## Step 4: Review, +GIVE & Scaling on www.bumps.app
+## Step 4: Review, +GIVE & Scaling on the BUMPS Platform
 
 **Handling Real Resistance (Week 2 Pivot):** Two weeks in, a national wholesale supplier **Hinders** the pilot by refusing to alter its rigid ERP drop-off slots. Rather than stalling in committee, the Swarm applies **SPARRING**: it stops trying to renegotiate national software, redirects the wholesaler's single morning van to the edge-of-town hub (matching its existing slot), and lets local cargo bikes handle the last 600 metres.
 
@@ -67,7 +67,7 @@ At Week 6, living participants — never an automated dashboard alone — attest
 * **If it works:** The outcome payout clears, delivering **+GIVE** — expanding local options (cleaner streets, lower driver stress, steadier trade, and a reusable Solution blueprint other towns can adapt) while reducing diesel throughput. Once congestion reaches *Negligible Gains*, the temporary Swarm **dissolves cleanly**, handing routine operation back to the local hub charter.
 * **If it fails:** The pre-agreed falsification trigger stops the move early without blame, preserving trust and capital for the next iteration.
 
-**Offline vs. on [www.bumps.app](https://www.bumps.app):** Six neighbours can run Week 1 on a single whiteboard. Once thirty shops, multiple couriers, parents, and council departments need to corroborate evidence, weigh multi-party TRADE-OFFS, and publish a reusable Solution for other towns without losing track of dissenting voices, **[www.bumps.app](https://www.bumps.app)** provides the shared Problem Transformation Network where live real-world cases are actually captured and coordinated.
+**Offline vs. on [the BUMPS Platform](https://www.bumps.app):** Six neighbours can run Week 1 on a single whiteboard. Once thirty shops, multiple couriers, parents, and council departments need to corroborate evidence, weigh multi-party TRADE-OFFS, and publish a reusable Solution for other towns without losing track of dissenting voices, **[the BUMPS Platform](https://www.bumps.app)** provides the shared Problem Transformation Network where live real-world cases are actually captured and coordinated.
 
 > [!IMPORTANT] Key Takeaways
 > - Every mechanism in BUMPONOMICS connects in a single 6-week loop — from corroborated 4D harm to verified **+GIVE** review.

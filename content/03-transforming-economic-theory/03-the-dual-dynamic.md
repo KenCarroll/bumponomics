@@ -59,7 +59,7 @@ Only when an organically emerging problem still persists after those paths are t
 
 Most economic reform stalls because it waits for top-down political conversion or moral persuasion. **BUMPONOMICS** relies on a different, empirical **theory of change** built on three compounding stages:
 
-1. **Surface Reality Where It Hurts (Micro → Meso):** Start wherever real 4D harm is felt — without waiting for permission — by making organically emerging problems, diverse perspectives, and honest multi-party **TRADE-OFFS** visible on paper or on **[www.bumps.app](https://www.bumps.app)**.
+1. **Surface Reality Where It Hurts (Micro → Meso):** Start wherever real 4D harm is felt — without waiting for permission — by making organically emerging problems, diverse perspectives, and honest multi-party **TRADE-OFFS** visible on paper or on **[the BUMPS Platform](https://www.bumps.app)**.
 2. **Out-Learn & Dissolve Through SPARRING:** Temporary problem-attractor swarms run fast, falsifiable loops — dissolving broken rules and evolving problems into lasting enablers (`+GIVE`) faster and at lower human cost than static hierarchies can patch symptoms.
 3. **Evolutionary Succession Without Central Command (Meso → Macro):** As enough households, teams, enterprises, and regions prove higher real-world viability, human attention, capital (**Marketplace of Problems**), and adaptive law migrate organically from the brittle old system to the more viable one.
 

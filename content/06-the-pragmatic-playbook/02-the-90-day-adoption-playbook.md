@@ -28,7 +28,7 @@ Organisations rarely fail from a lack of strategy decks; they fail because front
 1. **Week 1 — Draft a One-Page Compass:** Agree your team's *Direction*, *Anti-Direction*, and *Non-Negotiable Boundaries* (including psychological safety so honest problem reporting is never punished).
 2. **Week 2 — Qualify One Stuck Problem:** Invite frontline staff, customers, and suppliers to corroborate **Proof-of-Problem** on one costly recurring bottleneck — separating real Dysfunction from pet projects.
 3. **Week 3 — Run a Multi-Party TRADE-OFFS Review:** Map who bears hidden *Time, Attention, Energy,* and *Fairness* costs across *Self, Others, Shared Systems,* and *Living Ecosystems*.
-4. **Week 4 — Launch One Bounded Swarm on [www.bumps.app](https://www.bumps.app):** Move the active loop into a shared Space on **www.bumps.app** so every stakeholder can see the evidence, test one reversible Action with a clear falsification date, and attest the real Result together.
+4. **Week 4 — Launch One Bounded Swarm on [the BUMPS Platform](https://www.bumps.app):** Move the active loop into a shared Space on **the BUMPS Platform** so every stakeholder can see the evidence, test one reversible Action with a clear falsification date, and attest the real Result together.
 
 ---
 
@@ -36,26 +36,26 @@ Organisations rarely fail from a lack of strategy decks; they fail because front
 
 When a problem spans neighbourhoods, supply chains, watersheds, or industry standards, no single organisation owns all the levers.
 
-1. **Days 1–30 — Anchor a Place-Based BUMPSCAPE™:** Open a shared Space on **[www.bumps.app](https://www.bumps.app)** anchored to a real town, watershed, or industry corridor, inviting citizens, local businesses, civic groups, and public bodies to log and corroborate Situations with privacy-preserving sensing.
+1. **Days 1–30 — Anchor a Place-Based BUMPSCAPE™:** Open a shared Space on **[the BUMPS Platform](https://www.bumps.app)** anchored to a real town, watershed, or industry corridor, inviting citizens, local businesses, civic groups, and public bodies to log and corroborate Situations with privacy-preserving sensing.
 2. **Days 31–60 — Map WHO'S R-ARSED & Align Pre-Competitive Coalitions:** Expose where legacy rules trap honest actors in a **Revolve** loop, appoint fiduciary voices for affected ecosystems or future residents, and agree a shared **Dissolve** pilot.
 3. **Days 61–90 — Attest +GIVE & Publish Reusable Solutions:** Have living participants ratify the 90-day Review against physical boundary indicators — publishing what worked (and what failed) as open, reusable Solution blueprints for other regions.
 
 ---
 
-## Paper vs. www.bumps.app: Using the Right Tool for the Scale
+## Paper vs. the BUMPS Platform: Using the Right Tool for the Scale
 
-**BUMPONOMICS®** is published openly under CC BY-NC-ND 4.0 so anyone can practice the method offline with zero software lock-in. And to guard against platform capture, **[www.bumps.app](https://www.bumps.app)** applies BUMPONOMICS recursively to itself — using its own platform openly to surface, corroborate, and transform any user concerns about governance, anti-capture, and how the platform must evolve for its users and operating environment. Match the tool to the coordination load:
+**BUMPONOMICS®** is published openly under CC BY-NC-ND 4.0 so anyone can practice the method offline with zero software lock-in. And to guard against platform capture, **[the BUMPS Platform](https://www.bumps.app)** applies BUMPONOMICS recursively to itself — using its own platform openly to surface, corroborate, and transform any user concerns about governance, anti-capture, and how the platform must evolve for its users and operating environment. Match the tool to the coordination load:
 
-| Scale & Coordination Load | Start Offline (Paper / Whiteboard) | Move to **[www.bumps.app](https://www.bumps.app)** |
+| Scale & Coordination Load | Start Offline (Paper / Whiteboard) | Move to **[the BUMPS Platform](https://www.bumps.app)** |
 | :--- | :--- | :--- |
 | **Micro (1–5 people)** | Ideal for personal habits, family decisions, and 2-minute weekly SPARRING checks. | Optional — useful when you want to learn from reusable Solutions shared by others facing the same Situation. |
 | **Meso (Teams, SMEs, Works Councils)** | Good for drafting your first 1-page Compass in a room together. | Essential once multiple perspectives, evidence trails, multi-party TRADE-OFFS, and quarterly Reviews need shared memory. |
 | **Macro (Cities, Watersheds, Coalitions)** | Useful for local town-hall listening sessions and Human-Only Sanctuaries. | Essential for privacy-preserving **BUMPSCAPES™**, corroborated Proof-of-Problem at scale, and quarantined AI pattern clustering with human-only attestations. |
 
 > [!NOTE] Live Platform Showcase & Real-World Cases — Coming Soon
-> Annotated screenshots, live public Spaces, corroborated real-world cases, and historical **Bumpstrata™** traces from **[www.bumps.app](https://www.bumps.app)** will be added here upon platform launch.
+> Annotated screenshots, live public Spaces, corroborated real-world cases, and historical **Bumpstrata™** traces from **[the BUMPS Platform](https://www.bumps.app)** will be added here upon platform launch.
 
 > [!IMPORTANT] Key Takeaways
 > - You can start practising BUMPONOMICS today on a single sheet of paper — zero software or permission required.
 > - Move from Day 1 (one 2-minute SPARRING check) to Day 30 (a one-page Compass) to Day 90 (multi-party TRADE-OFFS and Reviews).
-> - Step up to **[www.bumps.app](https://www.bumps.app)** once multi-stakeholder memory, cross-boundary swarms, and place-based landscapes outgrow offline notes.
+> - Step up to **[the BUMPS Platform](https://www.bumps.app)** once multi-stakeholder memory, cross-boundary swarms, and place-based landscapes outgrow offline notes.

@@ -15,7 +15,7 @@ That leaves a practical, demanding question: **how do we steer economics toward 
 
 > **An economic system must be aligned with our individual and collective States-of-Beings — including the States-of-Beings of our operating environment.**
 
-Once economics starts from that alignment, long-term progress means **expanding our collective operating environment** — increasing the real options, resilience, and living variety available to humanity and the world we inhabit (**GIVE** — *Gross Increased Variety of Environment*). And unlike purely academic manifestos, this playbook is already being translated into a working Problem Transformation Network (social network) at **[www.bumps.app](https://www.bumps.app)**, where real-world cases can be mapped, corroborated, and transformed collaboratively.
+Once economics starts from that alignment, long-term progress means **expanding our collective operating environment** — increasing the real options, resilience, and living variety available to humanity and the world we inhabit (**GIVE** — *Gross Increased Variety of Environment*). And unlike purely academic manifestos, this playbook is already being translated into a working Problem Transformation Network (social network) on **[the BUMPS Platform](https://www.bumps.app)**, where real-world cases can be mapped, corroborated, and transformed collaboratively.
 
 ---
 
@@ -74,4 +74,4 @@ This book practices what it argues. Rather than asserting a framework from the t
 1. **Parts I & II (Diagnosis):** Examine the real-world situations created by today's economic thinking, the system boundaries it draws, and the compounding problems those boundaries produce.
 2. **Part III (Historical Audit & Transition):** Test what fifteen major economic schools have already solved, expose why broken incentives persist, and map the transition from diagnosing to redesigning.
 3. **Parts IV & V (The BUMPONOMICS® Operating System & Measurement):** Decompose the economic breakdown into concrete sub-problems — earning each mechanism (*4Ds & Proof-of-Problem, SPARRING, TRADE-OFFS, Compasses & Holons, GIVE, and Human Sovereignty*) directly against existing real-world alternatives.
-4. **Part VI (The Pragmatic Playbook):** Walk an illustrative everyday problem end-to-end through the whole framework and lay out a concrete 90-day adoption playbook — from a two-minute offline habit on paper to collaborative problem transformation on **[www.bumps.app](https://www.bumps.app)**.
+4. **Part VI (The Pragmatic Playbook):** Walk an illustrative everyday problem end-to-end through the whole framework and lay out a concrete 90-day adoption playbook — from a two-minute offline habit on paper to collaborative problem transformation on **[the BUMPS Platform](https://www.bumps.app)**.

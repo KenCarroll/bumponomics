@@ -66,7 +66,7 @@ Decentralised swarming is **not** anarchy. Polycentric governance pairs explicit
 
 > [!TIP] In Practice — Set a Compass & Form a Swarm
 > - **Offline (10 minutes):** Draft a one-page **Compass** (*Direction, Anti-Direction, Non-Negotiable Boundary*) for your team or household and agree who holds *advise*, *approve*, or *block* authority.
-> - **On [www.bumps.app](https://www.bumps.app):** Publish a shared Space Compass, invite a cross-boundary Swarm around a qualified problem, and disperse cleanly once it reaches negligible gains.
+> - **On [the BUMPS Platform](https://www.bumps.app):** Publish a shared Space Compass, invite a cross-boundary Swarm around a qualified problem, and disperse cleanly once it reaches negligible gains.
 
 > [!IMPORTANT] Key Takeaways
 > - Organisations are **temporary by nature** — forming around live problems, dissolving cleanly at negligible gains, and reforming around new ones.

@@ -76,7 +76,7 @@ Because the SPARRING loop applies recursively, participants also apply it to **t
 
 > [!TIP] In Practice — Run a Loop This Week
 > - **Offline (2 minutes):** Pick one stuck issue, choose the smallest reversible Action, and name the signal and date that would prove it wrong.
-> - **On [www.bumps.app](https://www.bumps.app):** Track the live SPARRING loop, separate Actions from reusable Solutions, and record honest Reviews until Negligible Gains.
+> - **On [the BUMPS Platform](https://www.bumps.app):** Track the live SPARRING loop, separate Actions from reusable Solutions, and record honest Reviews until Negligible Gains.
 
 > [!IMPORTANT] Key Takeaways
 > - **SPARRING** turns observed human adaptation into a shared operating loop.
