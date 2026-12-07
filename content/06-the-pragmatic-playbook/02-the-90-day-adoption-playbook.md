@@ -5,7 +5,7 @@ title: "6.2 The 90-Day Adoption Playbook"
 
 # 6.2 The 90-Day Adoption Playbook
 
-Real economic change does not wait for a global treaty. It starts wherever a person, team, or community refuses to keep funding a broken loop — and scales only as fast as real results earn trust.
+Real economic change does not wait for a global treaty. Putting our **[Theory of Change](../03-transforming-economic-theory/03-the-dual-dynamic.md#our-theory-of-change)** into daily motion, it starts wherever a person, team, or community refuses to keep funding a broken loop — and scales only as fast as real results earn trust.
 
 This playbook breaks adoption into **three practical horizons** across Micro, Meso, and Macro scales.
 

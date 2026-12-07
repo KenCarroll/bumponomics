@@ -25,7 +25,7 @@ hero:
   <div class="section-eyebrow">TOWARDS A VIABLE ECONOMY</div>
   <h2 class="section-heading">What makes an economic system viable over the long run?</h2>
   <p class="section-lead">
-    Today's economic system has delivered remarkable abundance, yet its primary measure of progress leaves vital human, social, and ecological realities outside the frame. BUMPONOMICS is both a self-correcting economic theory and a pragmatic playbook for real change — already translated into a live Problem Transformation Network at <a href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">www.bumps.app</a>.
+    Today's economic system has delivered remarkable abundance, yet its primary measure of progress leaves vital human, social, and ecological realities outside the frame. BUMPONOMICS proposes a self-correcting economic theory and pragmatic playbook for real change — aligning human well-being, enterprise, and our living operating environment.
   </p>
 
 <div class="shift-table" role="region" aria-label="Comparison between Today's GDP Economy and BUMPONOMICS">
@@ -88,6 +88,18 @@ hero:
     </div>
   </div>
 </div>
+
+<section class="reality-section">
+  <div class="section-eyebrow">FROM THEORY TO REALITY</div>
+  <h2 class="section-heading">Transforming Theory into Reality</h2>
+  <p class="section-lead">
+    This open online book lays out the economic foundations and theory of change behind BUMPONOMICS. To put those ideas to the test, the thinking has already been translated into a live Problem Transformation Network at <a href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">www.bumps.app</a> — enabling individuals and organisations to test it against real-world <strong>Situations, Problems, Actions, and Results</strong> across <strong>Micro, Meso, and Macro</strong> scales.
+  </p>
+  <div class="reality-actions">
+    <a class="reality-btn reality-btn-primary" href="/introduction">Start Reading →</a>
+    <a class="reality-btn reality-btn-alt" href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">Explore www.bumps.app ↗</a>
+  </div>
+</section>
 </section>
 
 </div>
@@ -329,6 +341,70 @@ hero:
 
 .mobile-label {
   display: none;
+}
+
+.reality-section {
+  margin-top: 2.75rem;
+  padding: 2rem 2.25rem;
+  border-radius: 16px;
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg-soft);
+}
+
+.reality-section .section-heading {
+  margin-top: 0;
+}
+
+.reality-section .section-lead {
+  margin-bottom: 1.5rem;
+}
+
+.reality-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.reality-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 42px;
+  padding: 0 22px;
+  border-radius: 21px;
+  font-size: 0.94rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: color 0.2s, background-color 0.2s, border-color 0.2s;
+}
+
+.reality-btn-primary {
+  background: var(--vp-button-brand-bg);
+  color: var(--vp-button-brand-text) !important;
+  border: 1px solid var(--vp-button-brand-border);
+}
+
+.reality-btn-primary:hover {
+  background: var(--vp-button-brand-hover-bg);
+  color: var(--vp-button-brand-hover-text) !important;
+}
+
+.reality-btn-alt {
+  background: var(--vp-button-alt-bg);
+  color: var(--vp-button-alt-text) !important;
+  border: 1px solid var(--vp-button-alt-border);
+}
+
+.reality-btn-alt:hover {
+  background: var(--vp-button-alt-hover-bg);
+  color: var(--vp-button-alt-hover-text) !important;
+}
+
+@media (max-width: 639px) {
+  .reality-section {
+    padding: 1.4rem 1.25rem;
+  }
 }
 
 @media (max-width: 768px) {

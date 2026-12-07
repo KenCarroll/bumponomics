@@ -51,6 +51,22 @@ To break free from the traps of today's operating system, **BUMPONOMICS** challe
 
 ---
 
+## Our Foundational Assumptions (Open to Test)
+
+Every economic theory rests on underlying assumptions — most leave them hidden. In keeping with our own falsifiability discipline, **BUMPONOMICS** puts six foundational assumptions face-up so readers, economists, and practitioners can test or challenge them directly:
+
+### I. Reality, Relationships & Human Behaviour
+1. **Problems Drive Progress & Shape Human Relationships:** Living systems never reach a problem-free end state; progress means transforming today's problems into better ones. Equally, **the nature and strength of human relationships are problem- and needs-based** — which is why problems act as social magnets that attract, bind, or repel human energy.
+2. **Humans Adapt Through SPARRING & Respond to the 4Ds:** People are neither perfectly rational calculators nor passive bystanders; humans sense escalating harm (*Discomfort → Disadvantage → Dysfunction → Demise*), act iteratively, and stop naturally once extra effort yields negligible gains.
+3. **Human Viability Depends on Living Variety (`+GIVE`):** The economy is nested inside society and the living biosphere; retreating into artificial, inanimate environments that erode living variety ultimately hollows out the host we depend on.
+
+### II. Organisations, Power & Sovereignty
+4. **Making Reality Visible Alters Power:** Persistent dysfunction thrives behind hidden boundaries and unpriced spillovers; surfacing corroborated problems, diverse perspectives, and second- and third-order **TRADE-OFFS** shrinks the shadows where vested power hides.
+5. **Organisations Are Temporary by Nature:** Organising around a problem is justified only while the **TRADE-OFFS** warrant it; perpetual institutions outlive their founding problem and drift toward sustaining problems rather than dissolving them.
+6. **Living Humans Must Remain Sovereign Over Tools:** Inanimate products and AI cannot experience living reality, co-evolve organically, or bear moral consequence; tools may assist at analytical scale, but only living humans can judge values and attest truth.
+
+---
+
 ## How This Book Is Structured
 
 This book practices what it argues. Rather than asserting a framework from the top down, it moves through four clear stages across six parts:

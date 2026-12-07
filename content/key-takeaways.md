@@ -58,5 +58,6 @@ This companion reference distils the core economic arguments of **BUMPONOMICS®*
 
 ### Next Steps
 - Read **[The Nine Rules of BUMPONOMICS®](/conclusion#the-nine-rules-of-bumponomics)**
+- Explore **[Intellectual Foundations & Related Fields](/foundations)** *(Systems Thinking, Complexity Science, Cybernetics, TRIZ, Game Theory & more)*
 - Browse the full **[Table of Contents](/contents)**
 - Share critique or research questions via **[Contact](/connect)**
