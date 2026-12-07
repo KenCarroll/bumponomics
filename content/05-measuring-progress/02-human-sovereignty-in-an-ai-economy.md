@@ -13,7 +13,7 @@ Every powerful technology amplifies the economic operating system that directs i
 
 Plug artificial intelligence into a narrow measure focused purely on short-term extraction, and machines will optimise extraction faster than human institutions can respond — accelerating workforce dislocation, attention capture, and ecological overshoot.
 
-Mapping **WHO'S ARSED** around AI deployment exposes the structural tension:
+Mapping **WHO'S R-ARSED** around AI deployment exposes the structural tension:
 - **Suffering:** Workers facing opaque algorithmic management or displacement, citizens exposed to synthetic manipulation, and communities whose local realities are flattened by centralised models.
 - **Orchestrating & Hindering:** Regulators and public institutions struggling to audit black-box systems whose capabilities shift faster than legislative cycles.
 - **Weaponising:** Platforms and actors deploying automated persuasion, surveillance pricing, or opaque scoring to capture value while diffusing human accountability ("the algorithm decided").
@@ -36,7 +36,7 @@ Society is currently testing three main approaches to AI governance:
 
 Plug artificial intelligence into a **self-correcting, problem-transforming economy**, and a different partnership becomes possible: **Human + AI Co-Intelligence**, where machines carry heavy analytical scale while living humans retain structural sovereignty over values, truth, and decisions.
 
-Artificial intelligence excels at pattern recognition across complexity that overwhelms human working memory: clustering thousands of citizen perspectives across a city, scanning macro trends across regions, checking multi-party TRADE-OFFS consistency, flagging hidden progress traps early, and **running historical analysis to reconstruct causal SPARRING loops and Bumpstrata™ layers across human journeys** — showing how past solutions reshaped reality into today's situations.
+Artificial intelligence excels at pattern recognition across complexity that overwhelms human working memory: clustering thousands of citizen perspectives across a city, scanning macro trends across regions, checking multi-party TRADE-OFFS consistency, flagging hidden progress traps early, and **running historical analysis to generate hypothesised causal SPARRING loops and Bumpstrata™ layers across human journeys** (always subject to living human and empirical scrutiny).
 
 Yet artificial intelligence does **not** feel pain, does **not** raise children, does **not** breathe the air, and does **not** bear moral responsibility for the consequences of an economic choice. Because machines do not experience States-of-Beings, **machines must never hold sovereign authority over human values or economic truth.**
 

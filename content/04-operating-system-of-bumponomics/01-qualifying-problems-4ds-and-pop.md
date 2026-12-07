@@ -17,16 +17,16 @@ In modern markets and politics, scarce human attention and capital are pulled in
 - **Early, unpriced breakdowns** — rising staff burnout, thinning soil, eroding trust — are routinely ignored until they erupt into expensive emergencies.
 - **Loud, well-funded complaints** or vanity initiatives routinely capture budgets even when no real living harm is at stake.
 
-Mapping **WHO'S ARSED** around problem prioritization reveals the structural trap:
+Mapping **WHO'S R-ARSED** around problem prioritisation reveals the structural trap:
 - **Suffering:** Households, frontline workers, and ecosystems whose early warnings go unheard until breakdown becomes undeniable.
-- **Orchestrating & Hindering:** Institutions and managers drowning in unprioritized issues, forced to fight today's loudest fires rather than address root causes early.
+- **Orchestrating & Hindering:** Institutions and managers drowning in unprioritised issues, forced to fight today's loudest fires rather than address root causes early.
 - **Weaponising:** Special interests and media dynamics that amplify minor grievances into manufactured outrage while keeping deeper systemic breakdowns off the agenda.
 
 ---
 
 ## Existing Options Considered — and Their Results
 
-Economics and psychology have built several influential models of human motivation and prioritization:
+Economics and psychology have built several influential models of human motivation and prioritisation:
 
 | Existing Option | What It Gets Right | Where It Falls Short |
 | :--- | :--- | :--- |
@@ -56,7 +56,7 @@ Before mobilising scarce people, time, or capital, a reported issue must pass **
 2. **Is it meaningful**, carrying genuine 4D impact on living participants, shared systems, or the environment?
 3. **Is it worth transforming now**, given finite human time, energy, and resources?
 
-To guard against severity inflation — where every faction lobbies to rate its own discomfort as an emergency — Proof-of-Problem relies on **multi-party corroboration and observable evidence**, not unilateral self-scoring. Once a problem is honestly qualified, participants need a disciplined, self-correcting loop to act on it and verify real results.
+To guard against severity inflation — where every faction lobbies to rate its own discomfort as an emergency — Proof-of-Problem relies on **multi-party corroboration and observable evidence**, not unilateral self-scoring. Because cognitive bandwidth is scarcest among those *Suffering* most (**Mullainathan & Shafir**, 2013), qualification uses **asymmetric friction**: ultra-low friction for affected people to log early signals, paired with a higher evidentiary bar for well-funded actors claiming urgency. Once a problem is honestly qualified, participants need a disciplined, self-correcting loop to act on it and verify real results.
 
 > [!TIP] In Practice — Qualify Before You Commit
 > - **Offline (2 minutes):** Write down one recurring pain, classify it honestly on the 4Ds (*Discomfort → Demise*), and name one observable fact anyone else can verify.

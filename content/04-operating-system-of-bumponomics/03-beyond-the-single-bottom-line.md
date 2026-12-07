@@ -17,7 +17,7 @@ Market prices are an extraordinarily fast, decentralised signal for coordinating
 
 In **4D** terms, this blindness turns quiet *Discomfort* (stretched staff, thinning topsoil, eroding trust) into sudden *Dysfunction* and *Demise* — because the hidden bill stays off the books until breakdown forces costly intervention.
 
-Mapping **WHO'S ARSED** shows why single-bottom-line accounting stays entrenched:
+Mapping **WHO'S R-ARSED** shows why single-bottom-line accounting stays entrenched:
 - **Suffering:** Workers absorbing burnout, communities absorbing pollution or infrastructure decay, and future generations inheriting depleted ecological and fiscal buffers.
 - **Orchestrating & Hindering:** Financial reporting standards, quarterly capital markets, and procurement rules that legally or culturally reward short-term monetary margins even when wider costs are obvious.
 - **Weaponising:** Extractive business models that generate high private profit specifically by pushing unpriced health, attention, or environmental costs onto outsiders.
@@ -55,7 +55,7 @@ To keep market prices fast while making hidden costs impossible to ignore, **BUM
 | **OFFS** | **F — Fairness** | Multi-party equity across self, others, shared systems, and living ecosystems. |
 | **OFFS** | **S — States-of-Beings** | Lived health, safety, dignity, institutional trust, and vitality. |
 
-Notice where money sits: **inside Resources** — vital, respected, and fast, yet no longer allowed to masquerade as the entire ledger. A move that looks cheap in currency while exhausting human Energy, scattering Attention, degrading the Operating Environment, or borrowing from the Future is exposed immediately before the hidden bill comes due.
+Notice where money sits: **inside Resources** — vital and fast, yet no longer allowed to masquerade as the entire ledger. When two legitimate `OFFS` collide (for example, affordable housing vs. local habitat), a clear **lexicographic tie-breaker** applies: hard biophysical and *Demise* boundaries are non-tradable floors; above those floors, local Compasses and transparent multi-party pricing decide.
 
 ---
 

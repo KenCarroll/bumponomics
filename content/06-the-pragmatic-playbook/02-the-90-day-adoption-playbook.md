@@ -23,7 +23,7 @@ Start small, offline, and with zero bureaucracy. Pick **one** recurring strain i
 
 ## First 30 Days — The Meso Playbook (Teams, SMEs & Works Councils)
 
-Organisations rarely fail from a lack of strategy decks; they fail because frontline Dysfunction stays invisible to leadership while hidden TRADE-OFFS erode morale and customer trust.
+Organisations rarely fail from a lack of strategy decks; they fail because frontline Dysfunction stays invisible to leadership while hidden TRADE-OFFS erode morale and customer trust. *(For a stretched 30-person SME, start with a **Minimum Viable Month 1**: use only 4Ds + 2-minute SPARRING on one bottleneck before layering in Compasses and TRADE-OFFS.)*
 
 1. **Week 1 — Draft a One-Page Compass:** Agree your team's *Direction*, *Anti-Direction*, and *Non-Negotiable Boundaries* (including psychological safety so honest problem reporting is never punished).
 2. **Week 2 — Qualify One Stuck Problem:** Invite frontline staff, customers, and suppliers to corroborate **Proof-of-Problem** on one costly recurring bottleneck — separating real Dysfunction from pet projects.
@@ -44,7 +44,7 @@ When a problem spans neighbourhoods, supply chains, watersheds, or industry stan
 
 ## Paper vs. www.bumps.app: Using the Right Tool for the Scale
 
-**BUMPONOMICS®** never forces software onto a problem that a conversation can solve. Match the tool to the coordination load:
+**BUMPONOMICS®** is published openly under CC BY-NC-ND 4.0 so anyone can practice the method offline with zero software lock-in. Match the tool to the coordination load:
 
 | Scale & Coordination Load | Start Offline (Paper / Whiteboard) | Move to **[www.bumps.app](https://www.bumps.app)** |
 | :--- | :--- | :--- |

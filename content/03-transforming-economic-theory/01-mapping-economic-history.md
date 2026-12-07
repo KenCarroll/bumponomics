@@ -29,7 +29,7 @@ When we read the history of economic thought through six distinct response pathw
 | **Evolutionary & Complexity Economics**<br>Nelson & Winter (1982); Santa Fe Institute | Rapid technological turbulence and non-linear crashes. | Economies as open, non-equilibrium adaptive systems of agents. | **Evolve**<br>*(Adaptive co-evolution)* | Powerful descriptive science that still requires a practical normative direction. |
 | **Doughnut Economics**<br>Kate Raworth (2017) | Simultaneous ecological overshoot and social shortfall. | Safe and just operating space between social floors and ecological ceilings. | **Dissolve**<br>*(Redesign macro goals)* | Offers a compelling global framework while needing an executable micro-to-macro engine. |
 | **Mission-Oriented Economics**<br>Mariana Mazzucato (2013 / 2021) | Underinvestment in grand public problems and green transitions. | Entrepreneurial state, public-private directionality, mission economy. | **Resolve / Solve**<br>*(Directed investment)* | Vulnerable to political capture and lobbying without transparent accountability. |
-| **Degrowth / Post-Growth**<br>Gorz (1972), Latouche, Kallis (2018) & Parrique (2019) | Failure of absolute resource decoupling at global scale. | Reducing material throughput and prioritising sufficiency over GDP. | **Dissolve / Absolve**<br>*(Limit throughput)* | Politically difficult when framed as contraction rather than expanding quality of life and variety. |
+| **Degrowth / Post-Growth**<br>Gorz (1972), Latouche (2006 / 2009), Kallis (2018) & Parrique (2019) | Failure of absolute resource decoupling at global scale. | Reducing material throughput and prioritising sufficiency over GDP. | **Dissolve / Absolve**<br>*(Limit throughput)* | Politically difficult when framed as contraction rather than expanding quality of life and variety. |
 
 ---
 
@@ -45,7 +45,7 @@ flowchart LR
   RV --> AB
 ```
 
-Each generation of economists built genuine tools that humanity still needs — decentralised price discovery (Smith, Hayek), demand stabilization (Keynes), polycentric commons governance (Ostrom), human capabilities (Sen), and biophysical boundaries (Daly, Raworth).
+Each generation of economists built genuine tools that humanity still needs — decentralised price discovery (Smith, Hayek), demand stabilisation (Keynes), polycentric commons governance (Ostrom), human capabilities (Sen), and biophysical boundaries (Daly, Raworth).
 
 Yet none of these schools alone produced a **self-correcting economic operating system** capable of aligning personal, organisational, and planetary scales simultaneously. To see why broken patterns persist even when better ideas already exist, we have to look honestly at **power, incentives, and who benefits from the status quo**.
 

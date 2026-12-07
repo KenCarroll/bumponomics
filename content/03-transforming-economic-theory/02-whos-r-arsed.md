@@ -15,7 +15,7 @@ Reformers, economists, and civic leaders routinely assume that once a better pol
 
 When people try to explain why, public debate usually collapses into two unhelpful extremes:
 - **Naive technocracy**, which ignores power and vested incentives altogether; or
-- **Moral caricatures**, which sort society into permanent "villains" and "victims," polarizing communities and blinding reformers to legitimate protective resistance.
+- **Moral caricatures**, which sort society into permanent "villains" and "victims", polarising communities and blinding reformers to legitimate protective resistance.
 
 ---
 
@@ -39,7 +39,7 @@ That question links the four contextual power postures actors occupy (**WHO'S**)
 
 ### The WHO'S Positions of Power
 
-Rather than labeling people as permanent heroes or villains, the **WHO'S** framework maps **contextual positions** relative to a specific problem. A single person or institution can occupy more than one position at the same time — and shift positions as conditions change.
+Rather than labelling people as permanent heroes or villains, the **WHO'S** framework maps **contextual positions** relative to a specific problem. A single person or institution can occupy more than one position at the same time — and shift positions as conditions change.
 
 | Position | Stance | Core Dynamic | Key Question |
 | :--- | :--- | :--- | :--- |
@@ -64,7 +64,7 @@ Building directly on systems theorist **Russell Ackoff's** four problem treatmen
 | Class | Core Question | What It Does to the Problem |
 | :--- | :--- | :--- |
 | **R — Revolve** | What keeps reproducing or amplifying this problem? | Sustains or feeds the problem — either intentionally for profit/power or unintentionally through perverse incentives. |
-| **A — Absolve** | Can responsibility be relinquished or transferred? | Steps away or hands off ownership; the underlying problem may still exist elsewhere. |
+| **A — Absolve** *(adapted from Ackoff)* | Can this be set aside or cleanly handed off? | Steps away from a below-threshold issue or transfers ownership cleanly to a better-placed actor rather than hoarding it. |
 | **R — Resolve** | Can we reach a workable settlement or patch? | Brings the situation to an acceptable temporary state without removing root causes. |
 | **S — Solve** | Can we directly fix the obstacle inside current rules? | Engineers an operational fix to overcome a well-defined breakdown. |
 | **E — Evolve** | Can this constraint become a new capability? | Adapts the actor or system so the former obstacle becomes an integrated strength. |

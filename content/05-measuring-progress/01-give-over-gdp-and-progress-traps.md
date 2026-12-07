@@ -15,7 +15,7 @@ In 1934, economist **Simon Kuznets** (*National Income, 1929–1932*, report to 
 
 Yet over the following century, GDP quietly became civilisation's master measure of progress. Because it counts final market expenditure regardless of whether that spending builds lasting resilience or repairs preventable damage, an economy can post rising GDP while its social fabric, mental health, and natural capital steadily thin out.
 
-Mapping **WHO'S ARSED** around GDP shows why it survives despite decades of criticism:
+Mapping **WHO'S R-ARSED** around GDP shows why it survives despite decades of criticism:
 - **Suffering:** Households facing rising living costs and burnout, and ecological systems depleted off-balance-sheet while national figures look healthy.
 - **Orchestrating & Hindering:** Finance ministries, central banks, bond markets, and international treaties whose debt ratios, tax forecasts, and political headlines remain tightly indexed to quarterly GDP growth.
 - **Weaponising:** Short-term extractive industries and speculative finance that benefit when defensive spending, asset inflation, and ecological cleanup all register as "growth."
@@ -28,7 +28,7 @@ Economists and institutions have already built serious alternatives to GDP. Each
 
 | Existing Option | What It Gets Right | Where It Falls Short |
 | :--- | :--- | :--- |
-| **GDP**<br>*(Simon Kuznets, 1934)* | Fast, standardised measure of aggregate market transaction volume and fiscal tax capacity. | Cannot distinguish regenerative value creation from defensive cleanup, debt-fuelled churn, or ecological liquidation. |
+| **GDP**<br>*(National Income: Kuznets, 1934; UN SNA, 1953)* | Fast, standardised measure of aggregate market transaction volume and fiscal tax capacity. | Cannot distinguish regenerative value creation from defensive cleanup, debt-fuelled churn, or ecological liquidation. |
 | **Human Development Index (HDI)**<br>*(Mahbub ul Haq & Amartya Sen, UNDP, 1990)* | Elevated life expectancy and education alongside income in global policy comparisons. | Remains a coarse, slow, national-level statistical average with no ecological ceiling and no direct feedback loop for daily enterprise or local choices. |
 | **Genuine Progress Indicator (GPI)**<br>*(ISEW: Daly & Cobb, 1989; GPI: Redefining Progress, 1995)* | Adjusts GDP by subtracting pollution, crime, and resource depletion while adding unpaid care work. | Requires heavy, contested top-down monetary imputations and arrives too slowly to guide everyday local decisions. |
 | **Doughnut Economics**<br>*(Kate Raworth, 2017)* | Vividly defines the safe and just operating space between a social foundation and planetary ecological ceilings. | Provides an essential macro compass, yet still needs a distributed, everyday operational mechanism connecting Micro and Meso decisions directly to those boundaries. |
@@ -49,8 +49,8 @@ Crucially, **GIVE** distinguishes **functional, living variety** (adaptive biolo
 ### Three Guardrails That Separate GIVE from Top-Down Indices
 
 1. **A Distributed Viability Check — Never a Central Planner's Dashboard:** Unlike GDP, HDI, or GPI, **GIVE** is not a single top-down number calculated by a central bureau to dictate what citizens must produce. Individuals, enterprises, and communities steer by their own **self-authored Compasses** (*Direction, Anti-Direction, Boundary*). **GIVE** operates as a **distributed viability check** across local multi-party TRADE-OFFS ledgers — alerting participants via leading stock-and-flow indicators (early biophysical and social depletion signals, even where full system lag exists) when a local move is quietly hollowing out the shared environment they rely on.
-2. **Variety Does Not Mean Infinite Material Throughput:** Expanding variety does **not** mean consuming ever more physical matter or energy. A regenerative watershed, a repairable circular product, a deeper local skill base, and cleaner distributed energy all *increase* functional variety while *reducing* raw ecological depletion. Hard biophysical carrying-capacity limits act as non-negotiable **Boundaries**, not tradable preferences.
-3. **Defending Against Metric Gaming (Goodhart's Law):** As economist **Charles Goodhart** warned in 1975 (*Goodhart's Law*), once a measure becomes a target, it ceases to be a good measure. To stop actors greenwashing `+GIVE` claims, viability attestations rely on physical boundary units (water quality, soil carbon, worker retention, ecological diversity) verified across multiple affected perspectives rather than self-reported corporate scores.
+2. **Variety Within Absolute Biophysical Caps:** Expanding living variety does **not** mean consuming ever more physical matter or energy. A regenerative watershed, circular product, or deeper local skill base expands variety while reducing depletion — and because efficiency gains alone can trigger higher total consumption (**Jevons Paradox**), hard absolute biophysical caps (including digital and AI energy footprints) act as non-negotiable **Boundaries**, not tradable preferences.
+3. **Defending Against Metric Gaming (Goodhart's Law):** Economist **Charles Goodhart** warned in 1975 that statistical regularities collapse under control pressure — distilled by anthropologist **Marilyn Strathern** (1997) as *"when a measure becomes a target, it ceases to be a good measure."* To stop greenwashing `+GIVE`, viability attestations rely on physical boundary units (water quality, soil carbon, worker retention, ecological diversity) verified across multiple affected perspectives.
 
 ---
 

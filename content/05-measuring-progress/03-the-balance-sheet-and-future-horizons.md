@@ -19,10 +19,10 @@ That creates a quiet, structural trap. Once capital invests in an organisation's
 
 **BUMPONOMICS** asks a more direct question: ***what if capital invested in problems rather than perpetual corporate ownership — creating an open marketplace that rewards the verifiable destruction of problems?***
 
-In institutional economics, early precursors already exist — from outcome-based municipal bonds to **Advance Market Commitments** (**Michael Kremer & Rachel Glennerster**, *Strong Medicine*, 2004), where funders commit capital that pays out *only* upon verified real-world delivery. A **Problem Marketplace** generalises this principle across Micro, Meso, and Macro scales:
-* **Visible, Accessible, Actionable Problems:** Qualified, corroborated problems sit openly in shared landscapes (such as **[www.bumps.app](https://www.bumps.app)**) rather than hidden inside corporate silos.
-* **Rewarding Problem Destruction:** Capital, public budgets, and coalitions fund verified **Proof-of-Solution** and **Dissolution** — paying actors when a real problem is permanently transformed or ended, not for keeping it alive.
-* **The Cobra Effect Guardrail:** Paying to destroy problems carries one classic risk — the **Cobra Effect** (**Horst Siebert**, 2001), where opportunistic actors *manufacture* problems just to collect the reward. Pairing multi-party **Proof-of-Problem** corroboration with the rule of **organic emergence** (Chapter 2.2) closes that loophole: payouts require independent verification that the problem emerged organically and was genuinely transformed without shifting harm elsewhere.
+In institutional economics, early precursors already exist — from outcome-based municipal bonds to **Advance Market Commitments** (**Michael Kremer & Rachel Glennerster**, *Strong Medicine*, 2004), where funders commit capital that pays out *only* upon verified real-world delivery. A **Problem Marketplace** generalises this into a clear **three-party architecture**:
+* **Outcome Payers** (municipalities, insurers, affected coalitions, or public funds) pre-commit verifiable payouts tied to ending a corroborated problem rather than paying indefinitely for symptom management.
+* **Risk Investors & Problem Transformers** deploy upfront capital and skill to deliver verified **Proof-of-Solution** or **Dissolution** on open landscapes (such as **[www.bumps.app](https://www.bumps.app)**), earning their return when the problem is genuinely ended.
+* **Guardrails Against Gaming & Overreach:** Two boundaries keep this honest. First, to defeat both the **Cobra Effect** (**Horst Siebert**, 2001) and *dynamic escalation gaming* (letting a 1× *Discomfort* rot into an 8× *Demise* for a bigger bounty), payouts require corroborated organic emergence and early-intervention schedules. Second, Problem Marketplaces target *extinguishable* breakdowns — whereas essential recurring stewardship (clean water, power grids, food, eldercare) continues to earn steady operational cash flow tied to reliability and `+GIVE`.
 
 ---
 
@@ -34,7 +34,7 @@ Consistent with its own falsifiability discipline, **BUMPONOMICS** does not clai
 
 1. **Employment & Meaningful Work:** How to channel human effort freed by cognitive automation and reduced wasteful throughput into high-value problem transformation — care, ecological restoration, durable infrastructure, and local resilience.
 2. **Public Finance & Incentives:** How jurisdictions can test shifting public revenue away from taxing productive human labour toward pricing verifiable ecological depletion and rent-seeking — measuring real multi-party TRADE-OFFS and `+GIVE` outcomes at every step.
-3. **Orderly Financial Stability:** How problem-organised enterprises, cooperative finance, municipal budgets, and regional coalitions can build resilience incrementally alongside legacy credit systems rather than triggering abrupt financial shocks.
+3. **Macro-Monetary Plumbing & Orderly Credit Stability:** Because modern money enters circulation largely as interest-bearing bank debt, slowing wasteful throughput abruptly risks debt-deflation and credit freezes (as **Irving Fisher**, 1933, and **Hyman Minsky**, 1986, warned). Transition therefore requires deliberate sequencing: pairing counter-cyclical automatic fiscal stabilisers, long-term public-purpose credit, and cooperative finance with gradual shifts — alongside border-adjustment mechanisms or trade-club reciprocity so early-adopting regions are not undercut by laggards.
 
 ---
 

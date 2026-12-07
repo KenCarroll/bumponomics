@@ -46,11 +46,11 @@ An economic theory is only as useful as what it changes in practice. You do not 
 ### 1. Practice It Immediately — No Software Required
 Pick one real, recurring problem in your household, team, or local community and run the two-minute **SPARRING** check from Chapter 4.2: *What is actually getting worse (and for whom)? What will we try next? What signal will tell us we are wrong?*
 
-### 2. Put BUMPONOMICS into Practice with the BUMPS® App
-When problems span teams, organisations, or communities, paper notes quickly hit cognitive limits. **[The BUMPS® App (bumps.app)](https://bumps.app)** is the practical software implementation of **BUMPONOMICS** — a Problem Transformation Network built by **Bumpconductor B.V.** where participants map living situations, qualify meaningful problems, weigh multi-party trade-offs, and pair Human Intelligence with quarantined AI scale while preserving human sovereignty.
+### 2. Put BUMPONOMICS into Practice with the BUMPS® App & BUMPSKILLS™
+When problems span teams, organisations, or communities, paper notes quickly hit cognitive limits. **[The BUMPS® App (www.bumps.app)](https://www.bumps.app)** is the practical software implementation of **BUMPONOMICS** — a Problem Transformation Network built by **Bumpconductor B.V.** where participants map living situations, qualify meaningful problems, weigh multi-party trade-offs, and pair Human Intelligence with quarantined AI scale while preserving human sovereignty. Alongside the platform, **BUMPSKILLS™** packages these problem-transforming habits into practical training usable offline or online.
 
 <div class="conclusion-cta">
-<a class="conclusion-btn conclusion-btn-primary" href="https://bumps.app" target="_blank" rel="noopener noreferrer">Explore bumps.app →</a>
+<a class="conclusion-btn conclusion-btn-primary" href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">Explore www.bumps.app →</a>
 <a class="conclusion-btn conclusion-btn-alt" href="https://www.bumpconductor.com" target="_blank" rel="noopener noreferrer">Explore BUMPSKILLS™</a>
 </div>
 

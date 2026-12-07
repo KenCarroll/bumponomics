@@ -45,7 +45,7 @@ Rather than imposing one master plan from above, every participant and shared sp
 Crucially, an individual Compass is *necessary but not sufficient* under unequal employment power: a frontline worker cannot hold a safety boundary alone without risking retaliation. That is why personal Compasses must pair with collective-voice institutions — such as works councils, unions, and protected reporting channels.
 
 ### 2. Organisations as Problem-Attractor Swarms & Ways of Organising
-Beneath any formal org chart, **every human organisation — regardless of its Way of Organising — can be viewed as a swarm of humans interconnected through their shared problems.** Those problems act as dynamic **attractors**: following local, *Boids*-like rules of alignment, cohesion, and separation (**Craig Reynolds**, 1987), people converge as a problem's severity climbs, fuse across boundaries when problems overlap, and disperse cleanly once a problem reaches negligible gains.
+Beneath any formal org chart, **every human organisation — regardless of its Way of Organising — can be viewed as a swarm of humans interconnected through their shared problems.** Those problems act as dynamic **attractors**: following local, *Boids*-like rules of alignment, cohesion, and separation (**Craig Reynolds**, 1987), people converge as a problem's severity climbs, fuse across boundaries when problems overlap, and disperse cleanly once a problem reaches negligible gains — handing operational stewardship, tacit memory, and residual legal liability back to durable local institutions or charters.
 
 While durable firms and legal charters remain essential for long-lived capital infrastructure (grids, hospitals, rail), seeing organisations as living **problem-attractor swarms** explains why static hierarchies fall behind reality — and lets participants consciously choose across three broad **Ways of Organising** depending on trust and context:
 * **Independent or Solo Action** — fast local moves when no cross-party coordination is required.
@@ -58,8 +58,7 @@ Decentralised swarming is **not** anarchy. Polycentric governance pairs explicit
 * **Graduated Sanctions & Legal Floors:** Following **Elinor Ostrom's** Design Principles (1990), shared charters back up voluntary norms with graduated sanctions and binding legal/contractual accountability.
 * **Fiduciary Proxies for Voiceless Actors:** Ecosystems and future generations cannot vote in markets; polycentric spaces recognise statutory trustees and independent commissioners (such as Wales's *Well-being of Future Generations Act*, 2015) to speak and hold standing on their behalf.
 
-> [!IMPORTANT] Author Case Studies — Pending Verbatim Notes
-> Real-world Meso coalition accounts — including **Dutch Works Councils (OR under the WOR)** and **Industry Standards Bodies (Broadband Forum)** — will be woven in verbatim here once provided by the author.
+<!-- Author Case Studies pending verbatim notes: Dutch Works Councils (OR under the WOR) & Industry Standards Bodies (Broadband Forum) -->
 
 > [!TIP] In Practice — Set a Compass & Form a Swarm
 > - **Offline (10 minutes):** Draft a one-page **Compass** (*Direction, Anti-Direction, Non-Negotiable Boundary*) for your team or household and agree who holds *advise*, *approve*, or *block* authority.

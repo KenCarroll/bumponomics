@@ -46,8 +46,8 @@ This Dual Dynamic flips one of modern management's deepest habits on its head: *
 
 Today's economy suffers from chronic **solutionism** (a pattern technology critic **Evgeny Morozov** documented in *To Save Everything, Click Here*, 2013): rushing to launch new products, apps, regulations, or programmes on top of broken incentives. Every new solution carries ongoing maintenance, cognitive overhead, resource throughput, and fresh second-order side effects.
 
-Inside **R-A-R-S-E-D**, building a brand-new solution is justified *only* after testing whether the problem can first be:
-* **Dissolved** by removing the broken rule, boundary, or perverse incentive that keeps generating it;
+Inside **R-ARSED**, while no response class is inherently "good" or "bad" in isolation (Chapter 3.2), building a standalone *patch* solution is justified *only* after testing whether the problem can first be:
+* **Dissolved** by removing the broken rule, boundary, or perverse incentive that keeps generating it (often paired with an enabling tool);
 * **Absolved** cleanly if it sits below meaningful harm; or
 * **Evolved** out of existence as surrounding conditions mature.
 

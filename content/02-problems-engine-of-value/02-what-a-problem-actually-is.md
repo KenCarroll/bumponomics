@@ -17,7 +17,7 @@ In nature, living organisms do not treat environmental strain as a mistake. A tr
 
 ## Problems vs. Challenges: Why Language Matters
 
-Modern corporate culture often softens the word *problem* into *"challenge."* That habit blurs a critical distinction in **framing** and **consequence**:
+Modern corporate culture often softens the word *problem* into *"challenge"*. That habit blurs a critical distinction in **framing** and **consequence**:
 
 * **A Challenge is optional.** We choose to take it on for personal growth or enjoyment. If we walk away from it, nothing essential breaks.
 * **A Problem is not optional.** It is encountered in reality, carries objective consequences if ignored, and directly affects the **States-of-Beings** of real people, organisations, or living environments.
@@ -42,7 +42,7 @@ Saying that real problems drive economic value carries an essential boundary: **
 
 In a GDP-driven system that requires perpetual expansion in transaction volume, marketing and "innovation" are routinely deployed to invent unnecessary market demand — breeding artificial dissatisfaction, status anxiety, and planned obsolescence so people keep buying solutions to problems they did not naturally have. Economist **John Kenneth Galbraith** diagnosed this dynamic decades ago as the **"Dependence Effect"** (*The Affluent Society*, 1958): production itself actively manufactures the wants it claims to satisfy.
 
-In **BUMPONOMICS**, real problems are never engineered to keep factories or quarterly revenue spinning. They must **emerge organically** from living human States-of-Beings, communities, and the operating environment — and be corroborated honestly before society commits scarce energy to transforming them.
+In **BUMPONOMICS**, real problems are never engineered to keep factories or quarterly revenue spinning. They must **emerge organically** from living human States-of-Beings, communities, and the operating environment — and be corroborated honestly before society commits scarce energy to transforming them. (This rule forbids manufacturing artificial lack to chase growth; it never restricts human curiosity, art, basic science, or preventative discovery, which freely expand living variety without inventing false suffering.)
 
 Yet this leaves two urgent questions for any economic system:
 1. Why do historically successful economic systems eventually stop transforming the biggest problems in front of them? *(Chapter 2.3)*
