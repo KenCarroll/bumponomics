@@ -68,3 +68,8 @@ At Week 6, living participants — never an automated dashboard alone — attest
 * **If it fails:** The pre-agreed falsification trigger stops the move early without blame, preserving trust and capital for the next iteration.
 
 **Offline vs. on [www.bumps.app](https://www.bumps.app):** Six neighbours can run Week 1 on a single whiteboard. Once thirty shops, multiple couriers, parents, and council departments need to corroborate evidence, weigh multi-party TRADE-OFFS, and publish a reusable Solution for other towns without losing track of dissenting voices, **[www.bumps.app](https://www.bumps.app)** provides the shared Problem Transformation Network where live real-world cases are actually captured and coordinated.
+
+> [!IMPORTANT] Key Takeaways
+> - Every mechanism in BUMPONOMICS connects in a single 6-week loop — from corroborated 4D harm to verified **+GIVE** review.
+> - Pre-agreed falsification triggers stop failed moves early without blame, protecting trust and scarce capital.
+> - Once a problem reaches *Negligible Gains*, the temporary Swarm dissolves cleanly and hands routine stewardship to a durable local charter.

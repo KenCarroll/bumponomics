@@ -7,6 +7,9 @@ title: "Part IV — The Operating System of BUMPONOMICS"
 
 # Part IV — The Operating System of BUMPONOMICS
 
+> *"It is a familiar and significant saying that a problem well-put is half-solved."*
+> — **John Dewey**, *Logic: The Theory of Inquiry* (1938)
+
 In Part III, we saw why three centuries of economic schools each captured a vital piece of reality while falling short of a unified, self-correcting whole. Market thinkers protected decentralised discovery; Keynesians cushioned demand shocks; institutionalists showed how communities govern commons; ecological thinkers proved the economy lives inside a finite biosphere.
 
 What has been missing is a **shared operational engine** — one that works at a kitchen table, inside an enterprise, across a civic coalition, and at national scale without requiring a central planner.

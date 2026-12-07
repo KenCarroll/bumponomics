@@ -46,13 +46,14 @@ Rather than imposing one master plan from above, every participant and shared sp
 
 Crucially, an individual Compass is *necessary but not sufficient* under unequal employment power: a frontline worker cannot hold a safety boundary alone without risking retaliation. That is why personal Compasses must pair with collective-voice institutions — such as works councils, unions, and protected reporting channels.
 
-### 2. Organisations as Problem-Attractor Swarms & Ways of Organising
-Beneath any formal org chart, **every human organisation — regardless of its Way of Organising — can be viewed as a swarm of humans interconnected through their shared problems.** Those problems act as dynamic **attractors**: following local, *Boids*-like rules of alignment, cohesion, and separation (**Craig Reynolds**, 1987), people converge as a problem's severity climbs, fuse across boundaries when problems overlap, and disperse cleanly once a problem reaches negligible gains — handing operational stewardship, tacit memory, and residual legal liability back to durable local institutions or charters.
+### 2. Temporary Organisations, Problem-Attractor Swarms & The 4D Consequence Test
+If problems are the engine of progress, it only makes sense to organise around a problem until the **TRADE-OFFS** (*Time, Resources, Attention, Direction, Energy*) no longer justify staying there. Fixating on an old problem bogs us down and denies us progress. **Organisations are therefore temporary by nature** — forming around live problems, dissolving cleanly at negligible gains, and reforming around new ones.
 
-While durable firms and legal charters remain essential for long-lived capital infrastructure (grids, hospitals, rail), seeing organisations as living **problem-attractor swarms** explains why static hierarchies fall behind reality — and lets participants consciously choose across three broad **Ways of Organising** depending on trust and context:
-* **Independent or Solo Action** — fast local moves when no cross-party coordination is required.
-* **Cooperation, Coordination & Coopetition** — clean handoffs, deep collaboration on high-uncertainty problems, or rivals cooperating on shared pre-competitive standards.
-* **Fair Competition** — testing competing solutions openly inside clear ecological and social boundaries.
+Beneath any formal org chart, **every human organisation is best understood as a swarm of humans organised around a collection of problems acting as centres of energy (attractors)** (**Craig Reynolds**, 1987). **People come and go — the problems remain.** That reframing yields two practical rules:
+* **To transform any organisation, transform its problems:** Restructuring the underlying problems restructures the organisation itself — cleanly and honestly, rather than shuffling reporting lines.
+* **The 4D Consequence Test:** Remove the problem a person or team is working on and test what happens against the **4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*). If removing it produces no real 4D harm, that work is not consequential.
+
+Essential long-lived stewardship charters (grids, water, hospitals) endure *only* because the underlying stewardship problem remains active; where a problem dissolves, the organisation around it should dissolve too. Depending on trust and context, swarms choose across three **Ways of Organising**: *Independent Action*, *Cooperation, Coordination & Coopetition*, or *Fair Competition* inside clear boundaries.
 
 ### 3. Auditable Polycentric Governance (Preventing Vetocracy & Capture)
 Decentralised swarming is **not** anarchy. Polycentric governance pairs explicit decision roles (*advise, approve, block*) with three real-world safeguards:
@@ -66,3 +67,8 @@ Decentralised swarming is **not** anarchy. Polycentric governance pairs explicit
 > [!TIP] In Practice — Set a Compass & Form a Swarm
 > - **Offline (10 minutes):** Draft a one-page **Compass** (*Direction, Anti-Direction, Non-Negotiable Boundary*) for your team or household and agree who holds *advise*, *approve*, or *block* authority.
 > - **On [www.bumps.app](https://www.bumps.app):** Publish a shared Space Compass, invite a cross-boundary Swarm around a qualified problem, and disperse cleanly once it reaches negligible gains.
+
+> [!IMPORTANT] Key Takeaways
+> - Organisations are **temporary by nature** — forming around live problems, dissolving cleanly at negligible gains, and reforming around new ones.
+> - People come and go, but **problems remain** as the real centres of energy: to transform any organisation, transform its problems.
+> - **The 4D Consequence Test:** remove the problem a role is working on — if no real 4D harm follows, that work is not consequential.

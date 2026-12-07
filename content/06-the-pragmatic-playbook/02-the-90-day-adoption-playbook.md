@@ -54,3 +54,8 @@ When a problem spans neighbourhoods, supply chains, watersheds, or industry stan
 
 > [!NOTE] Live Platform Showcase & Real-World Cases — Coming Soon
 > Annotated screenshots, live public Spaces, corroborated real-world cases, and historical **Bumpstrata™** traces from **[www.bumps.app](https://www.bumps.app)** will be added here upon platform launch.
+
+> [!IMPORTANT] Key Takeaways
+> - You can start practising BUMPONOMICS today on a single sheet of paper — zero software or permission required.
+> - Move from Day 1 (one 2-minute SPARRING check) to Day 30 (a one-page Compass) to Day 90 (multi-party TRADE-OFFS and Reviews).
+> - Step up to **[www.bumps.app](https://www.bumps.app)** once multi-stakeholder memory, cross-boundary swarms, and place-based landscapes outgrow offline notes.

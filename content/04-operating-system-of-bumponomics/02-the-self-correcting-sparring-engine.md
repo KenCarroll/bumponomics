@@ -75,5 +75,10 @@ flowchart TD
 Because the SPARRING loop applies recursively, participants also apply it to **the rules, incentives, and boundaries of the economic system itself** — flagging unintended harm early so institutions self-correct before crisis forces collapse.
 
 > [!TIP] In Practice — Run a Loop This Week
-> - **Offline (2 minutes):** Pick one stuck issue, pick the smallest reversible Action, and write down the exact signal and date that will prove it wrong.
-> - **On [www.bumps.app](https://www.bumps.app):** Track the live SPARRING loop across participants, separate local Actions from reusable Solutions, and record honest Reviews until Negligible Gains.
+> - **Offline (2 minutes):** Pick one stuck issue, choose the smallest reversible Action, and name the signal and date that would prove it wrong.
+> - **On [www.bumps.app](https://www.bumps.app):** Track the live SPARRING loop, separate Actions from reusable Solutions, and record honest Reviews until Negligible Gains.
+
+> [!IMPORTANT] Key Takeaways
+> - **SPARRING** turns observed human adaptation into a shared operating loop.
+> - Every action sets an upfront falsification signal and deadline, rewarding honest early stops.
+> - Stop at negligible gains — never while an affected party remains at *Dysfunction* or *Demise*.

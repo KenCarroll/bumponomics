@@ -48,3 +48,8 @@ flowchart LR
 Each generation of economists built genuine tools that humanity still needs — decentralised price discovery (Smith, Hayek), demand stabilisation (Keynes), polycentric commons governance (Ostrom), human capabilities (Sen), and biophysical boundaries (Daly, Raworth).
 
 Yet none of these schools alone produced a **self-correcting economic operating system** capable of aligning personal, organisational, and planetary scales simultaneously. To see why broken patterns persist even when better ideas already exist, we have to look honestly at **power, incentives, and who benefits from the status quo**.
+
+> [!IMPORTANT] Key Takeaways
+> - Three centuries of economic schools each built indispensable tools — price discovery, demand stabilisation, commons governance, human capabilities, and biophysical limits.
+> - None of those schools alone produced a unified, self-correcting operating system across Micro, Meso, and Macro scales.
+> - BUMPONOMICS builds on what works across traditions while exposing the boundary gaps each left behind.

@@ -63,3 +63,8 @@ To guard against severity inflation — where every faction lobbies to rate its 
 > [!TIP] In Practice — Qualify Before You Commit
 > - **Offline (2 minutes):** Write down one recurring pain, classify it honestly on the 4Ds (*Discomfort → Demise*), and name one observable fact anyone else can verify.
 > - **On [www.bumps.app](https://www.bumps.app):** Log the Situation, invite affected perspectives to corroborate Proof-of-Problem, and let shared 4D evidence surface what truly warrants action.
+
+> [!IMPORTANT] Key Takeaways
+> - The **4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*) provide a practical rule of thumb for separating escalating harm from everyday noise.
+> - **Proof-of-Problem** requires multi-party corroboration and observable evidence, preventing unilateral lobbying or severity inflation.
+> - Asymmetric friction keeps reporting effortless for those suffering most while raising the evidentiary bar for well-funded claimants.

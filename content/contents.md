@@ -6,6 +6,7 @@ title: "Table of Contents"
 # Table of Contents
 
 * <BumpsIcon name="compass" :size="17" /> **[Introduction](./introduction.md):** Why *BUMPONOMICS®* exists, the core thesis (aligning Micro, Meso, and Macro States-of-Beings), the self-correcting imperative, and how this book is structured.
+* <BumpsIcon name="give" :size="17" /> **[Key Takeaways — The Book at a Glance](./key-takeaways.md):** A single scannable reference distilling every chapter's core arguments across Parts I–VI.
 
 ---
 

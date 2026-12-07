@@ -47,3 +47,8 @@ In **BUMPONOMICS**, real problems are never engineered to keep factories or quar
 Yet this leaves two urgent questions for any economic system:
 1. Why do historically successful economic systems eventually stop transforming the biggest problems in front of them? *(Chapter 2.3)*
 2. How can society separate organically emerging, escalating harm from everyday noise and manufactured demand before committing scarce resources? *(Part IV)*
+
+> [!IMPORTANT] Key Takeaways
+> - Real problems are the true engine of value: progress never eliminates problems, it transforms old problems into better ones.
+> - Real problems must emerge organically from living States-of-Beings — never be artificially manufactured to chase quarterly demand.
+> - Honest corroboration separates genuine harm from optional goals, curiosity, and engineered desire before scarce energy is committed.

@@ -7,6 +7,9 @@ title: "Part V — Measuring Progress"
 
 # Part V — Measuring Progress
 
+> *"The welfare of a nation can scarcely be inferred from a measurement of national income."*
+> — **Simon Kuznets**, *National Income, 1929–1932*, Report to the U.S. Congress (1934)
+
 Every economic system ultimately becomes what it measures. If you measure only aggregate market output, the economy will reliably optimise transaction volume — even when doing so strains human vitality and draws down the living biosphere.
 
 Part V completes the architecture of **BUMPONOMICS®** by introducing a new measure of viability (**GIVE over GDP**), establishing strict human sovereignty in an AI-accelerated economy, and conducting an honest macroeconomic appraisal of what it takes to transition toward a more viable economic system.

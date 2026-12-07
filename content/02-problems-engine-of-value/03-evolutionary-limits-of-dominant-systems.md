@@ -60,3 +60,8 @@ In nature, when a dominant system becomes rigid, depletes its niche, and loses t
 A rival economic approach does not succeed merely by criticising the old machine or endlessly patching its symptoms. It succeeds because it is **more viable** — able to sense earlier, learn faster, align incentives across personal, organisational, and planetary scales, and enrich its host environment rather than exhausting it.
 
 This brings us to the pivotal question of **[Part III — Transforming Economic Theory](../03-transforming-economic-theory/00-part-3-summary.md)**: *when an economic operating system reaches its evolutionary limits, how have past schools of economic thought tried to respond — and what does it actually take to transform economic theory itself?*
+
+> [!IMPORTANT] Key Takeaways
+> - Dominant systems follow a predictable lifecycle from emergence to stagnation when success hardens into rigidity and depletes their host environment.
+> - Bolting on non-regenerative solution buffers trades living variety for brittle certainty, delaying necessary curve-jumping.
+> - A rival economic system succeeds not by criticising the old machine, but by sensing earlier, learning faster, and enriching its host environment.

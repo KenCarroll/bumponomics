@@ -7,6 +7,9 @@ title: "Part VI — The Pragmatic Playbook"
 
 # Part VI — The Pragmatic Playbook
 
+> *"There is nothing so practical as a good theory."*
+> — **Kurt Lewin**, *Field Theory in Social Science* (1951)
+
 An economic theory only earns its keep when ordinary people, teams, enterprises, and communities can pick it up on a Monday morning and use it to change a real situation.
 
 Because **BUMPONOMICS®** is designed as a **pragmatic playbook for real change** — and has already been translated into a working Problem Transformation Network (social network) at **[www.bumps.app](https://www.bumps.app)** — Part VI moves from architecture to hands-on execution.

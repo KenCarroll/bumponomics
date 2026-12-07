@@ -54,4 +54,9 @@ Thumbs.db
 content/.vitepress/cache/
 content/.vitepress/dist/
 
+# Generated Audiobook binaries & local TTS venv (hosted via Firebase Hosting / GitHub Releases)
+.audiobook-venv/
+content/public/audio/
+audiobook-dist/
+
 

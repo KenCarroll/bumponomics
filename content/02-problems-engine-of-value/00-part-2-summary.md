@@ -7,6 +7,9 @@ title: "Part II — Problems as the Engine of Value"
 
 # Part II — Problems as the Engine of Value
 
+> *"All life is problem solving."*
+> — **Karl Popper**, *All Life is Problem Solving* (1994 / 1999)
+
 In Part I, we looked squarely at the modern economic situation: a powerful operating system that generates remarkable material abundance while drawing its accounting boundary around priced market transactions — leaving vital human, social, and ecological realities outside the frame.
 
 When an economic engine operates with that boundary mismatch for decades, the spillovers do not stay theoretical. They surface as compounding, interconnected problems across personal life, organisations, nations, and the living biosphere.

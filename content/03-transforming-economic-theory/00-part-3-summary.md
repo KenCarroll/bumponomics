@@ -7,6 +7,9 @@ title: "Part III — Transforming Economic Theory"
 
 # Part III — Transforming Economic Theory
 
+> *"Successful problem solving requires finding the right solution to the right problem. We fail more often because we solve the wrong problem than because we get the wrong solution to the right problem."*
+> — **Russell L. Ackoff**, *Redesigning the Future* (1974)
+
 In Part II, we saw why the compounding problems of our era are not isolated glitches — they are predictable signs that the dominant economic operating system has reached its evolutionary limits.
 
 Before proposing a new direction, any serious economic framework must answer two tough questions: **what have the great schools of economic thought already tried**, and **why do entrenched problems persist even when society clearly sees them?**

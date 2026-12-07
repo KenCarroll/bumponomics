@@ -46,3 +46,8 @@ Just as geological strata record how landscapes formed over millennia, **Bumpstr
 > - **On [www.bumps.app](https://www.bumps.app):** Anchor local problems to real places so neighbourhood, enterprise, and regional patterns surface on **BUMPSCAPES™**, and use AI-assisted **Bumpstrata™** views to trace the historical causal loops behind today's stuck situations.
 
 With the operating system of BUMPONOMICS now in view, **[Part V — Measuring Progress](../05-measuring-progress/00-part-5-summary.md)** turns to the ultimate economic question: **how do we measure real progress, avoid progress traps, protect human sovereignty in an AI era, and navigate the open macroeconomic questions of transition?**
+
+> [!IMPORTANT] Key Takeaways
+> - **Holon Systems** connect nested scales — from households and teams to cities and watersheds — without collapsing local autonomy into top-down control.
+> - **BUMPSCAPES™** anchor problems to real places so privacy-preserving patterns surface before isolated breakdowns turn systemic.
+> - **Bumpstrata™** trace the historical causal layers behind stuck situations, revealing which old "solutions" created today's problems.

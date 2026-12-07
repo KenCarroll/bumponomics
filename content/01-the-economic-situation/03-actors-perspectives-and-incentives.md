@@ -43,3 +43,8 @@ In a healthy, self-correcting economy, differing perspectives are **not** awkwar
 An economic theory that ignores what happens outside its financial boundary — or averages away the lived perspectives of its participants — is incomplete by design. To become truly self-correcting — excelling at transforming **(1) Itself**, **(2) Those participating in it**, and **(3) Its operating environment** — economics must put **real, observable Problems** at the very centre of its operating system.
 
 In **[Part II — Problems as the Engine of Value](../02-problems-engine-of-value/00-part-2-summary.md)**, we examine the compounding structural problems confronting our era — and why real problems are the true engine of economic value.
+
+> [!IMPORTANT] Key Takeaways
+> - Micro (daily life), Meso (organisations), and Macro (society and biosphere) incentives currently collide because each layer optimises a different scoreboard.
+> - Averaging away lived perspectives hides real breakdowns; differing viewpoints are vital early economic signals, not noise.
+> - A viable economy must align all three layers around transforming itself, its participants, and its operating environment.

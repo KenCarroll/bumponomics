@@ -73,3 +73,8 @@ By pairing local **Compasses** with honest multi-party **TRADE-OFFS** and **+GIV
 > [!TIP] In Practice — Run a +GIVE Check
 > - **Offline (2 minutes):** Ask of any "win": *Did this expand future options and resilience (+GIVE), or did it create a hidden dependency that narrows choices later (-GIVE)?*
 > - **On [www.bumps.app](https://www.bumps.app):** Pair multi-party Reviews with physical boundary indicators so local progress traps trigger early warnings before lock-in.
+
+> [!IMPORTANT] Key Takeaways
+> - **GIVE** (*Gross Increased Variety of Environment*) is a distributed viability check asking whether our actions widen or narrow future living options.
+> - Unlike GDP, **+GIVE** respects hard biophysical ceilings and catches progress traps early at *Discomfort* or *Disadvantage*.
+> - Real progress expands resilient living variety rather than trading it away for short-term transaction volume.

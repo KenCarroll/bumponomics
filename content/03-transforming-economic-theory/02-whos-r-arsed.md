@@ -75,3 +75,8 @@ Building directly on systems theorist **Russell Ackoff's** four problem treatmen
 * **No Rigid Hierarchy:** None of these classes is automatically "good" or "bad" in isolation. *Resolve* can stop urgent bleeding; *Solve* fixes real engineering defects; *Absolve* can legitimately release an unpayable burden. Trouble strikes when institutions choose the **wrong class** — patching with *Resolve* when the underlying rules demand *Dissolve*.
 * **Responses Can Combine:** Redesigning a supply chain can *dissolve* a recurring bottleneck, *solve* immediate delays, and *evolve* stronger local resilience at the same time.
 * **Bridge to Action:** Identifying **WHO'S** involved and which **Response Class** fits informs the concrete moves an economy takes in Part IV — where real-world results are tested and reviewed honestly against their multi-party consequences.
+
+> [!IMPORTANT] Key Takeaways
+> - Entrenched problems persist not from ignorance alone, but because real actors hold conflicting stakes (**WHO'S**: *Weaponising, Hindering, Orchestrating, Suffering*).
+> - Institutions have six distinct **Response Classes** (*Resolve, Absolve, Solve, Evolve, Dissolve*) — trouble strikes when they patch symptoms instead of dissolving broken rules.
+> - Naming who benefits and who absorbs harm turns vague frustration into actionable economic diagnosis.

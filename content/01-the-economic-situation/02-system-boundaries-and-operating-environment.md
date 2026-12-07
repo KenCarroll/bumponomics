@@ -35,3 +35,8 @@ Equally important, **not everyone holds equal power to draw that boundary**:
 - Less powerful communities, ecosystems, and future generations absorb the unpriced costs pushed outside it.
 
 Seeing the boundary clearly raises the next practical question: **who are the living actors operating across these layers, what incentives pull them apart, and why do their differing perspectives matter?**
+
+> [!IMPORTANT] Key Takeaways
+> - Every economic system draws a boundary between what is counted inside the financial ledger and what is left unpriced outside it.
+> - The human economy is a nested subsystem of society and the living biosphere — never an independent machine standing outside nature.
+> - Actors with power draw the accounting boundary; less powerful communities, ecosystems, and future generations absorb the costs pushed outside it.

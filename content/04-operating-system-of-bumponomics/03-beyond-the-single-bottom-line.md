@@ -77,21 +77,24 @@ flowchart LR
   OF --> SC["4 Accounting Boundaries<br/>Self · Others · Shared · Ecosystems"]
 ```
 
-Through **Boundary Critique** (developed by systems theorist **Werner Ulrich**, *Critical Heuristics of Social Planning*, 1983), participants explicitly audit who and what sits inside their accounting frame — exposing when a local gain shifts unpriced harm onto neighbours or the biosphere.
+Through **Boundary Critique** (**Werner Ulrich**, *Critical Heuristics of Social Planning*, 1983), participants audit who sits inside their accounting frame — exposing when a local gain shifts unpriced harm onto neighbours or the biosphere.
 
 ---
 
 ## Fairness, Reciprocity & Next-Quarter Reality
 
-Empirical work in behavioural and institutional economics (**Kahneman, Knetsch & Thaler**, 1986; **Fehr & Schmidt**, 1999) shows that real markets do not run on narrow self-interest alone; they stall whenever trust and perceived fairness break down.
-
-In BUMPONOMICS, repeated exchanges across all four boundaries are recorded transparently across perspectives — distinguishing whether affected parties experience an arrangement as **equitable**, **asymmetrically strained**, or **extractive and unfair** — and guided in repeated visible relationships by **forgiving reciprocity** (**Robert Axelrod**, *The Evolution of Cooperation*, 1984). Where markets are anonymous or global, reciprocity alone cannot stop defectors; binding legal floors, liability rules, and procurement standards remain essential.
+Behavioural economics (**Kahneman, Knetsch & Thaler**, 1986; **Fehr & Schmidt**, 1999) shows markets stall whenever trust and fairness break down. In BUMPONOMICS, repeated exchanges are logged transparently across perspectives — flagging whether arrangements feel equitable, strained, or extractive — and guided by **forgiving reciprocity** (**Robert Axelrod**, 1984), backed by binding legal floors and procurement standards where markets are anonymous.
 
 For a working enterprise asking *"how does this help next quarter?"*, TRADE-OFFS offers three immediate advantages:
-1. **Cutting Dysfunction waste:** Eliminating rework, burnout turnover, and stalled projects improves cash flow immediately.
-2. **Winning durable buyers:** Public and B2B buyers prefer suppliers who surface operational risks honestly before signing.
-3. **Pre-competitive coopetition:** Peer enterprises align on shared quality and ecological floors so honest firms are not undercut alone.
+1. **Cutting Dysfunction waste:** Eliminating rework and burnout turnover improves cash flow immediately.
+2. **Winning durable buyers:** Buyers prefer suppliers who surface operational risks honestly.
+3. **Pre-competitive coopetition:** Peer enterprises align on shared floors so honest firms are not undercut alone.
 
 > [!TIP] In Practice — Audit One Decision
-> - **Offline (5 minutes):** Before your next major commitment, score it quickly across **TRADE** (inputs) and **OFFS** (outcomes) for *Self, Others, Shared Systems, and Living Ecosystems*.
-> - **On [www.bumps.app](https://www.bumps.app):** Record multi-party TRADE-OFFS transparently so affected stakeholders can flag hidden costs before they compound.
+> - **Offline (5 minutes):** Score your next commitment across **TRADE** and **OFFS** for *Self, Others, Shared Systems, and Living Ecosystems*.
+> - **On [www.bumps.app](https://www.bumps.app):** Log multi-party TRADE-OFFS transparently so stakeholders flag hidden costs early.
+
+> [!IMPORTANT] Key Takeaways
+> - **TRADE-OFFS** keeps money inside *Resources* and weighs five inputs against four living outcomes.
+> - Honest accounting exposes costs shifted across *Self, Others, Shared Systems,* and *Living Ecosystems*.
+> - Transparency beats race-to-the-bottom competition when backed by legal floors and coopetition.

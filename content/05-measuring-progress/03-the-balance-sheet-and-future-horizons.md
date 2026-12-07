@@ -11,13 +11,13 @@ A rigorous macroeconomic appraisal must confront both **how capital markets them
 
 ---
 
-## A Marketplace That Rewards Transforming Problems into Enablers
+## A Marketplace of Problems (Not Perpetual Corporations)
 
-Because today's economic system is not built around making real problems visible, accessible, and actionable as first-class economic objects, modern capital markets do the next-best thing: they trade **stocks and shares in organisations**.
+If problems are the engine of progress and organisations are **temporary by nature** — forming around real problems, dissolving at negligible gains, and reforming around new ones — then the concept of a perpetual, long-living corporation contradicts progress itself. By extension, **a stock market built on owning perpetual corporations makes no structural sense.**
 
-That creates a quiet, structural trap. Once capital invests in an organisation's perpetual revenue stream rather than the permanent resolution of a problem, the enterprise faces relentless pressure to **maintain, sustain, or manage the problem** rather than end it — favouring recurring symptom treatment over cure, subscription lock-in over durability, and revolving churn over permanent dissolution.
+Because today's economy does not treat real problems as first-class economic objects, capital markets trade **shares in perpetual organisations** instead. Once capital invests in an organisation's permanent revenue stream rather than resolving a problem, the enterprise faces relentless pressure to **maintain, sustain, or manage the problem** — favouring recurring symptom treatment over cure, lock-in over durability, and revolving churn over dissolution.
 
-**BUMPONOMICS** asks a more direct question: ***what if capital invested in problems rather than perpetual corporate ownership — creating an open marketplace that rewards transforming problems so they dissolve or evolve into lasting enablers, rather than bolting on permanent solution scaffolding we must pay to maintain forever?***
+**BUMPONOMICS** replaces perpetual corporate equity speculation with a **Marketplace of Problems**: ***an open marketplace where capital invests directly in dissolving or evolving corroborated problems into lasting enablers, rather than funding permanent organisations or solution scaffolding we must pay to maintain forever.***
 
 In institutional economics, early precursors already exist — from outcome-based municipal bonds to **Advance Market Commitments** (**Michael Kremer & Rachel Glennerster**, *Strong Medicine*, 2004), where funders commit capital that pays out *only* upon verified real-world delivery. A **Problem Marketplace** generalises this into a clear **three-party architecture**:
 * **Outcome Payers** (municipalities, insurers, affected coalitions, or public funds) pre-commit verifiable payouts tied to dissolving or evolving a corroborated problem into an enabler rather than paying indefinitely for symptom management.
@@ -54,3 +54,8 @@ To see why slowing wasteful churn need not bankrupt public budgets, compare two 
 | **Aligns Micro, Meso & Macro:** Personal well-being, enterprise resilience, and ecological health reinforce one another instead of colliding. | **Incumbent Resistance:** Actors currently profiting from revolving problems will actively hinder or weaponise transition efforts. |
 | **Self-Correcting by Design:** Falsifiable actions, multi-party TRADE-OFFS, and early 4D sensing catch breakdowns before collapse. | **Coordination Overhead:** Multi-party accounting requires discipline; if poorly designed, it could bog down in bureaucracy unless protected by the *Negligible Gains* stopping rule. |
 | **Preserves Market Discovery:** Keeps fast price signals and decentralised entrepreneurship while adding the viability boundaries prices alone cannot see. | **Uneven Adoption Across Borders:** Regions that internalise ecological and social costs early face short-term competitive pressure from jurisdictions that do not — requiring real-world coalition and trade coordination. |
+
+> [!IMPORTANT] Key Takeaways
+> - Because organisations are temporary by nature, **a stock market invested in perpetual corporations makes no structural sense** — capital belongs in a **Marketplace of Problems**.
+> - Outcome-funded Problem Marketplaces reward dissolving or evolving corroborated problems into lasting enablers rather than sustaining symptoms for recurring revenue.
+> - Transition macroeconomics — jobs, public finance, and credit stability — must be navigated openly through sequenced local and regional SPARRING.

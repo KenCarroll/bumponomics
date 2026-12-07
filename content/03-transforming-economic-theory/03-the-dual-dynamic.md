@@ -60,3 +60,8 @@ Only when an organically emerging problem still persists after those paths are t
 A compelling critique of economic history is only half the journey. Earlier ecological and post-growth thinkers saw the boundary problem clearly, yet struggled to offer a practical, day-to-day operational engine that aligns individual choices, business decisions, and national policy.
 
 That operational engine — **the self-correcting operating system of BUMPONOMICS** — is what we build in **[Part IV — The Operating System of BUMPONOMICS](../04-operating-system-of-bumponomics/00-part-4-summary.md)**.
+
+> [!IMPORTANT] Key Takeaways
+> - **Treat solutions as the action of last resort:** before building new products, laws, or programmes, test whether the problem can be dissolved, absolved, or evolved away.
+> - **Dissolve to Solve** clears broken rules and perverse incentives so real solutions are not immediately choked by the old system.
+> - True transformation evolves problems into lasting enablers without bolting on permanent solution scaffolding society must maintain forever.
