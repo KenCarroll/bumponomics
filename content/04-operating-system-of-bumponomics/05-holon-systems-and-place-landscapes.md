@@ -35,10 +35,12 @@ When interacting parts produce emergent dynamics — reinforcing debt spirals, s
 
 Economic problems do not occur in abstract spreadsheets; they occur in real streets, watersheds, industrial corridors, and regions. **BUMPONOMICS** anchors situations and systems in **real geographic places** — using privacy-preserving spatial precision so communities can see regional patterns without exposing individuals.
 
-Across cities and nations, participants navigate this multi-scale reality through **BUMPSCAPES™** (spatial problem landscapes weighted by 4D severity) and **Bumpstrata™** (layered views showing how Micro, Meso, and Macro dynamics ripple into one another).
+Across cities and nations, participants navigate this multi-scale reality through **BUMPSCAPES™** (spatial problem landscapes weighted by 4D severity) and **Bumpstrata™** (layered views showing how Micro, Meso, and Macro dynamics ripple into one another — **both across scale and across time**).
+
+Just as geological strata record how landscapes formed over millennia, **Bumpstrata™** visualises how successive generations of human actions and built solutions stack on top of one another — revealing how yesterday's solution buffers became today's new situations and second-order problems (Chapter 2.3). Inside **[www.bumps.app](https://www.bumps.app)**, paired with quarantined AI historical analysis, communities and researchers can trace **causal SPARRING loops across human historical journeys**, spotting which past choices expanded living variety and which quietly locked societies into progress traps.
 
 > [!TIP] In Practice — Zoom In, Zoom Out
-> - **Offline (5 minutes):** For one recurring problem, draw three nested circles (*Individual/Team → Organisation/Neighbourhood → Region/Ecosystem*) and mark which Boundary is leaking cost across scales.
-> - **On [www.bumps.app](https://www.bumps.app):** Anchor local problems to real places so neighbourhood, enterprise, and regional patterns surface automatically on shared **BUMPSCAPES™**.
+> - **Offline (5 minutes):** For one recurring problem, draw three nested circles (*Individual/Team → Organisation/Neighbourhood → Region/Ecosystem*) and ask: *which earlier "solution" created the boundary leaking cost today?*
+> - **On [www.bumps.app](https://www.bumps.app):** Anchor local problems to real places so neighbourhood, enterprise, and regional patterns surface on **BUMPSCAPES™**, and use AI-assisted **Bumpstrata™** views to trace the historical causal loops behind today's stuck situations.
 
 With the operating system of BUMPONOMICS now in view, **[Part V — Measuring Progress](../05-measuring-progress/00-part-5-summary.md)** turns to the ultimate economic question: **how do we measure real progress, avoid progress traps, protect human sovereignty in an AI era, and navigate the open macroeconomic questions of transition?**
