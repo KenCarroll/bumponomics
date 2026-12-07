@@ -45,9 +45,9 @@ No economic design stays fit forever. Conditions shift, populations change, tech
 
 To break free from the traps of today's operating system, **BUMPONOMICS** challenges three assumptions conventional economics takes for granted:
 
-1. **Invest in Problems — Reward Their Destruction:** Today's capital markets invest in stocks and shares of organisations often incentivised to *maintain* revolving problems. Making qualified problems visible, accessible, and actionable opens a marketplace that rewards **ending** problems rather than sustaining them.
-2. **Treat Solutions as the Action of Last Resort:** Building a new product, law, or programme should never be the default reflex; every solution adds cost and complexity. First test whether the problem can be **Dissolved** by fixing a broken rule, **Absolved**, or **Evolved** away.
-3. **Organic Emergence — Never Manufactured Demand:** Real problems must emerge organically from lived reality, never be engineered through artificial "innovation" or marketing just to manufacture unnecessary demand for GDP growth.
+1. **Problems as Stepping Stones:** Problems are the true engine of progress. Instead of hiding them or investing in organisations incentivised to maintain them, make meaningful problems visible, accessible, and actionable — rewarding genuine transformation so society moves into better problems.
+2. **Fluid Swarms Over Static Businesses:** Dynamic, cross-boundary problems cannot be solved by rigid hierarchies built to perpetuate themselves. Organise like living swarms — converging around real problems as they emerge and dispersing cleanly once they are transformed.
+3. **Expand the Living Operating Space:** Our capacity to develop depends on a rich, living operating environment. Direct economic effort towards regenerating and widening our shared living operating space (**+GIVE**) rather than depleting it.
 
 ---
 

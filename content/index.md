@@ -55,18 +55,18 @@ hero:
   <div class="inversions-grid">
     <div class="inversion-card">
       <div class="inversion-num">01</div>
-      <h3>Invest in Problems</h3>
-      <p>Reward the verifiable destruction of problems in an open marketplace — rather than investing in organisations incentivised to maintain them.</p>
+      <h3>Problems as Stepping Stones</h3>
+      <p>Problems are the true engine of progress. Make meaningful problems visible, accessible, and actionable — rewarding real transformation so society moves into better problems rather than sustaining old ones.</p>
     </div>
     <div class="inversion-card">
       <div class="inversion-num">02</div>
-      <h3>Solutions as Last Resort</h3>
-      <p>Stop defaulting to new products, laws, or programmes. First test whether a problem can be <strong>Dissolved</strong>, <strong>Absolved</strong>, or <strong>Evolved</strong> away.</p>
+      <h3>Fluid Swarms Over Static Businesses</h3>
+      <p>Dynamic problems cannot be met by rigid hierarchies alone. Organise like living swarms — converging around real problems as they emerge and dispersing cleanly once they are transformed.</p>
     </div>
     <div class="inversion-card">
       <div class="inversion-num">03</div>
-      <h3>Organic Emergence Only</h3>
-      <p>Never engineer artificial problems or unnecessary demand to chase growth. Act on real problems emerging organically from living reality.</p>
+      <h3>Expand the Living Operating Space</h3>
+      <p>Human development depends on a rich, living environment. Direct economic effort towards regenerating and widening our shared living operating space rather than depleting it.</p>
     </div>
   </div>
 </div>
