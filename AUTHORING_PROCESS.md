@@ -19,13 +19,13 @@
 
 ## Stage 2 — Cross-Domain Review Panels & Fact-Checker *(Intellectual & Empirical Rigor)*
 * **Core Question:** *Would an expert economist, systems scientist, governance practitioner, or working citizen respect this argument — and can every external claim be verified?*
-* **Panel A — 6-School Economist Panel:**
-  1. **Neoclassical / Micro** — Tests price signals, scarcity, incentives, and transition stability.
-  2. **Keynesian / Macro** — Tests aggregate demand, fiscal/monetary realism, and jobs during transition.
-  3. **Austrian** — Tests dispersed local knowledge (Hayek), avoiding central-planner arrogance, and spontaneous order.
-  4. **Institutional / Commons (Ostrom)** — Tests polycentric governance, property/usage rights, and collective-action realism.
-  5. **Ecological** — Tests hard biophysical carrying-capacity limits and rejects infinite material throughput.
-  6. **Behavioural** — Tests real human heuristics, loss sensitivity, fairness, reciprocity, and cognitive bandwidth.
+* **Panel A — Global & Pluralist Political-Economy Panel *(3 Pillars)*:**
+  1. **Western & Modern Economic Schools:** Neoclassical/Micro (prices, scarcity) · Keynesian/Post-Keynesian (demand, jobs, Minsky instability) · Austrian (Hayekian local knowledge, spontaneous order) · Institutional/Commons (Ostrom polycentric governance) · Ecological (hard biophysical limits) · Behavioural (heuristics, loss sensitivity, cognitive bandwidth) · Feminist/Care (social reproduction & visible maintenance).
+  2. **Marxist, Socialist & State-Led Traditions:** Marxist / Historical Materialism (class power, ownership of productive assets, surplus extraction) · Democratic Socialism & Planned Mixed Economies · Communist & Chinese Pragmatic Statecraft (*"crossing the river by feeling the stones"*, dual-track reform, long-horizon industrial & infrastructure coordination).
+  3. **Global Civilisational, Indigenous & Ethical Economies:**
+     - **East & South Asian:** Confucian relational ethics, Japanese *Kaizen* / *Sanpo-yoshi* / multi-century *shinise* stewardship, Buddhist economics, Gandhian *Swaraj* / sufficiency, Amartya Sen's *Capability Approach*.
+     - **Indigenous, First Nations & Tribal:** Native American / Haudenosaunee *Seventh Generation* stewardship, gift and kinship reciprocity, land-as-relative (not commodity), customary tribal governance.
+     - **Latin American, African & Islamic:** Andean *Buen Vivir* (*Sumak Kawsay*) & Latin American Dependency/Structuralist economics, African *Ubuntu* relational economy, and Islamic finance/economics (risk-sharing, *riba* limits, *zakat* social floors).
 * **Panel B — Cross-Domain Specialist Panel:**
   1. **Cybernetician** *(Ashby, Beer, Koestler)* — Tests Requisite Variety (`GIVE`), Viable System Model (VSM) vs. Viable Economic Model (VEM) recursion, feedback control, and holon emergence.
   2. **Soft-Systems Thinker** *(Ackoff, Checkland, Senge, Meadows)* — Tests purposeful human systems, problem dissolution (*Dissolve to Solve*), mental models, leverage points, and unintended second-order effects.
