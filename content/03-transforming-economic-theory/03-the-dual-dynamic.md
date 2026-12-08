@@ -57,11 +57,11 @@ Only when an organically emerging problem still persists after those paths are t
 
 ## Our Theory of Change
 
-Most economic reform stalls because it waits for top-down political conversion, yet superior ideas do not automatically displace entrenched incumbents either — complexity economist **W. Brian Arthur** (*Increasing Returns and Path Dependence*, 1994) showed how network lock-in can sustain inferior systems indefinitely until a coordinated tipping point shifts the basin of attraction. **BUMPONOMICS®** relies on a three-stage empirical **theory of change** (operationalised in Parts IV–V):
+Most economic reform stalls waiting for governments to change course, yet better ideas do not automatically beat entrenched systems either — complexity economist **W. Brian Arthur** (*Increasing Returns and Path Dependence*, 1994) showed how network lock-in keeps inferior systems alive until a coordinated tipping point breaks their hold. **BUMPONOMICS®** relies on a three-stage empirical **theory of change** (put into practice in Parts IV–V):
 
 1. **Surface Reality Where It Hurts (Micro → Meso):** Start wherever escalating harm is felt — without waiting for permission — by making organically emerging problems, diverse perspectives, and hidden multi-party costs visible on paper or on **[the BUMPS® Platform](https://www.bumps.app)**.
 2. **Out-Learn & Dissolve Through Fast Iteration:** Temporary, problem-focused coalitions run rapid, falsifiable experiments — dissolving broken rules and evolving problems into lasting enablers faster and at lower human cost than static hierarchies can patch symptoms.
-3. **Pre-Competitive Tipping Coalitions (Meso → Macro):** Once households, honest enterprises, buyers, and municipalities prove higher real-world viability together, coordinated procurement, outcome-linked capital, and adaptive law break legacy lock-in and shift the wider system towards long-term viability.
+3. **Shared-Floor Coalitions (Meso → Macro):** Once households, honest firms, buyers, and councils prove a better way works, joint purchasing, results-based funding, and updated laws break old habits and shift the wider economy towards long-term viability.
 
 ---
 

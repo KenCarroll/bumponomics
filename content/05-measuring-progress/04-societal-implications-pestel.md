@@ -51,7 +51,7 @@ Under **BUMPONOMICS**, **TRADE-OFFS** and **+GIVE** invert that posture. Capital
 ### <BumpsIcon name="legal" :size="18" /> Legal — Adaptive Law Grounded in What Actually Works
 Modern legal systems accumulate layers of static statutes designed largely to protect legacy property claims, perpetual corporate charters, and yesterday's institutional compromises.
 
-In a problem-transforming economy, **the landscape of law itself is reshaped around emerging problems in the social landscape and empirical evidence of what actually works**. Law becomes lighter, more falsifiable, and more responsive: defining clean legal wrappers and liability handoffs for temporary organisations, enforcing non-negotiable ecological and fairness floors, and retiring obsolete rules once the problems they addressed have dissolved.
+In a problem-transforming economy, **law itself adapts around real emerging problems and hard evidence of what actually works**. Rules become lighter, testable, and faster to update: giving temporary organisations simple legal status and clear handoff rules, enforcing hard ecological and fairness baselines, and retiring old laws once the problems behind them have dissolved.
 
 Seeing how these shifts play out across politics, capital, technology, nature, and law sets up the final practical test. In **[Part VI — The Pragmatic Playbook](../06-the-pragmatic-playbook/00-part-6-summary.md)**, we move from macro horizons to Monday morning — walking an end-to-end worked example and laying out a concrete 90-day adoption playbook.
 

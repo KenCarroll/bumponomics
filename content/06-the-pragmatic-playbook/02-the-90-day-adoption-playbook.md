@@ -40,7 +40,7 @@ Organisations rarely fail from a lack of strategy decks; they fail because front
 When a problem spans neighbourhoods, supply chains, watersheds, or industry standards, no single organisation owns all the levers.
 
 1. **Days 1–30 — Anchor a Place-Based BUMPSCAPE™:** Open a shared Space on **[the BUMPS Platform](https://www.bumps.app)** anchored to a real town, watershed, or industry corridor, inviting citizens, local businesses, civic groups, and public bodies to log and corroborate Situations with privacy-preserving sensing.
-2. **Days 31–60 — Map WHO'S R-ARSED & Align Pre-Competitive Coalitions:** Expose where legacy rules trap honest actors in a **Revolve** loop, appoint fiduciary voices for affected ecosystems or future residents, and agree a shared **Dissolve** pilot.
+2. **Days 31–60 — Map WHO'S R-ARSED & Build Shared Coalitions:** Show where old rules trap honest actors in a **Revolve** loop, appoint dedicated guardians to speak for local ecosystems and future residents, and agree a shared **Dissolve** pilot.
 3. **Days 61–90 — Attest +GIVE & Publish Reusable Solutions:** Have living participants ratify the 90-day Review against physical boundary indicators — publishing what worked (and what failed) as open, reusable Solution blueprints for other regions.
 
 ---

@@ -60,7 +60,7 @@ To keep market prices fast while making hidden costs impossible to ignore, **BUM
 | **OFFS** | <BumpsIcon name="fairness" :size="16" /> **F — Fairness** | Multi-party equity across self, others, shared systems, and living ecosystems. |
 | **OFFS** | <BumpsIcon name="stateOfBeing" :size="16" /> **S — States-of-Beings** | Lived health, safety, dignity, institutional trust, and vitality. |
 
-Notice where money sits: **inside Resources** — vital and fast, yet no longer allowed to masquerade as the entire ledger. When two legitimate **OFFS** collide (for example, affordable housing vs. local habitat), a clear **lexicographic tie-breaker** applies: hard biophysical and *Demise* boundaries are non-tradable floors (direct *Demise*-vs.-*Demise* collisions require explicit democratic or fiduciary arbitration); above those floors, local Compasses and transparent multi-party pricing decide.
+Notice where money sits: **inside Resources** — vital and fast, yet no longer allowed to masquerade as the entire ledger. When two legitimate **OFFS** clash (like affordable housing versus local habitat), a strict priority rule applies: hard ecological limits and *Demise* risks are non-negotiable (two *Demise* risks require democratic or trustee rulings). Above those hard floors, local Compasses and open multi-party pricing decide.
 
 ---
 
@@ -91,7 +91,7 @@ Behavioural economics (**Kahneman, Knetsch & Thaler**, 1986; **Fehr & Schmidt**,
 For a working enterprise asking *"how does this help next quarter?"*, TRADE-OFFS offers three immediate advantages:
 1. **Cutting Dysfunction waste:** Eliminating rework and burnout turnover improves cash flow immediately.
 2. **Winning durable buyers:** Buyers prefer suppliers who surface operational risks honestly.
-3. **Pre-competitive coopetition:** Peer enterprises align on shared floors so honest firms are not undercut alone.
+3. **Shared baseline rules:** Rival firms agree on common standards so honest businesses are not undercut alone.
 
 > [!TIP] In Practice — Audit One Decision
 > - **Offline (5 minutes):** Score your next commitment across **TRADE** and **OFFS** for *Self, Others, Shared Systems, and Living Ecosystems*.

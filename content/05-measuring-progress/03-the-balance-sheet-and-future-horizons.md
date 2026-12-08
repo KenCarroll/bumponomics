@@ -15,20 +15,20 @@ If organisations are **temporary by nature** — forming around live problems an
 
 Existing alternatives each solve only half the problem: **perpetual stock markets** fund high-uncertainty CAPEX and R&D well, yet lock firms into endless growth; early **Social Impact Bonds** proved outcome-based funding is possible, yet struggled to scale due to binary payout risk and verification overhead; **Advance Market Commitments** (**Michael Kremer & Rachel Glennerster**, *Strong Medicine*, 2004) showed how pre-committed payouts unlock real delivery without perpetual subsidies.
 
-**BUMPONOMICS®** separates short-duration problem dissolution from long-duration retiree solvency across a **three-sleeve transition asset stack**:
+**BUMPONOMICS®** separates short-term problem dissolution from long-term retiree solvency across **three distinct funding pots**:
 
-| Capital Sleeve | Role & Duration | Investable Instrument |
+| Funding Pot | Role & Horizon | Investable Instrument |
 | :--- | :--- | :--- |
-| **1. Core ALM Sleeve (60–70%)** | Protects 20–40 year pension solvency & 30-year CAPEX (grids, water, hospitals, basic R&D). | Inflation-linked **Stewardship Revenue Bonds** & regulated **Perpetual Utility / Commons Charters**. |
-| **2. Transition Credit Sleeve (20–30%)** | Pools hundreds of regional problem contracts into diversified, investment-grade yield. | Tranched **Outcome-Linked Municipal & Ecological Infrastructure Funds** (public first-loss tranches). |
-| **3. Dissolution Venture Sleeve (5–10%)** | Funds high-agency **Marketplace of Problems** bounties strictly outside core retiree solvency. | Ring-fenced **Problem-Transformation SPVs** with mandatory liability-handoff escrows at *ING*. |
+| **1. Core Stability Pot (60–70%)** | Protects 20–40 year pensions and long-term infrastructure (grids, water, hospitals, basic research). | Inflation-linked **Stewardship Revenue Bonds** and regulated **Public Utility / Commons Charters**. |
+| **2. Transition Credit Pot (20–30%)** | Spreads risk across hundreds of regional problem contracts for steady, reliable returns. | **Outcome-Linked Municipal & Ecological Funds**, with public money absorbing any first losses. |
+| **3. Problem-Solving Venture Pot (5–10%)** | Funds bold **Marketplace of Problems** payouts without putting retirees' pensions at risk. | Ring-fenced **Problem-Transformation Funds** that set aside money for a clean handoff once gains level off. |
 
 <figure class="editorial-figure">
   <img src="/images/marketplace-of-problems.jpg" alt="Isometric topographic map titled A Marketplace of Problems with legend Peak Height = Severity and Peak Breadth = Demand, showing Declining Sector, Housing and Cities, Energy and Climate, Healthcare, and Emerging Frontier with human swarms converging on active peaks." loading="lazy" />
   <figcaption>A <strong>Marketplace of Problems</strong> as a living topographic terrain: peak height reflects 4D severity, peak breadth reflects collective demand, and temporary human swarms converge where real transformation matters most.</figcaption>
 </figure>
 
-Inside the **Marketplace of Problems** (Sleeve 3), **Outcome Payers** (municipalities, insurers, coalitions) pre-commit payouts for verified **Dissolution** or **Evolution**, while **Risk Investors & Problem Transformers** deploy upfront skill on open landscapes (such as **[the BUMPS® Platform](https://www.bumps.app)**). Three guardrails keep this honest: (1) early-intervention schedules defeat the **Cobra Effect** (**Horst Siebert**, 2001) and escalation gaming; (2) recurring essentials stay in Sleeve 1 stewardship cash flows; and (3) a **Polanyian de-commodification boundary** (**Karl Polanyi**, 1944) bars financialised bounties inside core kinship, family care, and sacred commons.
+Inside the **Marketplace of Problems** (Pot 3), **Outcome Payers** (councils, insurers, coalitions) promise payouts for verified **Dissolution** or **Evolution**, while **Risk Investors & Problem Transformers** put in upfront skill on open landscapes (such as **[the BUMPS® Platform](https://www.bumps.app)**). Three rules keep this honest: (1) rewarding early action prevents the **Cobra Effect** (**Horst Siebert**, 2001) of people worsening problems for bigger payouts; (2) essential services stay in Pot 1; and (3) a strict social boundary (**Karl Polanyi**, 1944) keeps cash bounties out of family care, kinship, and sacred commons.
 
 ---
 
@@ -37,8 +37,8 @@ Inside the **Marketplace of Problems** (Sleeve 3), **Outcome Payers** (municipal
 Macroeconomists rightly ask how slowing wasteful throughput preserves jobs, tax revenues, and credit stability. **BUMPONOMICS** treats transition macroeconomics as **three open, testable design problems** navigated through sequenced SPARRING:
 
 1. **Meaningful Work (*Jobs ≠ Value Creation*):** Redirecting effort freed by automation into consequential care, ecological restoration, and local resilience — backed by portable social security.
-2. **Public Finance & The 4-Year Political Shield:** Under real Treasury scoring, upfront prevention hits Year 1–2 deficits while health or welfare savings arrive in Years 5–15 on another ministry's ledger (the *Wrong-Pocket Problem*). Elected leaders need **Cross-Departmental Shared-Savings Funds** (reimbursing municipal spend inside the same fiscal window) and pre-signed cross-party **Bounded Discovery Budgets** so an early falsified stop scores as taxpayer protection, not failure.
-3. **Orderly Credit Plumbing:** Because bank money enters as interest-bearing debt, abrupt contraction risks debt-deflation (**Irving Fisher**, 1933; **Hyman Minsky**, 1986). Sequencing requires automatic fiscal stabilisers, public-purpose credit, and border-adjustment trade clubs so early-adopting regions are not undercut.
+2. **Public Budgets & The 4-Year Political Shield:** Under current budget rules, paying for prevention hurts this year's deficit, while health or welfare savings land five to fifteen years later in another ministry's budget (the *Wrong-Pocket Problem*). Elected leaders need **Shared-Savings Funds** that repay local spending within the same budget cycle, plus cross-party **Trial Budgets** where stopping a failed pilot early counts as protecting taxpayers, not failure.
+3. **Keeping Credit Stable:** Because bank money is created as interest-bearing debt, a sudden slowdown can trigger a debt spiral (**Irving Fisher**, 1933; **Hyman Minsky**, 1986). A safe transition needs automatic budget buffers, public-purpose lending, and shared border rules so early-moving regions are not undercut.
 
 | Municipal Fiscal Posture | Budget Pattern | Headline GDP | Net Fiscal & Living Outcome |
 | :--- | :--- | :--- | :--- |
@@ -56,6 +56,6 @@ Macroeconomists rightly ask how slowing wasteful throughput preserves jobs, tax 
 | **Preserves Market Discovery:** Keeps fast price signals while adding viability boundaries prices miss. | **Uneven Border Adoption:** Early internalisers face laggard competition — requiring trade-club reciprocity. |
 
 > [!IMPORTANT] Key Takeaways
-> - A **three-sleeve transition asset stack** protects 2045 pension solvency and 30-year CAPEX via Stewardship Bonds and diversified Outcome Funds while isolating binary **Marketplace of Problems** risk.
-> - **Polanyian boundaries** keep kinship and core care outside financialised bounties, while early-intervention schedules defeat Cobra-Effect gaming.
-> - **Cross-Departmental Shared-Savings Funds** and cross-party stop-triggers give elected leaders a viable shield inside a 4-year electoral cycle.
+> - **Three distinct funding pots** protect 2045 pensions and long-term infrastructure via Stewardship Bonds and Outcome Funds while isolating **Marketplace of Problems** risk.
+> - **Social boundaries** (**Polanyi**) keep kinship and core care outside cash bounties, while rewarding early action defeats Cobra-Effect gaming.
+> - **Shared-Savings Funds** and cross-party trial budgets give elected leaders a viable shield inside a 4-year election cycle.

@@ -20,7 +20,7 @@ These breakdowns are not random accidents caused by a handful of bad actors. The
 
 Living ecosystems operate under hard physical and biological limits — rates at which topsoil rebuilds, aquifers recharge, oceans buffer acidity, and forests regenerate (formalised in the *Planetary Boundaries* framework by **Johan Rockström et al.**, 2009, and updated by **Katherine Richardson et al.**, 2023, at the Stockholm Resilience Centre). When market prices capture the cost of *extracting* a resource without capturing the cost of *regenerating* its host system, throughput accelerates past biological carrying capacity.
 
-Even as renewable technologies advance rapidly, aggregate material consumption, biodiversity loss, and climate volatility show that a measure anchored strictly in market output cannot sense when the underlying natural capital is being liquidated.
+Even as clean energy advances, rising material use, biodiversity loss, and extreme weather prove that a measure built only on market sales cannot tell when nature itself is being stripped bare.
 
 ### 2. Human Bandwidth & Demographic Decline
 
@@ -35,19 +35,19 @@ At the same time, rising costs of essential foundations — housing, childcare, 
 
 Over recent decades, returns on capital and financial asset values have frequently outpaced wage growth and economic output (documented extensively by **Thomas Piketty**, *Capital in the Twenty-First Century*, 2014, through the $r > g$ dynamic, and in **OECD** wealth-distribution analyses). Existing asset holders have seen rapid wealth expansion, while younger households face steeper barriers to homeownership and productive capital.
 
-Meanwhile, the *International Monetary Fund (IMF) Global Debt Database* (2024) records historically elevated combined public and private debt relative to global output. Because servicing compounding debt requires continuous expansion of nominal output and tax receipts, the macroeconomy becomes locked onto a growth treadmill — where even a healthy pause in consumption risks credit contraction and financial instability.
+Meanwhile, the *International Monetary Fund (IMF) Global Debt Database* (2024) shows combined public and private debt at record highs compared with global output. Because paying down growing debt demands ever-rising sales and tax revenues, the economy is trapped on a growth treadmill — where even a healthy pause in spending risks a credit squeeze and financial panic.
 
 ### 4. Cognitive Automation & the Changing Labour Bargain
 
 For two centuries, industrial economies rested on a broad social bargain: ordinary people could trade their physical effort or cognitive skill for a wage sufficient to build a life. Artificial intelligence and autonomous robotics are now transforming that bargain at high speed.
 
-Software systems can draft, analyse, code, and coordinate complex work at rapidly falling marginal cost. While automation promises extraordinary productivity gains, an economic system that distributes purchasing power and dignity almost exclusively through traditional wage labour faces severe dislocation unless it evolves new ways for human agency to create and share value.
+Software can now draft, analyse, code, and coordinate complex work for next to nothing. While automation promises huge productivity gains, an economy that ties income and dignity almost entirely to traditional wages faces serious upheaval unless people gain new ways to create and share value.
 
 ### 5. Geopolitical Rivalry & Global Commons Paralysis
 
 Many of the most consequential problems of the twenty-first century — atmospheric stability, ocean health, pandemic preparedness, and safe AI governance — are **shared planetary commons**. No single nation can solve them alone.
 
-Yet sovereign states remain locked in classic collective-action dilemmas (**Mancur Olson**, *The Logic of Collective Action*, 1965) over energy, trade, critical minerals, and strategic security. When any country that unilaterally internalises ecological or safety costs fears losing competitive ground to rivals who do not, global coordination stalls — leaving shared risks to compound.
+Yet sovereign states remain locked in classic collective-action dilemmas (**Mancur Olson**, *The Logic of Collective Action*, 1965) over energy, trade, critical minerals, and strategic security. When any country paying its own environmental or safety costs fears losing out to rivals who dodge them, global cooperation stalls — and shared risks grow.
 
 ---
 

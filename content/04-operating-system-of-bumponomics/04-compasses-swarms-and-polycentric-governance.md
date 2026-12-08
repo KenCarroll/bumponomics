@@ -43,7 +43,7 @@ Mapping **WHO'S R-ARSED** explains why coordination fails across scales:
 Every participant and shared space steers with a living **Compass**: **Direction** (what we build towards), **Anti-Direction** (broken patterns we refuse), and **Boundary** (hard safety, ethical, financial, or ecological guardrails), mapping across *Direction → Mission → Sub-Domains → Projects*. Because frontline workers cannot hold safety boundaries alone under unequal power, Compasses pair with collective voice — works councils, unions, and protected channels.
 
 ### 2. Temporary Organisations, Problem-Attractor Swarms & Labour Guardrails
-Organisations are **temporary by nature** — forming around live problems, dissolving cleanly at negligible gains, and reforming around new ones. In cybernetic terms, **BUMPONOMICS** acts as a **Viable Economic Model (VEM)** — the counterpart to **Stafford Beer's** *Viable System Model (VSM)* (1972). VEM **relocates System 5 identity up one recursive level**: Swarms dissolve once their problem moves on, while durable stewardship charters (grids, water, hospitals) hold continuous memory and liability handoffs (escrow and tail insurance).
+Organisations are **temporary by nature** — forming around live problems, dissolving cleanly at negligible gains, and reforming around new ones. In cybernetics, **BUMPONOMICS** works as a **Viable Economic Model (VEM)** — mirroring **Stafford Beer's** *Viable System Model (VSM)* (1972). It lifts permanent identity up one level: Swarms disband once a problem ends, while lasting stewardship charters (grids, water, hospitals) keep institutional memory, ring-fenced funds, and ongoing liability cover.
 
 Beneath any org chart, every organisation is a **swarm of humans around live problem attractors** (**Craig Reynolds**, *Flocks, Herds, and Schools*, 1987). **People come and go — the problems remain.**
 
@@ -58,8 +58,8 @@ Two operational rules — backed by strict labour guardrails — govern how Swar
 ### 3. Auditable Polycentric Governance (Preventing Vetocracy, Herding & Capture)
 Decentralised swarming is **not** anarchy. Polycentric governance pairs explicit decision roles (*advise, approve, block*) with three safeguards:
 * **Anti-Vetocracy & Anti-Herding Guardrails:** Blocking rights must cite an auditable Boundary criterion with a time-bound appeal, while open landscapes flag **attention herding** so Swarms do not pile onto headline peaks while starving quieter systemic bottlenecks.
-* **Graduated Sanctions & Legal Floors:** Following **Elinor Ostrom** (1990), shared charters back voluntary norms with graduated sanctions, binding liability escrows, and enforceable legal floors.
-* **Fiduciary Proxies for Voiceless Actors:** Ecosystems and future generations cannot vote in markets; polycentric spaces recognise statutory trustees (such as Wales's *Well-being of Future Generations Act*, 2015) to hold standing on their behalf.
+* **Step-by-Step Penalties & Legal Floors:** Following **Elinor Ostrom** (1990), shared charters back voluntary norms with escalating penalties, ring-fenced liability funds, and enforceable laws.
+* **Legal Trustees for Voiceless Parties:** Ecosystems and future generations cannot vote in markets; shared governance spaces recognise official trustees (such as Wales's *Well-being of Future Generations Act*, 2015) to speak for them.
 
 > [!NOTE] From the Field — Organisational Plumbing & Industry Standards Swarms
 > - **Connecting Silos (6+ Million Routers):** At a major UK broadband and TV operator, disconnected hardware, embedded-software, ISP, TV, and cloud teams had no live telemetry on six million routers — even though satellite TV ran over home WiFi. Amid *WHO'S R-ARSED* data-weaponising and resource hoarding, "organisational plumbing" linked those silos onto an existing cloud pipeline so leaders could see reality.

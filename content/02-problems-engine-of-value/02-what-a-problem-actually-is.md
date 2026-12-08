@@ -5,7 +5,7 @@ title: "2.2 What a Problem Actually Is"
 
 # 2.2 What a Problem Actually Is
 
-Problems are not merely inconveniences or minor annoyances to brush aside. In reality, problems are fundamental to living systems — structural voids, unaddressed needs, evolutionary boundaries, and untransformed problematic situations.
+Problems are not minor annoyances to brush aside. They are basic to living systems — real gaps, unmet needs, hard natural limits, and stuck situations waiting to change.
 
 The English word *problem* traces back to the Ancient Greek **próblēma** (*πρόβλημα*), combining *pro-* ("forward") and *ballein* ("to throw") — literally **"something thrown out in front of you."**
 

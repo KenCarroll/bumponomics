@@ -49,7 +49,7 @@ flowchart LR
 
 Each generation of economists built genuine tools that humanity still needs — decentralised price discovery (Smith, Hayek), demand stabilisation (Keynes), polycentric commons governance (Ostrom), human capabilities (Sen), and biophysical boundaries (Daly, Raworth).
 
-Yet none of these schools alone produced a **self-correcting economic operating system** capable of aligning personal, organisational, and planetary scales simultaneously. Rather than replacing one economic monoculture with another, **BUMPONOMICS®** practises **theoretical and methodological pluralism** — offering a shared operating interface where Ecological, Post-Keynesian, Feminist/Care, Institutional, Complexity, and non-Western perspectives can test one another against real-world problems. To see why broken patterns persist even when better ideas already exist, we have to look honestly at **power, incentives, and who benefits from the status quo**.
+Yet none of these schools alone produced a **self-correcting economic operating system** capable of aligning personal, organisational, and planetary scales simultaneously. Rather than replacing one economic orthodoxy with another, **BUMPONOMICS®** draws on many traditions — giving Ecological, Post-Keynesian, Feminist/Care, Institutional, Complexity, and non-Western thinkers a shared place to test ideas against real problems. To see why broken patterns persist even when better ideas already exist, we have to look honestly at **power, incentives, and who benefits from the status quo**.
 
 > [!IMPORTANT] Key Takeaways
 > - Three centuries of economic schools each built indispensable tools — price discovery, demand stabilisation, commons governance, human capabilities, and biophysical limits.

@@ -28,9 +28,9 @@ Economists and institutions have already built serious alternatives to GDP. Each
 
 | Existing Option | What It Gets Right | Where It Falls Short |
 | :--- | :--- | :--- |
-| **GDP**<br>*(National Income: Kuznets, 1934; UN SNA, 1953)* | Fast, standardised measure of aggregate market transaction volume and fiscal tax capacity. | Cannot distinguish regenerative value creation from defensive cleanup, debt-fuelled churn, or ecological liquidation. |
+| **GDP**<br>*(National Income: Kuznets, 1934; UN SNA, 1953)* | Fast, standard measure of total market spending and tax base. | Cannot tell lasting value apart from cleanup bills, debt-fuelled churn, or stripping nature bare. |
 | **Human Development Index (HDI)**<br>*(Mahbub ul Haq & Amartya Sen, UNDP, 1990)* | Elevated life expectancy and education alongside income in global policy comparisons. | Remains a coarse, slow, national-level statistical average with no ecological ceiling and no direct feedback loop for daily enterprise or local choices. |
-| **Genuine Progress Indicator (GPI)**<br>*(ISEW: Daly & Cobb, 1989; GPI: Redefining Progress, 1995)* | Adjusts GDP by subtracting pollution, crime, and resource depletion while adding unpaid care work. | Requires heavy, contested top-down monetary imputations and arrives too slowly to guide everyday local decisions. |
+| **Genuine Progress Indicator (GPI)**<br>*(ISEW: Daly & Cobb, 1989; GPI: Redefining Progress, 1995)* | Adjusts GDP by subtracting pollution, crime, and resource depletion while adding unpaid care work. | Relies on heavy, disputed price estimates from central bureaus and arrives too slowly to guide everyday local choices. |
 | **Doughnut Economics**<br>*(Kate Raworth, 2017)* | Vividly defines the safe and just operating space between a social foundation and planetary ecological ceilings. | Provides an essential macro compass, yet still needs a distributed, everyday operational mechanism connecting Micro and Meso decisions directly to those boundaries. |
 
 ---
@@ -41,7 +41,7 @@ Economists and institutions have already built serious alternatives to GDP. Each
 
 In any living system — a forest, a neighbourhood, a skilled workforce, or a resilient regional economy — long-term viability depends on **variety**: the range of healthy options, capabilities, biological diversity, and adaptive pathways available when shocks arrive. As cybernetician **W. Ross Ashby** established in his *Law of Requisite Variety* (*An Introduction to Cybernetics*, 1956), a system can only stay stable in a changing world if its internal adaptive variety matches the variety of disturbances it faces.
 
-Crucially, **GIVE** is not a single composite ratio to be gamed by trading away ecology for abstract skill counts. It operates as a **two-part viability check**: (1) staying strictly inside hard, non-tradable biophysical ceilings, while (2) expanding **functional, living variety** (adaptive biological, social, and skill options) rather than **entropic non-living variety** (bureaucratic bloat, speculative derivatives, or brittle solution buffers — Chapter 2.3).
+Crucially, **GIVE** is not a single score you can game by trading away nature for extra job skills. It works as a **two-part check**: (1) staying strictly inside hard natural limits that cannot be traded away, while (2) growing **useful, living variety** (richer ecosystems, communities, and skills) rather than **clutter** (red tape, speculative financial bets, or brittle workarounds — Chapter 2.3).
 
 * **Positive Progress (+GIVE):** An economic move improves individual and collective States-of-Beings *while expanding* functional future options, resilience, and living variety.
 * **Negative Progress (-GIVE):** A move produces a short-term local gain by narrowing future options, stripping away resilience, or depleting the ecological and social base everyone depends on.

@@ -50,7 +50,7 @@ Viewed over centuries, human cultural and technological evolution looks like a *
 Why do humans keep stacking solutions so relentlessly? Neuroscientist **Karl Friston's** *Free Energy Principle* (2010) suggests a deep biological driver: living organisms act continuously to **minimise surprise and uncertainty** while exploring and shaping their niche. Enabling non-living tools — shelter, sanitation, eyewear, books, clean energy grids — have vastly expanded human survival and freedom.
 
 > [!IMPORTANT] What If This Is an Evolutionary Error?
-> Pause on the magnitude of this possibility. When we push our drive for predictability too far — building **non-regenerative, feedback-suppressing lock-in buffers** (monocultures, opaque bureaucracies, rigid extractive infrastructure) to insulate ourselves from an unpredictable world — we **trade away living biological variety for brittle, non-living variety** that cannot regenerate itself.
+> Pause on what this could mean. When we push our desire for predictability too far — building **rigid, dead-end buffers** (single-crop farms, closed bureaucracies, extractive infrastructure) to shield ourselves from an unpredictable world — we **trade living variety for brittle, artificial substitutes** that cannot renew themselves.
 >
 > **What if that habit is a genuine evolutionary error in human behaviour?** The implication is profound: *if that hypothesis holds true, and humanity learns to evolve past it — shifting from inanimate insulation towards living co-evolution — a large share of our man-made breakdowns would not need to be endlessly patched or "solved". They would simply stop arising.*
 
