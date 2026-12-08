@@ -91,7 +91,7 @@ Behavioural economics (**Kahneman, Knetsch & Thaler**, 1986; **Fehr & Schmidt**,
 For a working enterprise asking *"how does this help next quarter?"*, TRADE-OFFS offers three immediate advantages:
 1. **Cutting Dysfunction waste:** Eliminating rework and burnout turnover improves cash flow immediately.
 2. **Winning durable buyers:** Buyers prefer suppliers who surface operational risks honestly.
-3. **Shared baseline rules:** Rival firms agree on common standards so honest businesses are not undercut alone.
+3. **Shared baseline rules:** Rival firms agree on common standards so businesses pricing real costs are not undercut by rivals hiding them.
 
 > [!TIP] In Practice — Audit One Decision
 > - **Offline (5 minutes):** Score your next commitment across **TRADE** and **OFFS** for *Self, Others, Shared Systems, and Living Ecosystems*.

@@ -61,7 +61,7 @@ Most economic reform stalls waiting for governments to change course, yet better
 
 1. **Surface Reality Where It Hurts (Micro → Meso):** Start wherever escalating harm is felt — without waiting for permission — by making organically emerging problems, diverse perspectives, and hidden multi-party costs visible on paper or on **[the BUMPS® Platform](https://www.bumps.app)**.
 2. **Out-Learn & Dissolve Through Fast Iteration:** Temporary, problem-focused coalitions run rapid, falsifiable experiments — dissolving broken rules and evolving problems into lasting enablers faster and at lower human cost than static hierarchies can patch symptoms.
-3. **Shared-Floor Coalitions (Meso → Macro):** Once households, honest firms, buyers, and councils prove a better way works, joint purchasing, results-based funding, and updated laws break old habits and shift the wider economy towards long-term viability.
+3. **Shared-Floor Coalitions (Meso → Macro):** Once households, front-running firms, buyers, and councils prove a better way works, joint purchasing, results-based funding, and updated laws break old habits and shift the wider economy towards long-term viability.
 
 ---
 

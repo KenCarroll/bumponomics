@@ -24,7 +24,7 @@ Start small, offline, and with zero bureaucracy. Pick **one** recurring strain i
 
 ---
 
-## First 30 Days — The Meso Playbook (Teams, SMEs & Works Councils)
+## First 30 Days — The Meso Playbook (Teams, Businesses & Worker Groups)
 
 Organisations rarely fail from a lack of strategy decks; they fail because frontline Dysfunction stays invisible to leadership while hidden TRADE-OFFS erode morale and customer trust. *(For a stretched 30-person SME, start with a **Minimum Viable Month 1**: use only 4Ds + 2-minute SPARRING on one bottleneck before layering in Compasses and TRADE-OFFS.)*
 
@@ -40,19 +40,19 @@ Organisations rarely fail from a lack of strategy decks; they fail because front
 When a problem spans neighbourhoods, supply chains, watersheds, or industry standards, no single organisation owns all the levers.
 
 1. **Days 1–30 — Anchor a Place-Based BUMPSCAPE™:** Open a shared Space on **[the BUMPS Platform](https://www.bumps.app)** anchored to a real town, watershed, or industry corridor, inviting citizens, local businesses, civic groups, and public bodies to log and corroborate Situations with privacy-preserving sensing.
-2. **Days 31–60 — Map WHO'S R-ARSED & Build Shared Coalitions:** Show where old rules trap honest actors in a **Revolve** loop, appoint dedicated guardians to speak for local ecosystems and future residents, and agree a shared **Dissolve** pilot.
+2. **Days 31–60 — Map WHO'S R-ARSED & Build Shared Coalitions:** Show where old rules trap competing actors in a **Revolve** loop, appoint dedicated guardians to speak for local ecosystems and future residents, and agree a shared **Dissolve** pilot.
 3. **Days 61–90 — Attest +GIVE & Publish Reusable Solutions:** Have living participants ratify the 90-day Review against physical boundary indicators — publishing what worked (and what failed) as open, reusable Solution blueprints for other regions.
 
 ---
 
 ## Paper vs. the BUMPS Platform: Using the Right Tool for the Scale
 
-**Open Method vs. One Optional Solution:** Anyone can practise the full **BUMPONOMICS®** method offline — in a household, business, works council, or city — with zero software lock-in or fees. The manuscript itself is published under **CC BY-NC-ND 4.0** solely to protect the integrity of the text against commercial repackaging without permission, while **Bumpconductor B.V.** builds **[the BUMPS Platform](https://www.bumps.app)** and **BUMPSKILLS™** as one optional Solution designed to *connect people with problems*. To guard against platform capture, **the BUMPS Platform** is never mandatory and applies BUMPONOMICS recursively to itself — using its own spaces openly to surface, corroborate, and transform user concerns about governance, anti-capture, and platform evolution. Match the tool to the coordination load:
+**Open Method vs. One Optional Solution:** Anyone can practise the full **BUMPONOMICS®** method offline — in a household, business, worker group, or city — with zero software lock-in or fees. The manuscript itself is published under **CC BY-NC-ND 4.0** solely to protect the integrity of the text against commercial repackaging without permission, while **Bumpconductor B.V.** builds **[the BUMPS Platform](https://www.bumps.app)** and **BUMPSKILLS™** as one optional Solution designed to *connect people with problems*. To guard against platform capture, **the BUMPS Platform** is never mandatory and applies BUMPONOMICS recursively to itself — using its own spaces openly to surface, corroborate, and transform user concerns about governance, anti-capture, and platform evolution. Match the tool to the coordination load:
 
 | Scale & Coordination Load | Start Offline (Paper / Whiteboard) | Consider **[the BUMPS Platform](https://www.bumps.app)** *(Optional)* |
 | :--- | :--- | :--- |
 | **Micro (1–5 people)** | Ideal for personal habits, family decisions, and 2-minute weekly SPARRING checks. | Optional — useful when you want to learn from reusable Solutions shared by others facing the same Situation. |
-| **Meso (Teams, SMEs, Works Councils)** | Good for drafting your first 1-page Compass in a room together. | A purpose-built option once multiple perspectives, evidence trails, multi-party TRADE-OFFS, and quarterly Reviews need shared memory. |
+| **Meso (Teams, Businesses, Worker Groups)** | Good for drafting your first 1-page Compass in a room together. | A purpose-built option once multiple perspectives, evidence trails, multi-party TRADE-OFFS, and quarterly Reviews need shared memory. |
 | **Macro (Cities, Watersheds, Coalitions)** | Useful for local town-hall listening sessions and Human-Only Sanctuaries. | A purpose-built option for privacy-preserving **BUMPSCAPES™**, corroborated Proof-of-Problem at scale, and quarantined AI pattern clustering with human-only attestations. |
 
 > [!NOTE] Live Platform Showcase & Real-World Cases — Coming Soon

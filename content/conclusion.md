@@ -20,7 +20,7 @@ Across six parts, this book traced a self-correcting path from economic diagnosi
 
 ## The Nine Rules of BUMPONOMICS®
 
-For everyday practice — whether in a household, an enterprise, a works council, or a city — the entire framework distils into **nine working rules** grouped in three triads *(or view every chapter's core arguments on one page in **[Key Takeaways — The Book at a Glance](/key-takeaways)**)*:
+For everyday practice — whether in a household, an enterprise, a worker group, or a city — the entire framework distils into **nine working rules** grouped in three triads *(or view every chapter's core arguments on one page in **[Key Takeaways — The Book at a Glance](/key-takeaways)**)*:
 
 ### <BumpsIcon name="problem" :size="19" /> I. Reality & Emergence
 1. **Align with States-of-Beings & the Operating Environment:** Every economic rule must serve individual, collective, and environmental viability across Micro, Meso, and Macro layers — never blind transaction volume alone.
@@ -63,7 +63,7 @@ An economic theory is only as useful as what it changes in practice. You do not 
 Pick one real, recurring problem in your household, team, or local community and run the two-minute **SPARRING** check from Chapter 4.2: *What is actually getting worse (and for whom)? What will we try next? What signal will tell us we are wrong?*
 
 ### 2. Put BUMPONOMICS into Practice with the BUMPS® App & BUMPSKILLS™
-When problems span teams, organisations, or communities, paper notes quickly hit cognitive limits. **[the BUMPS® Platform](https://www.bumps.app)** is the practical software implementation of **BUMPONOMICS** — a Problem Transformation Network built by **Bumpconductor B.V.** where participants map living situations, qualify meaningful problems, weigh multi-party trade-offs, and pair Human Intelligence with quarantined AI scale while preserving human sovereignty. Alongside the platform, **BUMPSKILLS™** packages these problem-transforming habits into practical training usable offline or online.
+When problems span teams, organisations, or communities, paper notes quickly hit cognitive limits. **[the BUMPS® Platform](https://www.bumps.app)** is one optional software Solution for practising **BUMPONOMICS** — a Problem Transformation Network built by **Bumpconductor B.V.** where participants map living situations, qualify meaningful problems, weigh multi-party trade-offs, and pair Human Intelligence with quarantined AI scale while preserving human sovereignty. Alongside the platform, **BUMPSKILLS™** packages these problem-transforming habits into practical training usable offline or online.
 
 <div class="conclusion-cta">
 <a class="conclusion-btn conclusion-btn-primary" href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">Explore the BUMPS® Platform ↗</a>

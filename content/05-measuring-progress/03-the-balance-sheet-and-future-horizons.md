@@ -11,9 +11,9 @@ Any honest economic framework must apply its own scepticism to itself. Shifting 
 
 ## A Marketplace of Problems & The Transition Asset Stack
 
-If organisations are **temporary by nature** — forming around live problems and dissolving at negligible gains — then tying society's savings to **perpetual corporate equity speculation** creates a structural trap: enterprises face relentless pressure to maintain symptoms for recurring revenue rather than dissolve them.
+If organisations endure only while their problems remain live — with discrete swarms dissolving at negligible gains and lasting charters adapting when their problem class shifts — then tying society's savings to **perpetual corporate equity speculation** creates a structural trap: enterprises face relentless pressure to maintain symptoms for recurring revenue rather than dissolve them.
 
-Existing alternatives each solve only half the problem: **perpetual stock markets** fund high-uncertainty CAPEX and R&D well, yet lock firms into endless growth; early **Social Impact Bonds** proved outcome-based funding is possible, yet struggled to scale due to binary payout risk and verification overhead; **Advance Market Commitments** (**Michael Kremer & Rachel Glennerster**, *Strong Medicine*, 2004) showed how pre-committed payouts unlock real delivery without perpetual subsidies.
+Existing alternatives each solve only half the problem: **perpetual stock markets** fund high-uncertainty upfront infrastructure and research well, yet lock firms into endless growth; early **Social Impact Bonds** proved outcome-based funding is possible, yet struggled to scale due to binary payout risk and verification overhead; **Advance Market Commitments** (**Michael Kremer & Rachel Glennerster**, *Strong Medicine*, 2004) showed how pre-committed payouts unlock real delivery without perpetual subsidies.
 
 **BUMPONOMICS®** separates short-term problem dissolution from long-term retiree solvency across **three distinct funding pots**:
 

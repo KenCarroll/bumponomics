@@ -40,10 +40,10 @@ Mapping **WHO'S R-ARSED** explains why coordination fails across scales:
 **BUMPONOMICS®** builds directly on Hayek's local knowledge and Ostrom's polycentric governance, uniting them through three practical organising mechanisms:
 
 ### 1. Self-Authored Compasses & Collective Voice
-Every participant and shared space steers with a living **Compass**: **Direction** (what we build towards), **Anti-Direction** (broken patterns we refuse), and **Boundary** (hard safety, ethical, financial, or ecological guardrails), mapping across *Direction → Mission → Sub-Domains → Projects*. Because frontline workers cannot hold safety boundaries alone under unequal power, Compasses pair with collective voice — works councils, unions, and protected channels.
+Every participant and shared space steers with a living **Compass**: **Direction** (what we build towards), **Anti-Direction** (broken patterns we refuse), and **Boundary** (hard safety, ethical, financial, or ecological guardrails), mapping across *Direction → Mission → Sub-Domains → Projects*. Because frontline workers cannot hold safety boundaries alone under unequal power, Compasses pair with collective voice — worker groups, unions, cooperatives, and protected channels.
 
-### 2. Temporary Organisations, Problem-Attractor Swarms & Labour Guardrails
-Organisations are **temporary by nature** — forming around live problems, dissolving cleanly at negligible gains, and reforming around new ones. In cybernetics, **BUMPONOMICS** works as a **Viable Economic Model (VEM)** — mirroring **Stafford Beer's** *Viable System Model (VSM)* (1972). It lifts permanent identity up one level: Swarms disband once a problem ends, while lasting stewardship charters (grids, water, hospitals) keep institutional memory, ring-fenced funds, and ongoing liability cover.
+### 2. Problem-Bound Organisations, Swarms & Labour Guardrails
+Organisations endure only while their problems remain live — discrete swarms dissolve cleanly at negligible gains, while lasting institutions endure as long as their persistent problem class holds. In cybernetics, **BUMPONOMICS** works as a **Viable Economic Model (VEM)** — mirroring **Stafford Beer's** *Viable System Model (VSM)* (1972). It lifts permanent identity up one level: Swarms disband once a problem ends, while lasting stewardship charters (grids, water, hospitals) keep institutional memory, ring-fenced funds, and ongoing liability cover.
 
 Beneath any org chart, every organisation is a **swarm of humans around live problem attractors** (**Craig Reynolds**, *Flocks, Herds, and Schools*, 1987). **People come and go — the problems remain.**
 
@@ -70,6 +70,6 @@ Decentralised swarming is **not** anarchy. Polycentric governance pairs explicit
 > - **On [the BUMPS® Platform](https://www.bumps.app):** Publish a shared Space Compass, invite a cross-boundary Swarm around a qualified problem, and disperse cleanly once it reaches negligible gains.
 
 > [!IMPORTANT] Key Takeaways
-> - Organisations are **temporary by nature** — forming around live problems, dissolving cleanly at negligible gains, and reforming around new ones.
+> - Organisations endure only while their problems remain live — discrete swarms dissolve at negligible gains, while lasting institutions adapt or dissolve when their problem class shifts.
 > - People come and go, but **problems remain** as the real centres of energy: to transform any organisation, transform its problems.
 > - **The 4D Consequence Test:** remove the problem a role is working on — if no real 4D harm follows, that work is not consequential.
