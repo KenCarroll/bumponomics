@@ -82,7 +82,7 @@ Civic pilots are one thing; commercial survival is another. Picture a **30-perso
 | **Meso**<br>*(Enterprise)* | **Failing Local Retailer:** E-commerce competition drains footfall and cash flow. | Pivot spare storefront hours into paid local community workshops. | Rapid workshop demand creates retail scheduling and local zoning clashes. |
 | **Macro**<br>*(Societal)* | **Regional Carbon Emissions:** Rising industrial emissions overshoot ecological boundaries. | Launch a regional cap-and-trade network with verified ceilings. | Cross-border carbon tariff disputes with high-emission trading partners. |
 
-*Explore nine full cross-scale landscapes on **[the BUMPS® Platform (Why BUMPS)](https://www.bumps.app/why-bumps)**.*
+*Explore all nine cross-scale landscapes in **[Illustrative Landscapes Across Scales](/scenarios)**.*
 
 > [!IMPORTANT] Key Takeaways
 > - Every mechanism in BUMPONOMICS connects in a single 6-week loop — from corroborated 4D harm to verified **+GIVE** review.
