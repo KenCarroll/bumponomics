@@ -68,18 +68,46 @@ Every economic theory rests on underlying assumptions — most leave them hidden
 ### II. Why We Get Stuck — And What Changes Reality
 5. **In Noisy Environments, Humans Easily Miss — or Focus on the Wrong — Problems:** Whether noise is accidental or deliberately manufactured to capture attention and sow doubt, finite focus, habit, slow change, and congested environments drown out real signals. Just as **Daniel Simons and Christopher Chabris's** *"Invisible Gorilla"* experiment (1999) showed that viewers intent on counting basketball passes routinely miss a gorilla walking right across the scene (*inattentional blindness*), societies fixated on loud, immediate metrics easily miss deeper, compounding problems until they erupt. Surfacing and filtering real signals early is therefore essential — provided it stays open to multiple perspectives so the filter itself does not become the next blindfold.
 6. **Everyday Society Lacks a Shared Cross-Domain Translation Layer & Visual Map for Problems:** While specialist diagramming tools exist, everyday disciplines still trap problems inside siloed dialects — *symptoms* in medicine, *bugs* in engineering, *disputes* in law, *externalities* in economics, *risks* in management. Without a simple, shared translation layer and visual map across fields, different professions and communities struggle to see or coordinate around the same connected reality together without erasing their own local ways of knowing.
-7. **Making Problems Visible Changes Power Dynamics — When People Can Act:** Entrenched power often depends on keeping real problems — and who actually pays for them — out of sight. Visibility alone is not enough, and can put people who speak up at risk. Yet when those affected can see a problem clearly *and* have real ways to act on it — by organising together, walking away, withholding support, or enforcing shared rules — the balance of power shifts.
+7. **Making Problems Visible Shifts Power to Those With the Problems:** Entrenched power often depends on keeping real problems — and who actually pays for them — out of sight. Visibility alone is not enough, and can put people who speak up at risk. Yet when those affected can see a problem clearly *and* have real ways to act on it — by organising together, walking away, withholding support, or enforcing shared rules — power shifts to the people experiencing the problems: **they define the real need, they are the market, and they define the shared problem landscape (BUMPSCAPE™) that businesses, capital, and solutions must answer to.**
 8. **Human Viability Depends on a Rich Living World (`+GIVE`):** The economy sits inside society and the living earth — never above them. Practical tools and infrastructure (from clean water to grids and medicine) expand human life when they reduce waste and support living nature, rather than draining ecosystems at home or pushing that damage onto other regions.
 
 ---
 
-## How This Book Is Structured
+## How This Book Is Structured (A Live SPARRING Graph)
 
-This book practises what it argues. Rather than asserting a framework from the top down, the six Parts themselves follow the **SPARRING** loop — treating **BUMPONOMICS®** as one transparent, falsifiable macro **Action** open to real-world review:
+This book practises what it argues. Rather than asserting a framework from the top down, the six Parts form a single directed **SPARRING** loop — treating **BUMPONOMICS®** itself as one transparent, falsifiable macro **Action** responding to today's economic situations, open to real-world review and direct mapping on **[the BUMPS Platform](https://www.bumps.app)**:
+
+```mermaid
+flowchart TD
+  S["S · Part I: The Economic Situation (GDP Engine, Boundaries & Micro/Meso/Macro Perspectives)"]
+  P["P · Part II: Five Compounding Problems & Evolutionary Limits"]
+  PR["Prior A/R · Part III: 17 Economic Schools & WHO'S R-ARSED Power Dynamics"]
+  A["A · Parts IV & V (5.1–5.2): BUMPONOMICS® Macro Actions (4Ds, SPARRING, TRADE-OFFS, Swarms, Holons, GIVE, HI over AI)"]
+  R["R/R · Part V (5.3–5.4): Hypothesised Results & Falsifiable Review (Balance Sheet & PESTEL)"]
+  ING["ING · Part VI: Worked Example, 90-Day Playbook & Live Iteration"]
+
+  S --> P
+  P --> PR
+  PR --> A
+  A --> R
+  R --> ING
+  ING -.->|"Next loop as reality shifts"| S
+```
 
 1. **Part I — The Economic Situation *(Situations & Perspectives)*:** Examines today's dominant economic system, the accounting boundaries it draws, and the colliding perspectives of Micro, Meso, and Macro actors.
 2. **Part II — Problems as the Engine of Value *(Problems, Trends & Forces)*:** Maps five compounding structural breakdowns, the demographic, technological, and ecological currents reshaping them, and the evolutionary limits of dominant systems.
 3. **Part III — Transforming Economic Theory *(Prior Actions & Results)*:** Audits what seventeen major economic schools have already tried, exposes why broken incentives persist (**WHO'S R-ARSED**), and sets out our **Theory of Change** (*Dissolve to Solve*).
-4. **Part IV — The Operating System of BUMPONOMICS *(Macro Action)*:** Decomposes the economic breakdown into concrete sub-problems — earning each mechanism (*4Ds & Proof-of-Problem, SPARRING, TRADE-OFFS, Compasses & Swarms, and Holon Systems*) against existing real-world alternatives.
-5. **Part V — Measuring Progress *(Results & Review)*:** Establishes **GIVE over GDP** as a distributed viability check, protects Human Sovereignty in an AI economy, and weighs the macro Balance Sheet and **PESTEL** societal implications honestly.
+4. **Part IV — The Operating System of BUMPONOMICS *(Core Macro Actions)*:** Decomposes the economic breakdown into concrete sub-problems — earning each mechanism (*4Ds & Proof-of-Problem, SPARRING, TRADE-OFFS, Compasses & Swarms, and Holon Systems*) against existing real-world alternatives.
+5. **Part V — Measuring Progress *(Viability Actions & Hypothesised Results / Review)*:** Adds **GIVE over GDP** and **Human Sovereignty in an AI Economy** as viability guardrails, then weighs our hypothesised macro Results honestly across the Balance Sheet and **PESTEL** societal outlook.
 6. **Part VI — The Pragmatic Playbook *(Iterate until Negligible Gains)*:** Walks an illustrative everyday problem end-to-end and lays out a concrete 90-day adoption playbook — from a two-minute offline habit on paper to collaborative problem transformation on **[the BUMPS Platform](https://www.bumps.app)**.
+
+### Explicit Directed Edges: Problem → Action → Falsifiable Review
+To keep **BUMPONOMICS** honest and testable against reality, each of Part II's five structural problems maps directly to proposed **BUMPONOMICS** actions and observable signals that would falsify or refine them in real pilots:
+
+| Part II Problem *(Node)* | Targeted BUMPONOMICS® Action *(Edge)* | Falsifiable Review Signal *(What Would Prove Us Wrong)* |
+| :--- | :--- | :--- |
+| **1. Ecological Breach** | **TRADE-OFFS** ecological floors (4.3) + **+GIVE** two-part check (5.1) | Local pilots expand activity while continuing to deplete nature or push damage onto other regions. |
+| **2. Human Bandwidth & Burnout** | **4Ds & Proof-of-Problem** (4.1) + **Negligible Gains** stopping rule (4.2) | Frontline participants burn out from reporting overhead or abandon the loop within 90 days. |
+| **3. Financialisation & Debt Treadmill** | **Problem-Bound Organisations** (4.4) + **Three Funding Pots & Problem Marketplace** (5.3) | Outcome-funded pilots fail to attract capital or trigger Cobra-Effect problem gaming. |
+| **4. Cognitive Automation & AI** | **Human Sovereignty & Large Living Networks** (5.2) | Formally sovereign humans systematically rubber-stamp AI drafts under everyday workloads. |
+| **5. Global Commons Paralysis** | **Holon Systems & BUMPSCAPES™** (4.5) + **Shared-Floor Coalitions** (3.3, 4.4) | Cross-boundary pilots stall in vetocracy or fail to shift incumbent behaviour even when problems are visible. |
