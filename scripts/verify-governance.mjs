@@ -74,11 +74,11 @@ const PROSE_CODE_TOKEN_PATTERNS = [
     reason: 'Strict IP Protection (Invisible Scaffolding): never reference @bumps/ontology in public content or UI components.'
   },
   {
-    pattern: /\b(ONTOLOGY_TIERS|CANONICAL_[A-Z0-9_]+|BUMPSKILL_LENSES|GRAPH_LENS_PROJECTIONS|BUMPS_FIRST_PRINCIPLES|BUMPS_FRACTAL_WORK_MODEL|BUMPS_HOLON_SYSTEM_MODEL)\b/,
+    pattern: /\b(ONTOLOGY_TIERS|CANONICAL_[A-Z0-9_]+|BUMPSKILL_LENSES|GRAPH_LENS_PROJECTIONS|BUMPS_FIRST_PRINCIPLES|BUMPS_FRACTAL_WORK_MODEL|BUMPS_HOLON_SYSTEM_MODEL|BUMPS_BRAND_IDENTITY|SEVERITY_4D_META|DOMAIN_ICONS|ORGANIC_LIFECYCLE_ICONS|FRACTAL_WORK_LEVEL_ICONS|FOUR_D_IMPACT_ICONS)\b/,
     reason: 'Invisible Scaffolding violation: raw ontology export identifier leaked into public content. Keep formal identifiers strictly private.'
   },
   {
-    pattern: /\b(same_for_me|different_for_me|new_for_me|BoundaryJudgement|falsificationCriteria|teaCommitment)\b/,
+    pattern: /\b(same_for_me|different_for_me|new_for_me|BoundaryJudgement|falsificationCriteria|teaCommitment|TemporalSpan|EdgeVector|ObserverSpin|classRole|axisSemantics|containmentIntegrity|maintenanceLoad|placeBoundaryKind|branchState|trajectoryLabel)\b/,
     reason: 'Invisible Scaffolding violation: raw schema/code token leaked into public content. Express in plain economic English.'
   }
 ];
