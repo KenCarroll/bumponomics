@@ -41,7 +41,7 @@ Stress-test every argument across three complementary panels:
 - Verify clean `npm run build` (`0` dead links) and restart `vitepress preview` after every build.
 
 ## Stage 5 — Rights, IP Counsel & Publisher (IPR, Legal & Reader Journey)
-- **Strict IP Protection (Invisible Scaffolding):** Never publish `@bumps/ontology`, raw code identifiers, 56-relation schemas, or downloadable `.ttl`/`.jsonld` files publicly on `www.bumponomics.com`.
+- **Strict IP Protection (Invisible Scaffolding):** Never publish `@bumps/ontology`, raw code identifiers, 58-relation schemas, or downloadable `.ttl`/`.jsonld` files publicly on `www.bumponomics.com`.
 - **Canonical Marks & Legal:** `Bumpconductor B.V.` (with periods), `BUMPS®`, `BUMPONOMICS®`, `BUMPSKILLS™`, `contact@bumpconductor.com`, `CC BY-NC-ND 4.0`.
 - **Dignified Reader Journey:** Keep clean, non-pushy links to **[bumps.app](https://bumps.app)** and **[www.bumpconductor.com](https://www.bumpconductor.com)** on **About**, **Contact**, and **Conclusion & Next Steps**.
 - **5-Journalist Press Review Test:** Before major milestones, test positioning against ***The Economist***, ***Financial Times***, ***The Guardian***, ***Wired***, and ***Harvard Business Review*** to catch acronym fatigue, missing human stories, and soft enforcement claims.
