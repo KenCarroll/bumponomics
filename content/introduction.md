@@ -73,9 +73,9 @@ Every economic theory rests on underlying assumptions — most leave them hidden
 
 ---
 
-## How This Book Is Structured (A Live SPARRING Graph)
+## How This Book Is Structured (Following the SPARRING Loop)
 
-This book practises what it argues. Rather than asserting a framework from the top down, the six Parts form a single directed **SPARRING** loop — treating **BUMPONOMICS®** itself as one transparent, falsifiable macro **Action** responding to today's economic situations, open to real-world review and direct mapping on **[the BUMPS Platform](https://www.bumps.app)**:
+This book practises what it argues. Rather than asserting a framework from the top down, the six Parts follow the **SPARRING** loop — treating **BUMPONOMICS®** itself as one transparent, falsifiable macro **Action** responding to today's economic situations, open to real-world review:
 
 ```mermaid
 flowchart TD
@@ -111,3 +111,6 @@ To keep **BUMPONOMICS** honest and testable against reality, each of Part II's f
 | **3. Financialisation & Debt Treadmill** | **Problem-Bound Organisations** (4.4) + **Three Funding Pots & Problem Marketplace** (5.3) | Outcome-funded pilots fail to attract capital or trigger Cobra-Effect problem gaming. |
 | **4. Cognitive Automation & AI** | **Human Sovereignty & Large Living Networks** (5.2) | Formally sovereign humans systematically rubber-stamp AI drafts under everyday workloads. |
 | **5. Global Commons Paralysis** | **Holon Systems & BUMPSCAPES™** (4.5) + **Shared-Floor Coalitions** (3.3, 4.4) | Cross-boundary pilots stall in vetocracy or fail to shift incumbent behaviour even when problems are visible. |
+
+> [!NOTE] Living 2D/3D Directed Graph — Coming Soon
+> Once the full multi-chapter book graph is ingested into **[the BUMPS Platform](https://www.bumps.app)**, interactive 2D/3D directed **BUMPSCAPE™** views of *BUMPONOMICS®* will be published in a dedicated companion Appendix.
