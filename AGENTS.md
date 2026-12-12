@@ -47,6 +47,15 @@
 - **Rule 37 — Ephemeral Prompt Lifecycle & Scratchpad-First Verification Gate**: Before outputting any cross-repo prompt, draft to `scratch/temp_prompt.md`, verify with `npm run prompt:verify scratch/temp_prompt.md` (100/100), embed literal terminal proof, clean up the scratchpad, and wrap in a 4-backtick block.
 - **Incremental Editorial Passes & Multi-School Economist Gate**: Build one Part at a time. Before presenting any drafted Part or flagship page to the author, run the **6-School Adversarial Economist Review Panel** (Neoclassical, Keynesian, Austrian/Complexity, Institutional/Ostrom, Ecological, Behavioural) and the **60-Second Recall Test** defined in [AUTHORING_PROCESS.md](./AUTHORING_PROCESS.md) and `.agents/skills/bumponomics-authoring/SKILL.md`.
 
+> [!CAUTION]
+> **Rule 42 — Mandatory Tracked Audit Findings Ledger & Zero-Remainder Resolution Invariant**:
+> Whenever the user requests an audit, review, or assessment of code, architecture, tests, or a situation:
+>
+> 1. **Mandatory Unique Tracked Identifier for Every Finding**: Every single issue, defect, gap, or polish item discovered (P0–P4) MUST be assigned a unique, persistent tracked identifier (e.g., `AUD-YYYY-MM-DD-001`, `AUD-YYYY-MM-DD-002`, ...) in a structured **Tracked Findings Ledger** (`ID | Priority | Scope | Baseline Count | Status | Verification Proof`). No finding may be buried in prose without an ID.
+> 2. **Mandatory End-to-End Resolution (Zero-Remainder Gate)**: Whenever remediation is executed, every tracked ID MUST be driven to a verified terminal state: `CLOSED (verified count = 0)` or `BLOCKED_EXTERNAL` (strictly for Rule 40 cross-repo items with a 100/100 handoff brief citing the exact IDs, or explicit written user deferral).
+> 3. **Prohibition of Representative Sampling ("Top Offenders")**: Fixing only a subset of a multi-file finding (e.g., 6 of 133 files) MUST keep that tracked ID marked `PARTIAL (<N> remaining)`, NEVER `CLOSED` or `DONE`. Use deterministic codemods or parallel subagents to drive high-count IDs to `0`.
+> 4. **Mandatory Before/After Count Proof & Anti-Premature-Done Law**: Agents are strictly prohibited from claiming "everything is done" while ANY in-repo tracked ID is `OPEN` or `PARTIAL`. The final Rule 28 verification block MUST list every tracked ID with literal terminal `before → after` count proof (`after = 0` for all `CLOSED` items).
+
 ---
 
 ## 6. Canonical Book Architecture (Economic Theory Edition)
