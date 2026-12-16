@@ -139,7 +139,7 @@ function hasActiveChild(items) {
             fetchpriority="high"
           />
           <figcaption>
-            From the kitchen table to the boardroom to the planet — how do we turn the problems before us into stepping stones forward?
+            From the kitchen table to the boardroom to the planet — how do we turn our problems into stepping stones for progress?
           </figcaption>
         </figure>
       </div>
