@@ -76,13 +76,16 @@ Think of it like **MPEG motion video** rendered as **vertical 3D planes over tim
 
 ### Exploring Multi-Participant Bumps: DEBASE & Sights
 
-Because every bump involves multiple observers standing at different angles, exploring a landscape well requires looking beyond your own view — testing **my-sight** alongside **blind-sight** (what you cannot see), **insight** (internal dynamics), **hindsight** (historical strata), **foresight** (emerging bumps), **oversight** (system-wide boundaries), and **near-sight** (immediate local pressure). When engaging other stakeholders, a simple discipline — **DEBASE** — keeps inquiry grounded in reality:
-* **D — Detach** temporarily from your own position and assumptions.
-* **E — Explore** the bump from the other participant's vantage point.
-* **B — Behaviours:** Observe what they actually do, not just what they say.
-* **A — Attitudes:** Notice their stances, fears, and posture toward change.
-* **S — Sense-Making:** Recognise that other participants may have different — or missing — senses, literally seeing and feeling the same situation differently.
-* **E — Experiences & Expectations:** Understand where they have come from and where they are trying to go.
+Because every bump involves multiple observers standing at different angles, exploring a landscape well requires looking beyond your own view — testing **my-sight** alongside **blind-sight** (what you cannot see), **insight** (internal dynamics), **hindsight** (historical strata), **foresight** (emerging bumps), **oversight** (system-wide boundaries), and **near-sight** (immediate local pressure).
+
+When engaging other stakeholders, **DEBASE** provides a two-stage discipline — stepping down off your own base (**DE**) to explore the human **BASE** of the other people involved:
+* **DE — Detach:** Step back from your own position, assumptions, and interpretations; recognise your view is only one lens.
+* **B — Behaviours:** Observe what they actually do, their habits, and how they interact.
+* **A — Attitudes:** Explore what they think, believe, feel, and value.
+* **S — Senses:** Recognise how they physically sense and make sense of the world — including sensory or processing differences (such as colour blindness, deafness, or synaesthesia) that make their perceived reality genuinely different from yours.
+* **E — Experiences & Expectations:** Understand where they have come from and what they hope to achieve or avoid.
+
+Three guardrails keep DEBASE grounded: **understanding is not agreement**, **empathy is not acceptance**, and the goal is **mutual understanding well enough to make better moves together — not necessarily consensus**.
 
 **Protecting Local Know-How & Culture:** Political scientist **James C. Scott** (*Seeing Like a State*, 1998) warned that top-down maps fail when they crush *mētis* — practical, spoken, local know-how. **BUMPONOMICS** therefore acts only as a translator between scales, never replacing local know-how, oral rules, or kinship and gift traditions inside their own community.
 
