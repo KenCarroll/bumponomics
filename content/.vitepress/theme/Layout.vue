@@ -129,6 +129,21 @@ function hasActiveChild(items) {
     <template #nav-bar-content-after>
       <UserAuthButton @open-bookmarks="openRightDrawer('bookmarks')" />
     </template>
+    <template #home-hero-before>
+      <div class="home-top-bumpscape-band">
+        <figure class="home-top-bumpscape">
+          <img
+            src="/images/homepage-bumpscape.jpg"
+            alt="Editorial pen-and-ink and royal-blue watercolour illustration showing personal and business hills (Education, Health, Family, Employment, Business) above a broad Solutionism base, scaling into Macro mountain peaks (Clean Water, Polarisation, Demographics, Energy Security, Wars, Climate Change, AI, Food Security, Inequality) beneath a colossal Human Relationship with Nature massif opening into The Horizon of Possibility, with people walking along a royal-blue dashed pathway towards a sunlit green valley."
+            loading="eager"
+            fetchpriority="high"
+          />
+          <figcaption>
+            From the kitchen table to the boardroom to the planet — how do we turn the problems before us into stepping stones forward?
+          </figcaption>
+        </figure>
+      </div>
+    </template>
     <template #home-hero-actions-after>
       <div v-if="theme.bookMeta" class="hero-edition-bar">
         <span>{{ theme.bookMeta.edition }}</span>

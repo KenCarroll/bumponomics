@@ -39,8 +39,10 @@
 ## 5. Quality, Verification & Dev Process Gates
 - **Strict Private Ontology Guard (Invisible Scaffolding)**: Never publish `@bumps/ontology`, raw code identifiers, or W3C `.ttl`/`.jsonld` files into `content/` or `content/public/` (mechanically enforced by `npm run test:governance`).
 - **Automated Governance Linting**: All content and code must pass `npm run test:governance` before staging or committing.
-- **Rule 8 — Mandatory Empirical Verification & Preview Hygiene**:
+- **Rule 8 — Mandatory Empirical Visual Proof & Preview Hygiene**:
   - Verify changes with a clean production build (`npm run build`).
+  - **Mandatory Pre-Edit Skills for UI/Layout Changes:** Before editing ANY landing page, hero, CSS, or Vue layout component, agents MUST read both `visitor-to-member-conversion` and `modern-web-guidance` skills and align all page sections to a single shared container width token (`--bumps-home-max`).
+  - **Mandatory Visual & DOM Geometry Gate:** Never present or deploy ANY CSS/layout change based on `npm run build` alone. Always capture and visually inspect live Chrome DevTools screenshots AND run a DOM bounding-box audit (`0` element/text overlaps, `scrollWidth <= innerWidth`, matched left/right container rail coordinates across sections) at desktop (`1440x768`) and mobile (`375x812`).
   - **Preview Server Hygiene**: `vitepress preview` caches hashed asset manifests in memory at startup — ALWAYS restart the preview process after `npm run build` (or use `npm run preview` dev mode) so newly hashed CSS/JS assets never 404.
   - **Chrome DevTools Tab Hygiene**: Run viewport emulation (`375x812`, `980x768`, `1440x700`) in an isolated tab/context, or explicitly clear `emulate` on any user tab before finishing.
 - **Rule 9 — Process Hygiene & Resource Protection**: Run `pkill -f "vue-tsc" || true` before and after test/build tasks, and never leave orphaned background worker processes.

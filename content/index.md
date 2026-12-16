@@ -18,18 +18,6 @@ hero:
 
 <div class="landing-sections">
 
-<figure class="homepage-bumpscape-figure">
-  <img
-    src="/images/homepage-bumpscape.jpg"
-    alt="Editorial pen-and-ink and royal-blue watercolour illustration of a Living BUMPSCAPE showing smaller foreground personal and business hills (Education, Health, Family, Employment, Business) above a broad Solutionism base, scaling into midground and Macro mountain peaks (Clean Water, Polarisation, Demographics, Energy Security, Wars, Climate Change, AI, Food Security, Inequality) beneath a colossal Human Relationship with Nature massif dissolving into the Fog of the Future, with a single dashed royal-blue pathway and small groups of people walking towards a sunlit green valley."
-    loading="eager"
-    fetchpriority="high"
-  />
-  <figcaption>
-    <strong>A Living BUMPSCAPE™</strong> — connecting everyday personal and business problems to planetary tipping points so we can navigate forward together.
-  </figcaption>
-</figure>
-
 <section class="shift-section">
   <div class="section-eyebrow">TOWARDS A VIABLE ECONOMY</div>
   <h2 class="section-heading">What makes an economic system viable over the long run?</h2>
@@ -114,9 +102,63 @@ hero:
 </div>
 
 <style>
+:root {
+  --bumps-home-max: 1080px;
+}
+
+.home-top-bumpscape-band {
+  width: 100%;
+  padding: calc(var(--vp-nav-height) + var(--vp-layout-top-height, 0px) + 16px) 24px 0;
+  box-sizing: border-box;
+}
+
+@media (min-width: 640px) {
+  .home-top-bumpscape-band {
+    padding-inline: 48px;
+  }
+}
+
+@media (min-width: 960px) {
+  .home-top-bumpscape-band {
+    padding-inline: 64px;
+  }
+}
+
+.home-top-bumpscape {
+  width: 100%;
+  max-width: var(--bumps-home-max);
+  margin: 0 auto;
+  padding: 0;
+  border: none;
+  background: transparent;
+  box-sizing: border-box;
+}
+
+.home-top-bumpscape img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.dark .home-top-bumpscape img {
+  filter: brightness(0.94);
+  border-radius: 8px;
+}
+
+.home-top-bumpscape figcaption {
+  padding: 0.7rem 0.5rem 0;
+  font-size: clamp(0.95rem, 1.5vw, 1.08rem);
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--vp-c-text-1);
+  text-align: center;
+}
+
 .VPHero {
-  padding-top: calc(var(--vp-nav-height) + var(--vp-layout-top-height, 0px) + 22px) !important;
-  padding-bottom: 12px !important;
+  margin-top: 0 !important;
+  padding-top: 20px !important;
+  padding-bottom: 24px !important;
   text-align: center;
 }
 
@@ -138,6 +180,10 @@ hero:
 
 .VPHero .actions {
   justify-content: center;
+}
+
+.hero-edition-bar {
+  justify-content: center !important;
 }
 
 .hero-inline-link {
@@ -174,56 +220,10 @@ hero:
 
 .landing-sections {
   width: 100%;
-  max-width: 1080px;
+  max-width: var(--bumps-home-max);
   margin: 0 auto;
   padding: 0 0 3.5rem;
   box-sizing: border-box;
-}
-
-.homepage-bumpscape-figure {
-  max-width: 960px;
-  margin: 0.25rem auto 2.25rem;
-  padding: 0;
-  border: none;
-  background: transparent;
-  box-shadow: none;
-}
-
-.homepage-bumpscape-figure img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 4px;
-}
-
-.dark .homepage-bumpscape-figure img {
-  filter: brightness(0.94);
-  border-radius: 8px;
-}
-
-.homepage-bumpscape-figure figcaption {
-  padding: 0.65rem 1rem 0;
-  font-size: 0.94rem;
-  line-height: 1.5;
-  color: var(--vp-c-text-1);
-  border-top: none;
-  text-align: center;
-}
-
-.homepage-bumpscape-figure figcaption strong {
-  color: var(--vp-c-brand-1);
-}
-
-@media (max-width: 639px) {
-  .homepage-bumpscape-figure {
-    margin: 0.25rem auto 1.5rem;
-  }
-
-  .homepage-bumpscape-figure figcaption {
-    padding: 0.55rem 0.25rem 0;
-    font-size: 0.86rem;
-    text-align: left;
-  }
 }
 
 .shift-section {
@@ -539,8 +539,15 @@ hero:
 }
 
 @media (max-width: 639px) {
+  .home-top-bumpscape-band {
+    padding-top: calc(var(--vp-nav-height) + var(--vp-layout-top-height, 0px) + 12px);
+    padding-inline: 24px;
+  }
+  .home-top-bumpscape figcaption {
+    font-size: 0.88rem;
+  }
   .VPHero {
-    padding-top: calc(var(--vp-nav-height) + var(--vp-layout-top-height, 0px) + 20px) !important;
+    padding-top: 14px !important;
   }
   .VPHero .image {
     margin: 0 auto 12px !important;
