@@ -60,7 +60,7 @@ To keep market prices fast while making hidden costs impossible to ignore, **BUM
 | **OFFS** | <BumpsIcon name="fairness" :size="16" /> **F — Fairness** | Multi-party equity across self, others, shared systems, and living ecosystems. |
 | **OFFS** | <BumpsIcon name="stateOfBeing" :size="16" /> **S — States-of-Beings** | Lived health, safety, dignity, institutional trust, and vitality. |
 
-Notice where money sits: **inside Resources** — vital and fast, yet no longer allowed to masquerade as the entire ledger. When two legitimate **OFFS** clash (like affordable housing versus local habitat), a strict priority rule applies: hard ecological limits and *Demise* risks are non-negotiable (two *Demise* risks require democratic or trustee rulings). Above those hard floors, local Compasses and open multi-party pricing decide.
+Notice where money sits: **inside Resources** — vital and fast, never the whole ledger. And **no one faces one problem at a time**: households, teams, and institutions distribute finite **TRADE** across a **portfolio of simultaneous bumps**, creating real opportunity cost. When two **OFFS** clash (like housing versus habitat), hard ecological limits and *Demise* risks are non-negotiable (competing *Demise* risks require democratic or trustee rulings); above those floors, local Compasses and open pricing decide.
 
 ---
 

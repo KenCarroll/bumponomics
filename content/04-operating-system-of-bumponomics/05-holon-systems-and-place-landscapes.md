@@ -52,9 +52,13 @@ flowchart LR
 
 When interacting parts produce emergent dynamics — debt spirals, supply-chain bottlenecks, or tragedies of the commons (**Garrett Hardin**, 1968) — zooming across holon scales lets participants diagnose the structural loop rather than scapegoating individuals.
 
-Drawing on evolutionary biologist **Sewall Wright's** *fitness landscapes* (1932) and complexity scientist **Stuart Kauffman's** *adjacent possible* (2000), **BUMPONOMICS** anchors real-world breakdowns in geographic **BUMPSCAPES™** (privacy-preserving spatial landscapes weighted by 4D severity) and **Bumpstrata™** (layered causal views across scale and time).
+Drawing on evolutionary biologist **Sewall Wright's** *fitness landscapes* (1932) and complexity scientist **Stuart Kauffman's** *adjacent possible* (2000), **BUMPONOMICS** abstracts messy obstacles into a shared, visualizable building block — a **Visual Bump** (or **BUMPS-Berg**) — and composes connected bumps into geographic **BUMPSCAPES™** (privacy-preserving spatial landscapes weighted by 4D severity) and **Bumpstrata™** (historical layers of response across scale and time).
 
-Like the ancient parable of the **blind men and the elephant** — replacing the elephant with a living visual *bump* — viewing problems as contours, ridges, and shared roots immediately triggers questions flat spreadsheets never ask: ***how did this form and why, who is forming it, what is inside it, what sits outside its boundary, and what do we do about it?*** Seeing the wider topography exposes deceptive local optima (progress traps) before societies exhaust themselves climbing dead ends — and shows how transforming a problem reshapes the landscape itself, expanding the adjacent possible (**+GIVE**) for everyone.
+Where the conventional **Systems Iceberg** hides mindsets passively *inside* an underwater pyramid, a **Visual Bump** replaces the invisible *"elephant in the room"* with a living piece of terrain — and **places mindsets and perspectives outside on the real human participants** viewing it from different angles. Every bump is formed by **Participants** and **Parts** mixed by **Dynamics** (internal and external forces, events, and structures), partitioned into *inside* versus *outside* by each observer's subjective **Boundary**.
+
+Looking at a problem as contours, ridges, and shared roots immediately triggers the full **`5W+H`** inquiry that flat spreadsheets miss: ***Who** is forming or affected by it (and who sees no problem)? **What** sits inside versus outside its boundary, and what do we do? **Where** does it sit across places and Spaces? **When** did it form? **Why** is it a gap against our Compass? And **How** did it form and how do we transform it?* Seeing the wider topography exposes deceptive local optima (progress traps) before societies exhaust themselves climbing dead ends — expanding the adjacent possible (**+GIVE**) for everyone.
+
+To keep complex landscapes workable, participants partition connected bumps into observer-drawn **Spaces** — a practical *separation of concerns* across real-world places, businesses, industries, disciplines, families, or communities. Each **Space** acts as a living **marketplace** where a bump's multi-dimensional value — the number of affected people alongside the Time, Money, Attention, Energy, and ecological stakes involved — signals what most warrants collective action.
 
 <figure class="editorial-figure">
   <img src="/images/visual-bump-anatomy.jpg" alt="Editorial cutaway illustration titled The Visual Bump — A Building Block for Problematic Situations, showing External Forces & Events, a porous Boundary, internal Patterns & Behaviour and Structure & Internal Forces, underground Foundations & Shared Roots linking to a neighbouring bump, three observers casting Perspective cones, and five diagnostic questions." loading="lazy" />
@@ -66,7 +70,19 @@ Like the ancient parable of the **blind men and the elephant** — replacing the
   <figcaption>A living <strong>BUMPSCAPE</strong>: diverse participants view different slices of the same interconnected terrain — turning fragmented perspectives into shared situational awareness.</figcaption>
 </figure>
 
-Just as geological strata record how landscapes formed over millennia, **Bumpstrata** visualises how successive generations of human actions and built solutions stack on top of one another — revealing how yesterday's solution buffers became today's stuck situations (Chapter 2.3). Inside **[the BUMPS® Platform](https://www.bumps.app)**, paired with quarantined AI historical analysis, communities and researchers can generate **hypothesised causal SPARRING loops across human historical journeys** — always subject to living human and empirical scrutiny.
+Just as geological *strata* (plural of *stratum*) record how landscapes formed over millennia, **Bumpstrata** represents the distinct, repeating historical layers of **SPARRING** — *Situations → Problems → Actions (including actions that generate Solutions) → Results → Review & Reflection* — stacked continuously across Micro, Meso, and Macro scales.
+
+Think of it like **MPEG motion video** rendered as **vertical 3D planes over time**: periodic **keyframes** (*I-Frames*) capture a complete snapshot of the problem landscape at a pivotal moment, while **motion vectors** record the actions and solutions that deform the terrain from one plane to the next across each historical epoch (*GOP*), revealing how yesterday's solution buffers became today's stuck situations (Chapter 2.3). Inside **[the BUMPS® Platform](https://www.bumps.app)**, paired with quarantined AI historical analysis, communities and researchers can generate **hypothesised causal SPARRING loops across human historical journeys** — always subject to living human and empirical scrutiny.
+
+### Exploring Multi-Participant Bumps: DEBASE & Sights
+
+Because every bump involves multiple observers standing at different angles, exploring a landscape well requires looking beyond your own view — testing **my-sight** alongside **blind-sight** (what you cannot see), **insight** (internal dynamics), **hindsight** (historical strata), **foresight** (emerging bumps), **oversight** (system-wide boundaries), and **near-sight** (immediate local pressure). When engaging other stakeholders, a simple discipline — **DEBASE** — keeps inquiry grounded in reality:
+* **D — Detach** temporarily from your own position and assumptions.
+* **E — Explore** the bump from the other participant's vantage point.
+* **B — Behaviours:** Observe what they actually do, not just what they say.
+* **A — Attitudes:** Notice their stances, fears, and posture toward change.
+* **S — Sense-Making:** Recognise that other participants may have different — or missing — senses, literally seeing and feeling the same situation differently.
+* **E — Experiences & Expectations:** Understand where they have come from and where they are trying to go.
 
 **Protecting Local Know-How & Culture:** Political scientist **James C. Scott** (*Seeing Like a State*, 1998) warned that top-down maps fail when they crush *mētis* — practical, spoken, local know-how. **BUMPONOMICS** therefore acts only as a translator between scales, never replacing local know-how, oral rules, or kinship and gift traditions inside their own community.
 

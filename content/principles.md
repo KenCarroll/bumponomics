@@ -18,8 +18,8 @@ To stay honest and usable in complex reality, **BUMPONOMICS®** separates three 
 
 ### I. Hard Limits of Reality
 1. **The Economy Lives Inside Nature, Never Above It:** Hard ecological limits cannot be negotiated away or shifted indefinitely onto other regions.
-2. **Human Attention & Energy Are Finite:** People only act reliably on problems that are visible, accessible, and within their circle of control and influence.
-3. **Every Action Creates the Next Problem:** Living systems never reach a problem-free end state; progress means shifting from severe, irreversible harm towards better, more manageable problems.
+2. **Human Attention & Energy Are Finite:** People always distribute finite **TRADE-OFFS** across multiple simultaneous bumps, and only act reliably on problems that are visible, accessible, and within their circle of control and influence.
+3. **Every Action Creates the Next Problem:** There is never just one isolated bump; every action shifts energy across shared roots and adds a new layer to **Bumpstrata™**, so progress means shifting from severe, irreversible harm towards better, more manageable problems.
 
 ### II. Hard Realities of Value & Power
 4. **No Problems, No Business — No Problems, No Progress:** Organisations, markets, and institutions endure only while the problems they serve remain live.

@@ -7,6 +7,8 @@ title: "2.2 What a Problem Actually Is"
 
 Problems are not minor annoyances to brush aside. They are basic to living systems — real gaps, unmet needs, hard natural limits, and stuck situations waiting to change.
 
+At the most basic level, a problem forms whenever you are trying to get somewhere — or something is pushing you away from safety — creating a real **gap** between where you are (or what you sense and predict) and where you need to be. In neuroscience, **Karl Friston's** *Free Energy Principle* (2010) describes living organisms in much the same way: biological systems stay viable by continuously sensing and reducing the gap between what they expect and what reality delivers.
+
 The English word *problem* traces back to the Ancient Greek **próblēma** (*πρόβλημα*), combining *pro-* ("forward") and *ballein* ("to throw") — literally **"something thrown out in front of you."**
 
 In nature, living organisms do not treat environmental strain as a mistake. A tree does not treat the wind as a design flaw; it uses the wind's physical pull to grow deeper roots and stronger wood. Human societies obey the same law:
@@ -28,7 +30,9 @@ Most people can describe their job title, their processes, or the products they 
 
 ---
 
-## Problems vs. Challenges: Why Language Matters
+## Problems, Many Names & "I See No Problem"
+
+Stand ten people around the exact same problematic situation and they will rarely call it the same thing. Depending on where each person stands, they will name it a *struggle, obstacle, difficulty, dilemma, risk, crisis, mess, predicament, issue, challenge,* or even an *opportunity* — while someone insulated from its impact may look straight at it and genuinely say: ***"I see no problem."***
 
 Modern corporate culture often softens the word *problem* into *"challenge"*. That habit blurs a critical distinction in **framing** and **consequence**:
 
@@ -40,6 +44,15 @@ Consider climbing a mountain. For most people, climbing a mountain is a **challe
 Why do so many individuals and organisations still reach for the word *"challenge"*? Because polite language hides all sorts of bad behaviour. Mention **problems**, and a room quickly turns uncomfortable — **because real problems demand honesty**, opening a line of questioning that cuts to the real meaning of things and often leads straight to uncomfortable truths.
 
 The practical test is simple: ***What happens to you, your organisation, or your environment if this is left unaddressed?*** If the answer is real harm or decline, call it a problem.
+
+### There Is Never Just One Problem
+
+Just as importantly, **problems never stand alone**. Every problematic situation exists inside a living **system of connected problems**: an earlier breakdown or past "fix" gave rise to today's bump, and transforming today's bump will shift energy through shared roots to shape tomorrow's terrain. Pushing down one visible symptom in isolation rarely removes the strain — it merely pushes that energy underground until a new bump rises in a neighbouring system.
+
+<figure class="editorial-figure">
+  <img src="/images/system-of-bumps.jpg" alt="Editorial illustration titled A System of Bumps — Interconnected Problems in Motion, showing overlapping System A, System B, and System C boundaries, an Isolated Fix pushing one bump down while energy shifts through underground Shared Roots so a New Bump Rises in System C." loading="lazy" />
+  <figcaption><strong>A System of Bumps:</strong> no problem stands alone. Pushing down one bump with an isolated fix shifts energy through shared roots — raising a new bump in an overlapping system.</figcaption>
+</figure>
 
 ---
 
