@@ -97,7 +97,7 @@
       <div class="state-pill state-survive">
         <span class="state-dot dot-survive"></span>
         <div>
-          <strong>2. Survive:</strong> Baseline stability and managing immediate friction. Growth remains flat.
+          <strong>2. Survive:</strong> Baseline stability and managing immediate strain. Growth remains flat.
         </div>
       </div>
       <div class="state-pill state-thrive">
@@ -115,7 +115,7 @@
       <div class="state-pill state-demise">
         <span class="state-dot dot-demise"></span>
         <div>
-          <strong>5. Demise:</strong> Decay phase where accumulated friction goes unresolved and momentum turns negative.
+          <strong>5. Demise:</strong> Decay phase where accumulated strain goes unresolved and momentum turns negative.
         </div>
       </div>
       <div class="state-pill state-die">

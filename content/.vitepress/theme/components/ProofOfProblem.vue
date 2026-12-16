@@ -57,7 +57,7 @@
 
     <div class="pop-footer">
       <span class="pop-rule-tag">The Zero-Noise Rule</span>
-      <p class="pop-footer-text">If an issue exhibits <strong>zero Disadvantage, zero Dysfunction, and zero Demise</strong>, it is cosmetic preference or friction noise—not a problem worth allocating capital, attention, or swarms to solve.</p>
+      <p class="pop-footer-text">If an issue exhibits <strong>zero Disadvantage, zero Dysfunction, and zero Demise</strong>, it is cosmetic preference or everyday noise—not a problem worth allocating capital, attention, or swarms to solve.</p>
     </div>
   </div>
 </template>
