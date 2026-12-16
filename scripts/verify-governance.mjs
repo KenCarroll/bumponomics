@@ -277,6 +277,7 @@ for (const govRel of ['.agents/AGENTS.md', 'AGENTS.md']) {
     'Clause 42.5 — Atomic One-ID-Per-Finding Law',
     'Clause 42.6 — Mandatory QA Root-Cause Ledger',
     'Clause 42.7 — Mandatory Done vs. Not-Done Completeness Disclosure Law',
+  'Clause 42.8 — No Silent Workarounds',
   ]) {
     if (!govTxt.includes(clause)) {
       console.error(`❌ [RULE 42 DRIFT] ${govRel} is missing "${clause}".\n`);
