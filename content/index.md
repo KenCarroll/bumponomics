@@ -147,10 +147,12 @@ hero:
 }
 
 .home-top-bumpscape figcaption {
-  padding: 0.7rem 0.5rem 0;
-  font-size: clamp(0.95rem, 1.5vw, 1.08rem);
+  padding: 0.75rem 0.5rem 0;
+  font-family: var(--bumps-font-display);
+  font-style: italic;
+  font-size: clamp(1.02rem, 1.65vw, 1.2rem);
   font-weight: 500;
-  line-height: 1.5;
+  line-height: 1.45;
   color: var(--vp-c-text-1);
   text-align: center;
 }
@@ -178,6 +180,25 @@ hero:
   margin-right: auto;
 }
 
+.VPHero .name {
+  font-size: clamp(2.1rem, 4.6vw, 3.35rem) !important;
+  line-height: 1.08 !important;
+  font-weight: 700 !important;
+}
+
+.VPHero .text {
+  font-size: clamp(1.45rem, 3vw, 2.35rem) !important;
+  line-height: 1.18 !important;
+  font-weight: 600 !important;
+  margin-top: 0.25rem !important;
+}
+
+.VPHero .tagline {
+  font-size: var(--bumps-type-lead) !important;
+  line-height: 1.6 !important;
+  max-width: 660px !important;
+}
+
 .VPHero .actions {
   justify-content: center;
 }
@@ -197,21 +218,14 @@ hero:
   color: var(--vp-c-brand-2);
 }
 
-@media (min-width: 960px) {
-  .VPHero .image-src {
-    max-width: min(260px, 100%) !important;
-    max-height: min(260px, 100%) !important;
-  }
-}
-
 .VPHero .actions {
-  padding-top: 24px !important;
+  padding-top: 22px !important;
 }
 
 .VPHero .action .VPButton {
   padding: 0 24px !important;
   line-height: 44px !important;
-  font-size: 0.98rem !important;
+  font-size: var(--bumps-type-base) !important;
 }
 
 .VPHome .vp-doc {
@@ -231,23 +245,24 @@ hero:
 }
 
 .section-eyebrow {
-  font-size: 0.78rem;
+  font-size: var(--bumps-type-xs);
   font-weight: 700;
   letter-spacing: 0.08em;
   color: var(--vp-c-brand-1);
   margin-bottom: 0.5rem;
 }
 
+.vp-doc .section-heading,
 .section-heading {
-  font-size: clamp(1.5rem, 3vw, 2rem);
-  line-height: 1.25;
+  font-size: var(--bumps-type-h2);
+  line-height: 1.22;
   margin: 0 0 0.75rem !important;
   border-top: none !important;
   padding-top: 0 !important;
 }
 
 .section-lead {
-  font-size: 1.05rem;
+  font-size: var(--bumps-type-lead);
   line-height: 1.65;
   color: var(--vp-c-text-2);
   max-width: 740px;
@@ -272,7 +287,7 @@ hero:
 .shift-header {
   background: var(--vp-c-bg-soft);
   border-bottom: 1px solid var(--vp-c-divider);
-  font-size: 0.8rem;
+  font-size: var(--bumps-type-xs);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -344,23 +359,24 @@ hero:
 }
 
 .inversion-num {
-  font-size: 0.75rem;
+  font-size: var(--bumps-type-xs);
   font-weight: 700;
   letter-spacing: 0.08em;
   color: var(--vp-c-text-3);
 }
 
 .inversion-card h3 {
+  font-family: var(--bumps-font-display);
   margin: 0 0 0.45rem !important;
-  font-size: 1.05rem;
+  font-size: var(--bumps-type-h3);
   line-height: 1.3;
   color: var(--vp-c-text-1);
 }
 
 .inversion-card p {
   margin: 0;
-  font-size: 0.92rem;
-  line-height: 1.55;
+  font-size: var(--bumps-type-base);
+  line-height: 1.58;
   color: var(--vp-c-text-2);
 }
 
@@ -389,7 +405,7 @@ hero:
 }
 
 .hiai-eyebrow {
-  font-size: 0.74rem;
+  font-size: var(--bumps-type-xs);
   font-weight: 700;
   letter-spacing: 0.08em;
   color: var(--vp-c-brand-1);
@@ -397,15 +413,16 @@ hero:
 }
 
 .hiai-content h3 {
+  font-family: var(--bumps-font-display);
   margin: 0 0 0.45rem !important;
-  font-size: 1.08rem;
+  font-size: var(--bumps-type-h3);
   line-height: 1.3;
   color: var(--vp-c-text-1);
 }
 
 .hiai-content p {
   margin: 0;
-  font-size: 0.93rem;
+  font-size: var(--bumps-type-base);
   line-height: 1.6;
   color: var(--vp-c-text-2);
 }
@@ -461,7 +478,7 @@ hero:
   height: 42px;
   padding: 0 22px;
   border-radius: 21px;
-  font-size: 0.94rem;
+  font-size: var(--bumps-type-base);
   font-weight: 600;
   text-decoration: none !important;
   transition: color 0.2s, background-color 0.2s, border-color 0.2s;
@@ -525,7 +542,7 @@ hero:
 
   .mobile-label {
     display: block;
-    font-size: 0.72rem;
+    font-size: var(--bumps-type-xs);
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.06em;
@@ -544,30 +561,10 @@ hero:
     padding-inline: 24px;
   }
   .home-top-bumpscape figcaption {
-    font-size: 0.88rem;
+    font-size: 0.96rem;
   }
   .VPHero {
     padding-top: 14px !important;
-  }
-  .VPHero .image {
-    margin: 0 auto 12px !important;
-  }
-  .VPHero .image-container {
-    width: 140px !important;
-    height: 140px !important;
-    margin: 0 auto !important;
-    transform: none !important;
-  }
-  .VPHero .image-src {
-    max-width: 136px !important;
-    max-height: 136px !important;
-  }
-  .VPHero .name {
-    font-size: clamp(30px, 9.5vw, 44px) !important;
-    line-height: 1.1 !important;
-  }
-  .VPHero .text {
-    font-size: clamp(20px, 6vw, 26px) !important;
   }
 }
 </style>

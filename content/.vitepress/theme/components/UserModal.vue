@@ -292,7 +292,7 @@ async function handleForgotPassword() {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -425,7 +425,7 @@ async function handleForgotPassword() {
 .forgot-link {
   background: none;
   border: none;
-  font-size: 11px;
+  font-size: 12px;
   color: #10b981;
   cursor: pointer;
   padding: 0;
@@ -486,7 +486,7 @@ async function handleForgotPassword() {
 }
 
 .auth-legal-note {
-  font-size: 11.5px;
+  font-size: 12px;
   line-height: 1.45;
   color: var(--vp-c-text-2, #64748b);
   text-align: center;

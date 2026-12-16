@@ -270,7 +270,7 @@ onUnmounted(() => {
 .rd-badge {
   background: #f59e0b;
   color: #ffffff;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   padding: 1px 6px;
   border-radius: 10px;
@@ -358,7 +358,7 @@ onUnmounted(() => {
 }
 
 .rd-bookmark-date {
-  font-size: 11.5px;
+  font-size: 12px;
   color: var(--vp-c-text-3);
 }
 

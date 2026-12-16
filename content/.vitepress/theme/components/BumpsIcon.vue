@@ -259,7 +259,7 @@ const px = computed(() => (typeof props.size === 'number' ? `${props.size}px` : 
 }
 
 .bumps-eyebrow-text {
-  font-size: 11.5px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;

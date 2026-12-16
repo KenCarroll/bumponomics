@@ -443,7 +443,7 @@ onUnmounted(() => {
 }
 
 .ad-section-label {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -548,7 +548,7 @@ onUnmounted(() => {
 .item-badge {
   background: #f59e0b;
   color: #ffffff;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   padding: 1px 7px;
   border-radius: 10px;

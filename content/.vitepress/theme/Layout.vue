@@ -424,7 +424,7 @@ function hasActiveChild(items) {
 }
 
 .navbar-brand-sub {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 500;
   color: var(--vp-c-text-2);
   margin-top: 1px;
@@ -469,7 +469,7 @@ function hasActiveChild(items) {
   border-radius: 6px;
   background: var(--vp-c-text-1);
   color: var(--vp-c-bg);
-  font-size: 11.5px;
+  font-size: 12px;
   font-weight: 600;
   white-space: nowrap;
   pointer-events: none;
@@ -562,14 +562,14 @@ function hasActiveChild(items) {
 }
 
 .drawer-brand-sub {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 500;
   color: var(--vp-c-text-2);
   margin-top: 2px;
 }
 
 .drawer-section-label {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -646,7 +646,7 @@ function hasActiveChild(items) {
 }
 .drawer-main-summary::before {
   content: "▶";
-  font-size: 10px;
+  font-size: 12px;
   transition: transform 0.2s;
   color: var(--vp-c-text-3);
 }
@@ -698,7 +698,7 @@ details[open] > .drawer-main-summary::before {
 }
 .nested-summary::before {
   content: "▶";
-  font-size: 10px;
+  font-size: 12px;
   transition: transform 0.2s;
   color: var(--vp-c-text-3);
 }

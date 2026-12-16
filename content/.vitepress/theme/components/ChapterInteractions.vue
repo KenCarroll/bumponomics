@@ -604,7 +604,7 @@ function isAuthor(item) {
 }
 
 .save-status {
-  font-size: 11px;
+  font-size: 12px;
   color: #10b981;
   font-weight: 400;
   margin-left: 6px;
@@ -813,7 +813,7 @@ function isAuthor(item) {
 .author-verified-badge {
   background: #10b981;
   color: white;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 700;
   padding: 1px 6px;
   border-radius: 8px;
@@ -821,7 +821,7 @@ function isAuthor(item) {
 }
 
 .comment-date {
-  font-size: 11px;
+  font-size: 12px;
   color: var(--vp-c-text-2, #64748b);
 }
 

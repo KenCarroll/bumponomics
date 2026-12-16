@@ -76,7 +76,7 @@ async function handleClick() {
   border-radius: 6px;
   background: var(--vp-c-text-1);
   color: var(--vp-c-bg);
-  font-size: 11.5px;
+  font-size: 12px;
   font-weight: 600;
   white-space: nowrap;
   pointer-events: none;
