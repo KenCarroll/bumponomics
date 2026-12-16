@@ -10,9 +10,6 @@ hero:
   name: "BUMPONOMICS®"
   text: "An Economy That Works for Life."
   tagline: "A new direction for economics and a pragmatic playbook for real change — turning today's real-world problems into viable progress."
-  image:
-    src: /bumps-logo.svg
-    alt: BUMPS Logo
   actions:
     - theme: brand
       text: Read the Book →
@@ -29,7 +26,7 @@ hero:
     fetchpriority="high"
   />
   <figcaption>
-    <strong>A Living BUMPSCAPE™:</strong> from everyday personal and business problems to planetary tipping points — mapping connected obstacles so society can navigate together towards viable futures through the fog ahead.
+    <strong>A Living BUMPSCAPE™</strong> — connecting everyday personal and business problems to planetary tipping points so we can navigate forward together.
   </figcaption>
 </figure>
 
@@ -118,8 +115,29 @@ hero:
 
 <style>
 .VPHero {
-  padding-top: calc(var(--vp-nav-height) + var(--vp-layout-top-height, 0px) + 28px) !important;
-  padding-bottom: 24px !important;
+  padding-top: calc(var(--vp-nav-height) + var(--vp-layout-top-height, 0px) + 22px) !important;
+  padding-bottom: 12px !important;
+  text-align: center;
+}
+
+.VPHero .container {
+  justify-content: center;
+}
+
+.VPHero .main {
+  margin: 0 auto;
+  max-width: 780px;
+}
+
+.VPHero .name,
+.VPHero .text,
+.VPHero .tagline {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.VPHero .actions {
+  justify-content: center;
 }
 
 .hero-inline-link {
@@ -163,44 +181,47 @@ hero:
 }
 
 .homepage-bumpscape-figure {
-  margin: 0.5rem 0 2rem;
+  max-width: 960px;
+  margin: 0.25rem auto 2.25rem;
   padding: 0;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 16px;
-  overflow: hidden;
-  background: var(--vp-c-bg-soft);
-  box-shadow: 0 6px 24px rgba(20, 35, 70, 0.06);
+  border: none;
+  background: transparent;
+  box-shadow: none;
 }
 
 .homepage-bumpscape-figure img {
   display: block;
   width: 100%;
   height: auto;
-  background: #ffffff;
+  border-radius: 4px;
+}
+
+.dark .homepage-bumpscape-figure img {
+  filter: brightness(0.94);
+  border-radius: 8px;
 }
 
 .homepage-bumpscape-figure figcaption {
-  padding: 0.9rem 1.25rem;
-  font-size: 0.9rem;
-  line-height: 1.55;
-  color: var(--vp-c-text-2);
-  border-top: 1px solid var(--vp-c-divider);
+  padding: 0.65rem 1rem 0;
+  font-size: 0.94rem;
+  line-height: 1.5;
+  color: var(--vp-c-text-1);
+  border-top: none;
   text-align: center;
 }
 
 .homepage-bumpscape-figure figcaption strong {
-  color: var(--vp-c-text-1);
+  color: var(--vp-c-brand-1);
 }
 
 @media (max-width: 639px) {
   .homepage-bumpscape-figure {
-    border-radius: 12px;
-    margin: 0.25rem 0 1.5rem;
+    margin: 0.25rem auto 1.5rem;
   }
 
   .homepage-bumpscape-figure figcaption {
-    padding: 0.75rem 1rem;
-    font-size: 0.84rem;
+    padding: 0.55rem 0.25rem 0;
+    font-size: 0.86rem;
     text-align: left;
   }
 }
