@@ -41,7 +41,7 @@ None of these tools are "wrong" inside their own domains. The gap is that **none
 
 ## Why SPARRING Earns Its Place
 
-**BUMPONOMICS®** does not invent an artificial bureaucracy to replace human judgement. We do not "manage" problems as shameful failures; we **spar** with them as high-energy events where humans direct their finite time, attention, and resources — codifying natural human adaptation into **SPARRING**:
+**BUMPONOMICS®** does not invent an artificial bureaucracy to replace human judgement. We do not "manage" problems as shameful failures; we **spar** with them as high-energy events where humans direct their finite time, attention, and resources — codifying natural human adaptation into **SPARRING**, a **six-step, five-diamond process**. At each of the five active stages (*Situations, Problems, Actions, Results, Review*), participants **diverge** wide first (gathering perspectives, root causes, options, and side effects) before **converging** on a grounded decision, then loop through *Iterate until Negligible Gains*:
 
 * <BumpsIcon name="situation" :size="17" /> **S — Situations:** Sense what is actually happening to individual, collective, and environmental **States-of-Beings** before jumping to fixes.
 * <BumpsIcon name="problem" :size="17" /> **P — Problems:** Name real breakdowns plainly, weigh them across the **4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*), and verify **Proof-of-Problem**.
@@ -52,10 +52,10 @@ None of these tools are "wrong" inside their own domains. The gap is that **none
 
 ```mermaid
 flowchart TD
-  S["1. Situation<br/>Sense living reality"] --> P["2. Problem<br/>Qualify 4D impact & Proof-of-Problem"]
-  P --> A["3. Action & Solution<br/>Make a falsifiable move"]
-  A --> R["4. Result<br/>Observe real impact"]
-  R --> REV["5. Review & Iterate (ING)<br/>Iterate · Pivot · Escalate · Stop"]
+  S["1. Situation (Diverge ◇ Converge)<br/>Sense living reality & boundaries"] --> P["2. Problem (Diverge ◇ Converge)<br/>Qualify 4D impact & Proof-of-Problem"]
+  P --> A["3. Action & Solution (Diverge ◇ Converge)<br/>Commit to a falsifiable move"]
+  A --> R["4. Result (Diverge ◇ Converge)<br/>Observe real & unintended outcomes"]
+  R --> REV["5. Review / Reflection (Diverge ◇ Converge)<br/>+GIVE check · Iterate · Pivot · Stop (ING)"]
   REV --> S
 ```
 

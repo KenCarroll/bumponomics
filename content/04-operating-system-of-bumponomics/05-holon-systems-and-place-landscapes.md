@@ -85,7 +85,7 @@ When engaging other stakeholders, **DEBASE** provides a two-stage discipline —
 * **S — Senses:** Recognise how they physically sense and make sense of the world — including sensory or processing differences (such as colour blindness, deafness, or synaesthesia) that make their perceived reality genuinely different from yours.
 * **E — Experiences & Expectations:** Understand where they have come from and what they hope to achieve or avoid.
 
-Three guardrails keep DEBASE grounded: **understanding is not agreement**, **empathy is not acceptance**, and the goal is **mutual understanding well enough to make better moves together — not necessarily consensus**.
+Six guardrails keep DEBASE grounded: **understanding is not agreement**, **empathy is not acceptance**, **perspectives are not realities**, **challenge your assumptions**, **remain curious**, and **seek mutual understanding well enough to make better moves together — not necessarily consensus**.
 
 **Protecting Local Know-How & Culture:** Political scientist **James C. Scott** (*Seeing Like a State*, 1998) warned that top-down maps fail when they crush *mētis* — practical, spoken, local know-how. **BUMPONOMICS** therefore acts only as a translator between scales, never replacing local know-how, oral rules, or kinship and gift traditions inside their own community.
 

@@ -6,6 +6,8 @@ title: "Principles & Heuristics"
 # Principles & Heuristics
 
 > **In economic life: no problems, no action. No problems, no organisation. No problems, no progress.**
+>
+> **The Progress Formula:** `Progress (±) = f(Places, Participants, Problems)` — connecting the places people care about, the participants affected, and the real problems they face.
 
 To stay honest and usable in complex reality, **BUMPONOMICS®** separates three things that conventional frameworks blur together:
 * **Assumptions *(Open to Test)*:** Falsifiable hypotheses about how reality, humans, and organisations behave — laid out in the **[Introduction](/introduction#our-foundational-assumptions-open-to-test)**.
