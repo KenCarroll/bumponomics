@@ -98,6 +98,7 @@ export default withPwa(defineConfig({
     ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
     ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
     ['link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..600&display=swap' }],
+    ['script', { defer: '', src: 'https://cloud.umami.is/script.js', 'data-website-id': 'e245762c-b0e6-49c0-990b-382a03b5974f', 'data-domains': 'www.bumponomics.com,bumponomics.com' }],
     ['link', { rel: 'icon', href: '/bumps-logo.svg', type: 'image/svg+xml' }],
     ['link', { rel: 'apple-touch-icon', href: '/pwa-192x192.png' }],
     ['meta', { name: 'theme-color', content: '#3451b2' }],
