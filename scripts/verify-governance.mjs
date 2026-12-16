@@ -269,6 +269,22 @@ for (const forbiddenPath of forbiddenPrivateArtifacts) {
   totalErrors++;
 }
 
+// Check 0b: Rule 42 Clauses 42.5, 42.6 & 42.7 in governance directives
+for (const govRel of ['.agents/AGENTS.md', 'AGENTS.md']) {
+  const govPath = path.join(rootDir, govRel);
+  const govTxt = fs.existsSync(govPath) ? fs.readFileSync(govPath, 'utf8') : '';
+  for (const clause of [
+    'Clause 42.5 — Atomic One-ID-Per-Finding Law',
+    'Clause 42.6 — Mandatory QA Root-Cause Ledger',
+    'Clause 42.7 — Mandatory Done vs. Not-Done Completeness Disclosure Law',
+  ]) {
+    if (!govTxt.includes(clause)) {
+      console.error(`❌ [RULE 42 DRIFT] ${govRel} is missing "${clause}".\n`);
+      totalErrors++;
+    }
+  }
+}
+
 for (const file of filesToInspect) {
   checkFile(file);
 }
