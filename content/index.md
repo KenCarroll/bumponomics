@@ -21,6 +21,18 @@ hero:
 
 <div class="landing-sections">
 
+<figure class="homepage-bumpscape-figure">
+  <img
+    src="/images/homepage-bumpscape.jpg"
+    alt="Editorial pen-and-ink and royal-blue watercolour illustration of a Living BUMPSCAPE showing smaller foreground personal and business hills (Education, Health, Family, Employment, Business) above a broad Solutionism base, scaling into midground and Macro mountain peaks (Clean Water, Polarisation, Demographics, Energy Security, Wars, Climate Change, AI, Food Security, Inequality) beneath a colossal Human Relationship with Nature massif dissolving into the Fog of the Future, with a single dashed royal-blue pathway and small groups of people walking towards a sunlit green valley."
+    loading="eager"
+    fetchpriority="high"
+  />
+  <figcaption>
+    <strong>A Living BUMPSCAPE™:</strong> from everyday personal and business problems to planetary tipping points — mapping connected obstacles so society can navigate together towards viable futures through the fog ahead.
+  </figcaption>
+</figure>
+
 <section class="shift-section">
   <div class="section-eyebrow">TOWARDS A VIABLE ECONOMY</div>
   <h2 class="section-heading">What makes an economic system viable over the long run?</h2>
@@ -148,6 +160,49 @@ hero:
   margin: 0 auto;
   padding: 0 0 3.5rem;
   box-sizing: border-box;
+}
+
+.homepage-bumpscape-figure {
+  margin: 0.5rem 0 2rem;
+  padding: 0;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--vp-c-bg-soft);
+  box-shadow: 0 6px 24px rgba(20, 35, 70, 0.06);
+}
+
+.homepage-bumpscape-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #ffffff;
+}
+
+.homepage-bumpscape-figure figcaption {
+  padding: 0.9rem 1.25rem;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--vp-c-text-2);
+  border-top: 1px solid var(--vp-c-divider);
+  text-align: center;
+}
+
+.homepage-bumpscape-figure figcaption strong {
+  color: var(--vp-c-text-1);
+}
+
+@media (max-width: 639px) {
+  .homepage-bumpscape-figure {
+    border-radius: 12px;
+    margin: 0.25rem 0 1.5rem;
+  }
+
+  .homepage-bumpscape-figure figcaption {
+    padding: 0.75rem 1rem;
+    font-size: 0.84rem;
+    text-align: left;
+  }
 }
 
 .shift-section {
