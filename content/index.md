@@ -87,6 +87,58 @@ hero:
 </div>
 </section>
 
+<section class="clarity-section" aria-labelledby="clarity-section-heading">
+  <div class="section-eyebrow">THE PRACTICAL PAYOFF</div>
+  <h2 id="clarity-section-heading" class="section-heading">Make Real Problems Visible, Accessible, and Actionable</h2>
+  <p class="section-lead">
+    Entrenched problems rarely persist by accident — they persist because they stay out of sight, out of reach, or trapped behind hidden costs. Practising BUMPONOMICS brings real problems into the open and puts power and real costs in plain view.
+  </p>
+
+  <ol class="clarity-triad">
+    <li class="clarity-step">
+      <div class="clarity-step-head">
+        <span class="clarity-step-badge">1</span>
+        <BumpsIcon name="attention" :size="20" badge />
+      </div>
+      <h3>Visible</h3>
+      <p>Surface real problems early — across daily life, organisations, and the living environment — before quiet discomfort hardens into costly breakdown.</p>
+    </li>
+    <li class="clarity-step">
+      <div class="clarity-step-head">
+        <span class="clarity-step-badge">2</span>
+        <BumpsIcon name="perspective" :size="20" badge />
+      </div>
+      <h3>Accessible</h3>
+      <p>Bring problems out of closed rooms and silos so everyone affected can contribute lived perspective, test what is actually happening, and shape the shared landscape.</p>
+    </li>
+    <li class="clarity-step">
+      <div class="clarity-step-head">
+        <span class="clarity-step-badge">3</span>
+        <BumpsIcon name="action" :size="20" badge />
+      </div>
+      <h3>Actionable</h3>
+      <p>Turn shared understanding into concrete, testable actions and self-correcting loops that transform today's problems into better ones.</p>
+    </li>
+  </ol>
+
+  <div class="transparency-callout">
+    <div class="transparency-icon-wrap" aria-hidden="true">
+      <BumpsIcon name="tradeoffs" :size="24" badge />
+    </div>
+    <div class="transparency-body">
+      <div class="transparency-eyebrow">AND MAKES POWER &amp; REAL COSTS TRANSPARENT</div>
+      <h3>Exposing WHO'S R-ARSED &amp; the Real TRADE-OFFS</h3>
+      <p>
+        Making problems visible also exposes <strong>WHO'S R-ARSED</strong> — who benefits from keeping a problem alive, who blocks change, who orchestrates it, and who suffers — alongside the full <strong>TRADE-OFFS</strong> across time, resources, people, shared systems, and living ecosystems. Costs can no longer be quietly shifted out of sight.
+      </p>
+      <div class="transparency-links">
+        <a href="/03-transforming-economic-theory/02-whos-r-arsed">Ch. 3.2: WHO'S R-ARSED →</a>
+        <a href="/04-operating-system-of-bumponomics/03-beyond-the-single-bottom-line">Ch. 4.3: TRADE-OFFS →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="reality-section">
   <div class="section-eyebrow">FROM THEORY TO REALITY</div>
   <h2 class="section-heading">Already Being Tested in the Real World</h2>
@@ -446,6 +498,143 @@ hero:
 
 .mobile-label {
   display: none;
+}
+
+.clarity-section {
+  margin-block-start: 2.75rem;
+  padding-block-start: 2.25rem;
+  border-top: 1px solid var(--vp-c-divider);
+}
+
+.clarity-triad {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  list-style: none;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.clarity-step {
+  display: grid;
+  grid-template-rows: auto auto 1fr;
+  margin: 0 !important;
+  padding: 1.25rem 1.3rem;
+  border: 1px solid var(--vp-c-divider);
+  border-top: 3px solid var(--vp-c-brand-1);
+  border-radius: 14px;
+  background: var(--vp-c-bg);
+  min-inline-size: 0;
+}
+
+.clarity-step-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-block-end: 0.75rem;
+}
+
+.clarity-step-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 1.75rem;
+  block-size: 1.75rem;
+  border-radius: 999px;
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
+  font-size: var(--bumps-type-xs);
+  font-weight: 700;
+}
+
+.clarity-step h3 {
+  font-family: var(--bumps-font-display);
+  margin: 0 0 0.45rem !important;
+  font-size: var(--bumps-type-h3);
+  line-height: 1.3;
+  color: var(--vp-c-text-1);
+}
+
+.clarity-step p {
+  margin: 0;
+  font-size: var(--bumps-type-base);
+  line-height: 1.58;
+  color: var(--vp-c-text-2);
+}
+
+.transparency-callout {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.15rem;
+  margin-block-start: 1rem;
+  padding: 1.35rem 1.5rem;
+  border: 1px solid color-mix(in srgb, var(--vp-c-brand-1) 30%, var(--vp-c-divider));
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--vp-c-brand-soft) 45%, var(--vp-c-bg));
+}
+
+.transparency-icon-wrap {
+  flex-shrink: 0;
+  padding-block-start: 0.1rem;
+}
+
+.transparency-body {
+  min-inline-size: 0;
+  flex: 1;
+}
+
+.transparency-eyebrow {
+  font-size: var(--bumps-type-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--vp-c-brand-1);
+  margin-block-end: 0.3rem;
+}
+
+.transparency-body h3 {
+  font-family: var(--bumps-font-display);
+  margin: 0 0 0.45rem !important;
+  font-size: var(--bumps-type-h3);
+  line-height: 1.3;
+  color: var(--vp-c-text-1);
+}
+
+.transparency-body p {
+  margin: 0;
+  font-size: var(--bumps-type-base);
+  line-height: 1.6;
+  color: var(--vp-c-text-2);
+}
+
+.transparency-links {
+  display: flex;
+  flex-wrap: wrap;
+  flex-wrap: balance;
+  gap: 0.5rem 1.25rem;
+  margin-block-start: 0.85rem;
+}
+
+.transparency-links a {
+  font-size: var(--bumps-type-base);
+  font-weight: 600;
+  color: var(--vp-c-brand-1);
+  text-decoration: none;
+}
+
+.transparency-links a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .clarity-triad {
+    grid-template-columns: 1fr;
+  }
+
+  .transparency-callout {
+    flex-direction: column;
+    gap: 0.85rem;
+    padding: 1.2rem;
+  }
 }
 
 .reality-section {
