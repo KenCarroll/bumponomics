@@ -1,10 +1,10 @@
 ---
 layout: doc
-title: "For Business Leaders — The 5-Minute Start"
+title: "Meso — For Business Leaders & Teams (The 5-Minute Start)"
 description: "A plain-English, zero-jargon fast track to BUMPONOMICS® for time-poor founders, CEOs, and business owners."
 ---
 
-# BUMPONOMICS® for Business Leaders — The 5-Minute Start
+# Meso BUMPONOMICS® — For Business Leaders & Teams
 
 If you are running a business with limited time, energy, and patience, skip the economic theory for now. Start with what actually hits your cash flow, team morale, and customer trust this week.
 
@@ -48,11 +48,11 @@ Do not roll out a company-wide programme. Pick **one** costly, recurring headach
 
 ---
 
-## Where to Go Next (Only If Week 1 Pays Off)
+## Your Meso Reading Path (Read This Layer Independently)
 
-If that single 15-minute loop surfaces something useful, go one step deeper — at your own pace:
+If that single 15-minute loop surfaces something useful, explore the **Meso** layer at your own pace — without having to wade through macroeconomic history first:
 
-* **Run the 30-day team routine:** Follow **Minimum Viable Month 1** and the **One-Page Compass** in **[6.2 The 90-Day Adoption Playbook](/06-the-pragmatic-playbook/02-the-90-day-adoption-playbook)**.
-* **See every piece working together:** Read a complete 6-week loop in **[6.1 A Worked Example End-to-End](/06-the-pragmatic-playbook/01-a-worked-example-end-to-end)**.
-* **Grab the rules on one page:** Bookmark **[The Nine Rules of BUMPONOMICS®](/conclusion#the-nine-rules-of-bumponomics)** or **[Key Takeaways](/key-takeaways)**.
+* **Qualify bottlenecks & run fast loops:** **[4.1 The 4Ds & Proof-of-Problem](/04-operating-system-of-bumponomics/01-qualifying-problems-4ds-and-pop)** and **[4.2 The SPARRING Engine](/04-operating-system-of-bumponomics/02-the-self-correcting-sparring-engine)**.
+* **Expose hidden costs & organise fluid swarms:** **[4.3 TRADE-OFFS](/04-operating-system-of-bumponomics/03-beyond-the-single-bottom-line)**, **[4.4 Compasses & Swarms](/04-operating-system-of-bumponomics/04-compasses-swarms-and-polycentric-governance)**, and **[4.5 Visual Bumps & DEBASE](/04-operating-system-of-bumponomics/05-holon-systems-and-place-landscapes)**.
+* **See a full 6-week loop & 30-day team routine:** **[6.1 A Worked Example End-to-End](/06-the-pragmatic-playbook/01-a-worked-example-end-to-end)** and **[6.2 First 30 Days — The Meso Playbook](/06-the-pragmatic-playbook/02-the-90-day-adoption-playbook#first-30-days-—-the-meso-playbook-teams-businesses-worker-groups)**.
 * **Step up to software only when you outgrow paper:** Once multiple teams, suppliers, or customers need shared visibility and evidence trails, explore **[the BUMPS® Platform](https://www.bumps.app)** — one optional tool built by **Bumpconductor B.V.** to run this method at scale.

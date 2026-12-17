@@ -49,7 +49,14 @@ if (!fs.existsSync(swPath)) {
 }
 
 // 3. Verify key generated HTML entry points exist in dist
-const requiredHtml = ['index.html', 'for-business-leaders.html', 'contents.html', 'key-takeaways.html'];
+const requiredHtml = [
+  'index.html',
+  'for-individuals.html',
+  'for-business-leaders.html',
+  'for-policymakers.html',
+  'contents.html',
+  'key-takeaways.html'
+];
 for (const file of requiredHtml) {
   if (!fs.existsSync(path.join(distDir, file))) {
     fail(`Missing built HTML page: ${path.join(distDir, file)}`);

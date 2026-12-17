@@ -5,8 +5,19 @@ title: "Table of Contents"
 
 # Table of Contents
 
+## Read by Layer (Independent 5-Minute Starts)
+
+*BUMPONOMICS®* connects **Micro**, **Meso**, and **Macro** reality — and you can read each layer independently before exploring the full book:
+
+* <BumpsIcon name="action" :size="17" /> **[Micro — Individuals & Families](./for-individuals.md):** Everyday household strain, the 2-minute SPARRING habit, and a 5-minute kitchen-table test.
+* <BumpsIcon name="swarm" :size="17" /> **[Meso — Businesses & Teams](./for-business-leaders.md):** Seeing your business as a constellation of problems, cutting hidden drag, and a 15-minute test on paper.
+* <BumpsIcon name="give" :size="17" /> **[Macro — Policy & Society](./for-policymakers.md):** Dissolving obsolete boundaries, WHO'S R-ARSED, +GIVE over GDP, 3 Funding Pots, and societal transition.
+
+---
+
+## Companion References
+
 * <BumpsIcon name="compass" :size="17" /> **[Introduction](./introduction.md):** Why *BUMPONOMICS®* exists, the core thesis (aligning Micro, Meso, and Macro States-of-Beings), the self-correcting imperative, and how this book is structured.
-* <BumpsIcon name="action" :size="17" /> **[For Business Leaders — The 5-Minute Start](./for-business-leaders.md):** A plain-English, zero-jargon fast track for time-poor founders, CEOs, and business owners — including a 15-minute test you can run on paper this week.
 * <BumpsIcon name="rules" :size="17" /> **[Principles & Heuristics](./principles.md):** The six immovable real-world principles and six practical operating heuristics of *BUMPONOMICS®* on one bookmarkable page.
 * <BumpsIcon name="give" :size="17" /> **[Key Takeaways — The Book at a Glance](./key-takeaways.md):** A single scannable reference distilling every chapter's core arguments across Parts I–VI.
 * <BumpsIcon name="perspective" :size="17" /> **[Intellectual Foundations & Related Fields](./foundations.md):** How *BUMPONOMICS®* connects to Systems Thinking, Complexity Science, Cybernetics, TRIZ, Game Theory, Collective Intelligence, Circular & Doughnut Economics, and Stakeholder Capitalism.

@@ -7,8 +7,8 @@ title: "Key Takeaways — The Book at a Glance"
 
 This companion reference distils the core economic arguments of **BUMPONOMICS®** (*Living Edition v1.0*) across all six Parts — designed for rapid review, teaching, critique, and executive briefings.
 
-> [!TIP] Short on time?
-> Jump directly to **[For Business Leaders — The 5-Minute Start](/for-business-leaders)** for a 15-minute paper test, or **[The Nine Rules of BUMPONOMICS®](/conclusion#the-nine-rules-of-bumponomics)** for the action rules in 60 seconds.
+> [!TIP] Short on time? Read by layer:
+> Jump straight into **[Micro (Individuals & Families)](/for-individuals)**, **[Meso (Businesses & Teams)](/for-business-leaders)**, **[Macro (Policy & Society)](/for-policymakers)** — or grab **[The Nine Rules of BUMPONOMICS®](/conclusion#the-nine-rules-of-bumponomics)** in 60 seconds.
 
 ---
 
