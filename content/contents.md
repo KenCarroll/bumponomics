@@ -6,6 +6,7 @@ title: "Table of Contents"
 # Table of Contents
 
 * <BumpsIcon name="compass" :size="17" /> **[Introduction](./introduction.md):** Why *BUMPONOMICS®* exists, the core thesis (aligning Micro, Meso, and Macro States-of-Beings), the self-correcting imperative, and how this book is structured.
+* <BumpsIcon name="action" :size="17" /> **[For Business Leaders — The 5-Minute Start](./for-business-leaders.md):** A plain-English, zero-jargon fast track for time-poor founders, CEOs, and business owners — including a 15-minute test you can run on paper this week.
 * <BumpsIcon name="rules" :size="17" /> **[Principles & Heuristics](./principles.md):** The six immovable real-world principles and six practical operating heuristics of *BUMPONOMICS®* on one bookmarkable page.
 * <BumpsIcon name="give" :size="17" /> **[Key Takeaways — The Book at a Glance](./key-takeaways.md):** A single scannable reference distilling every chapter's core arguments across Parts I–VI.
 * <BumpsIcon name="perspective" :size="17" /> **[Intellectual Foundations & Related Fields](./foundations.md):** How *BUMPONOMICS®* connects to Systems Thinking, Complexity Science, Cybernetics, TRIZ, Game Theory, Collective Intelligence, Circular & Doughnut Economics, and Stakeholder Capitalism.
