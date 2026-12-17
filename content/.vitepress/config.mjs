@@ -213,6 +213,7 @@ export default withPwa(defineConfig({
     },
     workbox: {
       globPatterns: ['**/*.{css,js,html,svg,png,ico,txt,woff2}'],
+      navigateFallback: null,
       skipWaiting: true,
       clientsClaim: true,
       cleanupOutdatedCaches: true
