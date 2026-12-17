@@ -7,11 +7,19 @@ title: "1.2 System Boundaries & The Operating Environment"
 
 A simple principle guides this entire enquiry: **judge an economic system by what it actually produces in practice** — not by its textbook elegance, political promises, or stated intentions.
 
-To understand why today's economy keeps producing unintended harm alongside remarkable abundance, we have to look at **where the system draws its boundary** — what it counts inside the ledger, and what it leaves outside in the **Operating Environment**.
+---
+
+## What a System Actually Is
+
+Before looking at where an economy draws its boundary, it helps to be plain about what a **system** actually is. In everyday life, a system is a **predictable pattern of behaviour** — often human-created, such as a house, a car, a timetable, a legal code, or a market — built to **reduce uncertainty and unpredictability**.
+
+Put even more directly, **every human-made system is a layered collection of responses to earlier problematic situations.** You can verify this directly with a simple removal test: take away any part or connection from a system — the roof of a house, the brakes of a car, or the settlement rules of a market — and the exact problem that part was created to hold back immediately re-emerges.
 
 ---
 
 ## The Economic System in Context
+
+To understand why today's economy keeps producing unintended harm alongside remarkable abundance, we have to look at **where the system draws its boundary** — what it counts inside the ledger, and what it leaves outside in the **Operating Environment**.
 
 A **System Context Diagram** places the dominant economic engine inside the boundary circle, surrounded by the living participants, civic institutions, and ecological baselines that actually sustain it:
 
@@ -21,6 +29,22 @@ Look closely at the mismatch exposed by that boundary:
 
 * **Inside the Boundary (Financial Reality):** The economic machine tracks abstract financial signals — transaction volume (GDP), market prices, credit expansion, and quarterly margins. Anything crossing the boundary is reduced to either a billable input or a product to sell.
 * **Outside the Boundary (The Living Operating Environment):** Human biology, mental bandwidth, family care, civic trust, fertile soil, clean water, stable climate, and future generations exist in a physical world of biological limits, thermodynamic constraints, and dignity.
+
+---
+
+## What Actually Determines a Boundary?
+
+In everyday life, we tend to picture boundaries as fixed walls — skin around a body, brick around a factory, or borders on a map. Yet living systems do not stay separate from their environment by sealing themselves off; a completely sealed organism or business dies quickly.
+
+In statistics and neuroscience, this living interface is known as a **Markov blanket** — a term coined by computer scientist **Judea Pearl** (*Probabilistic Reasoning in Intelligent Systems*, 1988) and applied to living, self-organising systems by neuroscientist **Karl Friston** (*"Life as we know it"*, 2013). Rather than a solid wall, a Markov blanket is a **porous sensing-and-acting boundary**: it separates *inside* from *outside* through two active channels — what a system can **sense** from the world around it, and how it can **act** back on that world.
+
+Seen through this lens, three nested boundaries shape every real economy:
+
+* **Individuals:** A person's boundary is not just skin and skull, but what they can directly **sense** (bodily strain, attention, lived experience, local feedback) and **act** upon (choices, speech, labour, care). Distant shocks still affect them, but only through what crosses that living interface.
+* **Organisations:** An enterprise or public institution is bounded less by its legal charter or office walls than by its **shared sensing and action channels** — which data, budgets, customer needs, and worker voices it listens to, and which products, rules, and side-effects it pushes outward. When an organisation narrows its sensing strictly to quarterly financial returns, it blinds itself to burnout and ecological decay until crises force their way in.
+* **Problems (and Bumps):** Unlike a person or firm, a problem is not a living agent with a skin of its own. In **Pearl's** original causal-network sense, its boundary is the **causal interface where forces, affected people, and shared roots actually couple** — overlaid with where observers draw the line between *inside* the problem and someone else's concern. Draw that line too narrowly around one symptom, and strain leaks into neighbouring systems; worse, when entrenched incentives profit from a symptom persisting, a problem begins behaving like a self-defending trap that resists dissolution.
+
+Crucially, unlike a biological cell membrane, human and institutional boundaries are never purely natural — they are continuously shaped by **rules, measurement choices, and power**.
 
 ---
 
@@ -38,5 +62,6 @@ Seeing the boundary clearly raises the next practical question: **who are the li
 
 > [!IMPORTANT] Key Takeaways
 > - Every economic system draws a boundary between what is counted inside the financial ledger and what is left unpriced outside it.
+> - Like a **Markov blanket** in living systems, the boundaries of individuals, organisations, and problems are porous sensing-and-acting interfaces — not rigid walls.
 > - The human economy is a nested subsystem of society and the living biosphere — never an independent machine standing outside nature.
 > - Actors with power draw the accounting boundary; less powerful communities, ecosystems, and future generations absorb the costs pushed outside it.

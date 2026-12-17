@@ -40,7 +40,7 @@ Koestler highlighted that every holon is **Janus-faced**, holding two permanent 
 * **Self-assertive:** Protecting its own local autonomy, survival, and distinctive capabilities.
 * **Integrative:** Respecting the shared rules and carrying capacity of the larger whole it depends on.
 
-In **BUMPONOMICS®**, explicit **Boundaries** act as the clean interface between scales — allowing local holons maximum freedom *inside* shared ecological and fairness limits while resolving cross-scale collisions transparently.
+In **BUMPONOMICS®**, explicit **Boundaries** work like nested **Markov blankets** (Chapter 1.2) — porous sensing-and-acting interfaces between scales that give local holons maximum freedom *inside* shared ecological and fairness limits while letting cross-scale signals and collisions surface transparently.
 
 ```mermaid
 flowchart LR
@@ -54,7 +54,7 @@ When interacting parts produce emergent dynamics — debt spirals, supply-chain 
 
 Drawing on evolutionary biologist **Sewall Wright's** *fitness landscapes* (1932) and complexity scientist **Stuart Kauffman's** *adjacent possible* (2000), **BUMPONOMICS** abstracts messy obstacles into a shared, visualizable building block — a **Visual Bump** (or **BUMPS-Berg**) — and composes connected bumps into geographic **BUMPSCAPES™** (privacy-preserving spatial landscapes weighted by 4D severity) and **Bumpstrata™** (historical layers of response across scale and time).
 
-Where the conventional **Systems Iceberg** hides mindsets passively *inside* an underwater pyramid, a **Visual Bump** replaces the invisible *"elephant in the room"* with a living piece of terrain — and **places mindsets and perspectives outside on the real human participants** viewing it from different angles. Every bump is formed by **Participants** and **Parts** mixed by **Dynamics** (internal and external forces, events, and structures), partitioned into *inside* versus *outside* by each observer's subjective **Boundary**.
+Where the conventional **Systems Iceberg** hides mindsets passively *inside* an underwater pyramid, a **Visual Bump** replaces the invisible *"elephant in the room"* with a living piece of terrain — and **places mindsets and perspectives outside on the real human participants** viewing it from different angles. Every bump is formed by **Participants** and **Parts** mixed by **Dynamics** (internal and external forces, events, and structures), partitioned into *inside* versus *outside* by a porous **Boundary** — reflecting both where causal forces actually couple (its Markov blanket) and where each observer draws the line.
 
 Looking at a problem as contours, ridges, and shared roots immediately triggers the full **`5W+H`** inquiry that flat spreadsheets miss: ***Who** is forming or affected by it (and who sees no problem)? **What** sits inside versus outside its boundary, and what do we do? **Where** does it sit across places and Spaces? **When** did it form? **Why** is it a gap against our Compass? And **How** did it form and how do we transform it?* Seeing the wider topography exposes deceptive local optima (progress traps) before societies exhaust themselves climbing dead ends — expanding the adjacent possible (**+GIVE**) for everyone.
 

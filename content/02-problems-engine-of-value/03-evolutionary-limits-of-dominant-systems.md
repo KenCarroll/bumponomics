@@ -31,6 +31,8 @@ No economic system exists in a vacuum. Every economy lives inside a host environ
 
 When an economy's internal incentives reward continuous throughput without feeding back the cost of regeneration, it can temporarily grow *past* the carrying capacity of its host environment — the dynamic modelled by **Donella Meadows et al.** (*The Limits to Growth*, 1972; *Thinking in Systems*, 2008) and analysed ecologically by **William Catton** (*Overshoot*, 1980). Because biological and social systems have delayed feedback loops, headline output can keep climbing even while the underlying reserves are being drawn down.
 
+Systems ecology explains why this drive is structural rather than moral. Under the **Maximum Power Principle** (**Alfred J. Lotka**, 1922; **Howard T. Odum**, *Environment, Power, and Society*, 1971), competing systems prevail by converting available energy into useful work at the highest sustainable rate. Yet Odum stressed that enduring power requires feeding energy *back* to regenerate the host environment; systems chasing raw throughput by depleting their own base inevitably undermine themselves.
+
 <OvershootCollapseDiagram />
 
 ---

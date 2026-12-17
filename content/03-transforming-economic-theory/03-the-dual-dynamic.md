@@ -55,9 +55,11 @@ Only when an organically emerging problem still persists after those paths are t
 
 ---
 
-## Our Theory of Change
+## BUMPS Theory of Change
 
-Most economic reform stalls waiting for governments to change course, yet better ideas do not automatically beat entrenched systems either — complexity economist **W. Brian Arthur** (*Increasing Returns and Path Dependence*, 1994) showed how network lock-in keeps inferior systems alive until a coordinated tipping point breaks their hold. Like **Dave Snowden & The Cynefin Company's** *Vector Theory of Change*, **BUMPONOMICS®** refuses rigid end-state blueprints: it starts from present reality, sets clear **Direction** and **Anti-Direction** vectors, and manoeuvres participants through the +/- pull and push of live problem vortices via small, falsifiable **SPARRING** micro-actions that compound into macro movements across three stages (put into practice in Parts IV–V):
+At its core, the **BUMPS Theory of Change** rests on two plain truths. First, **real problems are the necessary conditions that drive change** — people and institutions rarely transform for abstract slogans, but they do move when a live problem creates genuine pull or push. Second, **micro actions ultimately compound into observable macro movements** — much like birds in a flock turning together without a central commander (**Craig Reynolds**, *Flocks, Herds, and Schools*, 1987).
+
+Most economic reform stalls waiting for governments to act, yet better ideas alone cannot break entrenched lock-in (**W. Brian Arthur**, *Increasing Returns and Path Dependence*, 1994). Like **Dave Snowden & The Cynefin Company's** *Vector Theory of Change*, **BUMPONOMICS®** refuses rigid end-state blueprints: it starts from present reality, aligns participants around clear **Direction** and **Anti-Direction** vectors, and lets small, falsifiable **SPARRING** micro-actions build coordinated macro tipping points across three stages (put into practice in Parts IV–V):
 
 1. **Surface Reality Where It Hurts (Micro → Meso):** Start wherever escalating harm is felt — without waiting for permission — by making organically emerging problems, diverse perspectives, and hidden multi-party costs visible on paper or on **[the BUMPS® Platform](https://www.bumps.app)**.
 2. **Out-Learn & Dissolve Through Fast Iteration:** Temporary, problem-focused coalitions run rapid, falsifiable experiments — dissolving broken rules and evolving problems into lasting enablers faster and at lower human cost than static hierarchies can patch symptoms.
