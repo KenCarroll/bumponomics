@@ -68,10 +68,6 @@ flowchart LR
 
 When human sovereignty is protected structurally rather than left to voluntary corporate promises, cognitive automation shifts from a threat that displaces human agency into an instrument that helps humanity navigate complexity with unprecedented clarity.
 
-> [!TIP] In Practice — Keep Humans Sovereign
-> - **Offline (team rule):** Use AI to cluster evidence and draft options, never to declare a problem solved or override living stakeholder testimony.
-> - **On [the BUMPS® Platform](https://www.bumps.app):** Every AI synthesis is quarantined as a draft, communities can set Human-Only Sanctuaries, and only living participants can attest Proof-of-Problem or Proof-of-Solution.
-
 > [!IMPORTANT] Key Takeaways
 > - **Human Intelligence (HI) over AI:** build **Large Living Networks** grounded in real-world feedback rather than surrendering judgement to probabilistic Large Language Models.
 > - AI serves at analytical scale only — quarantined as drafts, never holding standing to attest Proof-of-Problem or Proof-of-Solution.

@@ -64,6 +64,30 @@ const BLACKLISTED_PATTERNS = [
   {
     pattern: /\bBUMPSkills\b/,
     reason: 'Canonical casing is all-caps "BUMPSKILLS™" (never "BUMPSkills", which visually reads as "BUMPS-kills").'
+  },
+  {
+    pattern: /\[!TIP\]\s*In Practice/i,
+    reason: 'Self-help / productivity-coaching homework callout prohibited per AGENTS.md Section 2.'
+  },
+  {
+    pattern: /\*\*Offline\s*\(\d+\s*minutes?\):\*\*/i,
+    reason: 'Prescriptive timed workshop exercise prohibited per AGENTS.md Section 2.'
+  },
+  {
+    pattern: /Write one plain sentence|Kitchen[- ]Table Test|15-Minute First Test|2-minute\s+SPARRING\s+habit/i,
+    reason: 'Self-help / coaching homework phrasing prohibited per AGENTS.md Section 2.'
+  },
+  {
+    pattern: /by\s+(Sunday|Friday)\s+(that\s+)?(tells|proves|will\s+prove)/i,
+    reason: 'Prescriptive coaching check-in phrasing prohibited per AGENTS.md Section 2.'
+  },
+  {
+    pattern: /\|\s*What to Do\s*\||\|\s*\d+\s*min\s*\|/i,
+    reason: 'Prescriptive "What to Do" or timed workshop table prohibited per AGENTS.md Section 2.'
+  },
+  {
+    pattern: /\b(Write down one|on one sheet of paper|single sheet of paper|this week,\s*on paper|reality check by)\b/i,
+    reason: 'Self-help / worksheet homework prompt prohibited per AGENTS.md Section 2.'
   }
 ];
 
@@ -116,6 +140,16 @@ function checkFile(filePath) {
   const content = fs.readFileSync(filePath, 'utf-8');
   const lines = content.split('\n');
   const relPath = path.relative(rootDir, filePath);
+
+  // Check 0: Hard draft frontmatter gate (zero unreviewed draft pages in production builds)
+  if (filePath.endsWith('.md')) {
+    const fmMatch = content.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+    if (fmMatch && /^\s*status:\s*draft\s*$/im.test(fmMatch[1])) {
+      console.error(`❌ [DRAFT GATE] ${relPath}`);
+      console.error('   Page is marked "status: draft" — requires explicit author review and promotion to "status: active" before building, committing, or deploying.\n');
+      totalErrors++;
+    }
+  }
 
   // Check 1: Blacklisted phrases
   for (let i = 0; i < lines.length; i++) {

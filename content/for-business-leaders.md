@@ -1,16 +1,16 @@
 ---
 layout: doc
-title: "Meso — For Business Leaders & Teams (The 5-Minute Start)"
-description: "A plain-English, zero-jargon fast track to BUMPONOMICS® for time-poor founders, CEOs, and business owners."
+title: "Meso — For Business Leaders & Teams"
+description: "Seeing your business as a living constellation of connected problems — its true shape, coherence, cohesion, and where time, energy, and resources actually go."
 ---
 
 # Meso BUMPONOMICS® — For Business Leaders & Teams
 
-If you are running a business with limited time, energy, and patience, skip the economic theory for now. Start with what actually hits your cash flow, team morale, and customer trust this week.
+If you are running a business with limited time and patience, skip the macroeconomic history for now. **BUMPONOMICS®** begins with a single shift in how you see your organisation.
 
 ---
 
-## The 30-Second Premise: Seeing Your Business as a Constellation of Problems
+## Seeing Your Business as a Constellation of Problems
 
 Most leaders are trained to see their company as an org chart — departments, job titles, budgets, and KPIs. **BUMPONOMICS®** offers a sharper lens: **imagine your business as a living constellation of connected problems.**
 
@@ -18,41 +18,23 @@ An org chart shows reporting lines. The **constellation of problems — and the 
 
 Every viable business exists for one practical reason: **to transform real problems for people willing to value the result** (*no problems, no business*). Around those customer problems sit dozens of internal operational, supplier, and market problems — some worth investing in, others quietly draining cash, payroll, and leadership attention through recurring bottlenecks, pet projects, defensive silos, and yesterday's "solutions" that now slow everyone down.
 
-Once you make that shift — seeing your business as a **constellation of problems** rather than fixed silos — a world of new possibilities opens up. Hidden overlaps become obvious, wasted initiatives stand out immediately, and your team can align around the few problems that genuinely move the needle — starting on **one sheet of paper** this week, with zero consultants and zero software lock-in.
+Once a leader makes that shift — seeing the organisation as a **constellation of problems** rather than fixed silos — a world of new possibilities opens up.
 
 ---
 
-## Three Shifts You Can Use Immediately
+## What Becomes Visible Through This Lens
 
-You do not need a reorganisation or a strategy offsite to test this. Three practical shifts deliver immediate clarity:
-
-1. **Kill Noise and Pet Projects (`4Ds` + `Proof-of-Problem`):**
-   Stop letting the loudest voice in the room set priorities. Rate every "urgent" issue on the **4Ds** — *Discomfort, Disadvantage, Dysfunction,* or *Demise* — and require **Proof-of-Problem** from frontline staff or customers before committing budget or headcount. If no one affected can corroborate real harm, do not fund it.
-2. **Replace Blame With Joint Problem Mapping (`Visual Bump` + `SPARRING`):**
-   When people argue face-to-face, they defend their egos and departments. Put the **problem** in the middle of the room as a shared map so everyone looks side-by-side at the same terrain. Pick **one small, reversible action**, state upfront **what observable sign by Friday proves it failed**, and stop cleanly once improvements hit *negligible gains*.
-3. **Cut Hidden Drag Before It Hits Your P&L (`4D Consequence Test` + `TRADE-OFFS`):**
-   Ask one blunt question of any recurring meeting, process, or role: ***what actually breaks for customers, staff, or operations if we stop doing this?*** Alongside cash, check the real **TRADE-OFFS** (*Time, Attention, Energy, Fairness*) — because burnout, customer churn, and supplier strain always show up on the profit-and-loss statement eventually.
-
----
-
-## Your 15-Minute First Test (This Week, On Paper)
-
-Do not roll out a company-wide programme. Pick **one** costly, recurring headache in your business right now and run this 15-minute test:
-
-| Step | Time | What to Do |
-| :--- | :--- | :--- |
-| **1. Name the Bottleneck** | 2 min | Write one plain sentence describing a recurring problem that drains cash, time, or customer trust — and rate it honestly on the **4Ds** (*Discomfort → Demise*). |
-| **2. Check Reality on the Frontline** | 5 min | Ask 2–3 frontline staff (not just managers) and 1 affected customer: *what is actually happening, and what breaks if we do nothing?* |
-| **3. Test One Reversible Move** | 5 min | Choose the smallest move you can run this week without betting the business — and test whether you can **dissolve** a broken rule before bolting on a new tool or process. |
-| **4. Set a Friday Falsification Signal** | 3 min | Write down the exact observable sign by Friday that will prove the move did *not* work. Review the real result together — zero blame, pure learning. |
+* **Signal Over Noise (`4Ds` + `Proof-of-Problem`):** Separating genuine customer and frontline *Dysfunction* or *Demise* from loud opinions and vanity initiatives — before scarce capital and attention are committed.
+* **Shared Landscapes Over Blame (`Visual Bumps` + `Swarms`):** Putting an abstract visual **bump** in the middle of the room shifts the conversation from people talking *at* each other to jointly describing the same terrain — letting teams converge around live problems and disperse cleanly once those problems are transformed.
+* **Hidden Drag and Real Costs (`4D Consequence Test` + `TRADE-OFFS`):** Exposing what actually breaks if a stalled process, meeting, or role disappears, alongside hidden costs shifted onto staff burnout, supplier strain, or customer trust long before they show up on the profit-and-loss statement.
 
 ---
 
 ## Your Meso Reading Path (Read This Layer Independently)
 
-If that single 15-minute loop surfaces something useful, explore the **Meso** layer at your own pace — without having to wade through macroeconomic history first:
+Explore the **Meso** layer at your own pace — without having to wade through macroeconomic theory first:
 
-* **Qualify bottlenecks & run fast loops:** **[4.1 The 4Ds & Proof-of-Problem](/04-operating-system-of-bumponomics/01-qualifying-problems-4ds-and-pop)** and **[4.2 The SPARRING Engine](/04-operating-system-of-bumponomics/02-the-self-correcting-sparring-engine)**.
-* **Expose hidden costs & organise fluid swarms:** **[4.3 TRADE-OFFS](/04-operating-system-of-bumponomics/03-beyond-the-single-bottom-line)**, **[4.4 Compasses & Swarms](/04-operating-system-of-bumponomics/04-compasses-swarms-and-polycentric-governance)**, and **[4.5 Visual Bumps & DEBASE](/04-operating-system-of-bumponomics/05-holon-systems-and-place-landscapes)**.
-* **See a full 6-week loop & 30-day team routine:** **[6.1 A Worked Example End-to-End](/06-the-pragmatic-playbook/01-a-worked-example-end-to-end)** and **[6.2 First 30 Days — The Meso Playbook](/06-the-pragmatic-playbook/02-the-90-day-adoption-playbook#first-30-days-—-the-meso-playbook-teams-businesses-worker-groups)**.
-* **Step up to software only when you outgrow paper:** Once multiple teams, suppliers, or customers need shared visibility and evidence trails, explore **[the BUMPS® Platform](https://www.bumps.app)** — one optional tool built by **Bumpconductor B.V.** to run this method at scale.
+* **Qualifying bottlenecks & adaptive loops:** **[4.1 The 4Ds & Proof-of-Problem](/04-operating-system-of-bumponomics/01-qualifying-problems-4ds-and-pop)** and **[4.2 The SPARRING Engine](/04-operating-system-of-bumponomics/02-the-self-correcting-sparring-engine)**.
+* **Exposing hidden costs & fluid swarms:** **[4.3 TRADE-OFFS](/04-operating-system-of-bumponomics/03-beyond-the-single-bottom-line)**, **[4.4 Compasses & Swarms](/04-operating-system-of-bumponomics/04-compasses-swarms-and-polycentric-governance)**, and **[4.5 Visual Bumps & DEBASE](/04-operating-system-of-bumponomics/05-holon-systems-and-place-landscapes)**.
+* **Worked example & organisational adoption:** **[6.1 A Worked Example End-to-End](/06-the-pragmatic-playbook/01-a-worked-example-end-to-end)** and **[6.2 Adoption Across Scales (Meso)](/06-the-pragmatic-playbook/02-the-90-day-adoption-playbook#meso-scale-teams-businesses-worker-groups)**.
+* **Optional tooling at scale:** When multi-team, supplier, or customer landscapes outgrow informal visibility, explore **[the BUMPS® Platform](https://www.bumps.app)** — one optional platform built by **Bumpconductor B.V.** to map and transform problems across boundaries.

@@ -93,10 +93,6 @@ For a working enterprise asking *"how does this help next quarter?"*, TRADE-OFFS
 2. **Winning durable buyers:** Buyers prefer suppliers who surface operational risks honestly.
 3. **Shared baseline rules:** Rival firms agree on common standards so businesses pricing real costs are not undercut by rivals hiding them.
 
-> [!TIP] In Practice — Audit One Decision
-> - **Offline (5 minutes):** Score your next commitment across **TRADE** and **OFFS** for *Self, Others, Shared Systems, and Living Ecosystems*.
-> - **On [the BUMPS® Platform](https://www.bumps.app):** Log multi-party TRADE-OFFS transparently so stakeholders flag hidden costs early.
-
 > [!IMPORTANT] Key Takeaways
 > - **TRADE-OFFS** keeps money inside *Resources* and weighs five inputs against four living outcomes.
 > - Honest accounting exposes costs shifted across *Self, Others, Shared Systems,* and *Living Ecosystems*.

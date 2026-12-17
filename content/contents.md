@@ -5,12 +5,12 @@ title: "Table of Contents"
 
 # Table of Contents
 
-## Read by Layer (Independent 5-Minute Starts)
+## Read by Layer (Independent Entry Points)
 
 *BUMPONOMICS®* connects **Micro**, **Meso**, and **Macro** reality — and you can read each layer independently before exploring the full book:
 
-* <BumpsIcon name="action" :size="17" /> **[Micro — Individuals & Families](./for-individuals.md):** Everyday household strain, the 2-minute SPARRING habit, and a 5-minute kitchen-table test.
-* <BumpsIcon name="swarm" :size="17" /> **[Meso — Businesses & Teams](./for-business-leaders.md):** Seeing your business as a constellation of problems, cutting hidden drag, and a 15-minute test on paper.
+* <BumpsIcon name="action" :size="17" /> **[Micro — Individuals & Families](./for-individuals.md):** Seeing everyday life and household pressures as a landscape of connected problems.
+* <BumpsIcon name="swarm" :size="17" /> **[Meso — Businesses & Teams](./for-business-leaders.md):** Seeing your business as a constellation of problems — its true shape, coherence, cohesion, and where time, energy, and resources actually go.
 * <BumpsIcon name="give" :size="17" /> **[Macro — Policy & Society](./for-policymakers.md):** Dissolving obsolete boundaries, WHO'S R-ARSED, +GIVE over GDP, 3 Funding Pots, and societal transition.
 
 ---
@@ -65,7 +65,7 @@ title: "Table of Contents"
 
 ### <BumpsIcon name="playbook" :size="20" /> [Part VI — The Pragmatic Playbook](./06-the-pragmatic-playbook/00-part-6-summary.md)
 * **[6.1 A Worked Example End-to-End](./06-the-pragmatic-playbook/01-a-worked-example-end-to-end.md):** Walking a transparently illustrative everyday problem through every step of BUMPONOMICS — from raw Situation and 4Ds to SPARRING, TRADE-OFFS, Swarms, and +GIVE.
-* **[6.2 The 90-Day Adoption Playbook](./06-the-pragmatic-playbook/02-the-90-day-adoption-playbook.md):** Concrete Day 1, 30-day, and 90-day moves across Micro, Meso, and Macro scales — bridging offline habits on paper to collaborative transformation on **[the BUMPS® Platform](https://www.bumps.app)**.
+* **[6.2 Adoption Across Scales](./06-the-pragmatic-playbook/02-the-90-day-adoption-playbook.md):** How BUMPONOMICS® takes hold across Micro, Meso, and Macro scales — independently or collaboratively on **[the BUMPS® Platform](https://www.bumps.app)**.
 
 ---
 

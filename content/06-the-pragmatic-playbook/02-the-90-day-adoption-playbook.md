@@ -1,64 +1,61 @@
 ---
 layout: doc
-title: "6.2 The 90-Day Adoption Playbook"
+title: "6.2 Adoption Across Scales"
 ---
 
-# 6.2 The 90-Day Adoption Playbook
+# 6.2 Adoption Across Scales
 
-Real economic change does not wait for a global treaty. Putting the **[BUMPS Theory of Change](../03-transforming-economic-theory/03-the-dual-dynamic.md#bumps-theory-of-change)** into daily motion, it starts wherever a person, team, or community refuses to keep funding a broken loop — and scales only as fast as real results earn trust.
+Real economic change does not wait for a global treaty. Putting the **[BUMPS Theory of Change](../03-transforming-economic-theory/03-the-dual-dynamic.md#bumps-theory-of-change)** into motion, it starts wherever a person, business, or community refuses to keep funding a broken loop — and spreads only as fast as real results earn trust.
 
 > [!NOTE] From the Field — The Biggest Surprise in Building BUMPS®
-> Across ten years of taking the BUMPS® platform from concept to reality, the single biggest surprise was discovering that **individuals (Micro), businesses and organisations (Meso), and societal institutions (Macro) are simply not problem-transforming.** Problems exist everywhere, hiding in plain sight — we simply cannot seem to see them, **yet they define everything we do.** Treated as a negative stigma or almost *"not a thing"*, most people and organisations genuinely lack any practical method for dealing with them. That is why adoption must begin with a simple, stigma-free habit on paper before touching software.
+> Across ten years of taking the BUMPS® platform from concept to reality, the single biggest surprise was discovering that **individuals (Micro), businesses and organisations (Meso), and societal institutions (Macro) are simply not problem-transforming.** Problems exist everywhere, hiding in plain sight — we simply cannot seem to see them, **yet they define everything we do.** Treated as a negative stigma or almost *"not a thing"*, most people and organisations genuinely lack a shared way of seeing and navigating them.
 
-Because people have finite time, energy, and resources, no one is expected to govern everything — people naturally focus on problems within their own circle of control and influence. Engaging wider communities in larger, harder-to-grasp problems works only when those problems are made **(1) visible, (2) accessible, and (3) actionable** for the people directly impacted. This playbook therefore breaks adoption into **three practical horizons** across Micro, Meso, and Macro scales.
-
----
-
-## Day 1 — The Micro Playbook (You & Your Household)
-
-Start small, offline, and with zero bureaucracy. Pick **one** recurring strain in daily life — finances, commuting, caregiving, or energy waste — and run the **two-minute SPARRING habit**:
-
-1. **Name the Situation & 4D level:** Write one plain sentence describing what is getting worse and whether it sits at *Discomfort, Disadvantage, Dysfunction,* or *Demise*.
-2. **Choose one reversible Action:** Pick the smallest move you can test this week without betting the house.
-3. **Set a falsification signal:** Decide upfront what concrete sign by Sunday will tell you the move failed — and stop cleanly once you reach negligible gains.
+Because people have finite time, energy, and resources, no one is expected to govern everything — people naturally focus on problems within their own circle of control and influence. Engaging wider communities in larger, harder-to-grasp problems works only when those problems are made **(1) visible, (2) accessible, and (3) actionable** for the people directly impacted. Adoption therefore unfolds across **three distinct scales**: Micro, Meso, and Macro.
 
 ---
 
-## First 30 Days — The Meso Playbook (Teams, Businesses & Worker Groups)
+## Micro Scale — Individuals & Households
 
-Organisations rarely fail from a lack of strategy decks; they fail because frontline Dysfunction stays invisible to leadership while hidden TRADE-OFFS erode morale and customer trust. *(For a stretched 30-person SME, start with a **Minimum Viable Month 1**: use only 4Ds + 2-minute SPARRING on one bottleneck before layering in Compasses and TRADE-OFFS.)*
-
-1. **Week 1 — Draft a One-Page Compass:** Agree your team's *Direction*, *Anti-Direction*, and *Non-Negotiable Boundaries* (including psychological safety so honest problem reporting is never punished).
-2. **Week 2 — Qualify One Stuck Problem:** Invite frontline staff, customers, and suppliers to corroborate **Proof-of-Problem** on one costly recurring bottleneck — separating real Dysfunction from pet projects.
-3. **Week 3 — Run a Multi-Party TRADE-OFFS Review:** Map who bears hidden *Time, Attention, Energy,* and *Fairness* costs across *Self, Others, Shared Systems,* and *Living Ecosystems*.
-4. **Week 4 — Launch One Bounded Swarm on [the BUMPS® Platform](https://www.bumps.app):** Move the active loop into a shared Space on **the BUMPS Platform** so every stakeholder can see the evidence, test one reversible Action with a clear falsification date, and attest the real Result together.
+At the personal and household level, adoption requires zero formal bureaucracy or software. It begins with a shift in perception: recognising recurring daily strain without stigma, distinguishing genuine **4D** escalation (*Discomfort → Demise*) from noise, testing small reversible adjustments instead of bolting on permanent dependencies, and stopping cleanly once further effort yields *negligible gains*.
 
 ---
 
-## First 90 Days — The Macro & Community Playbook
+## Meso Scale — Teams, Businesses & Worker Groups
+
+Organisations rarely fail from a lack of strategy decks; they fail because frontline *Dysfunction* stays invisible to leadership while hidden **TRADE-OFFS** erode morale and customer trust.
+
+At the Meso scale, adoption centres on seeing the organisation as a **constellation of problems** rather than static silos:
+1. **Shared Compass:** Clarifying *Direction*, *Anti-Direction*, and *Non-Negotiable Boundaries* — including psychological safety so honest problem reporting is never punished.
+2. **Corroborated Proof-of-Problem:** Inviting frontline staff, customers, and suppliers to corroborate recurring bottlenecks — separating real *Dysfunction* from pet projects.
+3. **Multi-Party TRADE-OFFS:** Making hidden *Time, Attention, Energy,* and *Fairness* costs visible across *Self, Others, Shared Systems,* and *Living Ecosystems*.
+4. **Bounded Swarms:** Letting cross-boundary teams converge around qualified problems, test falsifiable actions, and disperse cleanly once those problems reach negligible gains.
+
+---
+
+## Macro Scale — Communities, Regions & Coalitions
 
 When a problem spans neighbourhoods, supply chains, watersheds, or industry standards, no single organisation owns all the levers.
 
-1. **Days 1–30 — Anchor a Place-Based BUMPSCAPE™:** Open a shared Space on **[the BUMPS Platform](https://www.bumps.app)** anchored to a real town, watershed, or industry corridor, inviting citizens, local businesses, civic groups, and public bodies to log and corroborate Situations with privacy-preserving sensing.
-2. **Days 31–60 — Map WHO'S R-ARSED & Build Shared Coalitions:** Show where old rules trap competing actors in a **Revolve** loop, appoint dedicated guardians to speak for local ecosystems and future residents, and agree a shared **Dissolve** pilot.
-3. **Days 61–90 — Attest +GIVE & Publish Reusable Solutions:** Have living participants ratify the 90-day Review against physical boundary indicators — publishing what worked (and what failed) as open, reusable Solution blueprints for other regions.
+1. **Place-Based BUMPSCAPES™:** Anchoring shared spaces to real towns, watersheds, or industry corridors so citizens, local businesses, civic groups, and public bodies can surface and corroborate Situations with privacy-preserving sensing.
+2. **WHO'S R-ARSED & Shared-Floor Coalitions:** Exposing where old rules trap competing actors in a **Revolve** loop, giving voice to local ecosystems and future residents, and building joint purchasing, outcome-based funding, or legal reforms to **Dissolve** broken rules.
+3. **Verified +GIVE & Reusable Solutions:** Ratifying real-world results against physical boundary indicators — publishing what worked (and what failed) as open, reusable blueprints for other regions.
 
 ---
 
-## Paper vs. the BUMPS Platform: Using the Right Tool for the Scale
+## Open Method vs. the BUMPS Platform
 
-**Open Method vs. One Optional Solution:** Anyone can practise the full **BUMPONOMICS®** method offline — in a household, business, worker group, or city — with zero software lock-in or fees. The manuscript itself is published under **CC BY-NC-ND 4.0** solely to protect the text against commercial repackaging without permission, while **Bumpconductor B.V.** builds **[the BUMPS Platform](https://www.bumps.app)** and **BUMPSKILLS™** as one optional Solution designed to *connect people with problems*. To prevent platform capture, **the BUMPS Platform** is never mandatory, supports portable open exports so communities can move their mapped landscapes anywhere, and applies BUMPONOMICS recursively to itself. Match the tool to the coordination load:
+**Open Method vs. One Optional Platform:** Anyone can apply the **BUMPONOMICS®** lens and method independently — in a household, business, worker group, or city — with zero software lock-in or fees. The manuscript itself is published under **CC BY-NC-ND 4.0** solely to protect the text against commercial repackaging without permission, while **Bumpconductor B.V.** builds **[the BUMPS Platform](https://www.bumps.app)** and **BUMPSKILLS™** as one optional platform designed to *connect people with problems*. To prevent platform capture, **the BUMPS Platform** is never mandatory, supports portable open exports so communities can move their mapped landscapes anywhere, and applies BUMPONOMICS recursively to itself.
 
-| Scale & Coordination Load | Start Offline (Paper / Whiteboard) | Consider **[the BUMPS Platform](https://www.bumps.app)** *(Optional)* |
+| Scale & Coordination Load | Independent Use | **[the BUMPS Platform](https://www.bumps.app)** *(Optional)* |
 | :--- | :--- | :--- |
-| **Micro (1–5 people)** | Ideal for personal habits, family decisions, and 2-minute weekly SPARRING checks. | Optional — useful when you want to learn from reusable Solutions shared by others facing the same Situation. |
-| **Meso (Teams, Businesses, Worker Groups)** | Good for drafting your first 1-page Compass in a room together. | A purpose-built option once multiple perspectives, evidence trails, multi-party TRADE-OFFS, and quarterly Reviews need shared memory. |
-| **Macro (Cities, Watersheds, Coalitions)** | Useful for local town-hall listening sessions and Human-Only Sanctuaries. | A purpose-built option for privacy-preserving **BUMPSCAPES™**, corroborated Proof-of-Problem at scale, and quarantined AI pattern clustering with human-only attestations. |
+| **Micro (Individuals & Households)** | Natural lens for personal clarity, household decisions, and everyday SPARRING. | Optional — useful when learning from reusable Solutions shared by others facing the same Situation. |
+| **Meso (Teams, Businesses, Worker Groups)** | Clear framing for Compasses, problem constellations, and internal alignment. | Purpose-built once multiple perspectives, evidence trails, multi-party TRADE-OFFS, and Reviews require shared memory. |
+| **Macro (Cities, Watersheds, Coalitions)** | Useful for local listening sessions, boundary critique, and Human-Only Sanctuaries. | Purpose-built for privacy-preserving **BUMPSCAPES™**, corroborated Proof-of-Problem at scale, and quarantined AI pattern clustering with human-only attestations. |
 
 > [!NOTE] Live Platform Showcase & Real-World Cases — Coming Soon
 > Annotated screenshots, live public Spaces, corroborated real-world cases, and historical **Bumpstrata™** traces from **[the BUMPS Platform](https://www.bumps.app)** will be added here upon platform launch.
 
 > [!IMPORTANT] Key Takeaways
-> - You can start practising BUMPONOMICS today on a single sheet of paper — zero software or permission required.
-> - Move from Day 1 (one 2-minute SPARRING check) to Day 30 (a one-page Compass) to Day 90 (multi-party TRADE-OFFS and Reviews).
-> - Step up to **[the BUMPS Platform](https://www.bumps.app)** once multi-stakeholder memory, cross-boundary swarms, and place-based landscapes outgrow offline notes.
+> - **BUMPONOMICS®** is an open lens and operating method usable at Micro, Meso, or Macro scale with zero software lock-in.
+> - Real adoption starts by making problems visible, accessible, and actionable inside each actor's real circle of influence.
+> - **[the BUMPS Platform](https://www.bumps.app)** is one optional platform for when multi-stakeholder memory, cross-boundary swarms, and place-based landscapes outgrow informal coordination.

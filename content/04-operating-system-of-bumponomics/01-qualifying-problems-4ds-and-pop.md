@@ -67,10 +67,6 @@ To guard against severity inflation — where every faction lobbies to rate its 
 
 Crucially, Proof-of-Problem corroborates the **lived 4D breakdown** inside a shared **Situation** — not a single ideological theory of its cause. Because any big Situation holds many overlapping problems and viewpoints, opposing groups who agree on the harm but disagree on its cause do not wait to agree on theory. They break the Situation into smaller, visible parts and test rival ideas through small, safe-to-fail trials. Once a problem is honestly qualified, participants need a disciplined, self-correcting loop to act on it and verify real results.
 
-> [!TIP] In Practice — Qualify Before You Commit
-> - **Offline (2 minutes):** Write down one recurring pain, classify it honestly on the 4Ds (*Discomfort → Demise*), and name one observable fact anyone else can verify.
-> - **On [the BUMPS® Platform](https://www.bumps.app):** Log the Situation, invite affected perspectives to corroborate Proof-of-Problem, and let shared 4D evidence surface what truly warrants action.
-
 > [!IMPORTANT] Key Takeaways
 > - The **4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*) provide a practical rule of thumb for separating escalating harm from everyday noise.
 > - **Proof-of-Problem** requires multi-party corroboration and observable evidence, preventing unilateral lobbying or severity inflation.

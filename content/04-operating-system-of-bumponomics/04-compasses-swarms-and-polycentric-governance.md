@@ -65,10 +65,6 @@ Decentralised swarming is **not** anarchy. Polycentric governance pairs explicit
 > - **Connecting Silos (6+ Million Routers):** At a major UK broadband and TV operator, disconnected hardware, embedded-software, ISP, TV, and cloud teams had no live telemetry on six million routers — even though satellite TV ran over home WiFi. Amid *WHO'S R-ARSED* data-weaponising and resource hoarding, "organisational plumbing" linked those silos onto an existing cloud pipeline so leaders could see reality.
 > - **Industry Standards Forums as Boids Swarms:** Across broadband, WiFi, mobile, satellite, and home-automation forums, rival operators and suppliers produce overlapping standards. Like Reynolds's *Boids*, ecosystems spanning multiple forums succeed only when they avoid collisions, move at compatible speeds, gravitate to a shared centre — **and stay anchored to corroborated real-world problems.**
 
-> [!TIP] In Practice — Set a Compass & Form a Swarm
-> - **Offline (10 minutes):** Draft a one-page **Compass** (*Direction, Anti-Direction, Non-Negotiable Boundary*) for your team or household and agree who holds *advise*, *approve*, or *block* authority.
-> - **On [the BUMPS® Platform](https://www.bumps.app):** Publish a shared Space Compass, invite a cross-boundary Swarm around a qualified problem, and disperse cleanly once it reaches negligible gains.
-
 > [!IMPORTANT] Key Takeaways
 > - Organisations endure only while their problems remain live — discrete swarms dissolve at negligible gains, while lasting institutions adapt or dissolve when their problem class shifts.
 > - People come and go, but **problems remain** as the real centres of energy: to transform any organisation, transform its problems.

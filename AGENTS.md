@@ -11,7 +11,8 @@
 ---
 
 ## 2. Language, Tone & Invisible Scaffolding
-- **Authoritative, Plain CEFR B1/B2 Economic Prose**: Calm, balanced, vivid English (no villains/victims caricature, zero academic stiffness, zero corporate buzzwords, zero self-help/productivity-coaching tone).
+- **Authoritative, Plain CEFR B1/B2 Economic Prose**: Calm, balanced, vivid English (no villains/victims caricature, zero academic stiffness, zero corporate buzzwords, **zero self-help, productivity-coaching, or workshop-homework tone**).
+- **Zero Coaching, Worksheets & Prescriptive Solution-Pushing**: Never write timed exercises (`Offline (2/5/10 minutes)`), homework checklists (*"Write one plain sentence…"*, *"Your 5-Minute Kitchen-Table Test"*, *"15-Minute First Test"*, *"check by Sunday/Friday"*), `> [!TIP] In Practice` coaching boxes, or prescriptive how-to solutions. **BUMPONOMICS®** offers a sharper lens for *seeing* reality and treats standalone solutions as the action of last resort — never preach, coach, or assign homework to readers. Mechanically enforced by `npm run test:governance`.
 - **Strict Invisible Scaffolding (Zero Software Jargon in Book Prose)**:
   - Never leak raw `@bumps/ontology` package versions, TypeScript/enum identifiers (`ONTOLOGY_TIERS`, `CANONICAL_*`, `same_for_me`, `different_for_me`, `new_for_me`, `BoundaryJudgement`, `falsificationCriteria`), or software-manual structure into narrative book chapters or the landing page hero.
   - All formal machine-readable ontology specs (`@bumps/ontology`), code identifiers, and W3C `.ttl`/`.jsonld` files remain **strictly private** inside Bumpconductor B.V.'s internal registry — never publish them publicly on `www.bumponomics.com`.
@@ -38,6 +39,7 @@
 
 ## 5. Quality, Verification & Dev Process Gates
 - **Strict Private Ontology Guard (Invisible Scaffolding)**: Never publish `@bumps/ontology`, raw code identifiers, or W3C `.ttl`/`.jsonld` files into `content/` or `content/public/` (mechanically enforced by `npm run test:governance`).
+- **Author Review & `status: draft` Gate Before Live Deploy of New Pages**: Every newly authored page or major rewrite MUST start with `status: draft` in frontmatter (which mechanically blocks `npm run test:governance` and production builds). Never promote to `status: active`, commit, push, or deploy newly authored pages to `www.bumponomics.com` before the author has explicitly reviewed and approved the draft copy.
 - **Automated Governance Linting**: All content and code must pass `npm run test:governance` before staging or committing.
 - **Rule 8 — Mandatory Empirical Visual Proof & Preview Hygiene**:
   - Verify changes with a clean production build (`npm run build`).

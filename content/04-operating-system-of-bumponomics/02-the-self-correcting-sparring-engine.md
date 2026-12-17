@@ -72,17 +72,13 @@ flowchart TD
 | **Complex / Wicked** | Parallel **safe-to-fail probes**; amplify what works, dampen what fails. | Reserve exploration budget so *ING* does not lock onto local optima. |
 | **Chaotic** | Immediate stabilising action (*act–sense–respond*). | Stabilise *Demise* first; run formal corroboration once bleeding stops. |
 
-5. **Two-Tier Progressive Disclosure:** *Everyday Micro Habit (2 minutes, on paper):* What is broken, what is the smallest reversible move, and what signal proves it wrong by Friday? *Institutional Meso/Macro Review:* Unlocks multi-party evidence, reusable blueprints, and quarterly Reviews only when complexity demands them.
+5. **Two-Tier Scale Matching:** At everyday Micro scale, the loop stays lightweight — noticing what is deteriorating, testing a reversible adjustment, and observing what actually changes. At Meso and Macro scales, it unlocks multi-party evidence, reusable blueprints, and formal Reviews only when institutional complexity demands them.
 
 ---
 
 ## How the System Transforms Itself
 
 Because the SPARRING loop applies recursively, participants also apply it to **the rules, incentives, and boundaries of the economic system itself** — flagging unintended harm early so institutions self-correct before crisis forces collapse.
-
-> [!TIP] In Practice — Run a Loop This Week
-> - **Offline (2 minutes):** Pick one stuck issue, choose the smallest reversible Action, and name the signal and date that would prove it wrong.
-> - **On [the BUMPS® Platform](https://www.bumps.app):** Track the live SPARRING loop, separate Actions from reusable Solutions, and record honest Reviews until Negligible Gains.
 
 > [!IMPORTANT] Key Takeaways
 > - **SPARRING** turns observed human adaptation into a shared operating loop.
