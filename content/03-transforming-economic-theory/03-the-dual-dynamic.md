@@ -57,7 +57,9 @@ Only when an organically emerging problem still persists after those paths are t
 
 ## BUMPS Theory of Change
 
-At its core, the **BUMPS Theory of Change** rests on two plain truths. First, **real problems are the necessary conditions that drive change** — people and institutions rarely transform for abstract slogans, but they do move when a live problem creates genuine pull or push. Second, **micro actions ultimately compound into observable macro movements** — much like birds in a flock turning together without a central commander (**Craig Reynolds**, *Flocks, Herds, and Schools*, 1987).
+At its core, the **BUMPS Theory of Change** rests on three plain truths. First, **real problems are the necessary conditions that drive change** — people and institutions rarely transform for abstract slogans, but they move when a live problem creates genuine pull or push. Second, **micro actions compound into observable macro movements** — much like birds in a flock turning together without a central commander (**Craig Reynolds**, *Flocks, Herds, and Schools*, 1987).
+
+Third, **people let go of smaller rivalries and align when a larger, more meaningful shared bump comes into view.** As social psychologist **Muzafer Sherif** (*Intergroup Conflict and Cooperation*, 1961) demonstrated in the Robbers Cave experiment, competing sides quickly collaborate when facing a genuine common threat neither can transform alone — whereas manufactured problems fail because actors neither find them meaningful nor trust them.
 
 Most economic reform stalls waiting for governments to act, yet better ideas alone cannot break entrenched lock-in (**W. Brian Arthur**, *Increasing Returns and Path Dependence*, 1994). Like **Dave Snowden & The Cynefin Company's** *Vector Theory of Change*, **BUMPONOMICS®** refuses rigid end-state blueprints: it starts from present reality, aligns participants around clear **Direction** and **Anti-Direction** vectors, and lets small, falsifiable **SPARRING** micro-actions build coordinated macro tipping points across three stages (put into practice in Parts IV–V):
 
