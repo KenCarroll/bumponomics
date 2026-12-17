@@ -34,7 +34,7 @@ Once a leader makes that shift — seeing the organisation as a **constellation 
 
 Explore the **Meso** layer at your own pace — without having to wade through macroeconomic theory first:
 
-* **Qualifying bottlenecks & adaptive loops:** **[4.1 The 4Ds & Proof-of-Problem](/04-operating-system-of-bumponomics/01-qualifying-problems-4ds-and-pop)** and **[4.2 The SPARRING Engine](/04-operating-system-of-bumponomics/02-the-self-correcting-sparring-engine)**.
-* **Exposing hidden costs & fluid swarms:** **[4.3 TRADE-OFFS](/04-operating-system-of-bumponomics/03-beyond-the-single-bottom-line)**, **[4.4 Compasses & Swarms](/04-operating-system-of-bumponomics/04-compasses-swarms-and-polycentric-governance)**, and **[4.5 Visual Bumps & DEBASE](/04-operating-system-of-bumponomics/05-holon-systems-and-place-landscapes)**.
-* **Worked example & organisational adoption:** **[6.1 A Worked Example End-to-End](/06-the-pragmatic-playbook/01-a-worked-example-end-to-end)** and **[6.2 Adoption Across Scales (Meso)](/06-the-pragmatic-playbook/02-the-90-day-adoption-playbook#meso-scale-teams-businesses-worker-groups)**.
+* **Qualifying bottlenecks & adaptive loops:** **[3.12 The 4Ds](/03-bumponomics/12-the-4ds)**, **[3.13 Proof-of-Problem](/03-bumponomics/13-proof-of-problem)**, and **[3.14 The SPARRING Engine](/03-bumponomics/14-the-sparring-engine)**.
+* **Exposing hidden costs & fluid swarms:** **[3.15 TRADE-OFFS](/03-bumponomics/15-trade-offs)**, **[3.9 Problem Constellations & Swarms](/03-bumponomics/09-constellations-and-swarms)**, and **[3.4 BUMPSCAPES™](/03-bumponomics/04-bumpscapes)**.
+* **Worked example & organisational adoption:** **[5.1 A Worked Example End-to-End](/05-seeing-it-in-motion/01-a-worked-example-end-to-end)** and **[5.2 Adoption Across Scales (Meso)](/05-seeing-it-in-motion/02-adoption-across-scales#meso-scale-teams-businesses-worker-groups)**.
 * **Optional tooling at scale:** When multi-team, supplier, or customer landscapes outgrow informal visibility, explore **[the BUMPS® Platform](https://www.bumps.app)** — one optional platform built by **Bumpconductor B.V.** to map and transform problems across boundaries.

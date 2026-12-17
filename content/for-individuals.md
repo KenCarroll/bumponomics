@@ -30,7 +30,8 @@ Modern culture treats problems either as a personal failure to hide or as a poli
 
 Explore the **Micro** layer on its own without wading into corporate or macroeconomic chapters:
 
-* **[2.2 What a Problem Actually Is](/02-problems-engine-of-value/02-what-a-problem-actually-is):** Why real problems are not optional *"challenges"*, and why isolated fixes shift strain into neighbouring parts of life.
-* **[4.1 Qualifying Problems: The 4Ds](/04-operating-system-of-bumponomics/01-qualifying-problems-4ds-and-pop):** Separating genuine, escalating harm from everyday noise.
-* **[4.2 The Self-Correcting SPARRING Engine](/04-operating-system-of-bumponomics/02-the-self-correcting-sparring-engine):** How natural human adaptation works — and why stopping at *negligible gains* matters.
-* **[6.2 Adoption Across Scales (Micro)](/06-the-pragmatic-playbook/02-the-90-day-adoption-playbook#micro-scale-individuals-households):** How the Micro layer connects upward into teams and communities *(with zero software required, or optional shared spaces on [the BUMPS® Platform](https://www.bumps.app))*.
+* **[1.1 Personal & Household Problems (Micro)](/01-our-common-ground/01-personal-and-household-problems):** Everyday essentials, caregiving, finite mental bandwidth, and how wider systems press into daily life.
+* **[1.4 What a Problem Actually Is](/01-our-common-ground/04-what-a-problem-actually-is):** Why real problems are not optional *"challenges"*, and why isolated fixes shift strain into neighbouring parts of life.
+* **[3.12 The 4Ds](/03-bumponomics/12-the-4ds)** & **[3.13 Proof-of-Problem](/03-bumponomics/13-proof-of-problem):** Separating genuine, escalating harm from everyday noise.
+* **[3.14 The SPARRING Engine](/03-bumponomics/14-the-sparring-engine):** How natural human adaptation works — and why stopping at *negligible gains* matters.
+* **[5.2 Adoption Across Scales (Micro)](/05-seeing-it-in-motion/02-adoption-across-scales#micro-scale-individuals-households):** How the Micro layer connects upward into teams and communities *(with zero software required, or optional shared spaces on [the BUMPS® Platform](https://www.bumps.app))*.

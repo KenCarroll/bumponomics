@@ -81,7 +81,7 @@ hero:
     <div class="hiai-content">
       <div class="hiai-eyebrow">HUMAN INTELLIGENCE (HI) OVER AI</div>
       <h3>Large Living Networks Over Large Language Models</h3>
-      <p>AI brings unmatched analytical scale, yet standalone Large Language Models flatten diverse human voices into synthetic consensus. BUMPONOMICS puts <strong>Human Intelligence over AI</strong> — building <strong>Large Living Networks (LLNs)</strong> where living people preserve genuine dissent, provenance, and sovereignty over values and truth. <a href="/05-measuring-progress/02-human-sovereignty-in-an-ai-economy">Read Chapter 5.2 →</a></p>
+      <p>AI brings unmatched analytical scale, yet standalone Large Language Models flatten diverse human voices into synthetic consensus. BUMPONOMICS puts <strong>Human Intelligence over AI</strong> — building <strong>Large Living Networks (LLNs)</strong> where living people preserve genuine dissent, provenance, and sovereignty over values and truth. <a href="/04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy">Read Chapter 4.3 →</a></p>
     </div>
   </div>
 </div>
@@ -132,8 +132,8 @@ hero:
         Making problems visible also exposes <strong>WHO'S R-ARSED</strong> — who benefits from keeping a problem alive, who blocks change, who orchestrates it, and who suffers — alongside the full <strong>TRADE-OFFS</strong> across time, resources, people, shared systems, and living ecosystems. Costs can no longer be quietly shifted out of sight.
       </p>
       <div class="transparency-links">
-        <a href="/03-transforming-economic-theory/02-whos-r-arsed">Ch. 3.2: WHO'S R-ARSED →</a>
-        <a href="/04-operating-system-of-bumponomics/03-beyond-the-single-bottom-line">Ch. 4.3: TRADE-OFFS →</a>
+        <a href="/03-bumponomics/08-whos-r-arsed">Ch. 3.5: WHO'S R-ARSED →</a>
+        <a href="/03-bumponomics/15-trade-offs">Ch. 3.8: TRADE-OFFS →</a>
       </div>
     </div>
   </div>

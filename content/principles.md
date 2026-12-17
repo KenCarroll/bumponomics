@@ -7,7 +7,7 @@ title: "Principles & Heuristics"
 
 > **In economic life: no problems, no action. No problems, no organisation. No problems, no progress.**
 >
-> **The Progress Formula:** `Progress (±) = f(Places, Participants, Problems)` — connecting the places people care about, the participants affected, and the real problems they face.
+> **Conditions for Progress:** `Progress (±) = f(Places, Participants, Problems)` — connecting the places people care about, the participants affected, and the real problems they face.
 
 To stay honest and usable in complex reality, **BUMPONOMICS®** separates three things that conventional frameworks blur together:
 * **Assumptions *(Open to Test)*:** Falsifiable hypotheses about how reality, humans, and organisations behave — laid out in the **[Introduction](/introduction#our-foundational-assumptions-open-to-test)**.
@@ -36,12 +36,12 @@ When navigating messy, unpredictable situations on a Tuesday afternoon, use thes
 
 | Heuristic | Plain Rule of Thumb | Where to Read |
 | :--- | :--- | :--- |
-| **1. The 4Ds** | Separate escalating strain (*Discomfort → Disadvantage → Dysfunction → Demise*) from noise before committing energy. | **[4.1 Qualifying Problems](/04-operating-system-of-bumponomics/01-qualifying-problems-4ds-and-pop)** |
-| **2. Solutions as Last Resort** | Before building a new product, law, or programme, test whether the problem can be **Dissolved** by fixing a broken rule, **Absolved**, or **Evolved** away. | **[3.3 Dissolve to Solve](/03-transforming-economic-theory/03-the-dual-dynamic)** |
-| **3. SPARRING & Negligible Gains** | State upfront what observable sign would prove your move wrong — and stop cleanly once extra effort stops paying off (never while affected people sit at *Dysfunction* or *Demise*). | **[4.2 SPARRING](/04-operating-system-of-bumponomics/02-the-self-correcting-sparring-engine)** |
-| **4. Multi-Party TRADE-OFFS** | Keep money inside *Resources* and check who actually pays across *Self, Others, Shared Systems,* and *Living Ecosystems*. | **[4.3 TRADE-OFFS](/04-operating-system-of-bumponomics/03-beyond-the-single-bottom-line)** |
-| **5. The 4D Consequence Test** | Remove the problem a role or organisation serves — if no real 4D harm follows (including delayed safety or upkeep harm), that work is no longer consequential. | **[4.4 Compasses & Swarms](/04-operating-system-of-bumponomics/04-compasses-swarms-and-polycentric-governance)** |
-| **6. +GIVE Over GDP** | Ask of any win: *does it widen our shared living options inside natural limits, or narrow them?* | **[5.1 GIVE Over GDP](/05-measuring-progress/01-give-over-gdp-and-progress-traps)** |
+| **1. The 4Ds** | Separate escalating strain (*Discomfort → Disadvantage → Dysfunction → Demise*) from noise before committing energy. | **[3.3 Qualifying Problems](/03-bumponomics/12-the-4ds)** |
+| **2. Solutions as Last Resort** | Before building a new product, law, or programme, test whether the problem can be **Dissolved** by fixing a broken rule, **Absolved**, or **Evolved** away. | **[3.7 BUMPS Theory of Change](/03-bumponomics/16-bumps-theory-of-change)** |
+| **3. SPARRING & Negligible Gains** | State upfront what observable sign would prove your move wrong — and stop cleanly once extra effort stops paying off (never while affected people sit at *Dysfunction* or *Demise*). | **[3.6 SPARRING](/03-bumponomics/14-the-sparring-engine)** |
+| **4. Multi-Party TRADE-OFFS** | Keep money inside *Resources* and check who actually pays across *Self, Others, Shared Systems,* and *Living Ecosystems*. | **[3.8 TRADE-OFFS](/03-bumponomics/15-trade-offs)** |
+| **5. The 4D Consequence Test** | Remove the problem a role or organisation serves — if no real 4D harm follows (including delayed safety or upkeep harm), that work is no longer consequential. | **[3.9 Constellations & Swarms](/03-bumponomics/09-constellations-and-swarms)** |
+| **6. +GIVE Over GDP** | Ask of any win: *does it widen our shared living options inside natural limits, or narrow them?* | **[4.2 GIVE Over GDP](/04-possible-directions-and-transition/02-give-over-gdp-and-progress-traps)** |
 
 ---
 

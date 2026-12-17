@@ -1,0 +1,25 @@
+---
+layout: doc
+title: "Part V — Seeing It in Motion Across Scales"
+---
+
+<BumpsIcon name="playbook" eyebrow="Part V · Seeing It in Motion" />
+
+# Part V — Seeing It in Motion Across Scales
+
+> *"There is nothing so practical as a good theory."*
+> — **Kurt Lewin**, *Field Theory in Social Science* (1951)
+
+An economic theory only earns its keep when ordinary people, teams, enterprises, and communities can pick it up on a Monday morning and use it to change a real situation.
+
+Because **BUMPONOMICS®** is designed as a **pragmatic playbook for real change** — and has already been translated into a working Problem Transformation Network (social network) on **[the BUMPS® Platform](https://www.bumps.app)** — Part V moves from architecture to seeing the whole framework in motion across scales.
+
+> [!NOTE] Illustrative Scenarios vs. Live Real-World Cases
+> To stay strictly honest and avoid inventing retrospective case statistics, this Part uses **transparently illustrative everyday scenarios** to show how every mechanism connects in practice. Live, corroborated real-world use-cases will be captured openly inside **[the BUMPS Platform](https://www.bumps.app)** as communities and organisations put the network to work.
+
+---
+
+## What Part V Covers
+
+* **[5.1 A Worked Example End-to-End](./01-a-worked-example-end-to-end.md):** Walking one everyday town-centre problem all the way through *Situation → 4Ds & Proof-of-Problem → WHO'S R-ARSED → SPARRING → TRADE-OFFS → Swarm → +GIVE* — showing both the offline moves and how the same workflow scales on **[the BUMPS Platform](https://www.bumps.app)**.
+* **[5.2 Adoption Across Scales](./02-adoption-across-scales.md):** How adoption unfolds across Micro, Meso, and Macro scales — plus a clear guide on when informal visibility is enough and when to move to **[the BUMPS Platform](https://www.bumps.app)**.

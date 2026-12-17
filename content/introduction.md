@@ -75,42 +75,39 @@ Every economic theory rests on underlying assumptions — most leave them hidden
 
 ## How This Book Is Structured (Following the SPARRING Loop)
 
-This book practises what it argues. Rather than asserting a framework from the top down, the six Parts follow the **SPARRING** loop — treating **BUMPONOMICS®** itself as one transparent, falsifiable macro **Action** responding to today's economic situations, open to real-world review:
+This book practises what it argues. Rather than asserting a framework from the top down, the five Parts follow the **SPARRING** loop — treating **BUMPONOMICS®** itself as one transparent, falsifiable macro **Action** responding to today's economic situations, open to real-world review:
 
 ```mermaid
 flowchart TD
-  S["S · Part I: The Economic Situation (GDP Engine, Boundaries & Micro/Meso/Macro Perspectives)"]
-  P["P · Part II: Five Compounding Problems & Evolutionary Limits"]
-  PR["Prior A/R · Part III: 17 Economic Schools & WHO'S R-ARSED Power Dynamics"]
-  A["A · Parts IV & V (5.1–5.2): BUMPONOMICS® Macro Actions (4Ds, SPARRING, TRADE-OFFS, Swarms, Holons, GIVE, HI over AI)"]
-  R["R/R · Part V (5.3–5.4): Hypothesised Results & Falsifiable Review (Balance Sheet & PESTEL)"]
-  ING["ING · Part VI: Worked Example, 90-Day Playbook & Live Iteration"]
+  S["S · Part I: Our Common Ground (Micro, Meso & Macro Lived Problems)"]
+  P["P · Part II: Today's Economic System (Boundaries, Incentives, 17 Schools & The Missing Engine)"]
+  A["A · Part III: BUMPONOMICS® (3.1–3.10: Conditions for Progress, Visual Bumps, 4Ds, DEBASE, WHO'S R-ARSED, SPARRING, TRADE-OFFS, Swarms & BUMPSCAPES™)"]
+  R["R/R · Part IV: Possible Directions, Progress & Transition (Compass Choice, GIVE, HI over AI, Balance Sheet & PESTEL)"]
+  ING["ING · Part V: Seeing It in Motion Across Scales (Worked Example & Adoption)"]
 
   S --> P
-  P --> PR
-  PR --> A
+  P --> A
   A --> R
   R --> ING
   ING -.->|"Next loop as reality shifts"| S
 ```
 
-1. **Part I — The Economic Situation *(Situations & Perspectives)*:** Examines today's dominant economic system, the accounting boundaries it draws, and the colliding perspectives of Micro, Meso, and Macro actors.
-2. **Part II — Problems as the Engine of Value *(Problems, Trends & Forces)*:** Maps five compounding structural breakdowns, the demographic, technological, and ecological currents reshaping them, and the evolutionary limits of dominant systems.
-3. **Part III — Transforming Economic Theory *(Prior Actions & Results)*:** Audits what seventeen major economic schools have already tried, exposes why broken incentives persist (**WHO'S R-ARSED**), and sets out the **BUMPS Theory of Change** (*Dissolve to Solve*).
-4. **Part IV — The Operating System of BUMPONOMICS *(Core Macro Actions)*:** Decomposes the economic breakdown into concrete sub-problems — earning each mechanism (*4Ds & Proof-of-Problem, SPARRING, TRADE-OFFS, Compasses & Swarms, and Holon Systems*) against existing real-world alternatives.
-5. **Part V — Measuring Progress *(Viability Actions & Hypothesised Results / Review)*:** Adds **GIVE over GDP** and **Human Sovereignty in an AI Economy** as viability guardrails, then weighs our hypothesised macro Results honestly across the Balance Sheet and **PESTEL** societal outlook.
-6. **Part VI — The Pragmatic Playbook *(Iterate until Negligible Gains)*:** Walks an illustrative everyday problem end-to-end and shows how adoption unfolds across Micro, Meso, and Macro scales — independently or on **[the BUMPS Platform](https://www.bumps.app)**.
+1. **Part I — Our Common Ground *(Situations & Lived Problems · Zero BUMPS Jargon)*:** Establishes shared reality across personal (Micro), business (Meso), and societal (Macro) life — separating each layer cleanly before examining what a problem actually is.
+2. **Part II — Today's Economic System *(Slice 1: Current Actions & Outcomes · Zero BUMPS Jargon)*:** Traces how today's economic system cuts through all three layers — its boundaries, colliding incentives, evolutionary limits, what seventeen major economic schools have already tried, and the missing engine none of them built.
+3. **Part III — BUMPONOMICS® *(Slice 2: The Unified Problem-Transforming Framework · Ch. 3.1–3.10)*:** Builds **BUMPONOMICS®** (BUMPS® thinking applied to economics) from the ground up — from Conditions for Progress, Visual Bumps, Spaces, Situations, Parts, and Holons through the 4Ds, Proof-of-Problem, Perspectives & DEBASE, WHO'S R-ARSED, the SPARRING Engine, the BUMPS Theory of Change, TRADE-OFFS, Problem-Bound Swarms, and BUMPSCAPES™.
+4. **Part IV — Possible Directions, Progress & Transition *(Where to Point the Compass & Hypothesised Review · Ch. 4.1–4.5)*:** Separates the neutral framework from the author's own direction of travel — introducing **GIVE over GDP**, **Human Sovereignty in an AI Economy**, the Balance Sheet & Future Horizons, and a **PESTEL** societal outlook.
+5. **Part V — Seeing It in Motion Across Scales *(Worked Example & Adoption · Ch. 5.1–5.2)*:** Walks an illustrative everyday problem end-to-end and shows how adoption unfolds across Micro, Meso, and Macro scales — independently or on **[the BUMPS Platform](https://www.bumps.app)**.
 
 ### Explicit Directed Edges: Problem → Action → Falsifiable Review
-To keep **BUMPONOMICS** honest and testable against reality, each of Part II's five structural problems maps directly to proposed **BUMPONOMICS** actions and observable signals that would falsify or refine them in real pilots:
+To keep **BUMPONOMICS** honest and testable against reality, each of Part I's five structural macro problems maps directly to proposed **BUMPONOMICS** actions and observable signals that would falsify or refine them in real pilots:
 
-| Part II Problem *(Node)* | Targeted BUMPONOMICS® Action *(Edge)* | Falsifiable Review Signal *(What Would Prove Us Wrong)* |
+| Part I Macro Problem *(Node)* | Targeted BUMPONOMICS® Action *(Edge)* | Falsifiable Review Signal *(What Would Prove Us Wrong)* |
 | :--- | :--- | :--- |
-| **1. Ecological Breach** | **TRADE-OFFS** ecological floors (4.3) + **+GIVE** two-part check (5.1) | Local pilots expand activity while continuing to deplete nature or push damage onto other regions. |
-| **2. Human Bandwidth & Burnout** | **4Ds & Proof-of-Problem** (4.1) + **Negligible Gains** stopping rule (4.2) | Frontline participants burn out from reporting overhead or abandon the loop within 90 days. |
-| **3. Financialisation & Debt Treadmill** | **Problem-Bound Organisations** (4.4) + **Three Funding Pots & Problem Marketplace** (5.3) | Outcome-funded pilots fail to attract capital or trigger Cobra-Effect problem gaming. |
-| **4. Cognitive Automation & AI** | **Human Sovereignty & Large Living Networks** (5.2) | Formally sovereign humans systematically rubber-stamp AI drafts under everyday workloads. |
-| **5. Global Commons Paralysis** | **Holon Systems & BUMPSCAPES™** (4.5) + **Shared-Floor Coalitions** (3.3, 4.4) | Cross-boundary pilots stall in vetocracy or fail to shift incumbent behaviour even when problems are visible. |
+| **1. Ecological Breach** | **TRADE-OFFS** ecological floors (3.8) + **+GIVE** two-part check (4.2) | Local pilots expand activity while continuing to deplete nature or push damage onto other regions. |
+| **2. Human Bandwidth & Burnout** | **4Ds & Proof-of-Problem** (3.3) + **Negligible Gains** stopping rule (3.6) | Frontline participants burn out from reporting overhead or abandon the loop within 90 days. |
+| **3. Financialisation & Debt Treadmill** | **Problem-Bound Organisations** (3.9) + **Three Funding Pots & Problem Marketplace** (4.4) | Outcome-funded pilots fail to attract capital or trigger Cobra-Effect problem gaming. |
+| **4. Cognitive Automation & AI** | **Human Sovereignty & Large Living Networks** (4.3) | Formally sovereign humans systematically rubber-stamp AI drafts under everyday workloads. |
+| **5. Global Commons Paralysis** | **BUMPSCAPES™ & Bumpstrata™** (3.10) + **Shared-Floor Coalitions** (3.7, 3.9) | Cross-boundary pilots stall in vetocracy or fail to shift incumbent behaviour even when problems are visible. |
 
 > [!NOTE] Living 2D/3D Directed Graph — Coming Soon
 > Once the full multi-chapter book graph is ingested into **[the BUMPS Platform](https://www.bumps.app)**, interactive 2D/3D directed **BUMPSCAPE™** views of *BUMPONOMICS®* will be published in a dedicated companion Appendix.

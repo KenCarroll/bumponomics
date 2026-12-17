@@ -200,13 +200,6 @@ function hasActiveChild(items) {
           <a href="/contents" @click="toggleDrawer" class="drawer-standalone-link" :class="{ 'is-active': isActive('/contents') }">Table of Contents</a>
         </div>
 
-        <div class="drawer-section-label">Read by Layer</div>
-        <div class="drawer-top-actions">
-          <a href="/for-individuals" @click="toggleDrawer" class="drawer-standalone-link" :class="{ 'is-active': isActive('/for-individuals') }" :aria-current="isActive('/for-individuals') ? 'page' : undefined">Micro · Individuals &amp; Families</a>
-          <a href="/for-business-leaders" @click="toggleDrawer" class="drawer-standalone-link" :class="{ 'is-active': isActive('/for-business-leaders') }" :aria-current="isActive('/for-business-leaders') ? 'page' : undefined">Meso · Businesses &amp; Teams</a>
-          <a href="/for-policymakers" @click="toggleDrawer" class="drawer-standalone-link" :class="{ 'is-active': isActive('/for-policymakers') }" :aria-current="isActive('/for-policymakers') ? 'page' : undefined">Macro · Policy &amp; Society</a>
-        </div>
-
         <div class="drawer-section-label">The Book</div>
 
         <div class="drawer-group">

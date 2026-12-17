@@ -88,6 +88,10 @@ const BLACKLISTED_PATTERNS = [
   {
     pattern: /\b(Write down one|on one sheet of paper|single sheet of paper|this week,\s*on paper|reality check by)\b/i,
     reason: 'Self-help / worksheet homework prompt prohibited per AGENTS.md Section 2.'
+  },
+  {
+    pattern: /\b(we|you)\s+must\b/i,
+    reason: 'Preachy imperative phrasing ("we must" / "you must") alienates readers. Write in calm, peer-to-peer observational prose.'
   }
 ];
 
@@ -148,6 +152,27 @@ function checkFile(filePath) {
       console.error(`❌ [DRAFT GATE] ${relPath}`);
       console.error('   Page is marked "status: draft" — requires explicit author review and promotion to "status: active" before building, committing, or deploying.\n');
       totalErrors++;
+    }
+  }
+
+  // Check 0b: Strict "Zero BUMPS Thinking Before Part III" wall (content/01-* and content/02-*)
+  if (filePath.endsWith('.md') && /^content\/0[12]-/.test(relPath)) {
+    const PREMATURE_BUMPS_RULES = [
+      /\b(BUMPONOMICS|BUMPSCAPES|Bumpstrata|BUMPSKILLS|SPARRING|WHO'S R-ARSED|R-ARSED|TRADE-OFFS|Proof-of-Problem|Dissolve to Solve|Visual Bump|BUMPS-Berg|bumps?)\b/i,
+      /\b(4Ds|DEBASE|\+GIVE|GIVE)\b/
+    ];
+    for (let i = 0; i < lines.length; i++) {
+      // Strip markdown link URLs so a link pointing forward to ../03-introducing-bumps-thinking/ doesn't trip prose checks
+      const proseLine = lines[i].replace(/\]\([^)]+\)/g, ']');
+      for (const regex of PREMATURE_BUMPS_RULES) {
+        const m = proseLine.match(regex);
+        if (m) {
+          console.error(`❌ [PREMATURE BUMPS WALL] ${relPath}:${i + 1}`);
+          console.error(`   Found BUMPS term "${m[0]}" inside Part I/II (strictly prohibited before Part III).`);
+          console.error(`   Line content: "${lines[i].trim()}"\n`);
+          totalErrors++;
+        }
+      }
     }
   }
 

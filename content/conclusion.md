@@ -7,14 +7,13 @@ title: "Conclusion & Next Steps"
 
 We began with a practical, demanding question: **how do we steer economics towards long-term viability so that it works for living systems — and endures for our lifetimes?**
 
-Across six parts, this book traced a self-correcting path from economic diagnosis to daily practice:
+Across five parts, this book traced a self-correcting path from shared lived reality to daily practice:
 
-* **Part I** looked squarely at today's economic situation — crediting the dominant system's strengths while exposing the boundary mismatch between financial rules, the living operating environment, and human incentives.
-* **Part II** examined five interlocking breakdowns, distinguished real problems from optional challenges, and showed why dominant systems eventually overshoot their host environment.
-* **Part III** audited seventeen schools of economic thought, mapped power and vested incentives through **WHO'S R-ARSED**, and established the Dual Dynamic of **Dissolve to Solve**.
-* **Part IV** laid out the operating system of **BUMPONOMICS** — qualifying real harm through the **4Ds & Proof-of-Problem**, running the **SPARRING** loop, accounting honestly across **TRADE-OFFS**, and coordinating through **Compasses, Swarms, Polycentric Governance, and Holon Systems**.
-* **Part V** established **GIVE over GDP** as a distributed viability check, protected **Human Sovereignty** in an AI economy, and faced the open macroeconomic questions of transition honestly.
-* **Part VI** turned the theory into a **Pragmatic Playbook** — walking an illustrative everyday problem end-to-end and laying out concrete Day 1, 30-day, and 90-day moves from paper to **[the BUMPS® Platform](https://www.bumps.app)**.
+* **Part I** established our common ground — looking squarely at lived personal (Micro), organisational (Meso), and societal/planetary (Macro) problems and what a problem actually is.
+* **Part II** traced how today's economic system cuts across all three layers — its boundaries, colliding incentives, evolutionary limits, what seventeen schools of thought have already tried, and the missing problem-transforming engine.
+* **Part III** built **BUMPONOMICS®** from the ground up — from Conditions for Progress, Visual Bumps, Spaces, Situations, Parts, and Holons through the **4Ds & Proof-of-Problem**, **Perspectives & DEBASE**, **WHO'S R-ARSED**, the **SPARRING** loop, the **BUMPS Theory of Change**, **TRADE-OFFS**, **Problem-Bound Swarms**, and **BUMPSCAPES™**.
+* **Part IV** separated the neutral framework from the author's own direction of travel — establishing **GIVE over GDP** as a distributed viability check, protecting **Human Sovereignty** in an AI economy, and facing the open macroeconomic and **PESTEL** questions of transition honestly.
+* **Part V** put the whole framework in motion across scales — walking an illustrative everyday problem end-to-end and showing how adoption unfolds across Micro, Meso, and Macro layers from paper to **[the BUMPS® Platform](https://www.bumps.app)**.
 
 ---
 
@@ -33,7 +32,7 @@ For everyday practice — whether in a household, an enterprise, a worker group,
 6. **Account Honestly Across All Four Boundaries (TRADE-OFFS):** Keep money inside *Resources*, weigh *Time, Resources, Attention, Direction, and Energy* against *Operating Environment, Future, Fairness, and States-of-Beings*, and expose costs shifted onto *Self, Others, Shared Systems,* or *Living Ecosystems*.
 
 ### <BumpsIcon name="give" :size="19" /> III. Rewards, Viability & Sovereignty
-7. **Reward Transforming Problems into Enablers, Not Maintaining Them:** Make qualified problems visible, accessible, and actionable in open marketplaces that reward evolving or dissolving problems into lasting enablers — rather than sustaining symptoms or bolting on permanent solution scaffolding we must live with forever.
+7. **Reward Transforming Problems into Enablers, Not Maintaining Them:** Make qualified problems visible, accessible, and actionable in open marketplaces that reward evolving or dissolving problems into lasting enablers — rather than sustaining symptoms or bolting on permanent solution scaffolding left behind to maintain forever.
 8. **Steer by Distributed Compasses Towards +GIVE:** Pair self-authored Compasses, dynamic Swarms, and auditable polycentric governance with **+GIVE** (*Gross Increased Variety of Environment*) checked against hard biophysical boundaries.
 9. **Protect Living Human Sovereignty:** Use AI for analytical scale while keeping living humans strictly sovereign — Human-Only Sanctuaries, quarantined AI drafts, privacy-preserving collective sensing, and human-only attestations on consequential reviews.
 
@@ -60,7 +59,7 @@ Bumpivores therefore take care which problems they cultivate and consume, guided
 An economic theory is only as useful as what it changes in practice. You do not need to wait for global consensus to test whether these ideas hold up:
 
 ### 1. Practise It Immediately — No Software Required
-Pick one real, recurring problem in your household, team, or local community and run the two-minute **SPARRING** check from Chapter 4.2: *What is actually getting worse (and for whom)? What will we try next? What signal will tell us we are wrong?*
+Pick one real, recurring problem in your household, team, or local community and run the two-minute **SPARRING** check from Chapter 3.6: *What is actually getting worse (and for whom)? What will we try next? What signal will tell us we are wrong?*
 
 ### 2. Put BUMPONOMICS into Practice with the BUMPS® App & BUMPSKILLS™
 When problems span teams, organisations, or communities, paper notes quickly hit cognitive limits. **[the BUMPS® Platform](https://www.bumps.app)** is one optional software Solution for practising **BUMPONOMICS** — a Problem Transformation Network built by **Bumpconductor B.V.** where participants map living situations, qualify meaningful problems, weigh multi-party trade-offs, and pair Human Intelligence with quarantined AI scale while preserving human sovereignty. Alongside the platform, **BUMPSKILLS™** packages these problem-transforming habits into practical training usable offline or online.

@@ -25,48 +25,69 @@ title: "Table of Contents"
 
 ---
 
-### <BumpsIcon name="situation" :size="20" /> [Part I — The Economic Situation](./01-the-economic-situation/00-part-1-summary.md)
-* **[1.1 The Dominant Economic System](./01-the-economic-situation/01-the-dominant-economic-system.md):** What the modern GDP-driven operating system gets right, why its emerging weaknesses happen without central malice, and why it cannot self-correct on its own.
-* **[1.2 System Boundaries & The Operating Environment](./01-the-economic-situation/02-system-boundaries-and-operating-environment.md):** Exposing the boundary mismatch between what the financial ledger counts and what sits outside it in the living operating environment.
-* **[1.3 Actors, Perspectives & Incentives](./01-the-economic-situation/03-actors-perspectives-and-incentives.md):** Mapping Micro, Meso, and Macro participants, why their incentives collide, and why differing perspectives are vital early-warning signals.
+### <BumpsIcon name="problem" :size="20" /> [Part I — Our Common Ground](./01-our-common-ground/00-part-1-summary.md)
+* **[1.1 Personal & Household Problems (Micro)](./01-our-common-ground/01-personal-and-household-problems.md):** Everyday living costs, finite time and mental bandwidth, caregiving, health, and the quiet pressures inside homes and families.
+* **[1.2 Organisational & Business Problems (Meso)](./01-our-common-ground/02-organisational-and-business-problems.md):** Siloed handoffs, short-term margin pressure, workplace burnout, legacy processes, and sensory distance between boardrooms and frontlines.
+* **[1.3 Societal & Planetary Problems (Macro)](./01-our-common-ground/03-societal-and-planetary-problems.md):** Five interlocking macro breakdowns — ecological overshoot, demographic decline, financialisation, cognitive automation, and global commons paralysis.
+* **[1.4 What a Problem Actually Is](./01-our-common-ground/04-what-a-problem-actually-is.md):** Problems vs. *"challenges"*, why real problems drive economic value, and organic emergence vs. manufactured demand.
 
 ---
 
-### <BumpsIcon name="problem" :size="20" /> [Part II — Problems as the Engine of Value](./02-problems-engine-of-value/00-part-2-summary.md)
-* **[2.1 The Compounding Problems of Our Era](./02-problems-engine-of-value/01-the-compounding-problems-of-our-era.md):** Ecological carrying-capacity breach, human bandwidth and demographic decline, financialisation, cognitive automation, and global commons paralysis.
-* **[2.2 What a Problem Actually Is](./02-problems-engine-of-value/02-what-a-problem-actually-is.md):** Problems vs. challenges, societal magnetism, and why real problems are the engine of economic value.
-* **[2.3 Evolutionary Limits of Dominant Systems](./02-problems-engine-of-value/03-evolutionary-limits-of-dominant-systems.md):** Diminishing marginal returns, overshoot of the host environment, sensory blindness, and evolutionary succession.
+### <BumpsIcon name="situation" :size="20" /> [Part II — Today's Economic System](./02-todays-economic-system/00-part-2-summary.md)
+* **[2.1 The Dominant Economic System](./02-todays-economic-system/01-the-dominant-economic-system.md):** Why "success" depends on whose yardstick you use, how an economic system acts as a macro way of organising, its SWOT profile, and why it cannot self-correct.
+* **[2.2 The Planet & Operating Environment](./02-todays-economic-system/02-system-boundaries-and-operating-environment.md):** What a system actually is (the removal test), Markov blankets and unequal power, and the boundary mismatch between financial ledgers and the finite living planet.
+* **[2.3 Participants & Organisations](./02-todays-economic-system/03-actors-perspectives-and-incentives.md):** Mapping how today's economic system pulls Micro, Meso, and Macro participants apart, and why differing perspectives are vital early signals.
+* **[2.4 Products, Services & The Solution-Driven World](./02-todays-economic-system/04-products-services-and-solution-buffers.md):** Turning human needs into recurring products and stacking rigid solution buffers (**Friston**, 2010) that trade living variety for brittle dependency.
+* **[2.5 The Growth Engine & Its Evolutionary Limits](./02-todays-economic-system/05-growth-engine-and-evolutionary-limits.md):** Diminishing marginal returns, overshoot and the Maximum Power Principle, sensory blindness, and evolutionary succession.
+* **[2.6 What Economics Has Already Tried](./02-todays-economic-system/06-what-economics-has-already-tried.md):** Auditing seventeen major schools of economic thought across situations, problems, desired outcomes, actions, and observed outcomes — leading to Ackoff's idealised design.
+* **[2.7 An Idealised Economic System](./02-todays-economic-system/07-an-idealised-economic-system.md):** Five core capabilities a technologically feasible, operationally viable, self-adapting economic system would deliberately build in — bridging directly into Part III.
 
 ---
 
-### <BumpsIcon name="perspective" :size="20" /> [Part III — Transforming Economic Theory](./03-transforming-economic-theory/00-part-3-summary.md)
-* **[3.1 Mapping Economic History](./03-transforming-economic-theory/01-mapping-economic-history.md):** Auditing major schools of economic thought (from Smith, Marx, and Keynes to Ostrom, Daly, and Raworth) through the Six Response Classes.
-* **[3.2 Power, Incentives & WHO'S R-ARSED](./03-transforming-economic-theory/02-whos-r-arsed.md):** Contextual actor mapping (*Weaponising, Hindering, Orchestrating, Suffering*) and the Six Strategic Response Classes (*Revolve, Absolve, Resolve, Solve, Evolve, Dissolve*).
-* **[3.3 The Dual Dynamic (Dissolve to Solve)](./03-transforming-economic-theory/03-the-dual-dynamic.md):** Dissolving obsolete accounting boundaries at the macro level so human agency and enterprise can solve what truly matters.
+### <BumpsIcon name="sparring" :size="20" /> [Part III — BUMPONOMICS®](./03-bumponomics/00-part-3-summary.md)
+*Unfolding directly from Conditions for Progress: `Progress(±) = f(Places, Participants, Problems)` — one problematic situation, one concept per chapter.*
+
+**The Conditions**
+* **[3.1 Conditions for Progress](./03-bumponomics/01-conditions-for-progress.md):** Grounding progress in real Places, Participants, and Problems rather than abstract national averages.
+
+**Factor 1 — Places**
+* **[3.2 Spaces, Situations & Parts](./03-bumponomics/02-spaces-situations-and-parts.md):** Drawing workable **Spaces**, reading **Situations, Trends & Events**, and identifying real **Parts**.
+* **[3.3 Holons & Nested Scales](./03-bumponomics/03-holons-and-nested-scales.md):** Zooming cleanly across Micro, Meso, and Macro without crushing local autonomy.
+* **[3.4 BUMPSCAPES™](./03-bumponomics/04-bumpscapes.md):** Mapping connected problems across real places while respecting local *mētis*.
+* **[3.5 Bumpstrata™](./03-bumponomics/05-bumpstrata.md):** Tracing the stacked historical layers of past actions and leftover "solutions" beneath today's stuck situations.
+
+**Factor 2 — Participants**
+* **[3.6 Perspectives & DEBASE](./03-bumponomics/06-perspectives-and-debase.md):** Divergent lived perspectives (including *"I see no problem"*), `5W+H`, and **DEBASE**.
+* **[3.7 Compasses](./03-bumponomics/07-compasses.md):** Self-authored Direction, Anti-Direction, and Boundaries — and why BUMPS® is a neutral framework.
+* **[3.8 Power, Stakes & WHO'S R-ARSED](./03-bumponomics/08-whos-r-arsed.md):** Contextual actor mapping (*Weaponising, Hindering, Orchestrating, Suffering/Solving*) and the Six Strategic Response Classes.
+* **[3.9 Problem Constellations & Swarms](./03-bumponomics/09-constellations-and-swarms.md):** Seeing organisations as constellations of problems and fluid swarms — backed by the 4D Consequence Test.
+* **[3.10 Polycentric Governance](./03-bumponomics/10-polycentric-governance.md):** Five Ways of Organising and auditable safeguards against vetocracy, herding, and capture.
+
+**Factor 3 — Problems**
+* **[3.11 Visualising Problems (The Visual Bump)](./03-bumponomics/11-visualising-problems.md):** Moving problems from an invisible *"elephant in the room"* into a tangible shared boundary object.
+* **[3.12 The 4Ds](./03-bumponomics/12-the-4ds.md):** Separating genuine, escalating strain (*Discomfort → Disadvantage → Dysfunction → Demise*) from everyday noise.
+* **[3.13 Proof-of-Problem](./03-bumponomics/13-proof-of-problem.md):** Multi-party corroboration and asymmetric friction that stop unilateral lobbying and severity inflation.
+
+**The Function `f(...)` — How They Interact**
+* **[3.14 The SPARRING Engine](./03-bumponomics/14-the-sparring-engine.md):** Observed human adaptive behaviour, Actions vs. reusable Solutions, falsifiability, and stopping at *negligible gains*.
+* **[3.15 TRADE-OFFS](./03-bumponomics/15-trade-offs.md):** Pairing five finite inputs (**TRADE**) against four living systemic outcomes (**OFFS**) across *Self, Others, Shared Systems,* and *Living Ecosystems*.
+* **[3.16 The BUMPS Theory of Change](./03-bumponomics/16-bumps-theory-of-change.md):** Real problems as necessary conditions, micro-to-macro flocking, and higher-order shared problems uniting competing sides.
 
 ---
 
-### <BumpsIcon name="sparring" :size="20" /> [Part IV — The Operating System of BUMPONOMICS](./04-operating-system-of-bumponomics/00-part-4-summary.md)
-* **[4.1 Qualifying Problems: The 4Ds & Proof-of-Problem](./04-operating-system-of-bumponomics/01-qualifying-problems-4ds-and-pop.md):** Separating real, escalating harm from everyday noise using the **4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*) and **Proof-of-Problem**.
-* **[4.2 The Self-Correcting SPARRING Engine](./04-operating-system-of-bumponomics/02-the-self-correcting-sparring-engine.md):** Observed human adaptive behaviour, falsifiability before commitment, and stopping cleanly at negligible gains.
-* **[4.3 Beyond the Single Bottom Line](./04-operating-system-of-bumponomics/03-beyond-the-single-bottom-line.md):** Embedding market prices inside **TRADE-OFFS**, multi-party accounting (*self, others, shared systems, living ecosystems*), and **Fairness & Reciprocity**.
-* **[4.4 Compasses, Swarms & Polycentric Governance](./04-operating-system-of-bumponomics/04-compasses-swarms-and-polycentric-governance.md):** Self-authored Compasses, dynamic Swarms, and polycentric governance with graduated accountability.
-* **[4.5 Holon Systems, Emergence & Place Landscapes](./04-operating-system-of-bumponomics/05-holon-systems-and-place-landscapes.md):** Nested Holon architecture across Micro, Meso, and Macro scales and place-grounded **BUMPSCAPES™**.
+### <BumpsIcon name="give" :size="20" /> [Part IV — Possible Directions, Progress & Transition](./04-possible-directions-and-transition/00-part-4-summary.md)
+* **[4.1 Possible Directions — Where to Point the Compass](./04-possible-directions-and-transition/01-possible-directions.md):** Separating the neutral BUMPS® framework from any single ideology — comparing how different actors can use it (including reinforcing today's economy) and transparently stating the author's own direction of travel.
+* **[4.2 GIVE Over GDP & Avoiding Progress Traps](./04-possible-directions-and-transition/02-give-over-gdp-and-progress-traps.md):** **GIVE** (*Gross Increased Variety of Environment*) as a distributed viability check respecting hard biophysical limits and catching progress traps early.
+* **[4.3 Human Sovereignty in an AI Economy](./04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy.md):** Human-only sanctuaries, quarantined AI proposals, human-only attestations, and privacy-preserving collective sensing.
+* **[4.4 The Balance Sheet & Future Horizons](./04-possible-directions-and-transition/04-the-balance-sheet-and-future-horizons.md):** Open macroeconomic questions for transition (jobs, tax base, pensions, credit), three funding pots, and the 4-Year Political Shield.
+* **[4.5 Societal Implications: A PESTEL Outlook](./04-possible-directions-and-transition/05-societal-implications-pestel.md):** Mapping how a shift toward living viability reshapes Political, Economic, Social, Technological, Environmental, and Legal reality.
 
 ---
 
-### <BumpsIcon name="give" :size="20" /> [Part V — Measuring Progress](./05-measuring-progress/00-part-5-summary.md)
-* **[5.1 GIVE Over GDP & Avoiding Progress Traps](./05-measuring-progress/01-give-over-gdp-and-progress-traps.md):** **GIVE** (*Gross Increased Variety of Environment*) as a distributed viability check respecting hard biophysical limits and catching progress traps early.
-* **[5.2 Human Sovereignty in an AI Economy](./05-measuring-progress/02-human-sovereignty-in-an-ai-economy.md):** Human-only sanctuaries, quarantined AI proposals, human-only attestations, and privacy-preserving collective sensing.
-* **[5.3 The Balance Sheet & Future Horizons](./05-measuring-progress/03-the-balance-sheet-and-future-horizons.md):** Open macroeconomic questions for transition (jobs, tax base, credit), honest strengths and risks, and the expanding horizon ahead.
-* **[5.4 Societal Implications: A PESTEL Outlook](./05-measuring-progress/04-societal-implications-pestel.md):** Mapping how a successful transition reshapes Political, Economic, Social, Technological, Environmental, and Legal reality — from power and pensions to technology, law, and living integration with nature.
+### <BumpsIcon name="playbook" :size="20" /> [Part V — Seeing It in Motion Across Scales](./05-seeing-it-in-motion/00-part-5-summary.md)
+* **[5.1 A Worked Example End-to-End](./05-seeing-it-in-motion/01-a-worked-example-end-to-end.md):** Walking an illustrative problem end-to-end — from raw Situation and 4Ds to SPARRING, TRADE-OFFS, Swarms, and +GIVE.
+* **[5.2 Adoption Across Scales](./05-seeing-it-in-motion/02-adoption-across-scales.md):** How BUMPONOMICS® takes hold across Micro, Meso, and Macro scales — independently or collaboratively on **[the BUMPS® Platform](https://www.bumps.app)**.
 
 ---
 
-### <BumpsIcon name="playbook" :size="20" /> [Part VI — The Pragmatic Playbook](./06-the-pragmatic-playbook/00-part-6-summary.md)
-* **[6.1 A Worked Example End-to-End](./06-the-pragmatic-playbook/01-a-worked-example-end-to-end.md):** Walking a transparently illustrative everyday problem through every step of BUMPONOMICS — from raw Situation and 4Ds to SPARRING, TRADE-OFFS, Swarms, and +GIVE.
-* **[6.2 Adoption Across Scales](./06-the-pragmatic-playbook/02-the-90-day-adoption-playbook.md):** How BUMPONOMICS® takes hold across Micro, Meso, and Macro scales — independently or collaboratively on **[the BUMPS® Platform](https://www.bumps.app)**.
-
----
-
-* <BumpsIcon name="rules" :size="17" /> **[Conclusion & Next Steps](./conclusion.md):** Bringing the six parts together, **The Nine Rules of BUMPONOMICS®**, and putting the playbook into practice — from everyday SPARRING to **[the BUMPS Platform](https://www.bumps.app)** and **BUMPSKILLS™**.
+* <BumpsIcon name="rules" :size="17" /> **[Conclusion & Next Steps](./conclusion.md):** Bringing the five parts together, **The Nine Rules of BUMPONOMICS®**, and putting the playbook into practice — from everyday SPARRING to **[the BUMPS Platform](https://www.bumps.app)** and **BUMPSKILLS™**.
