@@ -63,8 +63,21 @@ for (const file of requiredHtml) {
   }
 }
 
+// 4. Verify every firebase.json redirect destination resolves to a built HTML page (QA-2026-12-18-002)
+const redirects = Array.isArray(hosting.redirects) ? hosting.redirects : [];
+for (const r of redirects) {
+  const dest = String(r.destination || '').trim();
+  if (!dest || /^https?:\/\//.test(dest)) continue;
+  const cleanDest = dest.replace(/^\//, '').replace(/\/$/, '').replace(/\.html$/, '');
+  const htmlTarget = cleanDest ? path.join(distDir, `${cleanDest}.html`) : path.join(distDir, 'index.html');
+  const indexTarget = cleanDest ? path.join(distDir, cleanDest, 'index.html') : path.join(distDir, 'index.html');
+  if (!fs.existsSync(htmlTarget) && !fs.existsSync(indexTarget)) {
+    fail(`Broken firebase.json redirect: "${r.source}" -> "${r.destination}" (missing ${htmlTarget})`);
+  }
+}
+
 if (errors > 0) {
   process.exit(1);
 }
 
-console.log('✅ [verify-hosting-pwa] Hosting cache headers, PWA Service Worker (no index.html hijack), and built HTML routes verified.');
+console.log('✅ [verify-hosting-pwa] Hosting cache headers, PWA Service Worker (no index.html hijack), built HTML routes, and all 301 redirects verified.');
