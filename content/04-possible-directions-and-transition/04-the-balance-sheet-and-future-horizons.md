@@ -42,7 +42,7 @@ Three guardrails keep that marketplace honest:
 Slowing wasteful throughput raises three practical macroeconomic questions navigated through sequenced **SPARRING**:
 
 * **Meaningful Work (*Jobs ≠ Value Creation*):** Redirecting effort freed by automation into care, ecological restoration, and local resilience — backed by portable social security.
-* **Public Budgets & The 4-Year Political Shield:** Paying for prevention hurts this year's budget while savings land years later in another ministry (the *Wrong-Pocket Problem*). **Shared-Savings Funds** repay local budgets inside the same electoral cycle, while capped, sunsetted cross-party **Trial Budgets** insulate leaders from career-ending megaproject scandals by bounding cost upfront. As wasteful churn falls, gradually shifting tax incidence from productive labour toward resource depletion, land-value capture, and unpriced spillovers bridges public revenue cleanly while **+GIVE** rises.
+* **Public Budgets & The 4-Year Political Shield:** Paying for prevention hurts this year's budget while savings land years later in another ministry (the *Wrong-Pocket Problem*). **Shared-Savings Funds** repay local budgets inside the same electoral cycle, while capped, sunsetted cross-party **Trial Budgets** insulate leaders from career-ending megaproject scandals by bounding cost upfront. As wasteful churn falls, gradually shifting tax incidence from productive labour towards resource depletion, land-value capture, and unpriced spillovers bridges public revenue cleanly while **+GIVE** rises.
 * **Keeping Credit Stable:** Because bank money is created as interest-bearing debt, abrupt contraction can trigger debt spirals (**Irving Fisher**, 1933; **Hyman Minsky**, 1986). Safe transition requires automatic budget buffers, public-purpose lending, and shared border rules.
 
 ---
@@ -55,6 +55,6 @@ Slowing wasteful throughput raises three practical macroeconomic questions navig
 With those financial and political guardrails on the table, **[4.2.4 Societal Implications](./05-societal-implications-pestel.md)** traces how this direction reshapes Political, Economic, Social, Technological, Environmental, and Legal reality.
 
 > [!IMPORTANT] Key Points
-> - **Three distinct funding pots** protect 2045 pensions and long-term infrastructure via Stewardship Bonds and Outcome Funds while isolating **Marketplace of Problems** risk.
+> - **Three distinct funding pots** protect 20–40 year pensions and long-term infrastructure via Stewardship Bonds and Outcome Funds while isolating **Marketplace of Problems** risk.
 > - **Social boundaries** (**Polanyi**) keep kinship and core care outside cash bounties, while rewarding early action defeats Cobra-Effect gaming.
 > - **Shared-Savings Funds** and cross-party trial budgets give elected leaders a viable shield inside a 4-year election cycle.

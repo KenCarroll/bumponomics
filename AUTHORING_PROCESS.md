@@ -53,6 +53,7 @@
   2. **Lexicon Discipline:** Use **TRADE-OFFS** (*Time, Resources, Attention, Direction, Energy* vs. *Operating Environment, Future, Fairness, States-of-Beings*); never soften *"problem"* into *"challenges"*; never use retired `PTO` / `TEA` terms.
   3. **60-Second Recall Test:** A smart non-specialist must be able to explain the chapter's core point in two plain sentences 60 seconds after finishing it.
   4. **Automated Governance Linter:** Must pass `npm run test:governance` with **0 errors and 0 cognitive-load warnings**.
+  5. **Mandatory Independent Proofreader Agent Pass (Pre-Release & Pre-Print Gate):** Before any production deploy or print export, launch dedicated read-only **Proofreader subagent(s)** (never the drafting turn grading its own prose) to perform a line-by-line audit of typos, UK English consistency (`towards`, `realise`, `organisation`, `draught`), grammar/punctuation, broken Markdown formatting, stale chapter transitions or `#anchor` links, and trademark parity (`BUMPS®`, `BUMPONOMICS®`, `BUMPSKILLS™`, `BUMPSCAPES™`, `Bumpstrata™`). Track and close every defect under Rule 42 before release.
 
 ---
 

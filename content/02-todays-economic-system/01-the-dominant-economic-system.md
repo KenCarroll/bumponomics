@@ -22,7 +22,7 @@ The situation is not a simple story of villains and victims. It is a powerful, e
 
 ## How the Dominant Engine Operates
 
-At its core, any economic system is a **macro-scale way of organising** how people allocate finite time, energy, attention, and resources around problems — steered, explicitly or implicitly, toward a particular **direction or desired outcome**. Yet what an economic system *claims* to aim for ("broad prosperity", "full employment") often diverges sharply from what its rules, accounting boundaries, and incentives *actually* steer people to do in practice.
+At its core, any economic system is a **macro-scale way of organising** how people allocate finite time, energy, attention, and resources around problems — steered, explicitly or implicitly, towards a particular **direction or desired outcome**. Yet what an economic system *claims* to aim for ("broad prosperity", "full employment") often diverges sharply from what its rules, accounting boundaries, and incentives *actually* steer people to do in practice.
 
 The economic system coordinating modern civilisation emerged over centuries through trade, specialised work, technological invention, legal contracts, and market competition.
 
@@ -60,7 +60,7 @@ These models differ sharply in *who holds the steering wheel* — private invest
 * **Always-On & Growth-Dependent:** Because debt, pensions, and valuations rely on continuous expansion, the engine behaves like a pyramid treadmill — demanding ever-higher energy, material throughput, and consumption just to sustain itself.
 * **Short-Term Horizons:** Competing for quarterly returns lets organisations post record profits today while exhausting staff or depleting finite resources needed a decade ahead.
 * **Nature Off the Ledger:** Because the rules count only priced transactions, clean water, fertile soil, stable air, and ecological variety sit off the balance sheet — treated as a free quarry and dumping ground.
-* **Compounding Inequality:** Capital and market incentives naturally concentrate returns in specific hubs and roles while pushing others toward breakdown without central malice.
+* **Compounding Inequality:** Capital and market incentives naturally concentrate returns in specific hubs and roles while pushing others towards breakdown without central malice.
 
 ### Opportunities *(In the Surrounding Environment)*
 * **Real-Time Visibility:** Digital networks, low-cost sensors, and open data make real-world impacts visible across supply chains, communities, and ecosystems without relying on delayed national averages.

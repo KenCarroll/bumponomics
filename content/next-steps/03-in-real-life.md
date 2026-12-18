@@ -3,7 +3,7 @@ layout: doc
 title: "In Real Life (IRL): Everyday BUMPS® Thinking"
 ---
 
-<BumpsIcon name="participant" eyebrow="Conclusion & Next Steps" />
+<BumpsIcon name="participant" eyebrow="Next Steps" />
 
 # <BumpsIcon name="participant" :size="28" /> In Real Life (IRL): Everyday BUMPS® Thinking
 
@@ -33,7 +33,7 @@ Mental clarity matters most in the middle of live human conversations where pers
 
 Over time, practising **BUMPS®** thinking in real life turns problem transformation from a rare crisis reaction into a calm, steady habit — freeing finite human energy from avoidable man-made friction so more of life can be spent on what genuinely matters.
 
-Finally, no economic theory deserves blind faith — **[Falsifying BUMPONOMICS®](./04-falsification.md)** turns the book's own falsifiability standard directly onto **BUMPONOMICS®** and **BUMPS®** thinking itself.
+Next, no economic theory deserves blind faith — **[Falsifying BUMPONOMICS®](./04-falsification.md)** turns the book's own falsifiability standard directly onto **BUMPONOMICS®** and **BUMPS®** thinking itself.
 
 > [!IMPORTANT] Key Points
 > - **BUMPS®** thinking requires zero software: it works immediately in real life as a portable mental lens.

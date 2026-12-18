@@ -15,7 +15,7 @@ Explore five dedicated paths forward:
 * <BumpsIcon name="evolve" :size="16" /> **[Capability: BUMPSKILLS™](./02-bumpskills.md):** Build lasting human problem-transforming skills across sensemaking, **DEBASE**, problem qualification, adaptive **SPARRING**, and strategy — usable offline, in teams, or online.
 * <BumpsIcon name="participant" :size="16" /> **[In Real Life (IRL): Everyday BUMPS® Thinking](./03-in-real-life.md):** Apply the entire lens with zero software — mentally visualising problem landscapes and **Bumpstrata™**, stepping off your own base with **DEBASE**, running everyday **SPARRING**, and weighing honest **TRADE-OFFS** in live conversations.
 * <BumpsIcon name="review" :size="16" /> **[Falsifying BUMPONOMICS®](./04-falsification.md):** Turn **Karl Popper's** falsifiability standard and **Proof-of-Problem** directly onto **BUMPONOMICS®** and **BUMPS®** thinking itself — examining the four observable tests that would prove these ideas wrong.
-* <BumpsIcon name="future" :size="16" /> **[Future Research: Patterns in Problems](./05-future-research.md):** Exploring mathematical and structural patterns across problem landscapes — and asking whether the next problem is uncovered or created as human horizons expand.
+* <BumpsIcon name="future" :size="16" /> **[Future Research: Patterns in Problems](./05-future-research.md):** Explore mathematical and structural patterns across problem landscapes — and ask whether the next problem is uncovered or created as human horizons expand.
 
 ---
 

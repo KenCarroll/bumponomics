@@ -45,4 +45,4 @@ When navigating messy, unpredictable situations on a Tuesday afternoon, use thes
 
 ---
 
-*See also:* **[The Nine Rules of BUMPONOMICS®](/conclusion#the-nine-rules-of-bumponomics)** · **[Key Takeaways at a Glance](/key-takeaways)** · **[Illustrative Scenarios](/scenarios)** · **[Intellectual Foundations](/foundations)**
+*See also:* **[The Nine Rules of BUMPONOMICS®](/conclusion#the-nine-rules-of-bumponomics)** · **[Key Points — The Book at a Glance](/key-takeaways)** · **[Illustrative Scenarios](/scenarios)** · **[Intellectual Foundations](/foundations)**

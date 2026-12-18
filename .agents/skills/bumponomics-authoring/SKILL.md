@@ -38,6 +38,7 @@ Stress-test every argument across three complementary panels:
 - **Author Sign-Off Before Deploying New Pages:** Present newly drafted pages for author review before committing, pushing, or deploying live.
 - Canonical ledger name: **TRADE-OFFS** (*Time, Resources, Attention, Direction, Energy* vs. *Operating Environment, Future, Fairness, States-of-Beings*).
 - Pass the **60-Second Recall Test** and `npm run test:governance` (**0 errors, 0 cognitive-load warnings**).
+- **Mandatory Dedicated Proofreader Agent Pass:** Before any milestone release, live deploy, or print export, spawn independent read-only **Proofreader subagent(s)** (fanned out by Part) to line-by-line audit typos, UK English (`towards`, `realise`, `organisation`, `draught`), grammar/punctuation, broken Markdown/anchors, stale restructuring transitions, and trademark parity — closing every defect under Rule 42.
 
 ## Stage 4 — Art Director, Illustrator & Typesetter (Visual Proofing)
 - Visually verify new/modified diagrams, layouts, and interactive UI in a live isolated browser tab before handoff (close test tab cleanly; leave zero viewport emulation active).

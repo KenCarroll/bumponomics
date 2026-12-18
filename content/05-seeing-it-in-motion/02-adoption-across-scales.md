@@ -46,7 +46,7 @@ When a problem spans neighbourhoods, supply chains, watersheds, or industry stan
 
 **Open Method vs. One Optional Platform:** Anyone can apply the **BUMPONOMICS®** lens and method independently — in a household, business, worker group, or city — with zero software lock-in or fees. The manuscript itself is published under **CC BY-NC-ND 4.0** solely to protect the text against commercial repackaging without permission.
 
-**Bumpconductor B.V.** builds **[the BUMPS Platform](https://www.bumps.app)** and **BUMPSKILLS™** as one optional platform designed to *connect people with problems*. To prevent platform capture, it is never mandatory, supports portable open exports, and applies BUMPONOMICS recursively to itself.
+**Bumpconductor B.V.** builds **[the BUMPS Platform](https://www.bumps.app)** — alongside **BUMPSKILLS™** — as one optional platform designed to *connect people with problems*. To prevent platform capture, it is never mandatory, supports portable open exports, and applies BUMPONOMICS recursively to itself.
 
 | Scale & Coordination Load | Independent Use | **[the BUMPS Platform](https://www.bumps.app)** *(Optional)* |
 | :--- | :--- | :--- |

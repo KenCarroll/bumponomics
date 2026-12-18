@@ -23,7 +23,7 @@ Layering these historical waves on top of economic theory reveals a striking pat
 | **1. Agricultural Revolution** (c. 10,000 BCE; 17th–20th c. waves) | Nomadic hunting and gathering to settled farming and domestication. | Food surpluses, permanent towns, property rights, taxation, and job specialisation. |
 | **2. Commercial & Early Modern Expansion** (c. 15th–18th c.) | Long-distance maritime trade, mercantilism, and early banking. | Intercontinental markets, joint-stock companies, credit, and global supply chains. |
 | **3. Industrial Revolutions** (mid-18th–early 20th c.) | Steam, factories, electricity, steel, chemicals, and assembly lines. | Sustained per-capita output growth, wage labour, urbanisation, and corporate finance. |
-| **4. Digital & Information Revolution** (mid-to-late 20th c.) | Transistors, computing, automation, telecoms, and the internet. | Shift toward software, data, services, and globally distributed supply chains. |
+| **4. Digital & Information Revolution** (mid-to-late 20th c.) | Transistors, computing, automation, telecoms, and the internet. | Shift towards software, data, services, and globally distributed supply chains. |
 | **5. Fourth Industrial / AI-Driven Wave** (21st c., ongoing) | Convergence of AI, robotics, cloud/IoT, and biotechnology. | Reshaping cognitive and physical work, energy demand, productivity, and regulation. |
 
 ---
@@ -52,7 +52,7 @@ Layering these historical waves on top of economic theory reveals a striking pat
 ### 4. The Digital Revolution (Mid-to-Late 20th Century)
 
 * **The Shift:** Transistors, computing, automation, telecommunications, and the internet transformed how information is stored and moved.
-* **Economic Impact:** Shifted wealth and productivity toward software, data, services, and globally distributed supply chains.
+* **Economic Impact:** Shifted wealth and productivity towards software, data, services, and globally distributed supply chains.
 * **New Problems Created:** Network effects bred platform concentration, hollowed out regional manufacturing, accelerated financial contagion, and flooded human attention with nonstop noise.
 
 ### 5. The Fourth Industrial / AI-Driven Wave (21st Century, Ongoing)

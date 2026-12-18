@@ -27,7 +27,7 @@ Read more on **[Our Journey at www.bumps.app](https://www.bumps.app/about)**.
 
 **Bumpconductor B.V.** develops three complementary initiatives built around problem transformation. Learn more at **[www.bumpconductor.com](https://www.bumpconductor.com)**.
 
-### 1. BUMPONOMICS *(Economic Theory)*
+### 1. BUMPONOMICS® *(Economic Theory)*
 This online book — examining how an economy can align Micro, Meso, and Macro layers to expand **GIVE** (*Gross Increased Variety of Environment*).
 
 ### 2. BUMPSKILLS™ *(Problem-Transforming Skills)*

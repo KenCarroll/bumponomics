@@ -3,7 +3,7 @@ layout: doc
 title: "Online: The BUMPS® Platform (bumps.app)"
 ---
 
-<BumpsIcon name="bumpscape" eyebrow="Conclusion & Next Steps" />
+<BumpsIcon name="bumpscape" eyebrow="Next Steps" />
 
 # <BumpsIcon name="bumpscape" :size="28" /> Online: The BUMPS® Platform (`bumps.app`)
 

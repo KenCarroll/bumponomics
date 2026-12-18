@@ -29,7 +29,7 @@ At the household and personal scale, system incentives routinely turn efficiency
 
 ## Organisations
 
-At the organisational scale, survival inside a sales-and-margin ledger pushes rational firms toward behaviours that look absurd from the outside — yet make strict financial sense on the inside:
+At the organisational scale, survival inside a sales-and-margin ledger pushes rational firms towards behaviours that look absurd from the outside — yet make strict financial sense on the inside:
 
 * **Cartels and Shortened Lifetimes:** Between 1924 and 1939, the **Phoebus cartel** — uniting major global lamp makers including Osram, Philips, and General Electric — coordinated to cap incandescent lightbulb life from roughly 2,500 hours down to 1,000 hours, penalising members whose bulbs lasted too long (documented by historian **Markus Krajewski**, 2014). Even without backroom cartels, quarterly sales targets quietly penalise extreme durability: a product that lasts twenty years shrinks next year's revenue.
 * **Problem-Generating Products and Aftermarket Lock-In:** When original equipment margins tighten, organisations earn far higher returns from proprietary spare parts, restricted repair access, maintenance contracts, and "value-added services". Designing closed, hard-to-repair systems turns customer frustration into a dependable annuity stream.

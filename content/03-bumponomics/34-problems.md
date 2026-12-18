@@ -13,7 +13,7 @@ title: "3.4 Problems"
 In `Progress(±) = f(Places, Participants, Problems)`, **Problems** is the third irreducible condition — and the real engine of economic value, organisation, and adaptation. Without live problems, enterprises and institutions have no reason to exist.
 
 <figure class="editorial-figure">
-  <img src="/images/problem-on-the-path.jpg" alt="Editorial illustration titled A Problem on the Path to Progress showing a Participant facing a boulder labelled The Problem (Real Obstacle on the Path) blocking a winding road toward Progress on the open horizon." loading="lazy" />
+  <img src="/images/problem-on-the-path.jpg" alt="Editorial illustration titled A Problem on the Path to Progress showing a Participant facing a boulder labelled The Problem (Real Obstacle on the Path) blocking a winding road towards Progress on the open horizon." loading="lazy" />
   <figcaption><strong>A Problem on the Path to Progress:</strong> a real obstacle standing between a living participant and where they need to go — compelling action, adaptation, and real value creation.</figcaption>
 </figure>
 
@@ -34,7 +34,7 @@ Before introducing **BUMPS®** problem-transformation tools, four hard realities
 
 Turn on the news and the world appears full of problems that refuse to respect neat disciplinary walls — spanning politics, environment, society, technology, economics, and law all at once. Yet society still lacks a shared, everyday discipline for seeing and navigating problems across domains (outside the scientific method for those trained in it):
 
-* **Bookshops and Libraries:** Ask a library or bookshop where their section on *general problem solving* sits and staff usually pause. First they point toward maths, then business, and occasionally self-help or cognitive behavioural therapy (CBT).
+* **Bookshops and Libraries:** Ask a library or bookshop where their section on *general problem solving* sits and staff usually pause. First they point towards maths, then business, and occasionally self-help or cognitive behavioural therapy (CBT).
 * **Businesses:** Ask an enterprise about problem solving and many leaders look puzzled — softening problems into *"challenges"* or *"issues"* while scattering specialist tools across silos: **Operations Research** (since the 1960s), **Design Thinking**, **Lean Six Sigma**, **Systems Thinking**, and **TRIZ**.
 * **Sustainability and Policy:** Specialist frameworks such as **MuSIASEM** (*Multi-Scale Integrated Analysis of Societal and Ecosystem Metabolism*; **Mario Giampietro & Kozo Mayumi**, 2000; **Giampietro et al.**, 2009) and the **Water–Energy–Food Nexus** (popularised through the Bonn 2011 Nexus Conference) track vital biophysical flows across land, water, energy, and human time. Yet they remain highly technical and rarely reach everyday decision-makers.
 * **Universities:** Approaching a university about a multi-factor breakdown such as obesity means navigating disconnected departmental silos — nutrition, economics, urban planning, psychology, medicine — just to find cross-domain sight.

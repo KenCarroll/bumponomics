@@ -29,17 +29,18 @@ Follow the loop around once:
 
 ---
 
-## What the Next Five Chapters Unpack
+## What the Next Six Chapters Unpack
 
-The next five chapters examine each of these core components in turn — and show what happens when layered solutions are wired to chase endless expansion:
+The next six chapters examine each of these core components in turn — and show what happens when layered solutions are wired to chase endless expansion:
 
 * **[2.2.1 The Operating Environment](./03-system-boundaries-and-operating-environment.md):** How economic accounting draws a boundary between financial ledgers and the finite living planet.
 * **[2.2.2 Participants](./04-actors-perspectives-and-incentives.md):** Why people and organisations across Micro, Meso, and Macro layers collide inside conflicting yardsticks.
 * **[2.2.3 The Solution-Driven World](./05-products-services-and-solution-buffers.md):** How converting needs into recurring products and rigid solution buffers creates brittle dependency.
 * **[2.2.4 Systems-of-Systems](./06-systems-of-systems.md):** How standalone solutions layer over time into nested holons and tightly coupled Systems-of-Systems.
 * **[2.2.5 The Growth Engine](./07-growth-engine-and-evolutionary-limits.md):** Why wiring all of these parts into an always-on expansion engine runs into diminishing returns and evolutionary limits.
+* **[2.2.6 Emergent Effects](./08-emergent-effects.md):** How narrow incentives quietly produce rebound consumption, shortened product lifetimes, and distorted macro yardsticks.
 
 > [!IMPORTANT] Key Points
 > - An economic system is a living feedback loop inside **the Operating Environment**: **Planet → People → Problems → Organisations → Solutions → Planet**.
 > - Every solution modifies the environment it lives in, shaping the next generation of problems.
-> - Chapters `2.3` through `2.7` unpack each component of this loop before turning to economic history (`2.8`–`2.10`).
+> - Chapters `2.2.1` through `2.2.6` unpack each component of this loop before turning to economic history (`2.3.1`–`2.3.3`).

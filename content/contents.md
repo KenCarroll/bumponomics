@@ -19,7 +19,7 @@ title: "Table of Contents"
 
 * <BumpsIcon name="compass" :size="17" /> **[Introduction](./introduction.md):** Why *BUMPONOMICS®* exists, the core thesis (aligning Micro, Meso, and Macro States-of-Beings), the self-correcting imperative, and how this book is structured.
 * <BumpsIcon name="rules" :size="17" /> **[Principles & Heuristics](./principles.md):** The six immovable real-world principles and six practical operating heuristics of *BUMPONOMICS®* on one bookmarkable page.
-* <BumpsIcon name="give" :size="17" /> **[Key Takeaways — The Book at a Glance](./key-takeaways.md):** A single scannable reference distilling every chapter's core arguments across Parts I–VI.
+* <BumpsIcon name="give" :size="17" /> **[Key Takeaways — The Book at a Glance](./key-takeaways.md):** A single scannable reference distilling every chapter's core arguments across Parts I–V.
 * <BumpsIcon name="perspective" :size="17" /> **[Intellectual Foundations & Related Fields](./foundations.md):** How *BUMPONOMICS®* connects to Systems Thinking, Complexity Science, Cybernetics, TRIZ, Game Theory, Collective Intelligence, Circular & Doughnut Economics, and Stakeholder Capitalism.
 * <BumpsIcon name="playbook" :size="17" /> **[Illustrative Landscapes Across Scales](./scenarios.md):** Nine transparently illustrative scenarios across Micro (Personal), Meso (Professional), and Macro (Social) scales showing how every Action creates the next emergent Problem.
 
@@ -90,7 +90,7 @@ title: "Table of Contents"
   * **[4.2.1 GIVE Over GDP](./04-possible-directions-and-transition/02-give-over-gdp-and-progress-traps.md):** **GIVE** (*Gross Increased Variety of Environment*) as a distributed viability check respecting hard biophysical limits and catching progress traps early.
   * **[4.2.2 Human Sovereignty in an AI Economy](./04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy.md):** Human-only sanctuaries, quarantined AI proposals, human-only attestations, and privacy-preserving collective sensing.
   * **[4.2.3 Future Horizons](./04-possible-directions-and-transition/04-the-balance-sheet-and-future-horizons.md):** Open macroeconomic questions for transition (jobs, tax base, pensions, credit), three funding pots, and the 4-Year Political Shield.
-  * **[4.2.4 Societal Implications](./04-possible-directions-and-transition/05-societal-implications-pestel.md):** Mapping how a shift toward living viability reshapes Political, Economic, Social, Technological, Environmental, and Legal reality.
+  * **[4.2.4 Societal Implications](./04-possible-directions-and-transition/05-societal-implications-pestel.md):** Mapping how a shift towards living viability reshapes Political, Economic, Social, Technological, Environmental, and Legal reality.
 
 ---
 

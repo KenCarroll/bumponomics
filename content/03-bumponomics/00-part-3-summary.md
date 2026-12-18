@@ -53,7 +53,7 @@ Before assembling those parts, however, we need to set a clear foundation: **how
 * **[3.4.3 Proof-of-Problem](./13-proof-of-problem.md):** Multi-party corroboration that stops unilateral lobbying and severity inflation.
 * **[3.4.4 Forming Problems](./344-forming-problems.md):** Grounding reality, shaping boundaries, and navigating blame and polarisation through clean naming and framing.
 
-### <BumpsIcon name="sparring" :size="18" /> [3.5 Putting Them in Motion](./35-putting-them-in-motion.md) *(How They Interact to Create Progress)*
+### <BumpsIcon name="sparring" :size="18" /> [3.5 Putting Them in Motion](./35-putting-them-in-motion.md) *(How they interact to create progress)*
 * **[3.5.1 The SPARRING Engine](./16-the-sparring-engine.md):** The observed human self-improving loop — acting, reviewing, and stopping at *negligible gains*.
 * **[3.5.2 TRADE-OFFS](./17-trade-offs.md):** Multi-party accounting across *Self, Others, Shared Systems,* and *Living Ecosystems*.
 

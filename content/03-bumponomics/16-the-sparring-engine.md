@@ -43,7 +43,7 @@ We do not "manage" problems as shameful failures; we **spar** with them — espe
 
 Pause for a moment and look back at the book you have been reading.
 
-Every chapter you walked through in Part III — from Conditions for Progress, Spaces, Holons, and **BUMPSCAPES™** to **DEBASE**, **Compasses**, **WHO'S R-ARSED**, **Swarms**, **Visual Bumps**, the **4Ds**, and **Proof-of-Problem** — quietly ran a **micro SPARRING session**: opening inside a real situation, surfacing the problem, introducing a response, and weighing the result.
+Every chapter you walked through so far in Part III — from Conditions for Progress, Situations, Local to Global, and the Technosphere to **States-of-Beings**, **DEBASE**, **Compasses**, **Swarms**, **WHO'S R-ARSED**, the **4Ds**, **Proof-of-Problem**, and **Forming Problems** — quietly ran a **micro SPARRING session**: opening inside a real situation, surfacing the problem, introducing a response, and weighing the result.
 
 Zoom out one level further, and **this entire book is itself one Macro SPARRING session**: Part I established our shared **Situation**; Part II examined today's economic system as the existing **Action** and its **Results**; Part III introduces **BUMPONOMICS®** as a new **Action**; Part IV weighs its hypothesised **Results & Review** openly; and Part V puts the loop into live **Iteration** across scales.
 
@@ -55,7 +55,7 @@ Four practical rules prevent **SPARRING** from turning into busywork or blind op
 
 1. **Separating Actions from Reusable Solutions:** An **Action** is a local move; a **Solution** is a reusable blueprint. Every Review applies **Peter Senge's** *Shifting the Burden* test (*The Fifth Discipline*, 1990) so imported solutions never erode local human capability.
 2. **Falsifiability With Psychological Safety:** Following **Karl Popper** (1959) and **Amy Edmondson** (1999), every bet states upfront what observable signal and deadline will prove it wrong — rewarding honest early stops without blame.
-3. **Matching Complexity (**Dave Snowden's** *Cynefin*, 1999):** Bounded exploration prevents **ING** from trapping teams on local optima (**Stuart Kauffman**, 1993) or stopping while anyone remains at *Dysfunction* or *Demise*:
+3. **Matching Complexity (Dave Snowden's *Cynefin*, 1999):** Bounded exploration prevents **ING** from trapping teams on local optima (**Stuart Kauffman**, 1993) or stopping while anyone remains at *Dysfunction* or *Demise*:
 
 | Cynefin Domain | SPARRING Move | Guardrail |
 | :--- | :--- | :--- |

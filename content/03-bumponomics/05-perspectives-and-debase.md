@@ -60,7 +60,7 @@ Six practical guardrails keep **DEBASE** grounded:
 >
 > Discovering **Plato's** *Allegory of the Cave* (*The Republic*, Book VII, c. 375 BCE) showed me this is not unusual — it is a recurring human pattern across history. When someone steps out into a wider landscape and returns talking about what they saw, those still facing familiar shadows rarely welcome the disruption. **Plato's** cave helped me understand my position relative to the world around me — and why **DEBASE** matters so much when meeting people where they actually stand.
 
-Once participants can see *how* each other make sense of a situation, the next question is **how each participant exercises agency and purpose to steer**. That brings us to **[3.3.4 Agency](./06-compasses.md)**.
+Once participants can see *how* others make sense of a situation, the next question is **how each participant exercises agency and purpose to steer**. That brings us to **[3.3.4 Agency](./06-compasses.md)**.
 
 > [!IMPORTANT] Key Points
 > - Different **Participants** standing around the same situation hold genuinely different **Perspectives** — including *"I see no problem"*.

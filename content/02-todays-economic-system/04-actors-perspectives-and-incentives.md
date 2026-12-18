@@ -22,7 +22,7 @@ At the personal and household layer, people seek reliable essentials (housing, f
 At the organisational layer, three groups pull in distinct directions:
 
 * **Enterprises & Entrepreneurs:** Aim to serve customers and survive competition, yet face constant pressure to cut corners whenever rivals profit by pushing social or ecological costs outside their own books.
-* **Financial & Capital Allocators:** Optimise risk-adjusted financial yield and liquidity, sending capital toward the fastest paper returns even when detached from physical or ecological health.
+* **Financial & Capital Allocators:** Optimise risk-adjusted financial yield and liquidity, sending capital towards the fastest paper returns even when detached from physical or ecological health.
 * **Civic & Public Institutions:** Steward infrastructure, legal fairness, and social cohesion, yet struggle to keep pace when global capital and technology move faster than local rules and tight budgets.
 
 ---

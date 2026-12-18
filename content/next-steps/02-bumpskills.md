@@ -3,7 +3,7 @@ layout: doc
 title: "Capability: BUMPSKILLS™"
 ---
 
-<BumpsIcon name="evolve" eyebrow="Conclusion & Next Steps" />
+<BumpsIcon name="evolve" eyebrow="Next Steps" />
 
 # <BumpsIcon name="evolve" :size="28" /> Capability: BUMPSKILLS™
 
@@ -35,7 +35,7 @@ Real capability rarely grows from passive slide decks or abstract case studies d
 <a class="next-btn next-btn-alt" href="https://www.bumpconductor.com" target="_blank" rel="noopener noreferrer">Explore BUMPSKILLS™ ↗</a>
 </div>
 
-Yet neither an online platform nor formal training is required to begin. The final subchapter, **[In Real Life (IRL)](./03-in-real-life.md)**, shows how **BUMPS®** thinking works directly inside everyday thought, conversation, and lived experience.
+Yet neither an online platform nor formal training is required to begin. Next, **[In Real Life (IRL)](./03-in-real-life.md)** shows how **BUMPS®** thinking works directly inside everyday thought, conversation, and lived experience.
 
 > [!IMPORTANT] Key Points
 > - **BUMPSKILLS™** turns the **BUMPONOMICS®** operating system into practical, reusable human capabilities across sensemaking, problem qualification, **SPARRING**, and strategy.

@@ -33,7 +33,7 @@ Practising theoretical and methodological pluralism, BUMPONOMICS integrates **Ka
 
 ### 5. Game Theory, Mechanism Design & Incentive Design
 Extending **Robert Axelrod's** *The Evolution of Cooperation* (1984), **Horst Siebert's** *Cobra Effect* (2001), and **Michael Kremer & Rachel Glennerster's** *Advance Market Commitments* (2004), BUMPONOMICS applies practical **incentive design** and **mechanism design** through **WHO'S R-ARSED**, forgiving reciprocity, and a three-party **Marketplace of Problems** that rewards dissolving harm rather than sustaining symptoms.
-*Explore in:* **[3.3.5 WHO'S R-ARSED](/03-bumponomics/09-polycentric-governance#power-and-position-in-groups)** · **[3.5.2 TRADE-OFFS](/03-bumponomics/17-trade-offs)** · **[4.2.3 The Balance Sheet & Future Horizons](/04-possible-directions-and-transition/04-the-balance-sheet-and-future-horizons)**
+*Explore in:* **[3.3.5 WHO'S R-ARSED](/03-bumponomics/09-polycentric-governance#power-and-position-in-groups)** · **[3.5.2 TRADE-OFFS](/03-bumponomics/17-trade-offs)** · **[4.2.3 Future Horizons](/04-possible-directions-and-transition/04-the-balance-sheet-and-future-horizons)**
 
 ### 6. Beyond Stakeholder Capitalism & ESG
 Unlike **stakeholder capitalism** or voluntary corporate ESG pledges — which leave perpetual, growth-bound corporations and stock markets intact — BUMPONOMICS treats organisations as **problem-bound** (dissolving discrete swarms at negligible gains while enduring only around persistent problem classes), replacing perpetual corporate equity speculation with outcome-funded Problem Marketplaces and enforceable multi-party **TRADE-OFFS**.

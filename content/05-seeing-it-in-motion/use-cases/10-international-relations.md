@@ -24,7 +24,7 @@ Even among strategic rivals, **BUMPS®** thinking offers a pragmatic, non-ideolo
 > [!NOTE] Real-World Case — Placeholder (International Relations)
 > **To be added:** One concrete cross-border commons or multilateral treaty case illustrating how shared-problem framing and verifiable incremental moves unlocked cooperation where ideological negotiations stalled.
 
-With all ten everyday arenas across Micro, Meso, and Macro now mapped, **[Conclusion & Next Steps](/conclusion)** distils the book into the Nine Rules of BUMPONOMICS® and four clear ways forward.
+With all ten everyday arenas across Micro, Meso, and Macro now mapped, **[Conclusion](/conclusion)** distils the book into the Nine Rules of BUMPONOMICS® before opening into five clear **[Next Steps](/next-steps/index)**.
 
 > [!IMPORTANT] Key Points
 > - **BUMPS®** thinking enables pragmatic cross-border coordination around concrete, corroborated shared problems without requiring ideological agreement.

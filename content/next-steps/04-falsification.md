@@ -3,7 +3,7 @@ layout: doc
 title: "Falsifying BUMPONOMICS®"
 ---
 
-<BumpsIcon name="review" eyebrow="Conclusion & Next Steps" />
+<BumpsIcon name="review" eyebrow="Next Steps" />
 
 # <BumpsIcon name="review" :size="28" /> Falsifying BUMPONOMICS®
 
@@ -34,7 +34,7 @@ Every foundational assumption laid out in the **[Introduction](/introduction#our
 
 An economy that cannot update itself when reality pushes back eventually collapses. A theory that welcomes falsification stays alive.
 
-Continue into **[Future Research: Patterns in Problems](./05-future-research.md)** — or explore **[Key Takeaways — The Book at a Glance](/key-takeaways)**.
+Continue into **[Future Research: Patterns in Problems](./05-future-research.md)** — or explore **[Key Points — The Book at a Glance](/key-takeaways)**.
 
 > [!IMPORTANT] Key Points
 > - Following **Karl Popper** (1959), **BUMPONOMICS®** and **BUMPS®** thinking declare upfront the observable failures that would prove them wrong.

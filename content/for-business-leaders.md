@@ -14,7 +14,7 @@ If you are running a business with limited time and patience, skip the macroecon
 
 Most leaders are trained to see their company as an org chart — departments, job titles, budgets, and KPIs. **BUMPONOMICS®** offers a sharper lens: **imagine your business as a living constellation of connected problems.**
 
-An org chart shows reporting lines. The **constellation of problems — and the swarms of people gathered around them — reveals the true shape of your business**: its real **coherence and cohesion**, and exactly **where you and your teams are spending their time, energy, and resources**.
+An org chart shows reporting lines. The **constellation of problems — and the swarms of people gathered around them — reveals the true shape of your business**: its real **coherence and cohesion**, and exactly **where you and your teams are spending your time, energy, and resources**.
 
 Every viable business exists for one practical reason: **to transform real problems for people willing to value the result** (*no problems, no business*). Around those customer problems sit dozens of internal operational, supplier, and market problems — some worth investing in, others quietly draining cash, payroll, and leadership attention through recurring bottlenecks, pet projects, defensive silos, and yesterday's "solutions" that now slow everyone down.
 
@@ -36,5 +36,5 @@ Explore the **Meso** layer at your own pace — without having to wade through m
 
 * **Qualifying bottlenecks & adaptive loops:** **[3.4.2 The 4Ds](/03-bumponomics/12-the-4ds)**, **[3.4.3 Proof-of-Problem](/03-bumponomics/13-proof-of-problem)**, and **[3.5.1 The SPARRING Engine](/03-bumponomics/16-the-sparring-engine)**.
 * **Exposing hidden costs & fluid swarms:** **[3.5.2 TRADE-OFFS](/03-bumponomics/17-trade-offs)**, **[3.3.5 Ways of Organising](/03-bumponomics/09-polycentric-governance#swarms-as-emergent-relationships)**, and **[3.6.2 Problem Landscapes](/03-bumponomics/14-bumpscapes)**.
-* **Worked example & organisational adoption:** **[5.1 A Worked Example End-to-End](/05-seeing-it-in-motion/01-a-worked-example-end-to-end)** and **[5.2 Adoption Across Scales (Meso)](/05-seeing-it-in-motion/02-adoption-across-scales#meso-scale-teams-businesses-worker-groups)**.
+* **Worked example & organisational adoption:** **[5.1 A Worked Example End-to-End](/05-seeing-it-in-motion/01-a-worked-example-end-to-end)** and **[5.2 Adoption Across Scales (Meso)](/05-seeing-it-in-motion/02-adoption-across-scales#meso-scale-organisations)**.
 * **Optional tooling at scale:** When multi-team, supplier, or customer landscapes outgrow informal visibility, explore **[the BUMPS® Platform](https://www.bumps.app)** — one optional platform built by **Bumpconductor B.V.** to map and transform problems across boundaries.

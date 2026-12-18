@@ -25,7 +25,7 @@ Ignoring either constraint produces economies that burn out people, exhaust ecos
 
 Physics sets the floor for every living participant. To stay alive and hold internal order against entropy, every organism must continuously **acquire** usable energy from its environment *and* **dissipate** waste energy back into it (**Erwin Schrödinger**, *What Is Life?*, 1944; **Ilya Prigogine**, 1977).
 
-What makes human participants unique in evolutionary history is our ability to **extend ourselves by harnessing external energy**. Through fire, draft animals, waterwheels, fossil fuels, electricity, and machines, humans routinely outperform their own natural biological limits — flying across continents, travelling far faster than our bodies can run, lifting loads no human muscle could move, and computing at global scale.
+What makes human participants unique in evolutionary history is our ability to **extend ourselves by harnessing external energy**. Through fire, draught animals, waterwheels, fossil fuels, electricity, and machines, humans routinely outperform their own natural biological limits — flying across continents, travelling far faster than our bodies can run, lifting loads no human muscle could move, and computing at global scale.
 
 That immense energy amplification is a double-edged lever. It can remove real physical hardship and expand living capability, or — when disconnected from ecological feedback — it can accelerate environmental depletion far faster than living systems can regenerate.
 

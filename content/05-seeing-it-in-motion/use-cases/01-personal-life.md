@@ -7,7 +7,7 @@ title: "5.3.1 Personal Life"
 
 # <BumpsIcon name="participant" :size="28" /> 5.3.1 Personal Life
 
-Modern consumer economies constantly pull individual attention toward manufactured wants, productivity guilt, and quick-fix subscriptions — while real personal strain quietly stacks across housing, cost of living, health, rest, and loneliness (Chapter 1.1).
+Modern consumer economies constantly pull individual attention towards manufactured wants, productivity guilt, and quick-fix subscriptions — while real personal strain quietly stacks across housing, cost of living, health, rest, and loneliness (Chapter 1.1).
 
 Without a clear lens, people treat every frustration as a personal moral failing or buy another product to patch a symptom.
 

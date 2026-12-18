@@ -53,7 +53,7 @@ Yet life itself is an unbroken lineage stretching back roughly **4.2 billion yea
 
 Today, artificial intelligence belongs inside the **Technosphere** (Chapter 3.2.3) as a powerful **tool**, not a living Participant. Software can analyse patterns and act at machine speed, yet it holds no biological life, no lived **States-of-Beings**, and no personal stakes in the consequences of its moves (explored further in **[4.2.2 Human Sovereignty in an AI Economy](../04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy.md)**).
 
-Some researchers argue, however, that synthetic systems are moving toward genuine intelligence and autonomous agency. Because **BUMPONOMICS®** stays open to falsifiable evidence rather than dogma, the boundary is explicit: **if a non-organic system ever demonstrates verifiable, independent agency and genuine stakes of its own, the category of Participants will have to expand to recognise a new, non-organic form of life.** Until that threshold is ever proven, living organisms and human organisations remain the sole holders of stakes and accountability.
+Some researchers argue, however, that synthetic systems are moving towards genuine intelligence and autonomous agency. Because **BUMPONOMICS®** stays open to falsifiable evidence rather than dogma, the boundary is explicit: **if a non-organic system ever demonstrates verifiable, independent agency and genuine stakes of its own, the category of Participants will have to expand to recognise a new, non-organic form of life.** Until that threshold is ever proven, living organisms and human organisations remain the sole holders of stakes and accountability.
 
 ---
 

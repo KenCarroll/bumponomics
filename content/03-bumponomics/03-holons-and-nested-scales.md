@@ -19,7 +19,7 @@ Like zooming in and out on a map — from street to town, town to river valley, 
 
 1. **Match the Size of the Space to the Problem:** Keep action as close as possible to the people living with the consequences. A problem only moves up to a wider Space when it genuinely spills across a local boundary — like upstream flooding crossing council lines into a shared river valley.
 2. **Same Rules at Every Zoom Level:** Answering Principle 1 (Chapter 2.4), the exact same way of naming situations, weighing real stakes, and checking results works at a kitchen table (Micro), inside a business or town (Meso), and across a region or nation (Macro) — ending the clash between everyday life, corporate targets, and national policy.
-3. **Pass Signals Up, Not Blueprints Down:** Local Spaces keep real freedom to adapt *inside* shared legal and planetary limits. When local strain outgrows what a local Space can handle, the signal rolls upward cleanly instead of waiting for distant planners to notice.
+3. **Pass Signals Up, Not Blueprints Down:** Local Spaces keep real freedom to adapt *inside* shared legal and planetary limits. When local strain outgrows what a local Space can handle, the signal rolls upwards cleanly instead of waiting for distant planners to notice.
 
 ```mermaid
 flowchart LR

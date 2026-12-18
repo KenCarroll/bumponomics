@@ -17,7 +17,7 @@ Now we examine the vertical slice that currently connects all three layers: **to
 
 * **[2.1 The Dominant Economic System](./01-the-dominant-economic-system.md):** Why "success" depends on whose yardstick you use, Varieties of Capitalism, SWOT profile, and why a volume-driven engine cannot self-correct.
 * **[2.2 Parts of the Economic System](./02-parts-of-the-economic-system.md):** Mapping the living five-part cycle inside the Operating Environment (**Planet → People → Problems → Organisations → Solutions → Planet**) before unpacking each component:
-  * **[2.2.1 The Operating Environment](./03-system-boundaries-and-operating-environment.md):** What a system is (and the removal test), how power and Markov blankets draw the boundary between financial ledgers and the finite living planet.
+  * **[2.2.1 The Operating Environment](./03-system-boundaries-and-operating-environment.md):** What a system is (and the removal test), and how power and Markov blankets draw the boundary between financial ledgers and the finite living planet.
   * **[2.2.2 Participants](./04-actors-perspectives-and-incentives.md):** Why Micro, Meso, and Macro actors collide inside conflicting yardsticks, and why differing lived perspectives are vital economic signals.
   * **[2.2.3 The Solution-Driven World](./05-products-services-and-solution-buffers.md):** How today's economy turns needs into recurring products and stacks rigid **solution buffers** (**Friston**, 2010) that trade living variety for brittle dependency.
   * **[2.2.4 Systems-of-Systems](./06-systems-of-systems.md):** How standalone solutions layer over decades into nested **holons** (**Koestler**, 1967) and tightly coupled **Systems-of-Systems** (**Maier**, 1998; **Perrow**, 1984).

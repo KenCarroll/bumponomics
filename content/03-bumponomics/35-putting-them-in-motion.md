@@ -10,7 +10,7 @@ title: "3.5 Putting Them in Motion"
 > *"If there is no struggle, there is no progress."*
 > — **Frederick Douglass**, *West India Emancipation* speech (1857)
 
-Having established the foundations of **Places** (`3.2`), **Participants** (`3.3`), and **Problems** (`3.4`), this final branch of Part III opens the interaction function `f(...)` inside `Progress(±) = f(Places, Participants, Problems)`.
+Having established the foundations of **Places** (`3.2`), **Participants** (`3.3`), and **Problems** (`3.4`), this branch opens the interaction function `f(...)` inside `Progress(±) = f(Places, Participants, Problems)` — before Chapter 3.6 translates the model into the visual domain.
 
 Real places, living participants, and corroborated problems never sit frozen. They interact continuously through actions, trade-offs, feedback, and adaptation — either widening living viability or compounding harm.
 

@@ -14,7 +14,7 @@ Across five parts, this book traced a self-correcting path from shared lived rea
 
 * **Part I** established our common ground — looking squarely at lived personal (Micro), organisational (Meso), and societal/planetary (Macro) problems and what a problem actually is.
 * **Part II** traced how today's economic system cuts across all three layers — its boundaries, colliding incentives, evolutionary limits, what seventeen schools of thought have already tried, and the missing problem-transforming engine.
-* **Part III** built **BUMPONOMICS®** from the ground up — from a Theory of Progress, **Places** (`Situations`, `Local to Global`, `The Technosphere`), **Participants** (`States-of-Beings`, `Energy & Bandwidth`, `Sensemaking & DEBASE`, `Agency & Compasses`, `Ways of Organising`), and **Problems** (`What's a Problem?`, `The 4Ds`, `Proof-of-Problem`) through **SPARRING**, **TRADE-OFFS**, and the visual domain (**Visual Bumps**, **BUMPSCAPES™**, and **Bumpstrata™**).
+* **Part III** built **BUMPONOMICS®** from the ground up — from a Theory of Progress, **Places** (`Situations`, `Local to Global`, `The Technosphere`), **Participants** (`States-of-Beings`, `Energy and Bandwidth`, `Sensemaking`, `Agency`, `Ways of Organising`), and **Problems** (`What's a Problem?`, `The 4Ds`, `Proof-of-Problem`, `Forming Problems`) through **SPARRING**, **TRADE-OFFS**, and the visual domain (**The Visual Bump**, **Problem Landscapes / BUMPSCAPES™**, and **Problem Strata / Bumpstrata™**).
 * **Part IV — Strategy** framed **BUMPONOMICS®** as a neutral Strategy engine applicable to any goal — before transparently laying out the author's own strategic Compass across **GIVE over GDP**, **Human Sovereignty in an AI Economy**, **Future Horizons**, and **Societal Implications**.
 * **Part V** put the whole framework in motion across scales — walking an illustrative everyday problem end-to-end and showing how adoption unfolds across Micro, Meso, and Macro layers from paper to **[the BUMPS® Platform](https://www.bumps.app)**.
 
@@ -22,7 +22,7 @@ Across five parts, this book traced a self-correcting path from shared lived rea
 
 ## The Nine Rules of BUMPONOMICS®
 
-For everyday practice — whether in a household, an enterprise, a worker group, or a city — the entire framework distils into **nine working rules** grouped in three triads *(or see **[Principles & Heuristics](/principles)** for the six hard real-world principles and six fast rules of thumb, and **[Key Takeaways — The Book at a Glance](/key-takeaways)** for every chapter on one page)*:
+For everyday practice — whether in a household, an enterprise, a worker group, or a city — the entire framework distils into **nine working rules** grouped in three triads *(or see **[Principles & Heuristics](/principles)** for the six hard real-world principles and six fast rules of thumb, and **[Key Points — The Book at a Glance](/key-takeaways)** for every chapter on one page)*:
 
 ### <BumpsIcon name="problem" :size="19" /> I. Reality & Emergence
 1. **Align with States-of-Beings & the Operating Environment:** Every economic rule must serve individual, collective, and environmental viability across Micro, Meso, and Macro layers — never blind transaction volume alone.

@@ -115,10 +115,10 @@ To keep **BUMPONOMICS** honest and testable against reality, each of Part I's fi
 | Part I Macro Problem *(Node)* | Targeted BUMPONOMICS® Action *(Edge)* | Falsifiable Review Signal *(What Would Prove Us Wrong)* |
 | :--- | :--- | :--- |
 | **1. Ecological Breach** | **TRADE-OFFS** ecological floors (`3.5.2`) + **+GIVE** two-part check (`4.2.1`) | Local pilots expand activity while continuing to deplete nature or push damage onto other regions. |
-| **2. Human Bandwidth & Burnout** | **4Ds & Proof-of-Problem** (`3.4.2`–`3.4.3`) + **Negligible Gains** stopping rule (`3.5.1`) | Frontline participants burn out from reporting overhead or abandon the loop within 90 days. |
+| **2. Demographic Decline (Bandwidth & Burnout)** | **4Ds & Proof-of-Problem** (`3.4.2`–`3.4.3`) + **Negligible Gains** stopping rule (`3.5.1`) | Frontline participants burn out from reporting overhead or abandon the loop within 90 days. |
 | **3. Financialisation & Debt Treadmill** | **Problem-Bound Organisations** (`3.3.5`) + **Three Funding Pots & Problem Marketplace** (`4.2.3`) | Outcome-funded pilots fail to attract capital or trigger Cobra-Effect problem gaming. |
 | **4. Cognitive Automation & AI** | **Human Sovereignty & Large Living Networks** (`4.2.2`) | Formally sovereign humans systematically rubber-stamp AI drafts under everyday workloads. |
 | **5. Global Commons Paralysis** | **BUMPSCAPES™ & Bumpstrata™** (`3.6.2`–`3.6.3`) + **Ways of Organising & Adoption** (`3.3.5`, `5.2`) | Cross-boundary pilots stall in vetocracy or fail to shift incumbent behaviour even when problems are visible. |
 
 > [!NOTE] Living 2D/3D Directed Graph — Coming Soon
-> Once the full multi-chapter book graph is ingested into **[the BUMPS Platform](https://www.bumps.app)**, interactive 2D/3D directed **BUMPSCAPE™** views of *BUMPONOMICS®* will be published in a dedicated companion Appendix.
+> Once the full multi-chapter book graph is ingested into **[the BUMPS® Platform](https://www.bumps.app)**, interactive 2D/3D directed **BUMPSCAPE™** views of *BUMPONOMICS®* will be published in a dedicated companion Appendix.

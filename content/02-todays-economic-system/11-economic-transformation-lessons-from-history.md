@@ -17,7 +17,7 @@ Bootle and Vitali deliberately selected eight diverse cases — from post-war Eu
 
 | Country & Period | Model & Key Architect(s) | Core Transformation Drivers |
 | :--- | :--- | :--- |
-| **Britain (1983–2007)** | Market turnround (**Margaret Thatcher**) | Macro stabilisation, privatisation, labour-market and micro competition reforms, top-rate tax cut (83% to 40%). |
+| **Britain (1983–2007)** | Market turnaround (**Margaret Thatcher**) | Macro stabilisation, privatisation, labour-market and micro competition reforms, top-rate tax cut (83% to 40%). |
 | **West Germany (1945–1973)** | Social Market Miracle (**Ludwig Erhard**) | Post-war reconstruction, price liberalisation, institutionalised low inflation, strong domestic savings and exports. |
 | **France (1945–1973)** | *Les Trente Glorieuses* (**Jean Monnet**) | Indicative planning, technically skilled senior civil service, post-war rebuilding, and agricultural-to-industrial labour shift. |
 | **Ireland (1981–2020)** | "The Celtic Tiger" (collective leadership) | Fiscal turnaround, EU integration, education investment, and ultra-low corporate tax attracting multinational capital. |
@@ -49,9 +49,9 @@ Bootle and Vitali's own evidence exposes two deeper boundaries that conventional
 * **Politics, not technical economics, is the hardest bottleneck:** As the authors conclude directly, *"the main barriers to achieving substantial economic improvement are not really economic. The main barriers are political."* Several of their fastest cases relied on post-war shock, post-communist urgency, or decades of non-democratic continuity — conditions modern democracies neither possess nor want.
 * **The yardstick remained GDP per capita:** Even where turnarounds succeeded dramatically in material income, the study candidly notes stark side effects — from Singapore's high inequality (Gini 0.54) and 1.1 birth rate to Europe's slowdown once post-war catch-up ran out.
 
-Layering **economic theories** (2.2.6), **technological revolutions** (2.3.1), and **national policy turnarounds** (2.3.2) clarifies why patching yesterday's architecture keeps stalling.
+Layering **economic theories** (2.3.1), **technological revolutions** (2.3.2), and **national policy turnarounds** (2.3.3) clarifies why patching yesterday's architecture keeps stalling.
 
-Rather than bolting another policy patch onto an industrial-era operating system as AI accelerates, we can borrow **Russell L. Ackoff's** method of **idealised design** (*Redesigning the Future*, 1974; *Idealized Design*, with Jason Magidson & Herbert J. Addison, 2006). Ackoff proposed imagining the existing system destroyed overnight — leaving its environment intact — and asking what we would build to replace it today.
+Rather than bolting another policy patch onto an industrial-era operating system as AI accelerates, we can borrow **Russell L. Ackoff's** method of **idealised design** (*Redesigning the Future*, 1974; *Idealised Design*, with Jason Magidson & Herbert J. Addison, 2006). Ackoff proposed imagining the existing system destroyed overnight — leaving its environment intact — and asking what we would build to replace it today.
 
 Applying Ackoff's method while honouring his **two constraints and one requirement** keeps the design **ideal-seeking** rather than utopian:
 1. **Technologically feasible *(Constraint 1)*:** Built only from capabilities that exist today or that we demonstrably know how to develop.

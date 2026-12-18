@@ -47,7 +47,7 @@ Commercial incentives alone do not explain why households and institutions keep 
 
 Neuroscientist **Karl Friston's** *Free Energy Principle* (2010) describes how living organisms act continuously to **minimise surprise and uncertainty** while shaping their niche. Across centuries, that instinct produced enabling non-living tools — shelter, sanitation, books, and clean energy grids — that vastly expanded human survival and capability.
 
-Friston's principle explains the biological pull toward predictability. The open question for economics is what happens when industrial scale pushes that instinct too far — replacing living adaptability with **rigid, dead-end buffers** (single-crop farms, closed bureaucracies, extractive infrastructure) that cannot renew themselves.
+Friston's principle explains the biological pull towards predictability. The open question for economics is what happens when industrial scale pushes that instinct too far — replacing living adaptability with **rigid, dead-end buffers** (single-crop farms, closed bureaucracies, extractive infrastructure) that cannot renew themselves.
 
 > [!IMPORTANT] What If This Is an Evolutionary Error?
 > When humanity builds rigid enclosures to shield itself from an unpredictable world, it **trades living variety for brittle, artificial substitutes**.
