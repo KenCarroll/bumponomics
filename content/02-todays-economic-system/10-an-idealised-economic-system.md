@@ -29,31 +29,47 @@ As systems thinker **Donella Meadows** (*Thinking in Systems*, 2008) showed, a s
 
 In 1987, computer scientist **Craig Reynolds** showed with his famous *Boids* simulation that a flock of birds needs no central conductor: just three simple local rules (*stay close, match direction, avoid collisions*) produce remarkable global **cohesion, coherence, and adaptability**.
 
-An idealised economic system works the same way. Rather than imposing a giant central rulebook, it rewires our core variables through **eight simple, hard-to-argue-against principles** that hold true at every scale — letting healthy behaviour emerge naturally:
+An idealised economic system works the same way. Rather than imposing a giant central rulebook, it rewires our core variables through **eight simple, hard-to-argue-against principles** — each structured with a clear **Statement**, **Rationale**, and practical **Implication** (the standard architecture principles pattern, **The Open Group / TOGAF**):
 
 ### 1. Work Across Every Scale
-A rule that only works for national governments leaves households stranded; a rule that only works for single firms breaks shared ecosystems. Any viable economic system has to operate cleanly — with the same coherent logic — across personal life (**Micro**), organisations (**Meso**), and society and the planet (**Macro**).
+* **Statement:** Operate with one coherent logic across personal life (**Micro**), organisations (**Meso**), and society and the planet (**Macro**).
+* **Rationale:** A rule that only works for nations leaves households stranded; a rule that only works for single firms breaks shared ecosystems.
+* **Implication:** Everyday household choices, business decisions, and public policy share the same underlying language instead of fighting across conflicting yardsticks.
 
 ### 2. Improve the Operating Environment
-No system survives by eroding the environment it depends on. At **Micro**, your operating environment is your home and neighbourhood; at **Meso**, your workplace, customers, and supply chain; at **Macro**, the **Geosphere** and **Biosphere**. Leaving your operating environment healthier and more resilient than you found it is not an ideology — it is basic long-term solvency.
+* **Statement:** Leave the operating environment healthier and more resilient than you found it.
+* **Rationale:** No system survives by eroding the environment it depends on — across home (**Micro**), workplace and supply chains (**Meso**), and the **Geosphere** and **Biosphere** (**Macro**), this is basic long-term solvency.
+* **Implication:** No financial gain counts as progress if it pushes unpriced damage onto neighbours, staff, ecosystems, or future generations.
 
 ### 3. Improve Participants
-An economy exists to strengthen living participants, never to exhaust them. Participation should measurably improve the health, capability, dignity, and **States-of-Beings** of individuals and households (**Micro**), teams and institutions (**Meso**), and wider communities (**Macro**).
+* **Statement:** Strengthen the lived **States-of-Beings** and capability of those participating in the system.
+* **Rationale:** An economy exists to serve living participants, never to exhaust them — whether individuals (**Micro**), teams (**Meso**), or whole communities (**Macro**).
+* **Implication:** Any model that relies on chronic burnout, insecurity, or shrinking human dignity fails its basic test regardless of monetary output.
 
 ### 4. Create Better Problems
-No person, business, or society has ever eliminated problems permanently; every genuine advance replaces harder, more dangerous breakdowns with smaller, more manageable ones. Judging action by whether it leaves us with **better problems** than we started with is simple realism.
+* **Statement:** Treat real problems as the engine of progress, aiming to replace harder breakdowns with smaller, more manageable ones.
+* **Rationale:** No person, business, or society has ever eliminated problems permanently; every real advance simply trades worse problems for better ones.
+* **Implication:** Decisions are judged by what second-order problems they leave behind, not by promises of a permanent, problem-free fix.
 
 ### 5. Make Problems Visible
-Nobody can fix what is kept hidden, denied, or profitable to leave broken. Bringing real problems into the open across Micro, Meso, and Macro life — and rewarding **Actions** that genuinely transform them rather than profit from recurring symptoms — is the only way any marketplace stays honest.
+* **Statement:** Bring real problems into the open across Micro, Meso, and Macro life so people can see and act on them honestly.
+* **Rationale:** Nobody can fix what is kept hidden, denied, or profitable to leave broken.
+* **Implication:** Real problems become the true marketplace of progress, rewarding **Actions** that genuinely transform them rather than enterprises that profit from recurring symptoms.
 
 ### 6. Organise Around Problems
-Every enterprise, team, and public body exists to address real human needs; when an **Organisation** outlives its problem, it drains finite time, talent, and capital. Letting **Participants** shift freely between cooperating, coordinating, collaborating, and competing around live problems — and wind down cleanly once those problems pass — simply matches form to function.
+* **Statement:** Form organisations around live problems, adapting how participants work together as conditions change.
+* **Rationale:** Every business, team, and public body exists to address real human needs; when an **Organisation** outlives its problem, it drains finite time, talent, and capital.
+* **Implication:** Participants shift freely between cooperating, coordinating, collaborating, and competing around active problems — and organisations re-organise around the new problems that emerge rather than clinging to outdated structures.
 
 ### 7. Produce Better Results
-Money and transaction volume are tools, never the point of human life. Steering **Direction (Progress)** by measurable improvements in living **States-of-Beings** across **PESTEL** reality is the only yardstick that cannot be fooled by counting damage as growth.
+* **Statement:** Steer **Direction (Progress)** by real improvements in living **States-of-Beings** across **PESTEL** reality rather than raw transaction volume.
+* **Rationale:** Money and turnover are tools, never the point of human life; counting repair and damage as growth blinds the whole system.
+* **Implication:** Outputs and policies earn support only when observable results improve lived reality across Micro, Meso, and Macro.
 
 ### 8. Be Self-Improving
-Any system without honest feedback loops eventually drifts into breakdown. A viable economic system continuously observes what its **Actions** actually produce across Micro, Meso, and Macro — catching errors early, stopping when further effort stops paying off, and redesigning its own rules to improve itself whenever reality shifts.
+* **Statement:** Observe what actions actually produce and continuously redesign the system's own rules whenever reality shifts.
+* **Rationale:** Any system without honest feedback loops eventually drifts into rigidity and breakdown.
+* **Implication:** Built-in review loops catch errors early, stop effort once gains turn negligible, and evolve the rules themselves without waiting for a crisis.
 
 ---
 

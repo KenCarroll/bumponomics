@@ -59,9 +59,11 @@ Four practical rules prevent **SPARRING** from turning into busywork or blind op
 | **Complex / Wicked** | Parallel **safe-to-fail probes**; amplify what works, dampen what fails. | Reserve exploration budget so *ING* does not lock onto local optima. |
 | **Chaotic** | Immediate stabilising action (*act–sense–respond*). | Stabilise *Demise* first; run formal corroboration once bleeding stops. |
 
-4. **Recursive Self-Correction Across Scales:** At Micro scale, the loop stays lightweight — notice what is worsening, test a small reversible adjustment, and observe what changes. At Meso and Macro scales, participants apply the exact same loop to the rules and incentives of the economic system itself.
+4. **Recursive Self-Improvement Across Scales:** At Micro scale, the loop stays lightweight — notice what is worsening, test a small reversible adjustment, and observe what changes. At Meso and Macro scales, participants apply the exact same loop to improve the rules and incentives of the economic system itself.
+
+Yet every move inside a SPARRING loop spends finite energy and shifts real consequences across people and nature. **[3.16 TRADE-OFFS](./16-trade-offs.md)** introduces the multi-party ledger that makes those real costs visible before action is taken.
 
 > [!IMPORTANT] Key Takeaways
-> - **SPARRING** turns observed human adaptation into a shared, self-correcting operating loop.
+> - **SPARRING** turns observed human adaptation into a shared, self-improving operating loop.
 > - Every action sets an upfront falsification signal and deadline, rewarding honest early stops without blame.
 > - Stop cleanly at *negligible gains* — never while an affected party remains at *Dysfunction* or *Demise*.

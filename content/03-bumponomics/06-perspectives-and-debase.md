@@ -38,7 +38,7 @@ Six practical guardrails keep **DEBASE** grounded:
 5. *Stay curious.*
 6. *Seek enough mutual understanding to make better moves together — not necessarily unanimous consensus.*
 
-Once participants can see *how* each other experience a situation, the next question is **where each participant is trying to steer**. That brings us to **[Chapter 3.7 — Compasses](./07-compasses.md)**.
+Once participants can see *how* each other experience a situation, the next question is **where each participant is trying to steer**. That brings us to **[3.7 Navigation](./07-compasses.md)**.
 
 > [!IMPORTANT] Key Takeaways
 > - Different **Participants** standing around the same situation hold genuinely different **Perspectives** — including *"I see no problem"*.

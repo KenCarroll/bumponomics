@@ -28,7 +28,7 @@ Compasses establish a defining property of **BUMPONOMICS®**: **the framework it
 
 Just like double-entry accounting or cartography, BUMPS® does not dictate where anyone's Compass points. A traditional business can point its Compass towards sharpening commercial performance inside today's market system; a cooperative, city council, or watershed coalition can point its Compass towards long-term ecological regeneration. Part III lays out the neutral operating framework; **[Part IV](../04-possible-directions-and-transition/01-possible-directions.md)** separates that neutral machinery from the author's own direction of travel.
 
-Yet even when participants hold clear Compasses and understand each other's perspectives, obvious problems still stay stuck for decades. **[Chapter 3.8 — Power, Stakes & WHO'S R-ARSED](./08-whos-r-arsed.md)** examines why.
+Yet even when participants hold clear Compasses and understand each other's perspectives, obvious problems still stay stuck for decades. **[3.8 Power](./08-whos-r-arsed.md)** examines why.
 
 > [!IMPORTANT] Key Takeaways
 > - A **Compass** (*Direction, Anti-Direction, Non-Negotiable Boundaries*) enables coherent navigation under uncertainty without rigid five-year plans.

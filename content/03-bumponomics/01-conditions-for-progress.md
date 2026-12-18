@@ -5,7 +5,7 @@ title: "3.1 Conditions for Progress"
 
 # 3.1 Conditions for Progress
 
-Most economic and organisational thinking talks about *"progress"* as if it comes directly from money, technology, policies, or targets — while ignoring the **conditions that cause problems to emerge and drive change in the first place**.
+Part II closed with **eight scale-free guiding principles** (Chapter 2.10) that any viable economic system has to meet. To put those principles into motion, we start with a basic question most economic thinking skips over: **what are the actual conditions that cause problems to emerge and drive change in the first place?**
 
 Problems do not exist in a vacuum. They only arise under specific conditions: when real **Participants** interact with a real **Place** (and its living operating environment). Without a **Place**, there are no physical, social, or ecological constraints. Without **Participants**, there is no lived stake or State-of-Being. And without **Problems** emerging between them, there is no trigger for action, adaptation, or progress — positive or negative.
 
@@ -31,7 +31,7 @@ Remove any one of the three factors and the conditions for real progress collaps
 * Ignore **Participants**, and technocratic plans crush human agency and hidden power dynamics.
 * Ignore **Problems**, and organisations chase products, vanity metrics, and perpetual growth long after real needs have moved on.
 
-The rest of **Part III** unpacks each factor of the formula one concept at a time — starting with **Factor 1: Places** in **[Chapter 3.2 — Spaces, Situations & Parts](./02-spaces-situations-and-parts.md)**.
+The rest of **Part III** unpacks each factor of the formula one concept at a time — starting with **Factor 1: Places** in **[3.2 Situations](./02-spaces-situations-and-parts.md)**.
 
 > [!IMPORTANT] Key Takeaways
 > - Progress does not come from money, policy, or technology in isolation — it depends on the **conditions that cause real problems to emerge and be transformed**.

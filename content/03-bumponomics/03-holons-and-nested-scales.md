@@ -17,7 +17,7 @@ Koestler noted that every holon is **Janus-faced**, balancing two permanent tens
 * **Self-assertive:** Protecting its own local autonomy, survival, and distinctive capabilities.
 * **Integrative:** Respecting the shared rules and carrying capacity of the larger whole it depends on.
 
-Working like nested **Markov blankets** (Chapter 2.2), explicit porous **Boundaries** allow local holons real freedom *inside* shared limits while letting cross-scale signals surface transparently:
+Working like nested **Markov blankets** (Chapter 2.3), explicit porous **Boundaries** allow local holons real freedom *inside* shared limits while letting cross-scale signals surface transparently:
 
 ```mermaid
 flowchart LR

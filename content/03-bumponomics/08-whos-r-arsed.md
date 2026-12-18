@@ -56,6 +56,8 @@ flowchart LR
 
 Mapping **Stephen Karpman's** *Drama Triangle* (1968) and **David Emerald's** *Empowerment Dynamic* (2005) onto **WHO'S R-ARSED** explains how systems escape *Revolve*. Shifting out of passive **Victims**, **Persecutors**, and codependent **Rescuers** into **Creators** (*Sufferer/Solvers*), **Challengers** (*constructive Hindering* protecting safety), and **Coaches** (*empowering Orchestrating*) unlocks genuine *Solve, Evolve,* and *Dissolve* moves.
 
+Once participants can see who holds the stakes around a problem, the next question is how people actually organise around it — the focus of **[3.9 Swarms](./09-constellations-and-swarms.md)**.
+
 > [!IMPORTANT] Key Takeaways
 > - Entrenched problems persist because real actors hold conflicting stakes (**WHO'S**: *Weaponising, Hindering, Orchestrating, Suffering/Solving* — with *Suffering* as the only mandatory role).
 > - Six **Response Classes** (*Revolve, Absolve, Resolve, Solve, Evolve, Dissolve*) separate symptom-sustaining traps from genuine transformation.

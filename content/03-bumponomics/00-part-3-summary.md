@@ -42,6 +42,6 @@ $$\text{Progress}(\pm) = f(\text{Places},\ \text{Participants},\ \text{Problems}
 * **[3.14 Proof-of-Problem](./14-proof-of-problem.md):** Multi-party corroboration that stops unilateral lobbying and severity inflation.
 
 ### The Function `f(...)` — How They Interact to Create `Progress(±)`
-* **[3.15 The SPARRING Engine](./15-the-sparring-engine.md):** The observed human self-correcting loop — acting, reviewing, and stopping at *negligible gains*.
+* **[3.15 The SPARRING Engine](./15-the-sparring-engine.md):** The observed human self-improving loop — acting, reviewing, and stopping at *negligible gains*.
 * **[3.16 TRADE-OFFS](./16-trade-offs.md):** Multi-party accounting across *Self, Others, Shared Systems,* and *Living Ecosystems*.
 * **[3.17 The BUMPS Theory of Change](./17-bumps-theory-of-change.md):** How real problems drive change, micro actions compound into macro movements, and shared bumps align competing sides.

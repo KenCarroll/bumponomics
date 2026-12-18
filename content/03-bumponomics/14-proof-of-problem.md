@@ -32,7 +32,7 @@ To stop unilateral self-scoring and lobbying capture, **Proof-of-Problem** enfor
 
 Crucially, **Proof-of-Problem** corroborates the **lived 4D breakdown** inside a shared **Situation** — not a single ideological theory of its cause. Opposing groups who agree on the observable harm but disagree on its cause do not wait for theoretical agreement; they break the Situation into smaller, visible parts and test rival ideas through small, safe-to-fail trials.
 
-With all three factors of Conditions for Progress (**Places**, **Participants**, and **Problems**) now established, **[Chapter 3.14 — The SPARRING Engine](./15-the-sparring-engine.md)** opens the final stage of Part III: **the interaction function `f(...)` that turns them into real `Progress(±)`.**
+With all three factors of Conditions for Progress (**Places**, **Participants**, and **Problems**) now established, **[3.15 The SPARRING Engine](./15-the-sparring-engine.md)** opens the final stage of Part III: **the interaction function `f(...)` that turns them into real `Progress(±)`.**
 
 > [!IMPORTANT] Key Takeaways
 > - **Proof-of-Problem** requires observable reality and multi-party corroboration, stopping unilateral lobbying and severity inflation.

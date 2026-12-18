@@ -21,7 +21,7 @@ Newer indices like the **Human Development Index** (**Haq & Sen**, 1990), the **
 
 In any living system — a forest, a town, or a regional economy — long-term survival depends on **variety**: the range of healthy options, capabilities, and biological diversity available when shocks hit. As cybernetician **W. Ross Ashby** proved in his *Law of Requisite Variety* (1956), a system stays stable in a changing world only if its internal adaptive variety matches the disturbances it faces.
 
-**GIVE** is not a single score you can game by trading away nature for extra job skills. It works as a **two-part check**: staying strictly inside hard natural limits while growing **useful, living variety** rather than artificial clutter (Chapter 2.4):
+**GIVE** is not a single score you can game by trading away nature for extra job skills. It works as a **two-part check**: staying strictly inside hard natural limits while growing **useful, living variety** rather than artificial clutter (Chapter 2.5):
 
 * **Positive Progress (+GIVE):** A move improves individual and collective States-of-Beings *while expanding* future options, resilience, and living variety.
 * **Negative Progress (-GIVE):** A move captures a short-term local gain by narrowing future options or depleting the ecological and social base everyone depends on.
@@ -48,7 +48,7 @@ flowchart TD
 
 History is full of progress traps: monoculture farming that boosts short-term yields while stripping topsoil; debt-fuelled housing booms that inflate paper wealth while locking younger generations out; or cost-cutting that lifts quarterly margins while hollowing out trust.
 
-By pairing local **Compasses** with multi-party **TRADE-OFFS** and **+GIVE** reviews, a self-correcting economy spots `-GIVE` contractions at *Discomfort* or *Disadvantage* — while society still holds the energy to change course.
+By pairing local **Compasses** with multi-party **TRADE-OFFS** and **+GIVE** reviews, a self-improving economy spots `-GIVE` contractions at *Discomfort* or *Disadvantage* — while society still holds the energy to change course.
 
 > [!IMPORTANT] Key Takeaways
 > - **GIVE** (*Gross Increased Variety of Environment*) is a distributed viability check asking whether our actions widen or narrow future living options.

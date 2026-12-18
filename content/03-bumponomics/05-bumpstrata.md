@@ -5,7 +5,7 @@ title: "3.5 Bumpstrata™"
 
 # 3.5 Bumpstrata™
 
-A snapshot of a place today never tells the whole story. Households, businesses, and governments routinely inherit tangled regulations, legacy IT systems, brittle supply chains, and entrenched habits without remembering *which old problem* they were originally built to answer. Because institutions lose track of their own history, they keep piling new fixes on top of yesterday's leftover "solution buffers" (Chapter 2.4) — compounding complexity without ever dissolving the original root.
+A snapshot of a place today never tells the whole story. Households, businesses, and governments routinely inherit tangled regulations, legacy IT systems, brittle supply chains, and entrenched habits without remembering *which old problem* they were originally built to answer. Because institutions lose track of their own history, they keep piling new fixes on top of yesterday's leftover "solution buffers" (Chapter 2.5) — compounding complexity without ever dissolving the original root.
 
 ---
 
@@ -22,7 +22,7 @@ Making **Bumpstrata™** visible changes how organisations and societies deal wi
 2. **Preventing repeated dead ends:** Teams stop re-launching the exact same failed "reform" every five years once the prior stratum shows what happened last time.
 3. **Human-scrutinised history:** Inside **[the BUMPS® Platform](https://www.bumps.app)**, paired with quarantined AI historical analysis, communities and researchers can generate **hypothesised causal SPARRING loops across human historical journeys** — always subject to living human and empirical scrutiny.
 
-With **Factor 1 — Places** (`Spaces, Situations & Parts`, `Holons`, `BUMPSCAPES™`, and `Bumpstrata™`) in place, **[Chapter 3.6 — Perspectives & DEBASE](./06-perspectives-and-debase.md)** opens **Factor 2 — Participants**: the living people who experience, steer, and contest those places.
+With **Factor 1 — Places** (`Situations`, `Nested Scales`, `BUMPSCAPES™`, and `Bumpstrata™`) in place, **[3.6 Perspectives](./06-perspectives-and-debase.md)** opens **Factor 2 — Participants**: the living people who experience, steer, and contest those places.
 
 > [!IMPORTANT] Key Takeaways
 > - **Bumpstrata™** traces the stacked historical layers of situations, problems, actions, and leftover solutions beneath any place.

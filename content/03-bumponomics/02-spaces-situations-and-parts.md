@@ -28,9 +28,9 @@ Inside any Space, a **Situation** is the concrete reality unfolding right now �
 Problems do not fall out of the sky; they emerge out of real **Situations** when interacting forces open a gap against what living participants need.
 
 ### 3. Parts
-Inside every Situation sit real **Parts** — human-made tools, rules, buildings, software, contracts, supply chains, or living ecological elements — interacting through internal and external **Dynamics**. Just as removing a part from a human-made system immediately reveals what problem that part was answering (Chapter 2.2), identifying the concrete Parts inside a Situation stops debate from drifting into vague abstractions.
+Inside every Situation sit real **Parts** — human-made tools, rules, buildings, software, contracts, supply chains, or living ecological elements — interacting through internal and external **Dynamics**. Just as removing a part from a human-made system immediately reveals what problem that part was answering (Chapter 2.3), identifying the concrete Parts inside a Situation stops debate from drifting into vague abstractions.
 
-Yet no Space or Situation stands completely alone — every household sits inside a neighbourhood, every firm inside a sector, and every sector inside a watershed. **[Chapter 3.3 — Holons & Nested Scales](./03-holons-and-nested-scales.md)** addresses how Places nest across scales.
+Yet no Space or Situation stands completely alone — every household sits inside a neighbourhood, every firm inside a sector, and every sector inside a watershed. **[3.3 Nested Scales](./03-holons-and-nested-scales.md)** addresses how Places nest across scales.
 
 > [!IMPORTANT] Key Takeaways
 > - **Spaces** partition overwhelming reality into workable boundaries with a clear separation of concerns.
