@@ -7,9 +7,9 @@ title: "Part III — BUMPONOMICS®"
 
 # Part III — BUMPONOMICS®
 
-Part I established our common ground across personal (Micro), organisational (Meso), and societal (Macro) life. Part II traced how today's economic system cuts across all three layers — and closed with the missing engine none of the seventeen existing economic schools built: a systematic, cross-scale process for transforming problems into progress.
+Part I established our common ground across personal (Micro), organisational (Meso), and societal (Macro) life. Part II mapped the moving parts of today's economic system, layered seventeen economic schools, five technological revolutions, and eight historical national turnarounds, and closed with an idealised design anchored in **five guiding principles**: **Improve the Planet**, **Create Better Problems**, **Make Problems Visible & Actionable**, **Organise Around Problems**, and **Measure Living States-of-Beings**.
 
-**BUMPONOMICS®** *is* **BUMPS®** thinking applied to economics — standing for **BUMPS Big Unsolved Meaningful Problems worth Solving™** and **Big UnTransformed Meaningful Problematic Situations™**.
+In Part III, we use those five guiding principles as the foundation for developing **BUMPONOMICS®**, built upon **BUMPS®** thinking — standing for **BUMPS Big Unsolved Meaningful Problems worth Solving™** and **Big UnTransformed Meaningful Problematic Situations™**.
 
 Every concept in this Part exists for one reason: **it is a direct response to a specific problematic situation.** Rather than presenting an arbitrary list of tools, Part III unfolds directly from **Conditions for Progress**:
 
