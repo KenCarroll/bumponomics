@@ -103,7 +103,10 @@ title: "Table of Contents"
 
 ---
 
-### <BumpsIcon name="rules" :size="20" /> [Conclusion & Next Steps](./conclusion.md)
+### <BumpsIcon name="rules" :size="20" /> [Conclusion](./conclusion.md)
+* Bringing the five parts together, **The Nine Rules of BUMPONOMICS®**, and **Becoming a Conscious Bumpivore**.
+
+### <BumpsIcon name="playbook" :size="20" /> [Next Steps](./next-steps/index.md)
 * **[Online: The BUMPS® Platform (`bumps.app`)](./next-steps/01-bumps-app.md):** Practising **BUMPONOMICS®** online at scale — living **BUMPSCAPES™**, corroborated **Proof-of-Problem**, **SPARRING**, **TRADE-OFFS**, and Human Sovereignty with quarantined AI.
 * **[Capability: BUMPSKILLS™](./next-steps/02-bumpskills.md):** Building lasting human problem-transforming skills across sensemaking, **DEBASE**, problem qualification, adaptive **SPARRING**, and strategy.
 * **[In Real Life (IRL): Everyday BUMPS® Thinking](./next-steps/03-in-real-life.md):** Applying **BUMPS®** thinking with zero software — mentally visualising problem landscapes and **Bumpstrata™**, and practising **DEBASE**, **SPARRING**, and **TRADE-OFFS** in live everyday life.

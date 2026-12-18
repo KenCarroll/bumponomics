@@ -171,8 +171,12 @@ function buildBookSidebar(contentRoot) {
       ]
     },
     {
-      text: 'Conclusion & Next Steps',
-      link: '/conclusion',
+      text: 'Conclusion',
+      link: '/conclusion'
+    },
+    {
+      text: 'Next Steps',
+      link: '/next-steps/index',
       collapsed: false,
       items: [
         d('next-steps/01-bumps-app'),

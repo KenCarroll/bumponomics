@@ -5,6 +5,14 @@ title: "Introduction"
 
 # Introduction
 
+## A Note to the Reader
+
+This book was not written only for economists — and it is **not a coaching or self-help manual**. **It was written for everyone**: individuals and families, business owners and leaders, working professionals, carers, students, community organisers, and policymakers alike.
+
+Its purpose is straightforward: **to change your life by equipping you with the awareness needed to navigate complex adaptive situations.** Rather than prescribing recipes or slogans, it gives you a sharper, more honest way of seeing the real obstacles in front of you — strengthening your ability to transform them, improve your **State-of-Being**, and create genuine progress steered by your own **agency and direction**.
+
+---
+
 Economics has become humanity's master operating system. It coordinates how billions of people work, trade, invest, build cities, and draw upon the living earth. Yet every economic theory rests on a foundational choice about what the system is built to serve.
 
 Today's dominant economic system serves its own expansion — measured primarily by aggregate market output. Even when that expansion delivers remarkable material abundance, it remains structurally blind to whether human lives are flourishing, whether communities are holding together, or whether the living biosphere is regenerating or collapsing.

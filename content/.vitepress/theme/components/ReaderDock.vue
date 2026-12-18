@@ -11,7 +11,7 @@ const emit = defineEmits(['open-discussions', 'open-chapters'])
 const { theme, page } = useData()
 const route = useRoute()
 
-// Build ordered flat reading list from Introduction -> sidebar Parts & Chapters -> Conclusion
+// Build ordered flat reading list from Introduction -> sidebar Parts, Conclusion & Next Steps
 const bookPages = computed(() => {
   const pages = [{ text: 'Introduction', link: '/introduction' }]
   const sidebar = theme.value.sidebar || []
@@ -28,7 +28,6 @@ const bookPages = computed(() => {
       }
     }
   }
-  pages.push({ text: 'Conclusion & Next Steps', link: '/conclusion' })
   return pages
 })
 

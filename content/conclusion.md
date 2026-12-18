@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "Conclusion & Next Steps"
+title: "Conclusion"
 ---
 
-# Conclusion & Next Steps
+# Conclusion
 
 We began with a practical, demanding question: **how do we steer economics towards long-term viability so that it works for living systems — and endures for our lifetimes?**
 
@@ -54,14 +54,9 @@ Bumpivores therefore take care which problems they cultivate and consume, guided
 
 ---
 
-## Four Practical Next Steps
+## Where to Go Next
 
-An economic theory is only as useful as what it changes — and what it survives — in practice. You do not need to wait for global consensus to test whether these ideas hold up:
-
-* <BumpsIcon name="bumpscape" :size="16" /> **[Online: The BUMPS® Platform (`bumps.app`)](/next-steps/01-bumps-app):** Practise **BUMPONOMICS®** online at scale — mapping living **BUMPSCAPES™**, corroborating **Proof-of-Problem**, running multi-party **SPARRING** and **TRADE-OFFS**, and pairing analytical AI with strict Human Sovereignty.
-* <BumpsIcon name="evolve" :size="16" /> **[Capability: BUMPSKILLS™](/next-steps/02-bumpskills):** Build lasting human problem-transforming skills across sensemaking, **DEBASE**, problem qualification, adaptive **SPARRING**, and strategy — usable offline, in teams, or online.
-* <BumpsIcon name="participant" :size="16" /> **[In Real Life (IRL): Everyday BUMPS® Thinking](/next-steps/03-in-real-life):** Apply the entire lens with zero software — mentally visualising problem landscapes and **Bumpstrata™**, stepping off your own base with **DEBASE**, running everyday **SPARRING**, and weighing honest **TRADE-OFFS** in live conversations.
-* <BumpsIcon name="review" :size="16" /> **[Falsifying BUMPONOMICS®](/next-steps/04-falsification):** Turn **Karl Popper's** falsifiability standard and **Proof-of-Problem** directly onto **BUMPONOMICS®** and **BUMPS®** thinking itself — examining the four observable tests that would prove these ideas wrong.
+An economic theory is only as useful as what it changes — and what it survives — in practice. Continue into **[Next Steps](/next-steps/index)** for four dedicated paths forward: **[bumps.app](/next-steps/01-bumps-app)**, **[BUMPSKILLS™](/next-steps/02-bumpskills)**, **[In Real Life (IRL)](/next-steps/03-in-real-life)**, and **[Falsifying BUMPONOMICS®](/next-steps/04-falsification)**.
 
 <div class="conclusion-cta">
 <a class="conclusion-btn conclusion-btn-primary" href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">Explore bumps.app ↗</a>
