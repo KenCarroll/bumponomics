@@ -1,13 +1,20 @@
 ---
 layout: doc
-title: "3.2 Situations"
+title: "3.2.1 Situations"
 ---
 
-# 3.2 Situations
+<BumpsIcon name="space" eyebrow="Part III · Places" />
+
+# <BumpsIcon name="situation" :size="28" /> 3.2.1 Situations
 
 When people try to make sense of a messy real-world breakdown, two opposite failures occur:
 * Either they dump every personal, organisational, and global concern into one overwhelming pile until nobody knows where to begin;
 * Or they rip a single symptom out of its living context and treat it as an isolated fault — missing the surrounding tools, rules, currents, and shocks that keep producing it.
+
+<figure class="editorial-figure">
+  <img src="/images/living-situation.jpg" alt="Editorial pen-and-ink and indigo watercolour illustration titled A Living Situation showing a dashed Space boundary enclosing an organic Situation cloud containing connected Parts, with Participants interacting around its edges while external Trends and Events push on it." loading="lazy" />
+  <figcaption><strong>A Living Situation:</strong> participants draw a workable Space around an unfolding Situation — where interacting Parts are continuously shaped by external Trends, sudden Events, and the people engaging with it.</figcaption>
+</figure>
 
 ---
 
@@ -15,22 +22,22 @@ When people try to make sense of a messy real-world breakdown, two opposite fail
 
 To anchor **Places** cleanly in reality, BUMPS® separates three structural building blocks:
 
-### 1. Spaces: Separation of Concerns
+### <BumpsIcon name="space" :size="17" /> 1. Spaces: Separation of Concerns
 To keep complex reality workable, participants draw **Spaces** — practical, observer-drawn boundaries around a household, a business, a neighbourhood, an industry, a discipline, or a watershed.
 
 Each **Space** provides a clean *separation of concerns* and acts as a living **marketplace of progress**, where the multi-dimensional stakes inside that boundary — how many people are affected alongside the Time, Resources, Attention, Energy, and ecological stakes involved — signal what most warrants collective focus.
 
-### 2. Situations over Time
+### <BumpsIcon name="situation" :size="17" /> 2. Situations over Time
 Inside any Space, a **Situation** is the concrete reality unfolding right now — never frozen in place, and continuously pushed and pulled by two external forces:
-* **Trends:** Broader demographic, technological, economic, and ecological currents moving at different speeds and time horizons, acting as tailwinds for some actors and headwinds for others.
+* <BumpsIcon name="trend" :size="16" /> **Trends:** Broader demographic, technological, economic, and ecological currents moving at different speeds and time horizons, acting as tailwinds for some actors and headwinds for others.
 * **Events:** Sudden shocks, policy changes, weather extremes, or operational breakdowns that abruptly deform the landscape.
 
 Problems do not fall out of the sky; they emerge out of real **Situations** when interacting forces open a gap against what living participants need.
 
-### 3. Parts
-Inside every Situation sit real **Parts** — human-made tools, rules, buildings, software, contracts, supply chains, or living ecological elements — interacting through internal and external **Dynamics**. Just as removing a part from a human-made system immediately reveals what problem that part was answering (Chapter 2.3), identifying the concrete Parts inside a Situation stops debate from drifting into vague abstractions.
+### <BumpsIcon name="part" :size="17" /> 3. Parts
+Inside every Situation sit real **Parts** — human-made tools, rules, buildings, software, contracts, supply chains, or living ecological elements — interacting through internal and external **Dynamics**. Just as removing a part from a human-made system immediately reveals what problem that part was answering (Chapter 2.2.1), identifying the concrete Parts inside a Situation stops debate from drifting into vague abstractions.
 
-Yet no Space or Situation stands completely alone — every household sits inside a neighbourhood, every firm inside a sector, and every sector inside a watershed. **[3.3 Nested Scales](./03-holons-and-nested-scales.md)** addresses how Places nest across scales.
+Yet no Space or Situation stands completely alone — every household sits inside a neighbourhood, every firm inside a sector, and every sector inside a watershed. **[3.2.2 Local to Global](./03-holons-and-nested-scales.md)** addresses how Places connect across scales.
 
 > [!IMPORTANT] Key Takeaways
 > - **Spaces** partition overwhelming reality into workable boundaries with a clear separation of concerns.

@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "2.3 The Operating Environment"
+title: "2.2.1 The Operating Environment"
 ---
 
-# 2.3 The Operating Environment
+# 2.2.1 The Operating Environment
 
 A simple principle guides this entire enquiry: **judge an economic system by what it actually produces in practice** — not by its textbook elegance, political promises, or stated intentions.
 
@@ -21,7 +21,7 @@ Put even more directly, **every human-made system is a layered collection of res
 
 To see why today's economy keeps producing unintended harm alongside remarkable abundance, it helps to look at **where the system draws its boundary** — what it counts inside the ledger, and what it leaves outside in the **Operating Environment**.
 
-A **System Context Diagram** places the dominant economic engine inside the boundary circle, surrounded by the living participants, civic institutions, and ecological baselines that actually sustain it:
+The diagram below places the dominant economic ledger inside its accounting boundary, nested within society and the living planet that actually sustain it:
 
 <SystemContextDiagram />
 
@@ -60,7 +60,7 @@ Equally important, **not everyone holds equal power to draw that boundary**:
 - Actors with capital, market scale, or rule-making authority decide what gets priced, measured, and protected inside the ledger.
 - Less powerful communities, ecosystems, and future generations absorb the unpriced costs pushed outside it.
 
-Seeing the boundary clearly raises the next practical question: **who are the living actors operating across these layers, what incentives pull them apart, and why do their differing perspectives matter?**
+Seeing the boundary clearly raises the next practical question: **who are the living actors operating across these layers, what incentives pull them apart, and why do their differing perspectives matter?** That brings us to **[2.2.2 Participants](./04-actors-perspectives-and-incentives.md)**.
 
 > [!IMPORTANT] Key Takeaways
 > - Every economic system draws a boundary between what is counted inside the financial ledger and what is left unpriced outside it.

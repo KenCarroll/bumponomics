@@ -1,0 +1,60 @@
+---
+layout: doc
+title: "3.3.3 Sensemaking"
+---
+
+<BumpsIcon name="participant" eyebrow="Part III · Participants" />
+
+# <BumpsIcon name="perspective" :size="28" /> 3.3.3 Sensemaking
+
+Operating with finite energy and bandwidth (Chapter 3.3.2) inside a shifting fitness landscape, living participants continuously make sense of complex adaptive situations from their own lived vantage point. Stand ten people around the exact same problematic situation and they rarely experience it identically.
+
+Depending on each participant's **States-of-Beings**, finite energy, needs, and role, one person sees an urgent breakdown, another sees a minor inconvenience, a third sees an opportunity, and someone insulated from the impact may genuinely say: ***"I see no problem."***
+
+Conventional meetings and policy debates treat these differing perspectives either as noise to be smoothed over or as proof that the other side is acting in bad faith — producing endless stalemates or hollow, forced consensus.
+
+<figure class="editorial-figure">
+  <img src="/images/perspectives-sensemaking.jpg" alt="Editorial illustration showing four human figures looking inward at different sides of one shared circular topographic terrain island: one facing a steep hill labelled Urgent strain, one viewing a pathway labelled Opportunity, one viewing a gentle slope labelled Minor detail, and one shielded behind a low wall labelled I see no problem." loading="lazy" />
+  <figcaption><strong>Divergent Perspectives:</strong> honest participants standing around the exact same situation perceive different slices of reality — including <em>"I see no problem."</em></figcaption>
+</figure>
+
+---
+
+## Understanding Other Realities with DEBASE
+
+In **BUMPONOMICS®**, differing human perspectives are vital economic signals, not noise. Comparing how participants react to the same situation surfaces three distinct signals:
+* **Same for me:** Corroborated shared reality.
+* **Different for me:** Divergent stakes or hidden asymmetries where one actor's comfort rests on another's strain.
+* **New for me:** An unseen blind spot surfaced before it escalates.
+
+Standing around a shared problem immediately invites the full **`5W+H`** inquiry that flat metrics miss: ***Who** is forming or affected by it? **What** sits inside versus outside its boundary? **Where** does it sit across places and Spaces? **When** did it form? **Why** is it a gap against what participants need or aim for? And **How** did it form and how might it be transformed?*
+
+### Stepping Off Your Own Base: DEBASE
+
+<figure class="editorial-figure">
+  <img src="/images/debase-detach-vantage.jpg" alt="Editorial illustration titled DEBASE: Stepping Off Your Own Base showing a dotted arc rising from Your Base on a shared topographic landscape to an elevated observer seeing the wider pattern of Other Participants & Parts." loading="lazy" />
+  <figcaption><strong>Stepping Off Your Own Base (DEBASE):</strong> detaching from a single fixed vantage point and moving above the terrain reveals how other participants, parts, and pressures fit together.</figcaption>
+</figure>
+
+When participants see the same situation differently, **DEBASE** offers a calm, two-stage discipline — stepping down off your own base (**DE**) to understand the human **BASE** of the other person:
+
+* **DE — Detach:** Step back from your own assumptions and recognise your view is only one lens.
+* **B — Behaviours:** Observe what the other person actually does, not only what they say.
+* **A — Attitudes:** Explore what they think, believe, feel, and value.
+* **S — Senses:** Recognise how they physically sense and process the world (including real sensory or processing differences).
+* **E — Experiences & Expectations:** Understand where they have come from and what they expect next.
+
+Six practical guardrails keep **DEBASE** grounded:
+1. *Understanding is not agreement.*
+2. *Empathy is not acceptance.*
+3. *Perspectives are not realities.*
+4. *Question your own assumptions.*
+5. *Stay curious.*
+6. *Seek enough mutual understanding to make better moves together — not necessarily unanimous consensus.*
+
+Once participants can see *how* each other make sense of a situation, the next question is **how each participant exercises agency and purpose to steer**. That brings us to **[3.3.4 Agency](./06-compasses.md)**.
+
+> [!IMPORTANT] Key Takeaways
+> - Different **Participants** standing around the same situation hold genuinely different **Perspectives** — including *"I see no problem"*.
+> - Comparing perspectives surfaces three concrete signals: *same for me*, *different for me*, and *new for me*.
+> - **DEBASE** lets people detach from their own assumptions and build enough mutual understanding to act together without forcing artificial consensus.

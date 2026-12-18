@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "2.6 Systems-of-Systems"
+title: "2.2.4 Systems-of-Systems"
 ---
 
-# 2.6 Systems-of-Systems
+# 2.2.4 Systems-of-Systems
 
-Chapter 2.5 looked at how today's economy turns everyday needs into standalone products, services, and solution buffers. Over decades, however, those solutions never stay standalone — they **layer on top of one another** and interlock into vast **Systems-of-Systems** (**Mark W. Maier**, *Architecting Principles for Systems-of-Systems*, 1998).
+Chapter 2.2.3 looked at how today's economy turns everyday needs into standalone products, services, and solution buffers. Over decades, however, those solutions never stay standalone — they **layer on top of one another** and interlock into vast **Systems-of-Systems** (**Mark W. Maier**, *Architecting Principles for Systems-of-Systems*, 1998).
 
 Think of something as ordinary as tapping a payment card at a corner shop. That single one-second transaction silently depends on an entire stack of older systems layered across decades: local retail software, mobile telecoms, fibre-optic backbones, satellite timing, power grids, banking clearinghouses, legal contracts, rare-earth mining, and maritime shipping.
 
@@ -56,9 +56,9 @@ Yet non-living systems share a decisive limit: **they possess no biological agen
 
 Now, with the rapid rise of **artificial intelligence**, something unprecedented is entering those layers. Software systems are beginning to act, optimise, and interact at machine speed across finance, logistics, media, and governance — generating **new emergent behaviours** that even their creators are still struggling to understand, yet still without biological life, lived stakes, or genuine **States-of-Beings**.
 
-When a finite planet, competing organisations, and deeply layered **Systems-of-Systems** are all wired into an always-on expansion mandate, the entire stack collides with hard physical and evolutionary ceilings. That brings us to **[2.7 The Growth Engine](./07-growth-engine-and-evolutionary-limits.md)**.
+When a finite planet, competing organisations, and deeply layered **Systems-of-Systems** are all wired into an always-on expansion mandate, the entire stack collides with hard physical and evolutionary ceilings. That brings us to **[2.2.5 The Growth Engine](./07-growth-engine-and-evolutionary-limits.md)**.
 
 > [!IMPORTANT] Key Takeaways
 > - Standalone products and solutions layer over time into nested **holons** (**Koestler**, 1967) and independently managed **Systems-of-Systems** (**Maier**, 1998), helping tame our environment and reduce uncertainty.
 > - Layered systems make **emergence** (**Anderson**, 1972), **feedback loops** (**Meadows**, 2008), and **tight coupling** (**Perrow**, 1984) visible — yet inanimate systems have no biological agency to evolve on their own, while AI now adds unfamiliar emergent behaviours without living stakes.
-> - Next, **Chapter 2.7** examines what happens when this tightly coupled stack is driven by an always-on **Growth Engine**.
+> - Next, **Chapter 2.2.5** examines what happens when this tightly coupled stack is driven by an always-on **Growth Engine**.

@@ -1,0 +1,70 @@
+---
+layout: doc
+title: "3.3.5 Ways of Organising"
+---
+
+<BumpsIcon name="participant" eyebrow="Part III · Participants" />
+
+# <BumpsIcon name="collaborate" :size="28" /> 3.3.5 Ways of Organising
+
+Individual **Agency** (Chapter 3.3.4) rarely operates in isolation. Humans are a deeply social species who survive, build, and contest reality inside groups. Yet evolutionary anthropologist **Robin Dunbar** (1992) showed that human social cognition naturally sustains roughly **150 stable, trust-based relationships** (*Dunbar's number*), nested within tighter circles of close allies.
+
+When societies try to coordinate beyond that human scale, they repeatedly fall between two traps: **rigid central hierarchies** that cannot hold dispersed local reality (**Friedrich Hayek**, 1945) and **fragmented markets** where isolated actors exhaust shared commons.
+
+---
+
+## Swarms as Emergent Relationships
+
+Most leaders are trained to view an organisation as a static org chart — fixed departments, permanent titles, and defensive silos. Yet once hierarchies harden around yesterday's problem, capable people spend their careers defending turf long after the original need has shifted.
+
+In **BUMPONOMICS®**, **Swarms** are not a top-down org chart — they are an **emergent property of relationships between participants** gathering around live problem attractors (**Craig Reynolds**, *Flocks, Herds, and Schools*, 1987). Seen through that lens, an organisation's true shape is its **constellation of live problems**: **people come and go — the problems remain.**
+
+Mirroring cybernetician **Stafford Beer's** *Viable System Model* (1972), Swarms re-organise around newly emerging problems or close cleanly once a discrete problem ends, while lasting stewardship charters (grids, water, hospitals) keep institutional memory and ongoing liability cover. Two worker-protection guardrails prevent gig-economy precarity:
+
+* **The 4D Consequence Test (Co-Determined):** Test what escalating harm (measured via the **4Ds** in Chapter 3.4.2) follows if a role's problem is removed — explicitly auditing delayed safety or upkeep harm, always through joint worker co-determination.
+* **Portable Worker Security:** Draw swarm members from durable Employment Cooperatives, Sectoral Guilds, or portable social-security wrappers so income, sick pay, and pensions never vanish when a Swarm closes.
+
+<DynamicLandscape />
+
+---
+
+## Power and Position in Groups
+
+A lone participant has Agency; **Power** emerges relationally from position inside a group, hierarchy, or network. In human groups, **a broken situation often persists because it functions as a solution for someone else** — a revenue stream, political leverage, or protective routine.
+
+To map relational power without simplistic "villains and victims", **BUMPONOMICS®** asks **WHO'S R-ARSED?** *(Stakeholder Power & Response Mapping)* — linking four contextual group positions (**WHO'S**) to six strategic responses (**R-ARSED**):
+
+* <BumpsIcon name="weaponising" :size="18" /> **W — Weaponising:** Capturing profit, budget, or leverage from an unresolved problem and keeping it alive.
+* <BumpsIcon name="hindering" :size="18" /> **H — Hindering:** Slowing or blocking change — out of self-interest, or to protect genuine safety and standards.
+* <BumpsIcon name="orchestrating" :size="18" /> **O — Orchestrating:** Shaping the rules, resources, and relationships around the situation.
+* <BumpsIcon name="suffering" :size="18" /> **S — Suffering (and Solving):** Absorbing the real cost of the breakdown — the **only mandatory position** (*without a sufferer, there is no problem*).
+
+| Strategic Response | Core Question | Real-World Effect |
+| :--- | :--- | :--- |
+| <BumpsIcon name="revolve" :size="18" /> **R — Revolve** | What keeps reproducing this? | Sustains or feeds the problem via profit, power, or perverse incentives. |
+| <BumpsIcon name="absolve" :size="18" /> **A — Absolve** | Can this be set aside? | Steps away from a minor issue or hands ownership to a better-placed actor. |
+| <BumpsIcon name="resolve" :size="18" /> **R — Resolve** | Can we reach a workable patch? | Stabilises a situation temporarily without removing root causes. |
+| <BumpsIcon name="solve" :size="18" /> **S — Solve** | Can we fix the obstacle directly? | Engineers an operational fix inside current rules for a clear breakdown. |
+| <BumpsIcon name="evolve" :size="18" /> **E — Evolve** | Can this become a strength? | Adapts the actor or system so the constraint becomes a new living capability. |
+| <BumpsIcon name="dissolve" :size="18" /> **D — Dissolve** | Can we redesign root conditions? | Changes underlying rules or boundaries so the old problem ceases to arise. |
+
+---
+
+## Polycentric Coordination Across Scales
+
+Decentralised swarming is not anarchy. Building on **Robert Axelrod's** repeated-game reciprocity (1984) and **Elinor Ostrom's** polycentric governance (1990), participants consciously shift across **Five Ways of Organising (WoO)** as live problems evolve:
+
+* <BumpsIcon name="cooperate" :size="15" /> **Cooperate** (shared goodwill)
+* <BumpsIcon name="coordinate" :size="15" /> **Coordinate** (harmonise schedules and interfaces)
+* <BumpsIcon name="collaborate" :size="15" /> **Collaborate** (joint creation around a shared problem)
+* <BumpsIcon name="coopete" :size="15" /> **Coopete** (shared baseline rules alongside rival services)
+* <BumpsIcon name="compete" :size="15" /> **Compete** (fair rivalry inside clear boundaries)
+
+Three enforceable safeguards hold polycentric Spaces together: **auditable blocking guardrails** (stopping vetocracy and attention herding), **graduated sanctions backed by legal floors** (**Ostrom**, 1990), and **legal trustees for voiceless parties** (ecosystems and future generations, such as Wales's *Well-being of Future Generations Act*, 2015).
+
+With **Places** (`3.2`) and **Participants** (`3.3`) established, **[3.4 Problems](./34-problems.md)** opens the third irreducible condition of progress.
+
+> [!IMPORTANT] Key Takeaways
+> - Human social cognition scales naturally around trust-based groups (**Dunbar**, 1992), where **Swarms** emerge from participant relationships around live problems rather than static org charts.
+> - **Power** is relational — mapped without caricature through **WHO'S R-ARSED** (*Weaponising, Hindering, Orchestrating, Suffering/Solving* and six strategic responses).
+> - Shifting fluidly across **Five Ways of Organising** inside **Polycentric Governance** (**Ostrom**, 1990) prevents both brittle central control and fragmented commons collapse.

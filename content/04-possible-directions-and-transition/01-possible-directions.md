@@ -1,19 +1,32 @@
 ---
 layout: doc
-title: "4.1 Possible Directions"
+title: "4.1 Strategy and Possible Directions"
 ---
 
-# 4.1 Possible Directions
+# 4.1 Strategy and Possible Directions
 
-Up to this point, **BUMPS®** and **BUMPONOMICS®** have been presented as a **neutral operating framework** — a clearer lens for seeing problems, mapping power and incentives (**WHO'S R-ARSED**), qualifying real strain (**4Ds**), testing reversible moves (**SPARRING**), exposing **TRADE-OFFS**, and coordinating across scales (**Compasses, Swarms, and Holons**).
+Strip away boardroom jargon and **Strategy** comes down to two plain questions: **what do you want to achieve, and how are you going to get there?**
 
-Like accounting, cartography, or game theory, a framework does not choose your destination for you. **It makes the terrain visible; the people holding the Compass decide where to point it.**
+Decades of strategy research point to the same underlying mechanics:
+* **Honest Diagnosis Over Wishful Goals:** Strategist **Richard Rumelt** (*Good Strategy Bad Strategy*, 2011) argued that real strategy starts with an honest diagnosis of the central obstacle, paired with a clear guiding policy and coherent action — never fluff or slogans.
+* **Explicit Trade-Offs:** **Michael Porter** (*"What Is Strategy?"*, *Harvard Business Review*, 1996) demonstrated that strategy is defined as much by choosing what *not* to do — and weighing real trade-offs — as by choosing what to pursue.
+* **Emergent Adaptation Over Frozen Plans:** **Henry Mintzberg** (*The Rise and Fall of Strategic Planning*, 1994) showed that in shifting environments, viable strategy emerges through disciplined learning rather than rigid five-year binders.
+* **Clear Choices:** **A.G. Lafley and Roger Martin** (*Playing to Win*, 2013) framed strategy as an integrated set of choices about *where to play* and *how to win*.
+
+Look back at Part III through that lens. **BUMPONOMICS® and BUMPS® thinking are fundamentally a Strategy engine:** naming real **Situations** and **Problems** (*diagnosis*), authoring a **Compass** (*guiding policy and what not to do*), running **SPARRING** (*emergent coherent action*), and weighing **TRADE-OFFS** (*explicit choices*).
 
 ---
 
-## One Framework, Many Possible Directions
+## One Neutral Engine, Many Possible Destinations
 
-Because BUMPS® thinking is neutral, **it can be used for completely different — even opposing — economic purposes.** A traditional enterprise or GDP-focused government can use the exact same framework to **reinforce and sharpen today's economic system**, while a local community or ecological reformer can use it to **redesign that system from the ground up**.
+Like accounting, cartography, or game theory, a strategy engine does not pick your destination for you. **It makes the terrain visible; the people holding the Compass decide where to point it.**
+
+<figure class="editorial-figure">
+  <img src="/images/strategy-one-engine-many-destinations.jpg" alt="Editorial illustration titled Strategy: One Engine, Many Destinations showing a central Neutral Strategy Engine (Diagnosis, Compass, SPARRING, Trade-Offs) radiating outward to six distinct goals: Build a Business, Outcompete a Rival, Raise a Family, Regenerate an Ecosystem, Develop a Region, and Exploit Resources." loading="lazy" />
+  <figcaption><strong>One Neutral Strategy Engine, Many Destinations:</strong> regardless of where you choose to go — commercial, competitive, personal, or ecological — the exact same BUMPS® strategic machinery applies.</figcaption>
+</figure>
+
+Because BUMPS® thinking is strictly neutral, **it applies regardless of what you want to achieve or how you plan to get there.** You can use the exact same problem-transformation machinery to build a company, outcompete a rival, bring up a resilient family, develop a region, regenerate a watershed, or even aggressively exploit resources.
 
 Neither is "cheating" the framework. Different actors hold different values, constraints, and horizons — and will legitimately favour different responses inside **R-ARSED** (*Revolve, Absolve, Resolve, Solve, Evolve, Dissolve*):
 
@@ -24,24 +37,21 @@ Neither is "cheating" the framework. Different actors hold different values, con
 | **3. Local Commons & Community Stewardship** | Resilient neighbourhoods, cooperatives, worker voice, and bioregional self-reliance. | **Evolve** & **Dissolve** | Anchors place-based **BUMPSCAPES™** and polycentric **Swarms** to protect local know-how (*mētis*), shared resources, and mutual aid without central bureaucracy. |
 | **4. Systemic Regenerative Transformation** | Long-term alignment of Micro, Meso, and Macro **States-of-Beings** inside biophysical limits. | **Dissolve** & **Evolve** *(with standalone **Solve** used sparingly)* | Redraws blind macro accounting boundaries, shifts from perpetual product churn toward living co-evolution, and replaces GDP with viability measures. |
 
-Someone running a competitive business may quite reasonably choose to **always Solve** — building better products and services for real customer problems inside today's market. Another actor facing a broken law or perverse subsidy may choose to **Dissolve** the rule instead. **The framework itself never forces one response class over another.**
-
 ---
 
-## Separating the Framework from the Author's Direction
+## What Future Do We Want, and How Do We Get There?
 
-Intellectual honesty requires drawing a clear line between **the instrument** and **the author's own chosen heading**.
+Intellectual honesty requires drawing a sharp line between **the neutral Strategy engine** and **the author's own chosen heading**.
 
-Everything in **Part III** is the open, general-purpose framework — usable regardless of which row in the table above you choose. In the remaining chapters of **Part IV** (`4.2`–`4.5`), I step out from behind the neutral instrument to explore **one specific direction of travel** — my own chosen Compass applied to BUMPONOMICS®:
+Everything in **Part III** and this chapter is open, general-purpose strategic machinery — usable regardless of which destination you choose. In **[4.2 The Author's Compass](./42-the-authors-compass.md)** (`4.2.1–4.2.4`), I step out from behind the neutral instrument to answer the strategic question directly for myself: **what future should we aim for, and how do we get there?**
 
-* **Expanding Living Variety Over Raw Volume (`4.2`):** Measuring progress by **+GIVE** (*Gross Increased Variety of Environment*) inside hard biophysical ceilings rather than blind GDP growth, and catching progress traps early.
-* **Treating Standalone Patch Solutions Carefully:** Where possible, testing whether a recurring problem can be *evolved* into a lasting capability or *dissolved* by fixing a broken boundary before bolting on permanent artificial scaffolding that society must maintain forever.
-* **Human Sovereignty Over Automation (`4.3`):** Keeping **Human Intelligence (HI) over AI** so automated systems never capture human boundary judgements or truth.
-* **De-Risking Transition (`4.4`–`4.5`):** Exploring how capital, pensions, governance, and law could evolve across **PESTEL** dimensions if society chose to move in this direction.
+* **Expanding Living Variety Over Raw Volume (`4.2.1`):** Measuring progress by **+GIVE** (*Gross Increased Variety of Environment*) inside hard biophysical ceilings rather than blind GDP growth, and catching progress traps early.
+* **Human Sovereignty Over Automation (`4.2.2`):** Keeping **Human Intelligence (HI) over AI** so automated systems never capture human boundary judgements or truth.
+* **De-Risking Transition (`4.2.3–4.2.4`):** Exploring how capital, pensions, governance, and law could evolve across **PESTEL** dimensions if society chose to move in this direction.
 
-You do not have to share this destination to use the framework. Read the rest of Part IV as a transparent worked example of **one coherent Compass** — test it, challenge it, or point the exact same BUMPS® engine in a completely different direction of your own.
+You do not have to share this destination to use the Strategy engine. Read **[4.2 The Author's Compass](./42-the-authors-compass.md)** as one transparent strategic heading — test it, challenge it, or point the exact same **BUMPONOMICS®** engine in a completely different direction of your own.
 
 > [!IMPORTANT] Key Takeaways
-> - **BUMPS® and BUMPONOMICS® are a neutral operating framework** — equally usable to reinforce and optimise today's economy or to transform it.
-> - **No response class in R-ARSED is forced on the user:** some actors will rightly prioritise *Solve*, others *Evolve* or *Dissolve*, depending on their Compass.
-> - Chapters `4.2`–`4.5` transparently present **the author's own direction of travel** (*+GIVE*, *HI > AI*, regenerative transition) — clearly separated from the neutral framework itself.
+> - **Strategy** is deciding what you want to achieve and how you will get there — uniting honest diagnosis (**Rumelt**), explicit trade-offs (**Porter**), emergent learning (**Mintzberg**), and clear choices (**Lafley & Martin**).
+> - **BUMPONOMICS® is a neutral Strategy engine:** the exact same machinery applies whether your aim is building a business, outcompeting a rival, raising a family, or regenerating an ecosystem.
+> - Branch **`4.2`** (`4.2.1–4.2.4`) transparently presents **the author's own strategic Compass** — clearly separated from the neutral framework itself.

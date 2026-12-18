@@ -8,79 +8,180 @@ import { dirname } from 'path'
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = dirname(__filename)
 
-// Recursive function to build the sidebar reading from the file system
-function getSidebar(dir, basePath = '') {
-  const items = []
-  const files = fs.readdirSync(dir)
-  
-  // Custom sort to handle numbering (e.g. 01 before 02)
-  files.sort((a, b) => a.localeCompare(b, undefined, {numeric: true}))
+// Helper to read a markdown file's frontmatter title (or H1) cleanly
+function docItem(contentRoot, relPath) {
+  const fullPath = path.join(contentRoot, `${relPath}.md`)
+  const raw = fs.readFileSync(fullPath, 'utf8')
+  const titleMatch = raw.match(/^title:\s*(?:"([^"\r\n]+)"|'([^'\r\n]+)'|([^\r\n]+))$/m)
+  const h1Match = raw.match(/^#\s+(.*)$/m)
+  const title = titleMatch
+    ? (titleMatch[1] || titleMatch[2] || titleMatch[3]).trim()
+    : (h1Match ? h1Match[1].trim() : path.basename(relPath))
+  return { text: title, link: `/${relPath}` }
+}
 
-  for (const file of files) {
-    // Skip static assets and raw manifests to ensure a clean structural menu
-    const skipList = [
-      'index.md', 'contents.md', 'public', 'images', 'connect.md', 'about.md', 'changelog.md', 'introduction.md', 'conclusion.md', 'foundations.md', 'key-takeaways.md', 'scenarios.md', 'principles.md', 'for-individuals.md', 'for-business-leaders.md', 'for-policymakers.md'
-    ];
-    if (file.startsWith('.') || skipList.includes(file)) continue;
-    
-    const fullPath = path.join(dir, file)
-    const stat = fs.statSync(fullPath)
-    
-    // Crucial: Skip the 00-*-summary.md files here so they don't appear as duplicate children!
-    if (!stat.isDirectory() && file.startsWith('00-') && file.endsWith('-summary.md')) continue;
-
-    if (stat.isDirectory()) {
-      let text = file.replace(/-/g, ' ').toUpperCase();
-      const dirMatch = file.match(/^(\d+)-(.+)$/);
-      if (dirMatch) {
-         text = `${dirMatch[1]}: ${dirMatch[2].replace(/-/g, ' ').toUpperCase()}`;
-      }
-
-      // Automatically search for a '00-xx-summary' file. If found, pull the parent folder title directly from its H1 heading!
-      const dirFiles = fs.readdirSync(fullPath);
-      const summaryFile = dirFiles.find(f => f.startsWith('00-') && f.endsWith('.md'));
-      let linkUrl = undefined;
-      
-      if (summaryFile) {
-         const summaryContent = fs.readFileSync(path.join(fullPath, summaryFile), 'utf8');
-         const h1Match = summaryContent.match(/^#\s+(.*)$/m);
-         if (h1Match) text = h1Match[1].trim();
-         linkUrl = `${basePath}/${file}/${summaryFile.replace('.md', '')}`;
-      }
-
-      const children = getSidebar(fullPath, `${basePath}/${file}`)
-
-      items.push({
-        text: text,
-        link: linkUrl,
-        collapsed: false,
-        items: children
-      })
-    } else if (file.endsWith('.md')) {
-      const content = fs.readFileSync(fullPath, 'utf8')
-      let title = file.replace('.md', '')
-      let isStub = false
-      
-      const titleMatch = content.match(/^title:\s*(?:"([^"\r\n]+)"|'([^'\r\n]+)'|([^\r\n]+))$/m)
-      const h1Match = content.match(/^#\s+(.*)$/m)
-      if (titleMatch) {
-         title = (titleMatch[1] || titleMatch[2] || titleMatch[3]).trim()
-      } else if (h1Match) {
-         title = h1Match[1].trim()
-      }
-        
-      const statusMatch = content.match(/status:\s*([^\n]+)/)
-      if (statusMatch && statusMatch[1].trim() === 'stub') {
-        isStub = true
-      }
-
-      items.push({
-        text: title + (isStub ? ' 🚧' : ''),
-        link: `${basePath}/${file.replace('.md', '')}`
-      })
+// Explicit hierarchical book tree — keeps URLs stable while rendering collapsible branches
+function buildBookSidebar(contentRoot) {
+  const d = (relPath) => docItem(contentRoot, relPath)
+  return [
+    {
+      text: 'Part I — Our Common Ground',
+      link: '/01-our-common-ground/00-part-1-summary',
+      collapsed: false,
+      items: [
+        d('01-our-common-ground/01-personal-and-household-problems'),
+        d('01-our-common-ground/02-organisational-and-business-problems'),
+        d('01-our-common-ground/03-societal-and-planetary-problems')
+      ]
+    },
+    {
+      text: "Part II — Today's Economic System",
+      link: '/02-todays-economic-system/00-part-2-summary',
+      collapsed: false,
+      items: [
+        d('02-todays-economic-system/01-the-dominant-economic-system'),
+        {
+          text: '2.2 Parts of the Economic System',
+          link: '/02-todays-economic-system/02-parts-of-the-economic-system',
+          collapsed: false,
+          items: [
+            d('02-todays-economic-system/03-system-boundaries-and-operating-environment'),
+            d('02-todays-economic-system/04-actors-perspectives-and-incentives'),
+            d('02-todays-economic-system/05-products-services-and-solution-buffers'),
+            d('02-todays-economic-system/06-systems-of-systems'),
+            d('02-todays-economic-system/07-growth-engine-and-evolutionary-limits'),
+            d('02-todays-economic-system/08-emergent-effects')
+          ]
+        },
+        {
+          text: '2.3 Lessons from Economics and History',
+          link: '/02-todays-economic-system/23-lessons-from-economics-and-history',
+          collapsed: false,
+          items: [
+            d('02-todays-economic-system/09-what-economics-has-already-tried'),
+            d('02-todays-economic-system/10-major-economic-revolutions'),
+            d('02-todays-economic-system/11-economic-transformation-lessons-from-history')
+          ]
+        },
+        d('02-todays-economic-system/12-an-idealised-economic-system')
+      ]
+    },
+    {
+      text: 'Part III — BUMPONOMICS®',
+      link: '/03-bumponomics/00-part-3-summary',
+      collapsed: false,
+      items: [
+        d('03-bumponomics/01-conditions-for-progress'),
+        {
+          text: '3.2 Places',
+          link: '/03-bumponomics/32-places',
+          collapsed: false,
+          items: [
+            d('03-bumponomics/02-spaces-situations-and-parts'),
+            d('03-bumponomics/03-holons-and-nested-scales'),
+            d('03-bumponomics/04-the-technosphere')
+          ]
+        },
+        {
+          text: '3.3 Participants',
+          link: '/03-bumponomics/33-participants',
+          collapsed: false,
+          items: [
+            d('03-bumponomics/331-states-of-beings'),
+            d('03-bumponomics/332-energy-and-bandwidth'),
+            d('03-bumponomics/05-perspectives-and-debase'),
+            d('03-bumponomics/06-compasses'),
+            d('03-bumponomics/09-polycentric-governance')
+          ]
+        },
+        {
+          text: '3.4 Problems',
+          link: '/03-bumponomics/34-problems',
+          collapsed: false,
+          items: [
+            d('03-bumponomics/10-what-a-problem-actually-is'),
+            d('03-bumponomics/12-the-4ds'),
+            d('03-bumponomics/13-proof-of-problem')
+          ]
+        },
+        {
+          text: '3.5 Putting Them in Motion',
+          link: '/03-bumponomics/35-putting-them-in-motion',
+          collapsed: false,
+          items: [
+            d('03-bumponomics/16-the-sparring-engine'),
+            d('03-bumponomics/17-trade-offs')
+          ]
+        },
+        {
+          text: '3.6 Visualising Problems',
+          link: '/03-bumponomics/36-visualising-problems',
+          collapsed: false,
+          items: [
+            d('03-bumponomics/11-visualising-problems'),
+            d('03-bumponomics/14-bumpscapes'),
+            d('03-bumponomics/15-bumpstrata')
+          ]
+        }
+      ]
+    },
+    {
+      text: 'Part IV — Strategy',
+      link: '/04-possible-directions-and-transition/00-part-4-summary',
+      collapsed: false,
+      items: [
+        d('04-possible-directions-and-transition/01-possible-directions'),
+        {
+          text: "4.2 The Author's Compass",
+          link: '/04-possible-directions-and-transition/42-the-authors-compass',
+          collapsed: false,
+          items: [
+            d('04-possible-directions-and-transition/02-give-over-gdp-and-progress-traps'),
+            d('04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy'),
+            d('04-possible-directions-and-transition/04-the-balance-sheet-and-future-horizons'),
+            d('04-possible-directions-and-transition/05-societal-implications-pestel')
+          ]
+        }
+      ]
+    },
+    {
+      text: 'Part V — Applications',
+      link: '/05-seeing-it-in-motion/00-part-5-summary',
+      collapsed: false,
+      items: [
+        d('05-seeing-it-in-motion/01-a-worked-example-end-to-end'),
+        d('05-seeing-it-in-motion/02-adoption-across-scales'),
+        {
+          text: '5.3 Common Use-Cases',
+          link: '/05-seeing-it-in-motion/03-common-use-cases',
+          collapsed: false,
+          items: [
+            d('05-seeing-it-in-motion/use-cases/01-personal-life'),
+            d('05-seeing-it-in-motion/use-cases/02-family'),
+            d('05-seeing-it-in-motion/use-cases/03-career-progression'),
+            d('05-seeing-it-in-motion/use-cases/04-teams'),
+            d('05-seeing-it-in-motion/use-cases/05-small-business'),
+            d('05-seeing-it-in-motion/use-cases/06-corporations'),
+            d('05-seeing-it-in-motion/use-cases/07-industries-and-sectors'),
+            d('05-seeing-it-in-motion/use-cases/08-local-government'),
+            d('05-seeing-it-in-motion/use-cases/09-national-governments'),
+            d('05-seeing-it-in-motion/use-cases/10-international-relations')
+          ]
+        }
+      ]
+    },
+    {
+      text: 'Conclusion & Next Steps',
+      link: '/conclusion',
+      collapsed: false,
+      items: [
+        d('next-steps/01-bumps-app'),
+        d('next-steps/02-bumpskills'),
+        d('next-steps/03-in-real-life'),
+        d('next-steps/04-falsification')
+      ]
     }
-  }
-  return items
+  ]
 }
 
 const BUILD_UPDATED = new Intl.DateTimeFormat('en-GB', {
@@ -162,15 +263,15 @@ export default withPwa(defineConfig({
       { text: 'Part I: Common Ground', link: '/01-our-common-ground/00-part-1-summary' },
       { text: 'Part II: Today\'s System', link: '/02-todays-economic-system/00-part-2-summary' },
       { text: 'Part III: BUMPONOMICS®', link: '/03-bumponomics/00-part-3-summary' },
-      { text: 'Part IV: Directions & Progress', link: '/04-possible-directions-and-transition/00-part-4-summary' },
-      { text: 'Part V: In Motion', link: '/05-seeing-it-in-motion/00-part-5-summary' },
+      { text: 'Part IV: Strategy', link: '/04-possible-directions-and-transition/00-part-4-summary' },
+      { text: 'Part V: Applications', link: '/05-seeing-it-in-motion/00-part-5-summary' },
       { text: 'Conclusion', link: '/conclusion' },
       { text: 'Key Takeaways', link: '/key-takeaways' },
       { text: 'Table of Contents', link: '/contents' },
       { text: 'About', link: '/about' },
       { text: 'Contact', link: '/connect' }
     ],
-    sidebar: getSidebar(path.resolve(__dirname, '../'))
+    sidebar: buildBookSidebar(path.resolve(__dirname, '../'))
   },
   pwa: {
     outDir: '.vitepress/dist',

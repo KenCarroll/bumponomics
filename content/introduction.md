@@ -80,10 +80,10 @@ Rather than asserting a theory from the top down, this book builds step by step 
 ```mermaid
 flowchart TD
   P1["Part I: Our Common Ground (1.1–1.3 · Everyday Life, Organisations & One Planet)"]
-  P2["Part II: Today's Economic System (2.1–2.11 · Anatomy, Systems-of-Systems, 17 Schools, 5 Revolutions, 8 Turnarounds & Idealised Design)"]
-  P3["Part III: BUMPONOMICS® (3.1–3.17 · Conditions for Progress: Places, Participants, Problems & Engine)"]
-  P4["Part IV: Now You Decide Our Future (4.1–4.5 · Possible Directions, GIVE, HI over AI, Future Horizons & PESTEL)"]
-  P5["Part V: Seeing It in Motion Across Scales (5.1–5.2 · Worked Example & Adoption)"]
+  P2["Part II: Today's Economic System (2.1–2.4 · Anatomy, Systems-of-Systems, Emergent Effects, 17 Schools, 5 Revolutions, 8 Turnarounds & Idealised Design)"]
+  P3["Part III: BUMPONOMICS® (3.1–3.6 · Conditions for Progress: Places, Participants, Problems & Engine)"]
+  P4["Part IV: Strategy (4.1–4.2 · Strategy & Possible Directions, GIVE, HI over AI, Future Horizons & PESTEL)"]
+  P5["Part V: Applications (5.1–5.3 · Worked Example, Adoption & Use-Cases)"]
 
   P1 --> P2
   P2 --> P3
@@ -93,10 +93,10 @@ flowchart TD
 ```
 
 1. **Part I — Our Common Ground *(Ch. 1.1–1.3 · Zero BUMPS Jargon)*:** Establishes shared reality across personal (Micro), organisational (Meso), and planetary (Macro) life — visiting each layer cleanly on its own terms.
-2. **Part II — Today's Economic System *(Ch. 2.1–2.11 · Zero BUMPS Jargon)*:** Maps the five moving parts of today's economic system, unpacks each component and layered **Systems-of-Systems**, layers seventeen economic schools, five technological revolutions, and eight historical national turnarounds, and distils an **Idealised Economic System** design brief.
-3. **Part III — BUMPONOMICS® *(Ch. 3.1–3.17 · The Neutral Operating Framework)*:** Builds **BUMPONOMICS®** from the ground up out of `Progress(±) = f(Places, Participants, Problems)` — one problematic situation, one concept per chapter.
-4. **Part IV — Now You Decide Our Future *(Ch. 4.1–4.5 · Choosing Direction)*:** Separates the neutral framework from the author's own direction of travel — introducing **GIVE over GDP**, **Human Sovereignty in an AI Economy**, **Future Horizons**, and **Societal Implications**.
-5. **Part V — Seeing It in Motion Across Scales *(Ch. 5.1–5.2 · Worked Example & Adoption)*:** Walks an illustrative everyday problem end-to-end and shows how adoption unfolds across Micro, Meso, and Macro scales — independently or on **[the BUMPS Platform](https://www.bumps.app)**.
+2. **Part II — Today's Economic System *(Ch. 2.1–2.4 · Zero BUMPS Jargon)*:** Maps the five moving parts of today's economic system, unpacks each component, layered **Systems-of-Systems**, and real-world **Emergent Effects**, layers seventeen economic schools, five technological revolutions, and eight historical national turnarounds, and distils an **Idealised Economic System** design brief.
+3. **Part III — BUMPONOMICS® *(Ch. 3.1–3.6 · The Neutral Operating Framework)*:** Builds **BUMPONOMICS®** from the ground up out of `Progress(±) = f(Places, Participants, Problems)` — one problematic situation, one concept per chapter.
+4. **Part IV — Strategy *(Ch. 4.1–4.2 · Strategy & Direction)*:** Frames **BUMPONOMICS®** as a neutral Strategy engine usable for any goal, before transparently laying out the author's own strategic Compass across **GIVE over GDP**, **Human Sovereignty in an AI Economy**, **Future Horizons**, and **Societal Implications**.
+5. **Part V — Applications *(Ch. 5.1–5.3 · Worked Example, Adoption & Use-Cases)*:** Walks an illustrative everyday problem end-to-end, shows how adoption unfolds across scales, and maps ten everyday use-cases from personal life to international relations.
 
 ### Explicit Directed Edges: Problem → Action → Falsifiable Review
 To keep **BUMPONOMICS** honest and testable against reality, each of Part I's five structural macro problems maps directly to proposed **BUMPONOMICS** actions and observable signals that would falsify or refine them in real pilots:

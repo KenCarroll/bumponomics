@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "4.3 Human Sovereignty in an AI Economy"
+title: "4.2.2 Human Sovereignty in an AI Economy"
 ---
 
 <BumpsIcon name="hiAiChat" eyebrow="Part IV · Human Intelligence (HI) Over AI" />
 
-# 4.3 Human Sovereignty in an AI Economy
+# <BumpsIcon name="hiAiChat" :size="28" /> 4.2.2 Human Sovereignty in an AI Economy
 
 Every powerful technology amplifies the economic operating system that directs it. Plug artificial intelligence into a narrow measure focused on short-term extraction, and machines optimise extraction faster than human institutions can respond — accelerating job displacement, attention capture, and ecological overshoot.
 
@@ -44,7 +44,7 @@ flowchart LR
   GATE --> ACT["Ratified Action → +GIVE"]
 ```
 
-When human sovereignty is protected structurally rather than left to voluntary pledges, cognitive automation shifts from a threat to human agency into a tool for navigating complexity with clarity.
+When human sovereignty is protected structurally rather than left to voluntary pledges, cognitive automation shifts from a threat to human agency into a tool for navigating complexity with clarity. Next, **[4.2.3 Future Horizons](./04-the-balance-sheet-and-future-horizons.md)** confronts the hard financial, pension, and transition questions head-on.
 
 > [!IMPORTANT] Key Takeaways
 > - **Human Intelligence (HI) over AI:** build **Large Living Networks** grounded in lived reality rather than surrendering judgement to probabilistic language models.

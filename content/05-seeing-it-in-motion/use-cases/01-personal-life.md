@@ -1,0 +1,31 @@
+---
+layout: doc
+title: "5.3.1 Personal Life"
+---
+
+<BumpsIcon name="participant" eyebrow="Part V · Micro Use-Cases" />
+
+# <BumpsIcon name="participant" :size="28" /> 5.3.1 Personal Life
+
+Modern consumer economies constantly pull individual attention toward manufactured wants, productivity guilt, and quick-fix subscriptions — while real personal strain quietly stacks across housing, cost of living, health, rest, and loneliness (Chapter 1.1).
+
+Without a clear lens, people treat every frustration as a personal moral failing or buy another product to patch a symptom.
+
+---
+
+## How BUMPONOMICS® Shifts Everyday Decisions
+
+At the personal scale, **BUMPS®** thinking works directly in everyday thought — zero software required:
+
+* <BumpsIcon name="fourds" :size="16" /> **Separating 4Ds From Background Noise:** Distinguish ordinary daily *Discomfort* from compounding *Disadvantage*, *Dysfunction*, or *Demise* — protecting finite mental bandwidth (**Mullainathan & Shafir**, 2013) for what genuinely threatens your **State-of-Being**.
+* <BumpsIcon name="compass" :size="16" /> **Authoring a Personal Compass:** Clarify your own *Direction*, *Anti-Direction*, and *Non-Negotiable Boundaries* (sleep, health, solvency, dignity) so marketing noise and other people's urgency stop steering your week.
+* <BumpsIcon name="sparring" :size="16" /> **Lightweight SPARRING and Honest TRADE-OFFS:** Test small, reversible moves before locking into expensive commitments, weigh all five finite inputs (*Time, Resources, Attention, Direction, Energy*) instead of price tags alone, and stop cleanly at *negligible gains*.
+
+> [!NOTE] Real-World Case — Placeholder (Personal Life)
+> **To be added:** One grounded personal story illustrating how mapping a mental **BUMPSCAPE™** and running a lightweight **SPARRING** loop dissolved a recurring personal bottleneck without bolting on costly dependencies.
+
+Personal choices rarely stay purely individual — most immediately intersect with partners, children, and ageing parents in **[5.3.2 Family](./02-family.md)**.
+
+> [!IMPORTANT] Key Takeaways
+> - Personal **BUMPS®** thinking protects finite energy and cognitive bandwidth by separating real **4D** strain from manufactured noise.
+> - A clear personal **Compass** and honest **TRADE-OFFS** prevent cheap-looking purchases or habits from draining long-term health and time.

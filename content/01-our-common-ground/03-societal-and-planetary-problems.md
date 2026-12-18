@@ -56,7 +56,7 @@ Notice what all five situations have in common: **none of them can be solved cle
 
 Moreover, these situations do not sit still — they are continuously reshaped by broader demographic, technological, and ecological currents moving at different speeds and time horizons, acting as tailwinds for some actors and headwinds for others. Reading those larger currents clearly helps participants distinguish temporary turbulence from structural shifts.
 
-Before redesigning how economics responds to these interconnected realities, it helps to clarify **what a problem actually is** — and why real problems are the very force that drives human beings to organise and act.
+Seeing these interlocking Micro, Meso, and Macro pressures side by side raises a direct structural question: **how does today's dominant economic system actually work — and why does it keep reproducing these exact collisions?** That is where **[Part II — Today's Economic System](../02-todays-economic-system/00-part-2-summary.md)** begins.
 
 > [!IMPORTANT] Key Takeaways
 > - Five interlocking breakdowns — ecological overshoot, human bandwidth strain, financialisation, cognitive automation, and commons paralysis — reinforce one another across scales.

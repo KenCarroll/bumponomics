@@ -1,0 +1,41 @@
+---
+layout: doc
+title: "3.6.1 The Visual Bump"
+---
+
+<BumpsIcon name="bumpscape" eyebrow="Part III · Visualising Problems" />
+
+# <BumpsIcon name="problem" :size="28" /> 3.6.1 The Visual Bump
+
+One reason households, boardrooms, and governments struggle to transform serious problems is that problems remain **invisible**. Inside most rooms, a recurring breakdown behaves like an **invisible elephant**: everyone trips over it, nobody can point to it cleanly without sounding like they are attacking a colleague or admitting personal failure, and flat spreadsheets or issue lists strip away its living connections.
+
+Because there is no shared object in the middle of the room, conversations turn personal — people talk *at* each other instead of examining the reality between them.
+
+---
+
+## The Visual Bump as a Shared Boundary Object
+
+**Visualising a problem as a tangible abstraction — a *Visual Bump* — opens the door to a whole new way of thinking.** That is where the name **BUMPS®** comes from: **BUMPS Big Unsolved Meaningful Problems worth Solving™** and **Big UnTransformed Meaningful Problematic Situations™**.
+
+Instead of hiding mindsets underwater inside a passive pyramid (like the conventional Systems Iceberg), a **Visual Bump** brings the problem into the open as a living piece of terrain. Acting as a shared **boundary object** (**Susan Leigh Star & James R. Griesemer**, 1989), putting an abstract visual bump in the middle of the room immediately changes the posture of the conversation — shifting people from talking *at* each other to standing side-by-side describing the same landscape.
+
+<figure class="editorial-figure">
+  <img src="/images/visual-bump-anatomy.jpg" alt="Editorial cutaway illustration titled The Visual Bump — A Building Block for Problematic Situations, showing External Forces & Events, a porous Boundary, internal Patterns & Behaviour and Structure & Internal Forces, underground Foundations & Shared Roots linking to a neighbouring bump, three observers casting Perspective cones, and five diagnostic questions." loading="lazy" />
+  <figcaption><strong>The Visual Bump:</strong> turning an invisible taboo into a tangible piece of terrain — formed by <strong>Participants</strong>, <strong>Parts</strong>, and <strong>Dynamics</strong> inside a porous <strong>Boundary</strong>, viewed from outside by multiple observers.</figcaption>
+</figure>
+
+Once a single problem becomes visible as terrain, two deeper realities immediately come into focus:
+* **There is never just one bump:** Every problem connects underground through shared roots to neighbouring problems — pushing down one peak in isolation simply shifts that energy into a rising bump next door.
+* **Perspectives sit *outside* the bump:** Because observers stand around the bump casting their own perspective cones, disagreement stops looking like stubbornness and starts looking like different vantage points on the same terrain.
+
+<figure class="editorial-figure">
+  <img src="/images/system-of-bumps.jpg" alt="Editorial illustration titled A System of Bumps — Interconnected Problems in Motion, showing overlapping System A, System B, and System C boundaries, an Isolated Fix pushing one bump down while energy shifts through underground Shared Roots so a New Bump Rises in System C." loading="lazy" />
+  <figcaption><strong>A System of Bumps:</strong> pushing down one bump with an isolated fix shifts energy through shared roots — raising a new bump in an overlapping system.</figcaption>
+</figure>
+
+Once a single problem is visible as a **Visual Bump**, the next visual zoom composes many corroborated, 4D-weighted bumps into one living terrain. That brings us to **[3.6.2 BUMPSCAPES™](./14-bumpscapes.md)**.
+
+> [!IMPORTANT] Key Takeaways
+> - Visualising a problem as a tangible **Visual Bump** moves it from an invisible *"elephant in the room"* into a shared **boundary object** (**Star & Griesemer**, 1989).
+> - Putting the bump in the middle of the room shifts people from arguing *at* each other to describing the same terrain side-by-side.
+> - No bump stands alone: energy pushed down in one isolated bump travels through shared roots to raise a neighbouring bump.

@@ -9,12 +9,10 @@ To see how **BUMPONOMICS®** works as a pragmatic playbook rather than an abstra
 
 **The Illustrative Setting:** Imagine a mid-sized market town whose historic high street is choking under fragmented morning van deliveries. Independent shopkeepers are losing footfall, couriers are double-parking under tight algorithmic schedules, residents breathe diesel exhaust outside a primary school, and the municipal council keeps issuing parking fines that change nothing.
 
-```mermaid
-flowchart LR
-  S["1. Situation & 4Ds<br/>Corroborate harm"] --> W["2. WHO'S R-ARSED<br/>Map incentives"]
-  W --> SP["3. SPARRING & TRADE-OFFS<br/>Reversible 6-week pilot"]
-  SP --> G["4. Review & +GIVE<br/>Verify or stop cleanly"]
-```
+<figure class="editorial-figure">
+  <img src="/images/worked-example-contour-map.jpg" alt="Cartographic contour chart titled High-Street Deliveries: A Live BUMPSCAPE mapping Diesel Idling & Congestion (4Ds: Dysfunction) as a burnt-amber inward vortex, Rigid Drop-Off Slots as a dashed Pivot / Dissolve barrier, a flocking indigo Local Swarm (Shops, Drivers, Parents, Council) curving around it toward an Edge-of-Town Hub & Cargo Bikes (+GIVE / Evolve) outward swirl, guided by a Direction compass (Clean Air & Reliable Trade)." loading="lazy" />
+  <figcaption><strong>High-Street Deliveries — A Live BUMPSCAPE™:</strong> mapping the full scenario on one contour chart — from the draining <em>Diesel Idling &amp; Congestion</em> vortex past <em>Rigid Drop-Off Slots</em> toward an <em>Edge-of-Town Hub &amp; Cargo Bikes (+GIVE)</em>.</figcaption>
+</figure>
 
 ---
 
@@ -80,7 +78,10 @@ Civic pilots are one thing; commercial survival is another. Picture a **30-perso
 | **Meso**<br>*(Enterprise)* | **Failing Local Retailer:** E-commerce competition drains footfall and cash flow. | Pivot spare storefront hours into paid local community workshops. | Rapid workshop demand creates retail scheduling and local zoning clashes. |
 | **Macro**<br>*(Societal)* | **Regional Carbon Emissions:** Rising industrial emissions overshoot ecological boundaries. | Launch a regional cap-and-trade network with verified ceilings. | Cross-border carbon tariff disputes with high-emission trading partners. |
 
-*Explore all nine cross-scale landscapes in **[Illustrative Landscapes Across Scales](/scenarios)**.*
+*Explore all nine cross-scale landscapes in **[Illustrative Landscapes Across Scales](/scenarios)**, or continue to **[5.2 Adoption Across Scales](./02-adoption-across-scales.md)** to see how this spreads across Micro, Meso, and Macro life.*
+
+> [!NOTE] Real-World End-to-End Case & Live `bumps.app` Walkthrough — Placeholder
+> **To be added:** One verified real-world case study (business, public-sector, or household) accompanied by annotated **[bumps.app](https://www.bumps.app)** screenshots tracing the full arc from Situation and 4Ds corroboration through **SPARRING**, **TRADE-OFFS**, and verified **+GIVE** review.
 
 > [!IMPORTANT] Key Takeaways
 > - Every mechanism in BUMPONOMICS connects in a single 6-week loop — from corroborated 4D harm to verified **+GIVE** review.

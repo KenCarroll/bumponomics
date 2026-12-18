@@ -8,8 +8,8 @@ title: "1.1 Everyday Life (Micro)"
 Start with everyday life — whether someone is raising children, studying, caring for ageing parents, retired, living with illness or disability, looking for work, or earning a wage. Across every stage of life, real problems show up long before anyone opens a newspaper or reads an economic forecast.
 
 <figure class="editorial-figure">
-  <img src="/images/micro-household-landscape.jpg" alt="Editorial illustration titled Everyday Life & Home showing interconnected mountain ridges labelled Housing & Essentials, Caregiving, Isolation, Mental Bandwidth, Health & Rest, Time Scarcity, Insecurity, and Hidden Pressures." loading="lazy" />
-  <figcaption>Everyday life and home: personal pressures rarely arrive one at a time — they form a connected landscape of stacked demands.</figcaption>
+  <img src="/images/micro-household-landscape.jpg" alt="Editorial illustration titled Everyday Life & Home showing interconnected mountain ridges labelled Housing, Cost of Living, Childcare, Eldercare, Health, Employment, Career, and Loneliness." loading="lazy" />
+  <figcaption>Everyday life and home: housing, cost of living, childcare, eldercare, health, employment, career, and loneliness rarely arrive one at a time — they form a connected landscape of stacked demands.</figcaption>
 </figure>
 
 ---
@@ -33,7 +33,7 @@ In daily life, those pressures rarely arrive one at a time. They stack:
 
 What stands out at the personal layer is how little of this strain is purely individual. A household can be diligent, thrifty, and caring — yet still feel squeezed by housing markets, fragmented health services, opaque contracts, and unreliable transport.
 
-People rarely suffer because they forgot to work harder. More often, personal and household life absorbs the downstream fallout of how organisations and wider societies are structured. Looking next at **organisations and businesses (Meso)** reveals that the people running institutions face a remarkably parallel set of recurring breakdowns.
+People rarely suffer because they forgot to work harder. More often, personal and household life absorbs the downstream fallout of how organisations and wider societies are structured. Looking next at **[1.2 Organisations (Meso)](./02-organisational-and-business-problems.md)** reveals that the people running institutions face a remarkably parallel set of recurring breakdowns.
 
 > [!IMPORTANT] Key Takeaways
 > - Everyday personal and household problems — essentials, caregiving, health, rest, and finite mental bandwidth — affect everyone regardless of employment status.

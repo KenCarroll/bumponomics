@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "4.4 Future Horizons"
+title: "4.2.3 Future Horizons"
 ---
 
-# 4.4 Future Horizons
+# 4.2.3 Future Horizons
 
 Any honest economic framework tests its own weak spots. Shifting away from narrow transaction growth towards a self-correcting, viability-aligned economy is neither painless nor automatic. It demands realistic answers on pensions, capital markets, public budgets, and political survival.
 
@@ -51,6 +51,8 @@ Slowing wasteful throughput raises three practical macroeconomic questions navig
 
 * **Genuine Strengths:** Aligns Micro, Meso, and Macro incentives; builds in falsifiable self-correction and early 4D sensing; keeps fast market price discovery inside living viability boundaries.
 * **Real Risks to Manage:** Incumbents profiting from revolving problems will resist; coordination overhead requires discipline around the *Negligible Gains* stopping rule; and early-moving regions face laggard competition unless backed by fair trade-club reciprocity.
+
+With those financial and political guardrails on the table, **[4.2.4 Societal Implications](./05-societal-implications-pestel.md)** traces how this direction reshapes Political, Economic, Social, Technological, Environmental, and Legal reality.
 
 > [!IMPORTANT] Key Takeaways
 > - **Three distinct funding pots** protect 2045 pensions and long-term infrastructure via Stewardship Bonds and Outcome Funds while isolating **Marketplace of Problems** risk.

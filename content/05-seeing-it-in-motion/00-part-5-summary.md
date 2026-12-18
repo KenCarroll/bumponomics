@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "Part V — Seeing It in Motion Across Scales"
+title: "Part V — Applications"
 ---
 
-<BumpsIcon name="playbook" eyebrow="Part V · Seeing It in Motion" />
+<BumpsIcon name="playbook" eyebrow="Part V · Applications" />
 
-# Part V — Seeing It in Motion Across Scales
+# Part V — Applications
 
 > *"There is nothing so practical as a good theory."*
 > — **Kurt Lewin**, *Field Theory in Social Science* (1951)
@@ -23,3 +23,4 @@ Because **BUMPONOMICS®** is designed as a **pragmatic playbook for real change*
 
 * **[5.1 A Worked Example End-to-End](./01-a-worked-example-end-to-end.md):** Walking one everyday town-centre problem all the way through *Situation → 4Ds & Proof-of-Problem → WHO'S R-ARSED → SPARRING → TRADE-OFFS → Swarm → +GIVE* — showing both the offline moves and how the same workflow scales on **[the BUMPS Platform](https://www.bumps.app)**.
 * **[5.2 Adoption Across Scales](./02-adoption-across-scales.md):** How adoption unfolds across Micro, Meso, and Macro scales — plus a clear guide on when informal visibility is enough and when to move to **[the BUMPS Platform](https://www.bumps.app)**.
+* **[5.3 Common Use-Cases](./03-common-use-cases.md):** How the exact same lens applies across ten everyday arenas — from personal life, family, and career progression to small businesses, corporations, industries, local and national governments, and international relations.

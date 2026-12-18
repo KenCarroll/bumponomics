@@ -1,0 +1,71 @@
+---
+layout: doc
+title: "3.5.2 TRADE-OFFS"
+---
+
+<BumpsIcon name="sparring" eyebrow="Part III · Putting Them in Motion" />
+
+# <BumpsIcon name="tradeoffs" :size="28" /> 3.5.2 TRADE-OFFS
+
+Every choice in life or business has a cost — and money is only **one** of the currencies you spend.
+
+Market prices are fast and useful for trading physical goods, and **BUMPONOMICS®** does not abolish them. The trouble starts when we ask **a single monetary number** to measure things prices cannot see: human health, mental bandwidth, fairness, community trust, and living ecosystems. When those real costs sit off the books, a decision can look profitable on paper while quietly exhausting people and draining the environment.
+
+<figure class="editorial-figure">
+  <img src="/images/trade-offs-balance-scale.jpg" alt="Editorial illustration titled TRADE-OFFS: What You Spend vs. What Is Affected showing a classic two-pan balance scale weighing TRADE (Time, Resources incl. Money, Attention, Direction, Energy) on the left pan against OFFS (Operating Environment, Future, Fairness, States-of-Beings) on the right pan." loading="lazy" />
+  <figcaption><strong>TRADE-OFFS — What You Spend vs. What Is Affected:</strong> keeping money fast and useful inside <em>Resources</em> while weighing all five finite inputs against four living outcomes.</figcaption>
+</figure>
+
+---
+
+## Five Things You Spend (`TRADE`) vs. Four Things Affected (`OFFS`)
+
+To keep market prices fast while making hidden bills visible, **BUMPONOMICS®** places money inside a wider, plain-English ledger called **TRADE-OFFS** — pairing the **five finite things you spend** (**TRADE**) against the **four living outcomes at stake** (**OFFS**):
+
+| Side | Pillar | Plain Meaning |
+| :--- | :--- | :--- |
+| **TRADE**<br>*(What You Spend)* | <BumpsIcon name="time" :size="16" /> **T — Time** | Clock hours, lead time, and windows of opportunity that do not come back. |
+| **TRADE** | <BumpsIcon name="resources" :size="16" /> **R — Resources** | Money, market prices, physical materials, tools, and natural inputs. |
+| **TRADE** | <BumpsIcon name="attention" :size="16" /> **A — Attention** | Human focus, mental bandwidth, and coordination load. |
+| **TRADE** | <BumpsIcon name="direction" :size="16" /> **D — Direction** | Strategic alignment — whether a move opens or closes future doors. |
+| **TRADE** | <BumpsIcon name="energy" :size="16" /> **E — Energy** | Physical stamina, human morale, and literal energy throughput. |
+| **OFFS**<br>*(What Is Affected)* | <BumpsIcon name="environment" :size="16" /> **O — Operating Environment** | Ecological health, natural limits, and shared social variety. |
+| **OFFS** | <BumpsIcon name="future" :size="16" /> **F — Future** | Long-term resilience and real options left for tomorrow and future generations. |
+| **OFFS** | <BumpsIcon name="fairness" :size="16" /> **F — Fairness** | Whether the exchange is equitable or quietly extractive. |
+| **OFFS** | <BumpsIcon name="stateOfBeing" :size="16" /> **S — States-of-Beings** | Lived health, safety, dignity, trust, and vitality. |
+
+Notice where money sits: **inside Resources** — vital and fast, never the whole ledger. A household taking a cheaper flat far from work saves money (*Resources*) while spending *Time*, *Energy*, and *States-of-Beings*. A company cutting maintenance saves cash this quarter while quietly spending *Future* reliability and staff *Fairness*.
+
+Earlier tools — from **Cost–Benefit Analysis** (**Dupuit**, 1844) to the **Balanced Scorecard** (**Kaplan & Norton**, 1992) and **Triple Bottom Line / ESG** (**Elkington**, 1994) — tried to widen financial accounting, yet either forced living realities back into artificial dollar estimates or turned into voluntary compliance checklists detached from real problems.
+
+> [!NOTE] From the Field — Metric Theatre Without Proof-of-Problem
+> Inside a major pan-European telecom operator, a finance-led delivery team was tasked with improving programme effectiveness across diverse European operations. Lacking real problem-focus or organisation-design grounding, the team poured enormous time and energy into bolting on popular management tools — **Balanced Scorecards, KPIs, and OKRs** — to fix *assumed* problems they had never actually verified on the ground.
+
+---
+
+## Who Pays the Bill? Four Accounting Boundaries
+
+Knowing *what* a move trades is only half the picture. Honest accounting also asks **where those costs land** across four clear boundaries:
+
+1. **Self:** Direct impacts on the person or enterprise taking the action.
+2. **Others:** Effects on workers, customers, suppliers, families, and neighbours.
+3. **Shared Systems:** Effects on public infrastructure, civic trust, and local communities.
+4. **Living Ecosystems:** Effects on soil, water, air, climate stability, and biological diversity.
+
+```mermaid
+flowchart LR
+  ACT["Action"] --> TR["TRADE (5 Spent)<br/>Time · Resources · Attention<br/>Direction · Energy"]
+  TR --> OF["OFFS (4 Affected)<br/>Operating Env · Future<br/>Fairness · States-of-Beings"]
+  OF --> SC["4 Boundaries<br/>Self · Others · Shared · Ecosystems"]
+```
+
+Drawing on **Werner Ulrich's** *Boundary Critique* (1983), checking all four boundaries ends invisible dumping grounds — exposing immediately when a local gain only works by pushing unpriced harm onto neighbours or nature.
+
+When two outcomes genuinely clash (such as urgent housing versus fragile habitat), hard ecological limits and *Demise* risks act as non-negotiable floors; above those floors, open pricing, local Compasses, and fair reciprocity (**Kahneman, Knetsch & Thaler**, 1986; **Axelrod**, 1984) guide the trade-off.
+
+With both the **SPARRING** loop and honest **TRADE-OFFS** accounting now standing cleanly on their own, **[3.6 Visualising Problems](./36-visualising-problems.md)** translates the entire model into the visual domain — before **[Part IV — Strategy](../04-possible-directions-and-transition/00-part-4-summary.md)** turns to how different actors steer it strategically.
+
+> [!IMPORTANT] Key Takeaways
+> - **TRADE-OFFS** keeps money inside *Resources* and weighs five finite inputs (**TRADE**) against four living outcomes (**OFFS**).
+> - Checking four boundaries (*Self, Others, Shared Systems, Living Ecosystems*) stops local gains from hiding unpriced bills on outsiders or nature.
+> - Honest trade-off accounting replaces voluntary metric theatre with clear, real-world visibility before scarce energy is spent.

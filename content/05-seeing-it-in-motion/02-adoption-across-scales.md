@@ -5,7 +5,7 @@ title: "5.2 Adoption Across Scales"
 
 # 5.2 Adoption Across Scales
 
-Real economic change does not wait for a global treaty. Putting the **[BUMPS Theory of Change](../03-bumponomics/17-bumps-theory-of-change.md#bumps-theory-of-change)** into motion, it starts wherever a person, business, or community refuses to keep funding a broken loop — and spreads only as fast as real results earn trust.
+Real economic change does not wait for a global treaty. Better ideas alone rarely break entrenched network lock-in (**W. Brian Arthur**, *Increasing Returns and Path Dependence*, 1994). Like **Dave Snowden & The Cynefin Company's** *Vector Theory of Change*, **BUMPONOMICS®** refuses rigid end-state blueprints: it starts from present reality wherever a person, business, or community refuses to keep funding a broken loop, tests small falsifiable moves, and lets proven results compound across scales.
 
 > [!NOTE] From the Field — The Biggest Surprise in Building BUMPS®
 > Across ten years of taking the BUMPS® platform from concept to reality, the single biggest surprise was discovering that **individuals (Micro), businesses and organisations (Meso), and societal institutions (Macro) are simply not problem-transforming.** Problems exist everywhere, hiding in plain sight — we simply cannot seem to see them, **yet they define everything we do.** Treated as a negative stigma or almost *"not a thing"*, most people and organisations genuinely lack a shared way of seeing and navigating them.
@@ -56,6 +56,8 @@ When a problem spans neighbourhoods, supply chains, watersheds, or industry stan
 
 > [!NOTE] Live Platform Showcase & Real-World Cases — Coming Soon
 > Annotated screenshots, live public Spaces, corroborated real-world cases, and historical **Bumpstrata™** traces from **[the BUMPS Platform](https://www.bumps.app)** will be added here upon platform launch.
+
+Next, **[5.3 Common Use-Cases](./03-common-use-cases.md)** maps how this exact method applies across ten everyday arenas — from personal life and families to corporations, industries, governments, and international relations.
 
 > [!IMPORTANT] Key Takeaways
 > - **BUMPONOMICS®** is an open lens and operating method usable at Micro, Meso, or Macro scale with zero software lock-in.

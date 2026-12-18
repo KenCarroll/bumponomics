@@ -11,14 +11,17 @@ Part I established our common ground across personal (Micro), organisational (Me
 
 In Part III, we use those nine guiding principles as the foundation for developing **BUMPONOMICS®** from the ground up.
 
-Rather than inventing a spare planet or a different human species, Part III focuses on **assembling the exact same core variables from Chapter 2.11 in better ways**:
+Rather than inventing a spare planet or a different human species, Part III focuses on **assembling the exact same core variables from Chapter 2.4 in better ways**:
 
-* **Places:** the Geosphere and logical **Spaces** where reality unfolds.
-* **Participants:** living **Organisms** (human and non-human) and **Organisations**.
-* **Problems:** the real gaps and breakdowns that compel action.
-* **Actions:** the concrete moves participants and organisations take.
-* **Results:** the real-world outputs and changes in living States-of-Beings those actions produce.
-* **Feedback:** the learning loops that observe outcomes and adapt the rules over time.
+* <BumpsIcon name="space" :size="16" /> **Places:** the Geosphere and logical **Spaces** where reality unfolds.
+* <BumpsIcon name="participant" :size="16" /> **Participants:** living **Organisms** (human and non-human) and **Organisations**.
+* <BumpsIcon name="problem" :size="16" /> **Problems:** the real gaps and breakdowns that compel action.
+* <BumpsIcon name="action" :size="16" /> **Actions:** the concrete moves participants and organisations take.
+* <BumpsIcon name="result" :size="16" /> **Results:** the real-world outputs and changes in living States-of-Beings those actions produce.
+* <BumpsIcon name="review" :size="16" /> **Feedback:** the learning loops that observe outcomes and adapt the rules over time.
+
+> [!IMPORTANT] Why Every Variable Matters
+> Nature already runs a 4.2-billion-year-old **natural economic system** — cycling energy, matter, adaptation, decay, and regeneration without spreadsheets or central planners. Attempting to override or replace nature's own economy with a human-designed one is as absurd as it sounds — yet that is what narrow economic models quietly try to do. Any human system hoping to work *with* reality rather than against it has to account for **all** of the physical, biological, and social variables mapped across Part III — thermodynamics, living States-of-Beings, finite lifecycles, energy, bandwidth, sensemaking, agency, and human-scale organising. Leave any of them off the ledger, and reality collects the bill.
 
 Before assembling those parts, however, we need to set a clear foundation: **how and why does real progress happen in the first place — what is our Theory of Change?** That is where **[3.1 A Theory of Progress](./01-conditions-for-progress.md)** begins, before each chapter unfolds step by step across every factor:
 
@@ -29,26 +32,28 @@ Before assembling those parts, however, we need to set a clear foundation: **how
 ### The Theory
 * **[3.1 A Theory of Progress](./01-conditions-for-progress.md):** Why *change* alone is not enough — introducing a **Theory of Progress** (*change with purpose*) and the real-world conditions that drive it.
 
-### Factor 1 — Places *(Where reality unfolds)*
-* **[3.2 Situations](./02-spaces-situations-and-parts.md):** Drawing workable boundaries around living contexts shaped by Trends and Events.
-* **[3.3 Nested Scales](./03-holons-and-nested-scales.md):** Zooming cleanly across Micro, Meso, and Macro without crushing local autonomy.
-* **[3.4 BUMPSCAPES™](./04-bumpscapes.md):** Mapping how connected problems shape the living terrain of a real place.
-* **[3.5 Bumpstrata™](./05-bumpstrata.md):** Tracing the historical layers of past actions and leftover "solutions" stacked beneath today's stuck situations.
+### <BumpsIcon name="space" :size="18" /> [3.2 Places](./32-places.md) *(Where reality unfolds)*
+* **[3.2.1 Situations](./02-spaces-situations-and-parts.md):** Drawing workable boundaries around living contexts shaped by Trends and Events.
+* **[3.2.2 Local to Global](./03-holons-and-nested-scales.md):** Matching the Space to the problem, applying the same plain rules at every zoom level, and passing signals up instead of blueprints down.
+* **[3.2.3 The Technosphere](./04-the-technosphere.md):** How human-made solutions, products, and infrastructure saturate our Geosphere and Spaces — multiplying non-biological complexity while crowding out living variety.
 
-### Factor 2 — Participants *(Who experiences, steers & organises)*
-* **[3.6 Perspectives](./06-perspectives-and-debase.md):** Understanding why people facing the exact same situation experience genuinely different realities.
-* **[3.7 Navigation](./07-compasses.md):** Self-authored Direction, Anti-Direction, and Boundaries — and why BUMPS® is a neutral framework.
-* **[3.8 Power](./08-whos-r-arsed.md):** Mapping why broken situations persist for decades and the six ways actors respond.
-* **[3.9 Swarms](./09-constellations-and-swarms.md):** Seeing organisations as constellations of problems and fluid swarms — backed by the 4D Consequence Test.
-* **[3.10 Ways of Organising](./10-polycentric-governance.md):** Coordinating across overlapping scales without central command or fragmented collapse.
+### <BumpsIcon name="participant" :size="18" /> [3.3 Participants](./33-participants.md) *(Who experiences, steers, and organises)*
+* **[3.3.1 States-of-Beings](./331-states-of-beings.md):** Living vitality, biological needs, finite lifecycles, and our 4.2-billion-year lineage (**LUCA**).
+* **[3.3.2 Energy and Bandwidth](./332-energy-and-bandwidth.md):** Acquiring and dissipating energy, human external energy extensions, and finite mental bandwidth.
+* **[3.3.3 Sensemaking](./05-perspectives-and-debase.md):** Understanding why people facing the exact same situation experience genuinely different realities — and using **DEBASE**.
+* **[3.3.4 Agency](./06-compasses.md):** Purpose, self-authored Compasses (*Direction, Anti-Direction, Boundaries*), and why BUMPS® is a neutral framework.
+* **[3.3.5 Ways of Organising](./09-polycentric-governance.md):** Dunbar's ~150, emergent **Swarms**, relational **Power** (WHO'S R-ARSED), and polycentric coordination across scales.
 
-### Factor 3 — Problems *(The engine of value & action)*
-* **[3.11 What's a Problem?](./11-what-a-problem-actually-is.md):** Distinguishing real problems from optional *"challenges"*, why problems drive economic value, and organic emergence vs. manufactured demand.
-* **[3.12 Visualising Problems](./12-visualising-problems.md):** Moving problems from an invisible *"elephant in the room"* to a tangible shared abstraction.
-* **[3.13 The 4Ds](./13-the-4ds.md):** Separating genuine, escalating strain (*Discomfort → Disadvantage → Dysfunction → Demise*) from everyday noise.
-* **[3.14 Proof-of-Problem](./14-proof-of-problem.md):** Multi-party corroboration that stops unilateral lobbying and severity inflation.
+### <BumpsIcon name="problem" :size="18" /> [3.4 Problems](./34-problems.md) *(The engine of value and action — standalone from visualisation)*
+* **[3.4.1 What's a Problem?](./10-what-a-problem-actually-is.md):** Distinguishing real problems from optional *"challenges"*, why problems drive economic value, and organic emergence vs. manufactured demand.
+* **[3.4.2 The 4Ds](./12-the-4ds.md):** Separating genuine, escalating strain (*Discomfort → Disadvantage → Dysfunction → Demise*) from everyday noise.
+* **[3.4.3 Proof-of-Problem](./13-proof-of-problem.md):** Multi-party corroboration that stops unilateral lobbying and severity inflation.
 
-### Putting Them in Motion *(How They Interact to Create Progress)*
-* **[3.15 The SPARRING Engine](./15-the-sparring-engine.md):** The observed human self-improving loop — acting, reviewing, and stopping at *negligible gains*.
-* **[3.16 TRADE-OFFS](./16-trade-offs.md):** Multi-party accounting across *Self, Others, Shared Systems,* and *Living Ecosystems*.
-* **[3.17 Breaking Lock-In](./17-bumps-theory-of-change.md):** Navigating network lock-in without rigid blueprints, choosing among all six R-ARSED responses, and handing the Compass to Part IV.
+### <BumpsIcon name="sparring" :size="18" /> [3.5 Putting Them in Motion](./35-putting-them-in-motion.md) *(How They Interact to Create Progress)*
+* **[3.5.1 The SPARRING Engine](./16-the-sparring-engine.md):** The observed human self-improving loop — acting, reviewing, and stopping at *negligible gains*.
+* **[3.5.2 TRADE-OFFS](./17-trade-offs.md):** Multi-party accounting across *Self, Others, Shared Systems,* and *Living Ecosystems*.
+
+### <BumpsIcon name="bumpscape" :size="18" /> [3.6 Visualising Problems](./36-visualising-problems.md) *(Translating the model into the visual domain)*
+* **[3.6.1 The Visual Bump](./11-visualising-problems.md):** Moving a single problem from an invisible *"elephant in the room"* to a tangible shared abstraction (**BUMPS®**).
+* **[3.6.2 BUMPSCAPES™](./14-bumpscapes.md):** Visualising the dynamic problematic landscape — optionally scoped by physical places, logical Spaces, organisations, or shared issues.
+* **[3.6.3 Bumpstrata™](./15-bumpstrata.md):** Tracing the historical layers of past **SPARRING** cycles and leftover "solutions" stacked beneath that landscape.

@@ -1,35 +1,37 @@
 ---
 layout: doc
-title: "3.3 Nested Scales"
+title: "3.2.2 Local to Global"
 ---
 
-# 3.3 Nested Scales
+<BumpsIcon name="space" eyebrow="Part III · Places" />
 
-Even when people map a local Space clearly, economies repeatedly fail because actors intervene at the **wrong scale**. National ministries impose uniform rules that crush local adaptation, while isolated households or businesses make moves that quietly collide with neighbouring communities, supply chains, or regional ecosystems. Without a way to connect local autonomy to wider boundaries, Micro, Meso, and Macro layers remain locked in collision.
+# <BumpsIcon name="holon" :size="28" /> 3.2.2 Local to Global
+
+Even when people map a local Space clearly, economies repeatedly fail because actors intervene at the **wrong size**. National ministries impose uniform blueprints that crush local adaptation, while isolated households or businesses make moves that quietly dump costs over the fence onto neighbours, supply chains, or shared rivers.
+
+Think of a river town flooding after heavy rain because of upstream land clearance in a neighbouring council. One household with sandbags cannot fix it, yet a uniform national rule written hundreds of kilometres away misses the local terrain. Every real breakdown has a natural **home scale** — the smallest Space that holds both the people affected and the leverage to act.
 
 ---
 
-## Zooming Across Scales with Holons
+## Zooming In and Out Without Collision
 
-Drawing on **Arthur Koestler's** concept of the **holon** (*The Ghost in the Machine*, 1967), every part of an economy is simultaneously **a whole made of smaller interacting parts** *and* **a part inside a larger whole**. A household sits inside a neighbourhood; a supplier sits inside an industry; an industry sits inside a watershed and a nation.
+Like zooming in and out on a map — from street to town, town to river valley, river valley to country, and country to planet — real Places sit inside larger Places. **BUMPONOMICS®** connects those layers using three plain rules:
 
-Koestler noted that every holon is **Janus-faced**, balancing two permanent tensions:
-* **Self-assertive:** Protecting its own local autonomy, survival, and distinctive capabilities.
-* **Integrative:** Respecting the shared rules and carrying capacity of the larger whole it depends on.
-
-Working like nested **Markov blankets** (Chapter 2.3), explicit porous **Boundaries** allow local holons real freedom *inside* shared limits while letting cross-scale signals surface transparently:
+1. **Match the Size of the Space to the Problem:** Keep action as close as possible to the people living with the consequences. A problem only moves up to a wider Space when it genuinely spills across a local boundary — like upstream flooding crossing council lines into a shared river valley.
+2. **Same Rules at Every Zoom Level:** Answering Principle 1 (Chapter 2.4), the exact same way of naming situations, weighing real stakes, and checking results works at a kitchen table (Micro), inside a business or town (Meso), and across a region or nation (Macro) — ending the clash between everyday life, corporate targets, and national policy.
+3. **Pass Signals Up, Not Blueprints Down:** Local Spaces keep real freedom to adapt *inside* shared legal and planetary limits. When local strain outgrows what a local Space can handle, the signal rolls upward cleanly instead of waiting for distant planners to notice.
 
 ```mermaid
 flowchart LR
-  Z1["1. Zoom In<br/>Inspect parts & bottlenecks"] --> Z2["2. Observe Emergence<br/>Spot loops & commons traps"]
-  Z2 --> Z3["3. Zoom Out<br/>See the wider economy & biosphere"]
+  MI["Local (Micro)<br/>Household or Team"] <-->|"Spillover signals UP<br/>Shared limits DOWN"| ME["Regional (Meso)<br/>Firm, Town, or Valley"]
+  ME <-->|"Systemic signals UP<br/>Planetary limits DOWN"| MA["Global (Macro)<br/>Nation or Planet"]
 ```
 
-Zooming cleanly across holon scales lets participants diagnose emergent structural loops — debt spirals, supply-chain bottlenecks, or commons breakdowns — rather than scapegoating individuals for system-wide failures, or waiting for central authorities to fix local problems they cannot even see.
+When Places connect cleanly like this, local communities stop waiting for distant authorities to fix everyday breakdowns, and wider institutions stop micromanaging local life — focusing instead on the cross-boundary limits no single local actor can hold alone.
 
-Once nested Places are clear, the next problematic situation is spatial: **how do participants see all the connected problems shaping a real place at once?** That is the focus of **[Chapter 3.4 — BUMPSCAPES™](./04-bumpscapes.md)**.
+Yet those Places from local to global are no longer an untouched natural Geosphere — they are increasingly crowded with centuries of human-made solutions and artificial complexity. That brings us to **[3.2.3 The Technosphere](./04-the-technosphere.md)**.
 
 > [!IMPORTANT] Key Takeaways
-> - Every economic unit is a **holon** (**Koestler**, 1967) — simultaneously a whole in its own right and a part of a larger whole.
-> - Porous boundaries balance local **self-assertion** (autonomy) with wider **integration** (shared carrying capacity).
-> - Zooming in and out across scales exposes emergent system traps without scapegoating individuals or crushing local agency.
+> - Every breakdown has a natural **home scale** — the smallest Space holding both the affected participants and the leverage to act.
+> - **BUMPONOMICS®** uses the exact same plain rules at every zoom level from kitchen table to planet, keeping action local until a problem genuinely spills across boundaries.
+> - Passing real-world signals up and shared limits down ends the clash between uniform central control and isolated local action.

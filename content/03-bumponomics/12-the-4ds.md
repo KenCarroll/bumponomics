@@ -1,0 +1,41 @@
+---
+layout: doc
+title: "3.4.2 The 4Ds"
+---
+
+<BumpsIcon name="problem" eyebrow="Part III · Problems" />
+
+# <BumpsIcon name="fourds" :size="28" /> 3.4.2 The 4Ds
+
+In modern markets, workplaces, and politics, scarce human attention is pulled in two destructive directions at once. Early, unpriced breakdowns — staff burnout, thinning soil, eroding trust — are ignored until they become expensive emergencies, while minor annoyances and vanity initiatives capture budgets with no real harm at stake.
+
+Inside organisations, this blindness is structural. In his **Iceberg of Ignorance** study at Calsonic (**Sidney Yoshida**, 1989), only **4%** of frontline problems were known to senior executives and **9%** to middle managers — while **100%** were known to frontline staff.
+
+---
+
+## A Plain-English Escalation Scale
+
+Earlier models — from classical utility maximisation (**Jevons**, 1871) and **Abraham Maslow's** *Hierarchy of Needs* (1943) to **Kahneman and Tversky's** *Prospect Theory* (1979) — showed that felt strain and loss move people into action far more reliably than abstract gains, yet none gave households, businesses, and institutions a shared, cross-scale ladder for severity.
+
+**BUMPONOMICS®** provides a practical rule of thumb called **the 4Ds**:
+
+| Escalation Level | Plain Meaning | Illustrative Weight | Economic Reality |
+| :--- | :--- | :---: | :--- |
+| <BumpsIcon name="discomfort" :size="16" /> **1. Discomfort** | Annoying or awkward | **1×** | Early signal or creative restlessness; left alone, it quietly drains time and energy. |
+| <BumpsIcon name="disadvantage" :size="16" /> **2. Disadvantage** | Unfair or holding people back | **2×** | Structural drag — capable people, firms, or regions fall behind due to broken rules. |
+| <BumpsIcon name="dysfunction" :size="16" /> **3. Dysfunction** | Broken and failing | **4×** | Core systems stop working reliably; effort shifts from creating value to fighting fires. |
+| <BumpsIcon name="demise" :size="16" /> **4. Demise** | Serious harm or collapse | **8×** | Irreversible breakdown — insolvency, severe burnout, institutional or ecological collapse. |
+
+<figure class="editorial-figure">
+  <img src="/images/4ds-escalation-curve.jpg" alt="Editorial watercolour curve titled The 4Ds — Escalating Severity, rising exponentially from 1. Discomfort (1x) and 2. Disadvantage (2x) in the Early-Intervention Window to 3. Dysfunction (4x) and 4. Demise (8x) in the Crisis and Irreversible Collapse Zone." loading="lazy" />
+  <figcaption><strong>The 4Ds Escalating Severity Curve:</strong> acting early during <em>Discomfort</em> or <em>Disadvantage</em> keeps cost low and human agency high before breakdowns cross into irreversible <em>Demise</em>.</figcaption>
+</figure>
+
+The **1× → 2× → 4× → 8×** progression is not an empirical claim that human urgency literally doubles at each step. It is an **illustrative prioritisation convention** showing how a system can weight non-linear escalation so early discomfort is noticed without crowding out structural disadvantage, systemic dysfunction, or imminent collapse.
+
+Yet any severity scale invites gaming: **what stops every loud faction from claiming its own discomfort is an 8× emergency?** **[3.4.3 Proof-of-Problem](./13-proof-of-problem.md)** answers that exact problem.
+
+> [!IMPORTANT] Key Takeaways
+> - Frontline reality is structurally invisible from the top (**Yoshida**, 1989), while uncalibrated noise drowns out real breakdowns.
+> - **The 4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*) give people and institutions a plain-English escalation scale for severity.
+> - Non-linear weighting ensures early discomfort is noticed without letting minor friction crowd out *Dysfunction* or *Demise*.

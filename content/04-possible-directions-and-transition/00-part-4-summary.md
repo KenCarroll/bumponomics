@@ -1,23 +1,24 @@
 ---
 layout: doc
-title: "Part IV — Now You Decide Our Future"
+title: "Part IV — Strategy"
 ---
 
-# Part IV — Now You Decide Our Future
+# Part IV — Strategy
 
-> *"When a measure becomes a target, it ceases to be a good measure."*
-> — **Marilyn Strathern** (1997), generalising **Charles Goodhart** (1975)
+> *"The kernel of a strategy contains three elements: a diagnosis, a guiding policy, and coherent action."*
+> — **Richard Rumelt**, *Good Strategy Bad Strategy* (2011)
 
-Part III introduced **BUMPS®** and **BUMPONOMICS®** as a **neutral operating framework** — one that can be pointed toward many different economic goals, including reinforcing and sharpening today's market system.
+Part III introduced **BUMPS®** and **BUMPONOMICS®** as a **neutral operating framework**. At its core, that framework is a **Strategy engine** — a disciplined way of deciding **what you want to achieve** and **how you are going to get there** inside a living, shifting world.
 
-Part IV separates **the framework** from **direction**. It begins by exploring the range of **Possible Directions** different actors can pursue with the exact same engine (`4.1`), before transparently tracing **the author's own chosen direction of travel** — measuring viability through **+GIVE**, protecting **Human Intelligence over AI**, de-risking the financial **Balance Sheet**, and mapping **PESTEL** societal implications.
+Part IV connects **Strategy** directly to **Direction**. It opens by showing why BUMPONOMICS® applies regardless of where you choose to point it (`4.1`), before turning to the decisive question — **what future do we want, and how do we get there?** — and transparently tracing **the author's own strategic Compass** across **+GIVE**, **Human Sovereignty over AI**, **Future Horizons**, and **Societal Implications** (`4.2`).
 
 ---
 
 ## What Part IV Covers
 
-* **[4.1 Possible Directions](./01-possible-directions.md):** Separating the neutral BUMPS® framework from any single ideology — comparing how different actors can use it (from reinforcing today's market system to regenerative transformation) and transparently stating the author's own Compass.
-* **[4.2 GIVE Over GDP](./02-give-over-gdp-and-progress-traps.md):** Exploring **GIVE** (*Gross Increased Variety of Environment*) as a distributed viability check respecting hard biophysical limits and catching progress traps early.
-* **[4.3 Human Sovereignty in an AI Economy](./03-human-sovereignty-in-an-ai-economy.md):** Keeping **Human Intelligence (HI) over AI** through quarantined AI drafts, Human-Only Sanctuaries, and human-only attestations.
-* **[4.4 Future Horizons](./04-the-balance-sheet-and-future-horizons.md):** Confronting open macroeconomic transition questions (jobs, tax base, pensions, credit) through three distinct funding pots and a 4-Year Political Shield.
-* **[4.5 Societal Implications](./05-societal-implications-pestel.md):** Mapping how a shift toward living viability reshapes Political, Economic, Social, Technological, Environmental, and Legal reality.
+* **[4.1 Strategy and Possible Directions](./01-possible-directions.md):** Grounding **BUMPONOMICS®** in classic strategy thinking (**Rumelt**, **Porter**, **Mintzberg**, **Lafley & Martin**), showing why the same neutral engine works for any goal — commercial, competitive, personal, or ecological — and comparing possible directions.
+* **[4.2 The Author's Compass](./42-the-authors-compass.md):**
+  * **[4.2.1 GIVE Over GDP](./02-give-over-gdp-and-progress-traps.md):** Exploring **GIVE** (*Gross Increased Variety of Environment*) as a distributed viability check respecting hard biophysical limits and catching progress traps early.
+  * **[4.2.2 Human Sovereignty in an AI Economy](./03-human-sovereignty-in-an-ai-economy.md):** Keeping **Human Intelligence (HI) over AI** through quarantined AI drafts, Human-Only Sanctuaries, and human-only attestations.
+  * **[4.2.3 Future Horizons](./04-the-balance-sheet-and-future-horizons.md):** Confronting open macroeconomic transition questions (jobs, tax base, pensions, credit) through three distinct funding pots and a 4-Year Political Shield.
+  * **[4.2.4 Societal Implications](./05-societal-implications-pestel.md):** Mapping how a shift toward living viability reshapes Political, Economic, Social, Technological, Environmental, and Legal reality.

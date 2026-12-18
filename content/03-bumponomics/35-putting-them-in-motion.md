@@ -1,0 +1,35 @@
+---
+layout: doc
+title: "3.5 Putting Them in Motion"
+---
+
+<BumpsIcon name="sparring" eyebrow="Part III · Putting Them in Motion" />
+
+# <BumpsIcon name="sparring" :size="28" /> 3.5 Putting Them in Motion
+
+Having established the foundations of **Places** (`3.2`), **Participants** (`3.3`), and **Problems** (`3.4`), this final branch of Part III opens the interaction function `f(...)` inside `Progress(±) = f(Places, Participants, Problems)`.
+
+Real places, living participants, and corroborated problems never sit frozen. They interact continuously through actions, trade-offs, feedback, and adaptation — either widening living viability or compounding harm.
+
+---
+
+## <BumpsIcon name="review" :size="19" /> Foundational Realities of Adaptive Action
+
+Before introducing the core operating loops of **BUMPONOMICS®**, four hard realities govern how action actually works inside complex adaptive systems:
+
+* **Linear Blueprints Break on Contact:** In complex environments with feedback loops and emergence, multi-year master plans rarely survive first contact with reality. Viable systems learn through small, testable moves.
+* **Falsifiability Beats Good Intentions:** Drawing on **Karl Popper** (1959) and cybernetician **Stafford Beer's** maxim **POSIWID** (*The Purpose Of a System Is What It Does*, 2002), what counts is not what a policy or business *intends*, but what observable results it actually produces.
+* **Every Move Spends Finite Inputs:** Acting on one problem consumes finite time, resources, attention, direction, and energy — and always creates real consequences for others and for living ecosystems.
+* **Entrenched Systems Resist Change:** As complexity economist **W. Brian Arthur** (1994) demonstrated with *increasing returns and lock-in*, dominant systems persist long after better alternatives exist because switching costs, habits, and vested interests hold them in place.
+
+---
+
+## <BumpsIcon name="evolve" :size="19" /> The Problems of Problem Transformation Here
+
+Turning understanding into real-world change triggers two tough operational traps — each answered by a subchapter in this branch:
+
+* <BumpsIcon name="sparring" :size="16" /> **[3.5.1 The SPARRING Engine](./16-the-sparring-engine.md):** *The problem of endless planning, solutionism, and sunk-cost polishing* — answered by observed human adaptive cycles that keep solutions as a last resort and stop cleanly at *negligible gains*.
+* <BumpsIcon name="tradeoffs" :size="16" /> **[3.5.2 TRADE-OFFS](./17-trade-offs.md):** *The problem of hidden bills shifted onto others and nature* — answered by honest multi-party accounting pairing five finite inputs (**TRADE**) against four living outcomes (**OFFS**).
+
+> [!NOTE] Real-World Mini-Case — Placeholder (Putting Them in Motion)
+> **To be added:** One concrete business, public-sector, or community **SPARRING** & **TRADE-OFFS** story showing a falsifiable move, an honest early stop at *negligible gains*, and hidden costs surfaced across *Self, Others, Shared Systems,* and *Living Ecosystems* — paired with an optional real **[bumps.app](https://www.bumps.app)** SPARRING/TRADE-OFFS screenshot.

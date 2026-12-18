@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "4.2 GIVE Over GDP"
+title: "4.2.1 GIVE Over GDP"
 ---
 
 <BumpsIcon name="give" eyebrow="Part IV · +GIVE Viability" />
 
-# 4.2 GIVE Over GDP
+# <BumpsIcon name="give" :size="28" /> 4.2.1 GIVE Over GDP
 
 In 1934, standing before the U.S. Congress during the Great Depression, economist **Simon Kuznets** (*National Income, 1929–1932*) delivered the blueprint for modern national income accounting — and immediately warned: *"the welfare of a nation can scarcely be inferred from a measurement of national income."*
 
@@ -21,7 +21,7 @@ Newer indices like the **Human Development Index** (**Haq & Sen**, 1990), the **
 
 In any living system — a forest, a town, or a regional economy — long-term survival depends on **variety**: the range of healthy options, capabilities, and biological diversity available when shocks hit. As cybernetician **W. Ross Ashby** proved in his *Law of Requisite Variety* (1956), a system stays stable in a changing world only if its internal adaptive variety matches the disturbances it faces.
 
-**GIVE** is not a single score you can game by trading away nature for extra job skills. It works as a **two-part check**: staying strictly inside hard natural limits while growing **useful, living variety** rather than artificial clutter (Chapter 2.5):
+**GIVE** is not a single score you can game by trading away nature for extra job skills. It works as a **two-part check**: staying strictly inside hard natural limits while growing **useful, living variety** rather than artificial clutter (Chapter 2.2.3):
 
 * **Positive Progress (+GIVE):** A move improves individual and collective States-of-Beings *while expanding* future options, resilience, and living variety.
 * **Negative Progress (-GIVE):** A move captures a short-term local gain by narrowing future options or depleting the ecological and social base everyone depends on.
@@ -48,7 +48,7 @@ flowchart TD
 
 History is full of progress traps: monoculture farming that boosts short-term yields while stripping topsoil; debt-fuelled housing booms that inflate paper wealth while locking younger generations out; or cost-cutting that lifts quarterly margins while hollowing out trust.
 
-By pairing local **Compasses** with multi-party **TRADE-OFFS** and **+GIVE** reviews, a self-improving economy spots `-GIVE` contractions at *Discomfort* or *Disadvantage* — while society still holds the energy to change course.
+By pairing local **Compasses** with multi-party **TRADE-OFFS** and **+GIVE** reviews, a self-improving economy spots `-GIVE` contractions at *Discomfort* or *Disadvantage* — while society still holds the energy to change course. Next, **[4.2.2 Human Sovereignty in an AI Economy](./03-human-sovereignty-in-an-ai-economy.md)** examines how to protect human judgement inside an increasingly automated world.
 
 > [!IMPORTANT] Key Takeaways
 > - **GIVE** (*Gross Increased Variety of Environment*) is a distributed viability check asking whether our actions widen or narrow future living options.

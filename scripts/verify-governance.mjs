@@ -407,6 +407,47 @@ for (const file of filesToInspect) {
   checkFile(file);
 }
 
+// Check 5: Internal Link Integrity & Chapter-Number Parity Audit (QA-2026-12-18-006)
+const mdFiles = filesToInspect.filter((f) => f.endsWith('.md'));
+const chapterNumByPath = new Map();
+for (const f of mdFiles) {
+  const txt = fs.readFileSync(f, 'utf8');
+  const tm = txt.match(/^title:\s*"(\d+(?:\.\d+)+)\s+/m);
+  if (tm) chapterNumByPath.set(path.resolve(f), tm[1]);
+}
+for (const f of mdFiles) {
+  const relPath = path.relative(rootDir, f);
+  const txt = fs.readFileSync(f, 'utf8');
+  const isChangelog = path.basename(f) === 'changelog.md';
+  const linkRe = /\[([^\]]+)\]\(([^)]+)\)/g;
+  let lm;
+  while ((lm = linkRe.exec(txt)) !== null) {
+    const label = lm[1].replace(/\*\*/g, '').trim();
+    const href = lm[2].trim();
+    if (!href || /^(https?:|mailto:|#)/.test(href)) continue;
+    const cleanHref = href.split('#')[0].replace(/\.html$/, '').replace(/\.md$/, '');
+    if (!cleanHref) continue;
+    const target = cleanHref.startsWith('/')
+      ? (cleanHref === '/' ? path.join(contentDir, 'index.md') : path.join(contentDir, cleanHref.slice(1) + '.md'))
+      : path.resolve(path.dirname(f), cleanHref + '.md');
+    if (!fs.existsSync(target)) {
+      console.error(`❌ [BROKEN INTERNAL LINK] ${relPath}`);
+      console.error(`   Link "[${label}](${href})" does not resolve to an existing file.\n`);
+      totalErrors++;
+      continue;
+    }
+    if (!isChangelog) {
+      const labelNumM = label.match(/^(?:Chapter\s+|Ch\.\s+)?(\d+(?:\.\d+)+)\b/);
+      const targetNum = chapterNumByPath.get(path.resolve(target));
+      if (labelNumM && targetNum && labelNumM[1] !== targetNum) {
+        console.error(`❌ [CHAPTER NUMBER DRIFT] ${relPath}`);
+        console.error(`   Link label cites "${labelNumM[1]}" ("${label}"), but target "${path.relative(rootDir, target)}" is titled "${targetNum}".\n`);
+        totalErrors++;
+      }
+    }
+  }
+}
+
 if (cognitiveAuditRows.length) {
   console.log('🧠 Cognitive Load & Readability Audit (Narrative Chapters):');
   console.log('   Limits: H2 ≤ 5 (fail > 7) | List ≤ 7 | Words ≤ 1100 | MaxPara ≤ 80w | Tables ≤ 1 | AvgSent ≤ 26w | Zero TemplateH2\n');

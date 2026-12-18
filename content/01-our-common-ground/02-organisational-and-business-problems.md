@@ -10,32 +10,33 @@ Step one layer up from personal life into the organisations that produce goods, 
 From the outside, an organisation looks like a tidy structure of departments, budgets, and job titles. Inside, almost every leader and frontline worker recognises a very different daily reality.
 
 <figure class="editorial-figure">
-  <img src="/images/meso-organisation-landscape.jpg" alt="Editorial illustration titled Organisations & Businesses showing interconnected mountain ridges labelled Margin Pressure, Boardroom Distance, Legacy Drag, Siloed Handoffs, Broken Processes, Staff Turnover, Short-Termism, and Burnout." loading="lazy" />
-  <figcaption>Organisations and businesses: beneath tidy org charts sits an interconnected terrain of siloed handoffs, margin pressure, legacy drag, and burnout.</figcaption>
+  <img src="/images/meso-organisation-landscape.jpg" alt="Editorial illustration titled Organisations & Businesses showing interconnected mountain ridges labelled Cash Flow & Costs, Regulation & Compliance, Supply Chain, Customer Churn, Tech & AI Disruption, Hiring & Retention, Delays & Rework, and Burnout." loading="lazy" />
+  <figcaption>Organisations and businesses: every enterprise, public body, and charity navigates an interconnected terrain of cash flow, customers, supply chains, compliance, tech shifts, hiring, rework, and burnout.</figcaption>
 </figure>
 
 ---
 
-## Recurring Breakdowns Inside Organisations
+## The Pressures Every Organisation Recognises
 
-Whether an organisation chases quarterly profit or manages a public budget, the same recurring operational problems appear across industries:
+Whether an organisation chases profit or manages a public budget, leaders and frontline teams face the same interlocking pressures every week:
 
-* **Siloed Departments & Blind Handoffs:** Sales, operations, finance, IT, and customer support each optimise their own local targets — passing unresolved defects across internal walls until customers or frontline staff absorb the fallout.
-* **Margin Squeeze & Short-Term Pressure:** Competitive pressure rewards immediate quarterly savings even when those shortcuts drive up staff turnover, erode product quality, or damage supplier reliability a year later.
-* **Workplace Burnout & Disengagement:** The World Health Organization (ICD-11, 2019) formally recognised burnout as an occupational phenomenon resulting from chronic unmanaged workplace stress — draining experienced people out of teams faster than organisations can replace them.
-* **Yesterday's Fixes Turning Into Today's Drag:** Processes, software tools, reporting layers, and compliance meetings originally introduced to handle an earlier crisis remain permanently bolted on, consuming huge shares of payroll and attention long after the original issue passed.
+* **Cash Flow, Rising Costs, and Customer Churn:** Higher input costs, tighter margins, and tougher competition squeeze every budget. Winning and keeping customers takes more effort, while short-term cost cuts often erode quality or supplier reliability a year later.
+* **Supply Chains, Compliance, and Tech Disruption:** Fragile supply chains, growing regulatory demands, and rapid software and AI shifts keep moving the goalposts — forcing organisations to adapt faster than their systems were built to handle.
+* **Hiring, Delays, and Burnout:** Finding and keeping skilled people is a constant battle. When departments optimise separate targets, handoffs fail, rework piles up, and chronic workplace stress — formally recognised by the World Health Organization (ICD-11, 2019) — drains experienced staff out the door.
 
 ---
 
-## The Disconnect Between Boardroom and Frontline
+## Why Those Pressures Keep Returning
 
-One of the sharpest recurring problems inside modern organisations is **sensory distance**: the people closest to customers, patients, suppliers, and physical operations see recurring breakdowns every day, while leadership dashboards show smoothed averages that look healthy until churn, defects, or budget crises suddenly spike.
+Beneath those daily fires sits a quieter structural problem. Processes, software tools, and reporting layers added to fix an earlier crisis stay bolted on permanently, eating payroll and attention long after the original issue passed.
 
-In many enterprises, naming a deep structural problem openly carries career risk. People learn to soften problems into polite *"challenges"*, keep quiet in meetings, or patch visible symptoms just enough to make it through the next reporting cycle.
+Compounding that drag is **sensory distance**: people closest to customers, patients, suppliers, and operations see breakdowns first, while leadership dashboards show smoothed averages until churn, defects, or budget crises suddenly spike.
 
-Those organisational pressures do not exist in a vacuum either. Just as households absorb fallout from businesses and public bodies, organisations themselves operate inside much larger **societal and planetary currents (Macro)** — the layer we examine next.
+In many enterprises, naming a deep structural problem openly carries career risk. People learn to soften problems into polite *"challenges"*, stay quiet in meetings, or patch visible symptoms just enough to survive the next reporting cycle.
+
+Those organisational pressures do not exist in a vacuum either. Just as households absorb fallout from businesses and public bodies, organisations themselves operate inside much larger societal and planetary currents — explored next in **[1.3 One Planet (Macro)](./03-societal-and-planetary-problems.md)**.
 
 > [!IMPORTANT] Key Takeaways
-> - Businesses, public services, and charities share recurring structural problems: siloed handoffs, short-term margin pressure, burnout, and legacy processes that outlive their purpose.
-> - Sensory distance between leadership dashboards and frontline reality hides costly breakdowns until they erupt in churn, defects, or turnover.
+> - Businesses, public services, and charities all navigate the same interlocking operational terrain: cash flow and rising costs, customer churn, supply chains, compliance, tech disruption, hiring, rework, and burnout.
+> - Yesterday's quick fixes often harden into permanent drag, while sensory distance between leadership dashboards and frontline reality hides costly breakdowns until they erupt.
 > - Organisational problems are tightly coupled to both the households inside them (Micro) and the wider societal and ecological environment around them (Macro).

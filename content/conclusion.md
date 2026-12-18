@@ -11,8 +11,8 @@ Across five parts, this book traced a self-correcting path from shared lived rea
 
 * **Part I** established our common ground — looking squarely at lived personal (Micro), organisational (Meso), and societal/planetary (Macro) problems and what a problem actually is.
 * **Part II** traced how today's economic system cuts across all three layers — its boundaries, colliding incentives, evolutionary limits, what seventeen schools of thought have already tried, and the missing problem-transforming engine.
-* **Part III** built **BUMPONOMICS®** from the ground up — from Conditions for Progress, Visual Bumps, Spaces, Situations, Parts, and Holons through the **4Ds & Proof-of-Problem**, **Perspectives & DEBASE**, **WHO'S R-ARSED**, the **SPARRING** loop, the **BUMPS Theory of Change**, **TRADE-OFFS**, **Problem-Bound Swarms**, and **BUMPSCAPES™**.
-* **Part IV** separated the neutral framework from the author's own direction of travel — establishing **GIVE over GDP** as a distributed viability check, protecting **Human Sovereignty** in an AI economy, and facing the open macroeconomic and **PESTEL** questions of transition honestly.
+* **Part III** built **BUMPONOMICS®** from the ground up — from a Theory of Progress, **Places** (`Situations`, `Local to Global`, `The Technosphere`), **Participants** (`States-of-Beings`, `Energy & Bandwidth`, `Sensemaking & DEBASE`, `Agency & Compasses`, `Ways of Organising`), and **Problems** (`What's a Problem?`, `The 4Ds`, `Proof-of-Problem`) through **SPARRING**, **TRADE-OFFS**, and the visual domain (**Visual Bumps**, **BUMPSCAPES™**, and **Bumpstrata™**).
+* **Part IV — Strategy** framed **BUMPONOMICS®** as a neutral Strategy engine applicable to any goal — before transparently laying out the author's own strategic Compass across **GIVE over GDP**, **Human Sovereignty in an AI Economy**, **Future Horizons**, and **Societal Implications**.
 * **Part V** put the whole framework in motion across scales — walking an illustrative everyday problem end-to-end and showing how adoption unfolds across Micro, Meso, and Macro layers from paper to **[the BUMPS® Platform](https://www.bumps.app)**.
 
 ---
@@ -54,23 +54,22 @@ Bumpivores therefore take care which problems they cultivate and consume, guided
 
 ---
 
-## Three Practical Next Steps
+## Four Practical Next Steps
 
-An economic theory is only as useful as what it changes in practice. You do not need to wait for global consensus to test whether these ideas hold up:
+An economic theory is only as useful as what it changes — and what it survives — in practice. You do not need to wait for global consensus to test whether these ideas hold up:
 
-### 1. Practise It Immediately — No Software Required
-Pick one real, recurring problem in your household, team, or local community and run the two-minute **SPARRING** check from Chapter 3.6: *What is actually getting worse (and for whom)? What will we try next? What signal will tell us we are wrong?*
-
-### 2. Put BUMPONOMICS into Practice with the BUMPS® App & BUMPSKILLS™
-When problems span teams, organisations, or communities, paper notes quickly hit cognitive limits. **[the BUMPS® Platform](https://www.bumps.app)** is one optional software Solution for practising **BUMPONOMICS** — a Problem Transformation Network built by **Bumpconductor B.V.** where participants map living situations, qualify meaningful problems, weigh multi-party trade-offs, and pair Human Intelligence with quarantined AI scale while preserving human sovereignty. Alongside the platform, **BUMPSKILLS™** packages these problem-transforming habits into practical training usable offline or online.
+* <BumpsIcon name="bumpscape" :size="16" /> **[Online: The BUMPS® Platform (`bumps.app`)](/next-steps/01-bumps-app):** Practise **BUMPONOMICS®** online at scale — mapping living **BUMPSCAPES™**, corroborating **Proof-of-Problem**, running multi-party **SPARRING** and **TRADE-OFFS**, and pairing analytical AI with strict Human Sovereignty.
+* <BumpsIcon name="evolve" :size="16" /> **[Capability: BUMPSKILLS™](/next-steps/02-bumpskills):** Build lasting human problem-transforming skills across sensemaking, **DEBASE**, problem qualification, adaptive **SPARRING**, and strategy — usable offline, in teams, or online.
+* <BumpsIcon name="participant" :size="16" /> **[In Real Life (IRL): Everyday BUMPS® Thinking](/next-steps/03-in-real-life):** Apply the entire lens with zero software — mentally visualising problem landscapes and **Bumpstrata™**, stepping off your own base with **DEBASE**, running everyday **SPARRING**, and weighing honest **TRADE-OFFS** in live conversations.
+* <BumpsIcon name="review" :size="16" /> **[Falsifying BUMPONOMICS®](/next-steps/04-falsification):** Turn **Karl Popper's** falsifiability standard and **Proof-of-Problem** directly onto **BUMPONOMICS®** and **BUMPS®** thinking itself — examining the four observable tests that would prove these ideas wrong.
 
 <div class="conclusion-cta">
-<a class="conclusion-btn conclusion-btn-primary" href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">Explore the BUMPS® Platform ↗</a>
-<a class="conclusion-btn conclusion-btn-alt" href="https://www.bumpconductor.com" target="_blank" rel="noopener noreferrer">Explore BUMPSKILLS™</a>
+<a class="conclusion-btn conclusion-btn-primary" href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">Explore bumps.app ↗</a>
+<a class="conclusion-btn conclusion-btn-alt" href="https://www.bumpconductor.com" target="_blank" rel="noopener noreferrer">Explore BUMPSKILLS™ ↗</a>
 </div>
 
-### 3. Challenge, Critique & Collaborate
-**BUMPONOMICS** is an open, living economic framework published under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Here is an open challenge to readers, students, and economists: **apply Proof-of-Problem to economics itself** — test every assumption in this book against reality, share and corroborate real breakdowns in today's economic systems on **[the BUMPS Platform](https://www.bumps.app)**, and send your sharpest critique or seminar questions via the **[Contact](/connect)** page.
+### Challenge, Critique & Collaborate
+**BUMPONOMICS®** is an open, living economic framework published under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Here is an open invitation to readers, practitioners, students, and economists: **apply Proof-of-Problem to economics itself** — test every assumption in this book against reality, share and corroborate real breakdowns in today's economic systems on **[the BUMPS® Platform](https://www.bumps.app)**, and send your sharpest critique or seminar questions via the **[Contact](/connect)** page.
 
 ---
 

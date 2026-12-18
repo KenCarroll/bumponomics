@@ -36,12 +36,12 @@ When navigating messy, unpredictable situations on a Tuesday afternoon, use thes
 
 | Heuristic | Plain Rule of Thumb | Where to Read |
 | :--- | :--- | :--- |
-| **1. The 4Ds** | Separate escalating strain (*Discomfort → Disadvantage → Dysfunction → Demise*) from noise before committing energy. | **[3.13 The 4Ds](/03-bumponomics/13-the-4ds)** |
-| **2. Solutions as Last Resort** | Before building a new product, law, or programme, test whether the problem can be **Dissolved** by fixing a broken rule, **Absolved**, or **Evolved** away. | **[3.17 The BUMPS Theory of Change](/03-bumponomics/17-bumps-theory-of-change)** |
-| **3. SPARRING & Negligible Gains** | State upfront what observable sign would prove your move wrong — and stop cleanly once extra effort stops paying off (never while affected people sit at *Dysfunction* or *Demise*). | **[3.15 The SPARRING Engine](/03-bumponomics/15-the-sparring-engine)** |
-| **4. Multi-Party TRADE-OFFS** | Keep money inside *Resources* and check who actually pays across *Self, Others, Shared Systems,* and *Living Ecosystems*. | **[3.16 TRADE-OFFS](/03-bumponomics/16-trade-offs)** |
-| **5. The 4D Consequence Test** | Remove the problem a role or organisation serves — if no real 4D harm follows (including delayed safety or upkeep harm), that work is no longer consequential. | **[3.9 Swarms](/03-bumponomics/09-constellations-and-swarms)** |
-| **6. +GIVE Over GDP** | Ask of any win: *does it widen our shared living options inside natural limits, or narrow them?* | **[4.2 GIVE Over GDP](/04-possible-directions-and-transition/02-give-over-gdp-and-progress-traps)** |
+| **1. The 4Ds** | Separate escalating strain (*Discomfort → Disadvantage → Dysfunction → Demise*) from noise before committing energy. | **[3.4.2 The 4Ds](/03-bumponomics/12-the-4ds)** |
+| **2. Solutions as Last Resort** | Before building a new product, law, or programme, test whether the problem can be **Dissolved** by fixing a broken rule, **Absolved**, or **Evolved** away. | **[4.1 Strategy and Possible Directions](/04-possible-directions-and-transition/01-possible-directions)** |
+| **3. SPARRING & Negligible Gains** | State upfront what observable sign would prove your move wrong — and stop cleanly once extra effort stops paying off (never while affected people sit at *Dysfunction* or *Demise*). | **[3.5.1 The SPARRING Engine](/03-bumponomics/16-the-sparring-engine)** |
+| **4. Multi-Party TRADE-OFFS** | Keep money inside *Resources* and check who actually pays across *Self, Others, Shared Systems,* and *Living Ecosystems*. | **[3.5.2 TRADE-OFFS](/03-bumponomics/17-trade-offs)** |
+| **5. The 4D Consequence Test** | Remove the problem a role or organisation serves — if no real 4D harm follows (including delayed safety or upkeep harm), that work is no longer consequential. | **[3.3.5 Swarms & Ways of Organising](/03-bumponomics/09-polycentric-governance#swarms-as-emergent-relationships)** |
+| **6. +GIVE Over GDP** | Ask of any win: *does it widen our shared living options inside natural limits, or narrow them?* | **[4.2.1 GIVE Over GDP](/04-possible-directions-and-transition/02-give-over-gdp-and-progress-traps)** |
 
 ---
 

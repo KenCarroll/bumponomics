@@ -1,0 +1,19 @@
+---
+layout: doc
+title: "4.2 The Author's Compass"
+---
+
+# 4.2 The Author's Compass
+
+Chapter **4.1 Strategy and Possible Directions** established that **BUMPS®** and **BUMPONOMICS®** form a **neutral Strategy engine**. Different households, enterprises, communities, and nations can point it toward very different goals.
+
+Rather than smuggling personal values in under the disguise of "neutral science", this branch declares **the author's own chosen direction of travel** openly. It shows what happens when the framework is pointed toward expanding living viability, protecting human sovereignty, and navigating macroeconomic transition honestly.
+
+---
+
+## What This Branch Covers
+
+* **[4.2.1 GIVE Over GDP](./02-give-over-gdp-and-progress-traps.md):** Replacing blind volume growth with **GIVE** (*Gross Increased Variety of Environment*) as a distributed viability check that respects biophysical limits and catches progress traps early.
+* **[4.2.2 Human Sovereignty in an AI Economy](./03-human-sovereignty-in-an-ai-economy.md):** Keeping **Human Intelligence (HI) over AI** through quarantined AI drafts, Human-Only Sanctuaries, and human-only attestations.
+* **[4.2.3 Future Horizons](./04-the-balance-sheet-and-future-horizons.md):** Confronting open macroeconomic transition questions (jobs, tax base, pensions, credit) through three distinct funding pots and a 4-Year Political Shield.
+* **[4.2.4 Societal Implications](./05-societal-implications-pestel.md):** Mapping how a shift toward living viability reshapes Political, Economic, Social, Technological, Environmental, and Legal reality.
