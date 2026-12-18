@@ -7,6 +7,9 @@ title: "Part III — BUMPONOMICS®"
 
 # Part III — BUMPONOMICS®
 
+> *"A new type of thinking is essential if mankind is to survive and move toward higher levels."*
+> — **Albert Einstein** (*The New York Times*, 25 May 1946)
+
 Part I established our common ground across personal (Micro), organisational (Meso), and societal (Macro) life. Part II mapped the moving parts of today's economic system, layered seventeen economic schools, five technological revolutions, and eight historical national turnarounds, and closed with an idealised design anchored in **nine scale-free guiding principles**: **Work Across Every Scale**, **Improve the Operating Environment**, **Improve Participants**, **Create Better Problems**, **Make Problems Visible**, **Organise Around Problems**, **Produce Better Results**, **Be Self-Improving**, and **Stay Falsifiable**.
 
 In Part III, we use those nine guiding principles as the foundation for developing **BUMPONOMICS®** from the ground up.
@@ -48,6 +51,7 @@ Before assembling those parts, however, we need to set a clear foundation: **how
 * **[3.4.1 What's a Problem?](./10-what-a-problem-actually-is.md):** Distinguishing real problems from optional *"challenges"*, why problems drive economic value, and organic emergence vs. manufactured demand.
 * **[3.4.2 The 4Ds](./12-the-4ds.md):** Separating genuine, escalating strain (*Discomfort → Disadvantage → Dysfunction → Demise*) from everyday noise.
 * **[3.4.3 Proof-of-Problem](./13-proof-of-problem.md):** Multi-party corroboration that stops unilateral lobbying and severity inflation.
+* **[3.4.4 Forming Problems](./344-forming-problems.md):** Grounding reality, shaping boundaries, and navigating blame and polarisation through clean naming and framing.
 
 ### <BumpsIcon name="sparring" :size="18" /> [3.5 Putting Them in Motion](./35-putting-them-in-motion.md) *(How They Interact to Create Progress)*
 * **[3.5.1 The SPARRING Engine](./16-the-sparring-engine.md):** The observed human self-improving loop — acting, reviewing, and stopping at *negligible gains*.
@@ -55,5 +59,5 @@ Before assembling those parts, however, we need to set a clear foundation: **how
 
 ### <BumpsIcon name="bumpscape" :size="18" /> [3.6 Visualising Problems](./36-visualising-problems.md) *(Translating the model into the visual domain)*
 * **[3.6.1 The Visual Bump](./11-visualising-problems.md):** Moving a single problem from an invisible *"elephant in the room"* to a tangible shared abstraction (**BUMPS®**).
-* **[3.6.2 BUMPSCAPES™](./14-bumpscapes.md):** Visualising the dynamic problematic landscape — optionally scoped by physical places, logical Spaces, organisations, or shared issues.
-* **[3.6.3 Bumpstrata™](./15-bumpstrata.md):** Tracing the historical layers of past **SPARRING** cycles and leftover "solutions" stacked beneath that landscape.
+* **[3.6.2 Problem Landscapes](./14-bumpscapes.md):** Visualising dynamic problem landscapes via **BUMPSCAPES™** — layered across physical places, logical Spaces, organisations, or shared issues.
+* **[3.6.3 Problem Strata](./15-bumpstrata.md):** Visualising stacked problem layers via **Bumpstrata™** — sliced by time, **SPARRING** cycles, and leftover "solutions".

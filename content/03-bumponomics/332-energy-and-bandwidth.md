@@ -7,6 +7,9 @@ title: "3.3.2 Energy and Bandwidth"
 
 # <BumpsIcon name="energy" :size="28" /> 3.3.2 Energy and Bandwidth
 
+> *"Where there is no question of a problem to be solved or a difficulty to be surmounted, the course of suggestions flows on at random."*
+> — **John Dewey**, *How We Think* (1910)
+
 Sustaining any living **State-of-Being** (Chapter 3.3.1) inside a physical place obeys two unforgiving constraints: **thermodynamic energy** and **finite cognitive bandwidth**.
 
 Ignoring either constraint produces economies that burn out people, exhaust ecosystems, and drown decision-makers in noise.
@@ -49,7 +52,7 @@ An economy built for real living participants respects both limits: it accounts 
 
 Operating on finite energy and limited bandwidth inside a shifting environment forces every living participant to interpret what is happening around them from their own vantage point. That brings us to **[3.3.3 Sensemaking](./05-perspectives-and-debase.md)**.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Every living organism must continuously acquire and dissipate energy to stay alive (**Schrödinger**, 1944; **Prigogine**, 1977).
 > - Humans uniquely harness external energy to outperform natural biological limits — amplifying both constructive capability and ecological risk.
 > - Unlike external energy, human clock time and cognitive bandwidth (**Mullainathan & Shafir**, 2013) remain strictly finite and require rest and protection.

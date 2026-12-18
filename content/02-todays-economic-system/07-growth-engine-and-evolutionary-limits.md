@@ -53,7 +53,7 @@ A rival economic approach does not succeed merely by criticising the old machine
 
 Before asking what a rival economic approach could look like, it helps to see **what kinds of real-world behaviours today's system quietly rewards** across households, organisations, and the planet. That brings us to **[2.2.6 Emergent Effects](./08-emergent-effects.md)**.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Dominant systems follow a predictable lifecycle from emergence to stagnation when success hardens into rigidity and depletes their host environment.
 > - Bolting on non-regenerative solution buffers trades living variety for brittle certainty, delaying necessary curve-jumping.
 > - A rival economic system succeeds not by criticising the old machine, but by sensing earlier, learning faster, and enriching its host environment.

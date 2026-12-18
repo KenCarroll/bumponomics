@@ -17,13 +17,14 @@ Applying **BUMPS®** thinking at the municipal and regional level restores local
 
 * <BumpsIcon name="space" :size="16" /> **Acting at the Natural Home Scale:** Matching the Space to the real terrain — a street, neighbourhood, or shared river valley (Chapter 3.2.2) — rather than forcing uniform blueprints that erase local practical know-how (*mētis*; **James C. Scott**, 1998).
 * <BumpsIcon name="bumpscape" :size="16" /> **Place-Based Civic BUMPSCAPES™:** Letting residents, shopkeepers, frontline workers, and council officers corroborate real **4D** strain transparently, separating widespread *Dysfunction* from loud single-issue lobbying.
-* <BumpsIcon name="sparring" :size="16" /> **Reversible Civic SPARRING Pilots:** Testing small, time-bound street, care, or service adjustments with upfront falsification triggers and honest **TRADE-OFFS** (as walked end-to-end in Chapter 5.1) before committing multi-year municipal capital.
+* <BumpsIcon name="sparring" :size="16" /> **Reversible Civic SPARRING Pilots:** Testing small, time-bound street, care, or service adjustments with upfront falsification triggers and honest **TRADE-OFFS** (as walked end-to-end in Chapter 5.1) before committing multi-year municipal capital — delivering visible one-term wins (cleaner streets, lower bills, fewer stalled projects).
+* <BumpsIcon name="boundary" :size="16" /> **Breaking NIMBY Deadlock Fairly:** When local blocking imposes corroborated **4D** harm on a wider region (housing, transit, or grid resilience), the nested regional Space holds a transparent override mandate paired with direct local **TRADE-OFFS** value-sharing (guaranteed neighbourhood amenities or infrastructure).
 
 > [!NOTE] Real-World Case — Placeholder (Local Government)
 > **To be added:** One concrete municipal or watershed pilot showing how place-based **BUMPSCAPES™** and reversible **SPARRING** cycles improved local outcomes while cutting wasted enforcement or administrative spend.
 
 When local pressures spill beyond municipal boundaries into tax law, macro credit, and national infrastructure, they meet **[5.3.9 National Governments](./09-national-governments.md)**.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Place-based **BUMPSCAPES™** give local authorities corroborated civic sensing instead of noisy, unrepresentative consultations.
 > - Small, reversible **SPARRING** pilots protect municipal budgets and preserve local *mētis* before scaling public investments.

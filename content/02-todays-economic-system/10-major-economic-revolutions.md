@@ -72,7 +72,7 @@ Putting Chapters 2.3.1 and 2.3.2 side by side clarifies the growing mismatch:
 
 Before asking what a fresh, self-adapting economic system would look like, there is one more real-world layer to add: what happens when individual nations deliberately try to turn their own economies around? **[2.3.3 Economic Transformation: Lessons from History](./11-economic-transformation-lessons-from-history.md)** examines eight post-war national turnarounds before bridging into **Russell Ackoff's** idealised design.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Five major **economic revolutions** — Agricultural, Commercial/Early Modern, Industrial (First and Second), Digital/Information, and the ongoing Fourth Industrial / AI-driven wave — repeatedly reshaped how goods are produced, traded, and valued.
 > - Each wave solved earlier bottlenecks while creating larger, faster problems that outgrew the economic rules built for the previous era.
 > - Next, **Chapter 2.3.3** adds a third practical layer — eight post-war national economic turnarounds — before framing the idealised design brief in **Chapter 2.4**.

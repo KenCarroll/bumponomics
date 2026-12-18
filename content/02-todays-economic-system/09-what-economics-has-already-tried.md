@@ -182,7 +182,7 @@ As **Rethinking Economics International** (2024) concludes, what economics faces
 
 Economic theories, however, are only half of the story. Alongside those ideas, five major technological and structural waves — from settled agriculture to steam factories, global data networks, and artificial intelligence — repeatedly transformed how humanity produces, trades, and values goods. **[2.3.2 Major Economic Revolutions](./10-major-economic-revolutions.md)** layers those historical waves on top of these seventeen schools before turning to historical national turnarounds and **Russell Ackoff's** idealised design.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Comparing seventeen economic schools by their situations, problems, desired outcomes, promoted actions, and observed outcomes shows that each built real tools while hitting clear boundary limits.
 > - Institutional lock-in keeps one narrow lens dominant: a 2024 audit of 480 UK university theory modules (**Rethinking Economics International**) found **88.3%** centred on mainstream neoclassical theory and **75%** of universities teaching zero ecological economics.
 > - Next, **Chapter 2.3.2** layers the five major **economic revolutions** on top of these theories to show why technological waves keep outpacing industrial-era economic rules.

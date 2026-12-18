@@ -41,7 +41,7 @@ Piling up non-biological clutter while eroding living ecosystems is not genuine 
 
 With **Factor 1 — Places** (`Situations`, `Local to Global`, and `The Technosphere`) in place, **[3.3 Participants](./33-participants.md)** opens **Factor 2 — Participants**: the living organisms and organisations who experience, steer, and contest these places and Spaces.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Today's physical **Geosphere** and logical **Spaces** are saturated by the **technosphere** (**Haff**, 2013) — human-made solutions, products, and infrastructure whose mass now exceeds all living biomass (**Elhacham et al.**, 2020).
 > - This proliferation drives a massive rise in environmental complexity and raw variety, but predominantly through **non-biological items** that cannot self-heal or co-evolve.
 > - Genuine economic progress requires expanding **living, viable variety** rather than drowning places and Spaces in artificial clutter.

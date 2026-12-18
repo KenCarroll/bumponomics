@@ -36,7 +36,7 @@ In many enterprises, naming a deep structural problem openly carries career risk
 
 Those organisational pressures do not exist in a vacuum either. Just as households absorb fallout from businesses and public bodies, organisations themselves operate inside much larger societal and planetary currents — explored next in **[1.3 One Planet (Macro)](./03-societal-and-planetary-problems.md)**.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Businesses, public services, and charities all navigate the same interlocking operational terrain: cash flow and rising costs, customer churn, supply chains, compliance, tech disruption, hiring, rework, and burnout.
 > - Yesterday's quick fixes often harden into permanent drag, while sensory distance between leadership dashboards and frontline reality hides costly breakdowns until they erupt.
 > - Organisational problems are tightly coupled to both the households inside them (Micro) and the wider societal and ecological environment around them (Macro).

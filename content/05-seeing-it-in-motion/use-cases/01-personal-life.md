@@ -26,6 +26,6 @@ At the personal scale, **BUMPS®** thinking works directly in everyday thought �
 
 Personal choices rarely stay purely individual — most immediately intersect with partners, children, and ageing parents in **[5.3.2 Family](./02-family.md)**.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Personal **BUMPS®** thinking protects finite energy and cognitive bandwidth by separating real **4D** strain from manufactured noise.
 > - A clear personal **Compass** and honest **TRADE-OFFS** prevent cheap-looking purchases or habits from draining long-term health and time.

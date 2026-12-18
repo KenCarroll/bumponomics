@@ -51,7 +51,7 @@ Seen together, these emergent effects point to a sobering conclusion: **you cann
 
 Before asking what a healthier economic system would look like, it helps to examine **what three centuries of economic thought, five technological waves, and historical national reforms have already tried** — and why even the sharpest reforms keep hitting these same walls. That brings us to **[2.3 Lessons from Economics and History](./23-lessons-from-economics-and-history.md)**.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Layered economic rules generate **emergent behaviours** — cartels, shortened product lifetimes, aftermarket lock-in, and ecological depletion — even without malicious intent.
 > - Real-world cases from **Jevons's** rebound effect (1865) and the **Phoebus lightbulb cartel** (1924–1939) to **Goodhart's Law** (1975) and the **2008 ratings failure** (FCIC, 2011) show rational actors following distorted yardsticks.
 > - Because these outcomes emerge from the system's own incentives, lasting change requires redesigning the underlying rules rather than merely scolding participants.

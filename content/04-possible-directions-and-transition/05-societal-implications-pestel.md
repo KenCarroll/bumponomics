@@ -59,7 +59,7 @@ Seeing how these shifts play out across politics, capital, technology, nature, a
 
 ---
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - **Power & Politics:** Making problems visible as social magnets on a shared landscape — with second- and third-order impacts exposed — fundamentally alters how political and social power operate.
 > - **Economy & Technology:** Temporary problem-transforming organisations shift capital away from perpetual corporate equity speculation towards Stewardship Bonds, Outcome Funds, and Problem Marketplaces — cutting contrived technological churn while backing genuinely enabling tools.
 > - **Environment & Law:** Society shifts from separating from nature to integrating with living ecosystems, backed by adaptive law anchored to emerging problems and empirical evidence of what works.

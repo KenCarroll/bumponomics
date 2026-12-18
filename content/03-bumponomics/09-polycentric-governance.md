@@ -7,6 +7,9 @@ title: "3.3.5 Ways of Organising"
 
 # <BumpsIcon name="collaborate" :size="28" /> 3.3.5 Ways of Organising
 
+> *"Society is a web of social relationships."* — **R.M. MacIver**, *Society: Its Structure and Changes* (1931)
+> *And in **BUMPONOMICS®**, society is created by a web of shared problems.*
+
 Individual **Agency** (Chapter 3.3.4) rarely operates in isolation. Humans are a deeply social species who survive, build, and contest reality inside groups. Yet evolutionary anthropologist **Robin Dunbar** (1992) showed that human social cognition naturally sustains roughly **150 stable, trust-based relationships** (*Dunbar's number*), nested within tighter circles of close allies.
 
 When societies try to coordinate beyond that human scale, they repeatedly fall between two traps: **rigid central hierarchies** that cannot hold dispersed local reality (**Friedrich Hayek**, 1945) and **fragmented markets** where isolated actors exhaust shared commons.
@@ -19,7 +22,7 @@ Most leaders are trained to view an organisation as a static org chart — fixed
 
 In **BUMPONOMICS®**, **Swarms** are not a top-down org chart — they are an **emergent property of relationships between participants** gathering around live problem attractors (**Craig Reynolds**, *Flocks, Herds, and Schools*, 1987). Seen through that lens, an organisation's true shape is its **constellation of live problems**: **people come and go — the problems remain.**
 
-Mirroring cybernetician **Stafford Beer's** *Viable System Model* (1972), Swarms re-organise around newly emerging problems or close cleanly once a discrete problem ends, while lasting stewardship charters (grids, water, hospitals) keep institutional memory and ongoing liability cover. Two worker-protection guardrails prevent gig-economy precarity:
+Mirroring cybernetician **Stafford Beer's** *Viable System Model* (1972), Swarms re-organise around newly emerging problems or close cleanly once a discrete problem ends. Meanwhile, both **lasting stewardship charters** (grids, water, hospitals) and **durable commercial enterprises** serving persistent, evolving customer problems (logistics, food, manufacturing, security) legitimately endure while bearing real R&D and working-capital risk — distinct from extractive rent-seeking that prolongs solvable breakdowns. Two worker-protection guardrails prevent gig-economy precarity:
 
 * **The 4D Consequence Test (Co-Determined):** Test what escalating harm (measured via the **4Ds** in Chapter 3.4.2) follows if a role's problem is removed — explicitly auditing delayed safety or upkeep harm, always through joint worker co-determination.
 * **Portable Worker Security:** Draw swarm members from durable Employment Cooperatives, Sectoral Guilds, or portable social-security wrappers so income, sick pay, and pensions never vanish when a Swarm closes.
@@ -60,11 +63,11 @@ Decentralised swarming is not anarchy. Building on **Robert Axelrod's** repeated
 * <BumpsIcon name="coopete" :size="15" /> **Coopete** (shared baseline rules alongside rival services)
 * <BumpsIcon name="compete" :size="15" /> **Compete** (fair rivalry inside clear boundaries)
 
-Three enforceable safeguards hold polycentric Spaces together: **auditable blocking guardrails** (stopping vetocracy and attention herding), **graduated sanctions backed by legal floors** (**Ostrom**, 1990), and **legal trustees for voiceless parties** (ecosystems and future generations, such as Wales's *Well-being of Future Generations Act*, 2015).
+Three enforceable safeguards hold polycentric Spaces together: **auditable blocking guardrails** (stopping vetocracy via transparent nested regional overrides paired with direct local value-sharing when local blocking imposes corroborated 4D harm on a wider region), **graduated sanctions backed by legal floors** (**Ostrom**, 1990), and **legal trustees for voiceless parties** (ecosystems and future generations, such as Wales's *Well-being of Future Generations Act*, 2015).
 
 With **Places** (`3.2`) and **Participants** (`3.3`) established, **[3.4 Problems](./34-problems.md)** opens the third irreducible condition of progress.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Human social cognition scales naturally around trust-based groups (**Dunbar**, 1992), where **Swarms** emerge from participant relationships around live problems rather than static org charts.
 > - **Power** is relational — mapped without caricature through **WHO'S R-ARSED** (*Weaponising, Hindering, Orchestrating, Suffering/Solving* and six strategic responses).
 > - Shifting fluidly across **Five Ways of Organising** inside **Polycentric Governance** (**Ostrom**, 1990) prevents both brittle central control and fragmented commons collapse.

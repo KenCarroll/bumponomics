@@ -7,6 +7,9 @@ title: "3.4.1 What's a Problem?"
 
 # <BumpsIcon name="problem" :size="28" /> 3.4.1 What's a Problem?
 
+> *"The impediment to action advances action. What stands in the way becomes the way."*
+> — **Marcus Aurelius**, *Meditations* (V.20)
+
 Problems are not minor annoyances to brush aside. They are basic to living systems — real gaps, unmet needs, hard natural limits, and stuck situations waiting to change.
 
 At the most basic level, a problem forms whenever you are trying to get somewhere — or something is pushing you away from safety — creating a real **gap** between where you are (or what you sense and predict) and where you need to be. In neuroscience, **Karl Friston's** *Free Energy Principle* (2010) describes living organisms in much the same way: biological systems stay viable by continuously sensing and reducing the gap between what they expect and what reality delivers.
@@ -71,7 +74,7 @@ A viable economic system never engineers artificial problems just to keep factor
 
 Yet naming what a problem actually is solves only half of the puzzle. Not every real problem carries the same urgency — which is why **[3.4.2 The 4Ds](./12-the-4ds.md)** introduces the practical scale for separating everyday noise from escalating harm to living States-of-Beings.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Real problems are the true engine of value: progress never eliminates problems, it transforms old problems into better ones.
 > - Real problems must emerge organically from living States-of-Beings — never be artificially manufactured to chase quarterly demand.
 > - Honest corroboration separates genuine harm from optional goals, curiosity, and engineered desire before scarce energy is committed.

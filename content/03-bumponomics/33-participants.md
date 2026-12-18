@@ -7,6 +7,9 @@ title: "3.3 Participants"
 
 # <BumpsIcon name="participant" :size="28" /> 3.3 Participants
 
+> *"There is no more neutrality in the world. You either have to be part of the solution, or you're going to be part of the problem."*
+> — **Eldridge Cleaver**, address to the San Francisco Barristers' Club (1968)
+
 In `Progress(±) = f(Places, Participants, Problems)`, **Participants** is the second irreducible condition. Places alone do not create economic progress; real progress happens to and through living beings who hold genuine stakes, finite bandwidth, and **States-of-Beings**.
 
 In **BUMPONOMICS®**, **Participants** spans the living **Biosphere**:

@@ -31,7 +31,7 @@ When Places connect cleanly like this, local communities stop waiting for distan
 
 Yet those Places from local to global are no longer an untouched natural Geosphere — they are increasingly crowded with centuries of human-made solutions and artificial complexity. That brings us to **[3.2.3 The Technosphere](./04-the-technosphere.md)**.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Every breakdown has a natural **home scale** — the smallest Space holding both the affected participants and the leverage to act.
 > - **BUMPONOMICS®** uses the exact same plain rules at every zoom level from kitchen table to planet, keeping action local until a problem genuinely spills across boundaries.
 > - Passing real-world signals up and shared limits down ends the clash between uniform central control and isolated local action.

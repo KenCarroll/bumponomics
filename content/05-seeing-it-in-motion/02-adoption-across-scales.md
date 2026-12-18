@@ -59,7 +59,7 @@ When a problem spans neighbourhoods, supply chains, watersheds, or industry stan
 
 Next, **[5.3 Common Use-Cases](./03-common-use-cases.md)** maps how this exact method applies across ten everyday arenas — from personal life and families to corporations, industries, governments, and international relations.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - **BUMPONOMICS®** is an open lens and operating method usable at Micro, Meso, or Macro scale with zero software lock-in.
 > - Real adoption starts by making problems visible, accessible, and actionable inside each actor's real circle of influence.
 > - **[the BUMPS Platform](https://www.bumps.app)** is one optional platform for when multi-stakeholder memory, cross-boundary swarms, and place-based landscapes outgrow informal coordination.

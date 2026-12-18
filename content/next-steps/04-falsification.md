@@ -34,9 +34,9 @@ Every foundational assumption laid out in the **[Introduction](/introduction#our
 
 An economy that cannot update itself when reality pushes back eventually collapses. A theory that welcomes falsification stays alive.
 
-Return to **[Conclusion & Next Steps](/conclusion)** or explore **[Key Takeaways — The Book at a Glance](/key-takeaways)**.
+Continue into **[Future Research: Patterns in Problems](./05-future-research.md)** — or explore **[Key Takeaways — The Book at a Glance](/key-takeaways)**.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Following **Karl Popper** (1959), **BUMPONOMICS®** and **BUMPS®** thinking declare upfront the observable failures that would prove them wrong.
 > - Four falsification tests cover problem salience, capture resistance, stopping rules and trade-offs, and measurable gains in living **States-of-Beings** and **+GIVE**.
 > - Readers, economists, and practitioners are openly invited to stress-test, challenge, and refine every claim in this living edition.

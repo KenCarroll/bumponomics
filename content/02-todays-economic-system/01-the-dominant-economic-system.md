@@ -83,7 +83,7 @@ When the engine damages human health or shrinks ecological carrying capacity, th
 
 A system that rewards its own side effects cannot heal itself. Seeing why starts by laying out all five moving parts of the economic system in one picture — the focus of **[2.2 Parts of the Economic System](./02-parts-of-the-economic-system.md)**.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Today's GDP-driven economy excels at mobilising capital and scaling priced goods, without requiring central malice to produce harm.
 > - Because repair, burnout, and defensive spending all raise GDP, the headline measure keeps flashing green even as living systems degrade.
 > - Without an internal feedback loop tied to living reality, a volume-driven economy cannot self-correct.

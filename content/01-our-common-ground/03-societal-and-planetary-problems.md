@@ -5,6 +5,9 @@ title: "1.3 One Planet (Macro)"
 
 # 1.3 One Planet (Macro)
 
+> *"The one common experience of all humanity is the challenge of problems."*
+> — **R. Buckminster Fuller** (1895–1983)
+
 Step up one final layer — from personal life (Micro) and organisations (Meso) to the wider societal, financial, and ecological systems that hold everything else together.
 
 At this Macro layer, five interlocking breakdowns are reshaping the twenty-first century. They are not isolated accidents caused by a handful of bad actors — they reinforce one another across borders, generations, and living ecosystems.
@@ -58,7 +61,7 @@ Moreover, these situations do not sit still — they are continuously reshaped b
 
 Seeing these interlocking Micro, Meso, and Macro pressures side by side raises a direct structural question: **how does today's dominant economic system actually work — and why does it keep reproducing these exact collisions?** That is where **[Part II — Today's Economic System](../02-todays-economic-system/00-part-2-summary.md)** begins.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Five interlocking breakdowns — ecological overshoot, human bandwidth strain, financialisation, cognitive automation, and commons paralysis — reinforce one another across scales.
 > - None of these structural situations can be resolved cleanly inside a single departmental or national silo.
 > - Reading broader demographic, technological, and ecological currents helps distinguish passing turbulence from structural shifts.

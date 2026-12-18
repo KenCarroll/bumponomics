@@ -37,9 +37,12 @@ Problems do not fall out of the sky; they emerge out of real **Situations** when
 ### <BumpsIcon name="part" :size="17" /> 3. Parts
 Inside every Situation sit real **Parts** — human-made tools, rules, buildings, software, contracts, supply chains, or living ecological elements — interacting through internal and external **Dynamics**. Just as removing a part from a human-made system immediately reveals what problem that part was answering (Chapter 2.2.1), identifying the concrete Parts inside a Situation stops debate from drifting into vague abstractions.
 
+### Analysis and Synthesis: Two Sides of the Same Coin
+Systems thinker **Russell L. Ackoff** observed that modern institutions overwhelmingly default to **reductionism and analysis** — taking problems apart into isolated pieces to see *how* each piece works, while losing sight of the larger whole (**synthesis and holism**) that explains *why* the breakdown keeps recurring. **BUMPS®** thinking deliberately pairs both sides of the coin: examining concrete **Parts** through analysis while holding the surrounding **Space**, **Situation**, and wider **BUMPSCAPE™** in view through synthesis.
+
 Yet no Space or Situation stands completely alone — every household sits inside a neighbourhood, every firm inside a sector, and every sector inside a watershed. **[3.2.2 Local to Global](./03-holons-and-nested-scales.md)** addresses how Places connect across scales.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - **Spaces** partition overwhelming reality into workable boundaries with a clear separation of concerns.
 > - **Situations** are living realities continuously reshaped by **Trends** and **Events**.
 > - **Parts** ground diagnosis in the concrete rules, tools, structures, and living elements interacting inside a Situation.

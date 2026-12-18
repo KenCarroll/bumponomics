@@ -24,6 +24,6 @@ At the national layer, **BUMPS®** thinking focuses central authority on what on
 
 Finally, the largest pressures of our century — climate, trade, oceans, AI governance, and conflict — cross national borders entirely, bringing us to **[5.3.10 International Relations](./10-international-relations.md)**.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - National governments achieve far more by fixing distorted accounting boundaries and perverse incentives than by micromanaging local life.
 > - Pairing **OOSAWID** outcome audits with **+GIVE** viability checks and sunset triggers keeps public institutions self-correcting.

@@ -7,6 +7,9 @@ title: "3.5.1 The SPARRING Engine"
 
 # <BumpsIcon name="sparring" :size="28" /> 3.5.1 The SPARRING Engine
 
+> *"Most people spend more time and energy going around problems than in trying to solve them."*
+> — **Henry Ford**, *My Life and Work* (1922)
+
 Picture an ordinary Saturday morning at home: **removing old carpet from a wooden staircase.** You do not write a forty-page strategy deck. You assess the **Situation**, spot the real **Problems** (pulling up carpet, stripping dried glue, getting tools, keeping the stairs usable), try an **Action**, check the **Result**, **Review** what worked, and **Iterate until Negligible Gains** — stopping cleanly once the steps are flat enough for new carpet, rather than scraping every microscopic speck of glue.
 
 Humans already know how to self-correct in everyday life. Inside large organisations and governments, however, that natural loop breaks down — policies keep draining budgets long after they fail, while careers depend on defending yesterday's plan.
@@ -60,11 +63,11 @@ Four practical rules prevent **SPARRING** from turning into busywork or blind op
 | **Complex / Wicked** | Parallel **safe-to-fail probes**; amplify what works, dampen what fails. | Reserve exploration budget so *ING* does not lock onto local optima. |
 | **Chaotic** | Immediate stabilising action (*act–sense–respond*). | Stabilise *Demise* first; run formal corroboration once bleeding stops. |
 
-4. **Recursive Self-Improvement Across Scales:** At Micro scale, the loop stays lightweight — notice what is worsening, test a small reversible adjustment, and observe what changes. At Meso and Macro scales, participants apply the exact same loop to improve the rules and incentives of the economic system itself.
+4. **Low-Bandwidth Defaults Across Scales:** Because stress and scarcity shrink human working memory (Chapter 3.3.2), everyday Micro **SPARRING** relies on progressive disclosure and pre-committed sunset triggers that counter sunk-cost bias. Full **DEBASE**, nine-dimension problem forming, and nine-pillar **TRADE-OFFS** are invoked only when stakes escalate to *Disadvantage* or *Dysfunction*, while Meso and Macro scales apply the same loop to upgrade system rules.
 
 Yet every move inside a SPARRING loop spends finite energy and shifts real consequences across people and nature. **[3.5.2 TRADE-OFFS](./17-trade-offs.md)** introduces the multi-party ledger that makes those real costs visible before action is taken.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - **SPARRING** turns observed human adaptation into a shared, self-improving operating loop.
 > - Every action sets an upfront falsification signal and deadline, rewarding honest early stops without blame.
 > - Stop cleanly at *negligible gains* — never while an affected party remains at *Dysfunction* or *Demise*.

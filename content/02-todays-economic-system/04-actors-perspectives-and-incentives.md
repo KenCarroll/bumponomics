@@ -46,7 +46,7 @@ Standing at different layers gives each participant a genuinely different **pers
 
 In **[2.2.3 The Solution-Driven World](./05-products-services-and-solution-buffers.md)**, we examine how today's economy channels participants and organisations into producing endless products and rigid solution buffers.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Micro (households), Meso (organisations and capital), and Macro (states, biosphere, and future generations) collide because each layer optimises a different yardstick.
 > - Separating the three layers makes it clear how costs pushed off one ledger quietly land on another.
 > - Differing lived perspectives are vital early economic signals, not noise to average away.

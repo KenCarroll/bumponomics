@@ -60,7 +60,7 @@ Applying Ackoff's method while honouring his **two constraints and one requireme
 
 Asking what a genuinely viable, self-adapting economic system would deliberately build in is the focus of **[2.4 An Idealised Economic System](./12-an-idealised-economic-system.md)**, forming the bridge directly into Part III.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - **Roger Bootle & James Vitali** (*Economic Transformation: Lessons From History*, Policy Exchange, 2024) show across eight post-war countries that real turnarounds require long-term strategy, coordinated packages, micro-level bottleneck reform, and sustained political support — never a single silver bullet.
 > - Their evidence also highlights two deep limits: political deadlock around short-term losers in democracies, and a narrow per-capita GDP yardstick that misses wider social and demographic strain.
 > - Synthesising theories (2.3.1), revolutions (2.3.2), and national turnarounds (2.3.3) through **Russell Ackoff's** *idealised design* (1974 / 2006) sets up the design brief in **Chapter 2.4**.

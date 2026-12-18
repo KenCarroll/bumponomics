@@ -7,6 +7,9 @@ title: "3.4.2 The 4Ds"
 
 # <BumpsIcon name="fourds" :size="28" /> 3.4.2 The 4Ds
 
+> *"The biggest problem in the world could have been solved when it was small."*
+> — **Laozi**, *Tao Te Ching* (Chapter 63, trans. **Witter Bynner**, 1944)
+
 In modern markets, workplaces, and politics, scarce human attention is pulled in two destructive directions at once. Early, unpriced breakdowns — staff burnout, thinning soil, eroding trust — are ignored until they become expensive emergencies, while minor annoyances and vanity initiatives capture budgets with no real harm at stake.
 
 Inside organisations, this blindness is structural. In his **Iceberg of Ignorance** study at Calsonic (**Sidney Yoshida**, 1989), only **4%** of frontline problems were known to senior executives and **9%** to middle managers — while **100%** were known to frontline staff.
@@ -35,7 +38,7 @@ The **1× → 2× → 4× → 8×** progression is not an empirical claim that h
 
 Yet any severity scale invites gaming: **what stops every loud faction from claiming its own discomfort is an 8× emergency?** **[3.4.3 Proof-of-Problem](./13-proof-of-problem.md)** answers that exact problem.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Frontline reality is structurally invisible from the top (**Yoshida**, 1989), while uncalibrated noise drowns out real breakdowns.
 > - **The 4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*) give people and institutions a plain-English escalation scale for severity.
 > - Non-linear weighting ensures early discomfort is noticed without letting minor friction crowd out *Dysfunction* or *Demise*.

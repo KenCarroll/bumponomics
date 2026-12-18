@@ -7,6 +7,9 @@ title: "Capability: BUMPSKILLS™"
 
 # <BumpsIcon name="evolve" :size="28" /> Capability: BUMPSKILLS™
 
+> *"Give a man a fish, and you feed him for a day. Teach a man to fish, and you feed him for a lifetime."*
+> — **Traditional proverb**
+
 Every recurring breakdown exposes a deeper choice: either pay outsiders forever to patch the symptoms, or build lasting human capability inside the people living with the situation.
 
 **BUMPSKILLS™** — developed alongside **[the BUMPS® Platform](https://www.bumps.app)** by **Bumpconductor B.V.** — packages the core habits of **BUMPONOMICS®** into structured, reusable problem-transforming skills usable offline, in live groups, or online.
@@ -34,7 +37,7 @@ Real capability rarely grows from passive slide decks or abstract case studies d
 
 Yet neither an online platform nor formal training is required to begin. The final subchapter, **[In Real Life (IRL)](./03-in-real-life.md)**, shows how **BUMPS®** thinking works directly inside everyday thought, conversation, and lived experience.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - **BUMPSKILLS™** turns the **BUMPONOMICS®** operating system into practical, reusable human capabilities across sensemaking, problem qualification, **SPARRING**, and strategy.
 > - Every skill is anchored in real situations and designed to strengthen local autonomy rather than create permanent consultant dependency.
 > - Skills grow iteratively through lived cycles — usable offline, in teams, or paired with **[bumps.app](https://www.bumps.app)**.

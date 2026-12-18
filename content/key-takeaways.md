@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "Key Takeaways — The Book at a Glance"
+title: "Key Points — The Book at a Glance"
 ---
 
-# Key Takeaways — *BUMPONOMICS®* at a Glance
+# Key Points — *BUMPONOMICS®* at a Glance
 
 This companion reference distils the core economic arguments of **BUMPONOMICS®** (*Living Edition v1.0*) across all five Parts — designed for rapid review, teaching, critique, and executive briefings.
 
@@ -48,11 +48,12 @@ This companion reference distils the core economic arguments of **BUMPONOMICS®*
 - **[3.4.1 What's a Problem?](/03-bumponomics/10-what-a-problem-actually-is):** Progress never eliminates problems — it transforms old problems into better ones. Real problems emerge organically from living States-of-Beings, never manufactured to chase demand.
 - **[3.4.2 The 4Ds](/03-bumponomics/12-the-4ds):** Separates genuine, escalating strain (*Discomfort, Disadvantage, Dysfunction, Demise*) from everyday noise.
 - **[3.4.3 Proof-of-Problem](/03-bumponomics/13-proof-of-problem):** Multi-party corroboration and asymmetric friction prevent unilateral lobbying and severity inflation.
+- **[3.4.4 Forming Problems](/03-bumponomics/344-forming-problems):** Balances nine dimensions across *Grounding Reality*, *Shaping the Boundary*, and *Navigating Social Tension* so bias and blame do not derail action.
 - **[3.5.1 The SPARRING Engine](/03-bumponomics/16-the-sparring-engine):** Pairs falsifiable actions with honest early stops at *negligible gains* — never stopping while an affected party remains at *Dysfunction* or *Demise*.
 - **[3.5.2 TRADE-OFFS](/03-bumponomics/17-trade-offs):** Keeps money inside *Resources* and exposes costs shifted across *Self, Others, Shared Systems,* and *Living Ecosystems*.
 - **[3.6.1 The Visual Bump](/03-bumponomics/11-visualising-problems):** Turns the invisible *"elephant in the room"* into a tangible shared boundary object (**Star & Griesemer**, 1989).
-- **[3.6.2 BUMPSCAPES™](/03-bumponomics/14-bumpscapes):** Visualises connected, corroborated problems as a dynamic landscape — optionally scoped by places, Spaces, or shared issues — while protecting local *mētis* (**Scott**, 1998).
-- **[3.6.3 Bumpstrata™](/03-bumponomics/15-bumpstrata):** Traces the historical layers of past **SPARRING** cycles and leftover "solutions" stacked beneath that landscape.
+- **[3.6.2 Problem Landscapes](/03-bumponomics/14-bumpscapes):** Visualises connected, corroborated problems via **BUMPSCAPES™** — layered by places, Spaces, or shared issues — while protecting local *mētis* (**Scott**, 1998).
+- **[3.6.3 Problem Strata](/03-bumponomics/15-bumpstrata):** Traces stacked layers of time, **SPARRING** cycles, and leftover "solutions" via **Bumpstrata™**.
 
 ---
 

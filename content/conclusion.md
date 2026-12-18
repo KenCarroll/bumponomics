@@ -5,6 +5,9 @@ title: "Conclusion"
 
 # Conclusion
 
+> *"The man who has no more problems to solve, is out of the game."*
+> — **Elbert Hubbard** (1856–1915)
+
 We began with a practical, demanding question: **how do we steer economics towards long-term viability so that it works for living systems — and endures for our lifetimes?**
 
 Across five parts, this book traced a self-correcting path from shared lived reality to daily practice:
@@ -38,17 +41,13 @@ For everyday practice — whether in a household, an enterprise, a worker group,
 
 ---
 
-## A Closing Image: Becoming a Conscious Bumpivore
+## Shifting From Man-Made Barriers to Living Progress
 
-In nature, **herbivores** are adapted to eating plants, **carnivores** to meat (*Latin: vorare* — "to devour"), and **omnivores** to both. As a closing metaphor for human agency, **every human being is a Bumpivore by nature** — a *"problem eater"* who derives energy, growth, and vitality from transforming meaningful problems into lasting progress.
+Today, humanity spends most of its finite energy climbing over a growing **mountain range of man-made problems** — self-inflicted friction, broken rules, manufactured outrage, and yesterday's leftover "solutions" that drain wellness rather than nourish growth. By dissolving those man-made barriers, we free ourselves for **nature's own problems** — the genuine, nourishing questions presented to our minds, bodies, and communities by the living world and the universe itself.
 
-In economic life, this marks the next evolution of the **entrepreneur**: moving beyond building perpetual corporations to capture private profit, towards becoming a **conscious Bumpivore** — spotting consequential problems early, rallying a temporary swarm, evolving the problem into a lasting enabler (`+GIVE`), and dispersing cleanly to tackle the next one.
-
-Just like food, **not all problems are healthy**. Today, humanity spends most of its finite energy climbing over a growing **mountain range of man-made problems** — self-inflicted friction, broken rules, manufactured outrage, and yesterday's leftover "solutions" that drain wellness rather than nourish growth. By dissolving those man-made barriers, we free ourselves for **nature's own problems** — the genuine, nourishing questions presented to our minds, bodies, and communities by the living world and the universe itself. There is an endless supply of them; we can only see as far as our current horizon, and every problem we transform widens our view to richer problems beyond it.
-
-Bumpivores therefore take care which problems they cultivate and consume, guided by four plain value inversions:
+There is an endless supply of meaningful problems ahead; we can only see as far as our current horizon, and every obstacle we transform widens our view to richer problems beyond it — guided by four plain priorities:
 * **Being free to grow** *over* being confined to making a living
-* **Addressing our real needs** *over* overindulging manufactured wants
+* **Addressing real human and ecological needs** *over* chasing manufactured demand
 * **Advancing our species and living environment** *over* accumulating isolated private wealth
 * **Collaboration** *over* zero-sum competition
 
@@ -56,7 +55,7 @@ Bumpivores therefore take care which problems they cultivate and consume, guided
 
 ## Where to Go Next
 
-An economic theory is only as useful as what it changes — and what it survives — in practice. Continue into **[Next Steps](/next-steps/index)** for four dedicated paths forward: **[bumps.app](/next-steps/01-bumps-app)**, **[BUMPSKILLS™](/next-steps/02-bumpskills)**, **[In Real Life (IRL)](/next-steps/03-in-real-life)**, and **[Falsifying BUMPONOMICS®](/next-steps/04-falsification)**.
+An economic theory is only as useful as what it changes — and what it survives — in practice. Continue into **[Next Steps](/next-steps/index)** for five dedicated paths forward: **[bumps.app](/next-steps/01-bumps-app)**, **[BUMPSKILLS™](/next-steps/02-bumpskills)**, **[In Real Life (IRL)](/next-steps/03-in-real-life)**, **[Falsifying BUMPONOMICS®](/next-steps/04-falsification)**, and **[Future Research: Patterns in Problems](/next-steps/05-future-research)**.
 
 <div class="conclusion-cta">
 <a class="conclusion-btn conclusion-btn-primary" href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">Explore bumps.app ↗</a>
@@ -64,7 +63,7 @@ An economic theory is only as useful as what it changes — and what it survives
 </div>
 
 ### Challenge, Critique & Collaborate
-**BUMPONOMICS®** is an open, living economic framework published under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Here is an open invitation to readers, practitioners, students, and economists: **apply Proof-of-Problem to economics itself** — test every assumption in this book against reality, share and corroborate real breakdowns in today's economic systems on **[the BUMPS® Platform](https://www.bumps.app)**, and send your sharpest critique or seminar questions via the **[Contact](/connect)** page.
+The **BUMPONOMICS®** method is free for anyone to practise independently without software or fees; the manuscript text itself is published under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) to protect authorial integrity against unapproved commercial repackaging. Here is an open invitation to readers, practitioners, students, and economists: **apply Proof-of-Problem to economics itself** — test every assumption in this book against reality, share and corroborate real breakdowns in today's economic systems on **[the BUMPS® Platform](https://www.bumps.app)**, and send your sharpest critique or seminar questions via the **[Contact](/connect)** page.
 
 ---
 

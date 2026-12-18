@@ -71,6 +71,7 @@ title: "Table of Contents"
 * **[3.4.1 What's a Problem?](./03-bumponomics/10-what-a-problem-actually-is.md):** Real problems vs. optional *"challenges"*, why problems drive economic value, and organic emergence vs. manufactured demand.
 * **[3.4.2 The 4Ds](./03-bumponomics/12-the-4ds.md):** Separating genuine, escalating strain (*Discomfort → Disadvantage → Dysfunction → Demise*) from everyday noise.
 * **[3.4.3 Proof-of-Problem](./03-bumponomics/13-proof-of-problem.md):** Multi-party corroboration and asymmetric friction that stop unilateral lobbying and severity inflation.
+* **[3.4.4 Forming Problems](./03-bumponomics/344-forming-problems.md):** Nine dimensions of naming and framing — grounding experience, bounding clearly, and building common ground without blame or polarisation.
 
 **[3.5 Putting Them in Motion](./03-bumponomics/35-putting-them-in-motion.md)**
 * **[3.5.1 The SPARRING Engine](./03-bumponomics/16-the-sparring-engine.md):** Observed human adaptive behaviour, Actions vs. reusable Solutions, falsifiability, and stopping at *negligible gains*.
@@ -78,8 +79,8 @@ title: "Table of Contents"
 
 **[3.6 Visualising Problems](./03-bumponomics/36-visualising-problems.md)**
 * **[3.6.1 The Visual Bump](./03-bumponomics/11-visualising-problems.md):** Moving a single problem from an invisible *"elephant in the room"* into a tangible shared boundary object (**BUMPS®**).
-* **[3.6.2 BUMPSCAPES™](./03-bumponomics/14-bumpscapes.md):** Visualising the dynamic problematic landscape — optionally scoped by physical places, logical Spaces, organisations, or shared issues — while respecting local *mētis*.
-* **[3.6.3 Bumpstrata™](./03-bumponomics/15-bumpstrata.md):** Tracing the stacked historical layers of past **SPARRING** cycles and leftover "solutions" beneath that landscape.
+* **[3.6.2 Problem Landscapes](./03-bumponomics/14-bumpscapes.md):** Visualising dynamic problem landscapes via **BUMPSCAPES™** — layered across physical places, logical Spaces, organisations, or shared issues — while respecting local *mētis*.
+* **[3.6.3 Problem Strata](./03-bumponomics/15-bumpstrata.md):** Visualising stacked problem layers via **Bumpstrata™** — sliced by time, **SPARRING** cycles, and leftover "solutions".
 
 ---
 
@@ -104,10 +105,11 @@ title: "Table of Contents"
 ---
 
 ### <BumpsIcon name="rules" :size="20" /> [Conclusion](./conclusion.md)
-* Bringing the five parts together, **The Nine Rules of BUMPONOMICS®**, and **Becoming a Conscious Bumpivore**.
+* Bringing the five parts together, **The Nine Rules of BUMPONOMICS®**, and **Shifting From Man-Made Barriers to Living Progress**.
 
 ### <BumpsIcon name="playbook" :size="20" /> [Next Steps](./next-steps/index.md)
 * **[Online: The BUMPS® Platform (`bumps.app`)](./next-steps/01-bumps-app.md):** Practising **BUMPONOMICS®** online at scale — living **BUMPSCAPES™**, corroborated **Proof-of-Problem**, **SPARRING**, **TRADE-OFFS**, and Human Sovereignty with quarantined AI.
 * **[Capability: BUMPSKILLS™](./next-steps/02-bumpskills.md):** Building lasting human problem-transforming skills across sensemaking, **DEBASE**, problem qualification, adaptive **SPARRING**, and strategy.
 * **[In Real Life (IRL): Everyday BUMPS® Thinking](./next-steps/03-in-real-life.md):** Applying **BUMPS®** thinking with zero software — mentally visualising problem landscapes and **Bumpstrata™**, and practising **DEBASE**, **SPARRING**, and **TRADE-OFFS** in live everyday life.
 * **[Falsifying BUMPONOMICS®](./next-steps/04-falsification.md):** Turning **Karl Popper's** falsifiability standard and **Proof-of-Problem** directly onto **BUMPONOMICS®** and **BUMPS®** thinking itself.
+* **[Future Research: Patterns in Problems](./next-steps/05-future-research.md):** Exploring mathematical patterns in problem landscapes, whether the next problem is uncovered or created, and the **Bumpivores** cultural frontier (children's animation & identity beyond *"entrepreneur"*).

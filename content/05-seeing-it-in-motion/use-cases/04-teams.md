@@ -24,6 +24,6 @@ Applying **BUMPS®** thinking inside a working team turns vague alignment ritual
 
 When a team owns the entire enterprise — balancing payroll, customers, and survival every week — the stakes sharpen further in **[5.3.5 Small Business](./05-small-business.md)**.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Corroborated **Proof-of-Problem** protects finite team bandwidth from pet projects and unverified busywork.
 > - Blame-free falsifiable **SPARRING** loops expose broken handoffs early and release team energy once *negligible gains* are reached.

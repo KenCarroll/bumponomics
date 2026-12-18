@@ -8,7 +8,7 @@ title: "Part IV — Strategy"
 > *"The kernel of a strategy contains three elements: a diagnosis, a guiding policy, and coherent action."*
 > — **Richard Rumelt**, *Good Strategy Bad Strategy* (2011)
 
-Part III introduced **BUMPS®** and **BUMPONOMICS®** as a **neutral operating framework**. At its core, that framework is a **Strategy engine** — a disciplined way of deciding **what you want to achieve** and **how you are going to get there** inside a living, shifting world.
+Part III introduced **BUMPS®** and **BUMPONOMICS®** as a **neutral operating framework**. At its core, **BUMPONOMICS®** is **a Strategy for Survival Based on Problem-Transforming Societies** — a disciplined way of deciding **what you want to achieve** and **how you are going to get there** inside a living, shifting world.
 
 Part IV connects **Strategy** directly to **Direction**. It opens by showing why BUMPONOMICS® applies regardless of where you choose to point it (`4.1`), before turning to the decisive question — **what future do we want, and how do we get there?** — and transparently tracing **the author's own strategic Compass** across **+GIVE**, **Human Sovereignty over AI**, **Future Horizons**, and **Societal Implications** (`4.2`).
 

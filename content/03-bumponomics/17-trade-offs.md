@@ -7,6 +7,9 @@ title: "3.5.2 TRADE-OFFS"
 
 # <BumpsIcon name="tradeoffs" :size="28" /> 3.5.2 TRADE-OFFS
 
+> *"The trouble with money is I just don't get it."*
+> — **The author** *(double meaning intended)*
+
 Every choice in life or business has a cost — and money is only **one** of the currencies you spend.
 
 Market prices are fast and useful for trading physical goods, and **BUMPONOMICS®** does not abolish them. The trouble starts when we ask **a single monetary number** to measure things prices cannot see: human health, mental bandwidth, fairness, community trust, and living ecosystems. When those real costs sit off the books, a decision can look profitable on paper while quietly exhausting people and draining the environment.
@@ -61,11 +64,11 @@ flowchart LR
 
 Drawing on **Werner Ulrich's** *Boundary Critique* (1983), checking all four boundaries ends invisible dumping grounds — exposing immediately when a local gain only works by pushing unpriced harm onto neighbours or nature.
 
-When two outcomes genuinely clash (such as urgent housing versus fragile habitat), hard ecological limits and *Demise* risks act as non-negotiable floors; above those floors, open pricing, local Compasses, and fair reciprocity (**Kahneman, Knetsch & Thaler**, 1986; **Axelrod**, 1984) guide the trade-off.
+When two outcomes genuinely clash (such as urgent housing versus fragile habitat), hard ecological limits, *Demise* risks, and **cash-flow solvency** inside `Self` (*Resources*) act as non-negotiable viability floors. **TRADE-OFFS** does not collapse all nine pillars into one artificial shadow price: open market pricing clears fungible `Resources` inside the safe corridor, while non-fungible clashes are settled through explicit local Compass priority rankings and fair reciprocity (**Kahneman, Knetsch & Thaler**, 1986; **Axelrod**, 1984).
 
 With both the **SPARRING** loop and honest **TRADE-OFFS** accounting now standing cleanly on their own, **[3.6 Visualising Problems](./36-visualising-problems.md)** translates the entire model into the visual domain — before **[Part IV — Strategy](../04-possible-directions-and-transition/00-part-4-summary.md)** turns to how different actors steer it strategically.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - **TRADE-OFFS** keeps money inside *Resources* and weighs five finite inputs (**TRADE**) against four living outcomes (**OFFS**).
 > - Checking four boundaries (*Self, Others, Shared Systems, Living Ecosystems*) stops local gains from hiding unpriced bills on outsiders or nature.
 > - Honest trade-off accounting replaces voluntary metric theatre with clear, real-world visibility before scarce energy is spent.

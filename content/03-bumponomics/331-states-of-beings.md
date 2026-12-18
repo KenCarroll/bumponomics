@@ -7,6 +7,9 @@ title: "3.3.1 States-of-Beings"
 
 # <BumpsIcon name="stateOfBeing" :size="28" /> 3.3.1 States-of-Beings
 
+> *"We are built to conquer environment, solve problems, achieve goals, and we find no real satisfaction or happiness in life without obstacles to conquer and goals to achieve."*
+> — **Maxwell Maltz**, *Psycho-Cybernetics* (1960)
+
 Conventional economics treats participants as abstract "consumers" or "labour units" inside a financial ledger. Yet every living organism and human organisation exists first in a real, shifting **State-of-Being** — a lived condition of vitality, safety, dignity, health, strain, or decline.
 
 **States-of-Beings are not problems.** Rather, real problems *impact* States-of-Beings — either threatening them, degrading them, or opening space for them to flourish. Every economic rule, product, or policy ultimately registers on whether living States-of-Beings improve or deteriorate.
@@ -43,7 +46,7 @@ Life endured for over four billion years not because any single organism lived f
 
 Maintaining any living State-of-Being requires a continuous flow of energy and finite mental attention. That brings us to **[3.3.2 Energy and Bandwidth](./332-energy-and-bandwidth.md)**.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Every living participant exists in a real **State-of-Being** shaped by non-negotiable biological, material, and social **Needs**.
 > - **States-of-Beings** are distinct from **Problems**: problems *impact* States-of-Beings, and every economic move ultimately registers on them.
 > - Individual organisms are brief guests inside a 4.2-billion-year living lineage (**LUCA**; **Moody et al.**, 2024), making multi-generational viability essential.

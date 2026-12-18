@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "3.6.2 BUMPSCAPES™"
+title: "3.6.2 Problem Landscapes"
 ---
 
 <BumpsIcon name="bumpscape" eyebrow="Part III · Visualising Problems" />
 
-# <BumpsIcon name="bumpscape" :size="28" /> 3.6.2 BUMPSCAPES™
+# <BumpsIcon name="bumpscape" :size="28" /> 3.6.2 Problem Landscapes
 
 Modern institutions struggle to see how problems actually connect across a real place or organisation. National statistical offices flatten local breakdowns into delayed aggregate averages; smart-city and GIS dashboards capture technical sensor streams without capturing human perspectives or trade-offs; and siloed municipal or corporate plans remain blind to upstream supply chains, neighbouring towns, and shared watersheds.
 
@@ -26,11 +26,11 @@ Mapping **WHO'S R-ARSED** explains why spatial blindness endures:
 
 ---
 
-## Dynamic Problem Landscapes
+## BUMPSCAPES™: Visualising Dynamic Problem Landscapes
 
-Drawing on evolutionary biologist **Sewall Wright's** *fitness landscapes* (1932) and complexity scientist **Stuart Kauffman's** *adjacent possible* (2000), **BUMPONOMICS®** composes corroborated, 4D-weighted problems into living **BUMPSCAPES™** — dynamic, privacy-preserving landscapes that reveal how connected problems interact and shift over time.
+Drawing on evolutionary biologist **Sewall Wright's** *fitness landscapes* (1932) and complexity scientist **Stuart Kauffman's** *adjacent possible* (2000), **BUMPONOMICS®** solves the problem of visualising connected problem landscapes through **BUMPSCAPES™** — dynamic, privacy-preserving landscapes built from corroborated, 4D-weighted problems that reveal how connected strains interact and shift over time.
 
-A **BUMPSCAPE™** may be scoped around a physical place or watershed, a logical **Space** (such as an organisation, a supply chain, or a digital ecosystem), or a cross-cutting issue shared across many locations. Scoping stays flexible because real problems rarely respect tidy administrative borders.
+A **BUMPSCAPE™** can be layered and scoped in different ways depending on what participants need to see — across a physical place or watershed, a logical **Space** (such as an organisation, supply chain, or digital network), a shared domain, or a cross-cutting issue spanning many locations. Scoping stays flexible because real problems rarely respect tidy administrative borders.
 
 When interacting parts produce emergent dynamics — debt spirals, supply-chain bottlenecks, or tragedies of the commons (**Garrett Hardin**, 1968) — seeing the wider topography exposes deceptive local optima (progress traps) before communities or enterprises exhaust themselves climbing dead ends.
 
@@ -51,9 +51,9 @@ When interacting parts produce emergent dynamics — debt spirals, supply-chain 
 > [!NOTE] From the Field — Merging Siloed Technical Domains
 > When a major pan-European operator merged architects from separate video, voice, data, network, and IT domains into one end-to-end group, capable specialists literally could not communicate across boundaries — each domain spoke its own technical vocabulary and ran incompatible ways of working. Only a shared, plain-language focus on the **cross-boundary problems** customers actually experienced bridged those silos without erasing domain expertise.
 
-A **BUMPSCAPE™** shows how problems connect across *space* right now. **[3.6.3 Bumpstrata™](./15-bumpstrata.md)** addresses the complementary visual dimension across *time*: **how yesterday's leftover "solutions" pile up beneath today's stuck situations.**
+A **BUMPSCAPE™** shows how problems connect across *space* right now. **[3.6.3 Problem Strata](./15-bumpstrata.md)** addresses the complementary visual dimension across *time* and stacked layers: **how yesterday's leftover "solutions" pile up beneath today's stuck situations.**
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - **BUMPSCAPES™** visualise connected, corroborated problems as a dynamic landscape — optionally scoped by physical places, logical Spaces, organisations, or shared issues.
 > - Seeing the shared topography bridges siloed disciplines without erasing specialist or local knowledge.
 > - Respecting local *mētis* (**Scott**, 1998) keeps cross-scale landscapes grounded as translators rather than top-down control maps.

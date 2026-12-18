@@ -24,6 +24,6 @@ At the industry and ecosystem scale, **BUMPS®** thinking creates structured spa
 
 Moving from industry ecosystems into public geography opens the Macro layer, starting with **[5.3.8 Local Government](./08-local-government.md)**.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Shared sector **Spaces** let competing firms coopete around common standards, supply resilience, and systemic bottlenecks without eroding healthy market competition.
 > - Joint **Boundaries** and outcome-based procurement dissolve race-to-the-bottom traps that no single enterprise can escape alone.

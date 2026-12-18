@@ -5,6 +5,9 @@ title: "2.2.3 The Solution-Driven World"
 
 # 2.2.3 The Solution-Driven World
 
+> *"We fail more often because we solve the wrong problem than because we get the wrong solution to the right problem."*
+> — **Russell L. Ackoff**, *The Art of Problem Solving* (1978)
+
 Once an economic system draws its boundary inside a finite planet (Chapter 2.2.1) and organises participants into competing firms and households (Chapter 2.2.2), how does it turn raw resources and human effort into market output?
 
 By converting almost every human need, relationship, and breakdown into **products, services, and standalone solutions.**
@@ -61,7 +64,7 @@ Across modern industrial life, the same three patterns appear almost everywhere:
 
 Over time, those standalone products, services, and solution buffers do not sit in isolation — they stack and interlock across decades into deeply coupled **Systems-of-Systems**. That brings us to **[2.2.4 Systems-of-Systems](./06-systems-of-systems.md)**.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Today's economy converts human needs and breakdowns into marketable products and standalone solutions — rewarding recurring fixes more reliably than root transformation.
 > - While standardisation spreads genuine breakthroughs, context-blind mass productisation forces local workarounds that create second-order problems and fresh demand for yet more products and services (**Scott**, 1998; **Illich**, 1973).
 > - Driven by the biological urge to minimise uncertainty (**Friston**, 2010), humanity has stacked rigid **solution buffers** that trade living variety for brittle dependency — making the line between enabling tools and insulating enclosures critical.

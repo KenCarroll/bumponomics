@@ -24,6 +24,6 @@ Seeing work through a **BUMPS®** lens turns career progression from credential-
 
 Stepping up from individual careers into collaborative groups opens the Meso layer, starting with **[5.3.4 Teams](./04-teams.md)**.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Lasting career value tracks real, corroborated problems — not static job descriptions or inflated titles.
 > - A personal **Compass** paired with full **TRADE-OFFS** prevents trading long-term health and dignity for short-term pay rises.

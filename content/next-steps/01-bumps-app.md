@@ -37,7 +37,7 @@ A core guardrail of **BUMPONOMICS®** is that no single company or software tool
 
 Software amplifies coordination, yet tools alone never build human judgement. Next, **[BUMPSKILLS™](./02-bumpskills.md)** explores how people and organisations develop the practical capabilities behind problem transformation.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - **[bumps.app](https://www.bumps.app)** is an optional online Problem Transformation Network built by **Bumpconductor B.V.** for detecting **Trends**, **Patterns**, living **Situations**, and corroborated **Problems** at scale.
 > - It pairs quarantined analytical AI pattern detection with strict **Human Sovereignty** and human-only attestations.
 > - Open exports and zero mandatory lock-in keep the underlying **BUMPONOMICS®** method free to practise anywhere.

@@ -7,6 +7,9 @@ title: "3.6.1 The Visual Bump"
 
 # <BumpsIcon name="problem" :size="28" /> 3.6.1 The Visual Bump
 
+> *"A problem well put is half-solved."*
+> — **John Dewey**, *Logic: The Theory of Inquiry* (1938)
+
 One reason households, boardrooms, and governments struggle to transform serious problems is that problems remain **invisible**. Inside most rooms, a recurring breakdown behaves like an **invisible elephant**: everyone trips over it, nobody can point to it cleanly without sounding like they are attacking a colleague or admitting personal failure, and flat spreadsheets or issue lists strip away its living connections.
 
 Because there is no shared object in the middle of the room, conversations turn personal — people talk *at* each other instead of examining the reality between them.
@@ -33,9 +36,9 @@ Once a single problem becomes visible as terrain, two deeper realities immediate
   <figcaption><strong>A System of Bumps:</strong> pushing down one bump with an isolated fix shifts energy through shared roots — raising a new bump in an overlapping system.</figcaption>
 </figure>
 
-Once a single problem is visible as a **Visual Bump**, the next visual zoom composes many corroborated, 4D-weighted bumps into one living terrain. That brings us to **[3.6.2 BUMPSCAPES™](./14-bumpscapes.md)**.
+Once a single problem is visible as a **Visual Bump**, the next visual zoom composes many corroborated, 4D-weighted bumps into one living terrain. That brings us to **[3.6.2 Problem Landscapes](./14-bumpscapes.md)**.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Visualising a problem as a tangible **Visual Bump** moves it from an invisible *"elephant in the room"* into a shared **boundary object** (**Star & Griesemer**, 1989).
 > - Putting the bump in the middle of the room shifts people from arguing *at* each other to describing the same terrain side-by-side.
 > - No bump stands alone: energy pushed down in one isolated bump travels through shared roots to raise a neighbouring bump.

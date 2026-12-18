@@ -26,7 +26,7 @@ Like accounting, cartography, or game theory, a strategy engine does not pick yo
   <figcaption><strong>One Neutral Strategy Engine, Many Destinations:</strong> regardless of where you choose to go — commercial, competitive, personal, or ecological — the exact same BUMPS® strategic machinery applies.</figcaption>
 </figure>
 
-Because BUMPS® thinking is strictly neutral, **it applies regardless of what you want to achieve or how you plan to get there.** You can use the exact same problem-transformation machinery to build a company, outcompete a rival, bring up a resilient family, develop a region, regenerate a watershed, or even aggressively exploit resources.
+Here an important boundary keeps the theory honest. The **BUMPS® problem-transformation mechanics** (SPARRING, BUMPSCAPES™, WHO'S R-ARSED, and Compasses) are a strictly neutral strategic instrument — **applicable regardless of what you want to achieve or how you plan to get there**, from building a company or outcompeting a rival to raising a family or exploiting resources. **BUMPONOMICS® as an economic theory**, however, is *not* ecologically neutral: its core viability premise requires hard biophysical ceilings (`+GIVE`) as a non-negotiable floor.
 
 Neither is "cheating" the framework. Different actors hold different values, constraints, and horizons — and will legitimately favour different responses inside **R-ARSED** (*Revolve, Absolve, Resolve, Solve, Evolve, Dissolve*):
 
@@ -51,7 +51,7 @@ Everything in **Part III** and this chapter is open, general-purpose strategic m
 
 You do not have to share this destination to use the Strategy engine. Read **[4.2 The Author's Compass](./42-the-authors-compass.md)** as one transparent strategic heading — test it, challenge it, or point the exact same **BUMPONOMICS®** engine in a completely different direction of your own.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - **Strategy** is deciding what you want to achieve and how you will get there — uniting honest diagnosis (**Rumelt**), explicit trade-offs (**Porter**), emergent learning (**Mintzberg**), and clear choices (**Lafley & Martin**).
 > - **BUMPONOMICS® is a neutral Strategy engine:** the exact same machinery applies whether your aim is building a business, outcompeting a rival, raising a family, or regenerating an ecosystem.
 > - Branch **`4.2`** (`4.2.1–4.2.4`) transparently presents **the author's own strategic Compass** — clearly separated from the neutral framework itself.

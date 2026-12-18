@@ -67,7 +67,7 @@ At Week 6, living participants — never an automated dashboard alone — attest
 
 ### How Does This Help a Competitive SME Survive Next Quarter?
 Civic pilots are one thing; commercial survival is another. Picture a **30-person specialist contractor** being underbid by 15% by a rival that cuts corners on safety and defect repair. Waiting for global policy change would bankrupt the firm. Instead, the SME makes two sharp **BUMPONOMICS** moves inside one quarter:
-1. **Cut Internal Dysfunction First (Immediate Cash Flow):** Running a 2-minute weekly **SPARRING** loop with frontline crews exposes recurring scheduling and defect-rework waste — recovering margin internally without squeezing wages.
+1. **Cut Internal Dysfunction First (Immediate Cash Flow):** Running a short weekly **SPARRING** loop with frontline crews exposes recurring scheduling and defect-rework waste — recovering margin internally without squeezing wages.
 2. **Use Visibility as a Competitive Edge (or Surface a Bigger Shared Problem):** The contractor surfaces corroborated **Proof-of-Problem** on real defect costs to buyers and insurers — prompting buyers to write quality and safety **Boundaries** into open tenders, stripping the corner-cutter's hidden cost advantage. Where a bigger shared problem threatens the sector (soaring insurance or common standards), self-interest compels rivals to coopete.
 
 ### One Loop, Every Scale: How Every Action Creates the Next Problem
@@ -83,7 +83,7 @@ Civic pilots are one thing; commercial survival is another. Picture a **30-perso
 > [!NOTE] Real-World End-to-End Case & Live `bumps.app` Walkthrough — Placeholder
 > **To be added:** One verified real-world case study (business, public-sector, or household) accompanied by annotated **[bumps.app](https://www.bumps.app)** screenshots tracing the full arc from Situation and 4Ds corroboration through **SPARRING**, **TRADE-OFFS**, and verified **+GIVE** review.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Every mechanism in BUMPONOMICS connects in a single 6-week loop — from corroborated 4D harm to verified **+GIVE** review.
 > - Pre-agreed falsification triggers stop failed moves early without blame, protecting trust and scarce capital.
 > - Once a problem reaches *Negligible Gains*, the temporary Swarm dissolves cleanly and hands routine stewardship to a durable local charter.

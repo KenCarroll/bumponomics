@@ -39,7 +39,7 @@ The next five chapters examine each of these core components in turn — and sho
 * **[2.2.4 Systems-of-Systems](./06-systems-of-systems.md):** How standalone solutions layer over time into nested holons and tightly coupled Systems-of-Systems.
 * **[2.2.5 The Growth Engine](./07-growth-engine-and-evolutionary-limits.md):** Why wiring all of these parts into an always-on expansion engine runs into diminishing returns and evolutionary limits.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - An economic system is a living feedback loop inside **the Operating Environment**: **Planet → People → Problems → Organisations → Solutions → Planet**.
 > - Every solution modifies the environment it lives in, shaping the next generation of problems.
 > - Chapters `2.3` through `2.7` unpack each component of this loop before turning to economic history (`2.8`–`2.10`).

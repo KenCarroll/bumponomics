@@ -62,7 +62,7 @@ Equally important, **not everyone holds equal power to draw that boundary**:
 
 Seeing the boundary clearly raises the next practical question: **who are the living actors operating across these layers, what incentives pull them apart, and why do their differing perspectives matter?** That brings us to **[2.2.2 Participants](./04-actors-perspectives-and-incentives.md)**.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Every economic system draws a boundary between what is counted inside the financial ledger and what is left unpriced outside it.
 > - Like a **Markov blanket** in living systems, the boundaries of individuals, organisations, and problems are porous sensing-and-acting interfaces — not rigid walls.
 > - The human economy is a nested subsystem of society and the living biosphere — never an independent machine standing outside nature.

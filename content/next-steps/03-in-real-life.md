@@ -35,7 +35,7 @@ Over time, practising **BUMPS®** thinking in real life turns problem transforma
 
 Finally, no economic theory deserves blind faith — **[Falsifying BUMPONOMICS®](./04-falsification.md)** turns the book's own falsifiability standard directly onto **BUMPONOMICS®** and **BUMPS®** thinking itself.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - **BUMPS®** thinking requires zero software: it works immediately in real life as a portable mental lens.
 > - Mentally visualising connected **BUMPSCAPES™** and **Bumpstrata™** reveals root patterns beneath isolated daily frustrations.
 > - Practising **DEBASE**, lightweight **SPARRING**, and honest **TRADE-OFFS** in live conversations protects finite bandwidth and improves real-world judgement across every scale.

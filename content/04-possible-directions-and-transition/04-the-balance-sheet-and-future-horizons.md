@@ -11,7 +11,7 @@ Any honest economic framework tests its own weak spots. Shifting away from narro
 
 ## Three Distinct Funding Pots
 
-If organisations endure only while their problems remain live, tying society's savings to **perpetual corporate equity speculation** creates a trap: firms face relentless pressure to maintain symptoms for recurring revenue rather than dissolve them.
+If organisations endure only while their problems remain live, tying society's savings to **extractive equity speculation** creates a trap: firms face relentless pressure to maintain symptoms for recurring revenue rather than dissolve them. Durable commercial businesses that genuinely serve persistent, evolving customer problems and bear real R&D or working-capital risk still earn fair returns — distinct from rent-seeking built on unresolved strain.
 
 Existing tools solve only half the puzzle. Perpetual stock markets fund upfront infrastructure well yet lock firms into endless growth. Early Social Impact Bonds proved outcome funding works yet struggled with verification overhead. **Advance Market Commitments** (**Michael Kremer & Rachel Glennerster**, *Strong Medicine*, 2004) showed pre-committed payouts can unlock real delivery without permanent subsidies.
 
@@ -42,7 +42,7 @@ Three guardrails keep that marketplace honest:
 Slowing wasteful throughput raises three practical macroeconomic questions navigated through sequenced **SPARRING**:
 
 * **Meaningful Work (*Jobs ≠ Value Creation*):** Redirecting effort freed by automation into care, ecological restoration, and local resilience — backed by portable social security.
-* **Public Budgets & The 4-Year Political Shield:** Paying for prevention hurts this year's budget while savings land years later in another ministry (the *Wrong-Pocket Problem*). **Shared-Savings Funds** repay local budgets inside the same electoral cycle, while cross-party **Trial Budgets** treat stopping a failed pilot early as protecting taxpayers. Under reactive churn, emergency cleanup raises headline GDP while driving **-GIVE**; under outcome-funded dissolution, churn GDP falls while health, fiscal headroom, and **+GIVE** rise.
+* **Public Budgets & The 4-Year Political Shield:** Paying for prevention hurts this year's budget while savings land years later in another ministry (the *Wrong-Pocket Problem*). **Shared-Savings Funds** repay local budgets inside the same electoral cycle, while capped, sunsetted cross-party **Trial Budgets** insulate leaders from career-ending megaproject scandals by bounding cost upfront. As wasteful churn falls, gradually shifting tax incidence from productive labour toward resource depletion, land-value capture, and unpriced spillovers bridges public revenue cleanly while **+GIVE** rises.
 * **Keeping Credit Stable:** Because bank money is created as interest-bearing debt, abrupt contraction can trigger debt spirals (**Irving Fisher**, 1933; **Hyman Minsky**, 1986). Safe transition requires automatic budget buffers, public-purpose lending, and shared border rules.
 
 ---
@@ -54,7 +54,7 @@ Slowing wasteful throughput raises three practical macroeconomic questions navig
 
 With those financial and political guardrails on the table, **[4.2.4 Societal Implications](./05-societal-implications-pestel.md)** traces how this direction reshapes Political, Economic, Social, Technological, Environmental, and Legal reality.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - **Three distinct funding pots** protect 2045 pensions and long-term infrastructure via Stewardship Bonds and Outcome Funds while isolating **Marketplace of Problems** risk.
 > - **Social boundaries** (**Polanyi**) keep kinship and core care outside cash bounties, while rewarding early action defeats Cobra-Effect gaming.
 > - **Shared-Savings Funds** and cross-party trial budgets give elected leaders a viable shield inside a 4-year election cycle.

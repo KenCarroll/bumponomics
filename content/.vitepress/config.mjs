@@ -101,7 +101,8 @@ function buildBookSidebar(contentRoot) {
           items: [
             d('03-bumponomics/10-what-a-problem-actually-is'),
             d('03-bumponomics/12-the-4ds'),
-            d('03-bumponomics/13-proof-of-problem')
+            d('03-bumponomics/13-proof-of-problem'),
+            d('03-bumponomics/344-forming-problems')
           ]
         },
         {
@@ -182,7 +183,8 @@ function buildBookSidebar(contentRoot) {
         d('next-steps/01-bumps-app'),
         d('next-steps/02-bumpskills'),
         d('next-steps/03-in-real-life'),
-        d('next-steps/04-falsification')
+        d('next-steps/04-falsification'),
+        d('next-steps/05-future-research')
       ]
     }
   ]

@@ -26,6 +26,6 @@ Bringing **BUMPS®** thinking to the kitchen table replaces silent frustration w
 
 Alongside home life, most adults spend a large share of their finite energy navigating work and livelihood — explored next in **[5.3.3 Career Progression](./03-career-progression.md)**.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Families span multiple lifecycles and perspectives; **DEBASE** turns household friction into shared understanding without forcing identical viewpoints.
 > - Counting *Time, Attention, Energy,* and *Fairness* alongside money stops unpaid care from quietly breaking one family member.

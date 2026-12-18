@@ -24,6 +24,6 @@ At corporate scale, **BUMPS®** thinking restores live sensing and cuts structur
 
 Many of a corporation's hardest breakdowns, however, sit outside its own walls — spanning entire value chains in **[5.3.7 Industries and Sectors](./07-industries-and-sectors.md)**.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Corporations suffer from sensory distance and accumulated **Bumpstrata™**; corroborated **BUMPSCAPES™** expose real frontline *Dysfunction* before churn or crises spike.
 > - Pairing **WHO'S R-ARSED** with temporary problem-bound **Swarms** cuts cross-silo drag without endless restructures.

@@ -9,7 +9,10 @@ title: "Introduction"
 
 This book was not written only for economists — and it is **not a coaching or self-help manual**. **It was written for everyone**: individuals and families, business owners and leaders, working professionals, carers, students, community organisers, and policymakers alike.
 
-Its purpose is straightforward: **to change your life by equipping you with the awareness needed to navigate complex adaptive situations.** Rather than prescribing recipes or slogans, it gives you a sharper, more honest way of seeing the real obstacles in front of you — strengthening your ability to transform them, improve your **State-of-Being**, and create genuine progress steered by your own **agency and direction**.
+Its purpose is straightforward: **to change how you see and navigate complex adaptive situations** — equipping you with practical awareness rather than recipes or slogans. In plain English, the idea is simple: an economy should be judged by whether everyday life is getting better for people, communities, and the living world. Instead of blaming individuals or bolting on quick-fix products and fines, the people affected corroborate the real problem, test a small reversible move, and stop once extra effort stops paying off.
+
+> [!IMPORTANT] The BUMPS® Philosophy
+> *We are each unique and valuable to our species. We advance by overcoming common obstacles that limit our progress. Often these can only be addressed together. As our horizon expands, we discover an endless supply of ever more complex problems.*
 
 ---
 
@@ -19,13 +22,13 @@ Today's dominant economic system serves its own expansion — measured primarily
 
 That leaves a practical, demanding question: **how do we steer economics towards long-term viability so that it works for living systems — and endures for our lifetimes?**
 
-**BUMPONOMICS®** is both **a new direction for economics** and a **pragmatic playbook for real change**, beginning from a simpler, more demanding premise:
+**BUMPONOMICS®** is **a Strategy for Survival Based on Problem-Transforming Societies** — both a new direction for economics and a pragmatic playbook for real change. Just as *economics* combines the Greek *oikos* (household) with *-nomics* (*nomos*, the rules of a discipline), **BUMPONOMICS®** names the working rules of transforming meaningful problems, beginning from a simpler, more demanding premise:
 
 > **An economic system must be aligned with our individual and collective States-of-Beings — including the States-of-Beings of our operating environment.**
 
 Though framed through an economic lens — because economics is today's master operating system — **BUMPONOMICS** is fundamentally a **transdisciplinary approach to problem-transforming problematic situations**: moving beyond narrow *"solving"* towards continuously transforming stuck situations into better, more viable ones.
 
-Once economics starts from that alignment, long-term progress means **expanding our collective operating environment** — increasing the real options, resilience, and living variety available to humanity and the world we inhabit (**GIVE** — *Gross Increased Variety of Environment*). And unlike purely academic manifestos, this playbook is already being translated into a working Problem Transformation Network (social network) on **[the BUMPS® Platform](https://www.bumps.app)**, where real-world cases can be mapped, corroborated, and transformed collaboratively.
+Once economics starts from that alignment, long-term progress means **expanding our collective operating environment** — increasing the real options, resilience, and living variety available to humanity and the world we inhabit (**GIVE** — *Gross Increased Variety of Environment*). And unlike purely academic manifestos, this playbook is actively being built and piloted as a Problem Transformation Network on **[the BUMPS® Platform](https://www.bumps.app)**, where real-world cases can be mapped, corroborated, and transformed collaboratively.
 
 ---
 
@@ -111,11 +114,11 @@ To keep **BUMPONOMICS** honest and testable against reality, each of Part I's fi
 
 | Part I Macro Problem *(Node)* | Targeted BUMPONOMICS® Action *(Edge)* | Falsifiable Review Signal *(What Would Prove Us Wrong)* |
 | :--- | :--- | :--- |
-| **1. Ecological Breach** | **TRADE-OFFS** ecological floors (`3.16`) + **+GIVE** two-part check (`4.2`) | Local pilots expand activity while continuing to deplete nature or push damage onto other regions. |
-| **2. Human Bandwidth & Burnout** | **4Ds & Proof-of-Problem** (`3.13`–`3.14`) + **Negligible Gains** stopping rule (`3.15`) | Frontline participants burn out from reporting overhead or abandon the loop within 90 days. |
-| **3. Financialisation & Debt Treadmill** | **Problem-Bound Organisations** (`3.9`) + **Three Funding Pots & Problem Marketplace** (`4.4`) | Outcome-funded pilots fail to attract capital or trigger Cobra-Effect problem gaming. |
-| **4. Cognitive Automation & AI** | **Human Sovereignty & Large Living Networks** (`4.3`) | Formally sovereign humans systematically rubber-stamp AI drafts under everyday workloads. |
-| **5. Global Commons Paralysis** | **BUMPSCAPES™ & Bumpstrata™** (`3.4`–`3.5`) + **Ways of Organising & Theory of Change** (`3.10`, `3.17`) | Cross-boundary pilots stall in vetocracy or fail to shift incumbent behaviour even when problems are visible. |
+| **1. Ecological Breach** | **TRADE-OFFS** ecological floors (`3.5.2`) + **+GIVE** two-part check (`4.2.1`) | Local pilots expand activity while continuing to deplete nature or push damage onto other regions. |
+| **2. Human Bandwidth & Burnout** | **4Ds & Proof-of-Problem** (`3.4.2`–`3.4.3`) + **Negligible Gains** stopping rule (`3.5.1`) | Frontline participants burn out from reporting overhead or abandon the loop within 90 days. |
+| **3. Financialisation & Debt Treadmill** | **Problem-Bound Organisations** (`3.3.5`) + **Three Funding Pots & Problem Marketplace** (`4.2.3`) | Outcome-funded pilots fail to attract capital or trigger Cobra-Effect problem gaming. |
+| **4. Cognitive Automation & AI** | **Human Sovereignty & Large Living Networks** (`4.2.2`) | Formally sovereign humans systematically rubber-stamp AI drafts under everyday workloads. |
+| **5. Global Commons Paralysis** | **BUMPSCAPES™ & Bumpstrata™** (`3.6.2`–`3.6.3`) + **Ways of Organising & Adoption** (`3.3.5`, `5.2`) | Cross-boundary pilots stall in vetocracy or fail to shift incumbent behaviour even when problems are visible. |
 
 > [!NOTE] Living 2D/3D Directed Graph — Coming Soon
 > Once the full multi-chapter book graph is ingested into **[the BUMPS Platform](https://www.bumps.app)**, interactive 2D/3D directed **BUMPSCAPE™** views of *BUMPONOMICS®* will be published in a dedicated companion Appendix.

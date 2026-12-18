@@ -26,6 +26,6 @@ Because **BUMPONOMICS®** is a neutral **Strategy** engine (Chapter 4.1), a smal
 
 As organisations grow past Dunbar's human-scale threshold (~150 people), a completely new layer of structural drag appears — examined next in **[5.3.6 Corporations](./06-corporations.md)**.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Small businesses gain immediate commercial leverage by focusing scarce cash strictly on corroborated **4D** customer and operational problems.
 > - Lightweight **SPARRING** and honest **TRADE-OFFS** recover margin internally without burning out founders or staff.

@@ -1,19 +1,19 @@
 ---
 layout: doc
-title: "3.6.3 Bumpstrata™"
+title: "3.6.3 Problem Strata"
 ---
 
 <BumpsIcon name="bumpscape" eyebrow="Part III · Visualising Problems" />
 
-# <BumpsIcon name="bumpstrata" :size="28" /> 3.6.3 Bumpstrata™
+# <BumpsIcon name="bumpstrata" :size="28" /> 3.6.3 Problem Strata
 
 A snapshot of a problem landscape today never tells the whole story. Households, businesses, and governments routinely inherit tangled regulations, legacy IT systems, brittle supply chains, and entrenched habits without remembering *which old problem* they were originally built to answer. Because institutions lose track of their own history, they keep piling new fixes on top of yesterday's leftover "solution buffers" (Chapter 2.2.3) — compounding complexity without ever dissolving the original root.
 
 ---
 
-## Reading the Layers of Time: Bumpstrata™
+## Bumpstrata™: Visualising Stacked Problem Layers
 
-Just as geological *strata* (plural of *stratum*) record how physical landscapes formed over millennia, **Bumpstrata™** represents the distinct, repeating historical layers of **SPARRING** — *Situations → Problems → Actions (including actions that generate Solutions) → Results → Review & Reflection* — stacked continuously across Micro, Meso, and Macro scales.
+Just as geological *strata* (plural of *stratum*) record how physical landscapes formed over millennia, **BUMPONOMICS®** solves the problem of visualising stacked problem history through **Bumpstrata™**. Strata can be layered in different ways — by **time** (historical epochs), by **SPARRING** layers (*Situations → Problems → Actions → Solutions → Results → Reviews*), or by institutional layers across Micro, Meso, and Macro scales.
 
 Think of it like **MPEG motion video** rendered as **vertical 3D planes over time**:
 * **Keyframes (*I-Frames*):** Periodic complete snapshots of a place's problem landscape at a pivotal moment.
@@ -31,7 +31,7 @@ Making **Bumpstrata™** visible changes how organisations and societies deal wi
 
 With the full **BUMPONOMICS®** framework and its visual domain now complete, **[Part IV — Strategy](../04-possible-directions-and-transition/00-part-4-summary.md)** turns from neutral machinery to strategy and direction: **what do you want to achieve, and how will you get there?**
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - **Bumpstrata™** traces the stacked historical layers of situations, problems, actions, and leftover solutions beneath any place.
 > - Like MPEG keyframes and motion vectors over time, it reveals which past "solutions" created today's stuck situations.
 > - Making historical strata visible stops institutions from repeating dead ends or defending rules whose original problems have long vanished.

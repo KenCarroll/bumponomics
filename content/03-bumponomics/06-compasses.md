@@ -7,6 +7,9 @@ title: "3.3.4 Agency"
 
 # <BumpsIcon name="compass" :size="28" /> 3.3.4 Agency
 
+> *"We are continually faced by great opportunities brilliantly disguised as insoluble problems."*
+> — **John W. Gardner** (1965)
+
 Once living participants surface how they make sense of a situation (Chapter 3.3.3), the next defining characteristic comes into play: **Agency** — driven by **Purpose**. Living beings do not merely react mechanically to stimuli; they carry care, meaning, and intentional aims that turn aimless change into **Progress** (Chapter 3.1).
 
 Running on finite energy and bandwidth (Chapter 3.3.2) inside a shifting fitness landscape, how do participants exercise that agency without burning out or getting trapped?
@@ -46,7 +49,7 @@ Just like double-entry accounting or cartography, BUMPS® does not dictate where
 
 Yet individual agency rarely operates alone — humans survive, contest power, and act at scale inside groups. **[3.3.5 Ways of Organising](./09-polycentric-governance.md)** examines how relationships between participants produce emergent swarms, social power dynamics, and polycentric coordination across scales.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - A **Compass** (*Direction, Anti-Direction, Non-Negotiable Boundaries*) enables coherent navigation under uncertainty without rigid five-year plans.
 > - Because every participant authors their own Compass, **BUMPS® is a neutral framework** — usable across very different goals and worldviews.
 > - Where power is unequal, Compasses depend on collective voice to keep safety and ethical boundaries real.

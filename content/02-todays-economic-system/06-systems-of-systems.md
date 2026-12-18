@@ -58,7 +58,7 @@ Now, with the rapid rise of **artificial intelligence**, something unprecedented
 
 When a finite planet, competing organisations, and deeply layered **Systems-of-Systems** are all wired into an always-on expansion mandate, the entire stack collides with hard physical and evolutionary ceilings. That brings us to **[2.2.5 The Growth Engine](./07-growth-engine-and-evolutionary-limits.md)**.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Standalone products and solutions layer over time into nested **holons** (**Koestler**, 1967) and independently managed **Systems-of-Systems** (**Maier**, 1998), helping tame our environment and reduce uncertainty.
 > - Layered systems make **emergence** (**Anderson**, 1972), **feedback loops** (**Meadows**, 2008), and **tight coupling** (**Perrow**, 1984) visible — yet inanimate systems have no biological agency to evolve on their own, while AI now adds unfamiliar emergent behaviours without living stakes.
 > - Next, **Chapter 2.2.5** examines what happens when this tightly coupled stack is driven by an always-on **Growth Engine**.

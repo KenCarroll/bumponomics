@@ -5,6 +5,9 @@ title: "1.1 Everyday Life (Micro)"
 
 # 1.1 Everyday Life (Micro)
 
+> *"The ultimate goal of economics is to improve the living conditions of people in their everyday life."*
+> — **Paul Samuelson**, *Economics*
+
 Start with everyday life — whether someone is raising children, studying, caring for ageing parents, retired, living with illness or disability, looking for work, or earning a wage. Across every stage of life, real problems show up long before anyone opens a newspaper or reads an economic forecast.
 
 <figure class="editorial-figure">
@@ -35,7 +38,7 @@ What stands out at the personal layer is how little of this strain is purely ind
 
 People rarely suffer because they forgot to work harder. More often, personal and household life absorbs the downstream fallout of how organisations and wider societies are structured. Looking next at **[1.2 Organisations (Meso)](./02-organisational-and-business-problems.md)** reveals that the people running institutions face a remarkably parallel set of recurring breakdowns.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - Everyday personal and household problems — essentials, caregiving, health, rest, and finite mental bandwidth — affect everyone regardless of employment status.
 > - Persistent scarcity of time, money, or security directly consumes human cognitive bandwidth (**Mullainathan & Shafir**, 2013).
 > - Much of the strain felt at home is not individual failure, but downstream pressure transmitted from wider organisational and societal systems.

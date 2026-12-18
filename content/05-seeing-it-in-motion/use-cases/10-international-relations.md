@@ -26,6 +26,6 @@ Even among strategic rivals, **BUMPS®** thinking offers a pragmatic, non-ideolo
 
 With all ten everyday arenas across Micro, Meso, and Macro now mapped, **[Conclusion & Next Steps](/conclusion)** distils the book into the Nine Rules of BUMPONOMICS® and four clear ways forward.
 
-> [!IMPORTANT] Key Takeaways
+> [!IMPORTANT] Key Points
 > - **BUMPS®** thinking enables pragmatic cross-border coordination around concrete, corroborated shared problems without requiring ideological agreement.
 > - Combining **DEBASE**, transparent **TRADE-OFFS**, and verifiable incremental **SPARRING** moves reduces zero-sum deadlock between competing states.
