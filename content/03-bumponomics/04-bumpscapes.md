@@ -32,9 +32,11 @@ Drawing on evolutionary biologist **Sewall Wright's** *fitness landscapes* (1932
 
 When interacting parts produce emergent dynamics — debt spirals, supply-chain bottlenecks, or tragedies of the commons (**Garrett Hardin**, 1968) — seeing the wider topography exposes deceptive local optima (progress traps) before communities or enterprises exhaust themselves climbing dead ends.
 
+<DynamicLandscape />
+
 <figure class="editorial-figure">
-  <img src="/images/bumpscape-ecosystem.jpg" alt="Editorial illustration of a Living BUMPSCAPE showing an interconnected topographic problem terrain surrounded by diverse human roles: Seekers, Communicators, Connectors, Carers, Solvers, Domain Experts, Monitors, Funders, and Visionaries." loading="lazy" />
-  <figcaption>A living <strong>BUMPSCAPE</strong>: diverse participants view different slices of the same interconnected terrain — turning fragmented perspectives into shared situational awareness.</figcaption>
+  <img src="/images/bumpscape-ecosystem.jpg" alt="Editorial illustration of a Living BUMPSCAPE showing an interconnected topographic problem terrain surrounded by diverse human roles: Sufferers, Communicators, Connectors, Carers, Solvers, Domain Experts, Monitors, Funders, and Visionaries." loading="lazy" />
+  <figcaption>A <strong>BUMPSCAPE</strong> viewed through today's human economy: <strong>Sufferers</strong> anchor real demand while familiar institutional roles (Funders, Monitors, Solvers, Domain Experts) view different slices of the same terrain. In living nature, formal roles like "Funders" do not exist — organisms sense, adapt, and co-evolve directly around real conditions.</figcaption>
 </figure>
 
 **Protecting Local Know-How & Culture:** Political scientist **James C. Scott** (*Seeing Like a State*, 1998) warned that top-down maps fail when they crush *mētis* — practical, spoken, local know-how. A **BUMPSCAPE™** therefore acts only as a translator between scales, never replacing local know-how, oral rules, or kinship and gift traditions inside their own community.

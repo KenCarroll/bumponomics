@@ -1,23 +1,11 @@
 ---
 layout: doc
-title: "3.17 The BUMPS Theory of Change"
+title: "3.17 Breaking Lock-In"
 ---
 
-# 3.17 The BUMPS Theory of Change
+# 3.17 Breaking Lock-In
 
-With Conditions for Progress (`3.1`), **Places** (`3.2–3.5`), **Participants** (`3.6–3.10`), **Problems** (`3.11–3.13`), **SPARRING** (`3.14`), and **TRADE-OFFS** (`3.15`) now on the table, one decisive question remains: **how does real change actually happen inside a complex economy?**
-
-To transform any complex system — **including an economic system** — you cannot simply repaint its institutions or issue slogans from the outside; **change happens by working directly with its problems.**
-
----
-
-## Three Core Truths of How Change Happens
-
-At its core, the **BUMPS Theory of Change** rests on three plain truths:
-
-1. **Real problems are the necessary conditions that drive change.** People and institutions rarely move for abstract ideals or top-down blueprints, but they do move when a live problem creates genuine pull or push.
-2. **Micro actions compound into observable macro movements.** Much like birds in a flock turning together without a central commander (**Craig Reynolds**, *Flocks, Herds, and Schools*, 1987), local, falsifiable moves aligned around shared signals build the momentum that reshapes wider systems.
-3. **Competing sides let go of smaller rivalries when a larger, genuinely meaningful shared problem comes into view.** As social psychologist **Muzafer Sherif** (*Intergroup Conflict and Cooperation*, 1961) demonstrated in the Robbers Cave experiment, rival groups quickly collaborate when facing a genuine common threat neither can transform alone — whereas manufactured problems fail because actors neither find them meaningful nor trust them.
+Chapter 3.1 opened Part III with a **Theory of Progress** (*change with purpose*) and the three truths of how systems move. With **Places** (`3.2–3.5`), **Participants** (`3.6–3.10`), **Problems** (`3.11–3.14`), **SPARRING** (`3.15`), and **TRADE-OFFS** (`3.16`) now on the table, one decisive operational question remains: **how do those pieces actually break entrenched economic lock-in without rigid top-down blueprints?**
 
 ---
 
@@ -48,15 +36,15 @@ flowchart LR
 * A commercial enterprise may consistently choose **Solve** — engineering sharper products and services inside today's market economy.
 * A policy coalition or community facing broken rules or chronic **solutionism** (**Evgeny Morozov**, 2013) may choose **Dissolve** or **Evolve** — redrawing accounting boundaries or turning constraints into capabilities instead of bolting on permanent scaffolding.
 
-Which direction *you* point the framework toward is a choice of Compass — explored explicitly in **[Chapter 4.1 — Possible Directions](../04-possible-directions-and-transition/01-possible-directions.md)**.
+Which direction *you* point the framework toward is a choice of Compass — explored explicitly in **[4.1 Possible Directions](../04-possible-directions-and-transition/01-possible-directions.md)**.
 
 ---
 
 ## Completing the Neutral Framework
 
-With all three factors of Conditions for Progress (**Places**, **Participants**, and **Problems**) and their dynamic interaction (**SPARRING**, **TRADE-OFFS**, and the **BUMPS Theory of Change**) now built from the ground up, **[Part IV — Now You Decide Our Future](../04-possible-directions-and-transition/00-part-4-summary.md)** turns to the decisive question: **where can different actors point this neutral framework — and what happens when we follow one specific direction all the way through?**
+With our **Theory of Progress** (`3.1`), all three factors (**Places**, **Participants**, and **Problems**), and their dynamic interaction (**SPARRING**, **TRADE-OFFS**, and **Breaking Lock-In**) now built from the ground up, **[Part IV — Now You Decide Our Future](../04-possible-directions-and-transition/00-part-4-summary.md)** turns to the decisive question: **where can different actors point this neutral framework — and what happens when we follow one specific direction all the way through?**
 
 > [!IMPORTANT] Key Takeaways
-> - Real problems are the necessary conditions that drive change; micro actions compound into macro movements like birds in a flock (**Reynolds**, 1987); and genuinely meaningful shared problems unite competing sides (**Sherif**, 1961).
-> - Like Snowden's *Vector Theory of Change*, BUMPS® steers from present reality using clear vectors and small, falsifiable moves rather than rigid end-state blueprints.
-> - **BUMPS® is a neutral framework:** it makes all six **R-ARSED** responses visible without forcing *Dissolve* over *Solve* — where to point the Compass is always the participant's choice.
+> - Better ideas alone rarely break entrenched network lock-in (**Arthur**, 1994); like Snowden's *Vector Theory of Change*, BUMPS® steers from present reality through small, falsifiable moves that compound from Micro to Macro.
+> - **BUMPS® is a neutral framework:** it puts all six **R-ARSED** responses on the table without forcing *Dissolve* over *Solve* — where to point the Compass is always the participant's choice.
+> - **Part IV** now separates this neutral operating engine from the author's own chosen direction of travel.

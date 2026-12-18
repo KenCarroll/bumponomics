@@ -1,5 +1,5 @@
 <script setup>
-import { ref, onMounted, onUnmounted } from 'vue'
+import { ref, computed, onMounted, onUnmounted } from 'vue'
 import { useData } from 'vitepress'
 
 const { isDark } = useData()
@@ -280,9 +280,12 @@ function togglePlay() {
   isPlaying.value = !isPlaying.value
 }
 
-function toggleMode() {
-  multiMode.value = !multiMode.value
-}
+const modeValue = computed({
+  get: () => (multiMode.value ? 'multi' : 'single'),
+  set: (val) => {
+    multiMode.value = val === 'multi'
+  }
+})
 
 function handleCanvasClick(e) {
   const canvas = canvasRef.value
@@ -336,9 +339,10 @@ onUnmounted(() => {
         <div class="dl-status">{{ phaseLabel }}</div>
       </div>
       <div class="dl-controls">
-        <button type="button" class="dl-btn" @click="toggleMode" title="Switch between 3+ simultaneous bumps and 1 shifting bump">
-          {{ multiMode ? '3+ Bumps' : '1 Bump' }}
-        </button>
+        <select v-model="modeValue" class="dl-select" aria-label="Landscape mode" title="Choose simulation mode">
+          <option value="multi">Mode: Multi-Bump (3+)</option>
+          <option value="single">Mode: Single Bump (1)</option>
+        </select>
         <button type="button" class="dl-btn" @click="togglePlay">
           {{ isPlaying ? 'Pause' : 'Play' }}
         </button>
@@ -402,7 +406,8 @@ onUnmounted(() => {
   flex-shrink: 0;
 }
 
-.dl-btn {
+.dl-btn,
+.dl-select {
   padding: 5px 12px;
   border-radius: 999px;
   border: 1px solid var(--vp-c-divider);
@@ -415,9 +420,16 @@ onUnmounted(() => {
   transition: border-color 0.2s, color 0.2s;
 }
 
-.dl-btn:hover {
+.dl-select {
+  padding-right: 10px;
+}
+
+.dl-btn:hover,
+.dl-select:hover,
+.dl-select:focus-visible {
   border-color: var(--vp-c-brand-1);
   color: var(--vp-c-brand-1);
+  outline: none;
 }
 
 .dl-canvas-wrap {

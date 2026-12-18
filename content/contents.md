@@ -49,8 +49,8 @@ title: "Table of Contents"
 ### <BumpsIcon name="sparring" :size="20" /> [Part III — BUMPONOMICS®](./03-bumponomics/00-part-3-summary.md)
 *Unfolding directly from Conditions for Progress: `Progress(±) = f(Places, Participants, Problems)` — one problematic situation, one concept per chapter.*
 
-**The Conditions**
-* **[3.1 Conditions for Progress](./03-bumponomics/01-conditions-for-progress.md):** Grounding progress in real Places, Participants, and Problems rather than abstract national averages.
+**The Theory**
+* **[3.1 A Theory of Progress](./03-bumponomics/01-conditions-for-progress.md):** Why *change* alone is not enough — a **Theory of Progress** (*change with purpose*) grounded in real Places, Participants, and Problems.
 
 **Factor 1 — Places**
 * **[3.2 Situations](./03-bumponomics/02-spaces-situations-and-parts.md):** Drawing workable **Spaces**, reading **Situations, Trends & Events**, and identifying real **Parts**.
@@ -74,7 +74,7 @@ title: "Table of Contents"
 **The Function `f(...)` — How They Interact**
 * **[3.15 The SPARRING Engine](./03-bumponomics/15-the-sparring-engine.md):** Observed human adaptive behaviour, Actions vs. reusable Solutions, falsifiability, and stopping at *negligible gains*.
 * **[3.16 TRADE-OFFS](./03-bumponomics/16-trade-offs.md):** Pairing five finite inputs (**TRADE**) against four living systemic outcomes (**OFFS**) across *Self, Others, Shared Systems,* and *Living Ecosystems*.
-* **[3.17 The BUMPS Theory of Change](./03-bumponomics/17-bumps-theory-of-change.md):** Real problems as necessary conditions, micro-to-macro flocking, and higher-order shared problems uniting competing sides.
+* **[3.17 Breaking Lock-In](./03-bumponomics/17-bumps-theory-of-change.md):** Navigating network lock-in without rigid blueprints, choosing among all six R-ARSED responses, and handing the Compass to Part IV.
 
 ---
 

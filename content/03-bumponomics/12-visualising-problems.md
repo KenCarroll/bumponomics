@@ -13,7 +13,7 @@ Because there is no shared object in the middle of the room, conversations turn 
 
 ## The Visual Bump as a Shared Boundary Object
 
-**Visualising a problem as a tangible abstraction — a *Visual Bump* — opens the door to a whole new way of thinking.**
+**Visualising a problem as a tangible abstraction — a *Visual Bump* — opens the door to a whole new way of thinking.** That is where the name **BUMPS®** comes from: **BUMPS Big Unsolved Meaningful Problems worth Solving™** and **Big UnTransformed Meaningful Problematic Situations™**.
 
 Instead of hiding mindsets underwater inside a passive pyramid (like the conventional Systems Iceberg), a **Visual Bump** brings the problem into the open as a living piece of terrain. Acting as a shared **boundary object** (**Susan Leigh Star & James R. Griesemer**, 1989), putting an abstract visual bump in the middle of the room immediately changes the posture of the conversation — shifting people from talking *at* each other to standing side-by-side describing the same landscape.
 

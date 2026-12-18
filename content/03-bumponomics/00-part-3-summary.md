@@ -7,20 +7,27 @@ title: "Part III — BUMPONOMICS®"
 
 # Part III — BUMPONOMICS®
 
-Part I established our common ground across personal (Micro), organisational (Meso), and societal (Macro) life. Part II mapped the moving parts of today's economic system, layered seventeen economic schools, five technological revolutions, and eight historical national turnarounds, and closed with an idealised design anchored in **eight scale-free guiding principles**: **Work Across Every Scale**, **Improve the Operating Environment**, **Improve Participants**, **Create Better Problems**, **Make Problems Visible**, **Organise Around Problems**, **Produce Better Results**, and **Be Self-Improving**.
+Part I established our common ground across personal (Micro), organisational (Meso), and societal (Macro) life. Part II mapped the moving parts of today's economic system, layered seventeen economic schools, five technological revolutions, and eight historical national turnarounds, and closed with an idealised design anchored in **nine scale-free guiding principles**: **Work Across Every Scale**, **Improve the Operating Environment**, **Improve Participants**, **Create Better Problems**, **Make Problems Visible**, **Organise Around Problems**, **Produce Better Results**, **Be Self-Improving**, and **Stay Falsifiable**.
 
-In Part III, we use those eight guiding principles as the foundation for developing **BUMPONOMICS®**, built upon **BUMPS®** thinking — standing for **BUMPS Big Unsolved Meaningful Problems worth Solving™** and **Big UnTransformed Meaningful Problematic Situations™**.
+In Part III, we use those nine guiding principles as the foundation for developing **BUMPONOMICS®** from the ground up.
 
-Every concept in this Part exists for one reason: **it is a direct response to a specific problematic situation.** Rather than presenting an arbitrary list of tools, Part III unfolds directly from **Conditions for Progress**:
+Rather than inventing a spare planet or a different human species, Part III focuses on **assembling the exact same core variables from Chapter 2.10 in better ways**:
 
-$$\text{Progress}(\pm) = f(\text{Places},\ \text{Participants},\ \text{Problems})$$
+* **Places:** the Geosphere and logical **Spaces** where reality unfolds.
+* **Participants:** living **Organisms** (human and non-human) and **Organisations**.
+* **Problems:** the real gaps and breakdowns that compel action.
+* **Actions:** the concrete moves participants and organisations take.
+* **Results:** the real-world outputs and changes in living States-of-Beings those actions produce.
+* **Feedback:** the learning loops that observe outcomes and adapt the rules over time.
+
+Before assembling those parts, however, we need to set a clear foundation: **how and why does real progress happen in the first place — what is our Theory of Change?** That is where **[3.1 A Theory of Progress](./01-conditions-for-progress.md)** begins, before each chapter unfolds step by step across every factor:
 
 ---
 
 ## How Part III Unfolds
 
-### The Conditions
-* **[3.1 Conditions for Progress](./01-conditions-for-progress.md):** Grounding progress in real Places, Participants, and Problems instead of abstract national averages.
+### The Theory
+* **[3.1 A Theory of Progress](./01-conditions-for-progress.md):** Why *change* alone is not enough — introducing a **Theory of Progress** (*change with purpose*) and the real-world conditions that drive it.
 
 ### Factor 1 — Places *(Where reality unfolds)*
 * **[3.2 Situations](./02-spaces-situations-and-parts.md):** Drawing workable boundaries around living contexts shaped by Trends and Events.
@@ -41,7 +48,7 @@ $$\text{Progress}(\pm) = f(\text{Places},\ \text{Participants},\ \text{Problems}
 * **[3.13 The 4Ds](./13-the-4ds.md):** Separating genuine, escalating strain (*Discomfort → Disadvantage → Dysfunction → Demise*) from everyday noise.
 * **[3.14 Proof-of-Problem](./14-proof-of-problem.md):** Multi-party corroboration that stops unilateral lobbying and severity inflation.
 
-### The Function `f(...)` — How They Interact to Create `Progress(±)`
+### Putting Them in Motion *(How They Interact to Create Progress)*
 * **[3.15 The SPARRING Engine](./15-the-sparring-engine.md):** The observed human self-improving loop — acting, reviewing, and stopping at *negligible gains*.
 * **[3.16 TRADE-OFFS](./16-trade-offs.md):** Multi-party accounting across *Self, Others, Shared Systems,* and *Living Ecosystems*.
-* **[3.17 The BUMPS Theory of Change](./17-bumps-theory-of-change.md):** How real problems drive change, micro actions compound into macro movements, and shared bumps align competing sides.
+* **[3.17 Breaking Lock-In](./17-bumps-theory-of-change.md):** Navigating network lock-in without rigid blueprints, choosing among all six R-ARSED responses, and handing the Compass to Part IV.

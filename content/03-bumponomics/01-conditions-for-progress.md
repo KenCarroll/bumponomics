@@ -1,19 +1,34 @@
 ---
 layout: doc
-title: "3.1 Conditions for Progress"
+title: "3.1 A Theory of Progress"
 ---
 
-# 3.1 Conditions for Progress
+# 3.1 A Theory of Progress
 
-Part II closed with **eight scale-free guiding principles** (Chapter 2.10) that any viable economic system has to meet. To put those principles into motion, we start with a basic question most economic thinking skips over: **what are the actual conditions that cause problems to emerge and drive change in the first place?**
+Part II closed with **nine scale-free guiding principles** (Chapter 2.10), ending with a demanding rule: any serious economic system has to rest on a **viable, falsifiable theory of change**.
 
-Problems do not exist in a vacuum. They only arise under specific conditions: when real **Participants** interact with a real **Place** (and its living operating environment). Without a **Place**, there are no physical, social, or ecological constraints. Without **Participants**, there is no lived stake or State-of-Being. And without **Problems** emerging between them, there is no trigger for action, adaptation, or progress — positive or negative.
+Yet *"change"* alone is never enough. Economies, workplaces, and ecosystems change constantly — often for the worse. What humanity actually needs is a **Theory of Progress**: *change with direction and purpose*.
+
+<figure class="editorial-figure">
+  <img src="/images/theory-of-progress.jpg" alt="Editorial typographic illustration titled A Theory of Change with a bold hand-drawn red X crossing out Change and replacing it with Progress, subtitled change with purpose." loading="lazy" />
+  <figcaption><strong>Change</strong> happens constantly — often backwards. <strong>Progress</strong> is change with purpose.</figcaption>
+</figure>
 
 ---
 
-## `Progress(±) = f(Places, Participants, Problems)`
+## Three Core Truths of How Progress Happens
 
-**BUMPONOMICS®** captures those exact conditions in one simple, testable relationship:
+To transform any complex system — **including an economic system** — you cannot simply repaint institutions or issue slogans from the outside; real progress happens by working directly with its problems. Three plain truths govern how systems actually move:
+
+1. **Real problems are the necessary conditions that drive action.** People and institutions rarely move for abstract ideals or top-down blueprints, yet they do move when a live problem creates genuine pull or push.
+2. **Micro actions compound into observable macro movements.** Much like birds in a flock turning together without a central commander (**Craig Reynolds**, *Flocks, Herds, and Schools*, 1987), local, falsifiable moves aligned around shared signals build the momentum that reshapes wider systems.
+3. **Competing sides let go of smaller rivalries when a larger, genuinely meaningful shared problem comes into view.** As social psychologist **Muzafer Sherif** (*Intergroup Conflict and Cooperation*, 1961) demonstrated in the Robbers Cave experiment, rival groups collaborate quickly when facing a genuine common problem neither can transform alone — whereas manufactured problems fail because actors neither find them meaningful nor trust them.
+
+---
+
+## Conditions for Progress
+
+Problems do not exist in a vacuum. They arise only when living **Participants** interact inside a real **Place** (physical or logical). **BUMPONOMICS®** captures those exact conditions in one simple, testable relationship:
 
 $$\text{Progress}(\pm) = f(\text{Places},\ \text{Participants},\ \text{Problems})$$
 
@@ -21,10 +36,10 @@ Three deliberate features sit inside this formula:
 
 1. **Progress carries a sign (`±`):** Change is not automatically positive. An action that expands output while exhausting people or depleting a watershed is **negative progress** (`-`), even if financial ledgers celebrate it.
 2. **Three irreducible conditions — never one in isolation:**
-   * **Places:** Real problems always emerge somewhere — inside a home, a workplace, a town, a watershed, or a biosphere (`Chapters 3.2–3.5`).
-   * **Participants:** Real problems always happen to and through living actors — individuals, families, teams, organisations, and communities with distinct perspectives, compasses, and stakes (`Chapters 3.6–3.10`).
-   * **Problems:** Real progress happens through how those participants transform the real problems standing in front of them — shifting from severe, irreversible breakdowns towards **better, more manageable problems** (`Chapters 3.11–3.13`).
-3. **The interaction function `f(...)`:** Places, Participants, and Problems do not sit still. They interact continuously (`Chapters 3.14–3.16`) to produce either widening living viability or compounding harm.
+   * **Places:** Real problems always emerge somewhere — across both physical places (a home, a town, a watershed, or the Geosphere) and **logical Spaces** (a team, a project, a supply chain, or a digital network) (`Chapters 3.2–3.5`).
+   * **Participants:** Real problems always happen to and through the living Biosphere — **Organisms** (human and non-human, including living ecosystems represented by trustees) and **Organisations** (teams, enterprises, communities, and institutions) with real stakes and States-of-Beings (`Chapters 3.6–3.10`).
+   * **Problems:** Real progress happens through how those participants transform the real problems standing in front of them — shifting from severe, irreversible breakdowns towards **better, more manageable problems** (`Chapters 3.11–3.14`).
+3. **The interaction function `f(...)`:** Places, Participants, and Problems do not sit still. They interact continuously (`Chapters 3.15–3.17`) to produce either widening living viability or compounding harm.
 
 Remove any one of the three factors and the conditions for real progress collapse:
 * Ignore **Places**, and national averages erase local constraints and lived reality.
@@ -34,6 +49,6 @@ Remove any one of the three factors and the conditions for real progress collaps
 The rest of **Part III** unpacks each factor of the formula one concept at a time — starting with **Factor 1: Places** in **[3.2 Situations](./02-spaces-situations-and-parts.md)**.
 
 > [!IMPORTANT] Key Takeaways
-> - Progress does not come from money, policy, or technology in isolation — it depends on the **conditions that cause real problems to emerge and be transformed**.
-> - **Conditions for Progress** — `Progress(±) = f(Places, Participants, Problems)` — anchors economic reality in three irreducible conditions and their dynamic interaction.
-> - Real progress never eliminates all problems; it shifts living systems towards **better problems** with wider options.
+> - **Change** alone can run backwards; **Progress** is change with direction and purpose, driven by real problems, micro-to-macro flocking (**Reynolds**, 1987), and shared meaningful problems (**Sherif**, 1961).
+> - **Conditions for Progress** — `Progress(±) = f(Places, Participants, Problems)` — anchors economic progress in real physical and logical places, living participants (**Organisms and Organisations**), and real problems.
+> - Because progress carries a sign (`±`), any gain that degrades people or ecosystems registers honestly as negative progress.

@@ -25,11 +25,11 @@ As systems thinker **Donella Meadows** (*Thinking in Systems*, 2008) showed, a s
 
 ---
 
-## Eight Simple Principles to Steer Emergent Behaviour
+## Nine Simple Principles to Steer Emergent Behaviour
 
 In 1987, computer scientist **Craig Reynolds** showed with his famous *Boids* simulation that a flock of birds needs no central conductor: just three simple local rules (*stay close, match direction, avoid collisions*) produce remarkable global **cohesion, coherence, and adaptability**.
 
-An idealised economic system works the same way. Rather than imposing a giant central rulebook, it rewires our core variables through **eight simple, hard-to-argue-against principles** — each structured with a clear **Statement**, **Rationale**, and practical **Implication** (the standard architecture principles pattern, **The Open Group / TOGAF**):
+An idealised economic system works the same way. Rather than imposing a giant central rulebook, it rewires our core variables through **nine simple, hard-to-argue-against principles** — each structured with a clear **Statement**, **Rationale**, and practical **Implication** (the standard architecture principles pattern, **The Open Group / TOGAF**):
 
 ### 1. Work Across Every Scale
 * **Statement:** Operate with one coherent logic across personal life (**Micro**), organisations (**Meso**), and society and the planet (**Macro**).
@@ -71,17 +71,22 @@ An idealised economic system works the same way. Rather than imposing a giant ce
 * **Rationale:** Any system without honest feedback loops eventually drifts into rigidity and breakdown.
 * **Implication:** Built-in review loops catch errors early, stop effort once gains turn negligible, and evolve the rules themselves without waiting for a crisis.
 
+### 9. Stay Falsifiable
+* **Statement:** Ground economic action in a **viable, falsifiable theory of change** — explaining how change works in the real world and stating upfront what observable evidence would prove a rule, strategy, or move wrong.
+* **Rationale:** Utopian blueprints fail in practice, and dogma survives by moving the goalposts whenever reality disappoints (**Karl Popper**, 1934); an economic system that is neither operationally viable nor falsifiable can never genuinely learn or earn public trust.
+* **Implication:** Every serious intervention — across Micro, Meso, and Macro — rests on a workable mechanism of change and declares its expected outcome and disproof test *before* committing scarce resources.
+
 ---
 
 ## From Idealised Design Brief to Living Framework
 
-Any new economic system that hopes to outperform today's — without repeating its blind spots — has to meet these eight simple principles. Notice that none of them requires science fiction, a central controller, or an imaginary society of saints. Every piece is technologically feasible with tools we already possess, operationally viable in today's world, and built explicitly for rapid learning and self-correction.
+Any new economic system that hopes to outperform today's — without repeating its blind spots — has to meet these nine simple principles. Notice that none of them requires science fiction, a central controller, or an imaginary society of saints. Every piece is technologically feasible with tools we already possess, operationally viable in today's world, and built explicitly for rapid learning and self-correction.
 
-Part I established our common ground across personal (Micro), organisational (Meso), and societal (Macro) life. Part II traced how today's economic system slices across all three layers, layered seventeen schools of thought, five major economic revolutions, and eight historical national turnarounds, and distilled these **eight guiding principles**.
+Part I established our common ground across personal (Micro), organisational (Meso), and societal (Macro) life. Part II traced how today's economic system slices across all three layers, layered seventeen schools of thought, five major economic revolutions, and eight historical national turnarounds, and distilled these **nine guiding principles**.
 
-**[Part III](../03-bumponomics/00-part-3-summary.md)** now uses these eight guiding principles as the direct foundation for building a new, idealised economic framework from the ground up.
+**[Part III](../03-bumponomics/00-part-3-summary.md)** now uses these nine guiding principles as the direct foundation for building a new, idealised economic framework from the ground up.
 
 > [!IMPORTANT] Key Takeaways
 > - Like **Craig Reynolds's** *Boids* (1987), an idealised economic system generates global **cohesion, coherence, and viability** from simple local principles rather than top-down central control.
-> - Rewiring our existing variables rests on eight scale-free guiding principles: **Work Across Every Scale**, **Improve the Operating Environment**, **Improve Participants**, **Create Better Problems**, **Make Problems Visible**, **Organise Around Problems**, **Produce Better Results**, and **Be Self-Improving**.
-> - **Part III** uses these eight guiding principles as the foundation for building a concrete economic framework from the ground up.
+> - Rewiring our existing variables rests on nine scale-free guiding principles: **Work Across Every Scale**, **Improve the Operating Environment**, **Improve Participants**, **Create Better Problems**, **Make Problems Visible**, **Organise Around Problems**, **Produce Better Results**, **Be Self-Improving**, and **Stay Falsifiable**.
+> - **Part III** uses these nine guiding principles as the foundation for building a concrete economic framework from the ground up.

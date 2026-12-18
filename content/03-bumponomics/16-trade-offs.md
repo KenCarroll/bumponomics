@@ -58,7 +58,7 @@ Drawing on **Werner Ulrich's** *Boundary Critique* (1983), checking all four bou
 
 When two outcomes genuinely clash (such as urgent housing versus fragile habitat), hard ecological limits and *Demise* risks act as non-negotiable floors; above those floors, open pricing, local Compasses, and fair reciprocity (**Kahneman, Knetsch & Thaler**, 1986; **Axelrod**, 1984) guide the trade-off.
 
-With both the **SPARRING** loop and honest **TRADE-OFFS** accounting in place, **[3.17 The BUMPS Theory of Change](./17-bumps-theory-of-change.md)** completes Part III by showing how small local moves compound into lasting system-wide change.
+With both the **SPARRING** loop and honest **TRADE-OFFS** accounting in place, **[3.17 Breaking Lock-In](./17-bumps-theory-of-change.md)** completes Part III by showing how small local moves break entrenched system inertia without rigid blueprints.
 
 > [!IMPORTANT] Key Takeaways
 > - **TRADE-OFFS** keeps money inside *Resources* and weighs five finite inputs (**TRADE**) against four living outcomes (**OFFS**).

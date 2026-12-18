@@ -34,7 +34,7 @@ This companion reference distils the core economic arguments of **BUMPONOMICS®*
 ---
 
 ## Part III — BUMPONOMICS® *(Unfolding `Progress(±) = f(Places, Participants, Problems)`)*
-- **[3.1 Conditions for Progress](/03-bumponomics/01-conditions-for-progress):** Grounds progress in real Places, Participants, and Problems rather than abstract national averages.
+- **[3.1 A Theory of Progress](/03-bumponomics/01-conditions-for-progress):** Replaces aimless *change* with a **Theory of Progress** (*change with purpose*) grounded in `Progress(±) = f(Places, Participants, Problems)` — driven by real problems, flocking (**Reynolds**), and shared problems (**Sherif**).
 - **[3.2 Situations](/03-bumponomics/02-spaces-situations-and-parts):** Partitions overwhelming reality into workable Spaces shaped by Trends, Events, and concrete Parts.
 - **[3.3 Nested Scales](/03-bumponomics/03-holons-and-nested-scales):** Connects Micro, Meso, and Macro via nested **Holons** (**Koestler**, 1967) without crushing local autonomy.
 - **[3.4 BUMPSCAPES™](/03-bumponomics/04-bumpscapes):** Maps connected problems across real places while protecting local *mētis* (**Scott**, 1998).
@@ -50,7 +50,7 @@ This companion reference distils the core economic arguments of **BUMPONOMICS®*
 - **[3.14 Proof-of-Problem](/03-bumponomics/14-proof-of-problem):** Multi-party corroboration and asymmetric friction prevent unilateral lobbying and severity inflation.
 - **[3.15 The SPARRING Engine](/03-bumponomics/15-the-sparring-engine):** Pairs falsifiable actions with honest early stops at *negligible gains* — never stopping while an affected party remains at *Dysfunction* or *Demise*.
 - **[3.16 TRADE-OFFS](/03-bumponomics/16-trade-offs):** Keeps money inside *Resources* and exposes costs shifted across *Self, Others, Shared Systems,* and *Living Ecosystems*.
-- **[3.17 The BUMPS Theory of Change](/03-bumponomics/17-bumps-theory-of-change):** Real problems drive change, micro actions compound into macro movements like birds in a flock, and genuinely meaningful shared problems unite competing sides.
+- **[3.17 Breaking Lock-In](/03-bumponomics/17-bumps-theory-of-change):** Breaks entrenched network lock-in (**Arthur**) through vector-steered iteration (**Snowden**) and all six neutral **R-ARSED** responses before handing direction to Part IV.
 
 ---
 
