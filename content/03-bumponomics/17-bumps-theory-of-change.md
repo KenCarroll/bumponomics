@@ -54,7 +54,7 @@ Which direction *you* point the framework toward is a choice of Compass — expl
 
 ## Completing the Neutral Framework
 
-With all three factors of Conditions for Progress (**Places**, **Participants**, and **Problems**) and their dynamic interaction (**SPARRING**, **TRADE-OFFS**, and the **BUMPS Theory of Change**) now built from the ground up, **[Part IV — Possible Directions, Progress & Transition](../04-possible-directions-and-transition/00-part-4-summary.md)** turns to the decisive question: **where can different actors point this neutral framework — and what happens when we follow one specific direction all the way through?**
+With all three factors of Conditions for Progress (**Places**, **Participants**, and **Problems**) and their dynamic interaction (**SPARRING**, **TRADE-OFFS**, and the **BUMPS Theory of Change**) now built from the ground up, **[Part IV — Now You Decide Our Future](../04-possible-directions-and-transition/00-part-4-summary.md)** turns to the decisive question: **where can different actors point this neutral framework — and what happens when we follow one specific direction all the way through?**
 
 > [!IMPORTANT] Key Takeaways
 > - Real problems are the necessary conditions that drive change; micro actions compound into macro movements like birds in a flock (**Reynolds**, 1987); and genuinely meaningful shared problems unite competing sides (**Sherif**, 1961).

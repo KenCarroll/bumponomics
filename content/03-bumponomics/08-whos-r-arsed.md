@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "3.8 Power, Stakes & WHO'S R-ARSED"
+title: "3.8 Power"
 ---
 
-# 3.8 Power, Stakes & WHO'S R-ARSED
+# 3.8 Power
 
 A serious economic problem rarely persists from lack of intelligence or technology. In human systems, **a problem often persists because it is, in fact, a solution for someone else** — quietly functioning as a revenue stream, political leverage, or protective routine.
 

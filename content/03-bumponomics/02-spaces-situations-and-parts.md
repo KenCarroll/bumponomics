@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "3.2 Spaces, Situations & Parts"
+title: "3.2 Situations"
 ---
 
-# 3.2 Spaces, Situations & Parts
+# 3.2 Situations
 
 When people try to make sense of a messy real-world breakdown, two opposite failures occur:
 * Either they dump every personal, organisational, and global concern into one overwhelming pile until nobody knows where to begin;

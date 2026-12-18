@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "3.11 What a Problem Actually Is"
+title: "3.11 What's a Problem?"
 ---
 
-# 3.11 What a Problem Actually Is
+# 3.11 What's a Problem?
 
 Problems are not minor annoyances to brush aside. They are basic to living systems — real gaps, unmet needs, hard natural limits, and stuck situations waiting to change.
 
@@ -14,11 +14,6 @@ The English word *problem* traces back to the Ancient Greek **próblēma** (*π�
 In nature, living organisms do not treat environmental strain as a mistake. A tree does not treat the wind as a design flaw; it uses the wind's physical pull to grow deeper roots and stronger wood. Human societies obey the same law:
 
 > **"Problems act as a societal magnetism — drawing us together to coordinate, collaborate, and cooperate, or pushing us apart to compete. Because these magnetic fields of tension compel us to act, they determine our progress."**
-
-<figure class="editorial-figure">
-  <img src="/images/five-p-cycle.jpg" alt="Editorial illustration of the 5-P living economic cycle: People form Partnerships, Partnerships produce Products, Products change the Planet, Planet creates Problems, and Problems move People." loading="lazy" />
-  <figcaption>The living cycle of human action: <strong>People</strong> form <strong>Partnerships</strong> to produce <strong>Products</strong> that change the <strong>Planet</strong>, creating new <strong>Problems</strong> that move <strong>People</strong> to adapt again.</figcaption>
-</figure>
 
 Yet look around modern society and run four simple tests:
 1. Walk into any bookshop and ask for their section on **problem solving**.
@@ -72,7 +67,7 @@ A viable economic system never engineers artificial problems just to keep factor
 >
 > When the economists running the game asked why they stopped — and suggested building restaurants next — the answer was simple: *"We have our houses. If a new need arises, we will start up again."* No central referee is needed to separate organic from manufactured demand; manufactured problems appear only when other members of society are forced to create problems for you so they themselves do not end up with a problem.
 
-Yet this leaves a decisive question: **what connects all three layers — personal life, business operations, and societal crises — into a single coherent pattern?** In **[Part II — Today's Economic System](../02-todays-economic-system/00-part-2-summary.md)**, we examine the common denominator underneath how we currently take action — and the real-world outcomes that system keeps producing.
+Yet naming what a problem actually is solves only half of the puzzle. Even when a problem is undeniable, people still struggle to talk about it calmly without turning it into personal blame — which is why **[3.12 Visualising Problems](./12-visualising-problems.md)** moves problems out of people's heads and into a tangible shared visual form.
 
 > [!IMPORTANT] Key Takeaways
 > - Real problems are the true engine of value: progress never eliminates problems, it transforms old problems into better ones.

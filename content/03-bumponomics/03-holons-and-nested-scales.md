@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "3.3 Holons & Nested Scales"
+title: "3.3 Nested Scales"
 ---
 
-# 3.3 Holons & Nested Scales
+# 3.3 Nested Scales
 
 Even when people map a local Space clearly, economies repeatedly fail because actors intervene at the **wrong scale**. National ministries impose uniform rules that crush local adaptation, while isolated households or businesses make moves that quietly collide with neighbouring communities, supply chains, or regional ecosystems. Without a way to connect local autonomy to wider boundaries, Micro, Meso, and Macro layers remain locked in collision.
 

@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "3.6 Perspectives & DEBASE"
+title: "3.6 Perspectives"
 ---
 
-# 3.6 Perspectives & DEBASE
+# 3.6 Perspectives
 
 Stand ten people around the exact same problematic situation and they rarely experience it identically. Depending on where each person stands — their role, mental bandwidth, incentives, and physical senses — one person sees an urgent breakdown, another sees a minor inconvenience, a third sees an opportunity, and someone insulated from its impact may look straight at it and genuinely say: ***"I see no problem."***
 

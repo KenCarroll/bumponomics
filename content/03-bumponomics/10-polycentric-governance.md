@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "3.10 Polycentric Governance"
+title: "3.10 Ways of Organising"
 ---
 
-# 3.10 Polycentric Governance
+# 3.10 Ways of Organising
 
 Every economic system collides with the **coordination problem**: how do millions of independent households, enterprises, swarms, communities, and public institutions steer together without either collapsing into chaotic selfishness or freezing under central control?
 
@@ -47,7 +47,7 @@ Polycentric governance pairs explicit decision roles (*advise, approve, block*) 
 * **Step-by-Step Penalties & Legal Floors:** Following **Elinor Ostrom** (1990), shared charters back voluntary norms with escalating penalties, ring-fenced liability funds, and enforceable laws.
 * **Legal Trustees for Voiceless Parties:** Ecosystems and future generations cannot vote in markets; shared governance spaces recognise official trustees (such as Wales's *Well-being of Future Generations Act*, 2015) to speak for them.
 
-With **Factor 2 — Participants** (`Perspectives & DEBASE`, `Compasses`, `WHO'S R-ARSED`, `Constellations & Swarms`, and `Polycentric Governance`) in place, **[Chapter 3.11 — Visualising Problems (The Visual Bump)](./12-visualising-problems.md)** opens **Factor 3 — Problems**.
+With **Factor 2 — Participants** (`Perspectives`, `Navigation`, `Power`, `Swarms`, and `Ways of Organising`) in place, **[3.11 What's a Problem?](./11-what-a-problem-actually-is.md)** opens **Factor 3 — Problems**.
 
 > [!IMPORTANT] Key Takeaways
 > - **Polycentric Governance** (**Ostrom**, 1990) bridges the gap between brittle central command and fragmented market collapse.

@@ -16,6 +16,6 @@ Part I visits each layer separately in plain English — without assuming every 
 
 ## Chapters in Part I
 
-* **[1.1 Personal & Household (Micro)](./01-personal-and-household-problems.md):** Everyday living costs, finite time and mental bandwidth, caregiving, health, and the quiet pressures inside homes and families.
-* **[1.2 Organisations & Businesses (Meso)](./02-organisational-and-business-problems.md):** Operational bottlenecks, siloed teams, margin pressure, staff turnover, customer churn, and defensive bureaucracy inside enterprises and public services.
-* **[1.3 Societal & Planetary (Macro)](./03-societal-and-planetary-problems.md):** Five interlocking macro breakdowns — ecological overshoot, demographic decline, financialisation, cognitive automation, and global commons paralysis.
+* **[1.1 Everyday Life (Micro)](./01-personal-and-household-problems.md):** Everyday living costs, finite time and mental bandwidth, caregiving, health, and the quiet pressures inside homes and families.
+* **[1.2 Organisations (Meso)](./02-organisational-and-business-problems.md):** Operational bottlenecks, siloed teams, margin pressure, staff turnover, customer churn, and defensive bureaucracy inside enterprises and public services.
+* **[1.3 One Planet (Macro)](./03-societal-and-planetary-problems.md):** Five interlocking macro breakdowns — ecological overshoot, demographic decline, financialisation, cognitive automation, and global commons paralysis.

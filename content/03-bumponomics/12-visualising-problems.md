@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "3.12 Visualising Problems (The Visual Bump)"
+title: "3.12 Visualising Problems"
 ---
 
-# 3.12 Visualising Problems (The Visual Bump)
+# 3.12 Visualising Problems
 
 One reason households, boardrooms, and governments struggle to transform serious problems is that problems remain **invisible**. Inside most rooms, a recurring breakdown behaves like an **invisible elephant**: everyone trips over it, nobody can point to it cleanly without sounding like they are attacking a colleague or admitting personal failure, and flat spreadsheets or issue lists strip away its living connections.
 

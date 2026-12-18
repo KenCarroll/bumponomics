@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "2.4 Products, Services & The Solution-Driven World"
+title: "2.5 The Solution-Driven World"
 ---
 
-# 2.4 Products, Services & The Solution-Driven World
+# 2.5 The Solution-Driven World
 
-Once an economic system draws its boundary inside a finite planet (Chapter 2.2) and organises participants into competing firms and households (Chapter 2.3), how does it turn raw resources and human effort into market output?
+Once an economic system draws its boundary inside a finite planet (Chapter 2.3) and organises participants into competing firms and households (Chapter 2.4), how does it turn raw resources and human effort into market output?
 
 By converting almost every human need, relationship, and breakdown into **products, services, and standalone solutions.**
 
@@ -36,7 +36,7 @@ Pause for a moment and test this directly against your own surroundings:
 2. **Wasted Evolutionary Opportunity:** Manufactured products cannot learn from their surroundings and hold zero agency to self-adapt. Surrounded by inanimate ("dead") objects, every interaction we have with them is a missed evolutionary opportunity — an exchange that could otherwise have been alive, reciprocal, and co-evolving with living systems that possess their own agency.
 3. **Enabling Tools vs. Insulating Enclosures:** The distinction is practical, not anti-technology. Non-living infrastructure — hospitals, sanitation, clean water pipes, and resilient energy grids — prevents real harm and expands human capability, whereas extractive lock-in buffers sever living feedback and trade long-term resilience for brittle control.
 
-When a finite planet, competing organisations, and an endless stack of products and solution buffers are all wired together to chase continuous expansion, the whole machine runs straight into hard physical and evolutionary ceilings. That brings us to **[2.5 The Growth Engine & Its Evolutionary Limits](./05-growth-engine-and-evolutionary-limits.md)**.
+When a finite planet, competing organisations, and an endless stack of products and solution buffers are all wired together to chase continuous expansion, the whole machine runs straight into hard physical and evolutionary ceilings. That brings us to **[2.6 The Growth Engine](./06-growth-engine-and-evolutionary-limits.md)**.
 
 > [!IMPORTANT] Key Takeaways
 > - Today's economy converts human needs and breakdowns into marketable products, services, and standalone solutions — rewarding recurring fixes more reliably than root transformation.

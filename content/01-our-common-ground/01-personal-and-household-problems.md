@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "1.1 Personal & Household (Micro)"
+title: "1.1 Everyday Life (Micro)"
 ---
 
-# 1.1 Personal & Household (Micro)
+# 1.1 Everyday Life (Micro)
 
 Start with everyday life — whether someone is raising children, studying, caring for ageing parents, retired, living with illness or disability, looking for work, or earning a wage. Across every stage of life, real problems show up long before anyone opens a newspaper or reads an economic forecast.
 

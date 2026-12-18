@@ -1,0 +1,44 @@
+---
+layout: doc
+title: "2.2 Parts of the Economic System"
+---
+
+# 2.2 Parts of the Economic System
+
+Before looking closely at why today's economy collides with human wellbeing and ecological limits, it helps to step back and see its moving parts in one picture.
+
+Every economic system operates inside **the Operating Environment** — a single living cycle connecting five interlocking parts:
+
+<figure class="editorial-figure">
+  <img src="/images/solution-driven-cycle.jpg" alt="Editorial illustration titled The Operating Environment showing the 5-step cycle: Planet contains People, People create Problems, Problems require Organisations, Organisations produce Solutions, and Solutions modify the Planet." loading="lazy" />
+  <figcaption>Inside the Operating Environment: the <strong>Planet</strong> contains <strong>People</strong>, who create <strong>Problems</strong> that require <strong>Organisations</strong> to produce <strong>Solutions</strong> — and every solution modifies the <strong>Planet</strong> in return.</figcaption>
+</figure>
+
+---
+
+## How the Parts Connect
+
+Follow the loop around once:
+
+1. **The Planet (The Operating Environment):** Every economy sits inside a finite physical and biological world — land, water, air, energy, and living ecosystems. Nothing economic happens outside it.
+2. **People (Participants):** The planet contains living people — households, workers, caregivers, savers, citizens, and leaders — whose needs, aspirations, and actions generate constant change.
+3. **Problems:** As people live, interact, and pursue goals inside a finite environment, gaps and breakdowns inevitably arise.
+4. **Organisations:** Because few complex problems can be handled alone, people form organisations — businesses, public services, cooperatives, charities, and institutions — to coordinate effort and resources.
+5. **Solutions (Products & Services):** Today's economic system channels those organisations primarily into producing marketable products, services, and standalone solutions.
+6. **The Feedback Loop:** Every product manufactured, service delivered, and structure built **modifies the Planet** — reshaping the operating environment for people and creating the next wave of problems.
+
+---
+
+## What the Next Four Chapters Unpack
+
+The next four chapters examine each of these core components in turn — and show what happens when the entire loop is wired to chase endless expansion:
+
+* **[2.3 The Operating Environment](./03-system-boundaries-and-operating-environment.md):** How economic accounting draws a boundary between financial ledgers and the finite living planet.
+* **[2.4 Participants](./04-actors-perspectives-and-incentives.md):** Why people and organisations across Micro, Meso, and Macro layers collide inside conflicting yardsticks.
+* **[2.5 The Solution-Driven World](./05-products-services-and-solution-buffers.md):** How converting needs into recurring products and rigid solution buffers creates brittle dependency.
+* **[2.6 The Growth Engine](./06-growth-engine-and-evolutionary-limits.md):** Why wiring all of these parts into an always-on expansion engine runs into diminishing returns and evolutionary limits.
+
+> [!IMPORTANT] Key Takeaways
+> - An economic system is a living feedback loop inside **the Operating Environment**: **Planet → People → Problems → Organisations → Solutions → Planet**.
+> - Every solution modifies the environment it lives in, shaping the next generation of problems.
+> - Chapters `2.3` through `2.6` unpack each component of this loop before turning to economic history (`2.7`–`2.9`).

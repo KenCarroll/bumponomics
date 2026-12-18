@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "2.5 The Growth Engine & Its Evolutionary Limits"
+title: "2.6 The Growth Engine"
 ---
 
-# 2.5 The Growth Engine & Its Evolutionary Limits
+# 2.6 The Growth Engine
 
 When societies confront compounding ecological, financial, and demographic breakdowns, the instinctive reaction is often moral outrage — blaming greedy executives, short-sighted politicians, or careless consumers.
 
@@ -51,7 +51,7 @@ In nature, when a dominant system becomes rigid, depletes its niche, and loses t
 
 A rival economic approach does not succeed merely by criticising the old machine or endlessly patching its symptoms. It succeeds because it is **more viable** — able to sense earlier, learn faster, align incentives across personal, organisational, and planetary scales, and enrich its host environment rather than exhausting it.
 
-Before asking what a rival economic approach could look like, it helps to examine **what three centuries of economic thought have already tried** — and why even the sharpest reforms keep hitting the same walls. *(Chapter 2.6)*
+Before asking what a rival economic approach could look like, it helps to examine **what three centuries of economic thought have already tried** — and why even the sharpest reforms keep hitting the same walls. *(Chapter 2.7)*
 
 > [!IMPORTANT] Key Takeaways
 > - Dominant systems follow a predictable lifecycle from emergence to stagnation when success hardens into rigidity and depletes their host environment.

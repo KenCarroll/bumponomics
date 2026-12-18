@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "1.2 Organisations & Businesses (Meso)"
+title: "1.2 Organisations (Meso)"
 ---
 
-# 1.2 Organisations & Businesses (Meso)
+# 1.2 Organisations (Meso)
 
 Step one layer up from personal life into the organisations that produce goods, deliver services, and run public infrastructure — family businesses, growing enterprises, multinational corporations, hospitals, schools, charities, and municipal councils.
 

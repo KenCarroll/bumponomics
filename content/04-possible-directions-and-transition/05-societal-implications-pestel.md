@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "4.5 Societal Implications: A PESTEL Outlook"
+title: "4.5 Societal Implications"
 ---
 
 <BumpsIcon name="give" eyebrow="Part IV · Societal Implications" />
 
-# 4.5 Societal Implications: A PESTEL Outlook
+# 4.5 Societal Implications
 
 A genuinely new economic operating system does not stay confined to spreadsheets or central banks. If **BUMPONOMICS®** succeeds at scale, its ripples reshape how power is exercised, what humanity chooses to build, how law adapts, and how we live inside nature.
 

@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "3.9 Problem Constellations & Swarms"
+title: "3.9 Swarms"
 ---
 
 <BumpsIcon name="swarm" eyebrow="Part III · Participants" />
 
-# 3.9 Problem Constellations & Swarms
+# 3.9 Swarms
 
 Most leaders and institutions are trained to see an organisation as a static org chart — fixed departments, permanent job titles, annual budgets, and defensive silos. Yet real problems do not respect departmental walls, and they do not stay frozen in place. Once a hierarchy hardens around yesterday's problem, capable people spend their careers maintaining internal rituals, protecting turf, and keeping the organisation alive long after the real-world need behind it has shifted or vanished.
 

@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "2.3 Participants & Organisations"
+title: "2.4 Participants"
 ---
 
-# 2.3 Participants & Organisations
+# 2.4 Participants
 
 Once the boundary between the financial ledger and the living operating environment is visible, a human question follows: **why do rational people across different layers of society keep colliding inside today's economic system?**
 
@@ -44,7 +44,7 @@ Standing at different layers gives each participant a genuinely different **pers
 2. **Where perspectives diverge**, hidden asymmetries appear — showing where one actor's short-term gain is quietly coming at another's expense.
 3. **Where someone surfaces something unseen**, an early blind spot is caught before it compounds into crisis.
 
-In **[2.4 Evolutionary Limits of Dominant Systems](./05-growth-engine-and-evolutionary-limits.md)**, we examine what happens when a historically successful economic system reaches its biophysical and structural limits.
+In **[2.5 The Solution-Driven World](./05-products-services-and-solution-buffers.md)**, we examine how today's economy channels participants and organisations into producing endless products and rigid solution buffers.
 
 > [!IMPORTANT] Key Takeaways
 > - Micro (households), Meso (organisations and capital), and Macro (states, biosphere, and future generations) collide because each layer optimises a different yardstick.

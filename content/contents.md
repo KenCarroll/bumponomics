@@ -26,22 +26,23 @@ title: "Table of Contents"
 ---
 
 ### <BumpsIcon name="problem" :size="20" /> [Part I — Our Common Ground](./01-our-common-ground/00-part-1-summary.md)
-* **[1.1 Personal & Household (Micro)](./01-our-common-ground/01-personal-and-household-problems.md):** Everyday living costs, finite time and mental bandwidth, caregiving, health, and the quiet pressures inside homes and families.
-* **[1.2 Organisations & Businesses (Meso)](./01-our-common-ground/02-organisational-and-business-problems.md):** Siloed handoffs, short-term margin pressure, workplace burnout, legacy processes, and sensory distance between boardrooms and frontlines.
-* **[1.3 Societal & Planetary (Macro)](./01-our-common-ground/03-societal-and-planetary-problems.md):** Five interlocking macro breakdowns — ecological overshoot, demographic decline, financialisation, cognitive automation, and global commons paralysis.
+* **[1.1 Everyday Life (Micro)](./01-our-common-ground/01-personal-and-household-problems.md):** Everyday living costs, finite time and mental bandwidth, caregiving, health, and the quiet pressures inside homes and families.
+* **[1.2 Organisations (Meso)](./01-our-common-ground/02-organisational-and-business-problems.md):** Siloed handoffs, short-term margin pressure, workplace burnout, legacy processes, and sensory distance between boardrooms and frontlines.
+* **[1.3 One Planet (Macro)](./01-our-common-ground/03-societal-and-planetary-problems.md):** Five interlocking macro breakdowns — ecological overshoot, demographic decline, financialisation, cognitive automation, and global commons paralysis.
 
 ---
 
 ### <BumpsIcon name="situation" :size="20" /> [Part II — Today's Economic System](./02-todays-economic-system/00-part-2-summary.md)
-* **[2.1 The Dominant Economic System](./02-todays-economic-system/01-the-dominant-economic-system.md):** Why "success" depends on whose yardstick you use, how an economic system acts as a macro way of organising, its SWOT profile, and why it cannot self-correct.
-* **[2.2 The Planet & Operating Environment](./02-todays-economic-system/02-system-boundaries-and-operating-environment.md):** What a system actually is (the removal test), Markov blankets and unequal power, and the boundary mismatch between financial ledgers and the finite living planet.
-* **[2.3 Participants & Organisations](./02-todays-economic-system/03-actors-perspectives-and-incentives.md):** Mapping how today's economic system pulls Micro, Meso, and Macro participants apart, and why differing perspectives are vital early signals.
-* **[2.4 Products, Services & The Solution-Driven World](./02-todays-economic-system/04-products-services-and-solution-buffers.md):** Turning human needs into recurring products and stacking rigid solution buffers (**Friston**, 2010) that trade living variety for brittle dependency.
-* **[2.5 The Growth Engine & Its Evolutionary Limits](./02-todays-economic-system/05-growth-engine-and-evolutionary-limits.md):** Diminishing marginal returns, overshoot and the Maximum Power Principle, sensory blindness, and evolutionary succession.
-* **[2.6 What Economics Has Already Tried](./02-todays-economic-system/06-what-economics-has-already-tried.md):** Auditing seventeen major schools of economic thought across situations, problems, desired outcomes, actions, and observed outcomes.
-* **[2.7 Major Economic Revolutions](./02-todays-economic-system/07-major-economic-revolutions.md):** Layering the five major historical waves — Agricultural, Commercial/Early Modern, Industrial, Digital/Information, and Fourth Industrial / AI-Driven.
-* **[2.8 Economic Transformation: Lessons from History](./02-todays-economic-system/08-economic-transformation-lessons-from-history.md):** Summarising **Roger Bootle & James Vitali's** eight post-war national turnarounds (Policy Exchange, 2024) and ten empirical lessons — leading to Ackoff's idealised design.
-* **[2.9 An Idealised Economic System](./02-todays-economic-system/09-an-idealised-economic-system.md):** Five core capabilities a technologically feasible, operationally viable, self-adapting economic system would deliberately build in — bridging directly into Part III.
+* **[2.1 The Dominant Economic System](./02-todays-economic-system/01-the-dominant-economic-system.md):** Why "success" depends on whose yardstick you use, Varieties of Capitalism, SWOT profile, and why it cannot self-correct.
+* **[2.2 Parts of the Economic System](./02-todays-economic-system/02-parts-of-the-economic-system.md):** Mapping the living five-part cycle inside the Operating Environment (**Planet → People → Problems → Organisations → Solutions → Planet**) before unpacking each component.
+* **[2.3 The Operating Environment](./02-todays-economic-system/03-system-boundaries-and-operating-environment.md):** What a system actually is (the removal test), Markov blankets and unequal power, and the boundary mismatch between financial ledgers and the finite living planet.
+* **[2.4 Participants](./02-todays-economic-system/04-actors-perspectives-and-incentives.md):** Mapping how today's economic system pulls Micro, Meso, and Macro participants apart, and why differing perspectives are vital early signals.
+* **[2.5 The Solution-Driven World](./02-todays-economic-system/05-products-services-and-solution-buffers.md):** Turning human needs into recurring products and stacking rigid solution buffers (**Friston**, 2010) that trade living variety for brittle dependency.
+* **[2.6 The Growth Engine](./02-todays-economic-system/06-growth-engine-and-evolutionary-limits.md):** Diminishing marginal returns, overshoot and the Maximum Power Principle, sensory blindness, and evolutionary succession.
+* **[2.7 What Economics Has Already Tried](./02-todays-economic-system/07-what-economics-has-already-tried.md):** Auditing seventeen major schools of economic thought across situations, problems, desired outcomes, actions, and observed outcomes — plus why one narrow lens still dominates.
+* **[2.8 Major Economic Revolutions](./02-todays-economic-system/08-major-economic-revolutions.md):** Layering the five major historical waves — Agricultural, Commercial/Early Modern, Industrial, Digital/Information, and Fourth Industrial / AI-Driven.
+* **[2.9 Economic Transformation: Lessons from History](./02-todays-economic-system/09-economic-transformation-lessons-from-history.md):** Summarising **Roger Bootle & James Vitali's** eight post-war national turnarounds (Policy Exchange, 2024) and ten empirical lessons — leading to Ackoff's idealised design.
+* **[2.10 An Idealised Economic System](./02-todays-economic-system/10-an-idealised-economic-system.md):** Five core capabilities a technologically feasible, operationally viable, self-adapting economic system would deliberately build in — bridging directly into Part III.
 
 ---
 
@@ -52,21 +53,21 @@ title: "Table of Contents"
 * **[3.1 Conditions for Progress](./03-bumponomics/01-conditions-for-progress.md):** Grounding progress in real Places, Participants, and Problems rather than abstract national averages.
 
 **Factor 1 — Places**
-* **[3.2 Spaces, Situations & Parts](./03-bumponomics/02-spaces-situations-and-parts.md):** Drawing workable **Spaces**, reading **Situations, Trends & Events**, and identifying real **Parts**.
-* **[3.3 Holons & Nested Scales](./03-bumponomics/03-holons-and-nested-scales.md):** Zooming cleanly across Micro, Meso, and Macro without crushing local autonomy.
+* **[3.2 Situations](./03-bumponomics/02-spaces-situations-and-parts.md):** Drawing workable **Spaces**, reading **Situations, Trends & Events**, and identifying real **Parts**.
+* **[3.3 Nested Scales](./03-bumponomics/03-holons-and-nested-scales.md):** Zooming cleanly across Micro, Meso, and Macro without crushing local autonomy.
 * **[3.4 BUMPSCAPES™](./03-bumponomics/04-bumpscapes.md):** Mapping connected problems across real places while respecting local *mētis*.
 * **[3.5 Bumpstrata™](./03-bumponomics/05-bumpstrata.md):** Tracing the stacked historical layers of past actions and leftover "solutions" beneath today's stuck situations.
 
 **Factor 2 — Participants**
-* **[3.6 Perspectives & DEBASE](./03-bumponomics/06-perspectives-and-debase.md):** Divergent lived perspectives (including *"I see no problem"*), `5W+H`, and **DEBASE**.
-* **[3.7 Compasses](./03-bumponomics/07-compasses.md):** Self-authored Direction, Anti-Direction, and Boundaries — and why BUMPS® is a neutral framework.
-* **[3.8 Power, Stakes & WHO'S R-ARSED](./03-bumponomics/08-whos-r-arsed.md):** Contextual actor mapping (*Weaponising, Hindering, Orchestrating, Suffering/Solving*) and the Six Strategic Response Classes.
-* **[3.9 Problem Constellations & Swarms](./03-bumponomics/09-constellations-and-swarms.md):** Seeing organisations as constellations of problems and fluid swarms — backed by the 4D Consequence Test.
-* **[3.10 Polycentric Governance](./03-bumponomics/10-polycentric-governance.md):** Five Ways of Organising and auditable safeguards against vetocracy, herding, and capture.
+* **[3.6 Perspectives](./03-bumponomics/06-perspectives-and-debase.md):** Divergent lived perspectives (including *"I see no problem"*), `5W+H`, and **DEBASE**.
+* **[3.7 Navigation](./03-bumponomics/07-compasses.md):** Self-authored Direction, Anti-Direction, and Boundaries — and why BUMPS® is a neutral framework.
+* **[3.8 Power](./03-bumponomics/08-whos-r-arsed.md):** Contextual actor mapping (*Weaponising, Hindering, Orchestrating, Suffering/Solving*) and the Six Strategic Response Classes.
+* **[3.9 Swarms](./03-bumponomics/09-constellations-and-swarms.md):** Seeing organisations as constellations of problems and fluid swarms — backed by the 4D Consequence Test.
+* **[3.10 Ways of Organising](./03-bumponomics/10-polycentric-governance.md):** Five Ways of Organising and auditable safeguards against vetocracy, herding, and capture.
 
 **Factor 3 — Problems**
-* **[3.11 What a Problem Actually Is](./03-bumponomics/11-what-a-problem-actually-is.md):** Real problems vs. optional *"challenges"*, why problems drive economic value, and organic emergence vs. manufactured demand.
-* **[3.12 Visualising Problems (The Visual Bump)](./03-bumponomics/12-visualising-problems.md):** Moving problems from an invisible *"elephant in the room"* into a tangible shared boundary object.
+* **[3.11 What's a Problem?](./03-bumponomics/11-what-a-problem-actually-is.md):** Real problems vs. optional *"challenges"*, why problems drive economic value, and organic emergence vs. manufactured demand.
+* **[3.12 Visualising Problems](./03-bumponomics/12-visualising-problems.md):** Moving problems from an invisible *"elephant in the room"* into a tangible shared boundary object.
 * **[3.13 The 4Ds](./03-bumponomics/13-the-4ds.md):** Separating genuine, escalating strain (*Discomfort → Disadvantage → Dysfunction → Demise*) from everyday noise.
 * **[3.14 Proof-of-Problem](./03-bumponomics/14-proof-of-problem.md):** Multi-party corroboration and asymmetric friction that stop unilateral lobbying and severity inflation.
 
@@ -77,12 +78,12 @@ title: "Table of Contents"
 
 ---
 
-### <BumpsIcon name="give" :size="20" /> [Part IV — Possible Directions, Progress & Transition](./04-possible-directions-and-transition/00-part-4-summary.md)
-* **[4.1 Possible Directions — Where to Point the Compass](./04-possible-directions-and-transition/01-possible-directions.md):** Separating the neutral BUMPS® framework from any single ideology — comparing how different actors can use it (including reinforcing today's economy) and transparently stating the author's own direction of travel.
-* **[4.2 GIVE Over GDP & Avoiding Progress Traps](./04-possible-directions-and-transition/02-give-over-gdp-and-progress-traps.md):** **GIVE** (*Gross Increased Variety of Environment*) as a distributed viability check respecting hard biophysical limits and catching progress traps early.
+### <BumpsIcon name="give" :size="20" /> [Part IV — Now You Decide Our Future](./04-possible-directions-and-transition/00-part-4-summary.md)
+* **[4.1 Possible Directions](./04-possible-directions-and-transition/01-possible-directions.md):** Separating the neutral BUMPS® framework from any single ideology — comparing how different actors can use it (including reinforcing today's economy) and transparently stating the author's own direction of travel.
+* **[4.2 GIVE Over GDP](./04-possible-directions-and-transition/02-give-over-gdp-and-progress-traps.md):** **GIVE** (*Gross Increased Variety of Environment*) as a distributed viability check respecting hard biophysical limits and catching progress traps early.
 * **[4.3 Human Sovereignty in an AI Economy](./04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy.md):** Human-only sanctuaries, quarantined AI proposals, human-only attestations, and privacy-preserving collective sensing.
-* **[4.4 The Balance Sheet & Future Horizons](./04-possible-directions-and-transition/04-the-balance-sheet-and-future-horizons.md):** Open macroeconomic questions for transition (jobs, tax base, pensions, credit), three funding pots, and the 4-Year Political Shield.
-* **[4.5 Societal Implications: A PESTEL Outlook](./04-possible-directions-and-transition/05-societal-implications-pestel.md):** Mapping how a shift toward living viability reshapes Political, Economic, Social, Technological, Environmental, and Legal reality.
+* **[4.4 Future Horizons](./04-possible-directions-and-transition/04-the-balance-sheet-and-future-horizons.md):** Open macroeconomic questions for transition (jobs, tax base, pensions, credit), three funding pots, and the 4-Year Political Shield.
+* **[4.5 Societal Implications](./04-possible-directions-and-transition/05-societal-implications-pestel.md):** Mapping how a shift toward living viability reshapes Political, Economic, Social, Technological, Environmental, and Legal reality.
 
 ---
 

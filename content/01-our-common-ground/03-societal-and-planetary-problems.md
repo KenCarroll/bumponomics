@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "1.3 Societal & Planetary (Macro)"
+title: "1.3 One Planet (Macro)"
 ---
 
-# 1.3 Societal & Planetary (Macro)
+# 1.3 One Planet (Macro)
 
 Step up one final layer — from personal life (Micro) and organisations (Meso) to the wider societal, financial, and ecological systems that hold everything else together.
 

@@ -81,7 +81,7 @@ Notice the deeper flaw beneath those weaknesses: **the dominant economic system 
 
 When the engine damages human health or shrinks ecological carrying capacity, the financial headline often keeps flashing green — because repairing damage, treating burnout, and extracting scarcer resources all count as *more* GDP transactions.
 
-A system that rewards its own side effects cannot heal itself. Understanding why requires looking past national averages at the living planet, real actors, and the system in context.
+A system that rewards its own side effects cannot heal itself. Seeing why starts by laying out all five moving parts of the economic system in one picture — the focus of **[2.2 Parts of the Economic System](./02-parts-of-the-economic-system.md)**.
 
 > [!IMPORTANT] Key Takeaways
 > - Today's GDP-driven economy excels at mobilising capital and scaling priced goods, without requiring central malice to produce harm.

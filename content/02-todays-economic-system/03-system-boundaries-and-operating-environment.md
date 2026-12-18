@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "2.2 The Planet & Operating Environment"
+title: "2.3 The Operating Environment"
 ---
 
-# 2.2 The Planet & Operating Environment
+# 2.3 The Operating Environment
 
 A simple principle guides this entire enquiry: **judge an economic system by what it actually produces in practice** — not by its textbook elegance, political promises, or stated intentions.
 

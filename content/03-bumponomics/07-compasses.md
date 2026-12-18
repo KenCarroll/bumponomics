@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "3.7 Compasses"
+title: "3.7 Navigation"
 ---
 
-# 3.7 Compasses
+# 3.7 Navigation
 
 In complex, shifting environments, participants face a three-way steering trap:
 * **Rigid five-year plans and fixed KPIs** shatter the moment real conditions change — yet organisations keep executing obsolete targets out of sunk-cost inertia.

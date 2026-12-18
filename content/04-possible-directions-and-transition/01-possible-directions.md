@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "4.1 Possible Directions — Where to Point the Compass"
+title: "4.1 Possible Directions"
 ---
 
-# 4.1 Possible Directions — Where to Point the Compass
+# 4.1 Possible Directions
 
 Up to this point, **BUMPS®** and **BUMPONOMICS®** have been presented as a **neutral operating framework** — a clearer lens for seeing problems, mapping power and incentives (**WHO'S R-ARSED**), qualifying real strain (**4Ds**), testing reversible moves (**SPARRING**), exposing **TRADE-OFFS**, and coordinating across scales (**Compasses, Swarms, and Holons**).
 

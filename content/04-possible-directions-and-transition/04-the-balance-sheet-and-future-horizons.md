@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "4.4 The Balance Sheet & Future Horizons"
+title: "4.4 Future Horizons"
 ---
 
-# 4.4 The Balance Sheet & Future Horizons
+# 4.4 Future Horizons
 
 Any honest economic framework tests its own weak spots. Shifting away from narrow transaction growth towards a self-correcting, viability-aligned economy is neither painless nor automatic. It demands realistic answers on pensions, capital markets, public budgets, and political survival.
 

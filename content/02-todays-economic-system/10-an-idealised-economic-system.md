@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "2.9 An Idealised Economic System"
+title: "2.10 An Idealised Economic System"
 ---
 
-# 2.9 An Idealised Economic System
+# 2.10 An Idealised Economic System
 
-If we apply **Russell L. Ackoff's** idealised design method (Chapter 2.8) to today's economy — keeping his two constraints (**technologically feasible** and **operationally viable** in today's real world) and his one requirement (**capable of rapid and effective learning and adaptation**) — the question shifts from *what went wrong with earlier theories, revolutions, and national turnarounds* to a far more constructive one:
+If we apply **Russell L. Ackoff's** idealised design method (Chapter 2.9) to today's economy — keeping his two constraints (**technologically feasible** and **operationally viable** in today's real world) and his one requirement (**capable of rapid and effective learning and adaptation**) — the question shifts from *what went wrong with earlier theories, revolutions, and national turnarounds* to a far more constructive one:
 
 **What would an idealised, self-adapting economic system deliberately build in from day one?**
 
