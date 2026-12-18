@@ -48,7 +48,7 @@ These models differ sharply in *who holds the steering wheel* — private invest
 
 ---
 
-## Strengths, Weaknesses, Opportunities & Threats
+## A SWOT Profile of Today's System
 
 ### Strengths *(Inside the System)*
 * **Global Scale & Mobilisation:** Mobilises people, materials, and capital to produce complex goods and services at worldwide scale.

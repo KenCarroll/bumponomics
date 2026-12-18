@@ -14,13 +14,13 @@ Because people have finite time, energy, and resources, no one is expected to go
 
 ---
 
-## Micro Scale — Individuals & Households
+## Micro Scale — Everyday Life
 
 At the personal and household level, adoption requires zero formal bureaucracy or software. It begins with a shift in perception: recognising recurring daily strain without stigma, distinguishing genuine **4D** escalation (*Discomfort → Demise*) from noise, testing small reversible adjustments instead of bolting on permanent dependencies, and stopping cleanly once further effort yields *negligible gains*.
 
 ---
 
-## Meso Scale — Teams, Businesses & Worker Groups
+## Meso Scale — Organisations
 
 Organisations rarely fail from a lack of strategy decks; they fail because frontline *Dysfunction* stays invisible to leadership while hidden **TRADE-OFFS** erode morale and customer trust.
 
@@ -32,7 +32,7 @@ At the Meso scale, adoption centres on seeing the organisation as a **constellat
 
 ---
 
-## Macro Scale — Communities, Regions & Coalitions
+## Macro Scale — Communities and Regions
 
 When a problem spans neighbourhoods, supply chains, watersheds, or industry standards, no single organisation owns all the levers.
 

@@ -24,7 +24,7 @@ Before mobilising scarce people, time, or capital, a reported issue undergoes **
 2. **Is it meaningful**, carrying genuine 4D impact on living participants, shared systems, or the environment?
 3. **Is it worth transforming now**, given finite human time, energy, and resources?
 
-### Corroboration & Asymmetric Friction
+### Multi-Party Corroboration
 
 To stop unilateral self-scoring and lobbying capture, **Proof-of-Problem** enforces two structural rules:
 * **Multi-Party Corroboration:** Severity is corroborated by observable evidence across multiple affected participants — never declared unilaterally by one faction. It also distinguishes honest uncertainty from suspected bad-faith manipulation or manufactured doubt.

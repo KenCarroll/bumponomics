@@ -9,7 +9,7 @@ Even when people map a local Space clearly, economies repeatedly fail because ac
 
 ---
 
-## Holons & Zooming Across Scales
+## Zooming Across Scales with Holons
 
 Drawing on **Arthur Koestler's** concept of the **holon** (*The Ghost in the Machine*, 1967), every part of an economy is simultaneously **a whole made of smaller interacting parts** *and* **a part inside a larger whole**. A household sits inside a neighbourhood; a supplier sits inside an industry; an industry sits inside a watershed and a nation.
 

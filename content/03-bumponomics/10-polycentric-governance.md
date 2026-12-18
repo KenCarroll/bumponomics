@@ -29,7 +29,7 @@ Mapping **WHO'S R-ARSED** explains why coordination fails across scales:
 
 ---
 
-## Ways of Organising & Auditable Polycentric Governance
+## Five Ways of Organising
 
 Decentralised swarming is **not** anarchy. Building directly on Hayek's local knowledge, **Robert Axelrod's** repeated-game reciprocity (1984), and **Elinor Ostrom's** polycentric governance (1990), **BUMPONOMICS®** coordinates overlapping centres of decision-making through two practical structures:
 
@@ -41,7 +41,7 @@ Unlike one-shot games, real life is a repeated game (**Axelrod**, 1984): as prob
 * <BumpsIcon name="coopete" :size="15" /> **Coopete** (shared baseline rules or standards alongside rival services)
 * <BumpsIcon name="compete" :size="15" /> **Compete** (fair rivalry inside clear boundaries)
 
-### 2. Three Safeguards Against Vetocracy, Herding & Capture
+### 2. Three Governance Safeguards
 Polycentric governance pairs explicit decision roles (*advise, approve, block*) with three enforceable guardrails:
 * **Anti-Vetocracy & Anti-Herding Guardrails:** Blocking rights require an auditable Boundary criterion with a time-bound appeal, while open landscapes flag **attention herding** so Swarms do not pile onto headline peaks while starving quieter systemic bottlenecks.
 * **Step-by-Step Penalties & Legal Floors:** Following **Elinor Ostrom** (1990), shared charters back voluntary norms with escalating penalties, ring-fenced liability funds, and enforceable laws.

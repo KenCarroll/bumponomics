@@ -277,6 +277,14 @@ function checkFile(filePath) {
       /^##\s+(The Situation & Problem|Existing Options Considered|Why .+ Earns? (Its|Their) Place)/i.test(l.trim())
     );
 
+    const compoundHeadings = [];
+    const rawLines = content.split('\n');
+    rawLines.forEach((l, idx) => {
+      if ((/^title:\s/.test(l) || /^#{1,3}\s/.test(l)) && /&/.test(l)) {
+        compoundHeadings.push({ line: idx + 1, text: l.trim() });
+      }
+    });
+
     let maxParaWords = 0;
     let paraBuf = [];
     const proseSentences = [];
@@ -343,6 +351,14 @@ function checkFile(filePath) {
     if (hasTemplateH2) {
       flags.push('TemplateH2⚠️');
       totalWarnings++;
+    }
+
+    if (compoundHeadings.length > 0) {
+      for (const ch of compoundHeadings) {
+        console.error(`❌ [COMPOUND HEADING] ${relPath}:${ch.line}: "&" is banned in titles and headings — use one clean concept per heading (${ch.text})`);
+        totalErrors++;
+      }
+      flags.push(`AmpH:${compoundHeadings.length}❌`);
     }
 
     cognitiveAuditRows.push({

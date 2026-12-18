@@ -28,7 +28,7 @@ Bootle and Vitali deliberately selected eight diverse cases — from post-war Eu
 
 ---
 
-## Ten Empirical Lessons from Bootle & Vitali (2024)
+## Ten Empirical Lessons (Bootle and Vitali, 2024)
 
 Across all eight countries, Bootle and Vitali distil ten practical lessons about how real-world economic turnarounds actually work:
 

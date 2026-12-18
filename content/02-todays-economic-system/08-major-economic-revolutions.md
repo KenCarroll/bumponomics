@@ -31,7 +31,7 @@ Layering these historical waves on top of economic theory reveals a striking pat
 * **Economic Impact:** Reliable food surpluses enabled permanent towns, property rights, tax systems, and specialised trades. Later leaps in farm productivity freed labour for growing cities.
 * **New Problems Created:** Settled surpluses also introduced land concentration, single-crop vulnerability, taxation conflicts, and sharper hierarchy.
 
-### 2. Commercial & Early Modern Expansion (c. 15th–18th Centuries)
+### 2. Commercial Expansion (c. 15th–18th Centuries)
 
 * **The Shift:** Long-distance maritime trade, colonial empires, mercantilism, and early financial institutions — including joint-stock companies and Europe's earliest banknotes, issued by **Stockholms Banco** in 1661.
 * **Economic Impact:** Connected regional markets across continents and laid the groundwork for modern banking, credit, and global supply chains.
@@ -44,7 +44,7 @@ Layering these historical waves on top of economic theory reveals a striking pat
 * **Economic Impact:** Unlocked sustained per-capita output growth, wage labour, urbanisation, corporate finance, and early labour movements.
 * **New Problems Created:** Factory towns brought severe worker exploitation, recurring downturns, urban pollution, and fossil-fuel dependence — triggering the Marxist, Neoclassical, Pigouvian, and Keynesian responses in Chapter 2.7.
 
-### 4. The Digital & Information Revolution (Mid-to-Late 20th Century)
+### 4. The Digital Revolution (Mid-to-Late 20th Century)
 
 * **The Shift:** Transistors, computing, automation, telecommunications, and the internet transformed how information is stored and moved.
 * **Economic Impact:** Shifted wealth and productivity toward software, data, services, and globally distributed supply chains.

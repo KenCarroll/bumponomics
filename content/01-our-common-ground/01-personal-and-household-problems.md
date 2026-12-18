@@ -14,7 +14,7 @@ Start with everyday life — whether someone is raising children, studying, cari
 
 ---
 
-## Finite Bandwidth & Everyday Pressures
+## Finite Human Bandwidth
 
 Human beings do not operate with unlimited time, money, sleep, or emotional reserve. Economist **Sendhil Mullainathan** and psychologist **Eldar Shafir** (*Scarcity*, 2013) demonstrated that when people are continuously stretched by money, time, or insecurity, that scarcity directly consumes mental bandwidth — leaving less cognitive room for planning, rest, and clear judgement.
 

@@ -11,7 +11,7 @@ Most leaders and institutions are trained to see an organisation as a static org
 
 ---
 
-## Constellations of Problems & Fluid Swarms
+## Fluid Swarms Around Live Problems
 
 **BUMPONOMICS®** reframes any enterprise or institution from the ground up: **imagine your organisation as a living constellation of connected problems.**
 
@@ -23,7 +23,7 @@ Beneath any org chart, every organisation is a **swarm of humans around live pro
 
 <DynamicLandscape />
 
-### Two Operational Rules & Labour Guardrails
+### Two Operational Guardrails
 
 Two practical rules — backed by strict worker protections — govern how Swarms form and dissolve:
 * **The 4D Consequence Test (Co-Determined, Never Unilateral):** Test what 4D harm follows if a role's problem is removed — explicitly auditing *delayed preventive harm* (safety, maintenance, apprenticeships). Never run unilaterally by management as a layoff pretext; it requires **joint worker or union co-determination** and **paid release time** for honest review.

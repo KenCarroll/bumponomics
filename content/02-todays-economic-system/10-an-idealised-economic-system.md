@@ -25,41 +25,47 @@ As systems thinker **Donella Meadows** (*Thinking in Systems*, 2008) showed, a s
 
 ---
 
-## Five Simple Principles to Steer Emergent Behaviour
+## Eight Simple Principles to Steer Emergent Behaviour
 
 In 1987, computer scientist **Craig Reynolds** showed with his famous *Boids* simulation that a flock of birds needs no central conductor: just three simple local rules (*stay close, match direction, avoid collisions*) produce remarkable global **cohesion, coherence, and adaptability**.
 
-An idealised economic system works the same way. Rather than imposing a giant central rulebook, it rewires our core variables through **five simple local principles** that any household, organisation, or community can follow — letting healthy macro behaviour emerge naturally:
+An idealised economic system works the same way. Rather than imposing a giant central rulebook, it rewires our core variables through **eight simple, hard-to-argue-against principles** that hold true at every scale — letting healthy behaviour emerge naturally:
 
-### 1. Improve the Planet *(Geosphere & Biosphere)*
-No economy survives by eroding its own life-support system. Leaving the physical planet and living ecosystems healthier and more resilient than we found them is not an ideology — it is basic long-term solvency across the **Geosphere**, **Biosphere**, and **PESTEL** reality.
+### 1. Work Across Every Scale
+A rule that only works for national governments leaves households stranded; a rule that only works for single firms breaks shared ecosystems. Any viable economic system has to operate cleanly — with the same coherent logic — across personal life (**Micro**), organisations (**Meso**), and society and the planet (**Macro**).
 
-### 2. Create Better Problems *(Problems)*
-No society has ever eliminated problems permanently; every genuine advance replaces harder, more dangerous breakdowns with smaller, more manageable ones. Judging progress by whether our actions leave us with **better problems** than we started with is simple realism.
+### 2. Improve the Operating Environment
+No system survives by eroding the environment it depends on. At **Micro**, your operating environment is your home and neighbourhood; at **Meso**, your workplace, customers, and supply chain; at **Macro**, the **Geosphere** and **Biosphere**. Leaving your operating environment healthier and more resilient than you found it is not an ideology — it is basic long-term solvency.
 
-### 3. Make Problems Visible & Actionable *(Problems → Actions)*
+### 3. Improve Participants
+An economy exists to strengthen living participants, never to exhaust them. Participation should measurably improve the health, capability, dignity, and **States-of-Beings** of individuals and households (**Micro**), teams and institutions (**Meso**), and wider communities (**Macro**).
+
+### 4. Create Better Problems
+No person, business, or society has ever eliminated problems permanently; every genuine advance replaces harder, more dangerous breakdowns with smaller, more manageable ones. Judging action by whether it leaves us with **better problems** than we started with is simple realism.
+
+### 5. Make Problems Visible
 Nobody can fix what is kept hidden, denied, or profitable to leave broken. Bringing real problems into the open across Micro, Meso, and Macro life — and rewarding **Actions** that genuinely transform them rather than profit from recurring symptoms — is the only way any marketplace stays honest.
 
-### 4. Organise Around Problems *(Participants & Organisations)*
-Every enterprise, team, and public body exists to address real human needs; when an **Organisation** outlives its purpose, it drains finite time, talent, and capital. Letting **Participants** shift freely between cooperating, coordinating, collaborating, and competing around live problems — and wind down cleanly once those problems pass — simply matches form to function.
+### 6. Organise Around Problems
+Every enterprise, team, and public body exists to address real human needs; when an **Organisation** outlives its problem, it drains finite time, talent, and capital. Letting **Participants** shift freely between cooperating, coordinating, collaborating, and competing around live problems — and wind down cleanly once those problems pass — simply matches form to function.
 
-### 5. Measure Living States-of-Beings *(Outputs, Results & Direction)*
-Money and transaction volume are tools, never the point of human life. Judging **Outputs & Results** — and steering **Direction (Progress)** — by whether living reality actually improves is the only yardstick that cannot be fooled by counting damage as growth:
-* **People and households (Micro)** — health, rest, dignity, security, and finite mental bandwidth;
-* **Organisations and institutions (Meso)** — operational coherence, real purpose, and healthy teams; and
-* **The Geosphere and Biosphere (Macro)** — regenerating ecosystems, stable climate, and future generations.
+### 7. Produce Better Results
+Money and transaction volume are tools, never the point of human life. Steering **Direction (Progress)** by measurable improvements in living **States-of-Beings** across **PESTEL** reality is the only yardstick that cannot be fooled by counting damage as growth.
+
+### 8. Be Self-Improving
+Any system without honest feedback loops eventually drifts into breakdown. A viable economic system continuously observes what its **Actions** actually produce across Micro, Meso, and Macro — catching errors early, stopping when further effort stops paying off, and redesigning its own rules to improve itself whenever reality shifts.
 
 ---
 
 ## From Idealised Design Brief to Living Framework
 
-Any new economic system that hopes to outperform today's — without repeating its blind spots — has to meet these five simple principles. Notice that none of them requires science fiction, a central controller, or an imaginary society of saints. Every piece is technologically feasible with tools we already possess, operationally viable in today's world, and built explicitly for rapid learning and self-correction.
+Any new economic system that hopes to outperform today's — without repeating its blind spots — has to meet these eight simple principles. Notice that none of them requires science fiction, a central controller, or an imaginary society of saints. Every piece is technologically feasible with tools we already possess, operationally viable in today's world, and built explicitly for rapid learning and self-correction.
 
-Part I established our common ground across personal (Micro), organisational (Meso), and societal (Macro) life. Part II traced how today's economic system slices across all three layers, layered seventeen schools of thought, five major economic revolutions, and eight historical national turnarounds, and distilled these **five guiding principles**.
+Part I established our common ground across personal (Micro), organisational (Meso), and societal (Macro) life. Part II traced how today's economic system slices across all three layers, layered seventeen schools of thought, five major economic revolutions, and eight historical national turnarounds, and distilled these **eight guiding principles**.
 
-**[Part III](../03-bumponomics/00-part-3-summary.md)** now uses these five guiding principles as the direct foundation for building a new, idealised economic framework from the ground up.
+**[Part III](../03-bumponomics/00-part-3-summary.md)** now uses these eight guiding principles as the direct foundation for building a new, idealised economic framework from the ground up.
 
 > [!IMPORTANT] Key Takeaways
 > - Like **Craig Reynolds's** *Boids* (1987), an idealised economic system generates global **cohesion, coherence, and viability** from simple local principles rather than top-down central control.
-> - Rewiring our existing variables (**Geosphere, Biosphere, Problems, Organisations, Actions, Outputs/Results, Direction**) rests on five clear principles: **Improve the Planet**, **Create Better Problems**, **Make Problems Visible & Actionable**, **Organise Around Problems**, and **Measure Living States-of-Beings**.
-> - **Part III** introduces the concrete framework built to put this idealised design brief into action.
+> - Rewiring our existing variables rests on eight scale-free guiding principles: **Work Across Every Scale**, **Improve the Operating Environment**, **Improve Participants**, **Create Better Problems**, **Make Problems Visible**, **Organise Around Problems**, **Produce Better Results**, and **Be Self-Improving**.
+> - **Part III** uses these eight guiding principles as the foundation for building a concrete economic framework from the ground up.

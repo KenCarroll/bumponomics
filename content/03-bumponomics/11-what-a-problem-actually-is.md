@@ -25,7 +25,7 @@ Most people can describe their job title, their processes, or the products they 
 
 ---
 
-## Problems, Many Names & "I See No Problem"
+## Why People See Different Problems
 
 Stand ten people around the exact same problematic situation and they will rarely call it the same thing. Depending on where each person stands, they will name it a *struggle, obstacle, difficulty, dilemma, risk, crisis, mess, predicament, issue, challenge,* or even an *opportunity* — while someone insulated from its impact may look straight at it and genuinely say: ***"I see no problem."***
 

@@ -11,13 +11,13 @@ The answer sits in how each layer is pulled by a different yardstick. Looking at
 
 ---
 
-## Micro — Individuals & Households
+## Micro — Everyday Life
 
 At the personal and household layer, people seek reliable essentials (housing, food, care, health), fair livelihood, and finite biological rest. Yet under today's accounting rules, households routinely absorb inflation, job volatility, burnout, and unpaid care work — such as raising children or caring for elderly relatives — that sits largely off corporate and national ledgers.
 
 ---
 
-## Meso — Organisations & Institutions
+## Meso — Organisations
 
 At the organisational layer, three groups pull in distinct directions:
 
@@ -27,7 +27,7 @@ At the organisational layer, three groups pull in distinct directions:
 
 ---
 
-## Macro — States, Biosphere & Future Generations
+## Macro — Society and the Biosphere
 
 At the widest layer, national and planetary realities pull apart:
 

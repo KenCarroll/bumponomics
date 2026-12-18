@@ -18,7 +18,7 @@ flowchart LR
 
 ---
 
-## Step 1: Qualify the Situation (4Ds & Proof-of-Problem)
+## Step 1: Qualify the Situation (4Ds)
 
 Instead of debating ideology (*"cars vs. cyclists"*), participants record observable reality across perspectives:
 
@@ -31,7 +31,7 @@ Instead of debating ideology (*"cars vs. cyclists"*), participants record observ
 
 ---
 
-## Step 2: Map Power & Incentives (WHO'S R-ARSED)
+## Step 2: Map Power (WHO'S R-ARSED)
 
 Mapping **WHO'S R-ARSED** explains why two years of council parking fines only produced a **Revolve** loop:
 
@@ -44,7 +44,7 @@ Mapping **WHO'S R-ARSED** explains why two years of council parking fines only p
 
 ---
 
-## Step 3: Run a Falsifiable SPARRING Pilot & TRADE-OFFS Check
+## Step 3: Run a Falsifiable SPARRING Pilot
 
 A temporary **Swarm** — six shopkeepers, two logistics managers, a school parent representative, and one council officer — sets a one-page **Compass** (*Direction: reliable deliveries + clean, walkable high street; Non-Negotiable Boundary: zero increase in school-run emissions and no unpaid shift burden on drivers*).
 
@@ -57,7 +57,7 @@ Before spending serious capital, they run a **TRADE-OFFS** check on a small, **r
 
 ---
 
-## Step 4: Review, +GIVE & Scaling on the BUMPS® Platform
+## Step 4: Review Outcomes (+GIVE)
 
 **Handling Real Resistance (Week 2 Pivot):** Two weeks in, a national wholesale supplier **Hinders** the pilot by refusing to alter its rigid warehouse drop-off slots. Rather than stalling in committee, the Swarm applies **SPARRING**: it stops trying to renegotiate national software, redirects the wholesaler's single morning van to the edge-of-town hub (matching its existing slot), and lets local cargo bikes handle the last 600 metres.
 

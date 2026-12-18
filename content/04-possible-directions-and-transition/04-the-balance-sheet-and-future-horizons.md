@@ -9,7 +9,7 @@ Any honest economic framework tests its own weak spots. Shifting away from narro
 
 ---
 
-## A Marketplace of Problems & Three Funding Pots
+## Three Distinct Funding Pots
 
 If organisations endure only while their problems remain live, tying society's savings to **perpetual corporate equity speculation** creates a trap: firms face relentless pressure to maintain symptoms for recurring revenue rather than dissolve them.
 
@@ -37,7 +37,7 @@ Three guardrails keep that marketplace honest:
 
 ---
 
-## Open Macroeconomic Questions & The Political Shield
+## Open Macroeconomic Questions
 
 Slowing wasteful throughput raises three practical macroeconomic questions navigated through sequenced **SPARRING**:
 

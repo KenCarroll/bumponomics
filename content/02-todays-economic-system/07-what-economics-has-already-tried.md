@@ -20,22 +20,22 @@ Below is a quick summary of seventeen major schools, followed by a brief breakdo
 | [Neoclassical Economics](#neoclassical-economics) — Alfred Marshall (1890) | Marginal utility, equilibrium pricing, and market competition. |
 | [Environmental Economics](#environmental-economics) — Arthur Pigou (1920) | Pricing negative externalities through taxes and fees. |
 | [Austrian Economics](#austrian-economics) — Menger (1871), Mises (1920) & Hayek (1945) | Dispersed local knowledge and spontaneous price discovery. |
-| [Keynesian & Post-Keynesian](#keynesian-post-keynesian) — Keynes (1936); Minsky (1986) | Demand stabilisation and endogenous financial instability. |
+| [Keynesian Economics](#keynesian-economics) — Keynes (1936); Minsky (1986) | Demand stabilisation and endogenous financial instability. |
 | [Embedded Economics](#embedded-economics) — Karl Polanyi (1944) | Re-embedding markets inside civic and social limits. |
 | [Innovation Economics](#innovation-economics) — Joseph Schumpeter (1942) | Entrepreneurship and creative destruction. |
-| [Institutional & Commons](#institutional-commons) — North & Elinor Ostrom (1970s–90s) | Rules, property rights, and polycentric commons governance. |
+| [Institutional Commons](#institutional-commons) — North & Elinor Ostrom (1970s–90s) | Rules, property rights, and polycentric commons governance. |
 | [Behavioural Economics](#behavioural-economics) — Simon (1955); Kahneman & Tversky (1979); Thaler & Sunstein (2008) | Bounded rationality, loss aversion, and choice architecture. |
 | [Development Economics](#development-economics) — Amartya Sen (1980s–99) | Substantive human capabilities beyond raw income. |
-| [Feminist & Care Economics](#feminist-care-economics) — Waring (1988); Folbre (2001) | Making unpaid care and social reproduction visible. |
+| [Care Economics](#care-economics) — Waring (1988); Folbre (2001) | Making unpaid care and social reproduction visible. |
 | [Ecological Economics](#ecological-economics) — Georgescu-Roegen (1971); Herman Daly (1977) | Thermodynamic limits and steady-state biophysical bounds. |
-| [Evolutionary & Complexity](#evolutionary-complexity) — Nelson & Winter (1982); Santa Fe Institute | Open, non-equilibrium adaptive systems and lock-in. |
+| [Complexity Economics](#complexity-economics) — Nelson & Winter (1982); Santa Fe Institute | Open, non-equilibrium adaptive systems and lock-in. |
 | [Doughnut Economics](#doughnut-economics) — Kate Raworth (2017) | Safe and just operating space between social floors and ecological ceilings. |
 | [Mission-Oriented Economics](#mission-oriented-economics) — Mariana Mazzucato (2013 / 2021) | State-directed public missions and co-investment. |
 | [Degrowth / Post-Growth](#degrowth-post-growth) — Gorz (1972); Latouche (2009); Kallis (2018); Parrique (2019) | Reducing excess material throughput and prioritising sufficiency. |
 
 ---
 
-## Situation, Problems, Desired Outcomes, Actions & Observed Outcomes by School
+## Evidence by School
 
 ### Classical Political Economy
 * **Situation:** Late-18th-century European economies emerging from agrarian feudalism into early manufacturing and maritime commerce.
@@ -72,7 +72,7 @@ Below is a quick summary of seventeen major schools, followed by a brief breakdo
 * **Actions Promoted:** Decentralised markets, sound money, and spontaneous price discovery (**Menger**, 1871; **Mises**, 1920; **Hayek**, 1945).
 * **Observed Outcomes:** Explained dispersed local knowledge brilliantly, yet struggled to coordinate shared planetary commons where prices alone fail to register tipping points.
 
-### Keynesian & Post-Keynesian
+### Keynesian Economics
 * **Situation:** The Great Depression of the 1930s and modern economies driven by leveraged private banking and credit cycles.
 * **Problems:** Collapsing aggregate demand, prolonged mass unemployment, and destabilising private debt booms and busts.
 * **Desired Outcomes:** Full employment, stable macroeconomic growth, and protection against destructive financial booms and busts.
@@ -93,7 +93,7 @@ Below is a quick summary of seventeen major schools, followed by a brief breakdo
 * **Actions Promoted:** Entrepreneurial disruption, R&D investment, and creative destruction (**Joseph Schumpeter**, 1942).
 * **Observed Outcomes:** Accelerated technological breakthroughs, while treating workforce and community displacement as unavoidable collateral cost.
 
-### Institutional & Commons
+### Institutional Commons
 * **Situation:** Local communities and nations managing shared fisheries, forests, water basins, and legal frameworks under rising usage pressure.
 * **Problems:** High transaction costs, weak institutional rules, and the depletion of shared resources.
 * **Desired Outcomes:** Durable, self-governing communities that sustain shared resources without either privatisation or heavy state control.
@@ -114,7 +114,7 @@ Below is a quick summary of seventeen major schools, followed by a brief breakdo
 * **Actions Promoted:** Investing in health, education, and substantive human capabilities (**Amartya Sen**, 1980s–99).
 * **Observed Outcomes:** Shifted global development metrics beyond raw income (such as the UN Human Development Index), yet remained constrained by GDP-driven capital markets.
 
-### Feminist & Care Economics
+### Care Economics
 * **Situation:** Modern national accounts measuring only monetised market transactions while relying heavily on household and community labour.
 * **Problems:** Unpaid parenting, eldercare, and social reproduction erased from GDP and systematically underfunded.
 * **Desired Outcomes:** An economy that recognises, values, and equitably supports the human care work that sustains every generation.
@@ -128,7 +128,7 @@ Below is a quick summary of seventeen major schools, followed by a brief breakdo
 * **Actions Promoted:** Biophysical throughput caps, steady-state limits, and natural-capital protection (**Nicholas Georgescu-Roegen**, 1971; **Herman Daly**, 1977).
 * **Observed Outcomes:** Established undeniable physical reality, without yet providing a practical bottom-up operating engine adopted by everyday firms and households.
 
-### Evolutionary & Complexity
+### Complexity Economics
 * **Situation:** Tightly coupled global financial, supply-chain, and technological networks changing far faster than equilibrium models assume.
 * **Problems:** Rapid technological turbulence, institutional path dependence, and sudden non-linear crashes.
 * **Desired Outcomes:** Resilient, adaptive economic systems understood as living, evolving networks rather than static equilibrium machines.

@@ -12,7 +12,7 @@ In complex, shifting environments, participants face a three-way steering trap:
 
 ---
 
-## Self-Authored Compasses & Framework Neutrality
+## Self-Authored Compasses
 
 Every participant — whether an individual, a household, a business, a community, or a government — navigates by a **Compass**, whether written down or unspoken. Making that Compass explicit gives participants directional clarity without brittle blueprints:
 

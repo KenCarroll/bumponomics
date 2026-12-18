@@ -11,7 +11,7 @@ Conventional meetings and policy debates treat these differing perspectives eith
 
 ---
 
-## Perspectives, `5W+H` & DEBASE
+## Understanding Other Realities with DEBASE
 
 In **BUMPONOMICS®**, differing human perspectives are vital economic signals, not noise. Comparing how participants react to the same situation surfaces three distinct signals:
 * **Same for me:** Corroborated shared reality.

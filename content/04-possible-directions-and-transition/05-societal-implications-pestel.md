@@ -13,7 +13,7 @@ To map those systemic outcomes clearly, we can examine them through the **PESTEL
 
 ---
 
-## Political & Social Shifts: Power in Plain Sight
+## Political and Social Shifts: Power in Plain Sight
 
 ### <BumpsIcon name="political" :size="18" /> Political — A Shared Landscape of Problems and Consequence
 Politics today is largely organised around partisan competition over ideology, budgets, and short election cycles — where hidden lobbying and unpriced spillovers thrive in the dark.
@@ -27,9 +27,9 @@ Once humans recognise that **problems act like social magnets — attracting and
 
 ---
 
-## Economic & Technological Shifts: What We Invest In and Build
+## Economic and Technological Shifts: What We Build
 
-### <BumpsIcon name="economic" :size="18" /> Economic — Beyond Speculative Equity & Perpetual Growth
+### <BumpsIcon name="economic" :size="18" /> Economic — Beyond Perpetual Growth
 The economic alteration is structural from the ground up. Today's **pension funds, savings, and institutional investments** are tethered to speculative perpetual corporate equity and endless throughput growth.
 
 As **BUMPONOMICS** matures, extractive perpetual corporations gradually give way to **problem-bound organisations** — discrete swarms that dissolve cleanly at negligible gains alongside durable charters that endure only while their persistent problem class remains live. Capital markets do not collapse; they evolve away from speculating on permanent organisational survival towards the three-pot funding structure (Chapter 5.3): **Stewardship Revenue Bonds** and durable utility charters protecting long-term retiree solvency, diversified **Outcome Funds**, and a **Marketplace of Problems** funding verified dissolution.
@@ -43,7 +43,7 @@ What drops drastically is the mountain of disposable, contrived goods and manipu
 
 ---
 
-## Environmental & Legal Shifts: Integration with Living Reality
+## Environmental and Legal Shifts: Living Reality
 
 ### <BumpsIcon name="environment" :size="18" /> Environmental — Integration Over Control
 Dominant industrial economics has treated nature as a warehouse of inputs and a dumping ground for waste — attempting to **separate humanity from nature in order to control it**.

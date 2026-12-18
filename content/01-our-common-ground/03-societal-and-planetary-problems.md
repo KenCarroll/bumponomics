@@ -22,7 +22,7 @@ Living ecosystems operate under hard physical and biological limits — rates at
 
 Even as clean energy advances, rising material use, biodiversity loss, and extreme weather prove that a measure built only on market sales cannot tell when nature itself is being stripped bare.
 
-### 2. Human Bandwidth & Demographic Decline
+### 2. Demographic Decline
 
 At the personal and household level, continuous competitive pressure is colliding with human biological limits. Workplace burnout — formally recognised by the World Health Organization (ICD-11, 2019) as an occupational phenomenon resulting from chronic unmanaged workplace stress — reflects growing cognitive and emotional strain across both frontline and knowledge work.
 
@@ -30,19 +30,19 @@ At the same time, rising costs of essential foundations — housing, childcare, 
 
 When an entire society's incentives make it difficult for people to rest, care for one another, and raise the next generation, demographic decline turns personal strain into a macro structural crisis.
 
-### 3. Financialisation & Debt Decoupling
+### 3. Financialisation
 
 Over recent decades, returns on capital and financial asset values have frequently outpaced wage growth and economic output (documented extensively by **Thomas Piketty**, *Capital in the Twenty-First Century*, 2014, through the $r > g$ dynamic, and in **OECD** wealth-distribution analyses). Existing asset holders have seen rapid wealth expansion, while younger households face steeper barriers to homeownership and productive capital.
 
 Meanwhile, the *International Monetary Fund (IMF) Global Debt Database* (2024) shows combined public and private debt at record highs compared with global output. Because paying down growing debt demands ever-rising sales and tax revenues, the economy is trapped on a growth treadmill — where even a healthy pause in spending risks a credit squeeze and financial panic.
 
-### 4. Cognitive Automation & the Changing Labour Bargain
+### 4. Cognitive Automation
 
 For two centuries, industrial economies rested on a broad social bargain: ordinary people could trade their physical effort or cognitive skill for a wage sufficient to build a life. Artificial intelligence and autonomous robotics are now transforming that bargain at high speed.
 
 Software can now draft, analyse, code, and coordinate complex work for next to nothing. While automation promises huge productivity gains, an economy that ties income and dignity almost entirely to traditional wages faces serious upheaval unless people gain new ways to create and share value.
 
-### 5. Geopolitical Rivalry & Global Commons Paralysis
+### 5. Global Commons Paralysis
 
 Many of the most consequential problems of the twenty-first century — atmospheric stability, ocean health, pandemic preparedness, and safe AI governance — are **shared planetary commons**. No single nation can solve them alone.
 

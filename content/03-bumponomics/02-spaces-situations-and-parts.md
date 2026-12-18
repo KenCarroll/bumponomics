@@ -20,7 +20,7 @@ To keep complex reality workable, participants draw **Spaces** — practical, ob
 
 Each **Space** provides a clean *separation of concerns* and acts as a living **marketplace of progress**, where the multi-dimensional stakes inside that boundary — how many people are affected alongside the Time, Resources, Attention, Energy, and ecological stakes involved — signal what most warrants collective focus.
 
-### 2. Situations, Trends & Events
+### 2. Situations over Time
 Inside any Space, a **Situation** is the concrete reality unfolding right now — never frozen in place, and continuously pushed and pulled by two external forces:
 * **Trends:** Broader demographic, technological, economic, and ecological currents moving at different speeds and time horizons, acting as tailwinds for some actors and headwinds for others.
 * **Events:** Sudden shocks, policy changes, weather extremes, or operational breakdowns that abruptly deform the landscape.
