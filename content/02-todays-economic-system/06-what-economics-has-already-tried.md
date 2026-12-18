@@ -158,23 +158,29 @@ Below is a quick summary of seventeen major schools, followed by a brief breakdo
 
 ---
 
-## From Patchwork Reforms to Idealised Design
+## What the Observed Evidence Shows
 
 Looking across those seventeen observed outcomes makes the pattern clear without needing to assert it on faith:
 
 * **Every school solved a real piece of the puzzle** — price discovery (Smith, Hayek), demand stabilisation (Keynes), local commons governance (Ostrom), human capabilities (Sen), visible care (Waring, Folbre), and biophysical limits (Daly, Raworth).
 * **Yet each stalled at a boundary:** macro frameworks lacked a daily operational engine for households and businesses; micro and behavioural fixes left macro GDP and capital-market incentives untouched; and strong diagnostics repeatedly ran into entrenched actors who profited from keeping broken arrangements alive.
 
-Rather than bolting an eighteenth patch onto yesterday's architecture, we can borrow **Russell L. Ackoff's** method of **idealised design** (*Redesigning the Future*, 1974; *Idealized Design*, with Jason Magidson & Herbert J. Addison, 2006). Ackoff proposed that when redesigning any stuck system, designers should imagine the existing system had been destroyed overnight — leaving its surrounding environment intact — and ask what they would build to replace it today.
+### Why One Narrow Lens Still Dominates
 
-Applying Ackoff's method to today's economy — while honouring his **two constraints and one requirement** so the design remains **ideal-seeking** rather than a static utopia — asks what a viable economic system would look like if designed fresh from today's reality:
-1. **Technologically feasible *(Constraint 1)*:** No science fiction or impossible technology — built only from capabilities that exist today or that we demonstrably know how to develop (including novel uses of existing tools).
-2. **Operationally viable *(Constraint 2)*:** Capable of surviving and functioning in the real world as it exists right now — under current laws, human behaviour, and real-world pressures.
-3. **Capable of rapid and effective learning and adaptation *(Requirement)*:** Built to observe its own real-world outcomes, adapt rapidly, and be continuously redesigned by its participants as conditions shift.
+If seventeen rich traditions already exist, why do governments and boardrooms keep defaulting to the same narrow assumptions? A large part of the answer sits inside the training pipeline itself.
 
-Asking that exact question — *starting from today's real world, what would a genuinely viable, self-adapting economic system deliberately build in?* — is the focus of **[2.7 An Idealised Economic System](./07-an-idealised-economic-system.md)**, forming the bridge directly into Part III.
+In a 2024 audit of **480 economic theory modules across 20 UK universities**, **Rethinking Economics International** (*Is Economics Education Fit for the 21st Century?*, Ross Cathcart & Patrick Nelson, foreword by **Ha-Joon Chang**, October 2024) found striking institutional lock-in:
+
+* **88.3%** of theory modules teach mainstream neoclassical economics as the default baseline — training students to *"think like an economist"* rather than understand how real economies work.
+* **Over 70%** focus overwhelmingly on market exchange, leaving other ways of organising largely invisible.
+* **75%** of universities teach **no ecological economics at all**, treating environmental damage merely as a market externality to price.
+* **55%** omit historical power imbalances, while economics remains siloed from politics, sociology, geography, and history.
+
+Dissatisfaction now runs deep inside the profession itself. A global survey of **10,000 economists** (**Andre & Falk**, 2021) found researchers calling for the discipline to become more *"policy-relevant, multidisciplinary, risky and disruptive."* As anthropologist **David Graeber** (2019) warned, mainstream economics increasingly *"looks like a science designed to solve problems that no longer exist."*
+
+Economic theories, however, are only half of the story. Alongside those ideas, five major technological and structural waves — from settled agriculture to steam factories, global data networks, and artificial intelligence — repeatedly transformed how humanity produces, trades, and values goods. **[2.7 Major Economic Revolutions](./07-major-economic-revolutions.md)** layers those historical waves on top of these seventeen schools before turning to historical national turnarounds and **Russell Ackoff's** idealised design.
 
 > [!IMPORTANT] Key Takeaways
 > - Comparing seventeen economic schools by their situations, problems, desired outcomes, promoted actions, and observed outcomes shows that each built real tools while hitting clear boundary limits.
-> - Rather than adding another patchwork fix, **Russell Ackoff's** *idealised design* (1974 / 2006) sets **two constraints** (**technologically feasible** and **operationally viable**) and **one requirement** (**capable of rapid and effective learning and adaptation**) — producing an **ideal-seeking** system, never a static utopia.
-> - Defining what an idealised, self-adapting economic system would deliberately build in (Chapter 2.7) forms the bridge into Part III.
+> - Institutional lock-in keeps one narrow lens dominant: a 2024 audit of 480 UK university theory modules (**Rethinking Economics International**) found **88.3%** centred on mainstream neoclassical theory and **75%** of universities teaching zero ecological economics.
+> - Next, **Chapter 2.7** layers the five major **economic revolutions** on top of these theories to show why technological waves keep outpacing industrial-era economic rules.

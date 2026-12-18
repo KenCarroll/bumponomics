@@ -26,46 +26,62 @@ At its core, any economic system is a **macro-scale way of organising** how peop
 
 The economic system coordinating modern civilisation emerged over centuries through trade, specialised work, technological invention, legal contracts, and market competition.
 
-At its core, this system runs on a straightforward engine: **incentives, transaction volume, and capital accumulation**. It measures its primary heartbeat through **Gross Domestic Product (GDP)** — the total monetary value of **final goods and services produced** within a territory in a given period.
+This system runs on a straightforward engine: **incentives, transaction volume, and capital accumulation**. It measures its primary heartbeat through **Gross Domestic Product (GDP)** — the total monetary value of **final goods and services produced** within a territory in a given period.
 
-Millions of people, businesses, and institutions interact inside this system every day. No single person or government controls it. Because of this, the outcomes we see are not dictated by one central actor; they are **emergent properties** of the system itself. They arise naturally from how all the parts, rules, and incentives interact.
+Millions of people, businesses, and institutions interact inside this system every day. No single person or government appears to control it from the centre; the outcomes we see behave like **emergent properties** arising from how its rules, power structures, and incentives interact.
+
+### One Engine, Many Regional Variants
+
+In practice, countries do not run one identical economic model. Political economists distinguish distinct **varieties of capitalism** (**Peter A. Hall & David Soskice**, 2001; **Branko Milanović**, *Capitalism, Alone*, 2019):
+
+<figure class="editorial-figure">
+  <img src="/images/varieties-of-capitalism-map.jpg" alt="Editorial world map titled Varieties of Capitalism Across the World showing four regional variants: Liberal Market, Coordinated and Social Market, State-Guided, and Emerging and Hybrid Mixed." loading="lazy" />
+  <figcaption>Different regions steer markets differently — yet almost every major variant still runs on the same underlying GDP and capital-accumulation engine.</figcaption>
+</figure>
+
+* **Liberal Market Economies** (e.g. US, UK, Canada, Australia): shareholder-led markets, light regulation, and rapid capital mobility.
+* **Coordinated & Social Market Economies** (e.g. Germany, Nordics, Japan, South Korea): stronger labour voice, social safety nets, and stakeholder coordination.
+* **State-Guided / Political Capitalism** (e.g. China, Vietnam, Gulf states): state-directed industrial strategy operating alongside competitive markets.
+* **Emerging & Hybrid Mixed Economies** (across Latin America, Africa, and South Asia): blending formal markets, state enterprises, resource exports, and informal local trade.
+
+These models differ sharply in *who holds the steering wheel* — private investors, social partners, or the state. Yet beneath those real differences, virtually all of them still run on the same core operating engine: continuous GDP expansion, transaction volume, and capital accumulation.
 
 ---
 
 ## Strengths, Weaknesses, Opportunities & Threats
 
 ### Strengths *(Inside the System)*
-* **Global Scale & Mobilisation:** It mobilises people, physical materials, and capital to produce complex goods and services at worldwide scale.
-* **Incentivising Efficiency:** It rewards technical innovation, productive speed, and lower unit costs.
-* **Decentralised Coordination:** It coordinates billions of daily choices without requiring a central planner.
-* **Industrial & Medical Scale:** Across global historical series (World Bank; Maddison Project; UN), it has dramatically expanded industrial output, life expectancy, and consumer abundance for those integrated into formal markets.
+* **Global Scale & Mobilisation:** Mobilises people, materials, and capital to produce complex goods and services at worldwide scale.
+* **Incentivising Efficiency:** Rewards technical innovation, productive speed, and lower unit costs.
+* **Decentralised Coordination:** Coordinates billions of daily choices without requiring a central planner.
+* **Industrial & Medical Scale:** Across global series (World Bank; Maddison Project; UN), it has expanded industrial output, life expectancy, and consumer abundance for formal-market participants.
 
 ### Weaknesses *(Inside the System)*
-* **Resource-Intensive, Always-On & Structurally Growth-Dependent:** Because debt, pensions, and corporate valuations rely on continuous expansion, the engine behaves like a pyramid treadmill that cannot pause or stand still — demanding ever-higher energy, material throughput, and always-on consumption simply to sustain itself.
-* **Short-Term Horizons Crowd Out Long-Term Health:** Competing for immediate quarterly returns gives the system a short attention span — allowing organisations to post record profits today while exhausting staff or depleting finite resources needed a decade from now.
-* **The Living Environment Disappears from the Ledger:** Because the rules only count what carries a price tag, clean water, fertile soil, stable air, and ecological variety sit off the balance sheet — treated as a free quarry and an unpriced dumping ground.
-* **Uneven Outcomes Compound Across Participants:** Capital, technology, and market incentives naturally concentrate returns in certain hubs and roles while leaving others behind — pushing some participants towards breakdown without any central planner intending it.
+* **Always-On & Growth-Dependent:** Because debt, pensions, and valuations rely on continuous expansion, the engine behaves like a pyramid treadmill — demanding ever-higher energy, material throughput, and consumption just to sustain itself.
+* **Short-Term Horizons:** Competing for quarterly returns lets organisations post record profits today while exhausting staff or depleting finite resources needed a decade ahead.
+* **Nature Off the Ledger:** Because the rules count only priced transactions, clean water, fertile soil, stable air, and ecological variety sit off the balance sheet — treated as a free quarry and dumping ground.
+* **Compounding Inequality:** Capital and market incentives naturally concentrate returns in specific hubs and roles while pushing others toward breakdown without central malice.
 
 ### Opportunities *(In the Surrounding Environment)*
-* **Real-Time Visibility & Connectivity:** Global digital networks, low-cost sensors, and open data make it possible for the first time to see real-world impacts across supply chains, communities, and ecosystems without relying on delayed national averages.
-* **Clean Energy & Analytical Scale:** Rapidly falling renewable-energy costs and modern computing — including analytical AI under human control — offer practical tools to reduce material waste and coordinate complex transitions.
-* **Rising Demand for Durable Value:** Growing numbers of households, business leaders, investors, and public institutions are actively searching for clearer ways to align financial viability with human and ecological health.
+* **Real-Time Visibility:** Digital networks, low-cost sensors, and open data make real-world impacts visible across supply chains, communities, and ecosystems without relying on delayed national averages.
+* **Clean Energy & Analytical Scale:** Falling renewable costs and modern computing — including analytical AI under human control — offer practical tools to cut waste and coordinate complex transitions.
+* **Demand for Durable Value:** Growing numbers of households, businesses, investors, and public institutions are actively seeking ways to align financial viability with human and ecological health.
 
 ### Threats *(Pressing on System Boundaries)*
-* **Growing Participant Alienation:** One of the deepest threats to any economic system is losing the trust of the people inside it. As the system fails to improve the lived **States-of-Beings** of ordinary people — or the **States-of-Beings** of the living environment they depend on — widening alienation erodes civic legitimacy, social cohesion, and willingness to play by the rules.
-* **Biophysical Tipping Points:** Climate instability, biodiversity loss, and freshwater stress operate on non-linear thresholds that do not wait for slow price adjustments or political cycles.
-* **Demographic & Fiscal Compression:** Ageing populations and shrinking workforces in major economies strain pension systems, healthcare budgets, and growth-dependent debt models simultaneously.
-* **Automation Outpacing Institutions:** Rapid advances in cognitive automation and geopolitical fragmentation threaten to widen inequality and erode institutional trust faster than legacy rules can adapt.
+* **Growing Participant Alienation:** When an economic system fails to improve the lived **States-of-Beings** of ordinary people — or the living environment they depend on — widening alienation erodes civic trust and legitimacy.
+* **Biophysical Tipping Points:** Climate instability, biodiversity loss, and freshwater stress cross non-linear thresholds that do not wait for slow price adjustments.
+* **Demographic & Fiscal Compression:** Ageing populations and shrinking workforces strain pensions, healthcare, and growth-dependent debt models simultaneously.
+* **Automation Outpacing Institutions:** Rapid cognitive automation and geopolitical fragmentation risk widening inequality faster than legacy institutions can adapt.
 
 ---
 
 ## Why the System Cannot Self-Correct on Its Own
 
-Notice the deeper flaw beneath all three weaknesses: **the dominant economic system lacks an internal self-correction mechanism aligned with living reality.**
+Notice the deeper flaw beneath those weaknesses: **the dominant economic system lacks an internal self-correction mechanism aligned with living reality.**
 
-When the engine damages the health of its participants or shrinks the carrying capacity of its operating environment, the financial headline often keeps flashing green — because repairing damage, treating burnout, and extracting scarcer resources all count as *more* GDP transactions.
+When the engine damages human health or shrinks ecological carrying capacity, the financial headline often keeps flashing green — because repairing damage, treating burnout, and extracting scarcer resources all count as *more* GDP transactions.
 
-A system that rewards its own side effects cannot heal itself. Seeing what is actually happening across every layer of society — and where economic accounting breaks down — means looking past aggregate averages at real actors, their perspectives, and the system in context.
+A system that rewards its own side effects cannot heal itself. Understanding why requires looking past national averages at the living planet, real actors, and the system in context.
 
 > [!IMPORTANT] Key Takeaways
 > - Today's GDP-driven economy excels at mobilising capital and scaling priced goods, without requiring central malice to produce harm.

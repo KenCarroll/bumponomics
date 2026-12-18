@@ -38,8 +38,10 @@ title: "Table of Contents"
 * **[2.3 Participants & Organisations](./02-todays-economic-system/03-actors-perspectives-and-incentives.md):** Mapping how today's economic system pulls Micro, Meso, and Macro participants apart, and why differing perspectives are vital early signals.
 * **[2.4 Products, Services & The Solution-Driven World](./02-todays-economic-system/04-products-services-and-solution-buffers.md):** Turning human needs into recurring products and stacking rigid solution buffers (**Friston**, 2010) that trade living variety for brittle dependency.
 * **[2.5 The Growth Engine & Its Evolutionary Limits](./02-todays-economic-system/05-growth-engine-and-evolutionary-limits.md):** Diminishing marginal returns, overshoot and the Maximum Power Principle, sensory blindness, and evolutionary succession.
-* **[2.6 What Economics Has Already Tried](./02-todays-economic-system/06-what-economics-has-already-tried.md):** Auditing seventeen major schools of economic thought across situations, problems, desired outcomes, actions, and observed outcomes — leading to Ackoff's idealised design.
-* **[2.7 An Idealised Economic System](./02-todays-economic-system/07-an-idealised-economic-system.md):** Five core capabilities a technologically feasible, operationally viable, self-adapting economic system would deliberately build in — bridging directly into Part III.
+* **[2.6 What Economics Has Already Tried](./02-todays-economic-system/06-what-economics-has-already-tried.md):** Auditing seventeen major schools of economic thought across situations, problems, desired outcomes, actions, and observed outcomes.
+* **[2.7 Major Economic Revolutions](./02-todays-economic-system/07-major-economic-revolutions.md):** Layering the five major historical waves — Agricultural, Commercial/Early Modern, Industrial, Digital/Information, and Fourth Industrial / AI-Driven.
+* **[2.8 Economic Transformation: Lessons from History](./02-todays-economic-system/08-economic-transformation-lessons-from-history.md):** Summarising **Roger Bootle & James Vitali's** eight post-war national turnarounds (Policy Exchange, 2024) and ten empirical lessons — leading to Ackoff's idealised design.
+* **[2.9 An Idealised Economic System](./02-todays-economic-system/09-an-idealised-economic-system.md):** Five core capabilities a technologically feasible, operationally viable, self-adapting economic system would deliberately build in — bridging directly into Part III.
 
 ---
 

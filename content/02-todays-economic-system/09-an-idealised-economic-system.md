@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "2.7 An Idealised Economic System"
+title: "2.9 An Idealised Economic System"
 ---
 
-# 2.7 An Idealised Economic System
+# 2.9 An Idealised Economic System
 
-If we apply **Russell L. Ackoff's** idealised design method (Chapter 2.6) to today's economy — keeping his two constraints (**technologically feasible** and **operationally viable** in today's real world) and his one requirement (**capable of rapid and effective learning and adaptation**) — the question shifts from *what went wrong with earlier schools* to a far more constructive one:
+If we apply **Russell L. Ackoff's** idealised design method (Chapter 2.8) to today's economy — keeping his two constraints (**technologically feasible** and **operationally viable** in today's real world) and his one requirement (**capable of rapid and effective learning and adaptation**) — the question shifts from *what went wrong with earlier theories, revolutions, and national turnarounds* to a far more constructive one:
 
 **What would an idealised, self-adapting economic system deliberately build in from day one?**
 
@@ -39,7 +39,7 @@ Finally, an idealised economic system connects daily Micro and Meso reality dire
 
 Notice that nothing in those five capabilities requires science fiction or an imaginary society of saints. Every piece is technologically feasible with tools we already possess, operationally viable in today's world, and built explicitly for rapid learning and self-correction.
 
-Part I established our common ground across personal (Micro), organisational (Meso), and societal (Macro) life. Part II traced how today's economic system slices across all three layers, examined seventeen prior schools of thought, and distilled this **idealised design brief**.
+Part I established our common ground across personal (Micro), organisational (Meso), and societal (Macro) life. Part II traced how today's economic system slices across all three layers, layered seventeen schools of thought, five major economic revolutions, and eight historical national turnarounds, and distilled this **idealised design brief**.
 
 **[Part III](../03-bumponomics/00-part-3-summary.md)** now introduces a concrete framework built from the ground up to meet that brief.
 

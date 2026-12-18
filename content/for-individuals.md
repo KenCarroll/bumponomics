@@ -31,7 +31,7 @@ Modern culture treats problems either as a personal failure to hide or as a poli
 Explore the **Micro** layer on its own without wading into corporate or macroeconomic chapters:
 
 * **[1.1 Personal & Household (Micro)](/01-our-common-ground/01-personal-and-household-problems):** Everyday essentials, caregiving, finite mental bandwidth, and how wider systems press into daily life.
-* **[2.7 What a Problem Actually Is](/03-bumponomics/11-what-a-problem-actually-is):** Why real problems are not optional *"challenges"*, and why isolated fixes shift strain into neighbouring parts of life.
-* **[3.12 The 4Ds](/03-bumponomics/13-the-4ds)** & **[3.13 Proof-of-Problem](/03-bumponomics/14-proof-of-problem):** Separating genuine, escalating harm from everyday noise.
-* **[3.14 The SPARRING Engine](/03-bumponomics/15-the-sparring-engine):** How natural human adaptation works — and why stopping at *negligible gains* matters.
+* **[3.11 What a Problem Actually Is](/03-bumponomics/11-what-a-problem-actually-is):** Why real problems are not optional *"challenges"*, and why isolated fixes shift strain into neighbouring parts of life.
+* **[3.13 The 4Ds](/03-bumponomics/13-the-4ds)** & **[3.14 Proof-of-Problem](/03-bumponomics/14-proof-of-problem):** Separating genuine, escalating harm from everyday noise.
+* **[3.15 The SPARRING Engine](/03-bumponomics/15-the-sparring-engine):** How natural human adaptation works — and why stopping at *negligible gains* matters.
 * **[5.2 Adoption Across Scales (Micro)](/05-seeing-it-in-motion/02-adoption-across-scales#micro-scale-individuals-households):** How the Micro layer connects upward into teams and communities *(with zero software required, or optional shared spaces on [the BUMPS® Platform](https://www.bumps.app))*.
