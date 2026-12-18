@@ -16,7 +16,7 @@ Mapping **WHO'S R-ARSED** explains why spatial blindness endures:
 
 ---
 
-## Existing Options Considered — and Their Results
+## Why Conventional Maps Miss Connected Reality
 
 | Existing Option | What It Gets Right | Where It Falls Short |
 | :--- | :--- | :--- |

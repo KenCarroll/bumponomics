@@ -13,10 +13,9 @@ This companion reference distils the core economic arguments of **BUMPONOMICS®*
 ---
 
 ## Part I — Our Common Ground
-- **[1.1 Personal & Household Problems (Micro)](/01-our-common-ground/01-personal-and-household-problems):** Essentials, caregiving, health, and finite cognitive bandwidth (**Mullainathan & Shafir**, 2013) affect everyone regardless of employment status — often transmitting downstream institutional strain into the home.
-- **[1.2 Organisational & Business Problems (Meso)](/01-our-common-ground/02-organisational-and-business-problems):** Businesses, public bodies, and charities share recurring structural breakdowns — siloed handoffs, short-term margin pressure, burnout, and legacy processes that outlive their purpose.
-- **[1.3 Societal & Planetary Problems (Macro)](/01-our-common-ground/03-societal-and-planetary-problems):** Five interlocking macro breakdowns — ecological overshoot, demographic decline, financialisation, cognitive automation, and commons paralysis — cannot be resolved inside single silos.
-- **[1.4 What a Problem Actually Is](/01-our-common-ground/04-what-a-problem-actually-is):** Progress never eliminates problems — it transforms old problems into better ones. Real problems emerge organically from living States-of-Beings, never manufactured to chase demand.
+- **[1.1 Personal & Household (Micro)](/01-our-common-ground/01-personal-and-household-problems):** Essentials, caregiving, health, and finite cognitive bandwidth (**Mullainathan & Shafir**, 2013) affect everyone regardless of employment status — often transmitting downstream institutional strain into the home.
+- **[1.2 Organisations & Businesses (Meso)](/01-our-common-ground/02-organisational-and-business-problems):** Businesses, public bodies, and charities share recurring structural breakdowns — siloed handoffs, short-term margin pressure, burnout, and legacy processes that outlive their purpose.
+- **[1.3 Societal & Planetary (Macro)](/01-our-common-ground/03-societal-and-planetary-problems):** Five interlocking macro breakdowns — ecological overshoot, demographic decline, financialisation, cognitive automation, and commons paralysis — cannot be resolved inside single silos.
 
 ---
 
@@ -42,12 +41,13 @@ This companion reference distils the core economic arguments of **BUMPONOMICS®*
 - **[3.8 Power, Stakes & WHO'S R-ARSED](/03-bumponomics/08-whos-r-arsed):** Maps why broken situations persist (*Weaponising, Hindering, Orchestrating, Suffering/Solving*) and the six strategic response classes.
 - **[3.9 Problem Constellations & Swarms](/03-bumponomics/09-constellations-and-swarms):** Reveals an organisation's true shape as a constellation of problems and fluid swarms — backed by the **4D Consequence Test**.
 - **[3.10 Polycentric Governance](/03-bumponomics/10-polycentric-governance):** Pairs five **Ways of Organising** with auditable guardrails against vetocracy, herding, and capture.
-- **[3.11 Visualising Problems (The Visual Bump)](/03-bumponomics/11-visualising-problems):** Turns the invisible *"elephant in the room"* into a tangible shared boundary object (**Star & Griesemer**, 1989).
-- **[3.12 The 4Ds](/03-bumponomics/12-the-4ds):** Separates genuine, escalating strain (*Discomfort, Disadvantage, Dysfunction, Demise*) from everyday noise.
-- **[3.13 Proof-of-Problem](/03-bumponomics/13-proof-of-problem):** Multi-party corroboration and asymmetric friction prevent unilateral lobbying and severity inflation.
-- **[3.14 The SPARRING Engine](/03-bumponomics/14-the-sparring-engine):** Pairs falsifiable actions with honest early stops at *negligible gains* — never stopping while an affected party remains at *Dysfunction* or *Demise*.
-- **[3.15 TRADE-OFFS](/03-bumponomics/15-trade-offs):** Keeps money inside *Resources* and exposes costs shifted across *Self, Others, Shared Systems,* and *Living Ecosystems*.
-- **[3.16 The BUMPS Theory of Change](/03-bumponomics/16-bumps-theory-of-change):** Real problems drive change, micro actions compound into macro movements like birds in a flock, and genuinely meaningful shared problems unite competing sides.
+- **[3.11 What a Problem Actually Is](/03-bumponomics/11-what-a-problem-actually-is):** Progress never eliminates problems — it transforms old problems into better ones. Real problems emerge organically from living States-of-Beings, never manufactured to chase demand.
+- **[3.12 Visualising Problems (The Visual Bump)](/03-bumponomics/12-visualising-problems):** Turns the invisible *"elephant in the room"* into a tangible shared boundary object (**Star & Griesemer**, 1989).
+- **[3.13 The 4Ds](/03-bumponomics/13-the-4ds):** Separates genuine, escalating strain (*Discomfort, Disadvantage, Dysfunction, Demise*) from everyday noise.
+- **[3.14 Proof-of-Problem](/03-bumponomics/14-proof-of-problem):** Multi-party corroboration and asymmetric friction prevent unilateral lobbying and severity inflation.
+- **[3.15 The SPARRING Engine](/03-bumponomics/15-the-sparring-engine):** Pairs falsifiable actions with honest early stops at *negligible gains* — never stopping while an affected party remains at *Dysfunction* or *Demise*.
+- **[3.16 TRADE-OFFS](/03-bumponomics/16-trade-offs):** Keeps money inside *Resources* and exposes costs shifted across *Self, Others, Shared Systems,* and *Living Ecosystems*.
+- **[3.17 The BUMPS Theory of Change](/03-bumponomics/17-bumps-theory-of-change):** Real problems drive change, micro actions compound into macro movements like birds in a flock, and genuinely meaningful shared problems unite competing sides.
 
 ---
 

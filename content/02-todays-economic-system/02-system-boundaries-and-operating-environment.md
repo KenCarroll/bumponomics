@@ -36,7 +36,9 @@ Look closely at the mismatch exposed by that boundary:
 
 In everyday life, we tend to picture boundaries as fixed walls — skin around a body, brick around a factory, or borders on a map. Yet living systems do not stay separate from their environment by sealing themselves off; a completely sealed organism or business dies quickly.
 
-In statistics and neuroscience, this living interface is known as a **Markov blanket** — a term coined by computer scientist **Judea Pearl** (*Probabilistic Reasoning in Intelligent Systems*, 1988) and applied to living, self-organising systems by neuroscientist **Karl Friston** (*"Life as we know it"*, 2013). Rather than a solid wall, a Markov blanket is a **porous sensing-and-acting boundary**: it separates *inside* from *outside* through two active channels — what a system can **sense** from the world around it, and how it can **act** back on that world.
+In statistics and neuroscience, this living interface is known as a **Markov blanket** — a term coined by computer scientist **Judea Pearl** (*Probabilistic Reasoning in Intelligent Systems*, 1988) and applied to living systems by neuroscientist **Karl Friston** (*"Life as we know it"*, 2013).
+
+Rather than a solid wall, a Markov blanket is a **porous sensing-and-acting boundary**. It separates *inside* from *outside* through two active channels: what a system can **sense** from the world around it, and how it can **act** back on that world.
 
 Seen through this lens, three nested boundaries shape every real economy:
 
@@ -52,7 +54,7 @@ Crucially, unlike a biological cell membrane, human and institutional boundaries
 
 When an economic system draws its boundary around market transactions alone, **it cannot sense — let alone self-correct — the damage it pushes across that line.**
 
-It pulls in human energy, natural capital, and social trust from the operating environment, while pushing back burnout, unpriced emissions, fragile debt, and eroding communities. Economists have studied such unpriced spillovers since **Arthur Pigou** (*The Economics of Welfare*, 1920) formalised *"externalities"* — yet in daily financial accounting, unpriced living realities still sit largely outside the ledger.
+It pulls in human energy, natural capital, and social trust from the operating environment. At the same time, it pushes back burnout, unpriced emissions, fragile debt, and eroding communities. Economists have studied these unpriced spillovers since **Arthur Pigou** (*The Economics of Welfare*, 1920) formalised *"externalities"*, yet unpriced living realities still sit outside daily financial ledgers.
 
 Equally important, **not everyone holds equal power to draw that boundary**:
 - Actors with capital, market scale, or rule-making authority decide what gets priced, measured, and protected inside the ledger.

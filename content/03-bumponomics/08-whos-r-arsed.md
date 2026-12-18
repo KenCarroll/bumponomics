@@ -5,59 +5,30 @@ title: "3.8 Power, Stakes & WHO'S R-ARSED"
 
 # 3.8 Power, Stakes & WHO'S R-ARSED
 
-A serious economic problem rarely persists from lack of intelligence or technology. In human systems, **a problem often persists because it is, in fact, a solution for someone else** — quietly functioning as a revenue stream, leverage, or protective routine.
+A serious economic problem rarely persists from lack of intelligence or technology. In human systems, **a problem often persists because it is, in fact, a solution for someone else** — quietly functioning as a revenue stream, political leverage, or protective routine.
+
+Public debate usually misses this by swinging between naive technocracy (ignoring power altogether) and moral caricatures of permanent "villains" and "victims." Earlier lenses — stakeholder grids (**Freeman**, 1984), Public Choice Theory (**Buchanan & Tullock**, 1962), and **Russell Ackoff's** four problem treatments (1978) — each saw part of the picture, yet missed how the exact same actor shifts roles around a live problem.
 
 ---
 
-## The Situation & Problem: Why Better Ideas Still Stall
+## The WHO'S Positions of Power
 
-Reformers, economists, and civic leaders routinely assume that once a better policy or technology is proven on paper, adoption will follow. Yet across healthcare, housing, energy, and corporate governance, demonstrably broken arrangements survive for decades.
+To map power without simplistic blame, **BUMPONOMICS®** asks a direct colloquial question: **WHO'S R-ARSED?** *(formally: Stakeholder Power & Response Mapping)*. The collective answer to *"Can we be arsed?"* measures real energy for change — linking four contextual power positions (**WHO'S**) to six strategic response classes (**R-ARSED**).
 
-When people try to explain why, public debate usually collapses into two unhelpful extremes:
-- **Naive technocracy**, which ignores power and vested incentives altogether; or
-- **Moral caricatures**, which sort society into permanent "villains" and "victims", polarising communities and blinding reformers to legitimate protective resistance.
+Rather than labelling people as permanent heroes or villains, **WHO'S** maps what an actor is *doing* relative to one specific problem:
 
----
+* <BumpsIcon name="weaponising" :size="18" /> **W — Weaponising:** Capturing profit, budget, or leverage from an unresolved problem — and actively keeping it alive.
+* <BumpsIcon name="hindering" :size="18" /> **H — Hindering:** Slowing or blocking change — sometimes out of self-interest, sometimes to protect genuine safety, standards, or stability.
+* <BumpsIcon name="orchestrating" :size="18" /> **O — Orchestrating:** Shaping the rules, resources, and relationships around the situation.
+* <BumpsIcon name="suffering" :size="18" /> **S — Suffering (and/or Solving):** Absorbing the real cost of the breakdown — the **only mandatory position** (*without a sufferer, there is no problem*). Activates *Solving* when the Sufferer acts directly or recruits a **Solver**.
 
-## Existing Options Considered — and Their Results
-
-Management science, political economy, and systems thinking have already produced valuable lenses for mapping actors and responses:
-
-| Existing Option | What It Gets Right | Where It Falls Short |
-| :--- | :--- | :--- |
-| **Stakeholder Mapping / Power–Interest Grids**<br>*(Freeman, 1984; Mendelow, 1981; Eden & Ackermann, 1998)* | Forces organisations to identify who holds influence and who is affected by a decision. | Static and generic — classifies people by abstract "interest" rather than what they are actually *doing* to a specific problem. |
-| **Public Choice Theory**<br>*(Buchanan & Tullock, 1962)* | Exposed rent-seeking, regulatory capture, and self-interested incentives inside public institutions. | Often assumes actors are permanently self-serving, missing protective resistance and shifting contextual roles. |
-| **Ackoff's Four Problem Treatments**<br>*(Russell Ackoff, 1978)* | Distinguished cleanly between **Absolve**, **Resolve**, **Solve**, and **Dissolve** — showing why redesigning conditions beats endless patching. | Stops at four categories; does not explicitly name **Revolve** (actors profiting from reproducing a problem) or **Evolve** (turning a constraint into a new living capability). |
+One person can occupy several positions at once. A hospital director can simultaneously *suffer* from staff shortages, *orchestrate* a new care model, *hinder* a rushed protocol change for patient safety, and *weaponise* the crisis to win emergency funding. Honest mapping therefore records observed behaviour — never guessed motives — and traces who holds authority versus who absorbs fallout without a seat at the table.
 
 ---
 
-## Why WHO'S R-ARSED Earns Its Place
+## The Six Strategic Response Classes (`R-ARSED`)
 
-To map political economy without simplistic blame, **BUMPONOMICS®** asks a direct colloquial question: **WHO'S R-ARSED?** *(formally: Stakeholder Power & Response Mapping)*. The collective answer to *"Can we be arsed?"* measures real energy for change — linking four power postures (**WHO'S**) to six strategic response classes (**R-ARSED**).
-
-### The WHO'S Positions of Power
-
-Rather than labelling people as permanent heroes or villains, the **WHO'S** framework maps **contextual positions** relative to a specific problem. A single person or institution can occupy more than one position at the same time — and shift positions as conditions change.
-
-| Position | Stance | Core Dynamic | Key Question |
-| :--- | :--- | :--- | :--- |
-| <BumpsIcon name="weaponising" :size="18" /> **W — Weaponising** | Exploiting | Capturing advantage, budget, or leverage from an unresolved problem. | *Who benefits from this problem continuing — and are they actively sustaining it?* |
-| <BumpsIcon name="hindering" :size="18" /> **H — Hindering** | Obstructing | Slowing or blocking change — sometimes out of self-interest, sometimes to protect safety, standards, or stability. | *What is blocking transformation, and is that resistance protective or entrenched?* |
-| <BumpsIcon name="orchestrating" :size="18" /> **O — Orchestrating** | Coordinating | Actively shaping resources, rules, and relationships around the situation. | *Who holds the levers to steer change — or defend the status quo?* |
-| <BumpsIcon name="suffering" :size="18" /> **S — Suffering (and/or Solving)** | Carrying / Acting | Absorbing the cost of the breakdown — the **only mandatory position** (*without a sufferer, there is no problem*). Activates *Solving* when the Sufferer acts directly (**Sufferer/Solver**) or recruits an external **Solver**. | *Who pays the real price, and are they solving it themselves or hiring help?* |
-
-#### Four Rules of Honest Actor Mapping
-
-1. **Positions, Not Personalities:** A hospital director can simultaneously *suffer* from staff shortages, *orchestrate* a new care model, *hinder* a rushed protocol change for patient safety, and *weaponise* the crisis to win emergency funding.
-2. **Evidence Over Assumption:** Record observed behaviour rather than guessing hidden motives.
-3. **Conditional Alignment:** A hindering actor may support the larger goal while opposing the timing, risk, or unfair cost distribution of a specific proposal.
-4. **Power & Agency:** Always trace who holds decision authority, who controls resources, and who absorbs the fallout without a seat at the table.
-
----
-
-### The Six Strategic Response Classes (R-ARSED)
-
-Building directly on systems theorist **Russell Ackoff's** four problem treatments (*The Art of Problem Solving*, 1978: *Absolve, Resolve, Solve, Dissolve*) and adding self-perpetuating cycles (**Revolve**) and evolutionary renewal (**Evolve**), **BUMPONOMICS** classifies every strategic move into six response classes spelling **R-ARSED**:
+Building on **Russell Ackoff's** four problem treatments (*The Art of Problem Solving*, 1978: *Absolve, Resolve, Solve, Dissolve*) and adding self-perpetuating cycles (**Revolve**) and evolutionary renewal (**Evolve**), **BUMPONOMICS®** classifies every strategic move into six response classes:
 
 <figure class="editorial-figure">
   <img src="/images/whos-r-arsed.jpg" alt="Editorial illustration of WHO'S R-ARSED showing the six strategic response paths around a problem: Revolving, Absolving, Resolving, Solving, Evolving, and Dissolving." loading="lazy" />
@@ -66,16 +37,14 @@ Building directly on systems theorist **Russell Ackoff's** four problem treatmen
 
 | Class | Core Question | What It Does to the Problem |
 | :--- | :--- | :--- |
-| <BumpsIcon name="revolve" :size="18" /> **R — Revolve** | What keeps reproducing or amplifying this problem? | Sustains or feeds the problem — either intentionally for profit/power or unintentionally through perverse incentives. |
-| <BumpsIcon name="absolve" :size="18" /> **A — Absolve** *(adapted from Ackoff)* | Can this be set aside or cleanly handed off? | Steps away from a below-threshold issue or transfers ownership cleanly to a better-placed actor rather than hoarding it. |
-| <BumpsIcon name="resolve" :size="18" /> **R — Resolve** | Can we reach a workable settlement or patch? | Brings the situation to an acceptable temporary state without removing root causes. |
-| <BumpsIcon name="solve" :size="18" /> **S — Solve** | Can we directly fix the obstacle inside current rules? | Engineers an operational fix to overcome a well-defined breakdown. |
-| <BumpsIcon name="evolve" :size="18" /> **E — Evolve** | Can this constraint become a new capability? | Adapts the actor or system so the former obstacle becomes an integrated strength. |
-| <BumpsIcon name="dissolve" :size="18" /> **D — Dissolve** | Can we redesign the conditions that generate the problem? | Changes the underlying rules, boundaries, or assumptions so the problem ceases to exist in its old form. |
+| <BumpsIcon name="revolve" :size="18" /> **R — Revolve** | What keeps reproducing this problem? | Sustains or feeds the problem — intentionally for profit/power or via perverse incentives. |
+| <BumpsIcon name="absolve" :size="18" /> **A — Absolve** | Can this be set aside or handed off? | Steps away from a minor issue or transfers ownership cleanly to a better-placed actor. |
+| <BumpsIcon name="resolve" :size="18" /> **R — Resolve** | Can we reach a workable patch? | Brings the situation to an acceptable temporary state without removing root causes. |
+| <BumpsIcon name="solve" :size="18" /> **S — Solve** | Can we fix the obstacle directly? | Engineers an operational fix inside current rules for a well-defined breakdown. |
+| <BumpsIcon name="evolve" :size="18" /> **E — Evolve** | Can this constraint become a strength? | Adapts the actor or system so the former obstacle becomes a new living capability. |
+| <BumpsIcon name="dissolve" :size="18" /> **D — Dissolve** | Can we redesign the root conditions? | Changes underlying rules, boundaries, or assumptions so the old problem ceases to arise. |
 
-#### Key Principles of Response
-
-* **No Rigid Hierarchy:** No class is automatically "good" or "bad"; trouble strikes when institutions patch with *Resolve* when broken rules demand *Dissolve*. Unchecked, policy swings in a recurring trap:
+No response class is automatically "good" or "bad." Trouble strikes when institutions keep patching with *Resolve* while broken rules trap policy in a recurring cycle:
 
 ```mermaid
 flowchart LR
@@ -84,9 +53,10 @@ flowchart LR
   SO --> RV["4. Revolve (Rent-Seeking)<br/>Profits from recurring scarcity"]
   RV --> AB
 ```
-* **From Drama Triangle to Empowerment Dynamic:** Mapping **Stephen Karpman's** *Drama Triangle* (1968) and **David Emerald's** *Empowerment Dynamic* (2005) onto **WHO'S R-ARSED** exposes why systems get stuck in *Revolve*: passive **Victims** (*Suffering + Absolving*), **Persecutors** (*Weaponising + destructive Hindering*), and codependent **Rescuers** (*Orchestrating/Solvers* applying temporary bandages to keep Sufferers dependent). Shifting into **Creators** (*Sufferer/Solvers + Orchestrating*), **Challengers** (*constructive Hindering* protecting safety), and **Coaches** (*empowering Orchestrating*) unlocks *Solve, Evolve,* and *Dissolve*.
+
+Mapping **Stephen Karpman's** *Drama Triangle* (1968) and **David Emerald's** *Empowerment Dynamic* (2005) onto **WHO'S R-ARSED** explains how systems escape *Revolve*. Shifting out of passive **Victims**, **Persecutors**, and codependent **Rescuers** into **Creators** (*Sufferer/Solvers*), **Challengers** (*constructive Hindering* protecting safety), and **Coaches** (*empowering Orchestrating*) unlocks genuine *Solve, Evolve,* and *Dissolve* moves.
 
 > [!IMPORTANT] Key Takeaways
 > - Entrenched problems persist because real actors hold conflicting stakes (**WHO'S**: *Weaponising, Hindering, Orchestrating, Suffering/Solving* — with *Suffering* as the only mandatory role).
-> - Six **Response Classes** (*Revolve, Absolve, Resolve, Solve, Evolve, Dissolve*) distinguish symptom-sustaining traps from genuine transformation.
-> - Shifting from Drama Triangle traps (*Victim, Persecutor, Rescuer*) to Empowerment roles (*Creator, Challenger, Coach*) unlocks *Solve, Evolve,* and *Dissolve*.
+> - Six **Response Classes** (*Revolve, Absolve, Resolve, Solve, Evolve, Dissolve*) separate symptom-sustaining traps from genuine transformation.
+> - Moving from Drama Triangle roles (*Victim, Persecutor, Rescuer*) to Empowerment roles (*Creator, Challenger, Coach*) breaks *Revolve* lock-in.

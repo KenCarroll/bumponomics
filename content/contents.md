@@ -26,10 +26,9 @@ title: "Table of Contents"
 ---
 
 ### <BumpsIcon name="problem" :size="20" /> [Part I — Our Common Ground](./01-our-common-ground/00-part-1-summary.md)
-* **[1.1 Personal & Household Problems (Micro)](./01-our-common-ground/01-personal-and-household-problems.md):** Everyday living costs, finite time and mental bandwidth, caregiving, health, and the quiet pressures inside homes and families.
-* **[1.2 Organisational & Business Problems (Meso)](./01-our-common-ground/02-organisational-and-business-problems.md):** Siloed handoffs, short-term margin pressure, workplace burnout, legacy processes, and sensory distance between boardrooms and frontlines.
-* **[1.3 Societal & Planetary Problems (Macro)](./01-our-common-ground/03-societal-and-planetary-problems.md):** Five interlocking macro breakdowns — ecological overshoot, demographic decline, financialisation, cognitive automation, and global commons paralysis.
-* **[1.4 What a Problem Actually Is](./01-our-common-ground/04-what-a-problem-actually-is.md):** Problems vs. *"challenges"*, why real problems drive economic value, and organic emergence vs. manufactured demand.
+* **[1.1 Personal & Household (Micro)](./01-our-common-ground/01-personal-and-household-problems.md):** Everyday living costs, finite time and mental bandwidth, caregiving, health, and the quiet pressures inside homes and families.
+* **[1.2 Organisations & Businesses (Meso)](./01-our-common-ground/02-organisational-and-business-problems.md):** Siloed handoffs, short-term margin pressure, workplace burnout, legacy processes, and sensory distance between boardrooms and frontlines.
+* **[1.3 Societal & Planetary (Macro)](./01-our-common-ground/03-societal-and-planetary-problems.md):** Five interlocking macro breakdowns — ecological overshoot, demographic decline, financialisation, cognitive automation, and global commons paralysis.
 
 ---
 
@@ -64,14 +63,15 @@ title: "Table of Contents"
 * **[3.10 Polycentric Governance](./03-bumponomics/10-polycentric-governance.md):** Five Ways of Organising and auditable safeguards against vetocracy, herding, and capture.
 
 **Factor 3 — Problems**
-* **[3.11 Visualising Problems (The Visual Bump)](./03-bumponomics/11-visualising-problems.md):** Moving problems from an invisible *"elephant in the room"* into a tangible shared boundary object.
-* **[3.12 The 4Ds](./03-bumponomics/12-the-4ds.md):** Separating genuine, escalating strain (*Discomfort → Disadvantage → Dysfunction → Demise*) from everyday noise.
-* **[3.13 Proof-of-Problem](./03-bumponomics/13-proof-of-problem.md):** Multi-party corroboration and asymmetric friction that stop unilateral lobbying and severity inflation.
+* **[3.11 What a Problem Actually Is](./03-bumponomics/11-what-a-problem-actually-is.md):** Real problems vs. optional *"challenges"*, why problems drive economic value, and organic emergence vs. manufactured demand.
+* **[3.12 Visualising Problems (The Visual Bump)](./03-bumponomics/12-visualising-problems.md):** Moving problems from an invisible *"elephant in the room"* into a tangible shared boundary object.
+* **[3.13 The 4Ds](./03-bumponomics/13-the-4ds.md):** Separating genuine, escalating strain (*Discomfort → Disadvantage → Dysfunction → Demise*) from everyday noise.
+* **[3.14 Proof-of-Problem](./03-bumponomics/14-proof-of-problem.md):** Multi-party corroboration and asymmetric friction that stop unilateral lobbying and severity inflation.
 
 **The Function `f(...)` — How They Interact**
-* **[3.14 The SPARRING Engine](./03-bumponomics/14-the-sparring-engine.md):** Observed human adaptive behaviour, Actions vs. reusable Solutions, falsifiability, and stopping at *negligible gains*.
-* **[3.15 TRADE-OFFS](./03-bumponomics/15-trade-offs.md):** Pairing five finite inputs (**TRADE**) against four living systemic outcomes (**OFFS**) across *Self, Others, Shared Systems,* and *Living Ecosystems*.
-* **[3.16 The BUMPS Theory of Change](./03-bumponomics/16-bumps-theory-of-change.md):** Real problems as necessary conditions, micro-to-macro flocking, and higher-order shared problems uniting competing sides.
+* **[3.15 The SPARRING Engine](./03-bumponomics/15-the-sparring-engine.md):** Observed human adaptive behaviour, Actions vs. reusable Solutions, falsifiability, and stopping at *negligible gains*.
+* **[3.16 TRADE-OFFS](./03-bumponomics/16-trade-offs.md):** Pairing five finite inputs (**TRADE**) against four living systemic outcomes (**OFFS**) across *Self, Others, Shared Systems,* and *Living Ecosystems*.
+* **[3.17 The BUMPS Theory of Change](./03-bumponomics/17-bumps-theory-of-change.md):** Real problems as necessary conditions, micro-to-macro flocking, and higher-order shared problems uniting competing sides.
 
 ---
 

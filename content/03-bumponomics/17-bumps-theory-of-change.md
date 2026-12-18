@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "3.16 The BUMPS Theory of Change"
+title: "3.17 The BUMPS Theory of Change"
 ---
 
-# 3.16 The BUMPS Theory of Change
+# 3.17 The BUMPS Theory of Change
 
 With Conditions for Progress (`3.1`), **Places** (`3.2–3.5`), **Participants** (`3.6–3.10`), **Problems** (`3.11–3.13`), **SPARRING** (`3.14`), and **TRADE-OFFS** (`3.15`) now on the table, one decisive question remains: **how does real change actually happen inside a complex economy?**
 

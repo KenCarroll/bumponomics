@@ -177,4 +177,4 @@ Asking that exact question — *starting from today's real world, what would a g
 > [!IMPORTANT] Key Takeaways
 > - Comparing seventeen economic schools by their situations, problems, desired outcomes, promoted actions, and observed outcomes shows that each built real tools while hitting clear boundary limits.
 > - Rather than adding another patchwork fix, **Russell Ackoff's** *idealised design* (1974 / 2006) sets **two constraints** (**technologically feasible** and **operationally viable**) and **one requirement** (**capable of rapid and effective learning and adaptation**) — producing an **ideal-seeking** system, never a static utopia.
-> - Defining what that missing, self-adapting engine requires is the bridge into Chapter 2.7 and Part III.
+> - Defining what an idealised, self-adapting economic system would deliberately build in (Chapter 2.7) forms the bridge into Part III.

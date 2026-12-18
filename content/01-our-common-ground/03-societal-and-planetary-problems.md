@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "1.3 Societal & Planetary Problems (Macro)"
+title: "1.3 Societal & Planetary (Macro)"
 ---
 
-# 1.3 Societal & Planetary Problems (Macro)
+# 1.3 Societal & Planetary (Macro)
 
 Step up one final layer — from personal life (Micro) and organisations (Meso) to the wider societal, financial, and ecological systems that hold everything else together.
 
@@ -26,7 +26,9 @@ Even as clean energy advances, rising material use, biodiversity loss, and extre
 
 At the personal and household level, continuous competitive pressure is colliding with human biological limits. Workplace burnout — formally recognised by the World Health Organization (ICD-11, 2019) as an occupational phenomenon resulting from chronic unmanaged workplace stress — reflects growing cognitive and emotional strain across both frontline and knowledge work.
 
-At the same time, rising costs of essential foundations — housing, childcare, healthcare, and stable employment — have made family formation increasingly precarious. According to the *United Nations World Population Prospects* (2024 revision), fertility rates across much of the developed and rapidly developing world have fallen below the replacement level of 2.1 births per woman. When an entire society's incentives make it difficult for people to rest, care for one another, and raise the next generation, demographic decline turns personal strain into a macro structural crisis.
+At the same time, rising costs of essential foundations — housing, childcare, healthcare, and stable employment — have made family formation increasingly precarious. According to the *United Nations World Population Prospects* (2024 revision), fertility rates across much of the developed and rapidly developing world have fallen below the replacement level of 2.1 births per woman.
+
+When an entire society's incentives make it difficult for people to rest, care for one another, and raise the next generation, demographic decline turns personal strain into a macro structural crisis.
 
 ### 3. Financialisation & Debt Decoupling
 

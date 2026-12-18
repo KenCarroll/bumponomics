@@ -36,11 +36,12 @@ $$\text{Progress}(\pm) = f(\text{Places},\ \text{Participants},\ \text{Problems}
 * **[3.10 Polycentric Governance](./10-polycentric-governance.md):** Coordinating across overlapping scales without central command or fragmented collapse.
 
 ### Factor 3 — Problems *(The engine of value & action)*
-* **[3.11 Visualising Problems (The Visual Bump)](./11-visualising-problems.md):** Moving problems from an invisible *"elephant in the room"* to a tangible shared abstraction.
-* **[3.12 The 4Ds](./12-the-4ds.md):** Separating genuine, escalating strain (*Discomfort → Disadvantage → Dysfunction → Demise*) from everyday noise.
-* **[3.13 Proof-of-Problem](./13-proof-of-problem.md):** Multi-party corroboration that stops unilateral lobbying and severity inflation.
+* **[3.11 What a Problem Actually Is](./11-what-a-problem-actually-is.md):** Distinguishing real problems from optional *"challenges"*, why problems drive economic value, and organic emergence vs. manufactured demand.
+* **[3.12 Visualising Problems (The Visual Bump)](./12-visualising-problems.md):** Moving problems from an invisible *"elephant in the room"* to a tangible shared abstraction.
+* **[3.13 The 4Ds](./13-the-4ds.md):** Separating genuine, escalating strain (*Discomfort → Disadvantage → Dysfunction → Demise*) from everyday noise.
+* **[3.14 Proof-of-Problem](./14-proof-of-problem.md):** Multi-party corroboration that stops unilateral lobbying and severity inflation.
 
 ### The Function `f(...)` — How They Interact to Create `Progress(±)`
-* **[3.14 The SPARRING Engine](./14-the-sparring-engine.md):** The observed human self-correcting loop — acting, reviewing, and stopping at *negligible gains*.
-* **[3.15 TRADE-OFFS](./15-trade-offs.md):** Multi-party accounting across *Self, Others, Shared Systems,* and *Living Ecosystems*.
-* **[3.16 The BUMPS Theory of Change](./16-bumps-theory-of-change.md):** How real problems drive change, micro actions compound into macro movements, and shared bumps align competing sides.
+* **[3.15 The SPARRING Engine](./15-the-sparring-engine.md):** The observed human self-correcting loop — acting, reviewing, and stopping at *negligible gains*.
+* **[3.16 TRADE-OFFS](./16-trade-offs.md):** Multi-party accounting across *Self, Others, Shared Systems,* and *Living Ecosystems*.
+* **[3.17 The BUMPS Theory of Change](./17-bumps-theory-of-change.md):** How real problems drive change, micro actions compound into macro movements, and shared bumps align competing sides.

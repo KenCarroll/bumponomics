@@ -1,11 +1,16 @@
 ---
 layout: doc
-title: "1.1 Personal & Household Problems (Micro)"
+title: "1.1 Personal & Household (Micro)"
 ---
 
-# 1.1 Personal & Household Problems (Micro)
+# 1.1 Personal & Household (Micro)
 
 Start with everyday life — whether someone is raising children, studying, caring for ageing parents, retired, living with illness or disability, looking for work, or earning a wage. Across every stage of life, real problems show up long before anyone opens a newspaper or reads an economic forecast.
+
+<figure class="editorial-figure">
+  <img src="/images/micro-household-landscape.jpg" alt="Editorial illustration titled Everyday Life & Home showing interconnected mountain ridges labelled Housing & Essentials, Caregiving, Isolation, Mental Bandwidth, Health & Rest, Time Scarcity, Insecurity, and Hidden Pressures." loading="lazy" />
+  <figcaption>Everyday life and home: personal pressures rarely arrive one at a time — they form a connected landscape of stacked demands.</figcaption>
+</figure>
 
 ---
 

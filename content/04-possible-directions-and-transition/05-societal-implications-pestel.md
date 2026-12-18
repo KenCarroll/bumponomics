@@ -37,7 +37,9 @@ As **BUMPONOMICS** matures, extractive perpetual corporations gradually give way
 ### <BumpsIcon name="technological" :size="18" /> Technological — Radical Selectivity in What We Produce
 The technological implications are equally profound. Strip away manufactured demand and speculative churn, and society confronts a stark personal litmus test: ***if no one paid you to chase contrived output, where would you intrinsically invest your TRADE-OFFS (Time, Resources, Attention, Direction, Energy)?***
 
-Most people would invest first in family, health, food, craft, care, and their living surroundings. Complex, specialised technology — medicine, clean grids, aviation, basic science — still emerges wherever a shared problem is compelling enough to warrant coordinated human **TRADE-OFFS** and patient stewardship capital. What drops drastically is the mountain of disposable, contrived goods and manipulative software — redirecting ingenuity, supported by **Human Intelligence (HI) over AI** and **Large Living Networks**, towards durable, repairable tools that widen living variety without permanent solution scaffolding.
+Most people would invest first in family, health, food, craft, care, and their living surroundings. Complex, specialised technology — medicine, clean grids, aviation, basic science — still emerges wherever a shared problem warrants coordinated human **TRADE-OFFS** and patient stewardship capital.
+
+What drops drastically is the mountain of disposable, contrived goods and manipulative software — redirecting ingenuity, backed by **Human Intelligence (HI) over AI** and **Large Living Networks**, towards durable, repairable tools that widen living variety without permanent solution scaffolding.
 
 ---
 

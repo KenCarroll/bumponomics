@@ -50,10 +50,8 @@ A temporary **Swarm** — six shopkeepers, two logistics managers, a school pare
 
 Before spending serious capital, they run a **TRADE-OFFS** check on a small, **reversible 6-week Action**:
 
-| Lens | What the 6-Week Pilot Actually Trades |
-| :--- | :--- |
-| **TRADE (Inputs)** | Small municipal grant + unused car-park bay (**Resources**); 2 hours/week paid coordination release time (**Time/Attention**); shared micro-hub routine (**Direction/Energy**). |
-| **OFFS (Outcomes)** | Cleaner school-gate air (**Operating Environment**); faster driver drop-offs without fines (**Fairness**); calmer street and steadier footfall (**States-of-Beings**); scalable blueprint if it works (**Future**). |
+* **TRADE (Inputs):** Small municipal grant + unused car-park bay (**Resources**); 2 hours/week paid coordination release time (**Time/Attention**); shared micro-hub routine (**Direction/Energy**).
+* **OFFS (Outcomes):** Cleaner school-gate air (**Operating Environment**); faster driver drop-offs without fines (**Fairness**); calmer street and steadier footfall (**States-of-Beings**); scalable blueprint if it works (**Future**).
 
 **Falsification criterion committed upfront:** *If on-time shop deliveries fall below existing reliability or morning van idling outside the school drops by less than a clear agreed threshold after six weeks, stop the pilot and pivot.*
 

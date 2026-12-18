@@ -5,7 +5,7 @@ title: "5.2 Adoption Across Scales"
 
 # 5.2 Adoption Across Scales
 
-Real economic change does not wait for a global treaty. Putting the **[BUMPS Theory of Change](../03-bumponomics/16-bumps-theory-of-change.md#bumps-theory-of-change)** into motion, it starts wherever a person, business, or community refuses to keep funding a broken loop — and spreads only as fast as real results earn trust.
+Real economic change does not wait for a global treaty. Putting the **[BUMPS Theory of Change](../03-bumponomics/17-bumps-theory-of-change.md#bumps-theory-of-change)** into motion, it starts wherever a person, business, or community refuses to keep funding a broken loop — and spreads only as fast as real results earn trust.
 
 > [!NOTE] From the Field — The Biggest Surprise in Building BUMPS®
 > Across ten years of taking the BUMPS® platform from concept to reality, the single biggest surprise was discovering that **individuals (Micro), businesses and organisations (Meso), and societal institutions (Macro) are simply not problem-transforming.** Problems exist everywhere, hiding in plain sight — we simply cannot seem to see them, **yet they define everything we do.** Treated as a negative stigma or almost *"not a thing"*, most people and organisations genuinely lack a shared way of seeing and navigating them.
@@ -44,7 +44,9 @@ When a problem spans neighbourhoods, supply chains, watersheds, or industry stan
 
 ## Open Method vs. the BUMPS Platform
 
-**Open Method vs. One Optional Platform:** Anyone can apply the **BUMPONOMICS®** lens and method independently — in a household, business, worker group, or city — with zero software lock-in or fees. The manuscript itself is published under **CC BY-NC-ND 4.0** solely to protect the text against commercial repackaging without permission, while **Bumpconductor B.V.** builds **[the BUMPS Platform](https://www.bumps.app)** and **BUMPSKILLS™** as one optional platform designed to *connect people with problems*. To prevent platform capture, **the BUMPS Platform** is never mandatory, supports portable open exports so communities can move their mapped landscapes anywhere, and applies BUMPONOMICS recursively to itself.
+**Open Method vs. One Optional Platform:** Anyone can apply the **BUMPONOMICS®** lens and method independently — in a household, business, worker group, or city — with zero software lock-in or fees. The manuscript itself is published under **CC BY-NC-ND 4.0** solely to protect the text against commercial repackaging without permission.
+
+**Bumpconductor B.V.** builds **[the BUMPS Platform](https://www.bumps.app)** and **BUMPSKILLS™** as one optional platform designed to *connect people with problems*. To prevent platform capture, it is never mandatory, supports portable open exports, and applies BUMPONOMICS recursively to itself.
 
 | Scale & Coordination Load | Independent Use | **[the BUMPS Platform](https://www.bumps.app)** *(Optional)* |
 | :--- | :--- | :--- |

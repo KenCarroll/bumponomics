@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "1.4 What a Problem Actually Is"
+title: "3.11 What a Problem Actually Is"
 ---
 
-# 1.4 What a Problem Actually Is
+# 3.11 What a Problem Actually Is
 
 Problems are not minor annoyances to brush aside. They are basic to living systems — real gaps, unmet needs, hard natural limits, and stuck situations waiting to change.
 

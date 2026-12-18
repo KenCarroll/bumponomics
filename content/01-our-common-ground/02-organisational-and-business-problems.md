@@ -1,13 +1,18 @@
 ---
 layout: doc
-title: "1.2 Organisational & Business Problems (Meso)"
+title: "1.2 Organisations & Businesses (Meso)"
 ---
 
-# 1.2 Organisational & Business Problems (Meso)
+# 1.2 Organisations & Businesses (Meso)
 
 Step one layer up from personal life into the organisations that produce goods, deliver services, and run public infrastructure — family businesses, growing enterprises, multinational corporations, hospitals, schools, charities, and municipal councils.
 
 From the outside, an organisation looks like a tidy structure of departments, budgets, and job titles. Inside, almost every leader and frontline worker recognises a very different daily reality.
+
+<figure class="editorial-figure">
+  <img src="/images/meso-organisation-landscape.jpg" alt="Editorial illustration titled Organisations & Businesses showing interconnected mountain ridges labelled Margin Pressure, Boardroom Distance, Legacy Drag, Siloed Handoffs, Broken Processes, Staff Turnover, Short-Termism, and Burnout." loading="lazy" />
+  <figcaption>Organisations and businesses: beneath tidy org charts sits an interconnected terrain of siloed handoffs, margin pressure, legacy drag, and burnout.</figcaption>
+</figure>
 
 ---
 

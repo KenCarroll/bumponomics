@@ -133,7 +133,7 @@ hero:
       </p>
       <div class="transparency-links">
         <a href="/03-bumponomics/08-whos-r-arsed">Ch. 3.5: WHO'S R-ARSED →</a>
-        <a href="/03-bumponomics/15-trade-offs">Ch. 3.8: TRADE-OFFS →</a>
+        <a href="/03-bumponomics/16-trade-offs">Ch. 3.8: TRADE-OFFS →</a>
       </div>
     </div>
   </div>

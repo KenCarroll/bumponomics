@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "3.11 Visualising Problems (The Visual Bump)"
+title: "3.12 Visualising Problems (The Visual Bump)"
 ---
 
-# 3.11 Visualising Problems (The Visual Bump)
+# 3.12 Visualising Problems (The Visual Bump)
 
 One reason households, boardrooms, and governments struggle to transform serious problems is that problems remain **invisible**. Inside most rooms, a recurring breakdown behaves like an **invisible elephant**: everyone trips over it, nobody can point to it cleanly without sounding like they are attacking a colleague or admitting personal failure, and flat spreadsheets or issue lists strip away its living connections.
 
@@ -31,7 +31,7 @@ Once a single problem becomes visible as terrain, two deeper realities immediate
   <figcaption><strong>A System of Bumps:</strong> pushing down one bump with an isolated fix shifts energy through shared roots — raising a new bump in an overlapping system.</figcaption>
 </figure>
 
-Once problems are visible on the table, participants immediately face the next problematic situation: **not every bump carries the same urgency.** **[Chapter 3.12 — The 4Ds](./12-the-4ds.md)** introduces the practical scale for separating everyday noise from escalating harm.
+Once problems are visible on the table, participants immediately face the next problematic situation: **not every bump carries the same urgency.** **[Chapter 3.12 — The 4Ds](./13-the-4ds.md)** introduces the practical scale for separating everyday noise from escalating harm.
 
 > [!IMPORTANT] Key Takeaways
 > - Visualising a problem as a tangible **Visual Bump** moves it from an invisible *"elephant in the room"* into a shared **boundary object** (**Star & Griesemer**, 1989).

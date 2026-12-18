@@ -261,12 +261,33 @@ function checkFile(filePath) {
       .split(/\s+/)
       .filter(Boolean).length;
 
+    let tableCount = 0;
+    let inTable = false;
+    for (const l of bodyLines) {
+      const isTableRow = /^\s*\|.+\|\s*$/.test(l);
+      if (isTableRow && !inTable) {
+        tableCount++;
+        inTable = true;
+      } else if (!isTableRow) {
+        inTable = false;
+      }
+    }
+
+    const hasTemplateH2 = bodyLines.some((l) =>
+      /^##\s+(The Situation & Problem|Existing Options Considered|Why .+ Earns? (Its|Their) Place)/i.test(l.trim())
+    );
+
     let maxParaWords = 0;
     let paraBuf = [];
+    const proseSentences = [];
     const flushPara = () => {
       if (!paraBuf.length) return;
-      const w = paraBuf.join(' ').trim().split(/\s+/).filter(Boolean).length;
+      const paraText = paraBuf.join(' ').trim();
+      const w = paraText.split(/\s+/).filter(Boolean).length;
       if (w > maxParaWords) maxParaWords = w;
+      const clean = paraText.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[*_`]/g, '');
+      const sents = clean.split(/[.!?]+/).map((s) => s.trim()).filter((s) => s.split(/\s+/).length >= 4);
+      proseSentences.push(...sents);
       paraBuf = [];
     };
     for (const l of bodyLines) {
@@ -278,6 +299,10 @@ function checkFile(filePath) {
       }
     }
     flushPara();
+
+    const avgSentWords = proseSentences.length
+      ? Math.round(proseSentences.reduce((sum, s) => sum + s.split(/\s+/).filter(Boolean).length, 0) / proseSentences.length)
+      : 0;
 
     const flags = [];
     if (h2Count > 7) {
@@ -300,8 +325,23 @@ function checkFile(filePath) {
       totalWarnings++;
     }
 
-    if (maxParaWords > 120) {
+    if (maxParaWords > 80) {
       flags.push(`Para:${maxParaWords}w⚠️`);
+      totalWarnings++;
+    }
+
+    if (tableCount > 1) {
+      flags.push(`Tables:${tableCount}⚠️`);
+      totalWarnings++;
+    }
+
+    if (avgSentWords > 26) {
+      flags.push(`AvgSent:${avgSentWords}w⚠️`);
+      totalWarnings++;
+    }
+
+    if (hasTemplateH2) {
+      flags.push('TemplateH2⚠️');
       totalWarnings++;
     }
 
@@ -311,6 +351,8 @@ function checkFile(filePath) {
       maxListRun,
       plainWords,
       maxParaWords,
+      tableCount,
+      avgSentWords,
       status: flags.length ? flags.join(' ') : 'OK'
     });
   }
@@ -350,11 +392,11 @@ for (const file of filesToInspect) {
 }
 
 if (cognitiveAuditRows.length) {
-  console.log('🧠 Cognitive Load & Separation of Concerns Audit (Narrative Chapters):');
-  console.log('   Limits: H2 ≤ 5 (fail > 7) | List ≤ 7 | Words ≤ 1100 | Max Para ≤ 120w\n');
+  console.log('🧠 Cognitive Load & Readability Audit (Narrative Chapters):');
+  console.log('   Limits: H2 ≤ 5 (fail > 7) | List ≤ 7 | Words ≤ 1100 | MaxPara ≤ 80w | Tables ≤ 1 | AvgSent ≤ 26w | Zero TemplateH2\n');
   for (const r of cognitiveAuditRows.sort((a, b) => a.file.localeCompare(b.file))) {
     const padFile = r.file.padEnd(64);
-    console.log(`   ${padFile} H2:${String(r.h2Count).padStart(2)}  List:${String(r.maxListRun).padStart(2)}  Words:${String(r.plainWords).padStart(4)}  MaxPara:${String(r.maxParaWords).padStart(3)}w  [${r.status}]`);
+    console.log(`   ${padFile} H2:${String(r.h2Count).padStart(2)}  Tbl:${r.tableCount}  Words:${String(r.plainWords).padStart(4)}  Para:${String(r.maxParaWords).padStart(3)}w  Sent:${String(r.avgSentWords).padStart(2)}w  [${r.status}]`);
   }
   console.log('');
 }

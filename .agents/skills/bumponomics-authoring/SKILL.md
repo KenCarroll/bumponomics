@@ -8,13 +8,15 @@ description: 5-Stage Publishing House editorial, economic red-team, visual proof
 Activate this skill whenever drafting, editing, restructuring, or reviewing any chapter, diagram, or site page for *BUMPONOMICS®*. No milestone is presented to the author until it clears all five publishing stages.
 
 ## Stage 1 — Author & Developmental Editor (Structure & Pacing)
-1. **Bookend Symmetry:** Keep clear separation between Landing Page (`/`), pure Table of Contents (`/contents`), **Introduction** (`/introduction`), Parts I–VI, and **Conclusion & Next Steps** (`/conclusion`).
-2. **Diagnosis → Audit → Solution Discipline:**
-   - **Parts I & II** = Pure diagnosis (Situations, Boundaries, Actors, Problems) — **zero premature BUMPS ontology**.
-   - **Part III** = Historical audit of economic schools, **WHO'S R-ARSED**, and *Dissolve to Solve*.
-   - **Parts IV, V & VI** = The **BUMPONOMICS® Solution, Progress & Playbook** (*4Ds & Proof-of-Problem, SPARRING, TRADE-OFFS, Compasses/Swarms/Holons, GIVE, Human Sovereignty, Worked Examples & 90-Day Playbook*).
-3. **SPARRING Chapter Framing:** Never assert a BUMPONOMICS® mechanism top-down. Earn every proposed solution by opening with the concrete **Situation & Problem** (+ **WHO'S ARSED**), fairly evaluating **Existing Real-World Options & Their Results** (verifiably attributed), and only then showing **Why the BUMPONOMICS® Solution Earns Its Place**.
-4. **Cognitive Load Gate (Miller 1956 / Cowan 2001):** One chapter = one plain-sentence concern; 3–5 `##` sections (hard fail `> 7`); max 3 new terms per page; max 7 items in an unbroken list (use scannable tables for larger sets); target 450–900 words (warn `> 1,100`); max 120 words per prose paragraph.
+1. **Bookend Symmetry:** Keep clear separation between Landing Page (`/`), pure Table of Contents (`/contents`), **Introduction** (`/introduction`), Parts I–V, and **Conclusion & Next Steps** (`/conclusion`).
+2. **5-Part Architecture & Zero Premature Jargon:**
+   - **Part I — Our Common Ground** = Pure Micro, Meso, Macro lived reality — **zero BUMPS jargon** (`[PREMATURE BUMPS WALL]`).
+   - **Part II — Today's Economic System** = Anatomy (`Planet → Participants & Organisations → Products, Services & Solutions → Growth`), 17 economic schools (`Situation → Problems → Desired Outcomes → Actions → Observed Outcomes` + Ackoff's Idealised Design), and `An Idealised Economic System` — **zero BUMPS jargon**.
+   - **Part III — BUMPONOMICS®** = Unified BUMPS® thinking unfolding directly from `Progress(±) = f(Places, Participants, Problems)` — **one problematic situation → one BUMPS concept → one chapter**, neutral framework, with the quiet **Micro/Macro SPARRING reveal** landing in `3.15 The SPARRING Engine`.
+   - **Part IV — Possible Directions, Progress & Transition** = Separating framework neutrality (`4.1`) from the author's own Compass (`GIVE`, `HI > AI`, Balance Sheet, PESTEL).
+   - **Part V — Seeing It in Motion Across Scales** = End-to-end worked example (`5.1`) and adoption across scales (`5.2`).
+3. **Plain-English Lead-With-The-Concept Rule (No Academic Walls):** Open naturally inside the real-world tension and introduce the chapter's core idea in plain English within the first ~150 words — **never** bury the concept behind robotic textbook template headers (`## The Situation & Problem:`, `## Existing Options Considered`, `## Why … Earns Its Place`) or multi-table literature reviews. Keep comparisons to earlier thinkers brief and woven cleanly into plain prose.
+4. **Cognitive Load & Readability Gate (Miller 1956 / Cowan 2001):** One chapter = one plain-sentence concern; 1–5 `##` sections (hard fail `> 7`); max **1 markdown table** per narrative chapter; max 7 items in an unbroken list; target 400–900 words (warn `> 1,100`); max **80 words** per prose paragraph; average sentence length **≤ 26 words** (mechanically audited by `npm run test:governance`).
 
 ## Stage 2 — Cross-Domain Review Panels & Fact-Checker (Rigor & Attribution)
 Stress-test every argument across three complementary panels:
