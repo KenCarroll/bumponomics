@@ -338,15 +338,6 @@ onUnmounted(() => {
         <div class="dl-title">Dynamic Problem-Attractor Landscape</div>
         <div class="dl-status">{{ phaseLabel }}</div>
       </div>
-      <div class="dl-controls">
-        <select v-model="modeValue" class="dl-select" aria-label="Landscape mode" title="Choose simulation mode">
-          <option value="multi">Mode: Multi-Bump (3+)</option>
-          <option value="single">Mode: Single Bump (1)</option>
-        </select>
-        <button type="button" class="dl-btn" @click="togglePlay">
-          {{ isPlaying ? 'Pause' : 'Play' }}
-        </button>
-      </div>
     </div>
 
     <div class="dl-canvas-wrap">
@@ -356,6 +347,21 @@ onUnmounted(() => {
         @click="handleCanvasClick"
         title="Click or tap anywhere on the landscape to spawn an extra problem peak"
       />
+    </div>
+
+    <div class="dl-toolbar">
+      <button type="button" class="dl-btn" @click="togglePlay">
+        {{ isPlaying ? 'Pause' : 'Play' }}
+      </button>
+      <div class="dl-select-wrap">
+        <select v-model="modeValue" class="dl-select" aria-label="Landscape view" title="Choose simulation view">
+          <option value="multi">Multiple Problems</option>
+          <option value="single">Single Problem</option>
+        </select>
+        <svg class="dl-chevron" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true">
+          <path d="M2.5 4.25L6 7.75L9.5 4.25" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </div>
     </div>
 
     <figcaption class="dl-caption">
@@ -399,11 +405,20 @@ onUnmounted(() => {
   margin-top: 2px;
 }
 
-.dl-controls {
+.dl-toolbar {
   display: flex;
   align-items: center;
-  gap: 6px;
-  flex-shrink: 0;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 0.6rem 1.1rem;
+  border-top: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg-soft);
+}
+
+.dl-select-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
 }
 
 .dl-btn,
@@ -421,7 +436,16 @@ onUnmounted(() => {
 }
 
 .dl-select {
-  padding-right: 10px;
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 28px;
+}
+
+.dl-chevron {
+  position: absolute;
+  right: 10px;
+  pointer-events: none;
+  color: var(--vp-c-text-2);
 }
 
 .dl-btn:hover,

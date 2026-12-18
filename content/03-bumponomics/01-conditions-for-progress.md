@@ -5,7 +5,7 @@ title: "3.1 A Theory of Progress"
 
 # 3.1 A Theory of Progress
 
-Part II closed with **nine scale-free guiding principles** (Chapter 2.10), ending with a demanding rule: any serious economic system has to rest on a **viable, falsifiable theory of change**.
+Part II closed with **nine scale-free guiding principles** (Chapter 2.11), ending with a demanding rule: any serious economic system has to rest on a **viable, falsifiable theory of change**.
 
 Yet *"change"* alone is never enough. Economies, workplaces, and ecosystems change constantly — often for the worse. What humanity actually needs is a **Theory of Progress**: *change with direction and purpose*.
 

@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "2.7 What Economics Has Already Tried"
+title: "2.8 What Economics Has Already Tried"
 ---
 
-# 2.7 What Economics Has Already Tried
+# 2.8 What Economics Has Already Tried
 
 No major school of economic thought was invented in a vacuum. Every landmark theory was a serious response to a concrete situation and problem of its own era — feudal monopolies, industrial poverty, mass unemployment, stagflation, or ecological overshoot.
 
@@ -180,9 +180,9 @@ Dissatisfaction now runs far beyond classrooms — Nobel laureates (**Angus Deat
 
 As **Rethinking Economics International** (2024) concludes, what economics faces today is not merely a curriculum gap — it is *"a crisis of identity"* and *"a crisis of purpose."* As anthropologist **David Graeber** (2019) put it, mainstream economics increasingly *"looks like a science designed to solve problems that no longer exist"* — and complex, overlapping, entrenched problems are rarely unpicked with simple solutions.
 
-Economic theories, however, are only half of the story. Alongside those ideas, five major technological and structural waves — from settled agriculture to steam factories, global data networks, and artificial intelligence — repeatedly transformed how humanity produces, trades, and values goods. **[2.8 Major Economic Revolutions](./08-major-economic-revolutions.md)** layers those historical waves on top of these seventeen schools before turning to historical national turnarounds and **Russell Ackoff's** idealised design.
+Economic theories, however, are only half of the story. Alongside those ideas, five major technological and structural waves — from settled agriculture to steam factories, global data networks, and artificial intelligence — repeatedly transformed how humanity produces, trades, and values goods. **[2.9 Major Economic Revolutions](./09-major-economic-revolutions.md)** layers those historical waves on top of these seventeen schools before turning to historical national turnarounds and **Russell Ackoff's** idealised design.
 
 > [!IMPORTANT] Key Takeaways
 > - Comparing seventeen economic schools by their situations, problems, desired outcomes, promoted actions, and observed outcomes shows that each built real tools while hitting clear boundary limits.
 > - Institutional lock-in keeps one narrow lens dominant: a 2024 audit of 480 UK university theory modules (**Rethinking Economics International**) found **88.3%** centred on mainstream neoclassical theory and **75%** of universities teaching zero ecological economics.
-> - Next, **Chapter 2.8** layers the five major **economic revolutions** on top of these theories to show why technological waves keep outpacing industrial-era economic rules.
+> - Next, **Chapter 2.9** layers the five major **economic revolutions** on top of these theories to show why technological waves keep outpacing industrial-era economic rules.

@@ -36,7 +36,7 @@ Pause for a moment and test this directly against your own surroundings:
 2. **Wasted Evolutionary Opportunity:** Manufactured products cannot learn from their surroundings and hold zero agency to self-adapt. Surrounded by inanimate ("dead") objects, every interaction we have with them is a missed evolutionary opportunity — an exchange that could otherwise have been alive, reciprocal, and co-evolving with living systems that possess their own agency.
 3. **Enabling Tools vs. Insulating Enclosures:** The distinction is practical, not anti-technology. Non-living infrastructure — hospitals, sanitation, clean water pipes, and resilient energy grids — prevents real harm and expands human capability, whereas extractive lock-in buffers sever living feedback and trade long-term resilience for brittle control.
 
-When a finite planet, competing organisations, and an endless stack of products and solution buffers are all wired together to chase continuous expansion, the whole machine runs straight into hard physical and evolutionary ceilings. That brings us to **[2.6 The Growth Engine](./06-growth-engine-and-evolutionary-limits.md)**.
+Over time, those standalone products, services, and solution buffers do not sit in isolation — they stack and interlock across decades into deeply coupled **Systems-of-Systems**. That brings us to **[2.6 Systems-of-Systems](./06-systems-of-systems.md)**.
 
 > [!IMPORTANT] Key Takeaways
 > - Today's economy converts human needs and breakdowns into marketable products, services, and standalone solutions — rewarding recurring fixes more reliably than root transformation.

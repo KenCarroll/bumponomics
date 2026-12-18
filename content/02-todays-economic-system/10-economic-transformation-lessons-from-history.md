@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "2.9 Economic Transformation: Lessons from History"
+title: "2.10 Economic Transformation: Lessons from History"
 ---
 
-# 2.9 Economic Transformation: Lessons from History
+# 2.10 Economic Transformation: Lessons from History
 
-Chapters 2.7 and 2.8 layered two big lenses: seventeen economic theories and five global technological revolutions. To complete the picture, we can add a third, intensely practical lens: **what actually happens when individual nations try to turn their own economies around?**
+Chapters 2.8 and 2.9 layered two big lenses: seventeen economic theories and five global technological revolutions. To complete the picture, we can add a third, intensely practical lens: **what actually happens when individual nations try to turn their own economies around?**
 
 In *Economic Transformation: Lessons From History* (**Roger Bootle & James Vitali**, Policy Exchange, 2024; foreword by **Leszek Balcerowicz**), the authors examine eight post-war national turnarounds to ask why some countries escaped stagnation while others stayed stuck.
 
@@ -49,7 +49,7 @@ Bootle and Vitali's own evidence exposes two deeper boundaries that conventional
 * **Politics, not technical economics, is the hardest bottleneck:** As the authors conclude directly, *"the main barriers to achieving substantial economic improvement are not really economic. The main barriers are political."* Several of their fastest cases relied on post-war shock, post-communist urgency, or decades of non-democratic continuity — conditions modern democracies neither possess nor want.
 * **The yardstick remained GDP per capita:** Even where turnarounds succeeded dramatically in material income, the study candidly notes stark side effects — from Singapore's high inequality (Gini 0.54) and 1.1 birth rate to Europe's slowdown once post-war catch-up ran out.
 
-Layering **economic theories** (2.7), **technological revolutions** (2.8), and **national policy turnarounds** (2.9) clarifies why patching yesterday's architecture keeps stalling.
+Layering **economic theories** (2.8), **technological revolutions** (2.9), and **national policy turnarounds** (2.10) clarifies why patching yesterday's architecture keeps stalling.
 
 Rather than bolting another policy patch onto an industrial-era operating system as AI accelerates, we can borrow **Russell L. Ackoff's** method of **idealised design** (*Redesigning the Future*, 1974; *Idealized Design*, with Jason Magidson & Herbert J. Addison, 2006). Ackoff proposed imagining the existing system destroyed overnight — leaving its environment intact — and asking what we would build to replace it today.
 
@@ -58,9 +58,9 @@ Applying Ackoff's method while honouring his **two constraints and one requireme
 2. **Operationally viable *(Constraint 2)*:** Capable of surviving and functioning in today's real world under current laws and human behaviour.
 3. **Capable of rapid and effective learning and adaptation *(Requirement)*:** Designed to observe its own outcomes and be continuously redesigned by its participants as conditions shift.
 
-Asking what a genuinely viable, self-adapting economic system would deliberately build in is the focus of **[2.10 An Idealised Economic System](./10-an-idealised-economic-system.md)**, forming the bridge directly into Part III.
+Asking what a genuinely viable, self-adapting economic system would deliberately build in is the focus of **[2.11 An Idealised Economic System](./11-an-idealised-economic-system.md)**, forming the bridge directly into Part III.
 
 > [!IMPORTANT] Key Takeaways
 > - **Roger Bootle & James Vitali** (*Economic Transformation: Lessons From History*, Policy Exchange, 2024) show across eight post-war countries that real turnarounds require long-term strategy, coordinated packages, micro-level bottleneck reform, and sustained political support — never a single silver bullet.
 > - Their evidence also highlights two deep limits: political deadlock around short-term losers in democracies, and a narrow per-capita GDP yardstick that misses wider social and demographic strain.
-> - Synthesising theories (2.7), revolutions (2.8), and national turnarounds (2.9) through **Russell Ackoff's** *idealised design* (1974 / 2006) sets up the design brief in **Chapter 2.10**.
+> - Synthesising theories (2.8), revolutions (2.9), and national turnarounds (2.10) through **Russell Ackoff's** *idealised design* (1974 / 2006) sets up the design brief in **Chapter 2.11**.

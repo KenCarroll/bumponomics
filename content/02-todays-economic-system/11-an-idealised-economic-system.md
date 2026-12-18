@@ -1,13 +1,27 @@
 ---
 layout: doc
-title: "2.10 An Idealised Economic System"
+title: "2.11 An Idealised Economic System"
 ---
 
-# 2.10 An Idealised Economic System
+# 2.11 An Idealised Economic System
 
-If we apply **Russell L. Ackoff's** idealised design method (Chapter 2.9) to today's economy — keeping his two constraints (**technologically feasible** and **operationally viable** in today's real world) and his one requirement (**capable of rapid and effective learning and adaptation**) — the question shifts from *what went wrong with earlier theories, revolutions, and national turnarounds* to a far more constructive one:
+If we apply **Russell L. Ackoff's** idealised design method (Chapter 2.10) to today's economy — keeping his two constraints (**technologically feasible** and **operationally viable** in today's real world) and his one requirement (**capable of rapid and effective learning and adaptation**) — the question shifts from *what went wrong with earlier theories, revolutions, and national turnarounds* to a far more constructive one:
 
 **What would an idealised, self-adapting economic system deliberately build in from day one?**
+
+---
+
+## Do We Even Need a Macro Economic System?
+
+Before designing anything new, idealised design asks a radical first question: **do we actually need a macro economic system at all?**
+
+For most of human history, indigenous, tribal, kinship, and village societies lived without central banks, national GDP accounts, or global capital markets (**Karl Polanyi**, *The Great Transformation*, 1944; **Elinor Ostrom**, 1990). Daily life was coordinated locally through reciprocity, householding, shared commons, and community norms.
+
+So what conditions created today's split into **Micro**, **Meso**, and **Macro** economics? Scale and interdependence. A world of eight billion people relies on long-distance trade, complex medical and energy infrastructure, specialised supply chains, and shared planetary commons (climate, oceans, watersheds, disease control) that no single household or village can govern alone.
+
+Yet conventional economics suffers from a deep structural flaw: **Microeconomics and Macroeconomics do not obey the same rules.** Much like classical physics breaking down when crossing into quantum mechanics, what counts as sensible at the household or firm level routinely collides with macro debt, GDP, and planetary rules.
+
+That gives our idealised design a clear foundational assumption: **whatever system we build should be fractal and recursive** (**Benoit Mandelbrot**, 1975; **Stafford Beer**, 1972). The **exact same rules** should hold consistently across Micro, Meso, and Macro — and each scale should remain resilient enough to work **independently**, whether a household or local community stands on its own or connects upward into regional and global coordination.
 
 ---
 
@@ -32,9 +46,9 @@ In 1987, computer scientist **Craig Reynolds** showed with his famous *Boids* si
 An idealised economic system works the same way. Rather than imposing a giant central rulebook, it rewires our core variables through **nine simple, hard-to-argue-against principles** — each structured with a clear **Statement**, **Rationale**, and practical **Implication** (the standard architecture principles pattern, **The Open Group / TOGAF**):
 
 ### 1. Work Across Every Scale
-* **Statement:** Operate with one coherent logic across personal life (**Micro**), organisations (**Meso**), and society and the planet (**Macro**).
-* **Rationale:** A rule that only works for nations leaves households stranded; a rule that only works for single firms breaks shared ecosystems.
-* **Implication:** Everyday household choices, business decisions, and public policy share the same underlying language instead of fighting across conflicting yardsticks.
+* **Statement:** Operate with the exact same **fractal, recursive** rules across personal life (**Micro**), organisations (**Meso**), and society and the planet (**Macro**) — resilient enough for each scale to function independently or together.
+* **Rationale:** When Micro, Meso, and Macro obey conflicting rules (like classical physics failing to unify with quantum mechanics), every layer fights the others; rules that work only for nations leave households stranded, while rules that work only for single firms break shared ecosystems.
+* **Implication:** Everyday household choices, local communities, business decisions, and public policy share one unified logic — and lower scales stay viable even if higher macro layers stall.
 
 ### 2. Improve the Operating Environment
 * **Statement:** Leave the operating environment healthier and more resilient than you found it.

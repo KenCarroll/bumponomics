@@ -11,7 +11,7 @@ Part I established our common ground across personal (Micro), organisational (Me
 
 In Part III, we use those nine guiding principles as the foundation for developing **BUMPONOMICS®** from the ground up.
 
-Rather than inventing a spare planet or a different human species, Part III focuses on **assembling the exact same core variables from Chapter 2.10 in better ways**:
+Rather than inventing a spare planet or a different human species, Part III focuses on **assembling the exact same core variables from Chapter 2.11 in better ways**:
 
 * **Places:** the Geosphere and logical **Spaces** where reality unfolds.
 * **Participants:** living **Organisms** (human and non-human) and **Organisations**.
