@@ -27,11 +27,19 @@ Before introducing the core operating loops of **BUMPONOMICS®**, four hard real
 
 ---
 
-## <BumpsIcon name="evolve" :size="19" /> The Problems of Problem Transformation Here
+## <BumpsIcon name="evolve" :size="19" /> Choosing Your Move: Solutions as a Strategic Option
+
+Modern institutions often fall into automatic **solutionism** (**Evgeny Morozov**, *To Save Everything, Click Here*, 2013): bolting permanent new products, apps, laws, or programmes onto broken rules, leaving society stuck maintaining that scaffolding forever.
+
+Inside **BUMPS®**, building a standalone **Solution** is one legitimate strategic option — especially for commercial firms serving clear customer needs. Yet for actors aiming at lasting viability, treating standalone solutions as the **action of last resort** unlocks cleaner moves first: **Evolving** a constraint into a natural enabler (just as lungs breathe air without ventilators, or a windmill turns wind itself into power rather than burning fuel in an engine), **Dissolving** the broken rule generating the strain, or **Absolving** minor noise cleanly.
+
+---
+
+## <BumpsIcon name="sparring" :size="19" /> The Problems of Problem Transformation Here
 
 Turning understanding into real-world change triggers two tough operational traps — each answered by a subchapter in this branch:
 
-* <BumpsIcon name="sparring" :size="16" /> **[3.5.1 The SPARRING Engine](./16-the-sparring-engine.md):** *The problem of endless planning, solutionism, and sunk-cost polishing* — answered by observed human adaptive cycles that keep solutions as a last resort and stop cleanly at *negligible gains*.
+* <BumpsIcon name="sparring" :size="16" /> **[3.5.1 The SPARRING Engine](./16-the-sparring-engine.md):** *The problem of endless planning, solutionism, and sunk-cost polishing* — answered by observed human adaptive cycles that test falsifiable moves and stop cleanly at *negligible gains*.
 * <BumpsIcon name="tradeoffs" :size="16" /> **[3.5.2 TRADE-OFFS](./17-trade-offs.md):** *The problem of hidden bills shifted onto others and nature* — answered by honest multi-party accounting pairing five finite inputs (**TRADE**) against four living outcomes (**OFFS**).
 
 > [!NOTE] Real-World Mini-Case — Placeholder (Putting Them in Motion)

@@ -53,9 +53,9 @@ To map relational power without simplistic "villains and victims", **BUMPONOMICS
 
 ---
 
-## Polycentric Coordination Across Scales
+## Coordinating Across Many Centres
 
-Decentralised swarming is not anarchy. Building on **Robert Axelrod's** repeated-game reciprocity (1984) and **Elinor Ostrom's** polycentric governance (1990), participants consciously shift across **Five Ways of Organising (WoO)** as live problems evolve:
+Decentralised swarming is not anarchy. Building on **Robert Axelrod's** repeated-game reciprocity (1984) and **Elinor Ostrom's** Nobel-winning work on *polycentric governance* — many overlapping, semi-independent centres of decision-making rather than one top-down boss or total chaos (1990) — participants consciously shift across **Five Ways of Organising (WoO)** as live problems evolve:
 
 * <BumpsIcon name="cooperate" :size="15" /> **Cooperate** (shared goodwill)
 * <BumpsIcon name="coordinate" :size="15" /> **Coordinate** (harmonise schedules and interfaces)
@@ -63,7 +63,11 @@ Decentralised swarming is not anarchy. Building on **Robert Axelrod's** repeated
 * <BumpsIcon name="coopete" :size="15" /> **Coopete** (shared baseline rules alongside rival services)
 * <BumpsIcon name="compete" :size="15" /> **Compete** (fair rivalry inside clear boundaries)
 
-Three enforceable safeguards hold polycentric Spaces together: **auditable blocking guardrails** (stopping vetocracy via transparent nested regional overrides paired with direct local value-sharing when local blocking imposes corroborated 4D harm on a wider region), **graduated sanctions backed by legal floors** (**Ostrom**, 1990), and **legal trustees for voiceless parties** (ecosystems and future generations, such as Wales's *Well-being of Future Generations Act*, 2015).
+Three enforceable safeguards hold these overlapping Spaces together: **auditable blocking guardrails** (stopping vetocracy via transparent nested regional overrides paired with direct local value-sharing when local blocking imposes corroborated 4D harm on a wider region), **graduated sanctions backed by legal floors** (**Ostrom**, 1990), and **legal trustees for voiceless parties** (ecosystems and future generations, such as Wales's *Well-being of Future Generations Act*, 2015).
+
+> [!NOTE] From the Field — Organisational Plumbing & Industry Standards Swarms
+> - **Connecting Silos (6+ Million Routers):** At a major UK broadband and TV operator, disconnected hardware, embedded-software, ISP, TV, and cloud teams had no live telemetry on six million routers — even though satellite TV ran over home WiFi. Amid *WHO'S R-ARSED* data-weaponising and resource hoarding, "organisational plumbing" linked those silos onto an existing cloud pipeline so leaders could see reality.
+> - **Industry Standards Forums as Boids Swarms:** Across broadband, WiFi, mobile, satellite, and home-automation forums, rival operators and suppliers produce overlapping standards. Like Reynolds's *Boids*, ecosystems spanning multiple forums succeed only when they avoid collisions, move at compatible speeds, gravitate to a shared centre — **and stay anchored to corroborated real-world problems.**
 
 With **Places** (`3.2`) and **Participants** (`3.3`) established, **[3.4 Problems](./34-problems.md)** opens the third irreducible condition of progress.
 
