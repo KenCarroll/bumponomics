@@ -31,7 +31,9 @@ Before introducing the core operating loops of **BUMPONOMICS®**, four hard real
 
 Modern institutions often fall into automatic **solutionism** (**Evgeny Morozov**, *To Save Everything, Click Here*, 2013): bolting permanent new products, apps, laws, or programmes onto broken rules, leaving society stuck maintaining that scaffolding forever.
 
-Inside **BUMPS®**, building a standalone **Solution** is one legitimate strategic option — especially for commercial firms serving clear customer needs. Yet for actors aiming at lasting viability, treating standalone solutions as the **action of last resort** unlocks cleaner moves first: **Evolving** a constraint into a natural enabler (just as lungs breathe air without ventilators, or a windmill turns wind itself into power rather than burning fuel in an engine), **Dissolving** the broken rule generating the strain, or **Absolving** minor noise cleanly.
+Inside **BUMPS®**, building a standalone **Solution** is one legitimate strategic option — especially for commercial firms serving clear customer needs.
+
+Yet for actors aiming at lasting viability, treating standalone solutions as the **action of last resort** unlocks cleaner moves first: **Evolving** a constraint into a natural enabler (just as lungs breathe air without ventilators, or a windmill turns wind itself into power rather than burning fuel in an engine), **Dissolving** the broken rule generating the strain, or **Absolving** minor noise cleanly.
 
 ---
 

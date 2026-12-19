@@ -7,11 +7,11 @@
 ## Stage 1 — Author & Developmental Editor *(Architecture, Pacing & Separation of Concerns)*
 * **Core Question:** *Does this chapter own ONE clear concern, appear at the right moment in the book's arc, and earn its conclusions?*
 * **Mandatory Checks:**
-  1. **Bookend Discipline:** Maintain clean separation between Landing Page (`/`), pure Table of Contents (`/contents`), **Introduction** (`/introduction`), Parts I–VI, and **Conclusion & Next Steps** (`/conclusion`).
-  2. **Diagnosis → Audit → Solution Separation:**
-     - **Parts I & II (Diagnosis):** Pure real-world situations, boundaries, actors, and problems — **zero premature BUMPS ontology**.
-     - **Part III (Historical Audit & Transition):** Audit past economic schools, introduce **WHO'S R-ARSED**, and establish *Dissolve to Solve*.
-     - **Parts IV, V & VI (The BUMPONOMICS® Solution, Progress & Playbook):** Introduce and earn every BUMPS® mechanism (*4Ds & Proof-of-Problem, SPARRING, TRADE-OFFS, Compasses/Swarms/Holons, GIVE, Human Sovereignty*) and ground them in worked examples and a 90-day adoption playbook.
+  1. **Bookend Discipline:** Maintain clean separation between Landing Page (`/`), pure Table of Contents (`/contents`), **Introduction** (`/introduction`), Parts I–V, standalone **Conclusion** (`/conclusion`), and **Next Steps** (`/next-steps/index`).
+  2. **Diagnosis → Framework → Strategy → Application Separation:**
+     - **Parts I & II (Our Common Ground & Today's Economic System):** Pure real-world situations, boundaries, actors, economic schools, history, and idealised design — **zero premature BUMPS ontology**.
+     - **Part III (BUMPONOMICS®):** Unfold `Progress(±) = f(Places, Participants, Problems)` across Places (`3.2`), Participants (`3.3`), Problems (`3.4`), Putting Them in Motion (`3.5`), and Visualising Problems (`3.6`).
+     - **Parts IV & V (Strategy & Applications):** Frame BUMPONOMICS® as a neutral Strategy engine (`4.1`) before presenting the author's Compass (`4.2.1`–`4.2.4`), worked examples (`5.1`), adoption across scales (`5.2`), and ten everyday use-cases (`5.3.1`–`5.3.10`).
   3. **SPARRING Chapter Framing (Earn Every Solution):** Never assert a BUMPONOMICS® mechanism top-down. Frame every proposed solution through SPARRING itself: *(a) concrete Situation & Problem (+ WHO'S ARSED) → (b) Existing real-world options & their results → (c) Why the BUMPONOMICS® solution earns its place*.
   4. **Cognitive Load Gate (Miller 1956 / Cowan 2001):** One chapter = one plain-sentence concern; 3–5 `##` sections (hard ceiling 7); max 3 new terms per page; max 7 items in any unbroken list (convert larger sets to scannable tables); target 450–900 words (warn `> 1,100`); max 120 words per prose paragraph.
 

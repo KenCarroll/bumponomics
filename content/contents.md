@@ -17,9 +17,10 @@ title: "Table of Contents"
 
 ## Companion References
 
-* <BumpsIcon name="compass" :size="17" /> **[Introduction](./introduction.md):** Why *BUMPONOMICS®* exists, the core thesis (aligning Micro, Meso, and Macro States-of-Beings), the self-correcting imperative, and how this book is structured.
+* <BumpsIcon name="compass" :size="17" /> **[Introduction](./introduction.md):** Why *BUMPONOMICS®* exists, the 60-second TL;DR, the core thesis (aligning Micro, Meso, and Macro States-of-Beings), and how this book is structured.
+* <BumpsIcon name="playbook" :size="17" /> **[The BUMPONOMICS® Playbook on One Page](./playbook.md):** A printable, single-page quick-reference card covering *See → Qualify & Form → Put in Motion → Visualise & Steer*.
 * <BumpsIcon name="rules" :size="17" /> **[Principles & Heuristics](./principles.md):** The six immovable real-world principles and six practical operating heuristics of *BUMPONOMICS®* on one bookmarkable page.
-* <BumpsIcon name="give" :size="17" /> **[Key Takeaways — The Book at a Glance](./key-takeaways.md):** A single scannable reference distilling every chapter's core arguments across Parts I–V.
+* <BumpsIcon name="give" :size="17" /> **[Key Points — The Book at a Glance](./key-takeaways.md):** A single scannable reference distilling every chapter's core arguments across Parts I–V.
 * <BumpsIcon name="perspective" :size="17" /> **[Intellectual Foundations & Related Fields](./foundations.md):** How *BUMPONOMICS®* connects to Systems Thinking, Complexity Science, Cybernetics, TRIZ, Game Theory, Collective Intelligence, Circular & Doughnut Economics, and Stakeholder Capitalism.
 * <BumpsIcon name="playbook" :size="17" /> **[Illustrative Landscapes Across Scales](./scenarios.md):** Nine transparently illustrative scenarios across Micro (Personal), Meso (Professional), and Macro (Social) scales showing how every Action creates the next emergent Problem.
 

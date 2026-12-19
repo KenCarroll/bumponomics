@@ -18,7 +18,9 @@ Seen through that lens, **a problem (a bump) is a lived surprise** signalling th
 
 The English word *problem* traces back to the Ancient Greek **próblēma** (*πρόβλημα*), combining *pro-* ("forward") and *ballein* ("to throw") — literally **"something thrown out in front of you."**
 
-In nature, living organisms do not treat environmental strain as a mistake. A tree does not treat the wind as a design flaw; it uses the wind's physical pull to grow deeper roots and stronger wood. Human culture runs on the exact same engine: **stories are built around handling bumps** — every film is essentially a sequence of **SPARRING** sessions, news and social media run on live problems, and **science** is the disciplined study of the world aimed at transforming our problems into wider horizons.
+In nature, living organisms do not treat environmental strain as a mistake. A tree does not treat the wind as a design flaw; it uses the wind's physical pull to grow deeper roots and stronger wood.
+
+Human culture runs on the exact same engine: **stories are built around handling bumps** — every film is essentially a sequence of **SPARRING** sessions, news and social media run on live problems, and **science** is the disciplined study of the world aimed at transforming our problems into wider horizons.
 
 <figure class="editorial-figure">
   <img src="/images/life-without-vs-with-problems.jpg" alt="Editorial side-by-side book-plate titled Why Problems Make Life Interesting comparing Life Without Problems (Not Reality: flat monotonous line with no ups and downs, no stories, no science or solutions, no meaningful choices) against Life With Problems (Real Life: rolling terrain with ups and downs, stories and culture, science and progress, and meaningful choices)." loading="lazy" />
