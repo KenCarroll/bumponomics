@@ -14,6 +14,9 @@ title: "Introduction"
 
 ## A Note to the Reader
 
+> [!NOTE] A Work-in-Progress — Literally and Figuratively
+> **BUMPONOMICS® is a work-in-progress — literally and figuratively.** Literally, this manuscript continues to evolve in the open through critique, empirical testing, and lived experience. Figuratively, a self-correcting framework is never "finished" — because real progress never ends in a static utopia, it keeps transforming today's problems into better ones.
+
 This book was not written only for economists — and it is **not a coaching or self-help manual**. **It was written for everyone**: individuals and families, business owners and leaders, working professionals, carers, students, community organisers, and policymakers alike.
 
 Above all, **BUMPONOMICS® seeks to change your relationship with problems** — and to transform how **businesses, societies, and politics** relate to problems too: shifting them from stigmas to hide, blame, or patch away into clear living signals and the engine of progress. Its purpose is straightforward: **to change how you see and navigate complex adaptive situations**, equipping you with practical awareness rather than recipes or slogans. In plain English, an economy should be judged by whether everyday life is getting better for people, communities, and the living world.
