@@ -26,7 +26,7 @@ Systems thinker **Donella H. Meadows** (1999; *Thinking in Systems*, 2008) famou
   <figcaption><strong>Donella Meadows' 12 Leverage Points (1999):</strong> ranking where to intervene <em>inside</em> an existing system — from shallow parameter tweaks (12) to transcending paradigms (1).</figcaption>
 </figure>
 
-Yet Meadows focused on intervening inside an already-formed system, whereas human-made systems are themselves responses to underlying problems. **BUMPS®** augments Meadows' work by focusing directly on the **problematic layers** — agnostic to whichever system happens to sit on top — working on the human foundations that shape what gets built in the first place.
+Yet even when systems thinking claims to be holistic, focusing immediately on **"THE system"** — such as *"the health system"* — traps attention inside that system's walls, where actors hold limited responsibility and face colliding **TRADE-OFFS**. Because human-made systems are themselves responses to underlying problems, **BUMPS®** augments Meadows' work by stepping back onto the **problematic layers** — agnostic to whichever system happens to sit on top.
 
 **BUMPONOMICS®** puts those foundations into a **Decision-Making Ladder of Consequences**. Think of real life like a living game of **Snakes and Ladders**. Unexamined foundation choices, *Revolve* traps, and out-of-bounds shortcuts act like snakes sliding people off the path towards *Anti-Direction* and *Demise*. Deliberate choices built on a sound foundation act like ladders climbing towards **Progress (`States-of-Beings+`)** — improving living Participants and Places in ways that endure as **`+GIVE`** (*Gross Increased Variety of Environment*).
 

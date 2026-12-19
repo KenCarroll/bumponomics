@@ -91,7 +91,8 @@ function buildBookSidebar(contentRoot) {
             d('03-bumponomics/332-energy-and-bandwidth'),
             d('03-bumponomics/05-perspectives-and-debase'),
             d('03-bumponomics/06-compasses'),
-            d('03-bumponomics/09-polycentric-governance')
+            d('03-bumponomics/09-polycentric-governance'),
+            d('03-bumponomics/336-game-theory')
           ]
         },
         {
@@ -171,7 +172,9 @@ function buildBookSidebar(contentRoot) {
             d('05-seeing-it-in-motion/use-cases/09-national-governments'),
             d('05-seeing-it-in-motion/use-cases/10-international-relations')
           ]
-        }
+        },
+        d('05-seeing-it-in-motion/04-a-shared-language-across-domains'),
+        d('05-seeing-it-in-motion/05-transforming-a-health-system')
       ]
     },
     {

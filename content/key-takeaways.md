@@ -73,6 +73,8 @@ This companion reference distils the core economic arguments of **BUMPONOMICS®*
 - **[5.1 A Worked Example — End-to-End](/05-seeing-it-in-motion/01-a-worked-example-end-to-end):** Every mechanism connects in a single 6-week loop — from corroborated 4D harm and falsifiable action to verified **+GIVE** review and clean Swarm dissolution.
 - **[5.2 Adoption Across Scales](/05-seeing-it-in-motion/02-adoption-across-scales):** Apply BUMPONOMICS® independently across Micro, Meso, and Macro scales, stepping up to **[the BUMPS® Platform](https://www.bumps.app)** once multi-stakeholder coordination outgrows informal visibility.
 - **[5.3 Common Use-Cases](/05-seeing-it-in-motion/03-common-use-cases):** Maps ten everyday arenas — Personal, Family, Career, Teams, Small Business, Corporations, Industries, Local Government, National Governments, and International Relations — using one consistent lens.
+- **[5.4 A Shared Language Across Domains](/05-seeing-it-in-motion/04-a-shared-language-across-domains):** Uses **BUMPS®** as a domain-independent language and trading-zone grammar (**Galison**, 1997), adding the problem-transformation syntax everyday English lacks so incompatible disciplines can coordinate without losing specialist craft.
+- **[5.5 Transforming a Health System](/05-seeing-it-in-motion/05-transforming-a-health-system):** Applies **BUMPONOMICS®** theoretically to fragmented health and social care — connecting GPs, hospitals, social services, emergency services, and unpaid family carers around shared **4D** sensing, honest **TRADE-OFFS**, and **States-of-Beings+**.
 
 ---
 

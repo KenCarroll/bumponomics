@@ -67,6 +67,7 @@ title: "Table of Contents"
 * **[3.3.3 Sensemaking](./03-bumponomics/05-perspectives-and-debase.md):** Divergent lived perspectives (including *"I see no problem"*), `5W+H`, and **DEBASE**.
 * **[3.3.4 Agency](./03-bumponomics/06-compasses.md):** Purpose, self-authored Compasses (*Direction, Anti-Direction, Boundaries*), and why BUMPS® is a neutral framework.
 * **[3.3.5 Ways of Organising](./03-bumponomics/09-polycentric-governance.md):** Dunbar's ~150, emergent **Swarms**, relational **Power** (WHO'S R-ARSED), Five Ways of Organising, and polycentric safeguards.
+* **[3.3.6 Game Theory](./03-bumponomics/336-game-theory.md):** Finite vs. infinite games (**Carse**, 1986), repeated games in humans and animals (**Axelrod**, 1984; **Maynard Smith & Price**, 1973), and **Forgiving Tit-for-Tat** (**Nowak & Sigmund**, 1992).
 
 **[3.4 Problems](./03-bumponomics/34-problems.md)**
 * **[3.4.1 What's a Problem?](./03-bumponomics/10-what-a-problem-actually-is.md):** Real problems vs. optional *"challenges"*, why problems drive economic value, and organic emergence vs. manufactured demand.
@@ -107,6 +108,8 @@ title: "Table of Contents"
   * **Micro:** [5.3.1 Personal Life](./05-seeing-it-in-motion/use-cases/01-personal-life.md) · [5.3.2 Family](./05-seeing-it-in-motion/use-cases/02-family.md) · [5.3.3 Career Progression](./05-seeing-it-in-motion/use-cases/03-career-progression.md)
   * **Meso:** [5.3.4 Teams](./05-seeing-it-in-motion/use-cases/04-teams.md) · [5.3.5 Small Business](./05-seeing-it-in-motion/use-cases/05-small-business.md) · [5.3.6 Corporations](./05-seeing-it-in-motion/use-cases/06-corporations.md) · [5.3.7 Industries and Sectors](./05-seeing-it-in-motion/use-cases/07-industries-and-sectors.md)
   * **Macro:** [5.3.8 Local Government](./05-seeing-it-in-motion/use-cases/08-local-government.md) · [5.3.9 National Governments](./05-seeing-it-in-motion/use-cases/09-national-governments.md) · [5.3.10 International Relations](./05-seeing-it-in-motion/use-cases/10-international-relations.md)
+* **[5.4 A Shared Language Across Domains](./05-seeing-it-in-motion/04-a-shared-language-across-domains.md):** Using **BUMPS®** as a domain-independent language and trading-zone grammar (**Galison**, 1997) so specialists across incompatible disciplines can coordinate around shared cross-domain problems.
+* **[5.5 Transforming a Health System](./05-seeing-it-in-motion/05-transforming-a-health-system.md):** An illustrative, theoretical application grounded in lived family caregiving across GPs, Social Services, Hospitals, Health Authorities, Doctors, Nurses, and Emergency Services.
 
 ---
 

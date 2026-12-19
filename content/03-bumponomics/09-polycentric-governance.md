@@ -78,7 +78,7 @@ Three safeguards hold overlapping Spaces together: **auditable blocking guardrai
 > - **Connecting Silos (6+ Million Routers):** At a major UK broadband and TV operator, disconnected hardware, embedded-software, ISP, TV, and cloud teams had no live telemetry on six million routers — even though satellite TV ran over home WiFi. Amid *WHO'S R-ARSED* data-weaponising and resource hoarding, "organisational plumbing" linked those silos onto an existing cloud pipeline so leaders could see reality.
 > - **Industry Standards Forums as Boids Swarms:** Across broadband, WiFi, mobile, satellite, and home-automation forums, rival operators and suppliers produce overlapping standards. Like Reynolds's *Boids*, ecosystems spanning multiple forums succeed only when they avoid collisions, move at compatible speeds, gravitate to a shared centre — **and stay anchored to corroborated real-world problems.**
 
-With **Places** (`3.2`) and **Participants** (`3.3`) established, **[3.4 Problems](./34-problems.md)** opens the third irreducible condition of progress.
+Yet organising into Swarms only endures when the underlying incentives reward trust over short-term betrayal. **[3.3.6 Game Theory](./336-game-theory.md)** examines how repeated and infinite games reshape human and animal behaviour to keep relationships alive.
 
 > [!IMPORTANT] Key Points
 > - Human social cognition scales naturally around trust-based groups (**Dunbar**, 1992), where **Swarms** emerge from participant relationships around live problems rather than static org charts.
