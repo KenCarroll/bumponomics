@@ -48,6 +48,13 @@ Earlier tools — from **Cost–Benefit Analysis** (**Dupuit**, 1844) to the **B
 
 ## Who Pays the Bill? Four Accounting Boundaries
 
+Real life never presents one neat problem at a time. Because every participant operates with a **single finite pool of `TRADE` inputs** while facing **multiple simultaneous bumps**, committing time, energy, and resources to one urgent breakdown necessarily draws capacity away from others — and can trigger unexpected spillovers through shared roots.
+
+<figure class="editorial-figure">
+  <img src="/images/trade-offs-simultaneous-bumps.jpg" alt="Editorial diagram titled Trade-Offs Across Simultaneous Bumps showing a human figure beside a Finite TRADE Pool (Time, Resources, Attention, Direction, Energy) splitting thick, medium, and paused arrows across four simultaneous bumps: Bump A Act Now, Bump B Monitor, Bump C Pause / Absolve, and Bump D Spillover Risk connected via underground Shared Roots and Spillover." loading="lazy" />
+  <figcaption><strong>TRADE-OFFS Across Simultaneous Bumps:</strong> every allocation of finite <em>Time, Resources, Attention, Direction, and Energy</em> to one bump draws capacity from the others — and can ripple through shared roots into neighbouring breakdowns.</figcaption>
+</figure>
+
 Knowing *what* a move trades is only half the picture. Honest accounting also asks **where those costs land** across four clear boundaries:
 
 1. **Self:** Direct impacts on the person or enterprise taking the action.
