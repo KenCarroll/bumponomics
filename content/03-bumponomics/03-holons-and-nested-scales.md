@@ -29,6 +29,16 @@ flowchart LR
 
 When Places connect cleanly like this, local communities stop waiting for distant authorities to fix everyday breakdowns, and wider institutions stop micromanaging local life — focusing instead on the cross-boundary limits no single local actor can hold alone.
 
+---
+
+## Consumable Scale: LUMPS, BUMPS®, and HUMPS
+
+Matching the Space to the problem also explains *why* human beings organise at different scales — and why giant breakdowns must be broken down into consumable pieces before anyone can act on them:
+
+* **LUMPS *(Little UnTransformed Meaningful Problematic Situations — Micro)*:** Consumable everyday problems small enough for an **individual or household** to handle directly inside their own finite energy and bandwidth.
+* **BUMPS® *(Big UnTransformed Meaningful Problematic Situations — Meso)*:** Problems **bigger than one person can handle alone** — compelling people to **organise** into teams, businesses, communities, and Swarms.
+* **HUMPS *(Hyper UnTransformed Meaningful Problematic Situations — Macro)*:** Sweeping societal and planetary breakdowns that require **organisations of organisations** — and must be decomposed into workable **BUMPS®** and consumable **LUMPS** so everyday people are not paralysed by scale.
+
 Yet those Places from local to global are no longer an untouched natural Geosphere — they are increasingly crowded with centuries of human-made solutions and artificial complexity. That brings us to **[3.2.3 The Technosphere](./04-the-technosphere.md)**.
 
 > [!IMPORTANT] Key Points
