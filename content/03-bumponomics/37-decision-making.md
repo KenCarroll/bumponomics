@@ -21,7 +21,7 @@ Most people and institutions get those decisions backwards. They pour scarce tim
 
 Systems thinker **Donella H. Meadows** (1999; *Thinking in Systems*, 2008) famously ranked **twelve leverage points** — often illustrated as a lever or seesaw — showing that nudging numbers or buffers moves a system very little, while shifting rules, goals, or mindsets moves far more.
 
-Yet Meadows focused on intervening inside an already-formed system, whereas human-made systems are themselves responses to underlying problems. **BUMPONOMICS®** steps one layer upstream, working on the human foundations that shape which systems get built in the first place.
+Yet Meadows focused on intervening inside an already-formed system, whereas human-made systems are themselves responses to underlying problems. **BUMPONOMICS®** steps one layer upstream, working on the human foundations that shape which systems get built in the first place *(see the side-by-side comparison in [Intellectual Foundations](/foundations#meadows-comparison))*.
 
 **BUMPONOMICS®** steps one level wider into a **Decision-Making Ladder of Consequences**. Think of real life like a living game of **Snakes and Ladders**. Unexamined foundation choices, *Revolve* traps, and out-of-bounds shortcuts act like snakes sliding people off the path towards *Anti-Direction* and *Demise*. Deliberate choices built on a sound foundation act like ladders climbing towards **Progress (`+GIVE`)**.
 
