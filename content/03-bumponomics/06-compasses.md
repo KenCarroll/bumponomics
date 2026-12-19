@@ -39,7 +39,7 @@ Every participant — whether an individual, a household, a business, a communit
   <figcaption><strong>The Self-Authored Compass:</strong> clear Direction and Anti-Direction held inside Non-Negotiable Boundaries — giving participants agency without rigid five-year plans.</figcaption>
 </figure>
 
-Across organisations and shared spaces, Compasses scale cleanly from *Direction → Mission → Sub-Domains → Projects*. Because frontline workers or vulnerable community members cannot hold safety boundaries alone under unequal power, Compasses pair with **collective voice** — worker groups, unions, cooperatives, and protected reporting channels.
+Inside voluntary organisations where people hold real exit rights, Compasses scale cleanly from *Direction → Mission → Sub-Domains → Projects*. Tax-funded public bodies carry no easy exit, so public missions require strict budget caps and sunset triggers to prevent bureaucratic mission creep. Under unequal power, Compasses also pair with **collective voice** — worker groups, unions, cooperatives, and protected reporting channels.
 
 ### Framework Neutrality: BUMPS® Does Not Tell You Where to Point
 

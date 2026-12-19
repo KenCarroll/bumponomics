@@ -12,6 +12,8 @@ Real economic change does not wait for a global treaty. Better ideas alone rarel
 
 Because people have finite time, energy, and resources, no one is expected to govern everything — people naturally focus on problems within their own circle of control and influence. Engaging wider communities in larger, harder-to-grasp problems works only when those problems are made **(1) visible, (2) accessible, and (3) actionable** for the people directly impacted. Adoption therefore unfolds across **three distinct scales**: Micro, Meso, and Macro.
 
+Problem-transformation is a vital anchor for collective coordination, not the whole of human life. Curiosity, play, and uncorroborated commercial discovery remain essential sources of **+GIVE**, and any deliberation overhead must justify its own **TRADE** cost.
+
 ---
 
 ## Micro Scale — Everyday Life
@@ -46,7 +48,7 @@ When a problem spans neighbourhoods, supply chains, watersheds, or industry stan
 
 **Open Method vs. One Optional Platform:** Anyone can apply the **BUMPONOMICS®** lens and method independently — in a household, business, worker group, or city — with zero software lock-in or fees. The manuscript itself is published under **CC BY-NC-ND 4.0** solely to protect the text against commercial repackaging without permission.
 
-**Bumpconductor B.V.** builds **[the BUMPS Platform](https://www.bumps.app)** — alongside **BUMPSKILLS™** — as one optional platform designed to *connect people with problems*. To prevent platform capture, it is never mandatory, supports portable open exports, and applies BUMPONOMICS recursively to itself.
+**Bumpconductor B.V.** builds **[the BUMPS Platform](https://www.bumps.app)** — alongside **BUMPSKILLS™** — as one optional platform designed to *connect people with problems*. Self-audit pledges alone never prevent platform capture, so the platform is never mandatory and relies on portable open exports and frictionless user exit.
 
 | Scale & Coordination Load | Independent Use | **[the BUMPS Platform](https://www.bumps.app)** *(Optional)* |
 | :--- | :--- | :--- |

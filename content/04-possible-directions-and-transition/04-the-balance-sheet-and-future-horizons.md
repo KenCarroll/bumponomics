@@ -20,7 +20,7 @@ Existing tools solve only half the puzzle. Perpetual stock markets fund upfront 
 | Funding Pot | Role & Horizon | Investable Instrument |
 | :--- | :--- | :--- |
 | **1. Core Stability Pot (60–70%)** | Protects 20–40 year pensions and long-term infrastructure (grids, water, hospitals, basic research). | Inflation-linked **Stewardship Revenue Bonds** and regulated **Public Utility / Commons Charters**. |
-| **2. Transition Credit Pot (20–30%)** | Spreads risk across hundreds of regional problem contracts for steady, reliable returns. | **Outcome-Linked Municipal & Ecological Funds**, with public money absorbing first losses. |
+| **2. Transition Credit Pot (20–30%)** | Spreads risk across hundreds of regional problem contracts with clear, observable baselines. | **Outcome-Linked Municipal & Ecological Funds**, with strictly capped public risk-sharing benchmarked against unsubsidised baselines. |
 | **3. Problem-Solving Venture Pot (5–10%)** | Funds bold **Marketplace of Problems** payouts without risking retirees' pensions. | Ring-fenced **Problem-Transformation Funds** with reserve budgets for clean handoffs. |
 
 <figure class="editorial-figure">
@@ -30,10 +30,11 @@ Existing tools solve only half the puzzle. Perpetual stock markets fund upfront 
 
 Inside the **Marketplace of Problems** (Pot 3), **Outcome Payers** (councils, insurers, coalitions) promise payouts for verified **Dissolution** or **Evolution**, while **Risk Investors & Problem Transformers** commit upfront skill on open landscapes (such as **[the BUMPS® Platform](https://www.bumps.app)**).
 
-Three guardrails keep that marketplace honest:
+Four guardrails keep that marketplace honest:
 1. **Reward early action** to defeat the **Cobra Effect** (**Horst Siebert**, 2001), where actors worsen problems to earn larger payouts.
 2. **Keep essential public infrastructure in Pot 1**, insulated from venture volatility.
 3. **Hold a strict social boundary** (**Karl Polanyi**, 1944) keeping cash bounties out of family care, kinship, and sacred commons.
+4. **Limit outcome payouts to causally separable baselines** and benchmark against unsubsidised markets so politically connected intermediaries (*grantrepreneurs*) cannot cream-skim easy targets or crowd out private entrepreneurs (**Henrekson, Sandström & Stenkula**, 2024).
 
 ---
 
@@ -42,7 +43,7 @@ Three guardrails keep that marketplace honest:
 Slowing wasteful throughput raises three practical macroeconomic questions navigated through sequenced **SPARRING**:
 
 * **Meaningful Work (*Jobs ≠ Value Creation*):** Redirecting effort freed by automation into care, ecological restoration, and local resilience — backed by portable social security.
-* **Public Budgets & The 4-Year Political Shield:** Paying for prevention hurts this year's budget while savings land years later in another ministry (the *Wrong-Pocket Problem*). **Shared-Savings Funds** repay local budgets inside the same electoral cycle, while capped, sunsetted cross-party **Trial Budgets** insulate leaders from career-ending megaproject scandals by bounding cost upfront. As wasteful churn falls, gradually shifting tax incidence from productive labour towards resource depletion, land-value capture, and unpriced spillovers bridges public revenue cleanly while **+GIVE** rises.
+* **Public Budgets & The 4-Year Political Shield:** Public Choice economics (**Buchanan & Tullock**, 1962) reminds us that politicians and ministries face self-interested electoral and turf incentives too. **Shared-Savings Funds** repay local budgets inside the same electoral cycle, while capped cross-party **Trial Budgets** expire automatically unless explicitly renewed. As wasteful churn falls, shifting tax incidence from productive labour towards resource depletion and unpriced spillovers bridges revenue while **+GIVE** rises.
 * **Keeping Credit Stable:** Because bank money is created as interest-bearing debt, abrupt contraction can trigger debt spirals (**Irving Fisher**, 1933; **Hyman Minsky**, 1986). Safe transition requires automatic budget buffers, public-purpose lending, and shared border rules.
 
 ---

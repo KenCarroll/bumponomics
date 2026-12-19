@@ -26,7 +26,7 @@ Like accounting, cartography, or game theory, a strategy engine does not pick yo
   <figcaption><strong>One Neutral Strategy Engine, Many Destinations:</strong> regardless of where you choose to go — commercial, competitive, personal, or ecological — the exact same BUMPS® strategic machinery applies.</figcaption>
 </figure>
 
-Here an important boundary keeps the theory honest. The **BUMPS® problem-transformation mechanics** (SPARRING, BUMPSCAPES™, WHO'S R-ARSED, and Compasses) are a strictly neutral strategic instrument — **applicable regardless of what you want to achieve or how you plan to get there**, from building a company or outcompeting a rival to raising a family or exploiting resources. **BUMPONOMICS® as an economic theory**, however, is *not* ecologically neutral: its core viability premise requires hard biophysical ceilings (`+GIVE`) as a non-negotiable floor.
+Here an important boundary keeps the theory honest. The **BUMPS® problem-transformation mechanics** (SPARRING, BUMPSCAPES™, WHO'S R-ARSED, and Compasses) are a neutral strategic instrument — usable for building a firm, outcompeting a rival, raising a family, or regenerating land. **BUMPONOMICS® as an economic theory** sets hard biophysical ceilings and living viability floors (**+GIVE**), yet never mandates one top-down national mission. Within those shared ecological limits, competing households, firms, and regions remain free to choose different directions.
 
 Neither is "cheating" the framework. Different actors hold different values, constraints, and horizons — and will legitimately favour different responses inside **R-ARSED** (*Revolve, Absolve, Resolve, Solve, Evolve, Dissolve*):
 

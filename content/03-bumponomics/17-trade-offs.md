@@ -73,6 +73,8 @@ Drawing on **Werner Ulrich's** *Boundary Critique* (1983), checking all four bou
 
 When two outcomes genuinely clash (such as urgent housing versus fragile habitat), hard ecological limits, *Demise* risks, and **cash-flow solvency** inside `Self` (*Resources*) act as non-negotiable viability floors. **TRADE-OFFS** does not collapse all nine pillars into one artificial shadow price: open market pricing clears fungible `Resources` inside the safe corridor, while non-fungible clashes are settled through explicit local Compass priority rankings and fair reciprocity (**Kahneman, Knetsch & Thaler**, 1986; **Axelrod**, 1984).
 
+Multi-party **TRADE-OFFS** also carries real coordination costs (**Ronald Coase**, 1937). It is reserved for structural rule-setting and major spillovers — never as a substitute for fast, everyday market clearing.
+
 With both the **SPARRING** loop and honest **TRADE-OFFS** accounting now standing cleanly on their own, **[3.6 Visualising Problems](./36-visualising-problems.md)** translates the entire model into the visual domain — before **[Part IV — Strategy](../04-possible-directions-and-transition/00-part-4-summary.md)** turns to how different actors steer it strategically.
 
 > [!IMPORTANT] Key Points

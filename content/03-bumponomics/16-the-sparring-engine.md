@@ -55,7 +55,7 @@ Five practical rules prevent **SPARRING** from turning into busywork or blind op
 
 1. **Separating Actions from Reusable Solutions:** An **Action** is a local move; a **Solution** is a reusable blueprint. Every Review applies **Peter Senge's** *Shifting the Burden* test (*The Fifth Discipline*, 1990) so imported solutions never erode local human capability.
 2. **Falsifiability With Psychological Safety:** Following **Karl Popper** (1959) and **Amy Edmondson** (1999), every bet states upfront what observable signal and deadline will prove it wrong — rewarding honest early stops without blame.
-3. **Matching Complexity (Dave Snowden's *Cynefin*, 1999):** Bounded exploration prevents **ING** from trapping teams on local optima (**Stuart Kauffman**, 1993) or stopping while anyone remains at *Dysfunction* or *Demise*:
+3. **Matching Complexity (Dave Snowden's *Cynefin*, 1999):** Bounded exploration prevents **ING** from trapping teams on local optima (**Stuart Kauffman**, 1993). Stopping a failing Action or Swarm at negligible gains is mandatory even if *Dysfunction* persists — the underlying problem simply stays visible for a fresher probe:
 
 | Cynefin Domain | SPARRING Move | Guardrail |
 | :--- | :--- | :--- |
@@ -63,7 +63,7 @@ Five practical rules prevent **SPARRING** from turning into busywork or blind op
 | **Complex / Wicked** | Parallel **safe-to-fail probes**; amplify what works, dampen what fails. | Reserve exploration budget so *ING* does not lock onto local optima. |
 | **Chaotic** | Immediate stabilising action (*act–sense–respond*). | Stabilise *Demise* first; run formal corroboration once bleeding stops. |
 
-4. **Low-Bandwidth Defaults Across Scales:** Because stress and scarcity shrink human working memory (Chapter 3.3.2), everyday Micro **SPARRING** relies on progressive disclosure and pre-committed sunset triggers that counter sunk-cost bias. Full **DEBASE**, nine-dimension problem forming, and nine-pillar **TRADE-OFFS** are invoked only when stakes escalate to *Disadvantage* or *Dysfunction*, while Meso and Macro scales apply the same loop to upgrade system rules.
+4. **Low-Bandwidth Defaults and Deliberation Costs:** Stress shrinks working memory (Chapter 3.3.2), and deliberation itself carries a real opportunity cost (**Frédéric Bastiat**, 1850). Everyday Micro **SPARRING** stays lightweight with automatic sunset triggers. Full **DEBASE** and multi-party **TRADE-OFFS** are reserved for high-externality or structural rule-setting decisions — never routine market exchange.
 5. **Drawing Creative Moves From the Biosphere and Structured Toolkits:** Rather than inventing every *Action* or *Evolve* move from scratch, participants can treat Earth's 4.2-billion-year **Biosphere** as a tested library of evolutionary progress routes — copying nature's proven patterns (**Biomimicry**, **Janine Benyus**, 1997) alongside structured reframing methods such as **TRIZ** (**Genrich Altshuller**, 1946) and **SCAMPER** (**Bob Eberle**, 1971, from **Alex Osborn**, 1953: *Substitute, Combine, Adapt, Modify, Put to another use, Eliminate, Reverse*).
 
 Yet every move inside a SPARRING loop spends finite energy and shifts real consequences across people and nature. **[3.5.2 TRADE-OFFS](./17-trade-offs.md)** introduces the multi-party ledger that makes those real costs visible before action is taken.
@@ -71,4 +71,4 @@ Yet every move inside a SPARRING loop spends finite energy and shifts real conse
 > [!IMPORTANT] Key Points
 > - **SPARRING** turns observed human adaptation into a shared, self-improving operating loop.
 > - Every action sets an upfront falsification signal and deadline, rewarding honest early stops without blame.
-> - Stop cleanly at *negligible gains* — never while an affected party remains at *Dysfunction* or *Demise*.
+> - Stop failing Actions and Swarms cleanly at *negligible gains* — keeping unresolved *Dysfunction* visible for fresher probes rather than funding immortal programmes.

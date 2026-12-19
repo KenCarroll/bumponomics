@@ -8,7 +8,7 @@ title: "3.3.5 Ways of Organising"
 # <BumpsIcon name="collaborate" :size="28" /> 3.3.5 Ways of Organising
 
 > *"Society is a web of social relationships."* — **R.M. MacIver**, *Society: Its Structure and Changes* (1931)
-> *And in **BUMPONOMICS®**, society is created by a web of shared problems.*
+> *And in **BUMPONOMICS®**, collective coordination grows around a web of shared problems — alongside curiosity, play, and open discovery.*
 
 Individual **Agency** (Chapter 3.3.4) rarely operates in isolation. Humans are a deeply social species who survive, build, and contest reality inside groups. Yet evolutionary anthropologist **Robin Dunbar** (1992) showed that human social cognition naturally sustains roughly **150 stable, trust-based relationships** (*Dunbar's number*), nested within tighter circles of close allies.
 
@@ -33,8 +33,8 @@ Like healthy biological cells undergoing programmed renewal (*apoptosis*), organ
 
 Two worker-protection guardrails prevent gig-economy precarity:
 
-* **The 4D Consequence Test (Co-Determined):** Test what escalating harm (measured via the **4Ds** in Chapter 3.4.2) follows if a role's problem is removed — explicitly auditing delayed safety or upkeep harm, always through joint worker co-determination.
-* **Portable Worker Security:** Draw swarm members from durable Employment Cooperatives, Sectoral Guilds, or portable social-security wrappers so income, sick pay, and pensions never vanish when a Swarm closes.
+* **The 4D Consequence Test (Co-Determined):** Audit delayed safety or upkeep harm before retiring a role. To avoid insider–outsider lock-in (**Lindbeck & Snower**, 1988), co-determination protects people's transitions without granting incumbent vetoes over obsolete roles.
+* **Portable Worker Security:** Anchor income, sick pay, and pensions in portable cooperatives or social-security wrappers so workers stay secure when a Swarm closes.
 
 <DynamicLandscape />
 
@@ -72,7 +72,7 @@ Decentralised swarming is not anarchy. Building on **Robert Axelrod's** repeated
 * <BumpsIcon name="coopete" :size="15" /> **Coopete** (shared baseline rules alongside rival services)
 * <BumpsIcon name="compete" :size="15" /> **Compete** (fair rivalry inside clear boundaries)
 
-Three enforceable safeguards hold these overlapping Spaces together: **auditable blocking guardrails** (stopping vetocracy via transparent nested regional overrides paired with direct local value-sharing when local blocking imposes corroborated 4D harm on a wider region), **graduated sanctions backed by legal floors** (**Ostrom**, 1990), and **legal trustees for voiceless parties** (ecosystems and future generations, such as Wales's *Well-being of Future Generations Act*, 2015).
+Three safeguards hold overlapping Spaces together: **auditable blocking guardrails** (nested overrides with value-sharing against vetocracy), **graduated legal sanctions** (**Ostrom**, 1990), and **bounded trustees for voiceless parties** (as in Wales's 2015 Act) — limited to measurable biophysical thresholds and published trade-off bills, never open-ended vetoes.
 
 > [!NOTE] From the Field — Organisational Plumbing & Industry Standards Swarms
 > - **Connecting Silos (6+ Million Routers):** At a major UK broadband and TV operator, disconnected hardware, embedded-software, ISP, TV, and cloud teams had no live telemetry on six million routers — even though satellite TV ran over home WiFi. Amid *WHO'S R-ARSED* data-weaponising and resource hoarding, "organisational plumbing" linked those silos onto an existing cloud pipeline so leaders could see reality.

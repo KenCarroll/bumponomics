@@ -147,7 +147,7 @@ Below is a quick summary of seventeen major schools, followed by a brief breakdo
 * **Problems:** Chronic underinvestment in grand public needs and long-horizon green infrastructure.
 * **Desired Outcomes:** Bold, direction-setting public breakthroughs — from clean energy to public health — with shared public-private rewards.
 * **Actions Promoted:** State-directed public missions, conditional grants, and public-private co-investment (**Mariana Mazzucato**, 2013 / 2021).
-* **Observed Outcomes:** Mobilised targeted industrial and clean-tech investment, while remaining vulnerable to political capture, lobbying, and shifting electoral cycles.
+* **Observed Outcomes:** Mobilised targeted industrial and clean-tech investment. Yet Public Choice (**Buchanan & Tullock**, 1962; **Olson**, 1965) and Swedish innovation-policy studies (**Wennberg & Sandström**, 2022; **Henrekson, Sandström & Stenkula**, 2024) document recurring mission capture, moral hazard, and crowded-out entrepreneurs. Applying top-down moonshots to wicked problems also leaves unseen opportunity costs off the ledger.
 
 ### Degrowth / Post-Growth
 * **Situation:** High-income economies continuing to expand material and energy consumption despite decades of green-efficiency pledges.
