@@ -41,11 +41,13 @@ Forming a problem cleanly — especially a wicked one — means paying deliberat
 
 When a problem is named with blame (*"lazy staff"* or *"selfish residents"*), people defend their identity instead of inspecting reality. When it is named around a hidden solution (*"we need a new software platform"*), cheaper ways to **Dissolve** or **Evolve** the breakdown vanish from view.
 
-When a problem is formed cleanly — grounded in shared experience, bounded clearly, named without bias, and held on common ground — even people who disagree on politics or ideology can inspect the same reality and begin testing real moves.
+When a problem is formed cleanly — grounded in shared experience, bounded provisionally, named without bias, and held on common ground — even people who disagree on politics or ideology can inspect the same reality and begin testing real moves.
+
+Crucially, forming a problem never means **locking it down**. Because real **BUMPS®** (*Big UnTransformed Meaningful Problematic Situations™*) are complex adaptive constellations of interacting **4D** problems, they shift and morph the moment you engage them. Clean formation simply gives participants a live starting point — which **SPARRING** then tests, learns from, and reshapes in motion.
 
 Yet even cleanly formed problems with identical severity behave completely differently depending on how tangled they are underneath. That brings us to **[3.4.5 Problem Complexity](./345-problem-complexity.md)**.
 
 > [!IMPORTANT] Key Points
 > - How a problem is framed and named shapes every move that follows (**Tversky & Kahneman**, 1981).
 > - Clean problem formation balances nine dimensions across three triads: **Grounding Reality** (*Experience, Circumstance, Concern*), **Shaping the Boundary** (*Framing, Naming, Containing*), and **Navigating Social Tension** (*Blaming, Polarisation, Common Ground*).
-> - Naming problems plainly without scapegoating or smuggling in a preferred solution creates the **Common Ground** needed to act together.
+> - Problem formation is **provisional, never a rigid lock-down**: complex adaptive **BUMPS®** morph as you engage them, and **SPARRING** continuously revises the boundary as real feedback arrives.

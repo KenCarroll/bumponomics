@@ -30,9 +30,9 @@ Before mobilising scarce people, time, or capital, a reported issue undergoes **
 
 To stop unilateral self-scoring and lobbying capture, **Proof-of-Problem** enforces two structural rules:
 * **Multi-Party Corroboration:** Severity is corroborated by observable evidence across multiple affected participants — never declared unilaterally by one faction. It also distinguishes honest uncertainty from suspected bad-faith manipulation or manufactured doubt.
-* **Asymmetric Friction With Funding Transparency:** Mental bandwidth is scarcest among those *Suffering* most (**Mullainathan & Shafir**, 2013), so initial reporting stays effortless. Because organised lobbies can fund grassroots fronts (**Mancur Olson**, 1965), collective escalation requires public funding-source disclosure and random independent verification regardless of who files the claim.
+* **Asymmetric Friction With Source Protection:** Mental bandwidth is scarcest among those *Suffering* most (**Mullainathan & Shafir**, 2013), so initial reporting stays effortless — including anonymous perspectives to protect whistleblowers and vulnerable sources from retaliation. Because organised lobbies can fund grassroots fronts (**Mancur Olson**, 1965), collective escalation still requires public funding-source disclosure and random independent verification.
 
-Crucially, **Proof-of-Problem** corroborates the **lived 4D breakdown** inside a shared **Situation** — not a single ideological theory of its cause. Opposing groups who agree on the observable harm but disagree on its cause test rival ideas through small, safe-to-fail trials.
+Crucially, **BUMPS®** begins with participant interaction around a **Problematic Situation** (**Proof-of-Situation**, qualified by the **4Ds**) — a living, morphing combination of interacting problems — rather than locking down one rigid problem definition or ideological cause upfront. Opposing groups who corroborate the lived **4D** breakdown test rival explanations in motion through **SPARRING**.
 
 Two practical guardrails keep corroboration from either stifling discovery or being gamed:
 * **Freedom for Latent Probes:** Multi-party corroboration gates *collective and public resource mobilisation* — never stopping private or small-bet entrepreneurial probes exploring latent, unarticulated needs.
@@ -43,4 +43,4 @@ Once a breakdown is corroborated, the way participants **form, name, and bound**
 > [!IMPORTANT] Key Points
 > - **Proof-of-Problem** requires observable reality and multi-party corroboration, stopping unilateral lobbying and severity inflation.
 > - **Asymmetric friction** keeps reporting effortless for those suffering most while pairing escalation with funding-source disclosure and random independent audits.
-> - Corroborating the lived breakdown — rather than demanding agreement on ideology first — unlocks practical experimentation across opposing groups.
+> - Starting from **Proof-of-Situation** (corroborating lived **4D** breakdowns inside a morphing problematic situation, with anonymous reporting available to protect whistleblowers) unlocks practical **SPARRING** without forcing ideological agreement or locking down a rigid definition upfront.

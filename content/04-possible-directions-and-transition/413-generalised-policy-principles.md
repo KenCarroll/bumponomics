@@ -42,14 +42,14 @@ Shared ambition fails if coordination hardens into brittle dependency or collaps
 
 None of the seven principles above survives without live, unvarnished feedback from the people actually inside the system:
 
-8. **Detect Signals via Participatory Problem Interaction:** Treat continuous engagement with living participants as an organisation's — or society's — **swarm telemetry system**. Rather than waiting for lagging quarterly reports or crises, listen continuously for corroborated **4D** signals, shifting **TRADE-OFFS**, early friction, and signs of defection or critical slowing down.
+8. **Detect Signals via Participatory Problem Interaction:** Treat continuous engagement with living participants as an organisation's — or society's — **swarm telemetry system**. Rather than waiting for lagging quarterly reports or crises, listen continuously for corroborated **4D** signals, shifting **TRADE-OFFS**, early friction, and signs of defection or critical slowing down — including anonymous perspective channels that protect source identity so whistleblowers and vulnerable participants can speak safely.
 
 In practice, that telemetry splits into two distinct tiers — with real-time interaction always preferred over offline approximation:
 
 | Sensing Tier | How It Works | Role in Strategy |
 | :--- | :--- | :--- |
-| **Participatory Problem Interaction** *(Preferred)* | Real-time engagement with actual participants — via continuous digital telemetry or live sampled responses — capturing evolving **4D** signals and **TRADE-OFFS** directly. | Primary live radar for steering **SPARRING**, separating honest mistakes from *Weaponising*, and updating **BUMPSCAPES™** in motion. |
-| **Participatory Problem Modelling** *(Offline Fallback)* | Structured approximation using personas, historical records, or snapshot data when live participant access is unavailable or too slow. | Useful starting hypothesis to map initial structure (`N`, `K`) — never mistaken for live reality, and always retired once real interaction begins. |
+| **Participatory Problem Interaction** *(Preferred)* | Real-time engagement with actual participants — via continuous digital telemetry, live sampled responses, or anonymous whistleblower channels protecting source identity — capturing evolving **4D** signals and **TRADE-OFFS** directly. | Primary live radar for steering **SPARRING**, separating honest mistakes from *Weaponising*, and updating **BUMPSCAPES™** in motion. |
+| **Participatory Problem Modelling** *(Offline Fallback)* | Structured approximation using personas, proxy intelligence, historical records, or snapshot data whenever live participant telemetry is unavailable or silenced. | Useful starting hypothesis to map initial structure (`N`, `K`) — never mistaken for live reality, and always retired once real interaction begins. |
 
 Everything in **4.1** (`4.1.1`–`4.1.3`) remains neutral across destinations — general-purpose strategic machinery for any group navigating a contested, shifting world. In **[4.2 The Author's Compass](./42-the-authors-compass.md)** (`4.2.1`–`4.2.4`), I step out from behind the neutral instrument to share one transparent long-term heading of my own.
 
