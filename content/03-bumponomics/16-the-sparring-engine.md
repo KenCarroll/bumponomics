@@ -20,11 +20,11 @@ Humans already know how to self-correct in everyday life. Inside large organisat
 
 **BUMPONOMICS®** does not invent an artificial bureaucracy to replace human judgement. Earlier loops — **PDCA** (**Deming**, 1986), the **OODA Loop** (**Boyd**, 1970s–90s), **STAR** (DDI, 1970s), and **OKRs** (**Grove**, 1983) — each captured a slice of learning, yet none offered a multi-party economic loop anchored in verified problems and an honest stopping rule.
 
-We do not "manage" problems as shameful failures; we **spar** with them — especially **Dynamic Adaptive Problems (DAPs)** that shift, push back, and resist one-off fixes. **SPARRING** codifies natural human adaptation into a **six-step, five-diamond process** — diverging wide first at each active stage before converging on a grounded move:
+We do not "manage" problems as shameful failures; we **spar** with them — especially **Complex Adaptive Problems (CAPs)** that shift, push back, and resist one-off fixes. **SPARRING** codifies natural human adaptation into a **six-step, five-diamond process** — diverging wide first at each active stage before converging on a grounded move:
 
 <figure class="editorial-figure">
-  <img src="/images/sparring-with-daps.jpg" alt="Editorial illustration titled Sparring with Dynamic Adaptive Problems showing three gloved participants circling along dotted footwork arcs around a morphing, recoiling indigo Dynamic Adaptive Problem (DAP) that shifts and resists transformation." loading="lazy" />
-  <figcaption><strong>Sparring with Dynamic Adaptive Problems (DAPs):</strong> living, complex problems shift and push back when prodded — requiring participants to move, probe, read reactions, and adapt from multiple angles rather than expecting a single knockout fix.</figcaption>
+  <img src="/images/sparring-with-caps.jpg" alt="Editorial illustration titled Sparring with Complex Adaptive Problems showing three gloved participants circling along dotted footwork arcs around a morphing, recoiling indigo Complex Adaptive Problem (CAP) that shifts and resists transformation." loading="lazy" />
+  <figcaption><strong>Sparring with Complex Adaptive Problems (CAPs):</strong> living, complex problems shift and push back when prodded — requiring participants to move, probe, read reactions, and adapt from multiple angles rather than expecting a single knockout fix.</figcaption>
 </figure>
 
 * <BumpsIcon name="situation" :size="17" /> **S — Situations:** Sense what is actually happening to individual, collective, and environmental **States-of-Beings** before jumping to fixes.

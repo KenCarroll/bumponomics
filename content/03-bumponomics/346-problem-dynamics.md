@@ -13,7 +13,7 @@ status: active
 
 Complexity shows how tangled a problem is today. **Problem dynamics** reveals how that problem behaves over time — how it forms, holds itself together, pulls people in or pushes them away, and eventually tips towards lock-in, collapse, or genuine transformation.
 
-A real-world problem is never static. Outside physical stocks, ecological accumulation, and binding legal commitments that carry their own momentum, a human or organisational bump only maintains **coherence** (holding together as a recognisable pattern) and **cohesion** (keeping actors bound inside its orbit) while people keep participating in it.
+A real-world problem is never static — meaningful social and economic breakdowns behave as **Complex Adaptive Problems (CAPs)**. Outside physical stocks, ecological accumulation, and binding legal commitments that carry their own momentum, a human or organisational bump only maintains **coherence** (holding together as a recognisable pattern) and **cohesion** (keeping actors bound inside its orbit) while people keep participating in it.
 
 That participation is sustained through ongoing **TRADE-OFFS** — spending finite *Time, Resources, Attention, Direction, and Energy*. Change that participation, or engage the bump through **SPARRING**, and its form and behaviour begin to shift — sometimes quickly, and sometimes only after a lag as entrenched buffers unwind.
 
