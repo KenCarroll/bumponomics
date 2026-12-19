@@ -21,6 +21,17 @@ Bringing **BUMPS®** thinking to the kitchen table replaces silent frustration w
 * <BumpsIcon name="tradeoffs" :size="16" /> **Making Invisible TRADE-OFFS Explicit:** Putting *Time*, *Attention*, *Energy*, and *Fairness* alongside household money so unpaid caregiving and emotional strain are counted honestly rather than quietly absorbed by one person.
 * <BumpsIcon name="sparring" :size="16" /> **Reversible Household SPARRING:** Treating recurring domestic bottlenecks (screen time, care rosters, commuting, budget squeezes) as shared situations to spar with through small, testable adjustments rather than rigid rules that collapse under stress.
 
+---
+
+## Illustrative Walkthrough: Improving Family Outcomes
+
+Picture a dual-income household with two young children and an ageing parent nearby. Every evening ends in arguments over exhaustion, unfinished chores, and money — while one partner quietly carries the entire scheduling load and the other genuinely says *"I didn't realise it was that bad."*
+
+1. **See and Sense (DEBASE):** Instead of debating who works harder, both adults map the household's real weekly **LUMPS** — commuting, school runs, eldercare calls, meals, and sleep — stepping off their own base to see how each person actually experiences the week.
+2. **Qualify and Form (4Ds):** Separating minor *Discomfort* (untidy rooms) from genuine *Dysfunction* (chronic sleep loss and caregiver burnout) focuses limited family energy on one concrete problem rather than ten vague grievances.
+3. **SPARRING and TRADE-OFFS:** Weighing *Time, Energy, Attention,* and *Fairness* alongside cash, the family tests a reversible two-week adjustment — shifting two fixed weekly tasks, sharing a visible family calendar, and dropping one low-value weekend obligation — with a clear review date.
+4. **Observable Shift:** Within two weeks, silent resentment drops, sleep recovers, and the household adjusts the arrangement cleanly once strain reaches *negligible gains*.
+
 > [!NOTE] Real-World Case — Placeholder (Family)
 > **To be added:** One grounded household story (such as navigating eldercare or dual-career childcare strain) showing how **DEBASE** and multi-party **TRADE-OFFS** restored fairness and relieved chronic family burnout.
 

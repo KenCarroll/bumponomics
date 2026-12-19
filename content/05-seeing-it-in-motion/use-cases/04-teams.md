@@ -19,6 +19,17 @@ Applying **BUMPS®** thinking inside a working team turns vague alignment ritual
 * <BumpsIcon name="sparring" :size="16" /> **Falsifiable SPARRING with Psychological Safety:** Every move declares upfront what observable result and deadline will prove it wrong (**Karl Popper**, 1959; **Amy Edmondson**, 1999), rewarding honest early stops and stopping cleanly at *negligible gains*.
 * <BumpsIcon name="perspective" :size="16" /> **Surfacing Cross-Boundary Handoffs:** Using **DEBASE** across engineering, operations, sales, and support so defects stop bouncing over departmental walls onto customers.
 
+---
+
+## Illustrative Walkthrough: Turning Around a Stuck Team
+
+Picture a twelve-person product and delivery team hitting every internal sprint target on paper while customer support tickets climb and staff quietly burn out. Weekly status meetings stretch to two hours, yet no one names the real drag.
+
+1. **See and Sense (Constellation of Problems):** The team pauses feature debates to map the live operational problems actually consuming their week — uncovering that unverified last-minute requests and unclear handoffs with support eat a third of total capacity.
+2. **Qualify and Form (Proof-of-Problem):** Frontline engineers and support staff corroborate three recurring *Dysfunction* patterns with real ticket evidence, stripping away loud opinions and separating real breakdowns from optional wish-list ideas.
+3. **SPARRING and TRADE-OFFS:** Applying **WHO'S R-ARSED**, the team sees that ad-hoc sales promises are *Revolving* the rework loop. They test a reversible three-week move: one shared intake gate requiring basic **Proof-of-Problem** and a 15-minute cross-team review, with an upfront stop signal if delivery slows.
+4. **Observable Shift:** Rework drops sharply, meeting time halves, and the team dissolves its temporary improvement swarm once handoffs stabilise at *negligible gains*.
+
 > [!NOTE] Real-World Case — Placeholder (Teams)
 > **To be added:** One concrete operational team case showing how weekly corroborated **SPARRING** loops eliminated recurring rework and cut status-meeting drag — paired with an optional **[bumps.app](https://www.bumps.app)** Space screenshot.
 

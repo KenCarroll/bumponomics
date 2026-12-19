@@ -19,6 +19,17 @@ At the national layer, **BUMPS®** thinking focuses central authority on what on
 * <BumpsIcon name="tradeoffs" :size="16" /> **Redrawing Blind Accounting Boundaries:** Using multi-party **TRADE-OFFS** and **+GIVE** viability checks alongside fiscal accounts so unpriced pollution, burnout, and infrastructure decay stop registering as "growth".
 * <BumpsIcon name="boundary" :size="16" /> **Dissolving Perverse Incentives Instead of Layering Red Tape:** Testing whether a chronic national breakdown can be *Dissolved* by fixing a distorted tax, procurement, or regulatory rule before bolting on another permanent bureaucracy.
 
+---
+
+## Illustrative Walkthrough: Shifting a Macro National Problem
+
+Picture a national health and housing system trapped in a classic **Wrong-Pocket Problem**. Damp, poorly insulated homes trigger thousands of winter hospital admissions each year. Housing councils bear the upfront repair cost, while national hospitals absorb the emergency bills — raising headline GDP while driving **-GIVE**.
+
+1. **See and Sense (Breaking a HUMP Into BUMPS® and LUMPS):** Rather than issuing one rigid national decree, ministries map corroborated regional **BUMPSCAPES™** linking cold-housing clusters directly to winter respiratory admissions — exposing the broken accounting boundary between budgets.
+2. **Qualify and Form (WHO'S R-ARSED):** Mapping power reveals no villain, just siloed treasury rules *Hindering* cross-ministry prevention while emergency contractors unintentionally *Revolve* around repeat winter crises.
+3. **SPARRING and TRADE-OFFS:** Instead of a multi-billion megaproject, parliament authorises a capped, reversible two-winter **Shared-Savings Fund** across three pilot regions — letting local councils upgrade worst-affected homes (**LUMPS**) and crediting verified hospital savings directly back to municipal budgets inside the same electoral cycle.
+4. **Observable Shift:** Emergency admissions fall measurably, households gain warmer, healthier homes (**+GIVE**), and once audited by **OOSAWID** results, the cross-budget rule is scaled nationally while keeping local delivery flexible.
+
 > [!NOTE] Real-World Case — Placeholder (National Governments)
 > **To be added:** One concrete national policy or public-procurement audit illustrating how **OOSAWID** reviews and boundary redesign outperformed traditional top-down programme expansion.
 
