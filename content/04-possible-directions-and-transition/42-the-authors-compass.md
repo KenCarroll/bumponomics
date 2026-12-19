@@ -5,7 +5,7 @@ title: "4.2 The Author's Compass"
 
 # 4.2 The Author's Compass
 
-Branch **4.1** (**4.1.1 Strategy and Possible Directions** and **4.1.2 Scenario Planning**) established that **BUMPS®** and **BUMPONOMICS®** form a **neutral Strategy engine**. Different households, enterprises, communities, and nations can point it towards very different goals.
+Branch **4.1** (**4.1.1 Strategy and Possible Directions**, **4.1.2 Scenario Planning**, and **4.1.3 Generalised Policy Principles**) established that **BUMPS®** and **BUMPONOMICS®** form a **neutral Strategy engine**. Different households, enterprises, communities, and nations can point it towards very different goals.
 
 Rather than smuggling personal values in under the disguise of "neutral science", this branch declares **the author's own chosen direction of travel** openly. It shows what happens when the framework is pointed towards expanding living viability, protecting human sovereignty, and navigating macroeconomic transition honestly.
 

@@ -75,7 +75,7 @@ title: "Table of Contents"
 * **[3.4.2 The 4Ds](./03-bumponomics/12-the-4ds.md):** Separating genuine, escalating strain (*Discomfort → Disadvantage → Dysfunction → Demise*) from everyday noise.
 * **[3.4.3 Proof-of-Problem](./03-bumponomics/13-proof-of-problem.md):** Multi-party corroboration and asymmetric friction that stop unilateral lobbying and severity inflation.
 * **[3.4.4 Forming Problems](./03-bumponomics/344-forming-problems.md):** Nine dimensions of naming and framing — grounding experience, bounding clearly, and building common ground without blame or polarisation.
-* **[3.4.5 Problem Complexity](./03-bumponomics/345-problem-complexity.md):** Changing Place and Participants first, Participatory Problem Mapping (nouns and verbs), and reading Structural Size (`N`), Relational Coupling (`K`), and Perspective Divergence.
+* **[3.4.5 Problem Complexity](./03-bumponomics/345-problem-complexity.md):** Changing Place and Participants first, real-time Participatory Problem Interaction (nouns and verbs, over offline Modelling), and reading Structural Size (`N`), Relational Coupling (`K`), and Perspective Divergence.
 * **[3.4.6 Problem Dynamics](./03-bumponomics/346-problem-dynamics.md):** Problem trajectories, coherence through **TRADE-OFFS**, magnetic attraction and repulsion, basins of attraction, tipping points, and critical slowing down.
 
 **[3.5 Putting Them in Motion](./03-bumponomics/35-putting-them-in-motion.md)**
@@ -93,8 +93,9 @@ title: "Table of Contents"
 ---
 
 ### <BumpsIcon name="give" :size="20" /> [Part IV — Strategy](./04-possible-directions-and-transition/00-part-4-summary.md)
-* **[4.1.1 Strategy and Possible Directions](./04-possible-directions-and-transition/01-possible-directions.md):** Grounding **BUMPONOMICS®** in classic strategy thinking as a neutral Strategy engine applicable to any goal — before transparently presenting the author's own strategic Compass.
+* **[4.1.1 Strategy and Possible Directions](./04-possible-directions-and-transition/01-possible-directions.md):** Grounding **BUMPONOMICS®** in classic strategy thinking as a neutral Strategy engine applicable to any goal, and comparing possible directions.
 * **[4.1.2 Scenario Planning](./04-possible-directions-and-transition/412-scenario-planning.md):** Stress-testing long-range Compass bearings across plausible futures (**Wack**, 1985), **Three Horizons** (**Sharpe**, 2013), and live **fitness-landscape radar**.
+* **[4.1.3 Generalised Policy Principles](./04-possible-directions-and-transition/413-generalised-policy-principles.md):** Eight scale-free **BUMPS®** policy principles — from shared-problem security and flocking rules to **Mutually Assured Progress** and real-time **Participatory Problem Interaction** (*swarm telemetry*).
 * **[4.2 The Author's Compass](./04-possible-directions-and-transition/42-the-authors-compass.md):**
   * **[4.2.1 GIVE Over GDP](./04-possible-directions-and-transition/02-give-over-gdp-and-progress-traps.md):** **GIVE** (*Gross Increased Variety of Environment*) as a distributed viability check respecting hard biophysical limits and catching progress traps early.
   * **[4.2.2 Human Sovereignty in an AI Economy](./04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy.md):** Human-only sanctuaries, quarantined AI proposals, human-only attestations, and privacy-preserving collective sensing.

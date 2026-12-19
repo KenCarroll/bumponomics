@@ -138,6 +138,7 @@ function buildBookSidebar(contentRoot) {
       items: [
         d('04-possible-directions-and-transition/01-possible-directions'),
         d('04-possible-directions-and-transition/412-scenario-planning'),
+        d('04-possible-directions-and-transition/413-generalised-policy-principles'),
         {
           text: "4.2 The Author's Compass",
           link: '/04-possible-directions-and-transition/42-the-authors-compass',

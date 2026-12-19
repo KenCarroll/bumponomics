@@ -37,21 +37,21 @@ As economist **Albert O. Hirschman** (*Exit, Voice, and Loyalty*, 1970) showed, 
 
 ---
 
-## Participatory Problem Mapping
+## Participatory Problem Interaction
 
-When participants engage a problem directly, complexity cannot be guessed from an ivory tower. Echoing — yet distinct from — **Participatory Systems Mapping** pioneered by **Pete Barbrook-Johnson and Alexandra S. Penn** (*Systems Mapping*, 2022), **BUMPONOMICS®** relies on **Participatory Problem Mapping**.
+When participants engage a problem directly, complexity cannot be guessed from an ivory tower. Extending **Participatory Systems Mapping** (**Pete Barbrook-Johnson & Alexandra S. Penn**, *Systems Mapping*, 2022) into live swarm telemetry, **BUMPONOMICS®** prefers real-time **Participatory Problem Interaction** — via continuous technology or live sampled responses — while treating offline **Participatory Problem Modelling** (personas or snapshot data) strictly as a provisional starting hypothesis.
 
 Living participants around the problem surface two concrete ingredients together:
 * **The Nouns:** The real **Parts**, variables, Spaces, Participants, and neighbouring problems in the situation.
 * **The Verbs:** The active relationships, push-and-pull forces, and causal links wiring those nouns into a **directed graph**.
 
-Because every participant holds partial local knowledge (**F. A. Hayek**, 1945) — and some face incentives to hide uncomfortable links — mapping runs iteratively to surface contradictions between maps rather than assuming instant consensus.
+Because every participant holds partial local knowledge (**F. A. Hayek**, 1945) — and some face incentives to hide uncomfortable links — live interaction runs iteratively to surface contradictions between perspectives rather than assuming instant consensus.
 
 ```mermaid
 flowchart TD
-    PPM["Participatory Problem Mapping<br/>Participants surface nouns and verbs<br/>into a shared directed graph"] --> A
-    PPM --> B
-    PPM --> C
+    PPI["Participatory Problem Interaction<br/>Live participants surface nouns and verbs<br/>into a living directed graph"] --> A
+    PPI --> B
+    PPI --> C
     A["1. Structural Size (N)<br/>Parts, variables and Bumpstrata™ depth"] --> D["Three-Axis Complexity Profile"]
     B["2. Relational Coupling (K)<br/>Directed links, loops and shared roots"] --> D
     C["3. Perspective Divergence<br/>Conflicting frames, power and TRADE-OFFS"] --> D
@@ -78,5 +78,5 @@ Complexity reveals a problem's *structure* today. Yet real problems also move, h
 
 > [!IMPORTANT] Key Points
 > - The highest-leverage moves follow `Places → Participants → Problems`, while recognising switching costs and *Exit vs. Voice* (**Hirschman**, 1970).
-> - **Participatory Problem Mapping** surfaces nouns (`N`) and directed verbs (`K`) iteratively from living participants.
+> - Real-time **Participatory Problem Interaction** surfaces nouns (`N`) and directed verbs (`K`) iteratively as live swarm telemetry, with offline **Participatory Problem Modelling** used only as a provisional fallback.
 > - Reading **Structural Size (`N`)**, **Relational Coupling (`K`)**, and **Perspective Divergence** matches each problem's shape to the right adaptive move.

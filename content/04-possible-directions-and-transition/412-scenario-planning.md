@@ -51,7 +51,7 @@ Confirmation bias and sunk-cost attachment also tempt decision-makers to dismiss
 
 Combining **scenario planning**, **Three Horizons** (**Sharpe**, 2013), and live **fitness-landscape radar** resolves that tension. Participants hold their **Anti-Direction** and **Out-of-Bounds** guardrails firm, treat any long-range destination as a **falsifiable strategic hypothesis** (**Karl Popper**, *The Logic of Scientific Discovery*, 1959), and let corroborated horizon signals show when to stay the course — and when to redraw the bearing.
 
-Everything in **4.1** (`4.1.1`–`4.1.2`) stays strictly neutral across goals. In **[4.2 The Author's Compass](./42-the-authors-compass.md)** (`4.2.1`–`4.2.4`), I step out from behind the neutral instrument to share one transparent long-term heading of my own.
+Once a bearing is tested against plausible futures, one practical question remains: **what standing policy rules keep participants secure, adaptive, and cooperative under rivalrous pressure?** That brings us to **[4.1.3 Generalised Policy Principles](./413-generalised-policy-principles.md)**.
 
 > [!IMPORTANT] Key Points
 > - Projecting a **Compass** bearing into a distant horizon is always a **big bet** made with today's partial information — never a guaranteed forecast.
