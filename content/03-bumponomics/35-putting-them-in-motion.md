@@ -37,6 +37,16 @@ Yet for actors aiming at lasting viability, treating standalone solutions as the
 
 ---
 
+## <BumpsIcon name="review" :size="19" /> Single, Double, and Triple-Loop Learning
+
+Most operational routines stop at fixing surface errors. Organisational theorists **Chris Argyris and Donald A. Schön** (*Organizational Learning*, 1978) distinguished **single-loop learning** from **double-loop learning** — later extended into **triple-loop learning** (rooted in **Gregory Bateson**, 1972; formalised by **Flood & Romm**, 1996, and **Romme & van Witteloostuijn**, 1999; applied to adaptive environmental governance by **Claudia Pahl-Wostl**, 2009). **SPARRING** operates across all three loops:
+
+1. **Single-Loop Learning (*Are we doing things right?*):** Adjusting a tactical **Action** inside existing rules when an observable result falls short.
+2. **Double-Loop Learning (*Are we doing the right things?*):** Stepping back down the **Ladder of Consequences** (Chapter 3.7) to question and redraw the underlying **Problem**, **Participants**, **Place**, or **Compass**.
+3. **Triple-Loop Learning (*How do we learn alongside our host environment?*):** Transforming how the system itself learns and governs — aligning **(1) itself**, **(2) its participants**, and **(3) its wider operating environment** towards living **States-of-Beings+** and **+GIVE**.
+
+---
+
 ## <BumpsIcon name="sparring" :size="19" /> The Problems of Problem Transformation Here
 
 Turning understanding into real-world change triggers two tough operational traps — each answered by a subchapter in this branch:
