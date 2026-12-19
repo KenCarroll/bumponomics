@@ -93,7 +93,8 @@ title: "Table of Contents"
 ---
 
 ### <BumpsIcon name="give" :size="20" /> [Part IV — Strategy](./04-possible-directions-and-transition/00-part-4-summary.md)
-* **[4.1 Strategy and Possible Directions](./04-possible-directions-and-transition/01-possible-directions.md):** Grounding **BUMPONOMICS®** in classic strategy thinking as a neutral Strategy engine applicable to any goal — before transparently presenting the author's own strategic Compass.
+* **[4.1.1 Strategy and Possible Directions](./04-possible-directions-and-transition/01-possible-directions.md):** Grounding **BUMPONOMICS®** in classic strategy thinking as a neutral Strategy engine applicable to any goal — before transparently presenting the author's own strategic Compass.
+* **[4.1.2 Scenario Planning](./04-possible-directions-and-transition/412-scenario-planning.md):** Stress-testing long-range Compass bearings across plausible futures (**Wack**, 1985), **Three Horizons** (**Sharpe**, 2013), and live **fitness-landscape radar**.
 * **[4.2 The Author's Compass](./04-possible-directions-and-transition/42-the-authors-compass.md):**
   * **[4.2.1 GIVE Over GDP](./04-possible-directions-and-transition/02-give-over-gdp-and-progress-traps.md):** **GIVE** (*Gross Increased Variety of Environment*) as a distributed viability check respecting hard biophysical limits and catching progress traps early.
   * **[4.2.2 Human Sovereignty in an AI Economy](./04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy.md):** Human-only sanctuaries, quarantined AI proposals, human-only attestations, and privacy-preserving collective sensing.

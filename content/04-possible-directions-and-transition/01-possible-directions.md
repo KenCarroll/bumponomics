@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "4.1 Strategy and Possible Directions"
+title: "4.1.1 Strategy and Possible Directions"
 ---
 
-# 4.1 Strategy and Possible Directions
+# 4.1.1 Strategy and Possible Directions
 
 Strip away boardroom jargon and **Strategy** comes down to two plain questions: **what do you want to achieve, and how are you going to get there?**
 
@@ -43,13 +43,13 @@ Neither is "cheating" the framework. Different actors hold different values, con
 
 Intellectual honesty requires drawing a sharp line between **the neutral Strategy engine** and **the author's own chosen heading**.
 
-Everything in **Part III** and this chapter is open, general-purpose strategic machinery — usable regardless of which destination you choose. In **[4.2 The Author's Compass](./42-the-authors-compass.md)** (`4.2.1–4.2.4`), I step out from behind the neutral instrument to answer the strategic question directly for myself: **what future should we aim for, and how do we get there?**
+Everything in **Part III** and branch **4.1** (`4.1.1`–`4.1.2`) is open, general-purpose strategic machinery — usable regardless of which destination you choose. In **[4.2 The Author's Compass](./42-the-authors-compass.md)** (`4.2.1–4.2.4`), I step out from behind the neutral instrument to answer the strategic question directly for myself: **what future should we aim for, and how do we get there?**
 
 * **Expanding Living Variety Over Raw Volume (`4.2.1`):** Measuring progress by **+GIVE** (*Gross Increased Variety of Environment*) inside hard biophysical ceilings rather than blind GDP growth, and catching progress traps early.
 * **Human Sovereignty Over Automation (`4.2.2`):** Keeping **Human Intelligence (HI) over AI** so automated systems never capture human boundary judgements or truth.
 * **De-Risking Transition (`4.2.3–4.2.4`):** Exploring how capital, pensions, governance, and law could evolve across **PESTEL** dimensions if society chose to move in this direction.
 
-You do not have to share this destination to use the Strategy engine. Read **[4.2 The Author's Compass](./42-the-authors-compass.md)** as one transparent strategic heading — test it, challenge it, or point the exact same **BUMPONOMICS®** engine in a completely different direction of your own.
+Before stepping into one specific long-term Compass in `4.2`, one vital neutral strategic discipline remains: **how do you stress-test a long-range bearing when the landscape itself keeps moving?** That brings us to **[4.1.2 Scenario Planning](./412-scenario-planning.md)**.
 
 > [!IMPORTANT] Key Points
 > - **Strategy** is deciding what you want to achieve and how you will get there — uniting honest diagnosis (**Rumelt**), explicit trade-offs (**Porter**), emergent learning (**Mintzberg**), and clear choices (**Lafley & Martin**).

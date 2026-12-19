@@ -137,6 +137,7 @@ function buildBookSidebar(contentRoot) {
       collapsed: false,
       items: [
         d('04-possible-directions-and-transition/01-possible-directions'),
+        d('04-possible-directions-and-transition/412-scenario-planning'),
         {
           text: "4.2 The Author's Compass",
           link: '/04-possible-directions-and-transition/42-the-authors-compass',

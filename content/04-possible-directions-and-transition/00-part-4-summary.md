@@ -16,7 +16,8 @@ Part IV connects **Strategy** directly to **Direction**. It opens by showing why
 
 ## What Part IV Covers
 
-* **[4.1 Strategy and Possible Directions](./01-possible-directions.md):** Grounding **BUMPONOMICS®** in classic strategy thinking (**Rumelt**, **Porter**, **Mintzberg**, **Lafley & Martin**), showing why the same neutral engine works for any goal — commercial, competitive, personal, or ecological — and comparing possible directions.
+* **[4.1.1 Strategy and Possible Directions](./01-possible-directions.md):** Grounding **BUMPONOMICS®** in classic strategy thinking (**Rumelt**, **Porter**, **Mintzberg**, **Lafley & Martin**), showing why the same neutral engine works for any goal — commercial, competitive, personal, or ecological — and comparing possible directions.
+* **[4.1.2 Scenario Planning](./412-scenario-planning.md):** Stress-testing long-range Compass bearings across plausible futures (**Wack**, 1985), **Three Horizons** (**Sharpe**, 2013), and live **fitness-landscape radar** as bumps, **HUMPS**, and **States-of-Beings** shift.
 * **[4.2 The Author's Compass](./42-the-authors-compass.md):**
   * **[4.2.1 GIVE Over GDP](./02-give-over-gdp-and-progress-traps.md):** Exploring **GIVE** (*Gross Increased Variety of Environment*) as a distributed viability check respecting hard biophysical limits and catching progress traps early.
   * **[4.2.2 Human Sovereignty in an AI Economy](./03-human-sovereignty-in-an-ai-economy.md):** Keeping **Human Intelligence (HI) over AI** through quarantined AI drafts, Human-Only Sanctuaries, and human-only attestations.
