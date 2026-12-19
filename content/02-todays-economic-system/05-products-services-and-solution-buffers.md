@@ -62,6 +62,22 @@ Across modern industrial life, the same three patterns appear almost everywhere:
 2. **Missed Co-Evolution:** Manufactured products cannot learn from their surroundings and hold zero agency to self-adapt. Every interaction trapped inside inanimate objects replaces an exchange that could have been reciprocal and co-evolving with living systems.
 3. **Enabling Tools vs. Insulating Enclosures:** The distinction is practical, not anti-technology. Enabling infrastructure prevents real harm and expands human capability, whereas extractive lock-in buffers sever living feedback and trade long-term resilience for brittle control.
 
+---
+
+## Innovation vs. Real Problems
+
+Modern business and policy often celebrate **"innovation"** as an automatic virtue, even though few people agree on what it means. Usually defined as introducing new or improved goods and services, "innovation" splits into two very different realities: if it transforms a genuine breakdown, it is simply **problem-solving wearing a glitzier label**; if it is a **solution without a problem**, it quietly becomes **the process of generating new demand** — manufacturing a problem so people will adopt it.
+
+As historian **Thomas Frank** documents in *The Creativity Con* (2026), "innovation" and "creativity" rhetoric has routinely served as ideological cover for policies that widen inequality rather than addressing real human breakdowns.
+
+| "Innovation" *(Solution-First)* | Real Problems *(Reality-First)* |
+| :--- | :--- |
+| Ideas for new goods or services | Something concrete we encounter in reality |
+| May or may not be grounded in a real problem | Critical to survival, health, and well-being |
+| When no problem exists, must invent one to drive adoption | Rarely obvious — demands honest effort and observation |
+| Optional *(unless genuinely problem-driven)* | Not optional — ignoring it brings real decline |
+| Subjective value *(when untethered from real need)* | Objective value measured by real impact and consequences |
+
 Over time, those standalone products, services, and solution buffers do not sit in isolation — they stack and interlock across decades into deeply coupled **Systems-of-Systems**. That brings us to **[2.2.4 Systems-of-Systems](./06-systems-of-systems.md)**.
 
 > [!IMPORTANT] Key Points
