@@ -52,6 +52,8 @@ Before assembling those parts, however, we need to set a clear foundation: **how
 * **[3.4.2 The 4Ds](./12-the-4ds.md):** Separating genuine, escalating strain (*Discomfort → Disadvantage → Dysfunction → Demise*) from everyday noise.
 * **[3.4.3 Proof-of-Problem](./13-proof-of-problem.md):** Multi-party corroboration that stops unilateral lobbying and severity inflation.
 * **[3.4.4 Forming Problems](./344-forming-problems.md):** Grounding reality, shaping boundaries, and navigating blame and polarisation through clean naming and framing.
+* **[3.4.5 Problem Complexity](./345-problem-complexity.md):** Changing Place and Participants first, surfacing nouns and verbs through Participatory Problem Mapping, and reading Structural Size (`N`), Relational Coupling (`K`), and Perspective Divergence.
+* **[3.4.6 Problem Dynamics](./346-problem-dynamics.md):** How problems hold coherence through **TRADE-OFFS**, exert magnetic attraction and repulsion, settle into lock-in basins, or cross negative and positive tipping points signalled by critical slowing down.
 
 ### <BumpsIcon name="sparring" :size="18" /> [3.5 Putting Them in Motion](./35-putting-them-in-motion.md) *(How they interact to create progress)*
 * **[3.5.1 The SPARRING Engine](./16-the-sparring-engine.md):** The observed human self-improving loop — acting, reviewing, and stopping at *negligible gains*.

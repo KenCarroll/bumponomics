@@ -102,7 +102,9 @@ function buildBookSidebar(contentRoot) {
             d('03-bumponomics/10-what-a-problem-actually-is'),
             d('03-bumponomics/12-the-4ds'),
             d('03-bumponomics/13-proof-of-problem'),
-            d('03-bumponomics/344-forming-problems')
+            d('03-bumponomics/344-forming-problems'),
+            d('03-bumponomics/345-problem-complexity'),
+            d('03-bumponomics/346-problem-dynamics')
           ]
         },
         {

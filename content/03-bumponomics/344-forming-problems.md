@@ -43,7 +43,7 @@ When a problem is named with blame (*"lazy staff"* or *"selfish residents"*), pe
 
 When a problem is formed cleanly — grounded in shared experience, bounded clearly, named without bias, and held on common ground — even people who disagree on politics or ideology can inspect the same reality and begin testing real moves.
 
-With all three irreducible Conditions for Progress (**Places**, **Participants**, and **Problems**) established, **[3.5 Putting Them in Motion](./35-putting-them-in-motion.md)** opens the dynamic engine `f(...)` — before **[3.6 Visualising Problems](./36-visualising-problems.md)** translates the entire model into the visual domain.
+Yet even cleanly formed problems with identical severity behave completely differently depending on how tangled they are underneath. That brings us to **[3.4.5 Problem Complexity](./345-problem-complexity.md)**.
 
 > [!IMPORTANT] Key Points
 > - How a problem is framed and named shapes every move that follows (**Tversky & Kahneman**, 1981).
