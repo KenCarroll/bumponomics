@@ -36,9 +36,11 @@ Earlier models — from classical utility maximisation (**Jevons**, 1871) and **
 
 The **1× → 2× → 4× → 8×** progression is not an empirical claim that human urgency literally doubles at each step. It is an **illustrative prioritisation convention** showing how a system can weight non-linear escalation so early discomfort is noticed without crowding out structural disadvantage, systemic dysfunction, or imminent collapse.
 
+Keeping **the 4Ds** strictly a strain scale is deliberate. Real **BUMPS®** problems are **mission-critical, not optional** — ignoring them carries living consequence. Adding a positive fifth D such as *Delight* would blur non-optional harm with manufactured demand; positive joy, curiosity, craft, and flourishing belong instead to **States-of-Beings+**, **Compasses**, and **+GIVE**.
+
 Yet any severity scale invites gaming: **what stops every loud faction from claiming its own discomfort is an 8× emergency?** **[3.4.3 Proof-of-Problem](./13-proof-of-problem.md)** answers that exact problem.
 
 > [!IMPORTANT] Key Points
 > - Frontline reality is structurally invisible from the top (**Yoshida**, 1989), while uncalibrated noise drowns out real breakdowns.
-> - **The 4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*) give people and institutions a plain-English escalation scale for severity.
+> - **The 4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*) form a pure strain scale for **mission-critical** breakdowns — keeping positive flourishing in **States-of-Beings+** and **+GIVE** rather than muddying the filter with optional wants.
 > - Non-linear weighting ensures early discomfort is noticed without letting minor friction crowd out *Dysfunction* or *Demise*.

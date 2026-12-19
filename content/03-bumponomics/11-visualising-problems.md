@@ -37,9 +37,22 @@ Once a single problem becomes visible as terrain, three deeper realities immedia
   <figcaption><strong>A System of Bumps:</strong> pushing down one bump with an isolated fix shifts energy through shared roots — raising a new bump in an overlapping system.</figcaption>
 </figure>
 
-Once a single problem is visible as a **Visual Bump**, the next visual zoom composes many corroborated, 4D-weighted bumps into one living terrain. That brings us to **[3.6.2 Problem Landscapes](./14-bumpscapes.md)**.
+---
+
+## Problem Moats
+
+Even when a **Visual Bump** stands in plain sight, participants often cannot reach it. Traditional finance speaks of an *"economic moat"* protecting a company's solution from rivals; **BUMPONOMICS®** exposes the inverse — **Problem Moats** surrounding the base of a bump.
+
+Picture a segmented ring of moats around the bump's perimeter, varying in **width** (effort, time, or capital to cross) and **depth** (risk or penalty of falling in) for each stakeholder:
+* **The Sufferer's Moat:** Scarcity of time and bandwidth, stigma, or fear of retaliation blocking people from reporting **4D** harm — bridged by low-friction or anonymous perspectives.
+* **The Solver's and Entrepreneur's Moat:** Regulatory capture, licensing monopolies, procurement walls, data silos, or upfront capital barriers preventing capable swarms from transforming a visible problem.
+* **The Incumbent's Drawbridge:** Actors profiting from a *Revolve* state often enjoy easy access across their own segment while keeping moats wide and deep for challengers.
+
+Not every moat is harmful: clinical licensing rightly bars unqualified actors from surgery, whereas capture moats protect stagnant rents. Sometimes the highest-leverage **SPARRING** move is not attacking the peak of the bump at all — it is **bridging or draining one stakeholder's moat** so capable participants can finally reach it.
+
+Once a single problem is visible as a **Visual Bump** — together with the **Problem Moats** guarding access to it — the next visual zoom composes many corroborated, 4D-weighted bumps into one living terrain. That brings us to **[3.6.2 Problem Landscapes](./14-bumpscapes.md)**.
 
 > [!IMPORTANT] Key Points
 > - Visualising a problem as a tangible **Visual Bump** moves it from an invisible *"elephant in the room"* into a shared **boundary object** (**Star & Griesemer**, 1989).
 > - Putting the bump in the middle of the room shifts people from arguing *at* each other to describing the same terrain side-by-side.
-> - No bump stands alone: energy pushed down in one isolated bump travels through shared roots to raise a neighbouring bump.
+> - No bump stands alone: energy pushed down in one isolated bump travels through shared roots to raise a neighbouring bump, while segmented **Problem Moats** around its base reveal which stakeholders are blocked from reaching it.

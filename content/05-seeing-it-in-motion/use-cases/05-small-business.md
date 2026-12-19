@@ -20,6 +20,7 @@ Because **BUMPONOMICS®** is a neutral **Strategy** engine (Chapter 4.1), a smal
 * <BumpsIcon name="fourds" :size="16" /> **Separating Real Customer Pain From Nice-to-Haves:** Grounding offers in verified **4D** customer breakdowns rather than guessing demand — concentrating scarce cash and founder time where buyers feel genuine urgency.
 * <BumpsIcon name="sparring" :size="16" /> **Fast Internal SPARRING for Immediate Cash Flow:** Exposing recurring scheduling, defect, or supplier bottlenecks directly with frontline staff — recovering margin internally without squeezing wages or cutting corners.
 * <BumpsIcon name="tradeoffs" :size="16" /> **Honest TRADE-OFFS Without Burnout:** Checking every growth bet across *Time*, *Cash (Resources)*, *Founder Attention*, *Direction*, and *Staff Energy* so a short-term contract never silently wrecks team morale or service quality.
+* <BumpsIcon name="bumpscape" :size="16" /> **Disciplined Entrepreneurial Pivots:** Reframing a startup *"pivot"* from blind product-tweaking into deliberate navigation across a live **BUMPSCAPE™** — discovering the truly mission-critical **4D** problem through **SPARRING**, shifting **Place** or **Participants**, or *Absolving* weak hunches before burning scarce cash.
 
 ---
 
@@ -39,4 +40,4 @@ As organisations grow past Dunbar's human-scale threshold (~150 people), a compl
 
 > [!IMPORTANT] Key Points
 > - Small businesses gain immediate commercial leverage by focusing scarce cash strictly on corroborated **4D** customer and operational problems.
-> - Lightweight **SPARRING** and honest **TRADE-OFFS** recover margin internally without burning out founders or staff.
+> - Lightweight **SPARRING**, disciplined problem-level pivots, and honest **TRADE-OFFS** recover margin internally without burning out founders or staff.

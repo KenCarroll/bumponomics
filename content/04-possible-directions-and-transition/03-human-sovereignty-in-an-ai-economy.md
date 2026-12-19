@@ -44,6 +44,14 @@ flowchart LR
   GATE --> ACT["Ratified Action → +GIVE"]
 ```
 
+### BUMPS® as a Clean Interface for AI Agents
+
+Beyond protecting sovereignty, the **BUMPS®** toolkit serves as an unusually crisp operating interface for working with autonomous AI agents. When AI drives the cost of generating code, decks, and features towards zero, the risk of high-speed optional churn spikes.
+
+* **Bounding Scope (`HUMPS → BUMPS® → LUMPS`):** Breaking sprawling messes into atomic, verifiable **LUMPS** keeps structural size (`N`) and coupling (`K`) inside what an agent can execute reliably without hallucinating.
+* **Mission-Critical Filter (`4Ds` and `Proof-of-Situation`):** Anchoring every agent task in a corroborated, non-optional **4D** situation stops agents from jumping straight to solutions for contrived busywork.
+* **Controlled Execution (`SPARRING` and `Compass`):** A self-authored **Compass** (*Direction, Anti-Direction, Boundaries*) sets clear guardrails, while **SPARRING** forces falsifiable micro-actions, empirical **OOSAWID** checks, and a clean stop at *negligible gains*.
+
 ### Strategic Counter-Moves: BUMPS® on Top of AI
 
 Applying **BUMPS®** and **WHO'S R-ARSED** strategically also opens active counter-strategies against unchecked AI capture — deliberately creating structural problems for systems that try to centralise human judgement:
