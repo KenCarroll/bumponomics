@@ -12,28 +12,28 @@ title: "3.4.4 Forming Problems"
 
 Even after a breakdown is corroborated through **The 4Ds** (Chapter 3.4.2) and **Proof-of-Problem** (Chapter 3.4.3), how people **form** and put words to a problem quietly determines whether anything useful happens next.
 
-In cognitive psychology, **Amos Tversky** and **Daniel Kahneman** (*Science*, 1981) demonstrated that merely changing how the exact same reality is framed dramatically alters how human beings judge risk and act. In everyday life, organisations, and public debates, poorly formed problems collapse into blame games or endless paralysis before a single real move is tested.
+In cognitive psychology, **Amos Tversky** and **Daniel Kahneman** (*Science*, 1981) demonstrated that merely changing how the exact same reality is framed dramatically alters how human beings judge risk and act. Equally important, **Horst Rittel and Melvin Webber's** (1973) first law of **wicked problems** states that *"there is no definitive formulation of a wicked problem"* — how participants form, bound, and name a messy real-world breakdown determines whether they unlock collaboration or collapse into blame.
 
 ---
 
 ## Nine Dimensions of Forming a Problem
 
-Forming a problem cleanly means paying deliberate attention to nine interacting dimensions, grouped into three practical triads:
+Forming a problem cleanly — especially a wicked one — means paying deliberate attention to **nine distinct dimensions**, grouped into three practical triads:
 
-### 1. Grounding Reality
-* **Experience:** How you personally arrived at this problem — the concrete encounters, delays, or losses that brought it into view.
-* **Circumstance:** The real physical, institutional, and economic conditions under which the problem arises, rather than an abstract textbook scenario.
-* **Concern:** The specific subject of interest or living stake that actually matters — separating what is genuinely at risk from passing distractions.
+### Grounding Reality (Dimensions 1–3)
+1. **Experience:** How you personally arrived at this problem — the concrete encounters, delays, or losses that brought it into view.
+2. **Circumstance:** The real physical, institutional, and economic conditions under which the problem arises, rather than an abstract textbook scenario.
+3. **Concern:** The specific subject of interest or living stake that actually matters — separating what is genuinely at risk from passing distractions.
 
-### 2. Shaping the Boundary
-* **Framing:** How you perceive the problem from your vantage point — noticing what your angle illuminates and what it quietly leaves in shadow.
-* **Naming:** How you verbalise the problem in plain language. Loaded labels smuggle in hidden bias or premature solutions; plain naming keeps reality inspectable.
-* **Containing:** How you scope and bound the problem so it stays actionable without pretending wider upstream forces do not exist.
+### Shaping the Boundary (Dimensions 4–6)
+4. **Framing:** How you perceive the problem from your vantage point — noticing what your angle illuminates and what it quietly leaves in shadow.
+5. **Naming:** How you verbalise the problem in plain language. Loaded labels smuggle in hidden bias or premature solutions; plain naming keeps reality inspectable.
+6. **Containing:** How you scope and bound the problem so it stays actionable without pretending wider upstream forces do not exist.
 
-### 3. Navigating Social Tension
-* **Blaming:** The human reflex to pin systemic breakdowns onto individual scapegoats rather than examining the shared rules and incentives keeping the problem alive.
-* **Polarisation:** How charged naming and blaming push participants into rigid, extreme corners where curiosity and learning stop.
-* **Common Ground:** Establishing neutral, safe places where differing participants can stand beside the shared evidence without losing face — putting **DEBASE** (Chapter 3.3.3) directly to work.
+### Navigating Social Tension (Dimensions 7–9)
+7. **Blaming:** The human reflex to pin systemic breakdowns onto individual scapegoats rather than examining the shared rules and incentives keeping the problem alive.
+8. **Polarisation:** How charged naming and blaming push participants into rigid, extreme corners where curiosity and learning stop.
+9. **Common Ground:** Establishing neutral, safe places where differing participants can stand beside the shared evidence without losing face — putting **DEBASE** (Chapter 3.3.3) directly to work.
 
 ---
 
@@ -43,7 +43,7 @@ When a problem is named with blame (*"lazy staff"* or *"selfish residents"*), pe
 
 When a problem is formed cleanly — grounded in shared experience, bounded clearly, named without bias, and held on common ground — even people who disagree on politics or ideology can inspect the same reality and begin testing real moves.
 
-With all three irreducible conditions of Conditions for Progress (**Places**, **Participants**, and **Problems**) established, **[3.5 Putting Them in Motion](./35-putting-them-in-motion.md)** opens the dynamic engine `f(...)` — before **[3.6 Visualising Problems](./36-visualising-problems.md)** translates the entire model into the visual domain.
+With all three irreducible Conditions for Progress (**Places**, **Participants**, and **Problems**) established, **[3.5 Putting Them in Motion](./35-putting-them-in-motion.md)** opens the dynamic engine `f(...)` — before **[3.6 Visualising Problems](./36-visualising-problems.md)** translates the entire model into the visual domain.
 
 > [!IMPORTANT] Key Points
 > - How a problem is framed and named shapes every move that follows (**Tversky & Kahneman**, 1981).

@@ -17,6 +17,8 @@ In **BUMPONOMICS®**, **Participants** spans the living **Biosphere**:
 * <BumpsIcon name="participant" :size="16" /> **Organisms:** Human and non-human living beings — including living ecosystems represented by human trustees.
 * <BumpsIcon name="collaborate" :size="16" /> **Organisations:** Households, teams, enterprises, communities, and public institutions.
 
+*(A clear scientific boundary: **BUMPONOMICS®** treats Earth's **Geosphere** and **Biosphere** as our complex, living physical host environment — not as a single conscious organism with personal agency, distinguishing this framework from strong interpretations of **James Lovelock's** *Gaia hypothesis*, 1979. That is precisely why living ecosystems require human trustees inside economic **Participants** to represent their hard physical limits.)*
+
 <figure class="editorial-figure">
   <img src="/images/living-participants.jpg" alt="Editorial pen-and-ink and indigo watercolour illustration titled Living Participants showing humans and non-human life at the centre ringed by five core characteristics: States-of-Beings & Needs, Energy & Bandwidth, Sensemaking, Agency & Purpose, and Ways of Organising." loading="lazy" />
   <figcaption><strong>Living Participants:</strong> individuals, organisations, and non-human life share five defining physical and adaptive realities that any viable economic system must respect.</figcaption>

@@ -1,0 +1,37 @@
+---
+layout: doc
+title: "The BUMPONOMICS® Playbook on One Page"
+---
+
+<BumpsIcon name="playbook" eyebrow="Quick-Reference Card" />
+
+# <BumpsIcon name="playbook" :size="28" /> The BUMPONOMICS® Playbook on One Page
+
+Everything in **BUMPONOMICS®** — usable in a household, a boardroom, a council chamber, or a cross-border coalition, with zero software required — distils into one continuous four-step cycle grounded in `Progress(±) = f(Places, Participants, Problems)`.
+
+---
+
+## 1. See & Sense *(Places & Participants)*
+* **Draw the Space (`3.2.1`–`3.2.2`):** Bound the real physical place or logical **Space** at its natural home scale — naming the live **Situation**, **Trends**, **Events**, and concrete **Parts** (including leftover **Technosphere** clutter).
+* **Map Living Stakes (`3.3.1`–`3.3.2`):** Check real **States-of-Beings**, finite energy, and mental bandwidth before asking anyone to do more.
+* **Step Off Your Base — DEBASE (`3.3.3`):** **D**etach from your own lens and observe others' **B**ehaviours, **A**ttitudes, **S**enses, and **E**xperiences/Expectations (*same for me · different for me · new for me*).
+* **Map Relational Power — WHO'S R-ARSED (`3.3.5`):** Identify who is **W**eaponising, **H**indering, **O**rchestrating, or **S**uffering — and how they are responding (**R**evolve, **A**bsolve, **R**esolve, **S**olve, **E**volve, **D**issolve).
+
+## 2. Qualify & Form *(Problems)*
+* **Separate Real Problems from Noise (`3.4.1`–`3.4.2`):** Test real **4D** escalation (*Discomfort → Disadvantage → Dysfunction → Demise*) and whether the surprise is a one-off or a recurring pattern demanding new learning.
+* **Corroborate — Proof-of-Problem (`3.4.3`):** Verify observable harm across multiple affected participants using asymmetric friction (effortless for those suffering most; higher proof from well-funded claimants).
+* **Form Cleanly Across 9 Dimensions (`3.4.4`):** Ground **Experience, Circumstance, Concern**; shape **Framing, Naming, Containing**; and navigate **Blaming, Polarisation, Common Ground** without smuggling in a pet solution.
+
+## 3. Put in Motion *(SPARRING & TRADE-OFFS)*
+* **Choose Your Strategic Move (`3.5`):** Treat standalone **Solutions** as one option — and often the *action of last resort* — after testing whether you can **Evolve** the constraint into an enabler, **Dissolve** a broken rule, or **Absolve** minor noise.
+* **Run Falsifiable SPARRING Loops (`3.5.1`):** State upfront what observable signal and deadline will prove a move wrong. Use safe-to-fail probes in complex terrain, draw creative moves from nature (**Biomimicry**), **TRIZ**, or **SCAMPER**, and **stop cleanly at Negligible Gains** (never while anyone remains at *Dysfunction* or *Demise*).
+* **Account Honestly — TRADE-OFFS (`3.5.2`):** Weigh five finite inputs (**T**ime, **R**esources, **A**ttention, **D**irection, **E**nergy) against four living outcomes (**O**perating Environment, **F**uture, **F**airness, **S**tates-of-Beings) across **Self, Others, Shared Systems,** and **Living Ecosystems**.
+
+## 4. Visualise & Steer *(Landscapes, Compasses & +GIVE)*
+* **Give Problems Shared Form (`3.6.1`–`3.6.3`):** Turn invisible strain into a shared **Visual Bump**, compose connected strains into a living **BUMPSCAPE™** (*Problem Landscape*), and slice vertically through **Bumpstrata™** (*Problem Strata*) to expose yesterday's leftover fixes.
+* **Steer by Self-Authored Compasses (`3.3.4`, `4.1`):** Define *Direction*, *Anti-Direction*, and *Non-Negotiable Boundaries* — rallying temporary **Swarms** that dissolve cleanly once the problem transforms so the wider **Viable Economic/Environmental Model (VEM)** thrives.
+* **Verify +GIVE & Human Sovereignty (`4.2.1`–`4.2.2`):** Measure real progress by expanding living variety (**+GIVE**) inside hard biophysical ceilings, keeping living humans strictly sovereign over truth and boundary judgements.
+
+---
+
+*Go deeper:* **[Introduction & 60-Second TL;DR](/introduction)** · **[The Nine Rules](/conclusion#the-nine-rules-of-bumponomics)** · **[Principles & Heuristics](/principles)** · **[Key Points at a Glance](/key-takeaways)** · **[Common Use-Cases](/05-seeing-it-in-motion/03-common-use-cases)** · **[bumps.app ↗](https://www.bumps.app)**

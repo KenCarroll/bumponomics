@@ -285,4 +285,15 @@ body {
   margin-top: 6px;
 }
 
+/* Responsive MathJax SVG display formulas on narrow mobile screens (prevents card truncation) */
+.vp-doc mjx-container[jax="SVG"][display="true"] {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.vp-doc mjx-container[jax="SVG"][display="true"] > svg {
+  max-width: 100% !important;
+  height: auto !important;
+}
+
 

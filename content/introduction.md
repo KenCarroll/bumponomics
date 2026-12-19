@@ -5,14 +5,28 @@ title: "Introduction"
 
 # Introduction
 
+## TL;DR — The Book in 60 Seconds
+
+> [!IMPORTANT] Respecting Your Finite Time & Attention
+> * **The Problem:** Today's economic system measures aggregate sales volume (`GDP`) while staying blind to human vitality, organisational burnout, and planetary limits — putting daily life (Micro), enterprises (Meso), and society/ecosystems (Macro) on a collision course.
+> * **The Shift:** **BUMPONOMICS®** aligns all three layers around real, corroborated problems: instead of blaming people or bolting on endless quick-fix products, affected participants verify real strain (**4Ds & Proof-of-Problem**), test small reversible moves (**SPARRING**), weigh honest costs (**TRADE-OFFS**), and stop once extra effort stops paying off.
+> * **The Payoff:** Temporary groups dissolve cleanly once problems transform into lasting enablers, expanding real living options and variety (**+GIVE**) inside hard natural limits. *(Short on time? Jump straight to **[The BUMPONOMICS® Playbook on One Page](/playbook)**.)*
+
 ## A Note to the Reader
 
 This book was not written only for economists — and it is **not a coaching or self-help manual**. **It was written for everyone**: individuals and families, business owners and leaders, working professionals, carers, students, community organisers, and policymakers alike.
 
-Its purpose is straightforward: **to change how you see and navigate complex adaptive situations** — equipping you with practical awareness rather than recipes or slogans. In plain English, the idea is simple: an economy should be judged by whether everyday life is getting better for people, communities, and the living world. Instead of blaming individuals or bolting on quick-fix products and fines, the people affected corroborate the real problem, test a small reversible move, and stop once extra effort stops paying off.
+Above all, **BUMPONOMICS® seeks to change your relationship with problems** — and to transform how **businesses, societies, and politics** relate to problems too: shifting them from stigmas to hide, blame, or patch away into clear living signals and the engine of progress. Its purpose is straightforward: **to change how you see and navigate complex adaptive situations**, equipping you with practical awareness rather than recipes or slogans. In plain English, an economy should be judged by whether everyday life is getting better for people, communities, and the living world.
 
 > [!IMPORTANT] The BUMPS® Philosophy
 > *We are each unique and valuable to our species. We advance by overcoming common obstacles that limit our progress. Often these can only be addressed together. As our horizon expands, we discover an endless supply of ever more complex problems.*
+
+### A New Shared Grammar and Visual Language
+
+> *"The limits of my language mean the limits of my world."*
+> — **Ludwig Wittgenstein**, *Tractatus Logico-Philosophicus* (1921, Proposition 5.6)
+
+New thinking is far easier to join when you have fresh words and visuals to play with. Across this book you will meet roughly **seven core terms** — **BUMPS®**, **4Ds**, **DEBASE**, **SPARRING**, **TRADE-OFFS**, **BUMPSCAPES™**, and **Bumpstrata™** — paired with clear maps and diagrams. Rather than unnecessary jargon, this compact grammar is one of **BUMPONOMICS®'s** core strengths: a shared everyday language that lets families, businesses, scientists, and policymakers finally see and navigate connected problems together.
 
 ---
 

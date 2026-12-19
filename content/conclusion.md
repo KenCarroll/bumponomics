@@ -22,7 +22,7 @@ Across five parts, this book traced a self-correcting path from shared lived rea
 
 ## The Nine Rules of BUMPONOMICS®
 
-For everyday practice — whether in a household, an enterprise, a worker group, or a city — the entire framework distils into **nine working rules** grouped in three triads *(or see **[Principles & Heuristics](/principles)** for the six hard real-world principles and six fast rules of thumb, and **[Key Points — The Book at a Glance](/key-takeaways)** for every chapter on one page)*:
+For everyday practice — whether in a household, an enterprise, a worker group, or a city — the entire framework distils into **nine working rules** grouped in three triads *(or see **[The Playbook on One Page](/playbook)**, **[Principles & Heuristics](/principles)**, and **[Key Points — The Book at a Glance](/key-takeaways)**)*:
 
 ### <BumpsIcon name="problem" :size="19" /> I. Reality & Emergence
 1. **Align with States-of-Beings & the Operating Environment:** Every economic rule must serve individual, collective, and environmental viability across Micro, Meso, and Macro layers — never blind transaction volume alone.

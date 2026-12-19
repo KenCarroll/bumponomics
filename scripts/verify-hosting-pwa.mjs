@@ -54,6 +54,7 @@ const requiredHtml = [
   'for-individuals.html',
   'for-business-leaders.html',
   'for-policymakers.html',
+  'playbook.html',
   'contents.html',
   'key-takeaways.html'
 ];

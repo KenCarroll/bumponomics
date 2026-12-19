@@ -51,7 +51,7 @@ Zoom out one level further, and **this entire book is itself one Macro SPARRING 
 
 ## Guardrails That Keep the Loop Honest
 
-Four practical rules prevent **SPARRING** from turning into busywork or blind optimisation:
+Five practical rules prevent **SPARRING** from turning into busywork or blind optimisation:
 
 1. **Separating Actions from Reusable Solutions:** An **Action** is a local move; a **Solution** is a reusable blueprint. Every Review applies **Peter Senge's** *Shifting the Burden* test (*The Fifth Discipline*, 1990) so imported solutions never erode local human capability.
 2. **Falsifiability With Psychological Safety:** Following **Karl Popper** (1959) and **Amy Edmondson** (1999), every bet states upfront what observable signal and deadline will prove it wrong — rewarding honest early stops without blame.
@@ -64,6 +64,7 @@ Four practical rules prevent **SPARRING** from turning into busywork or blind op
 | **Chaotic** | Immediate stabilising action (*act–sense–respond*). | Stabilise *Demise* first; run formal corroboration once bleeding stops. |
 
 4. **Low-Bandwidth Defaults Across Scales:** Because stress and scarcity shrink human working memory (Chapter 3.3.2), everyday Micro **SPARRING** relies on progressive disclosure and pre-committed sunset triggers that counter sunk-cost bias. Full **DEBASE**, nine-dimension problem forming, and nine-pillar **TRADE-OFFS** are invoked only when stakes escalate to *Disadvantage* or *Dysfunction*, while Meso and Macro scales apply the same loop to upgrade system rules.
+5. **Drawing Creative Moves From the Biosphere and Structured Toolkits:** Rather than inventing every *Action* or *Evolve* move from scratch, participants can treat Earth's 4.2-billion-year **Biosphere** as a tested library of evolutionary progress routes — copying nature's proven patterns (**Biomimicry**, **Janine Benyus**, 1997) alongside structured reframing methods such as **TRIZ** (**Genrich Altshuller**, 1946) and **SCAMPER** (**Bob Eberle**, 1971, from **Alex Osborn**, 1953: *Substitute, Combine, Adapt, Modify, Put to another use, Eliminate, Reverse*).
 
 Yet every move inside a SPARRING loop spends finite energy and shifts real consequences across people and nature. **[3.5.2 TRADE-OFFS](./17-trade-offs.md)** introduces the multi-party ledger that makes those real costs visible before action is taken.
 

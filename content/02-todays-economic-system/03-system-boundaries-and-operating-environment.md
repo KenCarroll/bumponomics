@@ -40,6 +40,11 @@ In statistics and neuroscience, this living interface is known as a **Markov bla
 
 Rather than a solid wall, a Markov blanket is a **porous sensing-and-acting boundary**. It separates *inside* from *outside* through two active channels: what a system can **sense** from the world around it, and how it can **act** back on that world.
 
+<figure class="editorial-figure">
+  <img src="/images/markov-blanket-boundary.jpg" alt="Editorial diagram titled The Markov Blanket: A Living Boundary showing on the left a porous dashed Markov Blanket separating Internal States from the External Operating Environment via Sense (incoming signals) and Act (actions and side effects) arrows, and on the right Open Sensing (senses strain early, adapts and stays viable) contrasted with a Narrowed / Blind Blanket (blocks real signals until crisis breaks in)." loading="lazy" />
+  <figcaption><strong>The Markov Blanket — A Living Boundary:</strong> systems stay viable only when their sensing-and-acting boundary stays open to real external signals (<strong>Pearl</strong>, 1988; <strong>Friston</strong>, 2013); narrowing that boundary lets unpriced strain build unseen until crisis forces its way in.</figcaption>
+</figure>
+
 Seen through this lens, three nested boundaries shape every real economy:
 
 * **Individuals:** A person's boundary is not just skin and skull, but what they can directly **sense** (bodily strain, attention, lived experience, local feedback) and **act** upon (choices, speech, labour, care). Distant shocks still affect them, but only through what crosses that living interface.

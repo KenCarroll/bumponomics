@@ -37,7 +37,15 @@ Yet there is a decisive difference between two kinds of variety:
 * **Non-Biological Proliferation:** Plastics, concrete enclosures, disposable gadgets, and rigid software hold zero biological agency. They cannot self-heal, self-adapt, or co-evolve with their surroundings; left unattended, they degrade into waste, pollution, or brittle technical debt.
 * **Living Variety:** Diverse ecosystems, healthy soils, resilient watersheds, and thriving human communities regenerate themselves, absorb shocks, and co-evolve creatively with changing conditions.
 
-Piling up non-biological clutter while eroding living ecosystems is not genuine richness. It narrows the living options available to future participants even while the sheer volume of manufactured objects explodes. Distinguishing **artificial clutter** from **living, viable variety** is therefore essential before an economy can judge whether its actions are genuinely improving the operating environment or merely crowding it.
+Piling up non-biological clutter while eroding living ecosystems is not genuine richness. It narrows the living options available to future participants even while the sheer volume of manufactured objects explodes.
+
+---
+
+## The Pre-Filtered Interface and Belonging to Earth
+
+Wrapping daily life inside an ever-thicker **Technosphere** creates a subtler risk: **we are replacing our direct interface with nature with a technology-mediated one.** Every screen, dashboard, and automated buffer pre-filters raw signals from the living world into a programmed interface — narrowing humanity's oldest, richest learning channel.
+
+When that artificial shell severs our felt belonging to the living world (echoing **E.O. Wilson's** *Biophilia*, 1984, and **John Bellamy Foster's** *metabolic rift*, 1999), societies grow psychologically willing to trash their host environment — or fantasise that humanity has "outgrown" Earth and can simply leave it behind. Yet even off-world survival would first require mastering closed-loop, regenerative **biosphere collaboration** right here.
 
 With **Factor 1 — Places** (`Situations`, `Local to Global`, and `The Technosphere`) in place, **[3.3 Participants](./33-participants.md)** opens **Factor 2 — Participants**: the living organisms and organisations who experience, steer, and contest these places and Spaces.
 

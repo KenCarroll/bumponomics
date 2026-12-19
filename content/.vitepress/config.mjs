@@ -260,7 +260,7 @@ export default withPwa(defineConfig({
       next: 'Next Concept'
     },
     footer: {
-      message: '<a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer" title="Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License" style="display:inline-flex;align-items:center;gap:4px;padding:2px 7px;border:1px solid var(--vp-c-divider);border-radius:4px;font-size:11px;font-weight:700;letter-spacing:0.03em;text-decoration:none;vertical-align:middle;margin-right:4px;">CC BY-NC-ND 4.0</a> · <a href="/for-individuals">Micro</a> · <a href="/for-business-leaders">Meso</a> · <a href="/for-policymakers">Macro</a> · <a href="/principles">Principles</a> · <a href="/key-takeaways">Key Takeaways</a> · <a href="/scenarios">Scenarios</a> · <a href="/foundations">Foundations</a> · <a href="/about">About</a> · <a href="/changelog">Change Log</a> · <a href="https://www.bumpconductor.com" target="_blank" rel="noopener noreferrer">Bumpconductor B.V.</a> · <a href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">BUMPS® Platform</a> · <a href="/connect">Contact</a> · <a href="https://www.bumps.app/terms" target="_blank" rel="noopener noreferrer">Terms</a> · <a href="https://www.bumps.app/privacy" target="_blank" rel="noopener noreferrer">Privacy</a>',
+      message: '<a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer" title="Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License" style="display:inline-flex;align-items:center;gap:4px;padding:2px 7px;border:1px solid var(--vp-c-divider);border-radius:4px;font-size:11px;font-weight:700;letter-spacing:0.03em;text-decoration:none;vertical-align:middle;margin-right:4px;">CC BY-NC-ND 4.0</a> · <a href="/for-individuals">Micro</a> · <a href="/for-business-leaders">Meso</a> · <a href="/for-policymakers">Macro</a> · <a href="/playbook">Playbook</a> · <a href="/principles">Principles</a> · <a href="/key-takeaways">Key Points</a> · <a href="/scenarios">Scenarios</a> · <a href="/foundations">Foundations</a> · <a href="/about">About</a> · <a href="/changelog">Change Log</a> · <a href="https://www.bumpconductor.com" target="_blank" rel="noopener noreferrer">Bumpconductor B.V.</a> · <a href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">BUMPS® Platform</a> · <a href="/connect">Contact</a> · <a href="https://www.bumps.app/terms" target="_blank" rel="noopener noreferrer">Terms</a> · <a href="https://www.bumps.app/privacy" target="_blank" rel="noopener noreferrer">Privacy</a>',
       copyright: '© 2026 Bumpconductor B.V. All rights reserved. BUMPS® is a registered trade mark of Bumpconductor B.V. in the EU, UK, and Benelux. BUMPONOMICS® is a registered trade mark of Bumpconductor B.V. in the EU and UK. BUMPS Big Unsolved Meaningful Problems worth Solving™, Big UnTransformed Meaningful Problematic Situations™, BUMPSKILLS™, BUMPSCAPES™, and Bumpstrata™ are trade marks of Bumpconductor B.V. Created by Ken Carroll.'
     },
     nav: [
@@ -272,7 +272,8 @@ export default withPwa(defineConfig({
       { text: 'Part IV: Strategy', link: '/04-possible-directions-and-transition/00-part-4-summary' },
       { text: 'Part V: Applications', link: '/05-seeing-it-in-motion/00-part-5-summary' },
       { text: 'Conclusion', link: '/conclusion' },
-      { text: 'Key Takeaways', link: '/key-takeaways' },
+      { text: 'Playbook (1 Page)', link: '/playbook' },
+      { text: 'Key Points', link: '/key-takeaways' },
       { text: 'Table of Contents', link: '/contents' },
       { text: 'About', link: '/about' },
       { text: 'Contact', link: '/connect' }

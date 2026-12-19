@@ -22,7 +22,16 @@ Most leaders are trained to view an organisation as a static org chart — fixed
 
 In **BUMPONOMICS®**, **Swarms** are not a top-down org chart — they are an **emergent property of relationships between participants** gathering around live problem attractors (**Craig Reynolds**, *Flocks, Herds, and Schools*, 1987). Seen through that lens, an organisation's true shape is its **constellation of live problems**: **people come and go — the problems remain.**
 
-Mirroring cybernetician **Stafford Beer's** *Viable System Model* (1972), Swarms re-organise around newly emerging problems or close cleanly once a discrete problem ends. Meanwhile, both **lasting stewardship charters** (grids, water, hospitals) and **durable commercial enterprises** serving persistent, evolving customer problems (logistics, food, manufacturing, security) legitimately endure while bearing real R&D and working-capital risk — distinct from extractive rent-seeking that prolongs solvable breakdowns. Two worker-protection guardrails prevent gig-economy precarity:
+Building on — yet deliberately inverting — cybernetician **Stafford Beer's** *Viable System Model* (**VSM**, 1972; 1979), **BUMPONOMICS®** introduces a **Viable Economic and Environmental Model (VEM)**. Whereas Beer's VSM focused on keeping *each individual organisation* viable inside a changing environment, a **VEM** places long-term viability in the **living host environment and States-of-Beings**.
+
+Like healthy biological cells undergoing programmed renewal (*apoptosis*), organisational systems are meant to be finite — spending energy forcing a static organisation to stay viable after its problem has shifted fights reality. Swarms form, adapt, and **demise cleanly** so human energy re-forms around changing problems, while lasting stewardship charters (grids, water, hospitals) and **durable commercial enterprises** serving persistent, evolving customer problems legitimately endure while bearing real R&D and working-capital risk.
+
+<figure class="editorial-figure">
+  <img src="/images/vsm-vs-vem.jpg" alt="Editorial diagram titled From VSM to VEM: Where Viability Belongs comparing Stafford Beer's VSM (1972) on the left (The Organisation spending energy to stay viable inside a Changing Environment) with BUMPONOMICS VEM on the right (Viable Host Environment containing finite swarms that Form, Adapt, and Demise Cleanly)." loading="lazy" />
+  <figcaption><strong>From VSM to VEM:</strong> unlike organisation-centric viability (<strong>Stafford Beer</strong>, 1972), a <strong>Viable Economic / Environmental Model (VEM)</strong> keeps the living host environment viable while organisations form, adapt, and demise cleanly as problems shift.</figcaption>
+</figure>
+
+Two worker-protection guardrails prevent gig-economy precarity:
 
 * **The 4D Consequence Test (Co-Determined):** Test what escalating harm (measured via the **4Ds** in Chapter 3.4.2) follows if a role's problem is removed — explicitly auditing delayed safety or upkeep harm, always through joint worker co-determination.
 * **Portable Worker Security:** Draw swarm members from durable Employment Cooperatives, Sectoral Guilds, or portable social-security wrappers so income, sick pay, and pensions never vanish when a Swarm closes.

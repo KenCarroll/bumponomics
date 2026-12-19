@@ -10,7 +10,7 @@ title: "Part I — Our Common Ground"
 
 Before exploring any economic theory, it helps to start from undeniable common ground. Human life unfolds across three distinct layers — **personal and household life (Micro)**, **businesses and organisations (Meso)**, and **society and the living planet (Macro)**.
 
-Part I visits each layer separately in plain English — without assuming every reader holds a corporate job or studies macroeconomics — establishing our shared starting point before examining today's economic system in Part II.
+Part I visits each layer separately in plain English — without assuming every reader holds a corporate job or studies macroeconomics — establishing our shared starting point around one practical, hopeful question: **how do we make our problems *work for us*?** *(echoing **Michael Caine's** "Use the difficulty")* — before examining today's economic system in Part II.
 
 ---
 

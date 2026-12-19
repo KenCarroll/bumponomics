@@ -44,6 +44,13 @@ flowchart LR
   GATE --> ACT["Ratified Action → +GIVE"]
 ```
 
+### Strategic Counter-Moves: BUMPS® on Top of AI
+
+Applying **BUMPS®** and **WHO'S R-ARSED** strategically also opens active counter-strategies against unchecked AI capture — deliberately creating structural problems for systems that try to centralise human judgement:
+* **Operate Outside Statistical Prediction:** Steer human agency into novel, wicked, value-laden problems (**TRADE-OFFS**, **DEBASE**, lived **States-of-Beings**) that sit outside historical training distributions.
+* **Create Deliberate "Knowledge Bumps" (Potholes):** Rather than pouring all new human knowledge into centralised training pools, distribute and fragment sensitive know-how across sovereign **Human-Only Sanctuaries** — starving automated scraping (*Hindering* capture) so critical gaps can only be bridged by living **Human Intelligence (HI)**.
+* **Dissolve Data Monopolies:** Use portable open data rights and human-only trust networks to *Evolve* capabilities statistical models cannot replicate.
+
 When human sovereignty is protected structurally rather than left to voluntary pledges, cognitive automation shifts from a threat to human agency into a tool for navigating complexity with clarity. Next, **[4.2.3 Future Horizons](./04-the-balance-sheet-and-future-horizons.md)** confronts the hard financial, pension, and transition questions head-on.
 
 > [!IMPORTANT] Key Points

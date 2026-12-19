@@ -12,7 +12,9 @@ title: "3.4.1 What's a Problem?"
 
 Problems are not minor annoyances to brush aside. They are basic to living systems — real gaps, unmet needs, hard natural limits, and stuck situations waiting to change.
 
-At the most basic level, a problem forms whenever you are trying to get somewhere — or something is pushing you away from safety — creating a real **gap** between where you are (or what you sense and predict) and where you need to be. In neuroscience, **Karl Friston's** *Free Energy Principle* (2010) describes living organisms in much the same way: biological systems stay viable by continuously sensing and reducing the gap between what they expect and what reality delivers.
+At the most basic level, a problem forms whenever you are trying to get somewhere — or something is pushing you away from safety — creating a real **gap** between where you are (or what you sense and predict) and where you need to be. In neuroscience, **Karl Friston's** *Free Energy Principle* (2010) describes living organisms in much the same way: biological systems stay viable by sensing and reducing prediction error — **"surprise"** — between their internal mental model and what reality delivers.
+
+Seen through that lens, **a problem (a bump) is a lived surprise** signalling that our working mental model needs updating. How much energy we invest in acquiring new knowledge depends on two signals: **4D severity** (*Discomfort → Demise*, Chapter 3.4.2) and whether the surprise is a **freak one-off** or a **recurring pattern**. Problems are therefore the necessary conditions for **learning with purpose**.
 
 The English word *problem* traces back to the Ancient Greek **próblēma** (*πρόβλημα*), combining *pro-* ("forward") and *ballein* ("to throw") — literally **"something thrown out in front of you."**
 
@@ -45,6 +47,10 @@ Why do so many individuals and organisations still reach for the word *"challeng
 
 The practical test is simple: ***What happens to you, your organisation, or your environment if this is left unaddressed?*** If the answer is real harm or decline, call it a problem.
 
+### Tame Problems vs. Wicked Problems
+
+Design theorists **Horst Rittel and Melvin Webber** (*Policy Sciences*, 1973) drew a vital line between **"tame" problems** (like chess or maths equations, with fixed rules and one verifiable ending) and **"wicked" problems** — complex social, economic, and policy breakdowns with no single right answer and no permanent checklist. Most meaningful human problems are wicked. Rather than chasing a mythical one-shot "solution", **BUMPS®** maps wicked problems through lived perspectives, corroborates real harm, and transforms them iteratively into better, more manageable problems.
+
 ### There Is Never Just One Problem
 
 Just as importantly, **problems never stand alone**. Every problematic situation exists inside a living **system of connected problems**: an earlier breakdown or past "fix" gave rise to today's strain, and pushing down one visible symptom in isolation rarely removes the pressure — it merely pushes that energy underground until a new problem rises in a neighbouring part of the system.
@@ -65,7 +71,9 @@ Saying that real problems drive economic value carries an essential boundary: **
 
 In a GDP-driven system that requires perpetual expansion in transaction volume, marketing and "innovation" are routinely deployed to invent unnecessary market demand — breeding artificial dissatisfaction, status anxiety, and planned obsolescence so people keep buying solutions to problems they did not naturally have. Economist **John Kenneth Galbraith** diagnosed this dynamic decades ago as the **"Dependence Effect"** (*The Affluent Society*, 1958): production itself actively manufactures the wants it claims to satisfy.
 
-A viable economic system never engineers artificial problems just to keep factories or quarterly revenue spinning. Genuine problems **emerge organically** from living human States-of-Beings, communities, and the operating environment — and must be corroborated honestly before society commits scarce energy to transforming them. (This boundary rules out manufacturing artificial lack to chase volume; it never restricts human curiosity, art, basic science, or preventative discovery, which freely expand living variety without inventing false suffering.)
+A viable economic system never engineers artificial problems just to keep factories or quarterly revenue spinning. Nor should societies forget what happens when real shared problems stay invisible: wired as problem-striving creatures (**Maltz**, 1960; **Popper**, 1999), comfortable populations routinely invent artificial games, status battles, and zero-sum rivalries to fill the vacuum.
+
+Genuine problems **emerge organically** from living human States-of-Beings, communities, and the operating environment — and must be corroborated honestly before society commits scarce energy to transforming them.
 
 > [!NOTE] From the Field — When the Problem Is Solved, You Stop
 > In an economics simulation game built around central banks, material extraction, railways, and house builders, players were assigned fixed roles to borrow, price, and trade until everyone had a house. One team ignored money entirely — swapping roles freely based on capability, building every house faster than any team before them, and then immediately stopping all mining, transport, and building to relax and play.

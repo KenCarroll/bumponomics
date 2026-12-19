@@ -30,7 +30,7 @@ Mapping **WHO'S R-ARSED** explains why spatial blindness endures:
 
 Drawing on evolutionary biologist **Sewall Wright's** *fitness landscapes* (1932) and complexity scientist **Stuart Kauffman's** *adjacent possible* (2000), **BUMPONOMICS®** solves the problem of visualising connected problem landscapes through **BUMPSCAPES™** — dynamic, privacy-preserving landscapes built from corroborated, 4D-weighted problems that reveal how connected strains interact and shift over time.
 
-A **BUMPSCAPE™** can be layered and scoped in different ways depending on what participants need to see — across a physical place or watershed, a logical **Space** (such as an organisation, supply chain, or digital network), a shared domain, or a cross-cutting issue spanning many locations. Scoping stays flexible because real problems rarely respect tidy administrative borders.
+A **BUMPSCAPE™** can be layered and scoped in different ways depending on what participants need to see — across a physical place or watershed, a logical **Space** (such as an organisation, supply chain, or digital network), a shared domain, or a global framework such as modelling the **17 UN Sustainable Development Goals (SDGs)** as one connected terrain rather than 17 isolated tiles (Chapter 5.3.10). Scoping stays flexible because real problems rarely respect tidy administrative borders.
 
 When interacting parts produce emergent dynamics — debt spirals, supply-chain bottlenecks, or tragedies of the commons (**Garrett Hardin**, 1968) — seeing the wider topography exposes deceptive local optima (progress traps) before communities or enterprises exhaust themselves climbing dead ends.
 
