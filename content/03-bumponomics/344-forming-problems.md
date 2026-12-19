@@ -28,7 +28,7 @@ Forming a problem cleanly — especially a wicked one — means paying deliberat
 ### Shaping the Boundary (Dimensions 4–6)
 4. **Framing:** How you perceive the problem from your vantage point — noticing what your angle illuminates and what it quietly leaves in shadow.
 5. **Naming:** How you verbalise the problem in plain language. Loaded labels smuggle in hidden bias or premature solutions; plain naming keeps reality inspectable.
-6. **Containing:** How you scope and bound the problem so it stays actionable without pretending wider upstream forces do not exist.
+6. **Containing:** How you scope and bound the problem so it stays actionable without pretending wider upstream forces do not exist. Drawing that line is a working guess at a **Markov blanket** (Chapter 2.2.1) — and grouping related problems into a shared **Space** is a nested **Separation of Concerns** (**Edsger Dijkstra**, 1974) boundary judgement for finite human minds.
 
 ### Navigating Social Tension (Dimensions 7–9)
 7. **Blaming:** The human reflex to pin systemic breakdowns onto individual scapegoats rather than examining the shared rules and incentives keeping the problem alive.

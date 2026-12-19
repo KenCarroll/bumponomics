@@ -27,9 +27,10 @@ Instead of hiding mindsets underwater inside a passive pyramid (like the convent
   <figcaption><strong>The Visual Bump:</strong> turning an invisible taboo into a tangible piece of terrain — formed by <strong>Participants</strong>, <strong>Parts</strong>, and <strong>Dynamics</strong> inside a porous <strong>Boundary</strong>, viewed from outside by multiple observers.</figcaption>
 </figure>
 
-Once a single problem becomes visible as terrain, two deeper realities immediately come into focus:
+Once a single problem becomes visible as terrain, three deeper realities immediately come into focus:
 * **There is never just one bump:** Every problem connects underground through shared roots to neighbouring problems — pushing down one peak in isolation simply shifts that energy into a rising bump next door.
 * **Perspectives sit *outside* the bump:** Because observers stand around the bump casting their own perspective cones, disagreement stops looking like stubbornness and starts looking like different vantage points on the same terrain.
+* **Every drawn boundary is a falsifiable Markov blanket guess:** Drawing a line around one **Visual Bump** — or grouping a collection of bumps into a **BUMPSCAPE™** — is a practical **Separation of Concerns** (**Edsger Dijkstra**, 1974) judgement on what sits inside versus outside the sensing-and-acting interface, tested continuously through **SPARRING**.
 
 <figure class="editorial-figure">
   <img src="/images/system-of-bumps.jpg" alt="Editorial illustration titled A System of Bumps — Interconnected Problems in Motion, showing overlapping System A, System B, and System C boundaries, an Isolated Fix pushing one bump down while energy shifts through underground Shared Roots so a New Bump Rises in System C." loading="lazy" />
