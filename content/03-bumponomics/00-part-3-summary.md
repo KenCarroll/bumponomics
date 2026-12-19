@@ -63,3 +63,6 @@ Before assembling those parts, however, we need to set a clear foundation: **how
 * **[3.6.1 The Visual Bump](./11-visualising-problems.md):** Moving a single problem from an invisible *"elephant in the room"* to a tangible shared abstraction (**BUMPS®**).
 * **[3.6.2 Problem Landscapes](./14-bumpscapes.md):** Visualising dynamic problem landscapes via **BUMPSCAPES™** — layered across physical places, logical Spaces, organisations, or shared issues.
 * **[3.6.3 Problem Strata](./15-bumpstrata.md):** Visualising stacked problem layers via **Bumpstrata™** — sliced by time, **SPARRING** cycles, and leftover "solutions".
+
+### <BumpsIcon name="direction" :size="18" /> [3.7 Decision Making](./37-decision-making.md) *(Putting Part III in decision order)*
+* Extending **Donella Meadows'** twelve leverage points into the six-rung **Decision-Making Ladder of Consequences**: **Compass → Place → Participants → Problems → Posture → Action**.

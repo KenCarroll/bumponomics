@@ -85,6 +85,9 @@ title: "Table of Contents"
 * **[3.6.2 Problem Landscapes](./03-bumponomics/14-bumpscapes.md):** Visualising dynamic problem landscapes via **BUMPSCAPES™** — layered across physical places, logical Spaces, organisations, or shared issues — while respecting local *mētis*.
 * **[3.6.3 Problem Strata](./03-bumponomics/15-bumpstrata.md):** Visualising stacked problem layers via **Bumpstrata™** — sliced by time, **SPARRING** cycles, and leftover "solutions".
 
+**Capstone**
+* **[3.7 Decision Making](./03-bumponomics/37-decision-making.md):** Extending **Donella Meadows'** twelve leverage points into the six-rung **Decision-Making Ladder of Consequences** (*Compass → Place → Participants → Problems → Posture → Action*).
+
 ---
 
 ### <BumpsIcon name="give" :size="20" /> [Part IV — Strategy](./04-possible-directions-and-transition/00-part-4-summary.md)

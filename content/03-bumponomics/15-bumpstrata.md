@@ -29,7 +29,7 @@ Making **Bumpstrata™** visible changes how organisations and societies deal wi
 2. **Preventing repeated dead ends:** Teams stop re-launching the exact same failed "reform" every five years once the prior stratum shows what happened last time.
 3. **Human-scrutinised history:** Inside **[the BUMPS® Platform](https://www.bumps.app)**, paired with quarantined AI historical analysis, communities and researchers can generate **hypothesised causal SPARRING loops across human historical journeys** — always subject to living human and empirical scrutiny.
 
-With the full **BUMPONOMICS®** framework and its visual domain now complete, **[Part IV — Strategy](../04-possible-directions-and-transition/00-part-4-summary.md)** turns from neutral machinery to strategy and direction: **what do you want to achieve, and how will you get there?**
+With Places, Participants, Problems, the adaptive engine, and the visual domain all in place, **[3.7 Decision Making](./37-decision-making.md)** brings every piece of Part III together into one ordered **Decision-Making Ladder of Consequences**.
 
 > [!IMPORTANT] Key Points
 > - **Bumpstrata™** traces the stacked historical layers of situations, problems, actions, and leftover solutions beneath any place.

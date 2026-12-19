@@ -7,7 +7,7 @@ title: "The BUMPONOMICS® Playbook on One Page"
 
 # <BumpsIcon name="playbook" :size="28" /> The BUMPONOMICS® Playbook on One Page
 
-Everything in **BUMPONOMICS®** — usable in a household, a boardroom, a council chamber, or a cross-border coalition, with zero software required — distils into one continuous four-step cycle grounded in `Progress(±) = f(Places, Participants, Problems)`.
+Everything in **BUMPONOMICS®** — usable in a household, a boardroom, a council chamber, or a cross-border coalition, with zero software required — distils into one continuous four-step cycle grounded in `Progress(±) = f(Places, Participants, Problems)` and ordered from highest to lowest consequence by the **[Decision-Making Ladder of Consequences](/03-bumponomics/37-decision-making)** (*Compass → Place → Participants → Problems → Posture → Action*).
 
 ---
 

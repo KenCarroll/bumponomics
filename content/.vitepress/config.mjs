@@ -125,7 +125,8 @@ function buildBookSidebar(contentRoot) {
             d('03-bumponomics/14-bumpscapes'),
             d('03-bumponomics/15-bumpstrata')
           ]
-        }
+        },
+        d('03-bumponomics/37-decision-making')
       ]
     },
     {

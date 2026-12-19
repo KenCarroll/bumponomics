@@ -56,6 +56,7 @@ This companion reference distils the core economic arguments of **BUMPONOMICS®*
 - **[3.6.1 The Visual Bump](/03-bumponomics/11-visualising-problems):** Turns the invisible *"elephant in the room"* into a tangible shared boundary object (**Star & Griesemer**, 1989).
 - **[3.6.2 Problem Landscapes](/03-bumponomics/14-bumpscapes):** Visualises connected, corroborated problems via **BUMPSCAPES™** — layered by places, Spaces, or shared issues — while protecting local *mētis* (**Scott**, 1998).
 - **[3.6.3 Problem Strata](/03-bumponomics/15-bumpstrata):** Traces stacked layers of time, **SPARRING** cycles, and leftover "solutions" via **Bumpstrata™**.
+- **[3.7 Decision Making](/03-bumponomics/37-decision-making):** Orders Part III into the six-rung **Decision-Making Ladder of Consequences** (*Compass → Place → Participants → Problems → Posture → Action*), extending **Donella Meadows'** twelve leverage points (1999).
 
 ---
 

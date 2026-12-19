@@ -1,0 +1,65 @@
+---
+layout: doc
+title: "3.7 Decision Making"
+status: active
+---
+
+<BumpsIcon name="direction" eyebrow="Part III · Capstone" />
+
+# <BumpsIcon name="direction" :size="28" /> 3.7 Decision Making
+
+> *"[Leverage points] are places within a complex system … where a small shift in one thing can produce big changes in everything."*
+> — **Donella H. Meadows**, *Leverage Points: Places to Intervene in a System* (1999)
+
+At its core, **BUMPONOMICS®** is not only an economic theory. It is a practical **decision-making framework**. Every household, team, enterprise, and government faces an endless stream of choices: where to head, where never to go, whether to stay or leave a Place, who to stand with, which breakdowns to allow onto the path, how to handle them, and when to stop.
+
+Most people and institutions get those decisions backwards. They pour scarce time, energy, and money into frantic tactical action at the outer edge — tweaking schedules, buying tools, or sparring with symptoms. Meanwhile, their deepest, highest-consequence foundation choices stay unexamined.
+
+---
+
+## Beyond the Leverage-Point Seesaw
+
+Systems thinker **Donella H. Meadows** (1999; *Thinking in Systems*, 2008) famously ranked **twelve leverage points** — often illustrated as a lever or seesaw — showing that nudging numbers or buffers moves a system very little, while shifting rules, goals, or mindsets moves far more.
+
+Yet Meadows focused on intervening inside an already-formed system, whereas human-made systems are themselves responses to underlying problems. **BUMPONOMICS®** steps one layer upstream, working on the human foundations that shape which systems get built in the first place.
+
+**BUMPONOMICS®** steps one level wider into a **Decision-Making Ladder of Consequences**. Think of real life like a living game of **Snakes and Ladders**. Unexamined foundation choices, *Revolve* traps, and out-of-bounds shortcuts act like snakes sliding people off the path towards *Anti-Direction* and *Demise*. Deliberate choices built on a sound foundation act like ladders climbing towards **Progress (`+GIVE`)**.
+
+Unlike a board game ruled by blind dice, starting at the widest foundation (**Compass → Place → Participants**) lets participants see the board and choose which ladders to climb. Crucially, this ladder is a **hierarchy of consequence and diagnostic order, not a rigid waterfall**. A sudden 4D shock often strikes at Step 4 and sends participants back down to examine an unstated Compass; stalled **SPARRING** actions return to a deeper step whenever surface moves stop working.
+
+<figure class="editorial-figure">
+  <img src="/images/decision-making-ladder.jpg" alt="Editorial book-plate illustration titled The Decision-Making Ladder of Consequences showing a terraced Snakes-and-Ladders stone pathway rising from a wide inlaid Compass Rose foundation at bottom-left (1. Compass: Direction, Anti-Direction, Out of Bounds) through 2. Place and Space, 3. Participants, 4. Problems, 5. Posture (R-ARSED), and 6. Action (SPARRING) up to a luminous Progress (+GIVE) horizon, with a thoughtful person standing near the base looking upward, snakes descending toward Out of Bounds, Anti-Direction and Revolve Traps on the right, TRADE-OFFS and a downward Moves the Needle Most arrow on the left, and a dashed OOSAWID Feedback arrow curving from Step 6 back down to deeper steps." loading="lazy" />
+  <figcaption><strong>The Decision-Making Ladder of Consequences:</strong> starting from the foundation choices that move the needle most (<strong>Compass → Place → Participants</strong>), weighing finite <strong>TRADE-OFFS</strong> along the path (<strong>4Ds → R-ARSED → SPARRING</strong>) towards <strong>Progress (+GIVE)</strong>, and stepping back down via <strong>OOSAWID</strong> feedback whenever tactical action stalls.</figcaption>
+</figure>
+
+---
+
+## Six Steps From Widest Consequence to Tactical Action
+
+Every chapter across Part III corresponds directly to one step on this ladder — moving from the deepest foundation choices out to individual bumps on the live path:
+
+| Step (Widest → Tactical) | Core Decision Made | Part III Grounding |
+| :--- | :--- | :--- |
+| **1. Compass** | *Where do we want to go, what is Anti-Direction, and what is Out of Bounds?* | **3.3.4 Agency** (*Direction, Anti-Direction, Boundaries*) |
+| **2. Place and Space** | *Do we stay in this Place, redraw its boundary, or change Place?* | **3.2 Places** · **3.4.5 Problem Complexity** |
+| **3. Participants** | *Do we stay with these Participants, widen perspectives, or change who we stand with?* | **3.3 Participants** (*DEBASE, Swarms, WHO'S R-ARSED*) |
+| **4. Problems** | *Which bumps appear on our path, how do they hit our 4Ds, and do we allow them to stay?* | **3.4 Problems** (*4Ds, Proof-of-Problem, Complexity, Dynamics*) |
+| **5. Posture** | *If a bump stays on the path, should we Dissolve, Evolve, Absolve, Resolve, or Solve — without Revolving?* | **3.3.5 Ways of Organising** · **3.5 Putting Them in Motion** |
+| **6. Action and Stop** | *How do we spar with that individual bump, at what TRADE-OFFS, and when do we stop at Negligible Gains (ING)?* | **3.5.1 The SPARRING Engine** · **3.5.2 TRADE-OFFS** · **3.6 Visualising Problems** |
+
+---
+
+## Why Decision Order Protects Finite Bandwidth
+
+Economist **Herbert A. Simon** (*Models of Man*, 1957) showed that human beings never possess infinite time or omniscient calculation — we act under **bounded rationality**. Ordering decisions from widest foundation to narrowest tactic turns that human limit into an advantage across three practical realities:
+
+1. **Foundation Choices Dominate Tactical Execution:** Running disciplined **SPARRING** loops (Step 6) inside the wrong Place (Step 2) or around a manufactured problem (Step 4) only accelerates negative progress (`-`). Checking the foundation first prevents high-efficiency motion in the wrong direction.
+2. **Matching Deliberation to Reversibility:** Outer-step actions stay fast, lightweight, and reversible through small, falsifiable safe-to-fail probes (**Karl Popper**, 1959; **Dave Snowden**, 1999). Deeper foundation choices — changing Place, changing Participants, or setting shared Compasses — carry heavy switching costs (**Albert O. Hirschman**, 1970) and warrant deeper **DEBASE** listening and multi-party **TRADE-OFFS** accounting.
+3. **Feedback Returns to a Deeper Step:** Sometimes repeated **OOSAWID** results at Step 6 stall at *negligible gains* while real *Dysfunction* persists. When that happens, the ladder offers a calm diagnostic rule: **stop tinkering with the individual bump and step back down to a deeper foundation** — questioning the posture, the problem, the participants, the Space, or the Compass itself before steering back towards `+GIVE`.
+
+With the full **BUMPONOMICS®** framework — and its **Decision-Making Ladder of Consequences** — now complete, **[Part IV — Strategy](../04-possible-directions-and-transition/00-part-4-summary.md)** puts the foundation step (**Step 1: Compass**) to work: **what do you want to achieve, and how will you get there?**
+
+> [!IMPORTANT] Key Points
+> - **BUMPONOMICS®** is an ordered **decision-making framework**, not just an economic diagnosis.
+> - Extending **Donella Meadows'** twelve leverage points (1999), the **Ladder of Consequences** builds from the foundation choices that move the needle most out to tactical moves: **Compass → Place → Participants → Problems → Posture → Action**.
+> - The ladder is a diagnostic hierarchy, not a rigid waterfall: when tactical **SPARRING** stalls while *Dysfunction* persists, step back down to a deeper foundation instead of burning more finite **TRADE-OFFS** on surface symptoms.
