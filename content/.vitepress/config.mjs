@@ -49,6 +49,7 @@ function buildBookSidebar(contentRoot) {
             d('02-todays-economic-system/04-actors-perspectives-and-incentives'),
             d('02-todays-economic-system/05-products-services-and-solution-buffers'),
             d('02-todays-economic-system/06-systems-of-systems'),
+            d('02-todays-economic-system/225-systems-thinking'),
             d('02-todays-economic-system/07-growth-engine-and-evolutionary-limits'),
             d('02-todays-economic-system/08-emergent-effects')
           ]

@@ -5,7 +5,7 @@ title: "2.3 Lessons from Economics and History"
 
 # 2.3 Lessons from Economics and History
 
-Part II began by mapping the anatomy of today's economic system — its parts, boundaries, participants, solution buffers, layered **Systems-of-Systems**, growth engine, and emergent effects (Chapters 2.1–2.2.6).
+Part II began by mapping the anatomy of today's economic system — its parts, boundaries, participants, solution buffers, layered **Systems-of-Systems**, systems thinking, growth engine, and emergent effects (Chapters 2.1–2.2.7).
 
 Before asking what a healthier economic system could look like, we need to look honestly at what humanity has **already tried**. Three centuries of economic thinkers, five sweeping technological waves, and dozens of national reform experiments have left a rich empirical record — showing both what has worked and where recurring walls appear.
 

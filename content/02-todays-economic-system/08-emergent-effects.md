@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "2.2.6 Emergent Effects"
+title: "2.2.7 Emergent Effects"
 ---
 
-# 2.2.6 Emergent Effects
+# 2.2.7 Emergent Effects
 
-In Chapter 2.2.4, we saw how layered **Systems-of-Systems** produce **emergence** — whole-system behaviours that no single part planned on its own. When you combine competing participants (Chapter 2.2.2), mass-productised solutions (Chapter 2.2.3), and a throughput-driven growth engine (Chapter 2.2.5), the result is not merely occasional rule-breaking by bad actors.
+In Chapter 2.2.4, we saw how layered **Systems-of-Systems** produce **emergence** — whole-system behaviours that no single part planned on its own. When you combine competing participants (Chapter 2.2.2), mass-productised solutions (Chapter 2.2.3), and a throughput-driven growth engine (Chapter 2.2.6), the result is not merely occasional rule-breaking by bad actors.
 
 It is a predictable pattern of **weird, self-defeating behaviours** that the system itself quietly rewards — even when most people inside it are simply trying to do their jobs:
 

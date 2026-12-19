@@ -56,9 +56,9 @@ Yet non-living systems share a decisive limit: **they possess no biological agen
 
 Now, with the rapid rise of **artificial intelligence**, something unprecedented is entering those layers. Software systems are beginning to act, optimise, and interact at machine speed across finance, logistics, media, and governance — generating **new emergent behaviours** that even their creators are still struggling to understand, yet still without biological life, lived stakes, or genuine **States-of-Beings**.
 
-When a finite planet, competing organisations, and deeply layered **Systems-of-Systems** are all wired into an always-on expansion mandate, the entire stack collides with hard physical and evolutionary ceilings. That brings us to **[2.2.5 The Growth Engine](./07-growth-engine-and-evolutionary-limits.md)**.
+Understanding how humanity built — and tried to steer — these layered **Systems-of-Systems** through domain sciences, systems engineering, and systems thinking brings us to **[2.2.5 Systems Thinking](./225-systems-thinking.md)**.
 
 > [!IMPORTANT] Key Points
 > - Standalone products and solutions layer over time into nested **holons** (**Koestler**, 1967) and independently managed **Systems-of-Systems** (**Maier**, 1998), helping tame our environment and reduce uncertainty.
 > - Layered systems make **emergence** (**Anderson**, 1972), **feedback loops** (**Meadows**, 2008), and **tight coupling** (**Perrow**, 1984) visible — yet inanimate systems have no biological agency to evolve on their own, while AI now adds unfamiliar emergent behaviours without living stakes.
-> - Next, **Chapter 2.2.5** examines what happens when this tightly coupled stack is driven by an always-on **Growth Engine**.
+> - Next, **Chapter 2.2.5** examines how **domain sciences**, **systems engineering**, and **systems thinking** built much of our technosphere — and where starting with *"the system"* hits its limit.
