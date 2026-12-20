@@ -38,9 +38,14 @@ Stand ten people around the same situation and they will call it a *struggle, ob
 
 Climbing a mountain is a **challenge**; getting caught in a storm with broken gear halfway up is a **problem**. Polite euphemisms hide bad behaviour because real **problems demand honesty**. The practical test is plain: ***what happens if this is left unaddressed?*** If the answer is real harm or decline, call it a problem.
 
-### Tame vs. Wicked Problems — Never Just One
+### Difficulties vs. Messes — Tame, Wicked, and Connected
 
-**Horst Rittel and Melvin Webber** (*Policy Sciences*, 1973) distinguished **"tame" problems** (fixed rules, one verifiable ending) from **"wicked" problems** — complex social and economic breakdowns with no single right answer. Most meaningful problems are wicked and interconnected: pushing down one isolated symptom merely drives pressure underground until a new problem rises next door. **BUMPS®** maps them through lived perspectives and transforms them iteratively.
+**Horst Rittel and Melvin Webber** (*Policy Sciences*, 1973) distinguished **"tame" problems** (fixed rules, one verifiable ending) from **"wicked" problems** — complex social and economic breakdowns with no single right answer. **Russell L. Ackoff** (1974) and **Jake Chapman** sharpen that line into **difficulties** versus **messes**:
+
+* **Difficulties:** Predictable problems where everyone agrees on what is wrong, the goal, and what a good solution looks like — the aim is to **find a solution**.
+* **Messes:** Unbounded, interconnected breakdowns with conflicting perspectives and goals — where charging in with *"a solution"* makes things worse.
+
+**BUMPS®** covers **all** types of problems — not just messes. Whether a problem behaves as a *difficulty* or *mess*, *tame* or *wicked*, *simple*, *complicated*, or *complex* is determined by its underlying **ingredients and dynamics** (Chapters 3.4.5–3.4.6). In reality, one **BUMPS®** problem often breaks into **LUMPS** that mix all of these — pairing predictable difficulties ready for a clean **Solve** beside wicked messes requiring **DEBASE** and adaptive **SPARRING**.
 
 ---
 
