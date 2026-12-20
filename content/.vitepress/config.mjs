@@ -129,7 +129,8 @@ function buildBookSidebar(contentRoot) {
             d('03-bumponomics/15-bumpstrata')
           ]
         },
-        d('03-bumponomics/37-decision-making')
+        d('03-bumponomics/37-decision-making'),
+        d('03-bumponomics/38-bridging-ai-and-large-living-networks')
       ]
     },
     {

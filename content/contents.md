@@ -90,6 +90,7 @@ title: "Table of Contents"
 
 **Capstone**
 * **[3.7 Decision Making](./03-bumponomics/37-decision-making.md):** Extending **Donella Meadows'** twelve leverage points into the six-rung **Decision-Making Ladder of Consequences** (*Compass → Place → Participants → Problems → Posture → Action*).
+* **[3.8 Bridging AI and Large Living Networks](./03-bumponomics/38-bridging-ai-and-large-living-networks.md):** Contrasting second-hand **LLM** archives (*works of humans*) with first-hand **LLN** sensing of the biosphere and geosphere, and defining the asymmetric **BUMPS®** interface that keeps living reality at the helm.
 
 ---
 

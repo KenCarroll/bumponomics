@@ -68,3 +68,6 @@ Before assembling those parts, however, we need to set a clear foundation: **how
 
 ### <BumpsIcon name="direction" :size="18" /> [3.7 Decision Making](./37-decision-making.md) *(Putting Part III in decision order)*
 * Extending **Donella Meadows'** twelve leverage points into the six-rung **Decision-Making Ladder of Consequences**: **Compass → Place → Participants → Problems → Posture → Action**.
+
+### <BumpsIcon name="hiAiChat" :size="18" /> [3.8 Bridging AI and Large Living Networks](./38-bridging-ai-and-large-living-networks.md) *(How silicon AI serves living networks)*
+* Contrasting second-hand **LLM** archives (*works of humans*) with first-hand **LLN** sensing of the biosphere and geosphere, and defining the asymmetric **BUMPS®** interface that keeps living reality at the helm.
