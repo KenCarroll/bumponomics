@@ -1,12 +1,12 @@
 ---
 layout: doc
-title: "3.8 Bridging AI and Large Living Networks"
+title: "3.7.2 Bridging AI and Large Living Networks"
 status: active
 ---
 
-<BumpsIcon name="hiAiChat" eyebrow="Part III · Capstone" />
+<BumpsIcon name="hiAiChat" eyebrow="Part III · Living and Artificial Intelligence" />
 
-# <BumpsIcon name="hiAiChat" :size="28" /> 3.8 Bridging AI and Large Living Networks
+# <BumpsIcon name="hiAiChat" :size="28" /> 3.7.2 Bridging AI and Large Living Networks
 
 Artificial intelligence is reshaping how humanity writes, analyses, and builds. Yet most debates trap people in a false choice: either surrender human judgement to autonomous machines, or reject digital intelligence altogether.
 
@@ -56,7 +56,7 @@ Because an LLM can only recombine records of *past* human encounters with the wo
 
 Putting **LLMs inside LLNs** — never the reverse — turns digital intelligence from an extractive replacement into a living amplifier. Silicon models help humanity remember and sort what it has already learned; **Large Living Networks** sense what is happening *now* and what has never been seen before.
 
-With the full **BUMPONOMICS®** framework — from **Places**, **Participants**, **Problems**, and **SPARRING** through **Decision Making** and the **AI–LLN Bridge** — now complete, **[Part IV — Strategy](../04-possible-directions-and-transition/00-part-4-summary.md)** puts the foundation step (**Step 1: Compass**) to work, including the institutional guardrails for **[4.2.2 Human Sovereignty in an AI Economy](../04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy.md)**.
+With **Places**, **Participants**, **Problems**, **SPARRING**, **Visualising Problems**, and the **Living–Artificial Intelligence Bridge** now established, **[3.8 Decision Making](./37-decision-making.md)** closes Part III by putting every piece into one ordered **Decision-Making Ladder of Consequences**.
 
 > [!IMPORTANT] Key Points
 > - **Second-Hand vs. First-Hand Intelligence:** **LLMs** train on the *works of humans* to answer human questions; **Large Living Networks (LLNs)** train directly on the biosphere and geosphere, sensing physical, biological, and unmeasured signals beyond text and images.

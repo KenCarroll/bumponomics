@@ -47,7 +47,6 @@ Before assembling those parts, however, we need to set a clear foundation: **how
 * **[3.3.4 Agency](./06-compasses.md):** Purpose, self-authored Compasses (*Direction, Anti-Direction, Boundaries*), and why BUMPS® is a neutral framework.
 * **[3.3.5 Ways of Organising](./09-polycentric-governance.md):** Dunbar's ~150, emergent **Swarms**, relational **Power** (WHO'S R-ARSED), and polycentric coordination across scales.
 * **[3.3.6 Game Theory](./336-game-theory.md):** Finite games nested inside infinite games (**Carse**, 1986), how repeated games reshape human and animal behaviour, and forgiving reciprocity (**Nowak & Sigmund**, 1992).
-* **[3.3.7 Large Living Networks](./337-large-living-networks.md):** Biosphere-like **Problem Transformers** uniting structural, referential, and normative information (**Shannon & Weaver**, 1949; **Deacon**, 2011) to outperform standalone LLMs through continuous real-time retraining.
 
 ### <BumpsIcon name="problem" :size="18" /> [3.4 Problems](./34-problems.md) *(The engine of value and action — standalone from visualisation)*
 * **[3.4.1 What's a Problem?](./10-what-a-problem-actually-is.md):** Distinguishing real problems from optional *"challenges"*, why problems drive economic value, and organic emergence vs. manufactured demand.
@@ -66,8 +65,9 @@ Before assembling those parts, however, we need to set a clear foundation: **how
 * **[3.6.2 Problem Landscapes](./14-bumpscapes.md):** Visualising dynamic problem landscapes via **BUMPSCAPES™** — layered across physical places, logical Spaces, organisations, or shared issues.
 * **[3.6.3 Problem Strata](./15-bumpstrata.md):** Visualising stacked problem layers via **Bumpstrata™** — sliced by time, **SPARRING** cycles, and leftover "solutions".
 
-### <BumpsIcon name="direction" :size="18" /> [3.7 Decision Making](./37-decision-making.md) *(Putting Part III in decision order)*
-* Extending **Donella Meadows'** twelve leverage points into the six-rung **Decision-Making Ladder of Consequences**: **Compass → Place → Participants → Problems → Posture → Action**.
+### <BumpsIcon name="collaborate" :size="18" /> 3.7 Living and Artificial Intelligence *(Scaling sensemaking without losing living truth)*
+* **[3.7.1 Large Living Networks](./337-large-living-networks.md):** Biosphere-like **Problem Transformers** uniting structural, referential, and normative information (**Shannon & Weaver**, 1949; **Deacon**, 2011) to outperform standalone LLMs through continuous real-time retraining.
+* **[3.7.2 Bridging AI and Large Living Networks](./38-bridging-ai-and-large-living-networks.md):** Contrasting second-hand **LLM** archives (*works of humans*) with first-hand **LLN** sensing of the biosphere and geosphere, and defining the asymmetric **BUMPS®** interface that keeps living reality at the helm.
 
-### <BumpsIcon name="hiAiChat" :size="18" /> [3.8 Bridging AI and Large Living Networks](./38-bridging-ai-and-large-living-networks.md) *(How silicon AI serves living networks)*
-* Contrasting second-hand **LLM** archives (*works of humans*) with first-hand **LLN** sensing of the biosphere and geosphere, and defining the asymmetric **BUMPS®** interface that keeps living reality at the helm.
+### <BumpsIcon name="direction" :size="18" /> [3.8 Decision Making](./37-decision-making.md) *(Putting Part III in decision order)*
+* Extending **Donella Meadows'** twelve leverage points into the six-rung **Decision-Making Ladder of Consequences**: **Compass → Place → Participants → Problems → Posture → Action**.

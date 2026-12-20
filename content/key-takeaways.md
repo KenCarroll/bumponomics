@@ -47,7 +47,6 @@ This companion reference distils the core economic arguments of **BUMPONOMICS®*
 - **[3.3.4 Agency](/03-bumponomics/06-compasses):** Purpose and self-authored Compasses (*Direction, Anti-Direction, Boundaries*) establish BUMPS® as a neutral framework.
 - **[3.3.5 Ways of Organising](/03-bumponomics/09-polycentric-governance):** Connects Dunbar's ~150, emergent **Swarms**, relational **Power** (WHO'S R-ARSED), and five **Ways of Organising** inside polycentric guardrails.
 - **[3.3.6 Game Theory](/03-bumponomics/336-game-theory):** Nests finite competition inside infinite games (**Carse**, 1986), grounding sustained relationships in repeated encounters (**Axelrod**, 1984) and **Forgiving Tit-for-Tat** (**Nowak & Sigmund**, 1992).
-- **[3.3.7 Large Living Networks](/03-bumponomics/337-large-living-networks):** Biosphere-like **Problem Transformers** uniting structural, referential, and normative information (**Shannon & Weaver**, 1949; **Deacon**, 2011) across directed graphs of progress that retrain continuously from emerging **4D** surprises.
 - **[3.4.1 What's a Problem?](/03-bumponomics/10-what-a-problem-actually-is):** Progress never eliminates problems — it transforms old problems into better ones. Real problems emerge organically from living States-of-Beings, never manufactured to chase demand.
 - **[3.4.2 The 4Ds](/03-bumponomics/12-the-4ds):** Separates genuine, escalating strain (*Discomfort, Disadvantage, Dysfunction, Demise*) from everyday noise.
 - **[3.4.3 Proof-of-Problem](/03-bumponomics/13-proof-of-problem):** Multi-party corroboration and asymmetric friction prevent unilateral lobbying and severity inflation.
@@ -59,7 +58,9 @@ This companion reference distils the core economic arguments of **BUMPONOMICS®*
 - **[3.6.1 The Visual Bump](/03-bumponomics/11-visualising-problems):** Turns the invisible *"elephant in the room"* into a tangible shared boundary object (**Star & Griesemer**, 1989).
 - **[3.6.2 Problem Landscapes](/03-bumponomics/14-bumpscapes):** Visualises connected, corroborated problems via **BUMPSCAPES™** — layered by places, Spaces, or shared issues — while protecting local *mētis* (**Scott**, 1998).
 - **[3.6.3 Problem Strata](/03-bumponomics/15-bumpstrata):** Traces stacked layers of time, **SPARRING** cycles, and leftover "solutions" via **Bumpstrata™**.
-- **[3.7 Decision Making](/03-bumponomics/37-decision-making):** Orders Part III into the six-rung **Decision-Making Ladder of Consequences** (*Compass → Place → Participants → Problems → Posture → Action*), extending **Donella Meadows'** twelve leverage points (1999).
+- **[3.7.1 Large Living Networks](/03-bumponomics/337-large-living-networks):** Biosphere-like **Problem Transformers** uniting structural, referential, and normative information (**Shannon & Weaver**, 1949; **Deacon**, 2011) across directed graphs of progress that retrain continuously from emerging **4D** surprises.
+- **[3.7.2 Bridging AI and Large Living Networks](/03-bumponomics/38-bridging-ai-and-large-living-networks):** Contrasts second-hand **LLM** archives (*works of humans*) with first-hand **LLN** sensing of living reality across an asymmetric **BUMPS®** bridge that prevents model collapse (**Shumailov et al.**, 2024).
+- **[3.8 Decision Making](/03-bumponomics/37-decision-making):** Orders Part III into the six-rung **Decision-Making Ladder of Consequences** (*Compass → Place → Participants → Problems → Posture → Action*), extending **Donella Meadows'** twelve leverage points (1999).
 
 ---
 

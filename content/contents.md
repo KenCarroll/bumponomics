@@ -69,7 +69,6 @@ title: "Table of Contents"
 * **[3.3.4 Agency](./03-bumponomics/06-compasses.md):** Purpose, self-authored Compasses (*Direction, Anti-Direction, Boundaries*), and why BUMPS® is a neutral framework.
 * **[3.3.5 Ways of Organising](./03-bumponomics/09-polycentric-governance.md):** Dunbar's ~150, emergent **Swarms**, relational **Power** (WHO'S R-ARSED), Five Ways of Organising, and polycentric safeguards.
 * **[3.3.6 Game Theory](./03-bumponomics/336-game-theory.md):** Finite vs. infinite games (**Carse**, 1986), repeated games in humans and animals (**Axelrod**, 1984; **Maynard Smith & Price**, 1973), and **Forgiving Tit-for-Tat** (**Nowak & Sigmund**, 1992).
-* **[3.3.7 Large Living Networks](./03-bumponomics/337-large-living-networks.md):** Multi-layered living **Problem Transformers** uniting structural, referential, and normative information (**Shannon & Weaver**, 1949; **Deacon**, 2011) across directed graphs of progress.
 
 **[3.4 Problems](./03-bumponomics/34-problems.md)**
 * **[3.4.1 What's a Problem?](./03-bumponomics/10-what-a-problem-actually-is.md):** Real problems vs. optional *"challenges"*, why problems drive economic value, and organic emergence vs. manufactured demand.
@@ -88,9 +87,12 @@ title: "Table of Contents"
 * **[3.6.2 Problem Landscapes](./03-bumponomics/14-bumpscapes.md):** Visualising dynamic problem landscapes via **BUMPSCAPES™** — layered across physical places, logical Spaces, organisations, or shared issues — while respecting local *mētis*.
 * **[3.6.3 Problem Strata](./03-bumponomics/15-bumpstrata.md):** Visualising stacked problem layers via **Bumpstrata™** — sliced by time, **SPARRING** cycles, and leftover "solutions".
 
+**3.7 Living and Artificial Intelligence**
+* **[3.7.1 Large Living Networks](./03-bumponomics/337-large-living-networks.md):** Multi-layered living **Problem Transformers** uniting structural, referential, and normative information (**Shannon & Weaver**, 1949; **Deacon**, 2011) across directed graphs of progress.
+* **[3.7.2 Bridging AI and Large Living Networks](./03-bumponomics/38-bridging-ai-and-large-living-networks.md):** Contrasting second-hand **LLM** archives (*works of humans*) with first-hand **LLN** sensing of the biosphere and geosphere, and defining the asymmetric **BUMPS®** interface that keeps living reality at the helm.
+
 **Capstone**
-* **[3.7 Decision Making](./03-bumponomics/37-decision-making.md):** Extending **Donella Meadows'** twelve leverage points into the six-rung **Decision-Making Ladder of Consequences** (*Compass → Place → Participants → Problems → Posture → Action*).
-* **[3.8 Bridging AI and Large Living Networks](./03-bumponomics/38-bridging-ai-and-large-living-networks.md):** Contrasting second-hand **LLM** archives (*works of humans*) with first-hand **LLN** sensing of the biosphere and geosphere, and defining the asymmetric **BUMPS®** interface that keeps living reality at the helm.
+* **[3.8 Decision Making](./03-bumponomics/37-decision-making.md):** Extending **Donella Meadows'** twelve leverage points into the six-rung **Decision-Making Ladder of Consequences** (*Compass → Place → Participants → Problems → Posture → Action*).
 
 ---
 

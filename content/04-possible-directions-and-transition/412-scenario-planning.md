@@ -34,7 +34,7 @@ Paired with **Bill Sharpe's** **Three Horizons** framework (*Three Horizons: The
 
 Inside **BUMPONOMICS®**, scenario planning does not sit in an annual executive workshop binder. It runs continuously as a **fitness-landscape radar** across living **BUMPSCAPES™** (Chapter 3.6.2) — scanning how connected bumps, Macro **HUMPS**, **Trends**, and sudden **Events** deform the terrain ahead:
 
-| Horizon Radar Signal | What You Are Scanning For | Strategic Adjustment on the Ladder (Chapter 3.7) |
+| Horizon Radar Signal | What You Are Scanning For | Strategic Adjustment on the Ladder (Chapter 3.8) |
 | :--- | :--- | :--- |
 | **1. Shifting Trends and Weak Signals** | Slow demographic, ecological, or technological currents altering which problems are rising or fading. | Stress-test current **Space** boundaries and **H3** probes early before disruption peaks. |
 | **2. Critical Slowing Down** | Buffers thinning and recovery times lengthening across key **4D** indicators (Chapter 3.4.6). | Prepare contingency **SPARRING** moves before a negative tipping point triggers irreversible *Demise*. |

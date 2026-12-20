@@ -13,16 +13,11 @@ Unrestricted market deployment lets cost-cutting outrun trust; voluntary ethics 
 
 ---
 
-## Human + AI Co-Intelligence: LLMs Inside Large Living Networks
+## Human Intelligence Over AI: The Sovereignty Principle
 
 Plug artificial intelligence into a **self-correcting, problem-transforming economy**, and a different partnership becomes possible: machines carry heavy analytical scale while living humans retain structural sovereignty over values, truth, and decisions.
 
-AI excels at spotting patterns that overwhelm human memory: grouping thousands of local views, tracking regional trends, checking whether **TRADE-OFFS** add up, and mapping possible historical **Bumpstrata™** loops — always checked by living humans against real-world facts. **BUMPONOMICS®** pairs standalone **Large Language Models (LLMs)** with **Large Living Networks (LLNs)** that preserve real human dissent and provenance:
-
-| What LLMs Do Well | Where Standalone LLMs Fail | What Large Living Networks (LLNs) Add |
-| :--- | :--- | :--- |
-| Fast pattern recognition, clustering thousands of reports, and drafting options across scales. | Flatten nuance and minority dissent into a single statistical average ("synthetic consensus"). | Preserve every lived perspective, dissent, and human provenance across a shared graph. |
-| Synthesising historical archives and spotting recurring correlations quickly. | Hallucinate plausibility without experiencing pain, moral stakes, or physical reality. | Keep living humans strictly sovereign over Proof-of-Problem, values, and final attestations. |
+Part III established the underlying mechanics — how **Large Living Networks (LLNs)** outperform standalone **LLMs** (**[3.7.1](../03-bumponomics/337-large-living-networks.md)**) and how the asymmetric **BUMPS®** bridge connects second-hand digital archives with first-hand living reality (**[3.7.2](../03-bumponomics/38-bridging-ai-and-large-living-networks.md)**). Here, **The Author's Compass** turns that architecture into a non-negotiable governance stance.
 
 Machines do not feel pain, raise children, or breathe air. They bear zero moral responsibility for an economic choice — so **machines never hold sovereign authority over human values or economic truth.**
 

@@ -1,12 +1,12 @@
 ---
 layout: doc
-title: "3.3.7 Large Living Networks"
+title: "3.7.1 Large Living Networks"
 status: active
 ---
 
-<BumpsIcon name="participant" eyebrow="Part III · Participants" />
+<BumpsIcon name="collaborate" eyebrow="Part III · Living and Artificial Intelligence" />
 
-# <BumpsIcon name="collaborate" :size="28" /> 3.3.7 Large Living Networks
+# <BumpsIcon name="collaborate" :size="28" /> 3.7.1 Large Living Networks
 
 Human trust scales naturally to roughly 150 stable relationships (**Robin Dunbar**, 1992). Yet modern cities, watersheds, supply chains, and public services involve millions of people who will never meet face-to-face.
 
@@ -63,7 +63,7 @@ Large networks can still rot into echo chambers, cartels, or surveillance traps 
 * **Forgiving Reciprocity With Clean Exit:** Grounded in repeated-game dynamics (Chapter 3.3.6), participants cooperate with forgiving tit-for-tat (**Nowak & Sigmund**, 1992) while keeping exit frictionless whenever a Space turns coercive.
 * **Human Sovereignty Over Automation:** AI tools may help cluster patterns or scan historical **Bumpstrata™**, yet living humans retain strict sovereignty over **Proof-of-Situation**, values, and final attestations — explored in depth in **[4.2.2 Human Sovereignty in an AI Economy](../04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy.md)**.
 
-With **Places** (3.2) and **Participants** (3.3) — from individual **States-of-Beings** to **Swarms**, **Game Theory**, and **Large Living Networks** — now established, **[3.4 Problems](./34-problems.md)** opens the third irreducible condition of progress.
+With **Large Living Networks** grounded as living **Problem Transformers** across **BUMPSCAPES™** and **Bumpstrata™**, **[3.7.2 Bridging AI and Large Living Networks](./38-bridging-ai-and-large-living-networks.md)** shows how silicon **LLMs** and AI agents plug into living networks without overriding first-hand reality.
 
 > [!IMPORTANT] Key Points
 > - **Why LLNs Outperform Standalone LLMs:** Digital information theory (**Shannon & Weaver**, 1949) captures only *structural* signal patterns; **Large Living Networks** unite all three nested layers (**Deacon**, 2011) — *structural*, *referential* (real **4D** reality), and *normative* (living stakes and **States-of-Beings+**).

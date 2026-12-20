@@ -93,8 +93,7 @@ function buildBookSidebar(contentRoot) {
             d('03-bumponomics/05-perspectives-and-debase'),
             d('03-bumponomics/06-compasses'),
             d('03-bumponomics/09-polycentric-governance'),
-            d('03-bumponomics/336-game-theory'),
-            d('03-bumponomics/337-large-living-networks')
+            d('03-bumponomics/336-game-theory')
           ]
         },
         {
@@ -129,8 +128,15 @@ function buildBookSidebar(contentRoot) {
             d('03-bumponomics/15-bumpstrata')
           ]
         },
-        d('03-bumponomics/37-decision-making'),
-        d('03-bumponomics/38-bridging-ai-and-large-living-networks')
+        {
+          text: '3.7 Living and Artificial Intelligence',
+          collapsed: false,
+          items: [
+            d('03-bumponomics/337-large-living-networks'),
+            d('03-bumponomics/38-bridging-ai-and-large-living-networks')
+          ]
+        },
+        d('03-bumponomics/37-decision-making')
       ]
     },
     {

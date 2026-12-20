@@ -71,7 +71,6 @@ Taken together, these variables are not optional background — they paint the r
 | <BumpsIcon name="compass" :size="16" /> **Agency** *(driven by Purpose)* | **[3.3.4 Agency](./06-compasses.md)** — Purpose, self-authored Compasses, and framework neutrality |
 | <BumpsIcon name="collaborate" :size="16" /> **Ways of Organising** | **[3.3.5 Ways of Organising](./09-polycentric-governance.md)** — Dunbar's ~150, emergent **Swarms**, relational **Power** (WHO'S R-ARSED), and polycentric coordination |
 | <BumpsIcon name="collaborate" :size="16" /> **Game Theory** | **[3.3.6 Game Theory](./336-game-theory.md)** — finite vs. infinite games (**Carse**, 1986), repeated games in humans and animals, and forgiving reciprocity |
-| <BumpsIcon name="collaborate" :size="16" /> **Large Living Networks** | **[3.3.7 Large Living Networks](./337-large-living-networks.md)** — biosphere-like **Problem Transformers** uniting structural, referential, and normative information (**Shannon & Weaver**, 1949; **Deacon**, 2011) |
 
 > [!NOTE] Real-World Mini-Case — Placeholder (Participants)
 > **To be added:** One concrete household, workplace, or public-sector story illustrating how respecting finite bandwidth, stepping off fixed assumptions with **DEBASE**, and clarifying a shared **Compass** turned a multi-party deadlock into practical coordination — paired with an optional real **[bumps.app](https://www.bumps.app)** Perspectives screenshot.

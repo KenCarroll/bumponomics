@@ -36,7 +36,7 @@ Viewed through **BUMPONOMICS**, a struggling health system is rarely a story of 
 
 ## Applying BUMPONOMICS® Across the Care Landscape
 
-Rather than launching another top-down structural merger, **BUMPONOMICS** applies its **Decision-Making Ladder of Consequences** ([Chapter 3.7](../03-bumponomics/37-decision-making.md)) and shared cross-domain grammar ([Chapter 5.4](./04-a-shared-language-across-domains.md)) across four practical shifts:
+Rather than launching another top-down structural merger, **BUMPONOMICS** applies its **Decision-Making Ladder of Consequences** ([Chapter 3.8](../03-bumponomics/37-decision-making.md)) and shared cross-domain grammar ([Chapter 5.4](./04-a-shared-language-across-domains.md)) across four practical shifts:
 
 | BUMPONOMICS Lens | Theoretical Shift Across GPs, Hospitals, Social Services & Families | Observable Outcome (**OOSAWID**) |
 | :--- | :--- | :--- |

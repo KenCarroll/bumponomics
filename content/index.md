@@ -81,7 +81,7 @@ hero:
     <div class="hiai-content">
       <div class="hiai-eyebrow">HUMAN INTELLIGENCE (HI) OVER AI</div>
       <h3>Large Living Networks Over Large Language Models</h3>
-      <p>AI brings unmatched analytical scale, yet standalone Large Language Models flatten diverse human voices into synthetic consensus. BUMPONOMICS puts <strong>Human Intelligence over AI</strong> — building <strong>Large Living Networks (LLNs)</strong> where living people preserve genuine dissent, provenance, and sovereignty over values and truth. <a href="/03-bumponomics/337-large-living-networks">Read Chapter 3.3.7 →</a> · <a href="/04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy">Chapter 4.2.2 →</a></p>
+      <p>AI brings unmatched analytical scale, yet standalone Large Language Models flatten diverse human voices into synthetic consensus. BUMPONOMICS puts <strong>Human Intelligence over AI</strong> — building <strong>Large Living Networks (LLNs)</strong> where living people preserve genuine dissent, provenance, and sovereignty over values and truth. <a href="/03-bumponomics/337-large-living-networks">Read Chapter 3.7.1 →</a> · <a href="/03-bumponomics/38-bridging-ai-and-large-living-networks">3.7.2 →</a> · <a href="/04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy">4.2.2 →</a></p>
     </div>
   </div>
 </div>

@@ -1,12 +1,12 @@
 ---
 layout: doc
-title: "3.7 Decision Making"
+title: "3.8 Decision Making"
 status: active
 ---
 
 <BumpsIcon name="direction" eyebrow="Part III · Capstone" />
 
-# <BumpsIcon name="direction" :size="28" /> 3.7 Decision Making
+# <BumpsIcon name="direction" :size="28" /> 3.8 Decision Making
 
 > *"[Leverage points] are places within a complex system … where a small shift in one thing can produce big changes in everything."*
 > — **Donella H. Meadows**, *Leverage Points: Places to Intervene in a System* (1999)
@@ -62,7 +62,7 @@ Economist **Herbert A. Simon** (*Models of Man*, 1957) showed that human beings 
 2. **Matching Deliberation to Reversibility:** Outer-step actions stay fast, lightweight, and reversible through small, falsifiable safe-to-fail probes (**Karl Popper**, 1959; **Dave Snowden**, 1999). Deeper foundation choices — changing Place, changing Participants, or setting shared Compasses — carry heavy switching costs (**Albert O. Hirschman**, 1970) and warrant deeper **DEBASE** listening and multi-party **TRADE-OFFS** accounting.
 3. **Feedback Returns to a Deeper Step:** Sometimes repeated **OOSAWID** results at Step 6 stall at *negligible gains* while real *Dysfunction* persists. When that happens, the ladder offers a calm diagnostic rule: **stop tinkering with the individual bump and step back down to a deeper foundation** — questioning the posture, the problem, the participants, the Space, or the Compass itself before steering back towards living **States-of-Beings+** and `+GIVE`.
 
-With the **Decision-Making Ladder of Consequences** now in place, **[3.8 Bridging AI and Large Living Networks](./38-bridging-ai-and-large-living-networks.md)** closes Part III by showing how artificial intelligence plugs into living networks without overriding first-hand reality.
+With the full **BUMPONOMICS®** framework — and its **Decision-Making Ladder of Consequences** — now complete, **[Part IV — Strategy](../04-possible-directions-and-transition/00-part-4-summary.md)** puts the foundation step (**Step 1: Compass**) to work: **what do you want to achieve, and how will you get there?**
 
 > [!IMPORTANT] Key Points
 > - **BUMPONOMICS®** is an ordered **decision-making framework**, not just an economic diagnosis.

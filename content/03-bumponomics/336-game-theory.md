@@ -58,7 +58,7 @@ Repeated-game research turns goodwill from a vague moral wish into **four concre
 
 One game-theoretic warning still holds. Under the **Folk Theorem** (**Drew Fudenberg & Eric Maskin**, 1986), repeated games *enable* cooperation — they never guarantee it. The exact same shadow of the future can also stabilise price-fixing cartels and insider patronage rings unless paired with open corroboration, frictionless exit, and accountability to external **States-of-Beings+** and **+GIVE**.
 
-When trust-based **Swarms** and repeated-game reciprocity link together across cities, supply chains, and ecosystems, they scale into a society-wide living prediction network — explored next in **[3.3.7 Large Living Networks](./337-large-living-networks.md)**.
+With **Places** (3.2) and **Participants** (3.3) — from individual **States-of-Beings** and **Compasses** to **Swarms** and **Game Theory** — now established, **[3.4 Problems](./34-problems.md)** opens the third irreducible condition of progress.
 
 > [!IMPORTANT] Key Points
 > - Living behaviour shifts dramatically when participants move from one-off finite games to **repeated, infinite games** (**Carse**, 1986; **Axelrod**, 1984).
