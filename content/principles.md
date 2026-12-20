@@ -32,7 +32,7 @@ To stay honest and usable in complex reality, **BUMPONOMICS®** separates three 
 
 ## Core Operating Heuristics *(Practical Rules of Thumb)*
 
-When navigating messy, unpredictable situations on a Tuesday afternoon, use these six fast heuristics — adapting them cleanly whenever local conditions shift:
+When navigating messy, unpredictable situations on a Tuesday afternoon, use these seven fast heuristics — adapting them cleanly whenever local conditions shift:
 
 | Heuristic | Plain Rule of Thumb | Where to Read |
 | :--- | :--- | :--- |
@@ -42,6 +42,7 @@ When navigating messy, unpredictable situations on a Tuesday afternoon, use thes
 | **4. Multi-Party TRADE-OFFS** | Keep money inside *Resources* and check who actually pays across *Self, Others, Shared Systems,* and *Living Ecosystems*. | **[3.5.2 TRADE-OFFS](/03-bumponomics/17-trade-offs)** |
 | **5. The 4D Consequence Test** | Remove the problem a role or organisation serves — if no real 4D harm follows (including delayed safety or upkeep harm), that work is no longer consequential. | **[3.3.5 Swarms & Ways of Organising](/03-bumponomics/09-polycentric-governance#swarms-as-emergent-relationships)** |
 | **6. +GIVE Over GDP** | Ask of any win: *does it widen our shared living options inside natural limits, or narrow them?* | **[4.2.1 GIVE Over GDP](/04-possible-directions-and-transition/02-give-over-gdp-and-progress-traps)** |
+| **7. The MAP Principle (vs. MA(4)D)** | Introduce a shared future situation to re-orient rivals from zero-sum **MA(4)D** escalation towards **Mutually Assured Progress** via **SPARRING** and forgiving tit-for-tat. | **[3.3.6 Game Theory](/03-bumponomics/336-game-theory#the-map-principle-and-ma-4-d)** |
 
 ---
 

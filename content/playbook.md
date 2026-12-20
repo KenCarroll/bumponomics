@@ -28,9 +28,9 @@ Everything in **BUMPONOMICS®** — usable in a household, a boardroom, a counci
 * **Account Honestly — TRADE-OFFS (`3.5.2`):** Weigh five finite inputs (**T**ime, **R**esources, **A**ttention, **D**irection, **E**nergy) against four living outcomes (**O**perating Environment, **F**uture, **F**airness, **S**tates-of-Beings) across **Self, Others, Shared Systems,** and **Living Ecosystems**.
 
 ## 4. Visualise & Steer *(Landscapes, Compasses & +GIVE)*
-* **Give Problems Shared Form (`3.6.1`–`3.6.3`):** Turn invisible strain into a shared **Visual Bump**, compose connected strains into a living **BUMPSCAPE™** (*Problem Landscape*), and slice vertically through **Bumpstrata™** (*Problem Strata*) to expose yesterday's leftover fixes.
-* **Steer by Self-Authored Compasses (`3.3.4`, `4.1`):** Define *Direction*, *Anti-Direction*, and *Non-Negotiable Boundaries* — rallying temporary **Swarms** that dissolve cleanly once the problem transforms so the wider **Viable Economic/Environmental Model (VEM)** thrives.
-* **Verify +GIVE & Human Sovereignty (`4.2.1`–`4.2.2`):** Measure real progress by expanding living variety (**+GIVE**) inside hard biophysical ceilings, keeping living humans strictly sovereign over truth and boundary judgements.
+* **Give Problems Shared Form (`3.6.1`–`3.6.3`):** Turn invisible strain into a shared **Visual Bump** (mapping non-uniform **Problem Moats** blocking access), compose connected strains into a living **BUMPSCAPE™**, and slice vertically through **Bumpstrata™** to expose yesterday's leftover fixes.
+* **Steer by Self-Authored Compasses & MAP (`3.3.4`, `3.3.6`, `4.1`):** Define *Direction*, *Anti-Direction*, and *Non-Negotiable Boundaries* — using **The MAP Principle** (*Mutually Assured Progress*) to align rivals around shared future horizons and rallying temporary **Swarms** that dissolve cleanly once problems transform.
+* **Verify +GIVE & Human Sovereignty (`3.7.1`–`3.7.2`, `4.2.1`–`4.2.2`):** Measure real progress by expanding living variety (**+GIVE**) inside hard biophysical ceilings, keeping **Large Living Networks** and living humans strictly sovereign over **Statistical Intelligence (SI)**.
 
 ---
 
