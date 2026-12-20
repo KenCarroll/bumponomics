@@ -47,6 +47,15 @@ Beyond protecting sovereignty, the **BUMPS®** toolkit serves as an unusually cr
 * **Mission-Critical Filter (`4Ds` and `Proof-of-Situation`):** Anchoring every agent task in a corroborated, non-optional **4D** situation stops agents from jumping straight to solutions for contrived busywork.
 * **Controlled Execution (`SPARRING` and `Compass`):** A self-authored **Compass** (*Direction, Anti-Direction, Boundaries*) sets clear guardrails, while **SPARRING** forces falsifiable micro-actions, empirical **OOSAWID** checks, and a clean stop at *negligible gains*.
 
+### Focusing Human Effort Where AI Cannot Reach
+
+Artificial intelligence can handle a narrow, valuable stratum of bounded, digitised, archive-based **LUMPS**. Above that thin band lies the vast living frontier AI cannot reach: embodied Micro and Meso problems, **Human Intelligence (HI)** sensing novel reality and weighing **TRADE-OFFS**, and wicked, moral, and ecological problems outside any historical training distribution.
+
+<figure class="editorial-figure">
+  <img src="/images/human-vs-ai-problem-strata.jpg" alt="Editorial layered-strata cross-section book-plate titled Where Human Focus Belongs: The Problems AI Cannot Reach, contrasting a thin bottom slate-grid layer labelled AI (LLMs and Agents) — Bounded, digitised, archive-based LUMPS (bracketed as AI Reach) against three expansive upper human layers bracketed as Human Focus — Problems AI Cannot Reach: a thick forest-teal Human BUMPS® layer (embodied, relational and shifting Micro/Meso problems), a luminous amber Human Intelligence (HI) and Large Living Networks band (sensing novel reality, Compasses, TRADE-OFFS and Proof-of-Situation), and a vast deep-indigo Frontier Human BUMPS® layer rising into contoured peaks (wicked, novel, moral and ecological problems outside any training archive)." loading="lazy" />
+  <figcaption><strong>The Problems AI Cannot Reach:</strong> AI operates across a thin bottom stratum of bounded, digitised <strong>LUMPS</strong>; human effort belongs across the vast upper strata of lived, novel, and wicked <strong>BUMPS®</strong> problems.</figcaption>
+</figure>
+
 ### Strategic Counter-Moves: BUMPS® on Top of AI
 
 Applying **BUMPS®** and **WHO'S R-ARSED** strategically also opens active counter-strategies against unchecked AI capture — deliberately creating structural problems for systems that try to centralise human judgement:

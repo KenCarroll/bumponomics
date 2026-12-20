@@ -25,7 +25,9 @@ Rather than waiting years to swap partisan bundles, citizens effectively **"vote
 ### <BumpsIcon name="social" :size="18" /> Social — Problems as Visible Social Magnets
 Most people experience organisational and civic power as an opaque game whose real rules are never spoken aloud.
 
-Once humans recognise that **problems act like social magnets — attracting and repelling people, energy, and coalitions** — the game changes completely. The underlying rules of coordination become known and openly communicated. Power shifts away from static titles and gatekeepers towards those who genuinely transform consequential harm — tested openly through co-determined **4D Consequence** reviews rather than institutional inertia. Even **education** shifts its purpose: from training children as future inputs for GDP growth to raising capable, resilient problem solvers.
+Once humans recognise that **problems act like social magnets — attracting and repelling people, energy, and coalitions** — the game changes completely. The underlying rules of coordination become known and openly communicated. Power shifts away from static titles and gatekeepers towards those who genuinely transform consequential harm — tested openly through co-determined **4D Consequence** reviews rather than institutional inertia.
+
+**Education** shifts just as deeply: from training people as standardised inputs for static GDP job slots to developing a population of **General Problem Transformers** — skilled in navigating **Micro and Meso problems** as the universal base skillset (**BUMPSKILLS™**). On top of that foundation, learners build deep **specialisation around target problem themes** inside an education system that stays responsive to changing **BUMPSCAPES™** rather than locking curricula to yesterday's economy.
 
 ---
 

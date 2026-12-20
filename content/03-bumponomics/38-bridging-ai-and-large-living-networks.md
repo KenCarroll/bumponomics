@@ -18,7 +18,7 @@ Artificial intelligence is reshaping how humanity writes, analyses, and builds. 
 
 An **LLM** is fundamentally a **second-hand engine**. Its training inputs are the *works of humans*: books, scientific papers, code, images, and past solutions — artefacts that humans created earlier from their own observations and experiences with the biosphere and geosphere. Its outputs are answers, summaries, and drafts aimed back at human questions.
 
-That loop is enormously useful for navigating what humanity has already noticed, named, and recorded. Yet it remains bounded inside the human archive. Worse, when artificial models train recursively on their own synthetic outputs instead of fresh reality, their distributions degrade into **model collapse** (**Ilia Shumailov et al.**, *Nature*, 2024).
+That loop is enormously useful for navigating what humanity has already noticed, named, and recorded. Yet it faces three mounting structural limits: **knowledge starvation** as individuals and organisations shift onto private and open-weight models (fragmenting the once-open public pool of fresh human knowledge and science), **model collapse** when AI trains recursively on synthetic outputs (**Ilia Shumailov et al.**, *Nature*, 2024), and **hard energy, water, and grid ceilings**.
 
 A **Large Living Network** is nature's equivalent of an LLM — only vastly richer in bandwidth. Rather than training solely on digitised text and images, an **LLN** trains directly on the **biosphere and geosphere**. Every living organism, household, team, and ecosystem senses physical, chemical, biological, ecological, and embodied signals — including subtle shifts and **4D** surprises that humanity has not yet measured, symbolised, or even considered.
 
