@@ -82,6 +82,7 @@ This companion reference distils the core economic arguments of **BUMPONOMICS®*
 - **[5.3 Common Use-Cases](/05-seeing-it-in-motion/03-common-use-cases):** Maps ten everyday arenas — Personal, Family, Career, Teams, Small Business, Corporations, Industries, Local Government, National Governments, and International Relations — using one consistent lens.
 - **[5.4 A Shared Language Across Domains](/05-seeing-it-in-motion/04-a-shared-language-across-domains):** Uses **BUMPS®** as a domain-independent trading-zone grammar (**Galison**, 1997) and extends **TRIZ** (**Altshuller**, 1946) with **semantic matching** inside a **Marketplace of Problems** so proven **Solutions** transfer across sectors.
 - **[5.5 Transforming a Health System](/05-seeing-it-in-motion/05-transforming-a-health-system):** Applies **BUMPONOMICS®** theoretically to fragmented health and social care — connecting GPs, hospitals, social services, emergency services, and unpaid family carers around shared **4D** sensing, honest **TRADE-OFFS**, and **States-of-Beings+**.
+- **[5.6 Tool-Agnostic Multimethodology](/05-seeing-it-in-motion/06-tool-agnostic-multimethodology):** Uses **BUMPS®** as a tool-agnostic operating layer hosting specialist methodologies (**SE**, **SD**, **VSM**, **SSM**, **CSH**, **TRIZ**) inside **SPARRING** (**Jackson**, 2024; **Checkland & Holwell**, 1998) — and lets participants inject specialist AI skills onto live problems on **[the BUMPS® Platform](https://www.bumps.app)** under **HI over AI** governance.
 
 ---
 

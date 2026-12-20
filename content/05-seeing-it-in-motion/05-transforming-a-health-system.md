@@ -55,7 +55,7 @@ Inside today's volume-driven targets, a hospital can register higher "activity" 
 
 The guiding Compass shifts cleanly to **States-of-Beings+**: preserving the dignity, independence, and wellbeing of patients, while protecting the finite energy of unpaid family carers and frontline clinicians. Over time, that shift strengthens the surrounding community environment (**+GIVE**) so fewer households ever face care alone.
 
-With **Part V — Applications** complete, **[Conclusion](../conclusion.md)** brings all five parts together into **The Nine Rules of BUMPONOMICS®**.
+Complex care systems rarely yield to a single analytical method. **[5.6 Tool-Agnostic Multimethodology](./06-tool-agnostic-multimethodology.md)** shows how **BUMPS®** hosts specialist systems methodologies — and injectable AI skills on **[the BUMPS® Platform](https://www.bumps.app)** — around the same corroborated problem.
 
 > [!IMPORTANT] Key Points
 > - Fragmented health and social care is rarely a failure of caring staff — it is a classic **split-boundary Revolve trap** across GPs, Hospitals, Social Services, Health Authorities, and Emergency Services.

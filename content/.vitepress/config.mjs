@@ -186,7 +186,8 @@ function buildBookSidebar(contentRoot) {
           ]
         },
         d('05-seeing-it-in-motion/04-a-shared-language-across-domains'),
-        d('05-seeing-it-in-motion/05-transforming-a-health-system')
+        d('05-seeing-it-in-motion/05-transforming-a-health-system'),
+        d('05-seeing-it-in-motion/06-tool-agnostic-multimethodology')
       ]
     },
     {

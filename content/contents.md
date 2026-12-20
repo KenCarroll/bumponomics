@@ -118,6 +118,7 @@ title: "Table of Contents"
   * **Macro:** [5.3.8 Local Government](./05-seeing-it-in-motion/use-cases/08-local-government.md) · [5.3.9 National Governments](./05-seeing-it-in-motion/use-cases/09-national-governments.md) · [5.3.10 International Relations](./05-seeing-it-in-motion/use-cases/10-international-relations.md)
 * **[5.4 A Shared Language Across Domains](./05-seeing-it-in-motion/04-a-shared-language-across-domains.md):** Using **BUMPS®** as a domain-independent language and trading-zone grammar (**Galison**, 1997) so specialists across incompatible disciplines can coordinate around shared cross-domain problems.
 * **[5.5 Transforming a Health System](./05-seeing-it-in-motion/05-transforming-a-health-system.md):** An illustrative, theoretical application grounded in lived family caregiving across GPs, Social Services, Hospitals, Health Authorities, Doctors, Nurses, and Emergency Services.
+* **[5.6 Tool-Agnostic Multimethodology](./05-seeing-it-in-motion/06-tool-agnostic-multimethodology.md):** Hosting specialist systems methodologies (**SE**, **System Dynamics**, **VSM**, **SSM**, **CSH**, **TRIZ**) inside **SPARRING** — and injecting specialist AI skills onto live problems on **[the BUMPS® Platform](https://www.bumps.app)** under **HI over AI** governance.
 
 ---
 

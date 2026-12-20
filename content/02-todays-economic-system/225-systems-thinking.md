@@ -32,7 +32,7 @@ As engineered networks collided with living societies and ecosystems, however, p
 Beginning in the mid-twentieth century, thinkers across biology, engineering, and management developed **systems thinking** to pair **reductionist thinking** with **holistic thinking**:
 * **Reductionist Thinking (Analysis):** Takes a complex reality apart into isolated pieces to master *how* each part works — the engine of domain sciences and specialist engineering. Its blind spot is missing what emerges *between* the parts.
 * **Holistic Thinking (Synthesis):** Coined by **Jan Smuts** (*Holism and Evolution*, 1926) and operationalised by **Russell L. Ackoff** (*Redesigning the Future*, 1974), holistic thinking zooms out to see how parts interact inside a larger whole — explaining *why* the whole behaves as it does. Neither replaces the other; viable societies need both sharp reductionist craft and honest holistic sight.
-* **General System Theory, Dynamics, and Soft Systems:** **Ludwig von Bertalanffy** (*General System Theory*, 1968), **Jay W. Forrester** (*Industrial Dynamics*, 1961), **Peter Checkland** (*Systems Thinking, Systems Practice*, 1981), **Peter Senge** (*The Fifth Discipline*, 1990), and **Donella H. Meadows** (*Thinking in Systems*, 2008) traced how **feedback loops**, **time delays**, and conflicting human mental models drive whole-system behaviour.
+* **General System Theory, Dynamics, Soft and Critical Systems:** **Ludwig von Bertalanffy** (*General System Theory*, 1968), **Jay W. Forrester** (*Industrial Dynamics*, 1961), **Peter Senge** (*The Fifth Discipline*, 1990), and **Donella H. Meadows** (*Thinking in Systems*, 2008) traced how **feedback loops** and **time delays** drive whole-system behaviour. **Peter Checkland** (*Systems Thinking, Systems Practice*, 1981), **Werner Ulrich** (*Critical Heuristics of Social Planning*, 1983), and **Michael C. Jackson** (*Critical Systems Thinking and the Management of Complexity*, 2019; *Critical Systems Thinking: A Practitioner's Guide*, 2024) went further — shifting inquiry from rigid engineered systems towards messy human situations, boundary critique, and multiple perspectives.
 
 ### Throwing a Rock vs. Throwing a Live Bird
 
@@ -50,15 +50,17 @@ Mechanistic command-and-control tries to force predictability by effectively *"t
 
 ## The Quiet Limit of Starting With "The System"
 
-Systems thinking gave humanity indispensable clarity — yet it carries one subtle trap. Even though it aims to be holistic, framing a breakdown around **"the system"** (such as *"the health system"*, *"the education system"*, or *"the transport system"*) immediately pulls attention inside that system's institutional walls.
+Systems thinking gave humanity indispensable clarity. Soft and critical systems thinkers (**Checkland**, **Ulrich**, and **Jackson**) explicitly warned against mistaking institutional boundaries for fixed reality. Yet in everyday economics, policy, and management, one subtle trap persists: framing a breakdown around **"the system"** (such as *"the health system"*, *"the education system"*, or *"the transport system"*) still pulls budgets and attention straight back inside existing institutional walls.
 
 Inside those walls, dedicated clinicians, teachers, or engineers hold **limited responsibility** and face colliding **competing priorities**. Meanwhile, the real human and ecological drivers generating the strain — cold housing, isolation, chronic work stress, or depleted watersheds — sit outside their formal mandate.
 
-That is why moving beyond today's institutional deadlocks requires shifting the primary anchor from **systems thinking** to **problems thinking** — starting with the real, corroborated breakdowns affecting living people and ecosystems regardless of which institutional walls they cross, rather than trapping inquiry inside *"the system"* that already exists.
+That is why moving beyond institutional deadlocks requires shifting the primary anchor from **systems thinking** to **problems thinking** — starting with real, corroborated breakdowns affecting living people and ecosystems regardless of which walls they cross.
 
-When those walled-off institutions, domain sciences, and deeply layered engineering stacks are all harnessed to an always-on expansion mandate, the entire stack collides with hard physical and evolutionary ceilings. That brings us to **[2.2.6 The Growth Engine](./07-growth-engine-and-evolutionary-limits.md)**.
+Crucially, **problems thinking** is **tool- and methodology-agnostic**. Rather than replacing specialist disciplines, it hosts them around the same live problem — letting practitioners apply Systems Engineering, System Dynamics, the Viable System Model, Soft Systems Methodology, or Critical Systems Heuristics (including specialist AI-assisted analytical skills) where each fits best.
+
+When those walled-off institutions and layered engineering stacks are harnessed to an always-on expansion mandate, the entire stack collides with hard physical and evolutionary ceilings. That brings us to **[2.2.6 The Growth Engine](./07-growth-engine-and-evolutionary-limits.md)**.
 
 > [!IMPORTANT] Key Points
 > - **Domain sciences** mastered isolated parts and **systems engineering** integrated them into much of today's global **technosphere** (**Haff**, 2013).
-> - **Systems thinking** (**Bertalanffy**, **Forrester**, **Ackoff**, **Checkland**, **Senge**, **Meadows**) revealed why optimising isolated parts can break the wider whole through feedback loops and delays.
-> - Even holistic systems thinking hits a limit whenever naming *"the system"* traps attention inside institutional walls — pointing towards **problems thinking** as the sharper primary anchor.
+> - **Systems thinking** (**Bertalanffy**, **Forrester**, **Ackoff**, **Senge**, **Meadows**) revealed feedback loops and delays, while soft and critical systems thinkers (**Checkland**, **Ulrich**, **Jackson**) challenged fixed institutional boundaries.
+> - In everyday economics and policy, naming *"the system"* still pulls budgets and attention back inside existing walls — pointing towards **problems thinking** as the sharper economic anchor.
