@@ -54,9 +54,11 @@ Systems thinking gave humanity indispensable clarity — yet it carries one subt
 
 Inside those walls, dedicated clinicians, teachers, or engineers hold **limited responsibility** and face colliding **competing priorities**. Meanwhile, the real human and ecological drivers generating the strain — cold housing, isolation, chronic work stress, or depleted watersheds — sit outside their formal mandate.
 
+That is why moving beyond today's institutional deadlocks requires shifting the primary anchor from **systems thinking** to **problems thinking** — starting with the real, corroborated breakdowns affecting living people and ecosystems regardless of which institutional walls they cross, rather than trapping inquiry inside *"the system"* that already exists.
+
 When those walled-off institutions, domain sciences, and deeply layered engineering stacks are all harnessed to an always-on expansion mandate, the entire stack collides with hard physical and evolutionary ceilings. That brings us to **[2.2.6 The Growth Engine](./07-growth-engine-and-evolutionary-limits.md)**.
 
 > [!IMPORTANT] Key Points
 > - **Domain sciences** mastered isolated parts and **systems engineering** integrated them into much of today's global **technosphere** (**Haff**, 2013).
 > - **Systems thinking** (**Bertalanffy**, **Forrester**, **Ackoff**, **Checkland**, **Senge**, **Meadows**) revealed why optimising isolated parts can break the wider whole through feedback loops and delays.
-> - Even holistic systems thinking hits a limit whenever naming *"the system"* traps attention inside institutional walls where mandates and competing priorities collide.
+> - Even holistic systems thinking hits a limit whenever naming *"the system"* traps attention inside institutional walls — pointing towards **problems thinking** as the sharper primary anchor.
