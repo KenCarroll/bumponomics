@@ -36,6 +36,8 @@ Earlier models — from classical utility maximisation (**Jevons**, 1871) and **
 
 The **1× → 2× → 4× → 8×** progression is not an empirical claim that human urgency literally doubles at each step. It is an **illustrative prioritisation convention** showing how a system can weight non-linear escalation so early discomfort is noticed without crowding out structural disadvantage, systemic dysfunction, or imminent collapse.
 
+**Homeostatic Prioritisation (Context Sets Priority):** In living systems, priority is never a static ranking (*"Is economy, health, security, or ecology permanently number one?"*). Like biological **homeostasis** (**Jake Chapman**), whichever governing variable approaches a hard threshold immediately takes priority until it returns inside safe bounds. **The 4Ds** give households, firms, and governments that same dynamic compass — reprioritising effortlessly as real conditions shift.
+
 Keeping **the 4Ds** strictly a strain scale is deliberate. Real **BUMPS®** problems are **mission-critical, not optional** — ignoring them carries living consequence. Adding a positive fifth D such as *Delight* would blur non-optional harm with manufactured demand; positive joy, curiosity, craft, and flourishing belong instead to **States-of-Beings+**, **Compasses**, and **+GIVE**.
 
 Yet any severity scale invites gaming: **what stops every loud faction from claiming its own discomfort is an 8× emergency?** **[3.4.3 Proof-of-Problem](./13-proof-of-problem.md)** answers that exact problem.

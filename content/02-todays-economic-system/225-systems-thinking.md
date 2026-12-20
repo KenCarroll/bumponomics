@@ -34,6 +34,12 @@ Beginning in the mid-twentieth century, thinkers across biology, engineering, an
 * **Holistic Thinking (Synthesis):** Coined by **Jan Smuts** (*Holism and Evolution*, 1926) and operationalised by **Russell L. Ackoff** (*Redesigning the Future*, 1974), holistic thinking zooms out to see how parts interact inside a larger whole — explaining *why* the whole behaves as it does. Neither replaces the other; viable societies need both sharp reductionist craft and honest holistic sight.
 * **General System Theory, Dynamics, and Soft Systems:** **Ludwig von Bertalanffy** (*General System Theory*, 1968), **Jay W. Forrester** (*Industrial Dynamics*, 1961), **Peter Checkland** (*Systems Thinking, Systems Practice*, 1981), **Peter Senge** (*The Fifth Discipline*, 1990), and **Donella H. Meadows** (*Thinking in Systems*, 2008) traced how **feedback loops**, **time delays**, and conflicting human mental models drive whole-system behaviour.
 
+### Throwing a Rock vs. Throwing a Live Bird
+
+Complexity researcher **Paul Plsek** (2001, adapting an analogy from **Richard Dawkins** and highlighted by **Jake Chapman**) captured the gulf between mechanistic and living systems cleanly. Throw a **rock**, and physics predicts its exact landing spot. Throw a **live bird** of identical weight, and its flight is inherently unpredictable because it adapts non-linearly to its environment.
+
+Mechanistic command-and-control tries to force predictability by effectively *"tying the bird's wings and weighting it with a brick"* — destroying its living capability in the process. Placing a **bird feeder** — shaping shared incentives and clear boundaries — works *with* living agency instead of crushing it.
+
 | Discipline | Primary Strength | What It Built | Core Blind Spot |
 | :--- | :--- | :--- | :--- |
 | **Domain Sciences** | Deep specialist mastery by isolating variables inside one field. | Modern medicine, physics, chemistry, materials, and computing. | Blind to side-effects that cross into neighbouring disciplines. |
