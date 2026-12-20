@@ -41,7 +41,7 @@ Standing around a shared problem immediately invites the full **`5W+H`** inquiry
 
 When participants see the same situation differently, **DEBASE** offers a calm, two-stage discipline — stepping down off your own base (**DE**) to understand the human **BASE** of the other person:
 
-* **DE — Detach:** Step back from your own assumptions and recognise your view is only one lens.
+* **DE — Detach:** Step back from your own assumptions and recognise your view is only one lens — the developmental leap psychologist **Robert Kegan** (*In Over Our Heads*, 1994) identified as essential for navigating modern complexity without being trapped inside a single perspective.
 * **B — Behaviours:** Observe what the other person actually does, not only what they say.
 * **A — Attitudes:** Explore what they think, believe, feel, and value.
 * **S — Senses:** Recognise how they physically sense and process the world (including real sensory or processing differences).
