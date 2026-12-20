@@ -66,6 +66,14 @@ const BLACKLISTED_PATTERNS = [
     reason: 'Canonical casing is all-caps "BUMPSKILLS™" (never "BUMPSkills", which visually reads as "BUMPS-kills").'
   },
   {
+    pattern: /\bOpenBUMPS\b/i,
+    reason: 'Ad-hoc un-trademarked compound "OpenBUMPS" violates trademark-counsel brand hygiene. Use plain English ("open civic access to shared public problems").'
+  },
+  {
+    pattern: /\bRevolver\b/,
+    reason: 'Taxonomy slip: "Revolve" is an R-ARSED strategic response, not a WHO\'S actor role (and "Revolver" carries a firearm connotation). Use "Revolve actor" or "Revolve incumbent".'
+  },
+  {
     pattern: /\[!TIP\]\s*In Practice/i,
     reason: 'Self-help / productivity-coaching homework callout prohibited per AGENTS.md Section 2.'
   },

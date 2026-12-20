@@ -1,6 +1,7 @@
 ---
 layout: doc
 title: "3.6.1 The Visual Bump"
+status: active
 ---
 
 <BumpsIcon name="bumpscape" eyebrow="Part III · Visualising Problems" />
@@ -43,10 +44,20 @@ Once a single problem becomes visible as terrain, three deeper realities immedia
 
 Even when a **Visual Bump** stands in plain sight, participants often cannot reach it. Traditional finance speaks of an *"economic moat"* protecting a company's solution from rivals; **BUMPONOMICS®** exposes the inverse — **Problem Moats** surrounding the base of a bump.
 
-Picture a segmented ring of moats around the bump's perimeter, varying in **width** (effort, time, or capital to cross) and **depth** (risk or penalty of falling in) for each stakeholder:
+Picture a **non-uniform**, segmented ring of moats around the bump's perimeter. A moat is never identical for everyone — its **width** (effort, time, or capital to cross) and **depth** (risk or penalty of falling in) are always **relative to each participant**:
+
+<figure class="editorial-figure">
+  <img src="/images/problem-moats.jpg" alt="Isometric architectural cutaway book-plate titled Problem Moats: Non-Uniform Access Around a Visual Bump, showing a central contoured Visual Bump ringed by a non-uniform circular moat whose width and depth vary by participant: a narrow shallow Incumbent's Drawbridge giving easy access for Revolve incumbents, a medium Sufferer's Moat (bandwidth scarcity, stigma and fear of retaliation) crossed by a slim teal low-friction anonymous bridge, and a dramatically wider, deeper Solver and Entrepreneur's Moat (capture, procurement walls, capital and data silos) with cutaway dimension arrows labelled Width = Effort, Time & Capital and Depth = Risk & Penalty." loading="lazy" />
+  <figcaption><strong>Problem Moats:</strong> access barriers around a <strong>Visual Bump</strong> are never uniform — each participant faces a different moat width (effort, time, capital) and depth (risk, penalty).</figcaption>
+</figure>
+
 * **The Sufferer's Moat:** Scarcity of time and bandwidth, stigma, or fear of retaliation blocking people from reporting **4D** harm — bridged by low-friction or anonymous perspectives.
 * **The Solver's and Entrepreneur's Moat:** Regulatory capture, licensing monopolies, procurement walls, data silos, or upfront capital barriers preventing capable swarms from transforming a visible problem.
 * **The Incumbent's Drawbridge:** Actors profiting from a *Revolve* state often enjoy easy access across their own segment while keeping moats wide and deep for challengers.
+
+**Power and Self-Service Depend on Access:** In practice, relational power (**WHO'S R-ARSED**, Chapter 3.3.5) often comes down to who controls the moat. A participant's ability to *self-serve* a problem depends directly on access to signals and information from other participants. Whenever a problem's **Orchestrator** doubles as a **Hinderer** or **Revolve** incumbent, they tightly gatekeep access to both participants and the wider ecosystem — preserving dependency by ensuring nobody can coordinate or act without crossing their tollbooth.
+
+The same moat dynamic plays out across public life and corporations. In democracies, citizens expect open civic access to shared public problems, yet government bodies often gatekeep data to steer action towards a partisan **political Compass**. Inside corporate hierarchies, power sits with whoever restricts access by job title — whereas opening an **internal Marketplace of Problems** (Chapter 4.2.3) unlocks genuine agility while keeping legitimate legal and safety sign-offs intact.
 
 Not every moat is harmful: clinical licensing rightly bars unqualified actors from surgery, whereas capture moats protect stagnant rents. Sometimes the highest-leverage **SPARRING** move is not attacking the peak of the bump at all — it is **bridging or draining one stakeholder's moat** so capable participants can finally reach it.
 

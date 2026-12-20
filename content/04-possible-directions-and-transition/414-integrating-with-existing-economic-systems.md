@@ -20,7 +20,7 @@ Modern economies are built on monetary accounting: prices, wages, taxes, credit,
 
 Integrating **BUMPONOMICS®** does not require replacing currency or tearing up contract law. Instead, it attaches three lightweight mechanisms directly onto existing monetary flows:
 
-1. **Corroborated Demand Discovery:** Before public budgets or private capital commit billions, **Participatory Problem Interaction** (Chapter 3.4.5) and **Proof-of-Situation** (Chapter 3.4.3) verify whether a problem causes genuine **4D** harm — separating real unmet need from lobbying or manufactured demand.
+1. **Corroborated Demand Discovery:** Before public budgets, procurement, or shared-infrastructure capital commit billions, lightweight **Participatory Problem Interaction** (Chapter 3.4.5) and **Proof-of-Situation** (Chapter 3.4.3) verify whether a problem causes genuine **4D** harm — separating real unmet need from lobbying while leaving uncorroborated private entrepreneurial discovery free to experiment inside clear **TRADE-OFFS** bounds.
 2. **Multi-Party TRADE-OFFS Accounting:** Alongside conventional profit-and-loss statements, major investments and policies publish explicit **TRADE-OFFS** across *Self, Others, Shared Systems,* and *Living Ecosystems* (Chapter 3.5.2), making hidden externalities visible before capital locks them in.
 3. **Outcome-Linked Stopping Rules:** Public contracts, grants, and enterprise budgets embed falsifiable **SPARRING** checkpoints and *negligible gains* handoffs — rewarding verified **Dissolution** or **Evolution** rather than perpetual symptom administration.
 
@@ -32,9 +32,9 @@ As Part II (`2.3.1`–`2.3.3`) traced across history, no single version of capit
 
 | Economic Model | Existing Strength | Structural Blind Spot | First High-Leverage BUMPONOMICS® Entry Point |
 | :--- | :--- | :--- | :--- |
-| **Liberal Market** *(e.g., US, UK)* | Fast capital allocation, venture risk-taking, and rapid commercial experimentation. | Short-term quarterly extraction, unpriced externalities, and *Revolve* symptom markets. | Outcome-linked procurement, **Marketplace of Problems** pilots, and mandatory **TRADE-OFFS** disclosures. |
+| **Liberal Market** *(e.g., US, UK)* | Fast capital allocation, venture risk-taking, and rapid commercial experimentation. | Short-term quarterly extraction, unpriced externalities, and *Revolve* symptom markets. | Outcome-linked procurement, **Marketplace of Problems** pilots (Chapter 4.2.3), and mandatory **TRADE-OFFS** disclosures. |
 | **Coordinated / Social Market** *(e.g., Germany, Netherlands, Nordics)* | Strong social dialogue, Works Councils, and durable institutional trust. | Slow consensus bottlenecks, incumbent vetocracy, and accumulated regulatory **Bumpstrata™**. | Tri-partite **BUMPSCAPES™** and real-time **Participatory Problem Interaction** inside existing co-determination bodies. |
-| **State-Directed / Developmental** *(e.g., Singapore, South Korea, China)* | Long-horizon infrastructure planning and rapid macro mobilisation. | Top-down legibility blindness (**James C. Scott**, 1998) and suppressed local bad news. | Decentralised swarm telemetry with anonymous whistleblower channels to surface local **4D** strain early. |
+| **State-Directed / Developmental** *(e.g., Singapore, South Korea, China)* | Long-horizon infrastructure planning and rapid macro mobilisation. | Top-down legibility blindness (**James C. Scott**, 1998) and suppressed local bad news. | Technical, non-political operational telemetry (utilities, supply chains, ecology) where ministries already need accurate local data — expanding towards whistleblower safety only where legal floors hold. |
 | **Emerging and Mixed Economies** | High informal adaptability, community mutual aid, and low legacy lock-in. | Thin formal institutions, capital scarcity, and vulnerability to external shocks. | Lightweight mobile and IRL place-based **BUMPSCAPES™** routing donor, municipal, and diaspora funds to verified local needs. |
 
 ---
@@ -43,9 +43,9 @@ As Part II (`2.3.1`–`2.3.3`) traced across history, no single version of capit
 
 In every one of those models, integration succeeds best through reversible **SPARRING** rather than sweeping legislative shocks:
 
-1. **Stage 1 — Shadow Sensing (Months 1–6):** Run **Participatory Problem Interaction** alongside existing ministries, councils, or business units without changing a single law or budget line. Compare what live frontline **4D** telemetry reveals against official dashboards to build cross-party credibility.
-2. **Stage 2 — Ring-Fenced Outcome Pilots (Years 1–3):** Route 5–10% of discretionary procurement or regional transformation funds into corroborated **4D** problem briefs backed by **Shared-Savings Funds** — generating measurable fiscal savings inside a single four-year electoral cycle.
-3. **Stage 3 — Institutional Re-Anchoring (Years 3+):** Once empirical **OOSAWID** results prove themselves, embed **TRADE-OFFS** accounting and **+GIVE** viability floors into core infrastructure charters, utility regulation, and long-term pension stewardship (explored further in Chapter 4.2.3).
+1. **Stage 1 — Shadow Sensing (Months 1–6):** Run lightweight, sampled **Participatory Problem Interaction** alongside existing ministries, councils, or business units without changing a single law or budget line — deliberately reaching time-poor sufferers so vocal factions never skew the map.
+2. **Stage 2 — Ring-Fenced Outcome Pilots (Years 1–3):** Route 5–10% of discretionary procurement or regional transformation funds into corroborated **4D** problem briefs backed by **Shared-Savings Funds** (Chapter 4.2.3) — using independent baselines and early-action rewards to prevent Goodhart gaming and Cobra-Effect inflation inside one four-year electoral cycle.
+3. **Stage 3 — Institutional Re-Anchoring (Years 3+):** Once empirical **OOSAWID** results prove themselves, embed **TRADE-OFFS** accounting and **+GIVE** viability floors into core infrastructure charters, utility regulation, and long-term pension stewardship — paired with automatic demand buffers, portable social security, and phased reallocation so dissolving wasteful *Revolve* payrolls never triggers aggregate-demand or debt-deflation shocks (Chapter 4.2.3).
 
 Everything in **4.1** (`4.1.1`–`4.1.4`) remains neutral across destinations — general-purpose strategic machinery for any society or enterprise navigating a shifting world. In **[4.2 The Author's Compass](./42-the-authors-compass.md)** (`4.2.1`–`4.2.4`), I step out from behind the neutral instrument to share one transparent long-term heading of my own.
 

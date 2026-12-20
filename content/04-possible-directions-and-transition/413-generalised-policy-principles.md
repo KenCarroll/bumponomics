@@ -42,7 +42,7 @@ Shared ambition fails if coordination hardens into brittle dependency or collaps
 
 None of the seven principles above survives without live, unvarnished feedback from the people actually inside the system:
 
-8. **Detect Signals via Participatory Problem Interaction:** Treat continuous engagement with living participants as an organisation's — or society's — **swarm telemetry system**. Rather than waiting for lagging quarterly reports or crises, listen continuously for corroborated **4D** signals, shifting **TRADE-OFFS**, early friction, and signs of defection or critical slowing down — including anonymous perspective channels that protect source identity so whistleblowers and vulnerable participants can speak safely.
+8. **Detect Signals via Participatory Problem Interaction:** Treat lightweight, low-friction engagement with living participants as an organisation's — or society's — **swarm telemetry system**. Rather than waiting for lagging quarterly reports or exhausting time-poor sufferers with heavy reporting, combine passive telemetry, sampled outreach, and anonymous whistleblower channels so corroborated **4D** signals, shifting **TRADE-OFFS**, and early signs of defection surface without skewing towards vocal, high-bandwidth factions.
 
 In practice, that telemetry splits into two distinct tiers — with real-time interaction always preferred over offline approximation:
 
