@@ -147,6 +147,7 @@ function buildBookSidebar(contentRoot) {
         d('04-possible-directions-and-transition/01-possible-directions'),
         d('04-possible-directions-and-transition/412-scenario-planning'),
         d('04-possible-directions-and-transition/413-generalised-policy-principles'),
+        d('04-possible-directions-and-transition/414-integrating-with-existing-economic-systems'),
         {
           text: "4.2 The Author's Compass",
           link: '/04-possible-directions-and-transition/42-the-authors-compass',

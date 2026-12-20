@@ -19,6 +19,16 @@ At corporate scale, **BUMPS®** thinking restores live sensing and cuts structur
 * <BumpsIcon name="power" :size="16" /> **Reading Internal Power (WHO'S R-ARSED):** Surfacing honestly where departmental KPIs reward *Hindering* cross-boundary fixes or *Revolving* recurring defects instead of dissolving them.
 * <BumpsIcon name="collaborate" :size="16" /> **Bounded Problem Swarms:** Letting cross-functional swarms converge around verified enterprise bottlenecks under a clear executive **Compass**, run falsifiable **SPARRING** pilots with honest multi-party **TRADE-OFFS**, and disperse cleanly at *negligible gains*.
 
+---
+
+## Resilience, Agility, and Corporate Ways of Working
+
+Organising around live problems rather than static org charts changes three core enterprise capabilities simultaneously:
+
+* **Resilience by Nature:** **BUMPS®**-based organisations are resilient by design — not through thick disaster binders, but because their resilience tracks their live capacity to transform whatever problems impact their **States-of-Beings**. That capability rests directly on absorbing environmental variety (**W. Ross Ashby's** *Law of Requisite Variety*, 1956) and scaling fluidly with external partners as shocks evolve.
+* **Maximum Agility:** Because problem-bound organisations are not trapped defending legacy departments or sunk-cost products, they retain the maximum agility possible — staying structurally open to manoeuvring across **Micro, Meso, and Macro** scales, both internally and externally, as conditions and **States-of-Beings** shift.
+* **Corporate Ways of Working (WoW):** Inside enterprise operations, **DEBASE** and **SPARRING** translate naturally into practical corporate **Ways of Working (WoW)** — replacing slide-deck theatre and endless reorganisations with corroborated **4D** intake, transparent **TRADE-OFFS**, small falsifiable experiments, and clean handoffs at *negligible gains*.
+
 > [!NOTE] Real-World Case — Placeholder (Corporations)
 > **To be added:** One concrete large-enterprise case study (with optional **[bumps.app](https://www.bumps.app)** screenshots) showing how closing boardroom-to-frontline sensory distance dissolved a costly multi-department bottleneck.
 

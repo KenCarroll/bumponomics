@@ -56,7 +56,18 @@ Repeated-game research turns goodwill from a vague moral wish into **four concre
 | **3. Forgiving Reciprocity With Bounds** | Blind naivety invites capture; rigid retaliation destroys trust after one honest slip. | Psychological safety forgives honest failed probes, while graduated sanctions (**Ostrom**, 1990) and easy exit stop chronic *Revolve* actors. |
 | **4. Non-Zero-Sum Payoffs** | Purely zero-sum rules force every participant to treat a neighbour's gain as a personal loss. | Shifting from symptom protection to shared **States-of-Beings+** and **+GIVE** lets rivals **Coopete** and **Collaborate** around common ground. |
 
-One game-theoretic warning still holds. Under the **Folk Theorem** (**Drew Fudenberg & Eric Maskin**, 1986), repeated games *enable* cooperation — they never guarantee it. The exact same shadow of the future can also stabilise price-fixing cartels and insider patronage rings unless paired with open corroboration, frictionless exit, and accountability to external **States-of-Beings+** and **+GIVE**.
+One game-theoretic warning still holds. Under the **Folk Theorem** (**Drew Fudenberg & Eric Maskin**, 1986), repeated games *enable* cooperation — they never guarantee it. The exact same shadow of the future can also stabilise price-fixing cartels unless paired with open corroboration, frictionless exit, and accountability to **+GIVE**.
+
+### The MAP Principle and MA(4)D
+
+Building on repeated games, **BUMPONOMICS®** introduces the **MAP Principle** (*Mutually Assured Progress*). Imagine participants — cooperating or competing — sharing a present situation. Introducing a **shared future situation** (an emergent threat or opportunity) that draws part of their **TRADE-OFFS** shifts their relative positions from collision towards a common horizon (**Muzafer Sherif**, 1961, *superordinate goals*).
+
+**MAP** is delivered via **Micro actions → Macro movements** (Chapter 3.1), **SPARRING** course corrections, and **forgiving tit-for-tat**, repeating until someone defects. Its counterpart is **MA(4)D** — *Mutually Assured Discomfort, Disadvantage, Dysfunction, and Demise (Destruction)* — showing Cold War **MAD** is simply the terminal *Demise* rung of a full **4D** defection ladder.
+
+<figure class="editorial-figure">
+  <img src="/images/map-vs-ma4d.jpg" alt="Editorial book-plate diagram titled The MAP Principle: Re-Orienting Relative Positions, contrasting Left Panel 1. Without a Shared Horizon: MA(4)D (Participant A and Participant B colliding inside a Present Situation, escalating down Discomfort to Disadvantage to Dysfunction to Demise) against Right Panel 2. The MAP Principle: Mutually Assured Progress (Participant A and Participant B re-orienting along converging teal trajectories towards a Shared Future Situation through Partial TRADE-OFFS Alignment, Micro Actions to Macro Movements, SPARRING course corrections, and Forgiving Tit-for-Tat)." loading="lazy" />
+  <figcaption><strong>MAP vs. MA(4)D:</strong> introducing a shared future situation re-orients participants' relative positions from zero-sum collision (<strong>MA(4)D</strong>) towards converging <strong>Mutually Assured Progress</strong>.</figcaption>
+</figure>
 
 With **Places** (3.2) and **Participants** (3.3) — from individual **States-of-Beings** and **Compasses** to **Swarms** and **Game Theory** — now established, **[3.4 Problems](./34-problems.md)** opens the third irreducible condition of progress.
 
