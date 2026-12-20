@@ -47,6 +47,7 @@ Before assembling those parts, however, we need to set a clear foundation: **how
 * **[3.3.4 Agency](./06-compasses.md):** Purpose, self-authored Compasses (*Direction, Anti-Direction, Boundaries*), and why BUMPS® is a neutral framework.
 * **[3.3.5 Ways of Organising](./09-polycentric-governance.md):** Dunbar's ~150, emergent **Swarms**, relational **Power** (WHO'S R-ARSED), and polycentric coordination across scales.
 * **[3.3.6 Game Theory](./336-game-theory.md):** Finite games nested inside infinite games (**Carse**, 1986), how repeated games reshape human and animal behaviour, and forgiving reciprocity (**Nowak & Sigmund**, 1992).
+* **[3.3.7 Large Living Networks](./337-large-living-networks.md):** Biosphere-like **Problem Transformers** uniting structural, referential, and normative information (**Shannon & Weaver**, 1949; **Deacon**, 2011) to outperform standalone LLMs through continuous real-time retraining.
 
 ### <BumpsIcon name="problem" :size="18" /> [3.4 Problems](./34-problems.md) *(The engine of value and action — standalone from visualisation)*
 * **[3.4.1 What's a Problem?](./10-what-a-problem-actually-is.md):** Distinguishing real problems from optional *"challenges"*, why problems drive economic value, and organic emergence vs. manufactured demand.

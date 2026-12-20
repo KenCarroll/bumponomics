@@ -93,7 +93,8 @@ function buildBookSidebar(contentRoot) {
             d('03-bumponomics/05-perspectives-and-debase'),
             d('03-bumponomics/06-compasses'),
             d('03-bumponomics/09-polycentric-governance'),
-            d('03-bumponomics/336-game-theory')
+            d('03-bumponomics/336-game-theory'),
+            d('03-bumponomics/337-large-living-networks')
           ]
         },
         {

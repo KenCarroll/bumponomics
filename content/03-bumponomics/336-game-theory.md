@@ -32,7 +32,7 @@ Today's dominant economy repeatedly breaks down because it tries to run an **inf
 ## Repeated Games in Humans and Animals
 
 <figure class="editorial-figure">
-  <img src="/images/repeated-games-shared-route.jpg" alt="Editorial book-plate illustration titled Repeated Games Along a Shared Route showing three participants walking toward a Shared Bump where choices split the route into a royal-indigo Cooperate and Reciprocate path — briefly splitting at Honest Mistake, Forgiving Tit-for-Tat and recombining toward Infinite Game, Ongoing Play — and a burnt-amber Defect, Short-Term Win path diverging permanently toward Complete Divergence Over Time (Broken Trust)." loading="lazy" />
+  <img src="/images/repeated-games-shared-route.jpg" alt="Editorial book-plate illustration titled Repeated Games Along a Shared Route showing three participants walking towards a Shared Bump where choices split the route into a royal-indigo Cooperate and Reciprocate path — briefly splitting at Honest Mistake, Forgiving Tit-for-Tat and recombining towards Infinite Game, Ongoing Play — and a burnt-amber Defect, Short-Term Win path diverging permanently towards Complete Divergence Over Time (Broken Trust)." loading="lazy" />
   <figcaption><strong>Repeated Games Along a Shared Route:</strong> every shared bump is a fork in the path — forgiving reciprocity lets separated paths recombine into an ongoing <strong>Infinite Game</strong>, while short-term defection drives permanent divergence.</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ Repeated-game research turns goodwill from a vague moral wish into **four concre
 
 One game-theoretic warning still holds. Under the **Folk Theorem** (**Drew Fudenberg & Eric Maskin**, 1986), repeated games *enable* cooperation — they never guarantee it. The exact same shadow of the future can also stabilise price-fixing cartels and insider patronage rings unless paired with open corroboration, frictionless exit, and accountability to external **States-of-Beings+** and **+GIVE**.
 
-With **Places** (3.2) and **Participants** (3.3) — including how living beings play repeated games to sustain relationships — now established, **[3.4 Problems](./34-problems.md)** opens the third irreducible condition of progress.
+When trust-based **Swarms** and repeated-game reciprocity link together across cities, supply chains, and ecosystems, they scale into a society-wide living prediction network — explored next in **[3.3.7 Large Living Networks](./337-large-living-networks.md)**.
 
 > [!IMPORTANT] Key Points
 > - Living behaviour shifts dramatically when participants move from one-off finite games to **repeated, infinite games** (**Carse**, 1986; **Axelrod**, 1984).

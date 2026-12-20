@@ -69,6 +69,7 @@ title: "Table of Contents"
 * **[3.3.4 Agency](./03-bumponomics/06-compasses.md):** Purpose, self-authored Compasses (*Direction, Anti-Direction, Boundaries*), and why BUMPS® is a neutral framework.
 * **[3.3.5 Ways of Organising](./03-bumponomics/09-polycentric-governance.md):** Dunbar's ~150, emergent **Swarms**, relational **Power** (WHO'S R-ARSED), Five Ways of Organising, and polycentric safeguards.
 * **[3.3.6 Game Theory](./03-bumponomics/336-game-theory.md):** Finite vs. infinite games (**Carse**, 1986), repeated games in humans and animals (**Axelrod**, 1984; **Maynard Smith & Price**, 1973), and **Forgiving Tit-for-Tat** (**Nowak & Sigmund**, 1992).
+* **[3.3.7 Large Living Networks](./03-bumponomics/337-large-living-networks.md):** Multi-layered living **Problem Transformers** uniting structural, referential, and normative information (**Shannon & Weaver**, 1949; **Deacon**, 2011) across directed graphs of progress.
 
 **[3.4 Problems](./03-bumponomics/34-problems.md)**
 * **[3.4.1 What's a Problem?](./03-bumponomics/10-what-a-problem-actually-is.md):** Real problems vs. optional *"challenges"*, why problems drive economic value, and organic emergence vs. manufactured demand.
