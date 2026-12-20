@@ -47,11 +47,17 @@ Historian of science **Peter Galison** (*Image and Logic*, 1997) documented how 
 | **WHO'S R-ARSED and TRADE-OFFS** | Who benefits, who suffers, and which costs shift across domains or ecosystems. | One department's "fix" silently breaking another's system. |
 | **SPARRING and OOSAWID** | Small, falsifiable cross-domain probes judged by real-world results. | Endless committees and incompatible multi-year blueprints. |
 
-Inside this shared grammar, a clinician still uses clinical precision, a lawyer still reads statutes, an engineer still models load tolerances, and an ecologist still tracks watershed health. None of that specialist depth is flattened. Instead, **BUMPS** gives every discipline a common syntax at the boundary — so cross-domain **Swarms** can translate local expertise into shared sight, honest **TRADE-OFFS**, and coherent action.
+Inside this shared grammar, a clinician still uses clinical precision, a lawyer still reads statutes, an engineer still models load tolerances, and an ecologist still tracks watershed health. None of that specialist depth is flattened. Instead, **BUMPS®** gives every discipline a common syntax at the boundary — so cross-domain **Swarms** translate local expertise into shared sight, honest **TRADE-OFFS**, and coherent action.
+
+### From TRIZ to Semantic Matching Across Sectors
+
+Soviet inventor **Genrich Altshuller** (from 1946) built **TRIZ** (*Theory of Inventive Problem Solving*) after analysing tens of thousands of patents and discovering that seemingly unrelated engineering problems across different industries were actually the *same underlying contradictions* in different contexts — solvable with the same reusable principles.
+
+Inside a live **Marketplace of Problems** (Chapter 4.2.3), modern **semantic matching** — with AI acting as a fast pattern assistant inside a **Large Living Network** (Chapter 3.7.2) — extends Altshuller's discovery beyond mechanical patents into living human, civic, and ecological domains. Once problems share one **BUMPS®** grammar, structural twins across hospitals, councils, and supply chains become immediately matchable so proven **Solutions** transfer without reinventing the wheel.
 
 To see that shared cross-domain grammar put to work in one of society's most human, siloed arenas, **[5.5 Transforming a Health System](./05-transforming-a-health-system.md)** applies **BUMPONOMICS®** theoretically across GPs, hospitals, social services, emergency services, and unpaid family carers.
 
 > [!IMPORTANT] Key Points
-> - Like English across global science, **BUMPS** serves as a **domain-independent language** — adding the missing syntax specifically built for diagnosing and transforming cross-domain problems.
+> - Like English across global science, **BUMPS®** serves as a **domain-independent language** — adding the missing syntax specifically built for diagnosing and transforming cross-domain problems.
 > - Functioning as a practical **trading zone** (**Galison**, 1997), its shared grammar bridges siloed disciplines without erasing specialist expertise.
-> - Translating specialist realities into shared **Spaces, Perspectives, 4Ds, TRADE-OFFS,** and **SPARRING** lets cross-domain teams coordinate cleanly around real-world outcomes.
+> - Extending **TRIZ** (**Altshuller**, 1946) with **semantic matching** inside a **Marketplace of Problems** lets structurally identical **4D** problems across different sectors share proven **Solutions** without reinventing the wheel.

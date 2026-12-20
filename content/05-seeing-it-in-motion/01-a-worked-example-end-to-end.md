@@ -5,9 +5,9 @@ title: "5.1 A Worked Example End-to-End"
 
 # 5.1 A Worked Example End-to-End
 
-To see how **BUMPONOMICS®** works as a pragmatic playbook rather than an abstract diagram, let us walk one **transparently illustrative everyday scenario** through the entire operating system from start to finish.
+To see how **BUMPONOMICS®** works as a pragmatic playbook, let us walk one **illustrative everyday scenario** through the entire operating system from start to finish.
 
-**The Illustrative Setting:** Imagine a mid-sized market town whose historic high street is choking under fragmented morning van deliveries. Independent shopkeepers are losing footfall, couriers are double-parking under tight algorithmic schedules, residents breathe diesel exhaust outside a primary school, and the municipal council keeps issuing parking fines that change nothing.
+**The Setting:** Imagine a mid-sized market town whose historic high street is choking under fragmented morning van deliveries. Independent shops are losing footfall, couriers double-park under tight algorithmic schedules, residents breathe diesel exhaust outside a primary school, and the council keeps issuing parking fines that change nothing.
 
 <figure class="editorial-figure">
   <img src="/images/worked-example-contour-map.jpg" alt="Cartographic contour chart titled High-Street Deliveries: A Live BUMPSCAPE mapping Diesel Idling & Congestion (4Ds: Dysfunction) as a burnt-amber inward vortex, Rigid Drop-Off Slots as a dashed Pivot / Dissolve barrier, a flocking indigo Local Swarm (Shops, Drivers, Parents, Council) curving around it towards an Edge-of-Town Hub & Cargo Bikes (+GIVE / Evolve) outward swirl, guided by a Direction compass (Clean Air & Reliable Trade)." loading="lazy" />
@@ -38,7 +38,7 @@ Mapping **WHO'S R-ARSED** explains why two years of council parking fines only p
 * **Hindering:** National wholesale suppliers whose rigid automated dispatch schedules treat local kerbside congestion as someone else's externality.
 * **Weaponising:** None openly — though automated penalty-fee contractors quietly profit from high fine volume.
 
-**Strategic choice:** Stop merely patching symptoms (**Resolve** via more fines) and **Dissolve** the broken coordination boundary by testing a shared edge-of-town micro-consolidation hub with cargo-bike last-mile runs — funded not as an open-ended subsidy, but as a **municipal outcome payout** (Rule 7) paid to the local logistics operator *only* if verified school-gate idling drops and on-time deliveries hold.
+**Strategic choice:** Stop patching symptoms (**Resolve** via more fines) and **Dissolve** the broken boundary by testing a shared edge-of-town micro-hub with cargo-bike last-mile runs — funded as a **municipal outcome payout** (Rule 7) paid *only* if verified school-gate idling drops and on-time deliveries hold.
 
 ---
 
@@ -63,12 +63,12 @@ At Week 6, living participants — never an automated dashboard alone — attest
 * **If it works:** The outcome payout clears, delivering **+GIVE** — expanding local options (cleaner streets, lower driver stress, steadier trade, and a reusable Solution blueprint other towns can adapt) while reducing diesel throughput. Once congestion reaches *Negligible Gains*, the temporary Swarm **dissolves cleanly**, handing routine operation back to the local hub charter.
 * **If it fails:** The pre-agreed falsification trigger stops the move early without blame, preserving trust and capital for the next iteration.
 
-**Offline vs. on [the BUMPS® Platform](https://www.bumps.app):** Six neighbours can run Week 1 on a single whiteboard. Once thirty shops, multiple couriers, parents, and council departments need to corroborate evidence, weigh multi-party TRADE-OFFS, and publish a reusable Solution for other towns without losing track of dissenting voices, **[the BUMPS Platform](https://www.bumps.app)** provides the shared Problem Transformation Network where live real-world cases are actually captured and coordinated.
+**Offline vs. on [the BUMPS® Platform](https://www.bumps.app):** Six neighbours can run Week 1 on a whiteboard. Once thirty shops, couriers, parents, and council teams need to corroborate evidence, weigh multi-party TRADE-OFFS, and publish a reusable Solution without losing dissenting voices, **[the BUMPS® Platform](https://www.bumps.app)** provides the shared Problem Transformation Network.
 
 ### How Does This Help a Competitive SME Survive Next Quarter?
-Civic pilots are one thing; commercial survival is another. Picture a **30-person specialist contractor** being underbid by 15% by a rival that cuts corners on safety and defect repair. Waiting for global policy change would bankrupt the firm. Instead, the SME makes two sharp **BUMPONOMICS** moves inside one quarter:
-1. **Cut Internal Dysfunction First (Immediate Cash Flow):** Running a short weekly **SPARRING** loop with frontline crews exposes recurring scheduling and defect-rework waste — recovering margin internally without squeezing wages.
-2. **Use Visibility as a Competitive Edge (or Surface a Bigger Shared Problem):** The contractor surfaces corroborated **Proof-of-Problem** on real defect costs to buyers and insurers — prompting buyers to write quality and safety **Boundaries** into open tenders, stripping the corner-cutter's hidden cost advantage. Where a bigger shared problem threatens the sector (soaring insurance or common standards), self-interest compels rivals to coopete.
+Picture a **30-person contractor** underbid by 15% by a corner-cutting rival. Instead of waiting for policy reform, the SME makes two **BUMPONOMICS®** moves inside one quarter:
+1. **Cut Internal Dysfunction First:** Weekly frontline **SPARRING** exposes scheduling and defect-rework waste — recovering margin without squeezing wages.
+2. **Use Visibility as a Competitive Edge:** Surfacing corroborated **Proof-of-Problem** on defect costs prompts buyers to write quality and safety **Boundaries** into tenders, stripping the corner-cutter's hidden advantage. Where a larger sector threat emerges, self-interest compels rivals to coopete.
 
 ### One Loop, Every Scale: How Every Action Creates the Next Problem
 

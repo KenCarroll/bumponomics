@@ -336,9 +336,31 @@ function checkFile(filePath) {
       flags.push(`List:${maxListRun}❌`);
     }
 
-    if (plainWords > 1100) {
+    const SURVEY_WORD_ALLOWLIST = new Set([
+      'content/02-todays-economic-system/09-what-economics-has-already-tried.md', // 17-school historical survey
+      'content/02-todays-economic-system/12-an-idealised-economic-system.md'     // 9-principle idealised design spec
+    ]);
+
+    if (plainWords > 1100 && !SURVEY_WORD_ALLOWLIST.has(relPath)) {
       flags.push(`Words:${plainWords}⚠️`);
       totalWarnings++;
+    }
+
+    // QA-2026-12-20-003: Key Points parity gate for substantial leaf narrative chapters (>= 500 words)
+    const SECTION_INTRO_PAGES = new Set([
+      'content/03-bumponomics/32-places.md',
+      'content/03-bumponomics/33-participants.md',
+      'content/03-bumponomics/34-problems.md',
+      'content/03-bumponomics/35-putting-them-in-motion.md',
+      'content/03-bumponomics/36-visualising-problems.md'
+    ]);
+    if (plainWords >= 500 && !SECTION_INTRO_PAGES.has(relPath)) {
+      const kpMatch = content.match(/>\s*\[!IMPORTANT\]\s*Key Points[\s\S]*?(?=\n(?!>)|$)/i);
+      const kpBullets = kpMatch ? (kpMatch[0].match(/^>\s*[-*]\s+/gm) || []).length : 0;
+      if (!kpMatch || kpBullets < 2) {
+        flags.push(`KeyPoints:${kpBullets}⚠️`);
+        totalWarnings++;
+      }
     }
 
     if (maxParaWords > 80) {

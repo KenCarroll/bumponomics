@@ -7,7 +7,7 @@ title: "2.1 The Dominant Economic System"
 
 Whether today's dominant economic system counts as a "success" depends entirely on **who is judging it — and by what yardstick.**
 
-Measured by its own standards — monetary output, industrial scale, global connectivity, technical breakthroughs, and building a dense, solution-driven material world — it has produced extraordinary results. Across global statistical series (World Bank; Our World in Data), aggregate wealth, life expectancy, and consumer abundance have risen sharply, and many people, businesses, and investors thrive inside it.
+Measured by its own standards — monetary output, industrial scale, global connectivity, and technical breakthroughs — it has produced extraordinary results. Across global statistical series (World Bank; Our World in Data), aggregate wealth, life expectancy, and consumer abundance have risen sharply, and many people, businesses, and investors thrive inside it.
 
 Measured by other human and living yardsticks, the verdict looks starkly different. Countless indigenous tribes, land-based communities, and long-established ways of life have been displaced or trampled as industrial markets expanded. Even inside wealthy nations, rising living costs, housing shortages, insecure work, burnout, and ecological degradation sit side by side with record financial output.
 
@@ -24,9 +24,9 @@ The situation is not a simple story of villains and victims. It is a powerful, e
 
 At its core, any economic system is a **macro-scale way of organising** how people allocate finite time, energy, attention, and resources around problems — steered, explicitly or implicitly, towards a particular **direction or desired outcome**. Yet what an economic system *claims* to aim for ("broad prosperity", "full employment") often diverges sharply from what its rules, accounting boundaries, and incentives *actually* steer people to do in practice.
 
-The economic system coordinating modern civilisation emerged over centuries through trade, specialised work, technological invention, legal contracts, and market competition.
+The economic system coordinating modern civilisation emerged over centuries through trade, specialised work, invention, contracts, and market competition.
 
-This system runs on a straightforward engine: **incentives, transaction volume, and capital accumulation**. It measures its primary heartbeat through **Gross Domestic Product (GDP)** — the total monetary value of **final goods and services produced** within a territory in a given period.
+This system runs on a straightforward engine: **incentives, transaction volume, and capital accumulation**, measuring its primary heartbeat through **Gross Domestic Product (GDP)** — the total monetary value of **final goods and services produced** within a territory.
 
 Millions of people, businesses, and institutions interact inside this system every day. No single person or government appears to control it from the centre; the outcomes we see behave like **emergent properties** arising from how its rules, power structures, and incentives interact.
 
