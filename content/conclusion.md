@@ -36,7 +36,7 @@ For everyday practice — whether in a household, an enterprise, a worker group,
 
 ### <BumpsIcon name="give" :size="19" /> III. Rewards, Viability & Sovereignty
 7. **Reward Transforming Problems into Enablers, Not Maintaining Them:** Make qualified problems visible, accessible, and actionable in open marketplaces that reward evolving or dissolving problems into lasting enablers — rather than sustaining symptoms or bolting on permanent solution scaffolding left behind to maintain forever.
-8. **Steer by Distributed Compasses Towards +GIVE:** Pair self-authored Compasses, dynamic Swarms, and auditable polycentric governance with **+GIVE** (*Gross Increased Variety of Environment*) checked against hard biophysical boundaries.
+8. **Steer by Distributed Compasses and MAP Towards +GIVE:** Pair self-authored Compasses, **The MAP Principle** (*Mutually Assured Progress* over **MA(4)D**), dynamic Swarms, and auditable polycentric governance with **+GIVE** (*Gross Increased Variety of Environment*) checked against hard biophysical boundaries.
 9. **Protect Living Human Sovereignty:** Use AI for analytical scale while keeping living humans strictly sovereign — Human-Only Sanctuaries, quarantined AI drafts, privacy-preserving collective sensing, and human-only attestations on consequential reviews.
 
 ---
