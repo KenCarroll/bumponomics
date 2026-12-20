@@ -42,9 +42,9 @@ Four guardrails keep that marketplace honest:
 
 Slowing wasteful throughput raises three practical macroeconomic questions navigated through sequenced **SPARRING**:
 
-* **Meaningful Work (*Jobs ≠ Value Creation*):** Redirecting effort freed by automation into care, ecological restoration, and local resilience — backed by portable social security.
+* **Worker Transition Security (*Jobs ≠ Value Creation*):** If problem-bound organisations dissolve cleanly at *negligible gains*, workers need an unshakeable floor so mortgages and families never hinge on keeping an obsolete employer alive. Decoupling healthcare, pensions, and paid transition stipends from permanent employer lock-in — via portable social security and paid **BUMPSKILLS™** transition windows — turns clean dissolution from an existential threat into freedom to move towards the next meaningful problem.
 * **Public Budgets & The 4-Year Political Shield:** Public Choice economics (**Buchanan & Tullock**, 1962) reminds us that politicians and ministries face self-interested electoral and turf incentives too. **Shared-Savings Funds** repay local budgets inside the same electoral cycle, while capped cross-party **Trial Budgets** expire automatically unless explicitly renewed. As wasteful churn falls, shifting tax incidence from productive labour towards resource depletion and unpriced spillovers bridges revenue while **+GIVE** rises.
-* **Keeping Credit Stable:** Because bank money is created as interest-bearing debt, abrupt contraction can trigger debt spirals (**Irving Fisher**, 1933; **Hyman Minsky**, 1986). Safe transition requires automatic budget buffers, public-purpose lending, and shared border rules.
+* **Central Banking, Credit Creation, and Inflation:** Because commercial banks create money as interest-bearing debt expecting compounding GDP growth, abrupt contraction risks debt-deflation spirals (**Irving Fisher**, 1933; **Hyman Minsky**, 1986). Safe transition pairs automatic fiscal stabilisers and public-purpose credit with central-bank mandates broadened from narrow price-and-volume targets towards **real-economy viability** — guiding credit into Pot 1 stewardship infrastructure and Pot 2 transition funds while curbing speculative asset inflation and maintaining orderly cross-border exchange rules.
 
 ---
 

@@ -51,6 +51,8 @@ In practice, that telemetry splits into two distinct tiers — with real-time in
 | **Participatory Problem Interaction** *(Preferred)* | Real-time engagement with actual participants — via continuous digital telemetry, live sampled responses, or anonymous whistleblower channels protecting source identity — capturing evolving **4D** signals and **TRADE-OFFS** directly. | Primary live radar for steering **SPARRING**, separating honest mistakes from *Weaponising*, and updating **BUMPSCAPES™** in motion. |
 | **Participatory Problem Modelling** *(Offline Fallback)* | Structured approximation using personas, proxy intelligence, historical records, or snapshot data whenever live participant telemetry is unavailable or silenced. | Useful starting hypothesis to map initial structure (`N`, `K`) — never mistaken for live reality, and always retired once real interaction begins. |
 
+**Acute Emergency Mode (3 a.m. Shocks):** When a sudden flood, pandemic, or cyberattack hits, societies cannot wait for multi-week deliberation. Pre-authorised, strictly bounded **incident command** acts immediately to halt acute *Demise* — governed by an **automatic sunset** that hands control straight back to **DEBASE**, **SPARRING**, and **OOSAWID** review once immediate danger stabilises.
+
 With eight standing policy rules in place, **[4.1.4 Integrating With Existing Economic Systems](./414-integrating-with-existing-economic-systems.md)** shows how policymakers and institutions plug **BUMPONOMICS®** directly into today's monetary and capitalist systems without waiting for day-one abolition.
 
 > [!IMPORTANT] Key Points
