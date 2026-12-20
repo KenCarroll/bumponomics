@@ -18,6 +18,7 @@ At the national layer, **BUMPS®** thinking focuses central authority on what on
 * <BumpsIcon name="review" :size="16" /> **Auditing Policy by OOSAWID, Not Intentions:** Judging laws, subsidies, and programmes by verified results (*Outcomes Of a System Are What It Does*). Because officials face electoral and turf incentives (**Buchanan & Tullock**, 1962), sunset clauses must expire automatically unless renewed by explicit vote.
 * <BumpsIcon name="tradeoffs" :size="16" /> **Redrawing Blind Accounting Boundaries:** Using multi-party **TRADE-OFFS** and **+GIVE** viability checks alongside fiscal accounts so unpriced pollution, burnout, and infrastructure decay stop registering as "growth".
 * <BumpsIcon name="boundary" :size="16" /> **Dissolving Perverse Incentives Instead of Layering Red Tape:** Testing whether a chronic national breakdown can be *Dissolved* by fixing a distorted tax, procurement, or regulatory rule before bolting on another permanent bureaucracy.
+* <BumpsIcon name="collaborate" :size="16" /> **Continuous Public Telemetry Over Periodic Party Theatre:** Making public services, tenders, and corroborated **4D** trends visible on an open **Marketplace of Problems** (Chapter 4.2.3) lets citizens participate continuously along a collective **Compass** — shifting formal elections away from routine partisan turnover towards legitimate structural re-organisation whenever national **BUMPSCAPES™** evolve (Chapter 4.2.4).
 
 ---
 

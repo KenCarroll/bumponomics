@@ -15,10 +15,12 @@ To map those systemic outcomes clearly, we can examine them through the **PESTEL
 
 ## Political and Social Shifts: Power in Plain Sight
 
-### <BumpsIcon name="political" :size="18" /> Political — A Shared Landscape of Problems and Consequence
-Politics today is largely organised around partisan competition over ideology, budgets, and short election cycles — where hidden lobbying and unpriced spillovers thrive in the dark.
+### <BumpsIcon name="political" :size="18" /> Political — From Periodic Party Voting to Continuous Civic Action
+Politics today asks citizens to cast one blunt vote every four or five years for a bundled party manifesto — leaving lobbying, tenders, and unpriced spillovers largely opaque between elections.
 
-Under **BUMPONOMICS**, public governance centres on a **socially shared landscape of corroborated problems and their responses**, explicitly surfacing **second- and third-order impacts** across **TRADE-OFFS** before policies are locked in. Visibility alone does not dissolve entrenched power — but paired with collective voice, procurement leverage, and enforceable legal floors, it strips closed-door lobbying of its shadows and forces decisions to answer to verifiable 4D evidence.
+When **BUMPS®** operates at Macro state scale with a visible, accessible, and actionable **Marketplace of Problems**, citizens gain **continuous public telemetry** on public services, tenders, macro trends, and Micro/Meso movements. Politics refocuses directly onto corroborated **4D** problems and a collective **Compass**, surfacing second- and third-order **TRADE-OFFS** before policy locks in.
+
+Rather than waiting years to swap partisan bundles, citizens effectively **"vote" continuously** by contributing perspectives, corroboration, and scrutiny in plain sight (**Hélène Landemore**, *Open Democracy*, 2020). Formal elections shift from routine tribal theatre towards **structural re-organisation** whenever underlying **BUMPSCAPES™** change fundamentally — while preserving constitutional checks and minority protections.
 
 ### <BumpsIcon name="social" :size="18" /> Social — Problems as Visible Social Magnets
 Most people experience organisational and civic power as an opaque game whose real rules are never spoken aloud.
