@@ -17,7 +17,19 @@ Its purpose is straightforward: to explore practical options for a more viable, 
 
 After starting out as an electronics engineering apprentice and spending three decades across systems architecture and pan-European telecom leadership, Ken Carroll underwent major cancer surgery (HIPEC) in Amsterdam in 2010, followed by a year with a stoma, months of treatment, and years of physical and mental recovery. Stepping out of corporate leadership to become a full-time parent to his two young daughters in the Netherlands became the true catalyst for **BUMPS**: trying to steer two children safely through food, sleep, exercise, air quality, mobility, screens, education, and bullying showed how Micro, Meso, and Macro systems collide on every household at once.
 
-While developing the early stages of the platform, Ken also lived through separation, serious depression, and the weight of caring across borders for his elderly mother, aunt, and uncle (including dementia and Alzheimer's) in the UK until their passing. Those lived years — alongside decades of watching corporate silos, KPI theatre, and overlapping industry standards bodies struggle to solve real breakdowns — shaped a single enduring aim: to **"problem-solve problem solving"**, grounding economics in lived **States-of-Beings** rather than abstract spreadsheets.
+While developing the early stages of the platform, Ken also lived through separation, serious depression, and the weight of caring across borders for his elderly mother, aunt, and uncle (including dementia and Alzheimer's) in the UK until their passing. Working deeply on **BUMPS®** changed the way he looked at the world — and seeing how tightly global, institutional, and personal breakdowns interlock contributed to a significant and dangerous depression.
+
+> [!NOTE] A Personal Note on Seeing Too Much at Once — Paul Chefurka's Five Stages of Awareness
+> Discovering **Bodhi Paul Chefurka's** essay on the *Five Stages of Awareness* (19 October 2012, released with unrestricted permission to reproduce) was a turning point — making clear that this experience is neither unusual nor solitary. Chefurka describes five stages as awareness of the unfolding global predicament deepens:
+> 1. **Dead asleep:** assuming there are no fundamental problems, only minor shortcomings fixable by better rules.
+> 2. **Awareness of one fundamental problem:** focusing ardently on a single cause while blind to others.
+> 3. **Awareness of many problems:** growing awareness of complexity alongside anxiety about prioritisation.
+> 4. **Awareness of interconnections:** realising that a "solution" in one domain worsens a problem in another — shifting from isolated problems to an interconnected predicament.
+> 5. **Awareness that the predicament encompasses all of life:** seeing through the naive illusion of a single "Solution" — where despair and depression become a real danger.
+>
+> Chefurka notes two complementary doorways through Stage 5: an **outer path** (local resilience, adaptation, and community building) and an **inner path** (self-awareness, healing oneself, and building a coherent personal context). **BUMPONOMICS®** is written to support both — grounding the outer path in bounded **LUMPS**, **Swarms**, and **+GIVE**, and the inner path in **DEBASE**, personal **Compasses**, and protecting your own **States-of-Beings**. If seeing the interconnected landscape ever feels bleak or overwhelming, please keep a watchful eye on your own wellbeing, talk to someone you trust, and know you are not alone.
+
+Those lived years — alongside decades of watching corporate silos, KPI theatre, and overlapping industry standards bodies struggle to solve real breakdowns — shaped a single enduring aim: to **"problem-solve problem solving"**, grounding economics in lived **States-of-Beings** rather than abstract spreadsheets.
 
 Read more on **[Our Journey at www.bumps.app](https://www.bumps.app/about)**.
 
