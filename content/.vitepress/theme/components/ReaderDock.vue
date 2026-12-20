@@ -1,6 +1,6 @@
 <script setup>
 import { ref, computed, watch, onMounted, onUnmounted, nextTick } from 'vue'
-import { useData, useRoute } from 'vitepress'
+import { useData, useRoute, useRouter } from 'vitepress'
 import { isBookmarked, toggleBookmark } from '../bookmarks.js'
 import { currentUser } from '../firebase.js'
 import { normalizeForSpeech } from '../speechNormalize.js'
@@ -10,6 +10,7 @@ import FeedbackModal from './FeedbackModal.vue'
 const emit = defineEmits(['open-discussions', 'open-chapters'])
 const { theme, page } = useData()
 const route = useRoute()
+const router = useRouter()
 
 // Build ordered flat reading list from Introduction -> sidebar Parts, Conclusion & Next Steps
 const bookPages = computed(() => {
@@ -154,6 +155,22 @@ function handleOutsideClick(e) {
 function handleKeydown(e) {
   if (e.key === 'Escape' && moreOpen.value) {
     moreOpen.value = false
+    return
+  }
+  if (e.metaKey || e.ctrlKey || e.altKey || e.shiftKey) return
+  if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return
+  const tag = e.target?.tagName
+  if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || e.target?.isContentEditable) return
+  if (moreOpen.value || showAuthModal.value || showFeedbackModal.value) return
+  if (typeof document !== 'undefined' && document.querySelector('.left-drawer.open, .right-drawer.open, .VPLocalSearchBox')) {
+    return
+  }
+  if (e.key === 'ArrowLeft' && prevPage.value) {
+    e.preventDefault()
+    router.go(prevPage.value.link)
+  } else if (e.key === 'ArrowRight' && nextPage.value) {
+    e.preventDefault()
+    router.go(nextPage.value.link)
   }
 }
 
@@ -356,17 +373,17 @@ onUnmounted(() => {
           <a
             v-if="prevPage"
             :href="prevPage.link"
-            class="dock-nav-btn"
+            class="dock-nav-btn dock-nav-prev"
             :title="`Previous: ${prevPage.text}`"
             aria-label="Previous chapter"
           >
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <polyline points="15 18 9 12 15 6" />
             </svg>
             <span class="dock-nav-label">Prev</span>
           </a>
-          <span v-else class="dock-nav-btn is-disabled" aria-disabled="true">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <span v-else class="dock-nav-btn dock-nav-prev is-disabled" aria-disabled="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <polyline points="15 18 9 12 15 6" />
             </svg>
             <span class="dock-nav-label">Prev</span>
@@ -374,7 +391,7 @@ onUnmounted(() => {
         </div>
 
         <!-- Center zone: Page indicator · Listen · Overflow (...) menu -->
-        <div class="dock-group dock-center">
+        <div class="dock-group dock-center" :class="{ 'is-audio-active': status !== 'idle' }">
           <button
             v-if="currentIndex >= 0"
             type="button"
@@ -383,7 +400,10 @@ onUnmounted(() => {
             :title="`Chapters · Page ${currentIndex + 1} of ${bookPages.length}`"
             :aria-label="`Open chapters menu, page ${currentIndex + 1} of ${bookPages.length}`"
           >
-            {{ currentIndex + 1 }} <span class="dock-page-sep">/</span> {{ bookPages.length }}
+            <span>{{ currentIndex + 1 }}<span class="dock-page-sep">/</span>{{ bookPages.length }}</span>
+            <svg class="dock-page-chevron" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
           </button>
 
           <template v-if="supported">
@@ -533,18 +553,18 @@ onUnmounted(() => {
           <a
             v-if="nextPage"
             :href="nextPage.link"
-            class="dock-nav-btn"
+            class="dock-nav-btn dock-nav-next"
             :title="`Next: ${nextPage.text}`"
             aria-label="Next chapter"
           >
             <span class="dock-nav-label">Next</span>
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <polyline points="9 18 15 12 9 6" />
             </svg>
           </a>
-          <span v-else class="dock-nav-btn is-disabled" aria-disabled="true">
+          <span v-else class="dock-nav-btn dock-nav-next is-disabled" aria-disabled="true">
             <span class="dock-nav-label">Next</span>
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <polyline points="9 18 15 12 9 6" />
             </svg>
           </span>
@@ -617,22 +637,46 @@ onUnmounted(() => {
 .dock-nav-btn {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 4px;
-  padding: 6px 10px;
-  border-radius: 8px;
+  min-height: 36px;
+  padding: 6px 12px;
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, var(--vp-c-text-1) 16%, transparent);
+  background: var(--vp-c-bg-soft);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
   font-size: 13px;
   font-weight: 600;
   color: var(--vp-c-text-1);
   text-decoration: none;
-  transition: background-color 0.15s, color 0.15s;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s, transform 0.1s;
 }
 
-.dock-nav-btn:hover:not(.is-disabled) {
-  background: var(--vp-c-bg-soft);
+.dock-nav-next:not(.is-disabled) {
+  background: var(--vp-c-brand-soft);
+  border-color: color-mix(in srgb, var(--vp-c-brand-1) 35%, transparent);
   color: var(--vp-c-brand-1);
 }
 
+.dock-nav-btn:hover:not(.is-disabled) {
+  background: var(--vp-c-brand-soft);
+  border-color: color-mix(in srgb, var(--vp-c-brand-1) 45%, transparent);
+  color: var(--vp-c-brand-1);
+}
+
+.dock-nav-btn:active:not(.is-disabled) {
+  transform: scale(0.96);
+}
+
+.dock-nav-btn:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 2px;
+}
+
 .dock-nav-btn.is-disabled {
+  background: transparent;
+  border-color: var(--vp-c-divider);
+  box-shadow: none;
   color: var(--vp-c-text-3);
   opacity: 0.45;
   cursor: default;
@@ -642,28 +686,40 @@ onUnmounted(() => {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  height: 32px;
-  padding: 0 8px;
-  border: none;
-  border-radius: 8px;
-  background: transparent;
+  gap: 4px;
+  height: 34px;
+  padding: 0 10px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 999px;
+  background: var(--vp-c-bg-soft);
   font-size: 12.5px;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
-  color: var(--vp-c-text-2);
+  color: var(--vp-c-text-1);
   white-space: nowrap;
   cursor: pointer;
-  transition: background-color 0.15s, color 0.15s;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s;
 }
 
 .dock-page-btn:hover {
-  background: var(--vp-c-bg-soft);
+  background: var(--vp-c-brand-soft);
+  border-color: color-mix(in srgb, var(--vp-c-brand-1) 35%, transparent);
   color: var(--vp-c-brand-1);
+}
+
+.dock-page-btn:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 2px;
+}
+
+.dock-page-chevron {
+  opacity: 0.65;
+  flex-shrink: 0;
 }
 
 .dock-page-sep {
   color: var(--vp-c-text-3);
-  margin: 0 1px;
+  margin: 0 2px;
 }
 
 .dock-icon-btn {
@@ -819,26 +875,112 @@ onUnmounted(() => {
 }
 
 @media (max-width: 560px) {
+  .reader-dock {
+    min-height: 60px;
+  }
+
   .dock-nav-label,
   .dock-audio-label {
     display: none;
   }
 
   .dock-inner {
-    padding: 0 12px;
+    min-height: 60px;
+    height: auto;
+    padding: 6px max(12px, env(safe-area-inset-right, 0px)) 6px max(12px, env(safe-area-inset-left, 0px));
+    gap: 8px;
   }
 
-  .dock-nav-group {
-    gap: 4px;
-  }
-
-  .dock-tools-group {
+  .dock-center {
     gap: 6px;
   }
 
-  .dock-icon-btn,
+  .dock-center.is-audio-active .dock-page-btn {
+    display: none;
+  }
+
   .dock-nav-btn {
+    min-width: 52px;
+    min-height: 44px;
+    padding: 0 14px;
+    border-radius: 12px;
+    border-width: 1.5px;
+  }
+
+  .dock-nav-btn svg {
+    width: 22px;
+    height: 22px;
+    stroke-width: 2.5;
+  }
+
+  .dock-icon-btn {
+    min-width: 40px;
+    min-height: 40px;
     padding: 6px;
+  }
+
+  .dock-page-btn {
+    min-height: 38px;
+    height: 38px;
+    padding: 0 11px;
+  }
+
+  .dock-rate-btn {
+    min-height: 40px;
+    min-width: 44px;
+    padding: 0 10px;
+    border-radius: 10px;
+    font-size: 13px;
+  }
+
+  .dock-stop-btn svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  .dock-more-menu {
+    position: fixed;
+    bottom: calc(68px + env(safe-area-inset-bottom, 0px));
+    right: max(12px, env(safe-area-inset-right, 0px));
+    left: auto;
+    transform: none;
+    width: 248px;
+    max-width: calc(100vw - 24px);
+    animation: dmPopMobile 0.14s ease-out;
+  }
+
+  .dm-item {
+    min-height: 44px;
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+
+  .dm-social-pill {
+    min-height: 40px;
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+}
+
+@keyframes dmPopMobile {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (pointer: coarse) {
+  .dock-nav-btn {
+    min-width: 48px;
+    min-height: 44px;
+  }
+
+  .dm-item {
+    min-height: 44px;
   }
 }
 </style>
