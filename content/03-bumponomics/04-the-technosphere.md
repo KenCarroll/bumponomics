@@ -63,6 +63,11 @@ When that artificial shell severs our felt belonging to the living world (echoin
 
 With **Factor 1 — Places** (`Situations`, `Local to Global`, and `The Technosphere`) in place, **[3.3 Participants](./33-participants.md)** opens **Factor 2 — Participants**: the living organisms and organisations who experience, steer, and contest these places and Spaces.
 
+<ShareableQuote
+  label="The Technosphere"
+  quote="Today's solutions and systems are tomorrow's liabilities — shifting from rigid systems to evolving Large Living Networks is a precondition for Mutually Assured Progress."
+/>
+
 > [!IMPORTANT] Key Points
 > - Today's physical **Geosphere** and logical **Spaces** are saturated by the **technosphere** (**Haff**, 2013) — human-made solutions, products, and infrastructure whose mass now exceeds all living biomass (**Elhacham et al.**, 2020).
 > - **Today's solutions are tomorrow's liabilities** (**Senge**, 1990; **Tainter**, 1988): rigid artificial systems drain ongoing energy and collapse like a stack of bricks when living networks push back.

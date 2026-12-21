@@ -52,6 +52,11 @@ History is full of progress traps: monoculture farming that boosts short-term yi
 
 By pairing local **Compasses** with multi-party **TRADE-OFFS** and **+GIVE** reviews, a self-improving economy spots `-GIVE` contractions at *Discomfort* or *Disadvantage* — while society still holds the energy to change course. Next, **[4.2.2 Human Sovereignty in an AI Economy](./03-human-sovereignty-in-an-ai-economy.md)** examines how to protect human judgement inside an increasingly automated world.
 
+<ShareableQuote
+  label="GIVE (+GIVE / -GIVE)"
+  quote="GIVE (Gross Increased Variety of Environment) applies across Micro, Meso, and Macro scales — measuring whether our actions expand living options and room to manoeuvre inside hard biophysical limits."
+/>
+
 > [!IMPORTANT] Key Points
 > - **GIVE** (*Gross Increased Variety of Environment*) is a distributed viability check asking whether our actions widen or narrow future living options.
 > - Unlike GDP, **+GIVE** respects hard biophysical ceilings and catches progress traps early at *Discomfort* or *Disadvantage*.

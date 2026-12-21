@@ -43,6 +43,11 @@ Even honest Macro trade-offs remain **falsifiable hypotheses**, never permanent 
 
 Everything in **4.1** (`4.1.1`–`4.1.5`) remains neutral across destinations — general-purpose strategic machinery for any society or enterprise navigating a shifting world. In **[4.2 The Author's Compass](./42-the-authors-compass.md)** (`4.2.1`–`4.2.4`), I step out from behind the neutral instrument to share one transparent long-term heading — and its explicit Macro **TRADE-OFFS** — of my own.
 
+<ShareableQuote
+  label="Strategic Trade-Offs"
+  quote="Strategy is a Macro-level set of TRADE-OFFS — defined as much by what a society or organisation deliberately chooses not to do as by what it pursues."
+/>
+
 > [!IMPORTANT] Key Points
 > - **Strategy is a Macro-level set of TRADE-OFFS** — defined as much by what an organisation or society deliberately chooses *not* to do (**Porter**, 1996) as by what it pursues.
 > - Three structural dilemmas dominate Macro strategy: **cross-scale Micro–Meso–Macro collisions**, **intergenerational time horizons** (**Stern**, 2006), and **unseen portfolio opportunity costs** (**Bastiat**, 1850).

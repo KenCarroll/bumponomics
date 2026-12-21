@@ -31,6 +31,11 @@ Making **Bumpstrata™** visible changes how organisations and societies deal wi
 
 With Places, Participants, Problems, the adaptive engine, and the visual domain all in place, **[3.7.1 Large Living Networks](./337-large-living-networks.md)** shows how living swarms scale across cities, supply chains, and ecosystems — before **[3.8 Decision Making](./37-decision-making.md)** orders the entire framework into action.
 
+<ShareableQuote
+  label="Bumpstrata™"
+  quote="Bumpstrata™ reveals the stacked historical layers of past situations, problems, actions, and leftover solutions beneath any place — showing how yesterday's fixes became today's stuck terrain."
+/>
+
 > [!IMPORTANT] Key Points
 > - **Bumpstrata™** traces the stacked historical layers of situations, problems, actions, and leftover solutions beneath any place.
 > - Like MPEG keyframes and motion vectors over time, it reveals which past "solutions" created today's stuck situations.

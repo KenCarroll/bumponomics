@@ -77,6 +77,11 @@ Multi-party **TRADE-OFFS** also carries real coordination costs (**Ronald Coase*
 
 With both the **SPARRING** loop and honest **TRADE-OFFS** accounting now standing cleanly on their own, **[3.6 Visualising Problems](./36-visualising-problems.md)** translates the entire model into the visual domain — before **[Part IV — Strategy](../04-possible-directions-and-transition/00-part-4-summary.md)** turns to how different actors steer it strategically.
 
+<ShareableQuote
+  label="TRADE-OFFS"
+  quote="TRADE-OFFS weighs five finite inputs (Time, Resources, Attention, Direction, Energy) against four living outcomes (Operating Environment, Future, Fairness, States-of-Beings) — leaving nothing hidden off-ledger."
+/>
+
 > [!IMPORTANT] Key Points
 > - **TRADE-OFFS** keeps money inside *Resources* and weighs five finite inputs (**TRADE**) against four living outcomes (**OFFS**).
 > - Checking four boundaries (*Self, Others, Shared Systems, Living Ecosystems*) stops local gains from hiding unpriced bills on outsiders or nature.

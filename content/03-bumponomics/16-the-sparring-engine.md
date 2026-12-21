@@ -45,7 +45,7 @@ Pause for a moment and look back at the book you have been reading.
 
 Every chapter you walked through so far in Part III — from Conditions for Progress, Situations, Local to Global, and the Technosphere to **States-of-Beings**, **DEBASE**, **Compasses**, **Swarms**, **WHO'S R-ARSED**, the **4Ds**, **Proof-of-Problem**, and **Forming Problems** — quietly ran a **micro SPARRING session**: opening inside a real situation, surfacing the problem, introducing a response, and weighing the result.
 
-Zoom out one level further, and **this entire book is itself one Macro SPARRING session**: Part I established our shared **Situation**; Part II examined today's economic system as the existing **Action** and its **Results**; Part III introduces **BUMPONOMICS®** as a new **Action**; Part IV weighs its hypothesised **Results & Review** openly; and Part V puts the loop into live **Iteration** across scales.
+Zoom out one level further, and **this entire book is itself one Macro SPARRING session**. Part I established our shared **Situation**, while Part II examined today's economic system as the existing **Action** and its **Results**. Part III introduces **BUMPONOMICS®** as a new **Action**; Part IV weighs its hypothesised **Results & Review** openly; and Part V puts the loop into live **Iteration** across scales.
 
 > [!NOTE] From the Author — Tacking Like a Sailor
 > **BUMPS®** and **BUMPONOMICS®** are built the same way. Set a **Compass** bearing. Use your **4Ds** to check the path. Because new bumps keep emerging across a dynamic landscape, you tack like a sailor — running **Micro SPARRING** manoeuvres that expand **+GIVE** and compound into the wider **Macro SPARRING** movement *(see **[About](/about)**)*.
@@ -70,6 +70,11 @@ Five practical rules prevent **SPARRING** from turning into busywork or blind op
 5. **Drawing Creative Moves From the Biosphere and Structured Toolkits:** Rather than inventing every *Action* or *Evolve* move from scratch, participants can treat Earth's 4.2-billion-year **Biosphere** as a tested library of evolutionary progress routes — copying nature's proven patterns (**Biomimicry**, **Janine Benyus**, 1997) alongside structured reframing methods such as **TRIZ** (**Genrich Altshuller**, 1946) and **SCAMPER** (**Bob Eberle**, 1971, from **Alex Osborn**, 1953: *Substitute, Combine, Adapt, Modify, Put to another use, Eliminate, Reverse*).
 
 Yet every move inside a SPARRING loop spends finite energy and shifts real consequences across people and nature. **[3.5.2 TRADE-OFFS](./17-trade-offs.md)** introduces the multi-party ledger that makes those real costs visible before action is taken.
+
+<ShareableQuote
+  label="The SPARRING Engine"
+  quote="SPARRING — Situations, Problems, Actions, Results, Review, Iterate until Negligible Gains — turns observed human adaptation into a falsifiable, self-correcting loop with an honest stopping rule."
+/>
 
 > [!IMPORTANT] Key Points
 > - **SPARRING** turns observed human adaptation into a shared, self-improving operating loop.

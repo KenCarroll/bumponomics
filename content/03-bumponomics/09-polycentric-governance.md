@@ -80,6 +80,11 @@ Three safeguards hold overlapping Spaces together: **auditable blocking guardrai
 
 Yet organising into Swarms only endures when the underlying incentives reward trust over short-term betrayal. **[3.3.6 Game Theory](./336-game-theory.md)** examines how repeated and infinite games reshape human and animal behaviour to keep relationships alive.
 
+<ShareableQuote
+  label="WHO'S R-ARSED"
+  quote="WHO'S R-ARSED exposes relational power around any problem — who is Weaponising, Hindering, Orchestrating, or Suffering/Solving, and whether they Revolve, Absolve, Resolve, Solve, Evolve, or Dissolve it."
+/>
+
 > [!IMPORTANT] Key Points
 > - Human social cognition scales naturally around trust-based groups (**Dunbar**, 1992), where **Swarms** emerge from participant relationships around live problems rather than static org charts.
 > - **Power** is relational — mapped without caricature through **WHO'S R-ARSED** (*Weaponising, Hindering, Orchestrating, Suffering/Solving* and six strategic responses).

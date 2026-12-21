@@ -58,6 +58,11 @@ Putting **LLMs inside LLNs** — never the reverse — turns digital intelligenc
 
 With **Places**, **Participants**, **Problems**, **SPARRING**, **Visualising Problems**, and the **Living–Artificial Intelligence Bridge** now established, **[3.8 Decision Making](./37-decision-making.md)** closes Part III by putting every piece into one ordered **Decision-Making Ladder of Consequences**.
 
+<ShareableQuote
+  label="HI over AI"
+  quote="Human Intelligence (HI) over AI: analytical AI accelerates pattern sensing and archival scans, while living humans hold sole sovereignty over Proof-of-Problem, values, and final attestations."
+/>
+
 > [!IMPORTANT] Key Points
 > - **Second-Hand vs. First-Hand Intelligence:** **LLMs** train on the *works of humans* to answer human questions; **Large Living Networks (LLNs)** train directly on the biosphere and geosphere, sensing physical, biological, and unmeasured signals beyond text and images.
 > - **The Asymmetric Bridge:** AI contributes archive speed, cross-scale clustering, and bounded **LUMPS** execution; the LLN supplies fresh corroborated **4D** reality, **Compasses**, and **OOSAWID** feedback that prevent synthetic drift and model collapse (**Shumailov et al.**, 2024).

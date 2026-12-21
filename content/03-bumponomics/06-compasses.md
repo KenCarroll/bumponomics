@@ -49,6 +49,11 @@ Just like double-entry accounting or cartography, BUMPS® does not dictate where
 
 Yet individual agency rarely operates alone — humans survive, contest power, and act at scale inside groups. **[3.3.5 Ways of Organising](./09-polycentric-governance.md)** examines how relationships between participants produce emergent swarms, social power dynamics, and polycentric coordination across scales.
 
+<ShareableQuote
+  label="Compasses"
+  quote="A Compass sets Direction, Anti-Direction, and Non-Negotiable Boundaries — letting participants tack like a sailor across shifting landscapes without getting blown off course."
+/>
+
 > [!IMPORTANT] Key Points
 > - A **Compass** (*Direction, Anti-Direction, Non-Negotiable Boundaries*) enables coherent navigation under uncertainty without rigid five-year plans.
 > - Because every participant authors their own Compass, **BUMPS® is a neutral framework** — usable across very different goals and worldviews.

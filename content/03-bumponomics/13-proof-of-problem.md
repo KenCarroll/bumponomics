@@ -40,6 +40,11 @@ Two practical guardrails keep corroboration from either stifling discovery or be
 
 Once a breakdown is corroborated, the way participants **form, name, and bound** it determines whether people unite around shared evidence or fracture into blame. That brings us to **[3.4.4 Forming Problems](./344-forming-problems.md)**.
 
+<ShareableQuote
+  label="Proof-of-Problem"
+  quote="Proof-of-Problem requires corroborated, multi-perspective evidence of real 4D harm before committing scarce collective energy — effortless for those suffering most, stricter for well-funded claimants."
+/>
+
 > [!IMPORTANT] Key Points
 > - **Proof-of-Problem** requires observable reality and multi-party corroboration, stopping unilateral lobbying and severity inflation.
 > - **Asymmetric friction** keeps reporting effortless for those suffering most while pairing escalation with funding-source disclosure and random independent audits.

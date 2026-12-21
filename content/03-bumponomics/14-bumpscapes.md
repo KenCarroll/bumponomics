@@ -60,6 +60,11 @@ Institutional silos and artificial **Problem Moats** act as those exact dividers
 
 A **BUMPSCAPE™** shows how problems connect across *space* right now. **[3.6.3 Problem Strata](./15-bumpstrata.md)** addresses the complementary visual dimension across *time* and stacked layers: **how yesterday's leftover "solutions" pile up beneath today's stuck situations.**
 
+<ShareableQuote
+  label="BUMPSCAPES™"
+  quote="BUMPSCAPES™ turn invisible economic and organisational friction into shared topographic terrain — making connected bumps, HUMPS, and trade-offs visible to everyone standing on the landscape."
+/>
+
 > [!IMPORTANT] Key Points
 > - **BUMPSCAPES™** visualise connected, corroborated problems as a dynamic landscape — optionally scoped by physical places, logical Spaces, organisations, or shared issues.
 > - Seeing the shared topography bridges siloed disciplines without erasing specialist or local knowledge.

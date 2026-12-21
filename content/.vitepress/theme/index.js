@@ -14,6 +14,7 @@ import MermaidDiagram from './components/MermaidDiagram.vue'
 import ContactCards from './components/ContactCards.vue'
 import BumpsIcon from './components/BumpsIcon.vue'
 import DynamicLandscape from './components/DynamicLandscape.vue'
+import ShareableQuote from './components/ShareableQuote.vue'
 import './style.css'
 
 export default {
@@ -34,5 +35,6 @@ export default {
     app.component('ContactCards', ContactCards)
     app.component('BumpsIcon', BumpsIcon)
     app.component('DynamicLandscape', DynamicLandscape)
+    app.component('ShareableQuote', ShareableQuote)
   }
 }

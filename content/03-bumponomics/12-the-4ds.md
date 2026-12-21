@@ -42,6 +42,11 @@ Keeping **the 4Ds** strictly a strain scale is deliberate. Real **BUMPS®** prob
 
 Yet any severity scale invites gaming: **what stops every loud faction from claiming its own discomfort is an 8× emergency?** **[3.4.3 Proof-of-Problem](./13-proof-of-problem.md)** answers that exact problem.
 
+<ShareableQuote
+  label="The 4Ds"
+  quote="The 4Ds — Discomfort, Disadvantage, Dysfunction, and Demise — are the practical rule of thumb for what actually drives human and economic action."
+/>
+
 > [!IMPORTANT] Key Points
 > - Frontline reality is structurally invisible from the top (**Yoshida**, 1989), while uncalibrated noise drowns out real breakdowns.
 > - **The 4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*) form a pure strain scale for **mission-critical** breakdowns — keeping positive flourishing in **States-of-Beings+** and **+GIVE** rather than muddying the filter with optional wants.

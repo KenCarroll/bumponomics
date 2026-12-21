@@ -57,6 +57,11 @@ Remove any one of the three factors and the conditions for real progress collaps
 
 The rest of **Part III** unpacks each factor of the heuristic one branch at a time — starting with **[3.2 Places](./32-places.md)**.
 
+<ShareableQuote
+  label="Theory of Progress"
+  quote="Micro actions leading to Macro movements that produce a Gross Increased Variety of the operating environment (+GIVE) — increasing opportunities based on Mutually Assured Progress."
+/>
+
 > [!IMPORTANT] Key Points
 > - **Change** alone can produce negative outcomes that degrade living States-of-Beings; **Progress** is change with direction and purpose, driven by real problems, micro-to-macro flocking (**Reynolds**, 1987), and shared meaningful problems (**Sherif**, 1961).
 > - **Conditions for Progress** — `Progress(±) = f(Places, Participants, Problems)` — anchors economic progress in real physical and logical places, living participants (**Organisms and Organisations**), and real problems.

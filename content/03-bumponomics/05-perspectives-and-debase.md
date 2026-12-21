@@ -63,6 +63,11 @@ Six practical guardrails keep **DEBASE** grounded:
 
 Once participants can see *how* others make sense of a situation, the next question is **how each participant exercises agency and purpose to steer**. That brings us to **[3.3.4 Agency](./06-compasses.md)**.
 
+<ShareableQuote
+  label="DEBASE"
+  quote="DEBASE: Detach from your own base and Explore (a 360-degree spin around the situation) to understand other participants' Behaviours, Attitudes, Senses, and Experiences & Expectations."
+/>
+
 > [!IMPORTANT] Key Points
 > - Different **Participants** standing around the same situation hold genuinely different **Perspectives** — including *"I see no problem"*.
 > - Comparing perspectives surfaces three concrete signals: *same for me*, *different for me*, and *new for me*.
