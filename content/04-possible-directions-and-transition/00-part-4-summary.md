@@ -10,7 +10,7 @@ title: "Part IV — Strategy"
 
 Part III introduced **BUMPS®** and **BUMPONOMICS®** as a **neutral operating framework**. At its core, **BUMPONOMICS®** is **a Strategy for Survival Based on Problem-Transforming Societies** — a disciplined way of deciding **what you want to achieve** and **how you are going to get there** inside a living, shifting world.
 
-Part IV connects **Strategy** directly to **Direction**. It opens by showing why BUMPONOMICS® applies regardless of where you choose to point it (`4.1`), before turning to the decisive question — **what future do we want, and how do we get there?** — and transparently tracing **the author's own strategic Compass** across **+GIVE**, **Human Sovereignty over AI**, **Future Horizons**, and **Societal Implications** (`4.2`).
+Part IV connects **Strategy** directly to **Direction** and **Macro-level TRADE-OFFS**. Because **Strategy is fundamentally a Macro-level set of TRADE-OFFS** — committing finite *Time, Resources, Attention, Direction, and Energy* towards chosen living outcomes while explicitly refusing others — Part IV opens by showing why BUMPONOMICS® works regardless of where you point it (`4.1`), before transparently tracing **the author's own strategic Compass** across **+GIVE**, **Human Sovereignty over AI**, **Future Horizons**, and **Societal Implications** (`4.2`).
 
 ---
 

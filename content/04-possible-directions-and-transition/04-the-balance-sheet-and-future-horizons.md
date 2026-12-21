@@ -5,7 +5,7 @@ title: "4.2.3 Future Horizons"
 
 # 4.2.3 Future Horizons
 
-Any honest economic framework tests its own weak spots. Shifting away from narrow transaction growth towards a self-correcting, viability-aligned economy is neither painless nor automatic. It demands realistic answers on pensions, capital markets, public budgets, and political survival.
+Any honest economic framework tests its own weak spots. Shifting away from narrow transaction growth towards a self-correcting, viability-aligned economy is neither painless nor automatic. It is a **Macro-level set of TRADE-OFFS** that demands realistic answers on pensions, capital markets, public budgets, and political survival.
 
 ---
 

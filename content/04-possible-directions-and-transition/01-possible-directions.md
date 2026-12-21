@@ -13,7 +13,9 @@ Decades of strategy research point to the same underlying mechanics:
 * **Emergent Adaptation Over Frozen Plans:** **Henry Mintzberg** (*The Rise and Fall of Strategic Planning*, 1994) showed that in shifting environments, viable strategy emerges through disciplined learning rather than rigid five-year binders.
 * **Clear Choices:** **A.G. Lafley and Roger Martin** (*Playing to Win*, 2013) framed strategy as an integrated set of choices about *where to play* and *how to win*.
 
-Look back at Part III through that lens. **BUMPONOMICS® and BUMPS® thinking are fundamentally a Strategy engine:** naming real **Situations** and **Problems** (*diagnosis*), authoring a **Compass** (*guiding policy and what not to do*), running **SPARRING** (*emergent coherent action*), and weighing **TRADE-OFFS** (*explicit choices*).
+Look back at Part III through that lens. **BUMPONOMICS® and BUMPS® thinking are fundamentally a Strategy engine:** naming real **Situations** and **Problems** (*diagnosis*), authoring a **Compass** (*guiding policy and what not to do*), running **SPARRING** (*emergent coherent action*), and making **Macro-level TRADE-OFFS** explicit.
+
+In practice, **Strategy is a Macro-level set of TRADE-OFFS** (Chapter 3.5.2). Every strategic bearing commits finite **T**ime, **R**esources, **A**ttention, **D**irection, and **E**nergy to one path — while deliberately refusing other paths — and forces an honest accounting of how those choices reshape the **O**perating Environment, the **F**uture, **F**airness, and lived **S**tates-of-Beings.
 
 ---
 
