@@ -11,7 +11,7 @@ import { currentUser, initFirebase } from './firebase.js'
 import { initBookmarks, syncBookmarksWithUser } from './bookmarks.js'
 
 const { Layout } = DefaultTheme
-const { theme } = useData()
+const { theme, isDark } = useData()
 const route = useRoute()
 const isDrawerOpen = ref(false)
 const isRightDrawerOpen = ref(false)
@@ -24,6 +24,20 @@ const showReaderDock = computed(() => {
 
 function toggleDrawer() {
   isDrawerOpen.value = !isDrawerOpen.value
+}
+
+function openSignInFromDrawer() {
+  isDrawerOpen.value = false
+  if (typeof window !== 'undefined') {
+    window.dispatchEvent(new CustomEvent('open-auth-modal'))
+  }
+}
+
+function toggleDrawerTheme() {
+  isDark.value = !isDark.value
+  if (typeof document !== 'undefined') {
+    document.documentElement.classList.toggle('dark', isDark.value)
+  }
 }
 
 function openDrawer() {
@@ -250,15 +264,35 @@ function hasActiveChild(items) {
       
       <!-- Quiet Navigation Footer -->
       <div class="drawer-footer">
-        <a href="/about" @click="toggleDrawer" class="drawer-footer-link" :class="{ 'is-active': isActive('/about') }">
-          About
-        </a>
-        <a href="/changelog" @click="toggleDrawer" class="drawer-footer-link" :class="{ 'is-active': isActive('/changelog') }">
-          Change Log
-        </a>
-        <a href="/connect" @click="toggleDrawer" class="drawer-footer-link" :class="{ 'is-active': isActive('/connect') }">
-          Contact
-        </a>
+        <div class="drawer-footer-links">
+          <a href="/about" @click="toggleDrawer" class="drawer-footer-link" :class="{ 'is-active': isActive('/about') }">
+            About
+          </a>
+          <a href="/changelog" @click="toggleDrawer" class="drawer-footer-link" :class="{ 'is-active': isActive('/changelog') }">
+            Change Log
+          </a>
+          <a href="/connect" @click="toggleDrawer" class="drawer-footer-link" :class="{ 'is-active': isActive('/connect') }">
+            Contact
+          </a>
+        </div>
+        <div class="drawer-footer-utils">
+          <button
+            v-if="!currentUser"
+            type="button"
+            class="drawer-util-btn"
+            @click="openSignInFromDrawer"
+          >
+            Sign in
+          </button>
+          <button
+            type="button"
+            class="drawer-util-btn"
+            @click="toggleDrawerTheme"
+            :aria-label="isDark ? 'Switch to light mode' : 'Switch to dark mode'"
+          >
+            {{ isDark ? 'Light mode' : 'Dark mode' }}
+          </button>
+        </div>
       </div>
     </div>
   </Teleport>
@@ -729,6 +763,42 @@ details[open] .nested-summary::before {
 .drawer-footer-link:hover,
 .drawer-footer-link.is-active {
   color: var(--vp-c-brand);
+}
+
+.drawer-footer {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+}
+
+.drawer-footer-links {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.drawer-footer-utils {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.drawer-util-btn {
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-2);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s, background-color 0.15s;
+}
+
+.drawer-util-btn:hover {
+  border-color: var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1);
+  background: var(--vp-c-brand-soft);
 }
 
 /* ====================================

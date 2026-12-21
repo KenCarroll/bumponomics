@@ -63,28 +63,34 @@ function handleKeydown(e) {
   }
 }
 
+function handleOpenAuthEvent() {
+  openAuthModal()
+}
+
 onMounted(() => {
   document.addEventListener('keydown', handleKeydown)
+  window.addEventListener('open-auth-modal', handleOpenAuthEvent)
 })
 
 onUnmounted(() => {
   document.removeEventListener('keydown', handleKeydown)
+  window.removeEventListener('open-auth-modal', handleOpenAuthEvent)
 })
 </script>
 
 <template>
-  <div ref="wrapperRef" class="user-auth-wrapper">
+  <div ref="wrapperRef" class="user-auth-wrapper" :class="{ 'is-empty': !currentUser }">
     <button
+      v-if="currentUser"
       type="button"
       class="auth-trigger-btn"
       @click.stop="handleTriggerClick"
-      :aria-expanded="currentUser ? showMenu : showAuthModal"
-      :aria-haspopup="currentUser ? 'menu' : 'dialog'"
-      :title="currentUser ? (currentUser.displayName || 'Account menu') : 'Sign in to BUMPONOMICS®'"
-      :aria-label="currentUser ? 'Account menu' : 'Sign in to BUMPONOMICS'"
+      :aria-expanded="showMenu"
+      aria-haspopup="menu"
+      :title="currentUser.displayName || 'Account menu'"
+      aria-label="Account menu"
     >
-      <div v-if="authLoading" class="avatar-skeleton"></div>
-      <div v-else-if="currentUser" class="user-avatar-badge">
+      <div class="user-avatar-badge">
         <img
           v-if="currentUser.photoURL"
           :src="currentUser.photoURL"
@@ -95,13 +101,6 @@ onUnmounted(() => {
           {{ (currentUser.displayName || currentUser.email || 'U')[0].toUpperCase() }}
         </div>
         <span class="online-indicator"></span>
-      </div>
-      <div v-else class="signin-pill">
-        <svg class="account-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
-          <circle cx="12" cy="7" r="4"/>
-        </svg>
-        <span class="signin-label">Sign in</span>
       </div>
     </button>
 
@@ -215,6 +214,10 @@ onUnmounted(() => {
   display: inline-flex;
   align-items: center;
   margin-right: 8px;
+}
+
+.user-auth-wrapper.is-empty {
+  margin-right: 0;
 }
 
 .auth-trigger-btn {
