@@ -260,6 +260,45 @@ function hasActiveChild(items) {
             </a>
           </div>
         </template>
+
+        <div class="drawer-section-label">Reference &amp; Guides</div>
+
+        <details
+          class="drawer-group"
+          :open="['/glossary', '/playbook', '/key-takeaways', '/principles', '/scenarios', '/foundations'].some(p => isActive(p))"
+        >
+          <summary
+            class="drawer-main-summary"
+            :class="{ 'has-active-child': ['/glossary', '/playbook', '/key-takeaways', '/principles', '/scenarios', '/foundations'].some(p => isActive(p)) }"
+          >
+            <span class="group-title">Quick Reference</span>
+          </summary>
+          <ul class="drawer-main-ul">
+            <li><a href="/glossary" :class="{ 'is-active': isActive('/glossary') }" @click="toggleDrawer">Glossary of Terms</a></li>
+            <li><a href="/playbook" :class="{ 'is-active': isActive('/playbook') }" @click="toggleDrawer">Playbook (1 Page)</a></li>
+            <li><a href="/key-takeaways" :class="{ 'is-active': isActive('/key-takeaways') }" @click="toggleDrawer">Key Points</a></li>
+            <li><a href="/principles" :class="{ 'is-active': isActive('/principles') }" @click="toggleDrawer">Principles &amp; Constraints</a></li>
+            <li><a href="/scenarios" :class="{ 'is-active': isActive('/scenarios') }" @click="toggleDrawer">Illustrative Scenarios</a></li>
+            <li><a href="/foundations" :class="{ 'is-active': isActive('/foundations') }" @click="toggleDrawer">Intellectual Foundations</a></li>
+          </ul>
+        </details>
+
+        <details
+          class="drawer-group"
+          :open="['/for-individuals', '/for-business-leaders', '/for-policymakers'].some(p => isActive(p))"
+        >
+          <summary
+            class="drawer-main-summary"
+            :class="{ 'has-active-child': ['/for-individuals', '/for-business-leaders', '/for-policymakers'].some(p => isActive(p)) }"
+          >
+            <span class="group-title">Reader Guides</span>
+          </summary>
+          <ul class="drawer-main-ul">
+            <li><a href="/for-individuals" :class="{ 'is-active': isActive('/for-individuals') }" @click="toggleDrawer">For Individuals (Micro)</a></li>
+            <li><a href="/for-business-leaders" :class="{ 'is-active': isActive('/for-business-leaders') }" @click="toggleDrawer">For Business Leaders (Meso)</a></li>
+            <li><a href="/for-policymakers" :class="{ 'is-active': isActive('/for-policymakers') }" @click="toggleDrawer">For Policymakers (Macro)</a></li>
+          </ul>
+        </details>
       </div>
       
       <!-- Quiet Navigation Footer -->

@@ -134,3 +134,14 @@ title: "Table of Contents"
 * **[Falsifying BUMPONOMICS®](./next-steps/04-falsification.md):** Turning **Karl Popper's** falsifiability standard and **Proof-of-Problem** directly onto **BUMPONOMICS®** and **BUMPS®** thinking itself.
 * **[Future Research: Patterns in Problems](./next-steps/05-future-research.md):** Exploring mathematical patterns in problem landscapes, whether the next problem is uncovered or created, and the **Bumpivores** cultural frontier (children's animation & identity beyond *"entrepreneur"*).
 * **[Flagship Projects: Open Public Problems and Historical Bumpstrata](./next-steps/06-flagship-projects.md):** Two public-interest initiatives on **[the BUMPS® Platform](https://www.bumps.app)** — the **Open Public Problems Initiative** (making the world's public problems visible, accessible, and actionable at scale) and the AI-assisted **Historical Bumpstrata Dig** (excavating the historical problem layers beneath modern civilisation).
+
+---
+
+### <BumpsIcon name="review" :size="20" /> Reference & Guides
+* **[Glossary of Terms](./glossary.md):** Plain-English definitions of core **BUMPONOMICS®** and **BUMPS®** terms with direct chapter links.
+* **[The Playbook on One Page](./playbook.md):** The entire **BUMPONOMICS®** method distilled into one actionable reference sheet.
+* **[Key Points — The Book at a Glance](./key-takeaways.md):** Chapter-by-chapter takeaways across all five parts.
+* **[Principles & Constraints](./principles.md):** Core operating guardrails and heuristics.
+* **[Illustrative Scenarios](./scenarios.md):** Stress-testing **BUMPONOMICS®** against tough real-world scenarios.
+* **[Intellectual Foundations](./foundations.md):** Nine foundational disciplines and thinkers behind the framework.
+* **Reader Guides:** [For Individuals (Micro)](./for-individuals.md) · [For Business Leaders (Meso)](./for-business-leaders.md) · [For Policymakers (Macro)](./for-policymakers.md)
