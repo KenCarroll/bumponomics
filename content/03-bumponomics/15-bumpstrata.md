@@ -24,7 +24,7 @@ Think of it like **MPEG motion video** rendered as **vertical 3D planes over tim
   <figcaption><strong>Bumpstrata™:</strong> vertical layers of time showing how yesterday's leftover solutions deform today's problem landscape.</figcaption>
 </figure>
 
-Making **Bumpstrata™** visible changes how organisations and societies deal with legacy baggage:
+Making **Bumpstrata™** visible changes how organisations and societies deal with legacy baggage — directly answering why **today's solutions become tomorrow's liabilities** (Chapter 3.2.3). When stacked fixes drain finite energy against thermodynamics and shifting reality, brittle foundations eventually collapse like a stack of bricks; exposing those strata lets living networks **evolve** rather than pile new static solutions onto failing layers:
 1. **Revealing obsolete solutions:** When the original problem behind a rule, department, or policy has long since vanished, its stratum makes that obsolescence unmistakable.
 2. **Preventing repeated dead ends:** Teams stop re-launching the exact same failed "reform" every five years once the prior stratum shows what happened last time.
 3. **Human-scrutinised history:** Inside **[the BUMPS® Platform](https://www.bumps.app)**, paired with quarantined AI historical analysis, communities and researchers can generate **hypothesised causal SPARRING loops across human historical journeys** — always subject to living human and empirical scrutiny.
