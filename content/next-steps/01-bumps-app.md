@@ -29,7 +29,7 @@ In noisy modern economies, early warning signs are usually scattered across emai
 
 ## One Optional Expression Without Lock-In
 
-A core guardrail of **BUMPONOMICS®** is that no single company or software tool should ever hold a monopoly over problem transformation. **[The BUMPS® Platform](https://www.bumps.app)** is never mandatory, supports portable open exports, and applies **BUMPONOMICS®** recursively to its own governance.
+A core guardrail of **BUMPONOMICS®** is that no single company or software tool should ever hold a monopoly over problem transformation. **[The BUMPS® Platform](https://www.bumps.app)** is never mandatory, supports portable open exports, and applies **BUMPONOMICS®** recursively to its own governance. It also powers the public-interest **[Open Public Problems Initiative](./06-flagship-projects.md#the-open-public-problems-initiative)** — making the world's shared public problems visible, accessible, and actionable at scale.
 
 <div class="next-cta">
 <a class="next-btn next-btn-primary" href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">Explore bumps.app ↗</a>

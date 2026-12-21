@@ -14,7 +14,7 @@ Everything in **BUMPONOMICS®** — usable in a household, a boardroom, a counci
 ## 1. See & Sense *(Places & Participants)*
 * **Draw the Space (`3.2.1`–`3.2.2`):** Bound the real physical place or logical **Space** at its natural home scale — naming the live **Situation**, **Trends**, **Events**, and concrete **Parts** (including leftover **Technosphere** clutter).
 * **Map Living Stakes (`3.3.1`–`3.3.2`):** Check real **States-of-Beings**, finite energy, and mental bandwidth before asking anyone to do more.
-* **Step Off Your Base — DEBASE (`3.3.3`):** **D**etach from your own lens and observe others' **B**ehaviours, **A**ttitudes, **S**enses, and **E**xperiences/Expectations (*same for me · different for me · new for me*).
+* **Step Off Your Base — DEBASE (`3.3.3`):** **D**etach from your own lens and **E**xplore (a 360-degree spin around the situation and **BUMPSCAPE™**) to understand others' **B**ehaviours, **A**ttitudes, **S**enses, and **E**xperiences/Expectations (*same for me · different for me · new for me*).
 * **Map Relational Power — WHO'S R-ARSED (`3.3.5`):** Identify who is **W**eaponising, **H**indering, **O**rchestrating, or **S**uffering — and how they are responding (**R**evolve, **A**bsolve, **R**esolve, **S**olve, **E**volve, **D**issolve).
 
 ## 2. Qualify & Form *(Problems)*

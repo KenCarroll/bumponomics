@@ -35,15 +35,16 @@ Standing around a shared problem immediately invites the full **`5W+H`** inquiry
 ### Stepping Off Your Own Base: DEBASE
 
 <figure class="editorial-figure">
-  <img src="/images/debase-detach-vantage.jpg" alt="Editorial illustration titled DEBASE: Stepping Off Your Own Base showing a dotted arc rising from Your Base on a shared topographic landscape to an elevated observer seeing the wider pattern of Other Participants & Parts." loading="lazy" />
-  <figcaption><strong>Stepping Off Your Own Base (DEBASE):</strong> detaching from a single fixed vantage point and moving above the terrain reveals how other participants, parts, and pressures fit together.</figcaption>
+  <img src="/images/debase-detach-vantage.jpg" alt="Editorial illustration titled DEBASE: Stepping Off Your Own Base showing a dotted arc labelled D — Detach rising from Your Base, a full 360-degree royal-blue dashed orbital loop labelled E — Explore (360° Spin) circling the topographic island, and the four BASE factors (B — Behaviours, A — Attitudes, S — Senses, E — Experiences & Expectations) beside the observer viewing Other Participants & Parts." loading="lazy" />
+  <figcaption><strong>Stepping Off Your Own Base (DEBASE):</strong> detaching (<strong>D</strong>) from a single fixed vantage point and doing a 360-degree spin (<strong>E</strong>) around the terrain reveals other participants' <strong>B</strong>ehaviours, <strong>A</strong>ttitudes, <strong>S</strong>enses, and <strong>E</strong>xperiences &amp; Expectations.</figcaption>
 </figure>
 
-When participants see the same situation differently, **DEBASE** offers a calm, two-stage discipline — stepping down off your own base (**DE**) to understand the human **BASE** of the other person:
+When participants see the same situation differently, **DEBASE** offers a calm discipline — **D**etaching from your own base and **E**xploring the full terrain to understand the human **BASE** of the other people involved:
 
-* **DE — Detach:** Step back from your own assumptions and recognise your view is only one lens — the developmental leap psychologist **Robert Kegan** (*In Over Our Heads*, 1994) identified as essential for navigating modern complexity without being trapped inside a single perspective.
+* **D — Detach:** Step off your own base and assumptions, recognising your view is only one lens — the developmental leap psychologist **Robert Kegan** (*In Over Our Heads*, 1994) identified as essential for navigating modern complexity without being trapped inside a single perspective.
+* **E — Explore:** Do a **360-degree spin** around the situation, the bump, and the wider **BUMPSCAPE™** — moving around to explore the other participants' **BASE** factors from every angle:
 * **B — Behaviours:** Observe what the other person actually does, not only what they say.
-* **A — Attitudes:** Explore what they think, believe, feel, and value.
+* **A — Attitudes:** Notice what they think, believe, feel, and value.
 * **S — Senses:** Recognise how they physically sense and process the world (including real sensory or processing differences).
 * **E — Experiences & Expectations:** Understand where they have come from and what they expect next.
 

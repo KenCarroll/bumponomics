@@ -43,7 +43,7 @@ Two future explorations sit on this cultural horizon:
 * **An Animated Series for Kids:** Introducing problem-transforming thinking, curiosity, **DEBASE**, and collaboration to young minds early — before industrial schooling trains them to see problems as failure or stigma.
 * **An Identity Evolution Beyond *"Entrepreneur"*:** Offering a positive civic and economic identity for people who spot consequential problems, rally a temporary swarm, evolve the obstacle into a lasting enabler (`+GIVE`), and move on cleanly — rather than building perpetual entities to preserve recurring symptoms.
 
-Share research or creative collaboration ideas via **[the BUMPS® Platform](https://www.bumps.app)** or the **[Contact](/connect)** page.
+Share research or creative collaboration ideas via **[the BUMPS® Platform](https://www.bumps.app)** or the **[Contact](/connect)** page. Alongside this frontier, **[Flagship Projects](./06-flagship-projects.md)** outlines two concrete public initiatives — the **Open Public Problems Initiative** and the AI-assisted **[Historical Bumpstrata Dig](./06-flagship-projects.md#the-historical-bumpstrata-dig)** excavating the problem layers beneath modern civilisation.
 
 > [!IMPORTANT] Key Points
 > - Future **BUMPONOMICS®** research explores whether mathematical and structural patterns repeat across real-world **BUMPSCAPES™** and **Bumpstrata™**.
