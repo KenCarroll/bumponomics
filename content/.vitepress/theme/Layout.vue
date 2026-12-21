@@ -6,6 +6,7 @@ import ReloadPrompt from './components/ReloadPrompt.vue'
 import UserAuthButton from './components/UserAuthButton.vue'
 import RightReaderDrawer from './components/RightReaderDrawer.vue'
 import ReaderDock from './components/ReaderDock.vue'
+import HomeShareButton from './components/HomeShareButton.vue'
 import { currentUser, initFirebase } from './firebase.js'
 import { initBookmarks, syncBookmarksWithUser } from './bookmarks.js'
 
@@ -161,6 +162,7 @@ function hasActiveChild(items) {
             <line x1="12" y1="8" x2="12.01" y2="8" />
           </svg>
         </a>
+        <HomeShareButton />
       </div>
     </template>
     <template #layout-bottom>
@@ -351,8 +353,10 @@ function hasActiveChild(items) {
 
 .hero-edition-bar {
   display: inline-flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 7px;
+  justify-content: center;
+  gap: 8px;
   margin-top: 14px;
   font-size: 12.5px;
   font-weight: 500;

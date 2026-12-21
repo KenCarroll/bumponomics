@@ -17,6 +17,14 @@ function toggleMenu() {
   showMenu.value = !showMenu.value
 }
 
+function handleTriggerClick() {
+  if (currentUser.value) {
+    toggleMenu()
+  } else {
+    openAuthModal()
+  }
+}
+
 function closeMenu() {
   showMenu.value = false
 }
@@ -69,11 +77,11 @@ onUnmounted(() => {
     <button
       type="button"
       class="auth-trigger-btn"
-      @click.stop="toggleMenu"
-      :aria-expanded="showMenu"
-      aria-haspopup="menu"
-      :title="currentUser ? (currentUser.displayName || 'Account menu') : 'Sign in, bookmarks & preferences'"
-      :aria-label="currentUser ? 'Account menu' : 'Sign in, bookmarks and preferences'"
+      @click.stop="handleTriggerClick"
+      :aria-expanded="currentUser ? showMenu : showAuthModal"
+      :aria-haspopup="currentUser ? 'menu' : 'dialog'"
+      :title="currentUser ? (currentUser.displayName || 'Account menu') : 'Sign in to BUMPONOMICS®'"
+      :aria-label="currentUser ? 'Account menu' : 'Sign in to BUMPONOMICS'"
     >
       <div v-if="authLoading" class="avatar-skeleton"></div>
       <div v-else-if="currentUser" class="user-avatar-badge">

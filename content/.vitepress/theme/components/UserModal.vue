@@ -158,6 +158,7 @@ async function handleForgotPassword() {
                 id="displayName"
                 v-model="displayName"
                 type="text"
+                autocomplete="name"
                 placeholder="e.g. Jane Doe"
                 class="form-input"
                 required
@@ -170,6 +171,7 @@ async function handleForgotPassword() {
                 id="email"
                 v-model="email"
                 type="email"
+                autocomplete="email"
                 placeholder="reader@example.com"
                 class="form-input"
                 required
@@ -192,6 +194,7 @@ async function handleForgotPassword() {
                 id="password"
                 v-model="password"
                 type="password"
+                :autocomplete="authMode === 'register' ? 'new-password' : 'current-password'"
                 placeholder="••••••••"
                 class="form-input"
                 minlength="6"
