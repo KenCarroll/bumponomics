@@ -16,7 +16,7 @@ Artificial intelligence is reshaping how humanity writes, analyses, and builds. 
 
 ## Second-Hand Archives and First-Hand Reality
 
-An **LLM** is fundamentally a **second-hand engine**. Its training inputs are the *works of humans*: books, scientific papers, code, images, and past solutions — artefacts that humans created earlier from their own observations and experiences with the biosphere and geosphere. Its outputs are answers, summaries, and drafts aimed back at human questions.
+What today's industry calls "artificial intelligence" — **Large Language Models (LLMs)** and deep neural networks — is more accurately **Statistical Intelligence (SI)**: fundamentally a **second-hand engine**. Its training inputs are the *works of humans*: books, scientific papers, code, images, and past solutions — artefacts that humans created earlier from their own observations and experiences with the biosphere and geosphere. Its outputs are probabilistic answers, summaries, and drafts aimed back at human questions.
 
 That loop is enormously useful for navigating what humanity has already noticed, named, and recorded. Yet it faces three mounting structural limits: **knowledge starvation** as individuals and organisations shift onto private and open-weight models (fragmenting the once-open public pool of fresh human knowledge and science), **model collapse** when AI trains recursively on synthetic outputs (**Ilia Shumailov et al.**, *Nature*, 2024), and **hard energy, water, and grid ceilings**.
 
@@ -59,8 +59,8 @@ Putting **LLMs inside LLNs** — never the reverse — turns digital intelligenc
 With **Places**, **Participants**, **Problems**, **SPARRING**, **Visualising Problems**, and the **Living–Artificial Intelligence Bridge** now established, **[3.8 Decision Making](./37-decision-making.md)** closes Part III by putting every piece into one ordered **Decision-Making Ladder of Consequences**.
 
 <ShareableQuote
-  label="HI over AI"
-  quote="Human Intelligence (HI) over AI: analytical AI accelerates pattern sensing and archival scans, while living humans hold sole sovereignty over Proof-of-Problem, values, and final attestations."
+  label="HI over SI"
+  quote="Today's AI is Statistical Intelligence (SI) trained on second-hand human archives — useful for speed and synthesis, while living Human Intelligence (HI) holds sole sovereignty over Proof-of-Problem, values, and final attestations."
 />
 
 > [!IMPORTANT] Key Points

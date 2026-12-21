@@ -65,6 +65,11 @@ Applying **BUMPS®** and **WHO'S R-ARSED** strategically also opens active count
 
 When human sovereignty is protected structurally rather than left to voluntary pledges, cognitive automation shifts from a threat to human agency into a tool for navigating complexity with clarity. Next, **[4.2.3 Future Horizons](./04-the-balance-sheet-and-future-horizons.md)** confronts the hard financial, pension, and transition questions head-on.
 
+<ShareableQuote
+  label="Human Sovereignty (HI over SI)"
+  quote="Today's dominant AI is Statistical Intelligence (SI) — handling bounded, archive-based LUMPS, while Human Intelligence (HI) belongs on the vast living frontier of novel, relational, and moral problems AI cannot reach."
+/>
+
 > [!IMPORTANT] Key Points
 > - **Human Intelligence (HI) over AI:** build **Large Living Networks** grounded in lived reality rather than surrendering judgement to probabilistic language models.
 > - AI serves at analytical scale only — quarantined as drafts, never holding standing to attest Proof-of-Problem or Proof-of-Solution.
