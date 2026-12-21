@@ -47,6 +47,9 @@ Every chapter you walked through so far in Part III — from Conditions for Prog
 
 Zoom out one level further, and **this entire book is itself one Macro SPARRING session**: Part I established our shared **Situation**; Part II examined today's economic system as the existing **Action** and its **Results**; Part III introduces **BUMPONOMICS®** as a new **Action**; Part IV weighs its hypothesised **Results & Review** openly; and Part V puts the loop into live **Iteration** across scales.
 
+> [!NOTE] From the Author — Tacking Like a Sailor
+> **BUMPS®** and **BUMPONOMICS®** are built the same way. Set a **Compass** bearing. Use your **4Ds** to check the path. Because new bumps keep emerging across a dynamic landscape, you tack like a sailor — running **Micro SPARRING** manoeuvres that expand **+GIVE** and compound into the wider **Macro SPARRING** movement *(see **[About](/about)**)*.
+
 ---
 
 ## Guardrails That Keep the Loop Honest

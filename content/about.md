@@ -56,6 +56,11 @@ A legitimate question for any platform is: *how does it avoid becoming a rent-se
 
 Rather than relying on static corporate pledges, **the BUMPS® platform applies BUMPONOMICS recursively to itself**. Any concern about anti-capture, governance, or how `www.bumps.app` must evolve to meet the needs of its users and its operating environment can be raised, corroborated, weighed across multi-party **TRADE-OFFS**, and transformed **openly inside the BUMPS® platform itself** — backed by an open CC BY-NC-ND 4.0 methodology so anyone can practise BUMPONOMICS offline with zero lock-in.
 
+> [!NOTE] From the Author — Building BUMPS® and BUMPONOMICS® Using Their Own Engine
+> **BUMPS®** and **BUMPONOMICS®** are being developed using the exact techniques described in this book: setting a clear **Compass** bearing, refusing to be blown off course by distractions, climbing persistently, and using my own **4Ds** as a live check that I am still on the right path.
+>
+> Because new bumps emerge continuously across a dynamic adaptive landscape, you cannot move in a rigid straight line. You have to learn to run **SPARRING** at all times — like a sailor **tacking** against shifting conditions, expanding options (**+GIVE**) with every manoeuvre, and letting disciplined **Micro SPARRING** actions compound into the wider **Macro SPARRING** movement.
+
 ---
 
 ## Open Publication & Contact
