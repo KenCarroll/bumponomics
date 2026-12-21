@@ -31,7 +31,9 @@ Trying to stretch one methodology to solve every kind of breakdown causes what J
 
 Inside a **SPARRING** loop, the corroborated problem comes first — never the practitioner's favourite toolkit. Once participants verify **Proof-of-Problem** and map **WHO'S R-ARSED**, they select whichever specialist methodologies fit the dimensions of complexity in front of them.
 
-This mirrors **Jackson's EPIC** cycle (*Explore, Produce, Intervene, Check*) while grounding every move in **Peter Checkland and Sue Holwell's** Action Research standard of **recoverability** (1998). Because participants declare their chosen lens, assumptions, and failure criteria upfront, outsiders can later audit *which* methodology actually improved real-world **Results** (**OOSAWID**).
+This mirrors **Jackson's EPIC** cycle (*Explore, Produce, Intervene, Check*) and builds directly on **Action Research** — coined by **Kurt Lewin** (1944) as a hands-on method that investigates a real-world problem and transforms it at the same time through cycles of action and critical reflection, widely used in education, healthcare, social work, and organisational change — paired with **Peter Checkland and Sue Holwell's** standard of **recoverability** (1998).
+
+**BUMPONOMICS®** takes Action Research one crucial step further through a *"teach a person to fish"* principle: rather than relying on external researchers to intervene, the **participants living on the BUMPSCAPE™** do the fixing themselves. **[The BUMPS® Platform](https://www.bumps.app)** makes that participant-led cycle workable at **Micro, Meso, and Macro** scales — while declaring every chosen lens, assumption, and failure criterion upfront so outsiders can audit which methods improved real **Results** (**OOSAWID**).
 
 | Systemic Perspective | Specialist Methodologies | Role Inside BUMPS® and SPARRING |
 | :--- | :--- | :--- |

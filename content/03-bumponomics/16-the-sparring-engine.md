@@ -18,7 +18,7 @@ Humans already know how to self-correct in everyday life. Inside large organisat
 
 ## Six Steps of Observed Human Adaptation
 
-**BUMPONOMICS®** does not invent an artificial bureaucracy to replace human judgement. Earlier loops — **PDCA** (**Deming**, 1986), the **OODA Loop** (**Boyd**, 1970s–90s), **STAR** (DDI, 1970s), and **OKRs** (**Grove**, 1983) — each captured a slice of learning, yet none offered a multi-party economic loop anchored in verified problems and an honest stopping rule.
+**BUMPONOMICS®** does not invent an artificial bureaucracy to replace human judgement. Earlier loops — **Action Research** (**Lewin**, 1944), **PDCA** (**Deming**, 1986), **OODA** (**Boyd**, 1970s–90s), **STAR** (DDI, 1970s), and **OKRs** (**Grove**, 1983) — each captured a slice of learning, yet none offered a participant-led multi-party economic loop anchored in verified problems and an honest stopping rule.
 
 We do not "manage" problems as shameful failures; we **spar** with them — especially **Complex Adaptive Problems (CAPs)** that shift, push back, and resist one-off fixes. **SPARRING** codifies natural human adaptation into a **six-step, five-diamond process** — diverging wide first at each active stage before converging on a grounded move:
 

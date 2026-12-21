@@ -26,6 +26,8 @@ In any living system — a forest, a town, or a regional economy — long-term s
 * **Positive Progress (+GIVE):** A move improves individual and collective States-of-Beings *while expanding* future options, resilience, and living variety.
 * **Negative Progress (-GIVE):** A move captures a short-term local gain by narrowing future options or depleting the ecological and social base everyone depends on.
 
+Crucially, **GIVE applies at all three scales — Micro, Meso, and Macro**. At the **Micro** level, **+GIVE** expands a person's or household's opportunity space, giving them more room to manoeuvre when life shifts. At the **Meso** level, it widens an organisation's adaptive options instead of locking it into fragile single-product bets. At the **Macro** level, it keeps societies and ecosystems resilient, helping every layer steer clear of progress traps before they close in.
+
 ### Three Guardrails That Keep GIVE Honest
 
 1. **A Distributed Check — Never a Central Planner's Dashboard:** Individuals, firms, and communities steer by self-authored **Compasses**, while **GIVE** acts as a distributed check across local **TRADE-OFFS** ledgers.
