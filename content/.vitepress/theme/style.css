@@ -296,4 +296,45 @@ body {
   height: auto !important;
 }
 
+/* Calm, uncluttered editorial footer */
+.VPFooter .bumps-footer-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px 22px;
+}
+
+.VPFooter .bumps-footer-links a {
+  text-decoration: none;
+  color: var(--vp-c-text-2);
+  font-size: 13px;
+  font-weight: 500;
+  transition: color 0.15s;
+}
+
+.VPFooter .bumps-footer-links a:hover {
+  color: var(--vp-c-brand-1);
+}
+
+.VPFooter .bumps-cc-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 5px;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.03em;
+  color: var(--vp-c-text-2);
+}
+
+.VPFooter .copyright {
+  max-width: 780px;
+  margin: 14px auto 0 !important;
+  font-size: 12px !important;
+  line-height: 1.65 !important;
+  color: var(--vp-c-text-3) !important;
+}
+
 
