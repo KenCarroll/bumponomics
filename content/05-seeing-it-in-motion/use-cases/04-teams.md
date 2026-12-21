@@ -16,7 +16,7 @@ Most operational teams do not lack talent or effort. They drown in status meetin
 Applying **BUMPS®** thinking inside a working team turns vague alignment rituals into disciplined, blame-free learning:
 
 * <BumpsIcon name="boundary" :size="16" /> **Proof-of-Problem Before Sprint Commitments:** Requiring corroborated evidence of real **4D** strain before committing team capacity — filtering out loud opinions and vanity tasks so scarce attention stays focused on what matters.
-* <BumpsIcon name="sparring" :size="16" /> **Falsifiable SPARRING with Psychological Safety:** Every move declares upfront what observable result and deadline will prove it wrong (**Karl Popper**, 1959; **Amy Edmondson**, 1999), rewarding honest early stops and stopping cleanly at *negligible gains*.
+* <BumpsIcon name="sparring" :size="16" /> **Falsifiable SPARRING with Psychological Safety:** Every move declares upfront what observable result and deadline will prove it wrong (**Karl Popper**, 1959; **Amy Edmondson**, 1999), rewarding honest early stops and preventing *defensive compliance* inside project trackers (**Papadonikolaki & Morgan**, 2026; see **[5.7 Planning and Project Management](../07-planning-and-project-management.md)**).
 * <BumpsIcon name="perspective" :size="16" /> **Surfacing Cross-Boundary Handoffs:** Using **DEBASE** across engineering, operations, sales, and support so defects stop bouncing over departmental walls onto customers.
 
 ---

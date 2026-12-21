@@ -57,7 +57,7 @@ Crucially, this obeys **Human Intelligence (HI) over AI** (Chapters 3.7.2 and 4.
 
 Over time, linking diverse human methods and injectable AI skills to real-world outcomes creates a living, recoverable evidence base — putting philosopher of science **Hasok Chang's** pragmatist ideal (2022) of *"building good ontologies that will support coherent activities"* into daily economic practice.
 
-With **Part V — Applications** complete, **[Conclusion](../conclusion.md)** brings all five parts together into **The Nine Rules of BUMPONOMICS®**.
+Next, **[5.7 Planning and Project Management](./07-planning-and-project-management.md)** shows how **SPARRING** works alongside everyday budgets, roadmaps, Waterfall, Agile, and digital project trackers.
 
 > [!IMPORTANT] Key Points
 > - **BUMPS®** is a **tool-agnostic operating layer**, hosting specialist methodologies around the same corroborated problem rather than competing with them or causing *"cognitive loss"* (**Jackson**, 2024; 2025).

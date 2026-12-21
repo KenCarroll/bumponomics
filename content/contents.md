@@ -119,6 +119,7 @@ title: "Table of Contents"
 * **[5.4 A Shared Language Across Domains](./05-seeing-it-in-motion/04-a-shared-language-across-domains.md):** Using **BUMPS®** as a domain-independent language and trading-zone grammar (**Galison**, 1997) so specialists across incompatible disciplines can coordinate around shared cross-domain problems.
 * **[5.5 Transforming a Health System](./05-seeing-it-in-motion/05-transforming-a-health-system.md):** An illustrative, theoretical application grounded in lived family caregiving across GPs, Social Services, Hospitals, Health Authorities, Doctors, Nurses, and Emergency Services.
 * **[5.6 Tool-Agnostic Multimethodology](./05-seeing-it-in-motion/06-tool-agnostic-multimethodology.md):** Hosting specialist systems methodologies (**SE**, **System Dynamics**, **VSM**, **SSM**, **CSH**, **TRIZ**) inside **SPARRING** — and injecting specialist AI skills onto live problems on **[the BUMPS® Platform](https://www.bumps.app)** under **HI over AI** governance.
+* **[5.7 Planning and Project Management](./05-seeing-it-in-motion/07-planning-and-project-management.md):** Placing **SPARRING** upstream and around budgets, roadmaps, Waterfall, Agile, and digital project trackers — preventing the planning fallacy and *defensive compliance* (**Flyvbjerg**, 2023; **Papadonikolaki & Morgan**, 2026).
 
 ---
 
