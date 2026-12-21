@@ -37,7 +37,7 @@ This mirrors **Jackson's EPIC** cycle (*Explore, Produce, Intervene, Check*) and
 
 | Systemic Perspective | Specialist Methodologies | Role Inside BUMPS® and SPARRING |
 | :--- | :--- | :--- |
-| **Mechanical** | **Systems Engineering**, **Lean**, **TRIZ** (**Altshuller**, 1946) | Designs reliable technical interfaces, workflows, and reusable **Solutions** for clear or complicated parts of a breakdown. |
+| **Mechanical** | **Systems Engineering**, **Lean Six Sigma (DMAIC)**, **TRIZ** (**Altshuller**, 1946) | Cuts waste, reduces variation, and designs reliable technical workflows for clear or complicated parts of a breakdown. |
 | **Interrelationships** | **System Dynamics** (**Forrester**, 1961), Causal Loop Diagrams | Maps feedback loops, time delays, and unintended side-effects before committing to multi-party **TRADE-OFFS**. |
 | **Organismic** | **Viable System Model** (**Beer**, 1972) | Diagnoses operational viability, information channels, and variety balance inside active **Swarms** and stewardship charters. |
 | **Purposeful** | **Soft Systems Methodology** (**Checkland**, 1981) | Pairs with **DEBASE** when participants hold clashing worldviews about what the problem even is, structuring workable accommodation. |
@@ -45,7 +45,7 @@ This mirrors **Jackson's EPIC** cycle (*Explore, Produce, Intervene, Check*) and
 
 Consider how this works on the **High-Street Deliveries** scenario (Chapter 5.1) or **Transforming a Health System** (Chapter 5.5). A local **Swarm** can use **Critical Systems Heuristics** to surface excluded voices (such as unpaid family carers or school parents), **Soft Systems** and **DEBASE** to bridge clashing institutional views, and **System Dynamics** to anticipate policy delays.
 
-Meanwhile, the **Viable System Model** keeps a new local hub or care team operationally viable, while **Systems Engineering** builds the reliable logistics or data pipe. Each discipline stays true to its own rigour while serving the same verified **4D** breakdown.
+Meanwhile, the **Viable System Model** keeps a new local hub or care team operationally viable, while **Systems Engineering** or **Lean Six Sigma (DMAIC)** (*Define, Measure, Analyse, Improve, Control*) cuts waste and defects inside stable workflows — only after **SPARRING** confirms the process deserves to stay rather than be dissolved or evolved. Each discipline stays true to its own rigour while serving the same verified **4D** breakdown.
 
 ---
 
