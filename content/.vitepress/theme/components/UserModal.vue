@@ -299,14 +299,14 @@ async function handleForgotPassword() {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: #10b981;
+  color: var(--vp-c-brand-1, #3451b2);
   margin-bottom: 6px;
 }
 
 .pwa-dot {
   width: 8px;
   height: 8px;
-  background: #10b981;
+  background: var(--vp-c-brand-1, #3451b2);
   border-radius: 50%;
 }
 
@@ -396,7 +396,7 @@ async function handleForgotPassword() {
 
 .mode-pill.active {
   background: var(--vp-c-bg, #ffffff);
-  color: #10b981;
+  color: var(--vp-c-brand-1, #3451b2);
   font-weight: 700;
   box-shadow: 0 2px 4px rgba(0,0,0,0.06);
 }
@@ -429,7 +429,7 @@ async function handleForgotPassword() {
   background: none;
   border: none;
   font-size: 12px;
-  color: #10b981;
+  color: var(--vp-c-brand-1, #3451b2);
   cursor: pointer;
   padding: 0;
 }
@@ -451,15 +451,15 @@ async function handleForgotPassword() {
 
 .form-input:focus {
   outline: none;
-  border-color: #10b981;
-  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+  border-color: var(--vp-c-brand-1, #3451b2);
+  box-shadow: 0 0 0 3px rgba(52, 81, 178, 0.15);
 }
 
 .magic-link-hint {
   font-size: 12px;
   line-height: 1.4;
-  color: #059669;
-  background: rgba(16, 185, 129, 0.08);
+  color: var(--vp-c-brand-2, #3a5ccc);
+  background: rgba(52, 81, 178, 0.08);
   padding: 8px 10px;
   border-radius: 6px;
   margin: 0;
@@ -468,7 +468,7 @@ async function handleForgotPassword() {
 .submit-email-btn {
   width: 100%;
   padding: 10px;
-  background: #10b981;
+  background: var(--vp-c-brand-1, #3451b2);
   color: white;
   border: none;
   border-radius: 8px;
@@ -480,7 +480,7 @@ async function handleForgotPassword() {
 }
 
 .submit-email-btn:hover {
-  background: #059669;
+  background: var(--vp-c-brand-2, #3a5ccc);
 }
 
 .submit-email-btn:disabled {
@@ -513,11 +513,11 @@ async function handleForgotPassword() {
 }
 
 .auth-success-msg {
-  color: #059669;
+  color: var(--vp-c-brand-2, #3a5ccc);
   font-size: 12px;
   margin: 10px 0 0;
   text-align: center;
-  background: rgba(16, 185, 129, 0.1);
+  background: rgba(52, 81, 178, 0.1);
   padding: 8px;
   border-radius: 6px;
 }

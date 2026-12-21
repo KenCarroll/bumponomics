@@ -232,8 +232,9 @@ onUnmounted(() => {
 }
 
 .sq-btn.is-copied {
-  border-color: #16a34a;
-  color: #15803d;
+  border-color: var(--vp-c-brand-1, #3451b2);
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1, #3451b2);
 }
 
 .sq-btn-primary {

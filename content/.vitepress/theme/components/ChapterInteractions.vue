@@ -582,7 +582,7 @@ function isAuthor(item) {
 }
 
 .tab-btn.active {
-  color: #10b981;
+  color: var(--vp-c-brand-1, #3451b2);
 }
 
 .tab-btn.active::after {
@@ -592,12 +592,12 @@ function isAuthor(item) {
   left: 0;
   right: 0;
   height: 2px;
-  background: #10b981;
+  background: var(--vp-c-brand-1, #3451b2);
 }
 
 .badge {
-  background: rgba(16, 185, 129, 0.15);
-  color: #10b981;
+  background: rgba(52, 81, 178, 0.15);
+  color: var(--vp-c-brand-1, #3451b2);
   font-size: 12px;
   padding: 2px 6px;
   border-radius: 10px;
@@ -605,7 +605,7 @@ function isAuthor(item) {
 
 .save-status {
   font-size: 12px;
-  color: #10b981;
+  color: var(--vp-c-brand-1, #3451b2);
   font-weight: 400;
   margin-left: 6px;
 }
@@ -629,7 +629,7 @@ function isAuthor(item) {
   width: 24px;
   height: 24px;
   border-radius: 50%;
-  border: 1px solid #10b981;
+  border: 1px solid var(--vp-c-brand-1, #3451b2);
 }
 
 .user-name-small {
@@ -658,8 +658,8 @@ function isAuthor(item) {
 .note-textarea:focus,
 .reply-textarea:focus {
   outline: none;
-  border-color: #10b981;
-  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+  border-color: var(--vp-c-brand-1, #3451b2);
+  box-shadow: 0 0 0 3px rgba(52, 81, 178, 0.15);
 }
 
 .comment-footer {
@@ -671,7 +671,7 @@ function isAuthor(item) {
 }
 
 .post-btn {
-  background: #10b981;
+  background: var(--vp-c-brand-1, #3451b2);
   color: white;
   border: none;
   padding: 8px 16px;
@@ -683,7 +683,7 @@ function isAuthor(item) {
 }
 
 .post-btn:hover {
-  background: #059669;
+  background: var(--vp-c-brand-2, #3a5ccc);
 }
 
 .post-btn:disabled {
@@ -696,8 +696,8 @@ function isAuthor(item) {
   align-items: center;
   justify-content: space-between;
   padding: 18px 20px;
-  background: rgba(16, 185, 129, 0.06);
-  border: 1px dashed rgba(16, 185, 129, 0.4);
+  background: rgba(52, 81, 178, 0.06);
+  border: 1px dashed rgba(52, 81, 178, 0.4);
   border-radius: 12px;
   margin-bottom: 24px;
   gap: 16px;
@@ -719,7 +719,7 @@ function isAuthor(item) {
 .google-btn-small {
   padding: 8px 16px;
   border-radius: 8px;
-  background: #10b981;
+  background: var(--vp-c-brand-1, #3451b2);
   color: white;
   border: none;
   font-size: 13px;
@@ -730,7 +730,7 @@ function isAuthor(item) {
 }
 
 .google-btn-small:hover {
-  background: #059669;
+  background: var(--vp-c-brand-2, #3a5ccc);
 }
 
 .comments-feed {
@@ -772,7 +772,7 @@ function isAuthor(item) {
   height: 32px;
   border-radius: 50%;
   object-fit: cover;
-  border: 1px solid #10b981;
+  border: 1px solid var(--vp-c-brand-1, #3451b2);
 }
 
 .reply-avatar {
@@ -784,7 +784,7 @@ function isAuthor(item) {
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #10b981, #059669);
+  background: linear-gradient(135deg, var(--vp-c-brand-1, #3451b2), var(--vp-c-brand-2, #3a5ccc));
   color: white;
   font-size: 14px;
   font-weight: 700;
@@ -811,7 +811,7 @@ function isAuthor(item) {
 }
 
 .author-verified-badge {
-  background: #10b981;
+  background: var(--vp-c-brand-1, #3451b2);
   color: white;
   font-size: 12px;
   font-weight: 700;
@@ -851,8 +851,8 @@ function isAuthor(item) {
 /* Rich tags & mentions styling */
 :deep(.mention-chip) {
   display: inline-block;
-  background: rgba(16, 185, 129, 0.12);
-  color: #059669;
+  background: rgba(52, 81, 178, 0.12);
+  color: var(--vp-c-brand-2, #3a5ccc);
   font-weight: 600;
   border-radius: 10px;
   padding: 0 6px;
@@ -906,7 +906,7 @@ function isAuthor(item) {
 
 .reply-counter-pill {
   margin-left: auto;
-  color: #10b981;
+  color: var(--vp-c-brand-1, #3451b2);
 }
 
 /* Inline Reply Form */
@@ -958,7 +958,7 @@ function isAuthor(item) {
   padding: 6px 14px;
   border-radius: 6px;
   border: none;
-  background: #10b981;
+  background: var(--vp-c-brand-1, #3451b2);
   color: white;
   font-size: 12px;
   font-weight: 600;
@@ -974,7 +974,7 @@ function isAuthor(item) {
 .nested-replies-thread {
   margin-top: 14px;
   padding-left: 18px;
-  border-left: 2px solid var(--vp-c-divider, rgba(16, 185, 129, 0.3));
+  border-left: 2px solid var(--vp-c-divider, rgba(52, 81, 178, 0.3));
   display: flex;
   flex-direction: column;
   gap: 12px;

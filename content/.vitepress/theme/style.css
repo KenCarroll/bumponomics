@@ -240,14 +240,14 @@ body {
   text-align: center;
 }
 
-/* Polished Key Takeaways callout card — positive emerald/teal palette + crisp key icon */
+/* Polished Key Takeaways callout card — BUMPS brand blue palette + crisp key icon */
 .vp-doc .custom-block.important {
   margin: 2rem 0;
   padding: 18px 22px 16px;
-  border: 1px solid color-mix(in srgb, #10b981 28%, var(--vp-c-divider));
-  border-left: 4px solid #10b981;
+  border: 1px solid color-mix(in srgb, var(--vp-c-brand-1, #3451b2) 26%, var(--vp-c-divider));
+  border-left: 4px solid var(--vp-c-brand-1, #3451b2);
   border-radius: 12px;
-  background: color-mix(in srgb, #10b981 7%, var(--vp-c-bg));
+  background: color-mix(in srgb, var(--vp-c-brand-1, #3451b2) 6%, var(--vp-c-bg));
 }
 
 .vp-doc .custom-block.important .custom-block-title {
@@ -257,12 +257,12 @@ body {
   font-size: 0.96rem;
   font-weight: 700;
   letter-spacing: 0.02em;
-  color: #047857;
+  color: var(--vp-c-brand-1, #3451b2);
   margin-bottom: 10px;
 }
 
 .dark .vp-doc .custom-block.important .custom-block-title {
-  color: #34d399;
+  color: var(--vp-c-brand-1, #a8b1ff);
 }
 
 .vp-doc .custom-block.important .custom-block-title::before {

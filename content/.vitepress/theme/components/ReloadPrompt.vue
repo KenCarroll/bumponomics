@@ -58,8 +58,8 @@ const close = async () => {
   pointer-events: auto;
   width: 100%;
   max-width: 100%;
-  background-color: #10b981; /* Success Green */
-  background-image: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  background-color: var(--vp-c-brand-1, #3451b2); /* Success Green */
+  background-image: linear-gradient(135deg, var(--vp-c-brand-1, #3451b2) 0%, var(--vp-c-brand-2, #3a5ccc) 100%);
   border-bottom: 2px solid rgba(255, 255, 255, 0.2);
   border-radius: 0 0 12px 12px;
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
