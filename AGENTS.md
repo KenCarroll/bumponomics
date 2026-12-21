@@ -69,8 +69,8 @@
 
 ## 6. Canonical Book Architecture (5-Part Edition)
 
-- **Part I — Our Common Ground** (`content/01-our-common-ground/`) — Micro (`1.1 Everyday Life`), Meso (`1.2 Organisations`), Macro (`1.3 One Planet`)
-- **Part II — Today's Economic System** (`content/02-todays-economic-system/`) — Anatomy (`2.1`–`2.2.6`), Lessons from Economics and History (`2.3`–`2.3.3`), An Idealised Economic System (`2.4`)
+- **Part I — Common Ground** (`content/01-our-common-ground/`) — Micro (`1.1 Everyday Life`), Meso (`1.2 Organisations`), Macro (`1.3 One Planet`)
+- **Part II — Economic Systems** (`content/02-todays-economic-system/`) — Anatomy (`2.1`–`2.2.6`), Lessons from Economics and History (`2.3`–`2.3.3`), An Idealised Economic System (`2.4`)
 - **Part III — BUMPONOMICS®** (`content/03-bumponomics/`) — Theory of Progress (`3.1`), Places (`3.2`–`3.2.3`), Participants (`3.3`–`3.3.5`), Problems (`3.4`–`3.4.4`), Putting Them in Motion (`3.5`–`3.5.2`), Visualising Problems (`3.6`–`3.6.3`)
 - **Part IV — Strategy** (`content/04-possible-directions-and-transition/`) — Strategy and Possible Directions (`4.1`), The Author's Compass (`4.2`–`4.2.4`)
 - **Part V — Applications** (`content/05-seeing-it-in-motion/`) — Worked Example (`5.1`), Adoption Across Scales (`5.2`), Common Use-Cases (`5.3`–`5.3.10`)

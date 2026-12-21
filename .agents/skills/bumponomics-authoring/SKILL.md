@@ -10,8 +10,8 @@ Activate this skill whenever drafting, editing, restructuring, or reviewing any 
 ## Stage 1 — Author & Developmental Editor (Structure & Pacing)
 1. **Bookend Symmetry:** Keep clear separation between Landing Page (`/`), pure Table of Contents (`/contents`), **Introduction** (`/introduction`), Parts I–V, and **Conclusion & Next Steps** (`/conclusion`).
 2. **5-Part Architecture & Zero Premature Jargon:**
-   - **Part I — Our Common Ground** = Pure Micro, Meso, Macro lived reality — **zero BUMPS jargon** (`[PREMATURE BUMPS WALL]`).
-   - **Part II — Today's Economic System** = Anatomy (`Planet → Participants & Organisations → Products, Services & Solutions → Growth`), 17 economic schools (`Situation → Problems → Desired Outcomes → Actions → Observed Outcomes` + Ackoff's Idealised Design), and `An Idealised Economic System` — **zero BUMPS jargon**.
+   - **Part I — Common Ground** = Pure Micro, Meso, Macro lived reality — **zero BUMPS jargon** (`[PREMATURE BUMPS WALL]`).
+   - **Part II — Economic Systems** = Anatomy (`Planet → Participants & Organisations → Products, Services & Solutions → Growth`), 17 economic schools (`Situation → Problems → Desired Outcomes → Actions → Observed Outcomes` + Ackoff's Idealised Design), and `An Idealised Economic System` — **zero BUMPS jargon**.
    - **Part III — BUMPONOMICS®** = Unified BUMPS® thinking unfolding directly from `Progress(±) = f(Places, Participants, Problems)` across Places (`3.2`), Participants (`3.3`), Problems (`3.4`), Putting Them in Motion (`3.5` — including the quiet Micro/Macro **SPARRING** reveal in `3.5.1`), and Visualising Problems (`3.6`).
    - **Part IV — Strategy** = Grounding BUMPONOMICS® as a neutral Strategy engine (`4.1`) before transparently presenting the author's Compass (`4.2.1`–`4.2.4`: `GIVE`, `HI > AI`, Future Horizons, PESTEL).
    - **Part V — Applications** = End-to-end worked example (`5.1`), adoption across scales (`5.2`), and ten common Micro/Meso/Macro use-cases (`5.3.1`–`5.3.10`).

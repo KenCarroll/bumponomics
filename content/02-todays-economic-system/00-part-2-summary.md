@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "Part II — Today's Economic System"
+title: "Part II — Economic Systems"
 ---
 
-<BumpsIcon name="situation" eyebrow="Part II · Today's Economic System" />
+<BumpsIcon name="situation" eyebrow="Part II · Economic Systems" />
 
-# Part II — Today's Economic System
+# Part II — Economic Systems
 
 Part I looked directly at the lived problems people encounter across personal (Micro), organisational (Meso), and societal (Macro) life.
 

@@ -15,6 +15,7 @@ import ContactCards from './components/ContactCards.vue'
 import BumpsIcon from './components/BumpsIcon.vue'
 import DynamicLandscape from './components/DynamicLandscape.vue'
 import ShareableQuote from './components/ShareableQuote.vue'
+import GlossaryExplorer from './components/GlossaryExplorer.vue'
 import './style.css'
 
 export default {
@@ -36,5 +37,6 @@ export default {
     app.component('BumpsIcon', BumpsIcon)
     app.component('DynamicLandscape', DynamicLandscape)
     app.component('ShareableQuote', ShareableQuote)
+    app.component('GlossaryExplorer', GlossaryExplorer)
   }
 }

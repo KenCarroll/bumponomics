@@ -107,8 +107,8 @@ Rather than asserting a theory from the top down, this book builds step by step 
 
 ```mermaid
 flowchart TD
-  P1["Part I: Our Common Ground (1.1–1.3 · Everyday Life, Organisations & One Planet)"]
-  P2["Part II: Today's Economic System (2.1–2.4 · Anatomy, Systems-of-Systems, Emergent Effects, 17 Schools, 5 Revolutions, 8 Turnarounds & Idealised Design)"]
+  P1["Part I: Common Ground (1.1–1.3 · Everyday Life, Organisations & One Planet)"]
+  P2["Part II: Economic Systems (2.1–2.4 · Anatomy, Systems-of-Systems, Emergent Effects, 17 Schools, 5 Revolutions, 8 Turnarounds & Idealised Design)"]
   P3["Part III: BUMPONOMICS® (3.1–3.6 · Conditions for Progress: Places, Participants, Problems & Engine)"]
   P4["Part IV: Strategy (4.1–4.2 · Strategy & Possible Directions, GIVE, HI over AI, Future Horizons & PESTEL)"]
   P5["Part V: Applications (5.1–5.3 · Worked Example, Adoption & Use-Cases)"]
@@ -120,8 +120,8 @@ flowchart TD
   P5 -.->|"Continuous adaptation as reality shifts"| P1
 ```
 
-1. **Part I — Our Common Ground *(Ch. 1.1–1.3 · Zero BUMPS Jargon)*:** Establishes shared reality across personal (Micro), organisational (Meso), and planetary (Macro) life — visiting each layer cleanly on its own terms.
-2. **Part II — Today's Economic System *(Ch. 2.1–2.4 · Zero BUMPS Jargon)*:** Maps the five moving parts of today's economic system, unpacks each component, layered **Systems-of-Systems**, and real-world **Emergent Effects**, layers seventeen economic schools, five technological revolutions, and eight historical national turnarounds, and distils an **Idealised Economic System** design brief.
+1. **Part I — Common Ground *(Ch. 1.1–1.3 · Zero BUMPS Jargon)*:** Establishes shared reality across personal (Micro), organisational (Meso), and planetary (Macro) life — visiting each layer cleanly on its own terms.
+2. **Part II — Economic Systems *(Ch. 2.1–2.4 · Zero BUMPS Jargon)*:** Maps the five moving parts of today's economic system, unpacks each component, layered **Systems-of-Systems**, and real-world **Emergent Effects**, layers seventeen economic schools, five technological revolutions, and eight historical national turnarounds, and distils an **Idealised Economic System** design brief.
 3. **Part III — BUMPONOMICS® *(Ch. 3.1–3.6 · The Neutral Operating Framework)*:** Builds **BUMPONOMICS®** from the ground up out of `Progress(±) = f(Places, Participants, Problems)` — one problematic situation, one concept per chapter.
 4. **Part IV — Strategy *(Ch. 4.1–4.2 · Strategy & Direction)*:** Frames **BUMPONOMICS®** as a neutral Strategy engine usable for any goal, before transparently laying out the author's own strategic Compass across **GIVE over GDP**, **Human Sovereignty in an AI Economy**, **Future Horizons**, and **Societal Implications**.
 5. **Part V — Applications *(Ch. 5.1–5.3 · Worked Example, Adoption & Use-Cases)*:** Walks an illustrative everyday problem end-to-end, shows how adoption unfolds across scales, and maps ten everyday use-cases from personal life to international relations.

@@ -25,7 +25,7 @@ function buildBookSidebar(contentRoot) {
   const d = (relPath) => docItem(contentRoot, relPath)
   return [
     {
-      text: 'Part I — Our Common Ground',
+      text: 'Part I — Common Ground',
       link: '/01-our-common-ground/00-part-1-summary',
       collapsed: false,
       items: [
@@ -35,7 +35,7 @@ function buildBookSidebar(contentRoot) {
       ]
     },
     {
-      text: "Part II — Today's Economic System",
+      text: 'Part II — Economic Systems',
       link: '/02-todays-economic-system/00-part-2-summary',
       collapsed: false,
       items: [

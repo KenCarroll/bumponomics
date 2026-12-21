@@ -10,6 +10,8 @@ status: active
 
 A single alphabetical reference for every core term used across **BUMPONOMICS®**, linked directly to the chapter where it is formally grounded.
 
+<GlossaryExplorer>
+
 | Term | Plain-English Meaning | Where to Read |
 | :--- | :--- | :--- |
 | **4Ds** | Escalating strain scale separating real, mission-critical breakdowns from noise: *Discomfort (1×) → Disadvantage (2×) → Dysfunction (4×) → Demise (8×)*. | **[3.4.2 The 4Ds](/03-bumponomics/12-the-4ds)** |
@@ -39,6 +41,8 @@ A single alphabetical reference for every core term used across **BUMPONOMICS®*
 | **Swarm** | Temporary, problem-bound group of participants converging around a corroborated breakdown and dissolving cleanly once it reaches *negligible gains*. | **[3.3.5 Ways of Organising](/03-bumponomics/09-polycentric-governance)** |
 | **TRADE-OFFS** | Multi-party accounting pairing five finite inputs (**T**ime, **R**esources, **A**ttention, **D**irection, **E**nergy) against four living outcomes (**O**perating Environment, **F**uture, **F**airness, **S**tates-of-Beings) across *Self, Others, Shared Systems,* and *Living Ecosystems*. | **[3.5.2 TRADE-OFFS](/03-bumponomics/17-trade-offs)** |
 | **WHO'S R-ARSED** | Relational power map identifying who is **W**eaponising, **H**indering, **O**rchestrating, or **S**uffering/Solving — paired with six postures (**R**evolve, **A**bsolve, **R**esolve, **S**olve, **E**volve, **D**issolve). | **[3.3.5 Ways of Organising](/03-bumponomics/09-polycentric-governance)** |
+
+</GlossaryExplorer>
 
 ---
 

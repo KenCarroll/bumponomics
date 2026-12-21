@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "Part I — Our Common Ground"
+title: "Part I — Common Ground"
 ---
 
-# Part I — Our Common Ground
+# Part I — Common Ground
 
 > *"A problem well-put is half-solved."*
 > — **John Dewey**, *Logic: The Theory of Inquiry* (1938)

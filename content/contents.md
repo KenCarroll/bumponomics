@@ -26,14 +26,14 @@ title: "Table of Contents"
 
 ---
 
-### <BumpsIcon name="problem" :size="20" /> [Part I — Our Common Ground](./01-our-common-ground/00-part-1-summary.md)
+### <BumpsIcon name="problem" :size="20" /> [Part I — Common Ground](./01-our-common-ground/00-part-1-summary.md)
 * **[1.1 Everyday Life (Micro)](./01-our-common-ground/01-personal-and-household-problems.md):** Everyday living costs, finite time and mental bandwidth, caregiving, health, and the quiet pressures inside homes and families.
 * **[1.2 Organisations (Meso)](./01-our-common-ground/02-organisational-and-business-problems.md):** Siloed handoffs, short-term margin pressure, workplace burnout, legacy processes, and sensory distance between boardrooms and frontlines.
 * **[1.3 One Planet (Macro)](./01-our-common-ground/03-societal-and-planetary-problems.md):** Five interlocking macro breakdowns — ecological overshoot, demographic decline, financialisation, cognitive automation, and global commons paralysis.
 
 ---
 
-### <BumpsIcon name="situation" :size="20" /> [Part II — Today's Economic System](./02-todays-economic-system/00-part-2-summary.md)
+### <BumpsIcon name="situation" :size="20" /> [Part II — Economic Systems](./02-todays-economic-system/00-part-2-summary.md)
 * **[2.1 The Dominant Economic System](./02-todays-economic-system/01-the-dominant-economic-system.md):** Why "success" depends on whose yardstick you use, Varieties of Capitalism, SWOT profile, and why it cannot self-correct.
 * **[2.2 Parts of the Economic System](./02-todays-economic-system/02-parts-of-the-economic-system.md):** Mapping the living five-part cycle inside the Operating Environment (**Planet → People → Problems → Organisations → Solutions → Planet**) before unpacking each component:
   * **[2.2.1 The Operating Environment](./02-todays-economic-system/03-system-boundaries-and-operating-environment.md):** What a system actually is (the removal test), Markov blankets and unequal power, and the boundary mismatch between financial ledgers and the finite living planet.

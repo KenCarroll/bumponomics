@@ -12,14 +12,14 @@ This companion reference distils the core economic arguments of **BUMPONOMICS®*
 
 ---
 
-## Part I — Our Common Ground
+## Part I — Common Ground
 - **[1.1 Everyday Life (Micro)](/01-our-common-ground/01-personal-and-household-problems):** Essentials, caregiving, health, and finite cognitive bandwidth (**Mullainathan & Shafir**, 2013) affect everyone regardless of employment status — often transmitting downstream institutional strain into the home.
 - **[1.2 Organisations (Meso)](/01-our-common-ground/02-organisational-and-business-problems):** Businesses, public bodies, and charities navigate the same interlocking operational terrain — cash flow, customer churn, supply chains, compliance, tech disruption, hiring, rework, and burnout — compounded by legacy drag and sensory distance.
 - **[1.3 One Planet (Macro)](/01-our-common-ground/03-societal-and-planetary-problems):** Five interlocking macro breakdowns — ecological overshoot, demographic decline, financialisation, cognitive automation, and commons paralysis — cannot be resolved inside single silos.
 
 ---
 
-## Part II — Today's Economic System
+## Part II — Economic Systems
 - **[2.1 The Dominant Economic System](/02-todays-economic-system/01-the-dominant-economic-system):** Whether today's system counts as a "success" depends on the yardstick; its SWOT profile shows why a growth-dependent, always-on engine alienates participants and cannot self-correct.
 - **[2.2 Parts of the Economic System](/02-todays-economic-system/02-parts-of-the-economic-system):** Inside the Operating Environment, **Planet → People → Problems → Organisations → Solutions → Planet** forms one continuous feedback loop.
 - **[2.2.1 The Operating Environment](/02-todays-economic-system/03-system-boundaries-and-operating-environment):** Systems are human-made predictability patterns; actors with power draw the financial boundary while communities and ecosystems absorb unpriced costs.
