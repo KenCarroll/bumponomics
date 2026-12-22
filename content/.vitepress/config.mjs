@@ -258,6 +258,7 @@ const BUILD_UPDATED = new Intl.DateTimeFormat('en-GB', {
 
 export default withPwa(defineConfig({
   lang: 'en-GB',
+  cleanUrls: true,
   title: "BUMPONOMICS®",
   description: "An Economy That Works for Life — A New Direction for Economics",
   lastUpdated: true,
@@ -380,7 +381,7 @@ export default withPwa(defineConfig({
       ]
     },
     workbox: {
-      globPatterns: ['**/*.{css,js,html,svg,png,ico,txt,woff2}'],
+      globPatterns: ['**/*.{css,js,svg,png,ico,txt,woff2}'],
       navigateFallback: null,
       skipWaiting: true,
       clientsClaim: true,
