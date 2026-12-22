@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "3.2.2 Local to Global"
+title: "4.2.2 Local to Global"
 ---
 
-<BumpsIcon name="space" eyebrow="Part III · Places" />
+<BumpsIcon name="space" eyebrow="Part IV · Places" />
 
-# <BumpsIcon name="holon" :size="28" /> 3.2.2 Local to Global
+# <BumpsIcon name="holon" :size="28" /> 4.2.2 Local to Global
 
 Even when people map a local Space clearly, economies repeatedly fail because actors intervene at the **wrong size**. National ministries impose uniform blueprints that crush local adaptation, while isolated households or businesses make moves that quietly dump costs over the fence onto neighbours, supply chains, or shared rivers.
 
@@ -18,7 +18,7 @@ Think of a river town flooding after heavy rain because of upstream land clearan
 Like zooming in and out on a map — from street to town, town to river valley, river valley to country, and country to planet — real Places sit inside larger Places. **BUMPONOMICS®** connects those layers using three plain rules:
 
 1. **Match the Size of the Space to the Problem:** Keep action as close as possible to the people living with the consequences. A problem only moves up to a wider Space when it genuinely spills across a local boundary — like upstream flooding crossing council lines into a shared river valley.
-2. **Same Rules at Every Zoom Level:** Answering Principle 1 (Chapter 2.4), the exact same way of naming situations, weighing real stakes, and checking results works at a kitchen table (Micro), inside a business or town (Meso), and across a region or nation (Macro) — ending the clash between everyday life, corporate targets, and national policy.
+2. **Same Rules at Every Zoom Level:** Answering Principle 1 (Chapter 3.2), the exact same way of naming situations, weighing real stakes, and checking results works at a kitchen table (Micro), inside a business or town (Meso), and across a region or nation (Macro) — ending the clash between everyday life, corporate targets, and national policy.
 3. **Pass Signals Up, Not Blueprints Down:** Local Spaces keep real freedom to adapt *inside* shared legal and planetary limits. When local strain outgrows what a local Space can handle, the signal rolls upwards cleanly instead of waiting for distant planners to notice.
 4. **Match Timescales to Scale:** As **Herbert A. Simon** (*The Architecture of Complexity*, 1981) observed, upper layers in nested systems must operate slower and on longer horizons than lower layers. Boards, ministries, and regional Spaces exist to hold a stable **Compass** and boundary floor so local teams can adapt rapidly — when upper layers whip-saw direction faster than lower layers can respond, systemic chaos ensues.
 
@@ -38,9 +38,14 @@ Matching the Space to the problem also explains *why* human beings organise at d
 
 * **LUMPS *(Little UnTransformed Meaningful Problematic Situations — Micro)*:** Consumable everyday problems small enough for an **individual or household** to handle directly inside their own finite energy and bandwidth.
 * **BUMPS® *(Big UnTransformed Meaningful Problematic Situations — Meso)*:** Problems **bigger than one person can handle alone** — compelling people to **organise** into teams, businesses, communities, and Swarms.
-* **HUMPS *(Hyper UnTransformed Meaningful Problematic Situations — Macro)*:** Sweeping societal and planetary breakdowns that require **organisations of organisations** — and must be decomposed into workable **BUMPS®** and consumable **LUMPS** so everyday people are not paralysed by scale.
+* **HUMPS *(Huge UnTransformed Meaningful Problematic Situations — Macro, or Hyper-BUMPS)*:** Sweeping societal and planetary breakdowns that require **organisations of organisations** — and must be decomposed into workable **BUMPS®** and consumable **LUMPS** so everyday people are not paralysed by scale.
 
-Yet those Places from local to global are no longer an untouched natural Geosphere — they are increasingly crowded with centuries of human-made solutions and artificial complexity. That brings us to **[3.2.3 The Technosphere](./04-the-technosphere.md)**.
+<ShareableQuote
+  label="Consumable Scale"
+  quote="How do we consume HUMPS? One bump at a time. How do we consume bumps? One LUMP at a time."
+/>
+
+Yet those Places from local to global are no longer an untouched natural Geosphere — they are increasingly crowded with centuries of human-made solutions and artificial complexity. That brings us to **[4.2.3 The Technosphere](./04-the-technosphere.md)**.
 
 > [!IMPORTANT] Key Points
 > - Every breakdown has a natural **home scale** — the smallest Space holding both the affected participants and the leverage to act.

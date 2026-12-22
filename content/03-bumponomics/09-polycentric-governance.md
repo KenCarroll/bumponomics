@@ -1,16 +1,16 @@
 ---
 layout: doc
-title: "3.3.5 Ways of Organising"
+title: "4.3.4 Ways of Organising"
 ---
 
-<BumpsIcon name="participant" eyebrow="Part III · Participants" />
+<BumpsIcon name="participant" eyebrow="Part IV · Participants" />
 
-# <BumpsIcon name="collaborate" :size="28" /> 3.3.5 Ways of Organising
+# <BumpsIcon name="collaborate" :size="28" /> 4.3.4 Ways of Organising
 
 > *"Society is a web of social relationships."* — **R.M. MacIver**, *Society: Its Structure and Changes* (1931)
 > *And in **BUMPONOMICS®**, collective coordination grows around a web of shared problems — alongside curiosity, play, and open discovery.*
 
-Individual **Agency** (Chapter 3.3.4) rarely operates in isolation. Humans are a deeply social species who survive, build, and contest reality inside groups. Yet evolutionary anthropologist **Robin Dunbar** (1992) showed that human social cognition naturally sustains roughly **150 stable, trust-based relationships** (*Dunbar's number*), nested within tighter circles of close allies.
+Individual **Agency** (Chapter 4.1.1) and **Sensemaking** (Chapter 4.3.3) rarely operate alone. Humans survive, build, and contest reality in groups. Evolutionary anthropologist **Robin Dunbar** (1992) showed that human cognition naturally sustains roughly **150 stable, trust-based relationships** (*Dunbar's number*), nested within tighter circles of close allies.
 
 When societies try to coordinate beyond that human scale, they repeatedly fall between two traps: **rigid central hierarchies** that cannot hold dispersed local reality (**Friedrich Hayek**, 1945) and **fragmented markets** where isolated actors exhaust shared commons.
 
@@ -78,7 +78,7 @@ Three safeguards hold overlapping Spaces together: **auditable blocking guardrai
 > - **Connecting Silos (6+ Million Routers):** At a major UK broadband and TV operator, disconnected hardware, embedded-software, ISP, TV, and cloud teams had no live telemetry on six million routers — even though satellite TV ran over home WiFi. Amid *WHO'S R-ARSED* data-weaponising and resource hoarding, "organisational plumbing" linked those silos onto an existing cloud pipeline so leaders could see reality.
 > - **Industry Standards Forums as Boids Swarms:** Across broadband, WiFi, mobile, satellite, and home-automation forums, rival operators and suppliers produce overlapping standards. Like Reynolds's *Boids*, ecosystems spanning multiple forums succeed only when they avoid collisions, move at compatible speeds, gravitate to a shared centre — **and stay anchored to corroborated real-world problems.**
 
-Yet organising into Swarms only endures when the underlying incentives reward trust over short-term betrayal. **[3.3.6 Game Theory](./336-game-theory.md)** examines how repeated and infinite games reshape human and animal behaviour to keep relationships alive.
+Yet organising into Swarms only endures when the underlying incentives reward trust over short-term betrayal. **[4.3.5 Game Theory](./336-game-theory.md)** examines how repeated and infinite games reshape human and animal behaviour to keep relationships alive.
 
 <ShareableQuote
   label="WHO'S R-ARSED"

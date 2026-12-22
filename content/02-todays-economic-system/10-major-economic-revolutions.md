@@ -75,4 +75,4 @@ Before asking what a fresh, self-adapting economic system would look like, there
 > [!IMPORTANT] Key Points
 > - Five major **economic revolutions** — Agricultural, Commercial/Early Modern, Industrial (First and Second), Digital/Information, and the ongoing Fourth Industrial / AI-driven wave — repeatedly reshaped how goods are produced, traded, and valued.
 > - Each wave solved earlier bottlenecks while creating larger, faster problems that outgrew the economic rules built for the previous era.
-> - Next, **Chapter 2.3.3** adds a third practical layer — eight post-war national economic turnarounds — before framing the idealised design brief in **Chapter 2.4**.
+> - Next, **Chapter 2.3.3** adds a third practical layer — eight post-war national economic turnarounds — before pivoting into the strategic choice (`3.1`) and idealised design brief (`3.2`) in **Part III**.

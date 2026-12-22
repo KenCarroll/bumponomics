@@ -67,14 +67,15 @@
 
 ---
 
-## 6. Canonical Book Architecture (5-Part Edition)
+## 6. Canonical Book Architecture (6-Part Edition)
 
 - **Part I — Common Ground** (`content/01-our-common-ground/`) — Micro (`1.1 Everyday Life`), Meso (`1.2 Organisations`), Macro (`1.3 One Planet`)
-- **Part II — Economic Systems** (`content/02-todays-economic-system/`) — Anatomy (`2.1`–`2.2.6`), Lessons from Economics and History (`2.3`–`2.3.3`), An Idealised Economic System (`2.4`)
-- **Part III — BUMPONOMICS®** (`content/03-bumponomics/`) — Theory of Progress (`3.1`), Places (`3.2`–`3.2.3`), Participants (`3.3`–`3.3.5`), Problems (`3.4`–`3.4.4`), Putting Them in Motion (`3.5`–`3.5.2`), Visualising Problems (`3.6`–`3.6.3`)
-- **Part IV — Strategy** (`content/04-possible-directions-and-transition/`) — Strategy and Possible Directions (`4.1`), The Author's Compass (`4.2`–`4.2.4`)
-- **Part V — Applications** (`content/05-seeing-it-in-motion/`) — Worked Example (`5.1`), Adoption Across Scales (`5.2`), Common Use-Cases (`5.3`–`5.3.10`)
-- **Conclusion & Next Steps** (`content/conclusion.md`, `content/next-steps/`) — Standalone Conclusion + 5 Next Steps (`bumps.app`, `BUMPSKILLS™`, `IRL`, `Falsification`, `Future Research`)
+- **Part II — Economic Systems** (`content/02-todays-economic-system/`) — Anatomy (`2.1`–`2.2.7`), Lessons from Economics and History (`2.3`–`2.3.3`)
+- **Part III — Problem-Solving Problem Solving** (`content/02-todays-economic-system/30-part-3-summary.md`, `24-problem-solving-problem-solving.md`, `12-an-idealised-economic-system.md`) — The Strategic Bet (`3.1`), An Idealised Economic System (`3.2`)
+- **Part IV — BUMPONOMICS®** (`content/03-bumponomics/`) — Setting Course (`4.1.1`–`4.1.2`), Places (`4.2`–`4.2.3`), Participants (`4.3`–`4.3.5`), Problems (`4.4`–`4.4.6`), Putting Them in Motion (`4.5`–`4.5.2`), Visualising Problems (`4.6`–`4.6.3`), Living and Artificial Intelligence (`4.7.1`–`4.7.2`), Decision Making (`4.8`)
+- **Part V — Theory Into Practice** (`content/04-possible-directions-and-transition/`) — Strategy and Possible Directions (`5.1.1`–`5.1.5`), The Author's Compass (`5.2`–`5.2.4`)
+- **Part VI — Applications** (`content/05-seeing-it-in-motion/`) — Seeing It in Motion (`6.1.1`–`6.1.2`), Micro (`6.2.1`–`6.2.3`), Meso (`6.3.1`–`6.3.5`), Macro (`6.4.1`–`6.4.4`), Cross-Scale Enablers (`6.5.1`–`6.5.2`)
+- **Conclusion & Next Steps** (`content/conclusion.md`, `content/next-steps/`) — Standalone Conclusion + 6 Next Steps (`bumps.app`, `BUMPSKILLS™`, `IRL`, `Falsification`, `Future Research`, `Flagship Projects`)
 
 ---
 

@@ -1,9 +1,11 @@
 ---
 layout: doc
-title: "2.4 An Idealised Economic System"
+title: "3.2 An Idealised Economic System"
 ---
 
-# 2.4 An Idealised Economic System
+<BumpsIcon name="direction" eyebrow="Part III · Problem-Solving Problem Solving" />
+
+# 3.2 An Idealised Economic System
 
 > *"You never change things by fighting the existing reality. To change something, build a new model that makes the existing model obsolete."*
 > — **R. Buckminster Fuller**
@@ -108,9 +110,9 @@ Any new economic system that hopes to outperform today's — without repeating i
 
 Part I established our common ground across personal (Micro), organisational (Meso), and societal (Macro) life. Part II traced how today's economic system slices across all three layers, layered seventeen schools of thought, five major economic revolutions, and eight historical national turnarounds, and distilled these **nine guiding principles**.
 
-**[Part III](../03-bumponomics/00-part-3-summary.md)** now uses these nine guiding principles as the direct foundation for building a new, idealised economic framework from the ground up.
+**[Part IV](../03-bumponomics/00-part-3-summary.md)** now uses these nine guiding principles as the direct foundation for building a new, idealised economic framework from the ground up.
 
 > [!IMPORTANT] Key Points
 > - Like **Craig Reynolds's** *Boids* (1987), an idealised economic system generates global **cohesion, coherence, and viability** from simple local principles rather than top-down central control.
 > - Rewiring our existing variables rests on nine scale-free guiding principles: **Work Across Every Scale**, **Improve the Operating Environment**, **Improve Participants**, **Create Better Problems**, **Make Problems Visible**, **Organise Around Problems**, **Produce Better Results**, **Be Self-Improving**, and **Stay Falsifiable**.
-> - **Part III** uses these nine guiding principles as the foundation for building a concrete economic framework from the ground up.
+> - **Part IV** uses these nine guiding principles as the foundation for building a concrete economic framework from the ground up.

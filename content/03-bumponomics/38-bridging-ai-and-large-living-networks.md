@@ -1,14 +1,14 @@
 ---
 layout: doc
-title: "3.7.2 Bridging AI and Large Living Networks"
+title: "4.7.2 Bridging AI and Large Living Networks"
 status: active
 ---
 
-<BumpsIcon name="hiAiChat" eyebrow="Part III · Living and Artificial Intelligence" />
+<BumpsIcon name="hiAiChat" eyebrow="Part IV · Living and Artificial Intelligence" />
 
-# <BumpsIcon name="hiAiChat" :size="28" /> 3.7.2 Bridging AI and Large Living Networks
+# <BumpsIcon name="hiAiChat" :size="28" /> 4.7.2 Bridging AI and Large Living Networks
 
-Artificial intelligence is reshaping how humanity writes, analyses, and builds. Yet most debates trap people in a false choice: either surrender human judgement to autonomous machines, or reject digital intelligence altogether.
+At the outer frontier of our expedition sits the hardest technological choice of our era: pairing machine speed with living truth. Most debates trap people in a false choice — either surrender human judgement to autonomous machines, or reject digital intelligence altogether.
 
 **BUMPONOMICS®** resolves that tension by looking at *what each kind of intelligence is actually trained on*. Once we compare the inputs and feedback loops of **Large Language Models (LLMs)** with those of **Large Living Networks (LLNs)**, a clear, asymmetric bridge emerges — one where silicon speed strengthens living reality instead of replacing it.
 
@@ -44,7 +44,7 @@ Because the two engines operate on different layers of reality, they do not comp
 
 In practice, the bridge moves signals in both directions without ever blurring authority:
 
-1. **From AI to the LLN (Archive Speed and Bounded Execution):** AI agents scan historical **Bumpstrata™**, cluster incoming **Participatory Problem Interaction** reports across **BUMPSCAPES™**, flag hidden **TRADE-OFFS**, and execute atomic **LUMPS** inside a **SPARRING** loop — freeing scarce human bandwidth (Chapter 3.3.2). Because silicon compute carries real biophysical **TRADE-OFFS** (*energy, water, and mineral extraction*), automated scanning stays strictly budgeted for high-value pattern work rather than unbounded churn.
+1. **From AI to the LLN (Archive Speed and Bounded Execution):** AI agents scan historical **Bumpstrata™**, cluster incoming **Participatory Problem Interaction** reports across **BUMPSCAPES™**, flag hidden **TRADE-OFFS**, and execute atomic **LUMPS** inside a **SPARRING** loop — freeing scarce human bandwidth (Chapter 4.3.2). Because silicon compute carries real biophysical **TRADE-OFFS** (*energy, water, and mineral extraction*), automated scanning stays strictly budgeted for high-value pattern work rather than unbounded churn.
 2. **From the LLN to AI (Fresh Reality and Compass Guardrails):** Living participants supply what no static archive contains: corroborated **4D** reality, self-authored **Compasses** (*Direction, Anti-Direction, Boundaries*), and live **OOSAWID** results. Every time reality surprises the network, the LLN updates the boundary so AI agents stay tethered to living truth rather than drifting into plausible fiction.
 3. **Keeping the Interface Clean:** Breaking sprawling **HUMPS** into mission-critical **BUMPS®** problems and atomic **LUMPS** keeps structural size (`N`) and coupling (`K`) inside what AI agents can handle reliably — while stopping automated speed from churning out optional, contrived busywork.
 
@@ -56,7 +56,7 @@ Because an LLM can only recombine records of *past* human encounters with the wo
 
 Putting **LLMs inside LLNs** — never the reverse — turns digital intelligence from an extractive replacement into a living amplifier. Silicon models help humanity remember and sort what it has already learned; **Large Living Networks** sense what is happening *now* and what has never been seen before.
 
-With **Places**, **Participants**, **Problems**, **SPARRING**, **Visualising Problems**, and the **Living–Artificial Intelligence Bridge** now established, **[3.8 Decision Making](./37-decision-making.md)** closes Part III by putting every piece into one ordered **Decision-Making Ladder of Consequences**.
+With **Places**, **Participants**, **Problems**, **SPARRING**, **Visualising Problems**, and the **Living–Artificial Intelligence Bridge** now established, **[4.8 Decision Making](./37-decision-making.md)** closes Part IV by putting every piece into one ordered **Decision-Making Ladder of Consequences**.
 
 <ShareableQuote
   label="HI over SI"

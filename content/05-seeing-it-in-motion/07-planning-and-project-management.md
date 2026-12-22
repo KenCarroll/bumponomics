@@ -1,12 +1,12 @@
 ---
 layout: doc
-title: "5.7 Planning and Project Management"
+title: "6.3.5 Planning and Project Management"
 status: active
 ---
 
-<BumpsIcon name="playbook" eyebrow="Part V · Applications" />
+<BumpsIcon name="playbook" eyebrow="Part VI · Meso Applications" />
 
-# <BumpsIcon name="playbook" :size="28" /> 5.7 Planning and Project Management
+# <BumpsIcon name="playbook" :size="28" /> 6.3.5 Planning and Project Management
 
 > *"Plans are worthless, but planning is everything."*
 > — **Dwight D. Eisenhower**, Address to the National Defense Executive Reserve Conference (1957)
@@ -54,9 +54,9 @@ When workplace culture penalises uncertainty or deviation from the plan, workers
 
 Pairing falsifiable **SPARRING** with **psychological safety** (**Amy Edmondson**, 1999) counters that decay. Crucially, as Papadonikolaki and Morgan (2026) emphasise in safety-critical settings, psychological safety means **interpersonal safety** to question assumptions and report emerging problems early — complementing, never replacing, formal verification, safety procedures, and accountability.
 
-That mirrors **Forgiving Reciprocity With Bounds** (Chapter 3.3.6). Inside a healthy organisation, reporting that a project plan no longer matches reality falsifies a flawed assumption early (**Karl Popper**, 1959). When governance gates pair that honesty with real authority to pause or pivot, teams trigger an early course correction or a clean stop at *negligible gains* rather than months of sunk-cost theatre.
+That mirrors **Forgiving Reciprocity With Bounds** (Chapter 4.3.5). Inside a healthy organisation, reporting that a project plan no longer matches reality falsifies a flawed assumption early (**Karl Popper**, 1959). When governance gates pair that honesty with real authority to pause or pivot, teams trigger an early course correction or a clean stop at *negligible gains* rather than months of sunk-cost theatre.
 
-With **Part V — Applications** complete, **[Conclusion](../conclusion.md)** brings all five parts together into **The Nine Rules of BUMPONOMICS®**.
+Moving from organisational delivery into public geography and shared civic institutions opens the Macro layer, starting with **[6.4.1 Local Government](./use-cases/08-local-government.md)**.
 
 > [!IMPORTANT] Key Points
 > - **BUMPONOMICS®** does not replace planning or project management; it places **SPARRING** upstream to verify **Proof-of-Problem** and downstream to attest real-world **Results** (**OOSAWID**).

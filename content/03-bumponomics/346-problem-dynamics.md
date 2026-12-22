@@ -1,12 +1,12 @@
 ---
 layout: doc
-title: "3.4.6 Problem Dynamics"
+title: "4.4.6 Problem Dynamics"
 status: active
 ---
 
-<BumpsIcon name="problem" eyebrow="Part III · Problems" />
+<BumpsIcon name="problem" eyebrow="Part IV · Problems" />
 
-# <BumpsIcon name="problem" :size="28" /> 3.4.6 Problem Dynamics
+# <BumpsIcon name="problem" :size="28" /> 4.4.6 Problem Dynamics
 
 > *"Resilience determines the persistence of relationships within a system and is a measure of the ability of these systems to absorb changes ... and still persist."*
 > — **C. S. Holling**, *Annual Review of Ecology and Systematics* (1973)
@@ -91,7 +91,7 @@ These early-warning signals track gradual threshold erosion — they cannot fore
 
 Seen through this dynamical lens, **The 4Ds** (*Discomfort → Disadvantage → Dysfunction → Demise*) operates as a living early-warning radar. Persistent *Discomfort* and *Disadvantage* paired with **slower recovery times** signal that a problem's stabilising buffers are thinning long before *Demise* arrives.
 
-With all three irreducible Conditions for Progress (**Places**, **Participants**, and **Problems** — including their complexity and living dynamics) now established, **[3.5 Putting Them in Motion](./35-putting-them-in-motion.md)** opens the adaptive engine `f(...)` — before **[3.6 Visualising Problems](./36-visualising-problems.md)** translates the entire model into the visual domain.
+With all three irreducible Conditions for Progress (**Places**, **Participants**, and **Problems** — including their complexity and living dynamics) now established, **[4.5 Putting Them in Motion](./35-putting-them-in-motion.md)** opens the adaptive engine `f(...)` — before **[4.6 Visualising Problems](./36-visualising-problems.md)** translates the entire model into the visual domain.
 
 > [!IMPORTANT] Key Points
 > - Outside physical and legal inertia, a problem keeps coherence and cohesion while fed participation and **TRADE-OFFS** — exerting magnetic attraction (`+`) or repulsion (`-`).

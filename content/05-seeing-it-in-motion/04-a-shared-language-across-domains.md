@@ -1,12 +1,12 @@
 ---
 layout: doc
-title: "5.4 A Shared Language Across Domains"
+title: "6.5.1 A Shared Language Across Domains"
 status: active
 ---
 
-<BumpsIcon name="perspective" eyebrow="Part V · Applications" />
+<BumpsIcon name="perspective" eyebrow="Part VI · Cross-Scale Enablers" />
 
-# <BumpsIcon name="perspective" :size="28" /> 5.4 A Shared Language Across Domains
+# <BumpsIcon name="perspective" :size="28" /> 6.5.1 A Shared Language Across Domains
 
 > *"The limits of my language mean the limits of my world."*
 > — **Ludwig Wittgenstein**, *Tractatus Logico-Philosophicus* (1922, §5.6)
@@ -53,9 +53,9 @@ Inside this shared grammar, a clinician still uses clinical precision, a lawyer 
 
 Soviet inventor **Genrich Altshuller** (from 1946) built **TRIZ** (*Theory of Inventive Problem Solving*) after analysing tens of thousands of patents and discovering that seemingly unrelated engineering problems across different industries were actually the *same underlying contradictions* in different contexts — solvable with the same reusable principles.
 
-Inside a live **Marketplace of Problems** (Chapter 4.2.3), modern **semantic matching** — with AI acting as a fast pattern assistant inside a **Large Living Network** (Chapter 3.7.2) — extends Altshuller's discovery beyond mechanical patents into living human, civic, and ecological domains. Once problems share one **BUMPS®** grammar, structural twins across hospitals, councils, and supply chains become immediately matchable so proven **Solutions** transfer without reinventing the wheel.
+Inside a live **Marketplace of Problems** (Chapter 5.2.3), modern **semantic matching** — with AI acting as a fast pattern assistant inside a **Large Living Network** (Chapter 4.7.2) — extends Altshuller's discovery beyond mechanical patents into living human, civic, and ecological domains. Once problems share one **BUMPS®** grammar, structural twins across hospitals, councils, and supply chains become immediately matchable so proven **Solutions** transfer without reinventing the wheel.
 
-To see that shared cross-domain grammar put to work in one of society's most human, siloed arenas, **[5.5 Transforming a Health System](./05-transforming-a-health-system.md)** applies **BUMPONOMICS®** theoretically across GPs, hospitals, social services, emergency services, and unpaid family carers.
+Alongside a shared cross-domain language, real-world teams also rely on specialist analytical tools. **[6.5.2 Tool-Agnostic Multimethodology](./06-tool-agnostic-multimethodology.md)** shows how **BUMPS®** hosts established systems methodologies — and injectable AI skills on **[the BUMPS® Platform](https://www.bumps.app)** — around the same corroborated problem.
 
 > [!IMPORTANT] Key Points
 > - Like English across global science, **BUMPS®** serves as a **domain-independent language** — adding the missing syntax specifically built for diagnosing and transforming cross-domain problems.

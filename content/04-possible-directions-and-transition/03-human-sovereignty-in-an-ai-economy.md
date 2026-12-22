@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "4.2.2 Human Sovereignty in an AI Economy"
+title: "5.2.2 Human Sovereignty in an AI Economy"
 ---
 
-<BumpsIcon name="hiAiChat" eyebrow="Part IV · Human Intelligence (HI) Over AI" />
+<BumpsIcon name="hiAiChat" eyebrow="Part V · Human Intelligence (HI) Over AI" />
 
-# <BumpsIcon name="hiAiChat" :size="28" /> 4.2.2 Human Sovereignty in an AI Economy
+# <BumpsIcon name="hiAiChat" :size="28" /> 5.2.2 Human Sovereignty in an AI Economy
 
 Every powerful technology amplifies the economic operating system that directs it. Plug artificial intelligence into a narrow measure focused on short-term extraction, and machines optimise extraction faster than human institutions can respond — accelerating job displacement, attention capture, and ecological overshoot.
 
@@ -17,7 +17,7 @@ Unrestricted market deployment lets cost-cutting outrun trust; voluntary ethics 
 
 Plug artificial intelligence into a **self-correcting, problem-transforming economy**, and a different partnership becomes possible: machines carry heavy analytical scale while living humans retain structural sovereignty over values, truth, and decisions.
 
-Part III established the underlying mechanics — how **Large Living Networks (LLNs)** outperform standalone **LLMs** (**[3.7.1](../03-bumponomics/337-large-living-networks.md)**) and how the asymmetric **BUMPS®** bridge connects second-hand digital archives with first-hand living reality (**[3.7.2](../03-bumponomics/38-bridging-ai-and-large-living-networks.md)**). Here, **The Author's Compass** turns that architecture into a non-negotiable governance stance.
+Part IV established the underlying mechanics — how **Large Living Networks (LLNs)** outperform standalone **LLMs** (**[4.7.1](../03-bumponomics/337-large-living-networks.md)**) and how the asymmetric **BUMPS®** bridge connects second-hand digital archives with first-hand living reality (**[4.7.2](../03-bumponomics/38-bridging-ai-and-large-living-networks.md)**). Here, **The Author's Compass** turns that architecture into a non-negotiable governance stance.
 
 Machines do not feel pain, raise children, or breathe air. They bear zero moral responsibility for an economic choice — so **machines never hold sovereign authority over human values or economic truth.**
 
@@ -63,7 +63,7 @@ Applying **BUMPS®** and **WHO'S R-ARSED** strategically also opens active count
 * **Create Deliberate "Knowledge Bumps" (Potholes):** Rather than pouring all new human knowledge into centralised training pools, distribute and fragment sensitive know-how across sovereign **Human-Only Sanctuaries** — starving automated scraping (*Hindering* capture) so critical gaps can only be bridged by living **Human Intelligence (HI)**.
 * **Dissolve Data Monopolies:** Use portable open data rights and human-only trust networks to *Evolve* capabilities statistical models cannot replicate.
 
-When human sovereignty is protected structurally rather than left to voluntary pledges, cognitive automation shifts from a threat to human agency into a tool for navigating complexity with clarity. Next, **[4.2.3 Future Horizons](./04-the-balance-sheet-and-future-horizons.md)** confronts the hard financial, pension, and transition questions head-on.
+When human sovereignty is protected structurally rather than left to voluntary pledges, cognitive automation shifts from a threat to human agency into a tool for navigating complexity with clarity. Next, **[5.2.3 Future Horizons](./04-the-balance-sheet-and-future-horizons.md)** confronts the hard financial, pension, and transition questions head-on.
 
 <ShareableQuote
   label="Human Sovereignty (HI over SI)"

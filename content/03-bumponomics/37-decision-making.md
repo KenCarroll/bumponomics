@@ -1,17 +1,19 @@
 ---
 layout: doc
-title: "3.8 Decision Making"
+title: "4.8 Decision Making"
 status: active
 ---
 
-<BumpsIcon name="direction" eyebrow="Part III · Capstone" />
+<BumpsIcon name="direction" eyebrow="Part IV · Capstone" />
 
-# <BumpsIcon name="direction" :size="28" /> 3.8 Decision Making
+# <BumpsIcon name="direction" :size="28" /> 4.8 Decision Making
 
 > *"[Leverage points] are places within a complex system … where a small shift in one thing can produce big changes in everything."*
 > — **Donella H. Meadows**, *Leverage Points: Places to Intervene in a System* (1999)
 
-At its core, **BUMPONOMICS®** is not only an economic theory. It is a practical **decision-making framework**. Every household, team, enterprise, and government faces an endless stream of choices: where to head, where never to go, whether to stay or leave a Place, who to stand with, which breakdowns to allow onto the path, how to handle them, and when to stop.
+At the end of this expedition across **Places**, **Participants**, **Problems**, **Action**, **Visualisation**, and **Living and Artificial Intelligence**, every choice we made along the bumpy road converges on one practical truth: **BUMPONOMICS®** is not only an economic theory — it is a **decision-making framework**.
+
+Every household, team, enterprise, and government faces an endless stream of choices: where to head, where never to go, whether to stay or leave a Place, who to stand with, which breakdowns to allow onto the path, how to handle them, and when to stop.
 
 Most people and institutions get those decisions backwards. They pour scarce time, energy, and money into frantic tactical action at the outer edge — tweaking schedules, buying tools, or sparring with symptoms. Meanwhile, their deepest, highest-consequence foundation choices stay unexamined.
 
@@ -41,16 +43,16 @@ Unlike a board game ruled by blind dice, starting at the widest foundation (**Co
 
 ## Six Steps From Widest Consequence to Tactical Action
 
-Every chapter across Part III corresponds directly to one step on this ladder — moving from the deepest foundation choices out to individual bumps on the live path:
+Every chapter across Part IV corresponds directly to one step on this ladder — moving from the deepest foundation choices out to individual bumps on the live path:
 
-| Step (Widest → Tactical) | Core Decision Made | Part III Grounding |
+| Step (Widest → Tactical) | Core Decision Made | Part IV Grounding |
 | :--- | :--- | :--- |
-| **1. Compass** | *Where do we want to go, what is Anti-Direction, and what is Out of Bounds?* | **3.3.4 Agency** (*Direction, Anti-Direction, Boundaries*) |
-| **2. Place and Space** | *Do we stay in this Place, redraw its boundary, or change Place?* | **3.2 Places** · **3.4.5 Problem Complexity** |
-| **3. Participants** | *Do we stay with these Participants, widen perspectives, or change who we stand with?* | **3.3 Participants** (*DEBASE, Swarms, WHO'S R-ARSED*) |
-| **4. Problems** | *Which bumps appear on our path, how do they hit our 4Ds, and do we allow them to stay?* | **3.4 Problems** (*4Ds, Proof-of-Problem, Complexity, Dynamics*) |
-| **5. Posture** | *If a bump stays on the path, should we Dissolve, Evolve, Absolve, Resolve, or Solve — without Revolving?* | **3.3.5 Ways of Organising** · **3.5 Putting Them in Motion** |
-| **6. Action and Stop** | *How do we spar with that individual bump, at what TRADE-OFFS, and when do we stop at Negligible Gains (ING)?* | **3.5.1 The SPARRING Engine** · **3.5.2 TRADE-OFFS** · **3.6 Visualising Problems** |
+| **1. Compass** | *Where do we want to go, what is Anti-Direction, and what is Out of Bounds?* | **4.1.1 Setting a Compass** (*Direction, Anti-Direction, Boundaries*) |
+| **2. Place and Space** | *Do we stay in this Place, redraw its boundary, or change Place?* | **4.2 Places** · **4.4.5 Problem Complexity** |
+| **3. Participants** | *Do we stay with these Participants, widen perspectives, or change who we stand with?* | **4.3 Participants** (*DEBASE, Swarms, WHO'S R-ARSED*) |
+| **4. Problems** | *Which bumps appear on our path, how do they hit our 4Ds, and do we allow them to stay?* | **4.4 Problems** (*4Ds, Proof-of-Problem, Complexity, Dynamics*) |
+| **5. Posture** | *If a bump stays on the path, should we Dissolve, Evolve, Absolve, Resolve, or Solve — without Revolving?* | **4.3.4 Ways of Organising** · **4.5 Putting Them in Motion** |
+| **6. Action and Stop** | *How do we spar with that individual bump, at what TRADE-OFFS, and when do we stop at Negligible Gains (ING)?* | **4.5.1 The SPARRING Engine** · **4.5.2 TRADE-OFFS** · **4.6 Visualising Problems** |
 
 ---
 
@@ -62,7 +64,7 @@ Economist **Herbert A. Simon** (*Models of Man*, 1957) showed that human beings 
 2. **Matching Deliberation to Reversibility:** Outer-step actions stay fast, lightweight, and reversible through small, falsifiable safe-to-fail probes (**Karl Popper**, 1959; **Dave Snowden**, 1999). Deeper foundation choices — changing Place, changing Participants, or setting shared Compasses — carry heavy switching costs (**Albert O. Hirschman**, 1970) and warrant deeper **DEBASE** listening and multi-party **TRADE-OFFS** accounting.
 3. **Feedback Returns to a Deeper Step:** Sometimes repeated **OOSAWID** results at Step 6 stall at *negligible gains* while real *Dysfunction* persists. When that happens, the ladder offers a calm diagnostic rule: **stop tinkering with the individual bump and step back down to a deeper foundation** — questioning the posture, the problem, the participants, the Space, or the Compass itself before steering back towards living **States-of-Beings+** and `+GIVE`.
 
-With the full **BUMPONOMICS®** framework — and its **Decision-Making Ladder of Consequences** — now complete, **[Part IV — Strategy](../04-possible-directions-and-transition/00-part-4-summary.md)** puts the foundation step (**Step 1: Compass**) to work: **what do you want to achieve, and how will you get there?**
+With Phase 1 of our **HUMP** expedition complete — designing the **BUMPONOMICS®** progress engine and its **Decision-Making Ladder** — **[Part V — Theory Into Practice](../04-possible-directions-and-transition/00-part-4-summary.md)** takes the interim strategic step: weighing **WHO'S R-ARSED** and **TRADE-OFFS**, choosing not to absolve, and steering across Micro, Meso, and Macro.
 
 > [!IMPORTANT] Key Points
 > - **BUMPONOMICS®** is an ordered **decision-making framework**, not just an economic diagnosis.

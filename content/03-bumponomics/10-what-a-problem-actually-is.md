@@ -1,18 +1,18 @@
 ---
 layout: doc
-title: "3.4.1 What's a Problem?"
+title: "4.4.1 What's a Problem?"
 ---
 
-<BumpsIcon name="problem" eyebrow="Part III · Problems" />
+<BumpsIcon name="problem" eyebrow="Part IV · Problems" />
 
-# <BumpsIcon name="problem" :size="28" /> 3.4.1 What's a Problem?
+# <BumpsIcon name="problem" :size="28" /> 4.4.1 What's a Problem?
 
 > *"The impediment to action advances action. What stands in the way becomes the way."*
 > — **Marcus Aurelius**, *Meditations* (V.20)
 
 Problems are not minor annoyances to brush aside. They are basic to living systems — real gaps between where you are and where you need to be. In neuroscience, **Karl Friston's** *Free Energy Principle* (2010) describes living organisms in the same way: staying viable by sensing and reducing prediction error (**"surprise"**) between internal models and reality.
 
-Seen through that lens, **a problem (a bump) is a lived surprise** signalling that our mental model needs updating. How much energy we invest depends on **4D severity** (Chapter 3.4.2) and whether the surprise is a one-off or recurring pattern — making problems the necessary conditions for **learning with purpose**.
+Seen through that lens, **a problem (a bump) is a lived surprise** signalling that our mental model needs updating. How much energy we invest depends on **4D severity** (Chapter 4.4.2) and whether the surprise is a one-off or recurring pattern — making problems the necessary conditions for **learning with purpose**.
 
 The word *problem* comes from Ancient Greek **próblēma** (*πρόβλημα*): **"something thrown out in front of you."** A tree does not treat wind as a design flaw; it uses wind to grow deeper roots. Human culture runs on the same engine: every film is a sequence of **SPARRING** sessions, news runs on live problems, and **science** transforms problems into wider horizons.
 
@@ -45,7 +45,7 @@ Climbing a mountain is a **challenge**; getting caught in a storm with broken ge
 * **Difficulties:** Predictable problems where everyone agrees on what is wrong, the goal, and what a good solution looks like — the aim is to **find a solution**.
 * **Messes:** Unbounded, interconnected breakdowns with conflicting perspectives and goals — where charging in with *"a solution"* makes things worse.
 
-**BUMPS®** covers **all** types of problems — not just messes. Whether a problem behaves as a *difficulty* or *mess*, *tame* or *wicked*, *simple*, *complicated*, or *complex* is determined by its underlying **ingredients and dynamics** (Chapters 3.4.5–3.4.6). In reality, one **BUMPS®** problem often breaks into **LUMPS** that mix all of these — pairing predictable difficulties ready for a clean **Solve** beside wicked messes requiring **DEBASE** and adaptive **SPARRING**.
+**BUMPS®** covers **all** types of problems — not just messes. Whether a problem behaves as a *difficulty* or *mess*, *tame* or *wicked*, *simple*, *complicated*, or *complex* is determined by its underlying **ingredients and dynamics** (Chapters 4.4.5–4.4.6). In reality, one **BUMPS®** problem often breaks into **LUMPS** that mix all of these — pairing predictable difficulties ready for a clean **Solve** beside wicked messes requiring **DEBASE** and adaptive **SPARRING**.
 
 ---
 
@@ -68,7 +68,7 @@ Conversely, wired as problem-striving creatures (**Maltz**, 1960; **Popper**, 19
 > [!NOTE] From the Field — When the Problem Is Solved, You Stop
 > In an economics simulation with central banks, mines, railways, and house builders, one team ignored money entirely — swapping roles freely by capability, building every house faster than anyone before, and immediately stopping to relax and play. When economists asked why they did not build restaurants next, they answered: *"We have our houses. If a new need arises, we will start up again."* Manufactured problems appear only when people must invent problems for others so they do not end up with one themselves.
 
-Yet naming what a problem actually is solves only half of the puzzle. Not every real problem carries the same urgency — which is why **[3.4.2 The 4Ds](./12-the-4ds.md)** introduces the practical scale for separating everyday noise from escalating harm to living States-of-Beings.
+Yet naming what a problem actually is solves only half of the puzzle. Not every real problem carries the same urgency — which is why **[4.4.2 The 4Ds](./12-the-4ds.md)** introduces the practical scale for separating everyday noise from escalating harm to living States-of-Beings.
 
 > [!IMPORTANT] Key Points
 > - Real problems are the true engine of value: progress never eliminates problems, it transforms old problems into better ones.

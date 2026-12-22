@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "5.3.4 Teams"
+title: "6.3.1 Teams"
 ---
 
-<BumpsIcon name="collaborate" eyebrow="Part V · Meso Use-Cases" />
+<BumpsIcon name="collaborate" eyebrow="Part VI · Meso Applications" />
 
-# <BumpsIcon name="collaborate" :size="28" /> 5.3.4 Teams
+# <BumpsIcon name="collaborate" :size="28" /> 6.3.1 Teams
 
 Most operational teams do not lack talent or effort. They drown in status meetings, shifting priorities, unverified feature requests, and silent rework — spending scarce energy polishing outputs while the real upstream bottlenecks stay untouched.
 
@@ -16,7 +16,7 @@ Most operational teams do not lack talent or effort. They drown in status meetin
 Applying **BUMPS®** thinking inside a working team turns vague alignment rituals into disciplined, blame-free learning:
 
 * <BumpsIcon name="boundary" :size="16" /> **Proof-of-Problem Before Sprint Commitments:** Requiring corroborated evidence of real **4D** strain before committing team capacity — filtering out loud opinions and vanity tasks so scarce attention stays focused on what matters.
-* <BumpsIcon name="sparring" :size="16" /> **Falsifiable SPARRING with Psychological Safety:** Every move declares upfront what observable result and deadline will prove it wrong (**Karl Popper**, 1959; **Amy Edmondson**, 1999), rewarding honest early stops and preventing *defensive compliance* inside project trackers (**Papadonikolaki & Morgan**, 2026; see **[5.7 Planning and Project Management](../07-planning-and-project-management.md)**).
+* <BumpsIcon name="sparring" :size="16" /> **Falsifiable SPARRING with Psychological Safety:** Every move declares upfront what observable result and deadline will prove it wrong (**Karl Popper**, 1959; **Amy Edmondson**, 1999), rewarding honest early stops and preventing *defensive compliance* inside project trackers (**Papadonikolaki & Morgan**, 2026; see **[6.3.5 Planning and Project Management](../07-planning-and-project-management.md)**).
 * <BumpsIcon name="perspective" :size="16" /> **Surfacing Cross-Boundary Handoffs:** Using **DEBASE** across engineering, operations, sales, and support so defects stop bouncing over departmental walls onto customers.
 
 ---
@@ -33,7 +33,7 @@ Picture a twelve-person product and delivery team hitting every internal sprint 
 > [!NOTE] Real-World Case — Placeholder (Teams)
 > **To be added:** One concrete operational team case showing how weekly corroborated **SPARRING** loops eliminated recurring rework and cut status-meeting drag — paired with an optional **[bumps.app](https://www.bumps.app)** Space screenshot.
 
-When a team owns the entire enterprise — balancing payroll, customers, and survival every week — the stakes sharpen further in **[5.3.5 Small Business](./05-small-business.md)**.
+When a team owns the entire enterprise — balancing payroll, customers, and survival every week — the stakes sharpen further in **[6.3.2 Small Business](./05-small-business.md)**.
 
 > [!IMPORTANT] Key Points
 > - Corroborated **Proof-of-Problem** protects finite team bandwidth from pet projects and unverified busywork.

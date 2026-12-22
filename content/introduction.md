@@ -108,34 +108,37 @@ Rather than asserting a theory from the top down, this book builds step by step 
 ```mermaid
 flowchart TD
   P1["Part I: Common Ground (1.1–1.3 · Everyday Life, Organisations & One Planet)"]
-  P2["Part II: Economic Systems (2.1–2.4 · Anatomy, Systems-of-Systems, Emergent Effects, 17 Schools, 5 Revolutions, 8 Turnarounds & Idealised Design)"]
-  P3["Part III: BUMPONOMICS® (3.1–3.6 · Conditions for Progress: Places, Participants, Problems & Engine)"]
-  P4["Part IV: Strategy (4.1–4.2 · Strategy & Possible Directions, GIVE, HI over AI, Future Horizons & PESTEL)"]
-  P5["Part V: Applications (5.1–5.3 · Worked Example, Adoption & Use-Cases)"]
+  P2["Part II: Economic Systems (2.1–2.3 · Anatomy, Systems-of-Systems, Emergent Effects, 17 Schools, 5 Revolutions & 8 Turnarounds)"]
+  P3["Part III: Problem-Solving Problem Solving (3.1–3.2 · The Strategic Bet & Idealised Design Brief)"]
+  P4["Part IV: BUMPONOMICS® (4.1–4.8 · Progress Engine: Compass, Places, Participants, Problems, SPARRING, Visualising, LLNs & Decision Ladder)"]
+  P5["Part V: Theory Into Practice (5.1–5.2 · Strategy & Direction, GIVE, HI over AI, Future Horizons & PESTEL)"]
+  P6["Part VI: Applications (6.1–6.5 · Worked Example, Adoption, Micro/Meso/Macro Applications & Cross-Scale Enablers)"]
 
   P1 --> P2
   P2 --> P3
   P3 --> P4
   P4 --> P5
-  P5 -.->|"Continuous adaptation as reality shifts"| P1
+  P5 --> P6
+  P6 -.->|"Continuous adaptation as reality shifts"| P1
 ```
 
 1. **Part I — Common Ground *(Ch. 1.1–1.3 · Zero BUMPS Jargon)*:** Establishes shared reality across personal (Micro), organisational (Meso), and planetary (Macro) life — visiting each layer cleanly on its own terms.
-2. **Part II — Economic Systems *(Ch. 2.1–2.4 · Zero BUMPS Jargon)*:** Maps the five moving parts of today's economic system, unpacks each component, layered **Systems-of-Systems**, and real-world **Emergent Effects**, layers seventeen economic schools, five technological revolutions, and eight historical national turnarounds, and distils an **Idealised Economic System** design brief.
-3. **Part III — BUMPONOMICS® *(Ch. 3.1–3.6 · The Neutral Operating Framework)*:** Builds **BUMPONOMICS®** from the ground up out of `Progress(±) = f(Places, Participants, Problems)` — one problematic situation, one concept per chapter.
-4. **Part IV — Strategy *(Ch. 4.1–4.2 · Strategy & Direction)*:** Frames **BUMPONOMICS®** as a neutral Strategy engine usable for any goal, before transparently laying out the author's own strategic Compass across **GIVE over GDP**, **Human Sovereignty in an AI Economy**, **Future Horizons**, and **Societal Implications**.
-5. **Part V — Applications *(Ch. 5.1–5.3 · Worked Example, Adoption & Use-Cases)*:** Walks an illustrative everyday problem end-to-end, shows how adoption unfolds across scales, and maps ten everyday use-cases from personal life to international relations.
+2. **Part II — Economic Systems *(Ch. 2.1–2.3 · Zero BUMPS Jargon)*:** Maps the five moving parts of today's economic system, unpacks each component, layered **Systems-of-Systems**, and real-world **Emergent Effects**, and layers seventeen economic schools, five technological revolutions, and eight historical national turnarounds.
+3. **Part III — Problem-Solving Problem Solving *(Ch. 3.1–3.2 · The Pivot, Zero BUMPS Jargon)*:** Makes the **"Problem-Solving Problem Solving"** strategic bet — grounded in practical product, systems design, and operations experience — and distils an **Idealised Economic System** design brief with nine scale-free guiding principles.
+4. **Part IV — BUMPONOMICS® *(Ch. 4.1–4.8 · The Progress Engine)*:** Builds **BUMPONOMICS®** from the ground up — setting a Compass, grounding in Places, Participants, Problems, SPARRING, Visualisation, Living and Artificial Intelligence, and the Decision-Making Ladder.
+5. **Part V — Theory Into Practice *(Ch. 5.1–5.2 · Strategy & Direction)*:** Takes the interim strategic step — weighing **WHO'S R-ARSED** and **TRADE-OFFS**, choosing not to absolve, and steering across Micro, Meso, and Macro before transparently laying out the author's own Compass across **GIVE over GDP**, **Human Sovereignty in an AI Economy**, **Future Horizons**, and **Societal Implications**.
+6. **Part VI — Applications *(Ch. 6.1–6.5 · Practice Across Scales)*:** Walks an illustrative everyday problem end-to-end, shows how adoption unfolds across scales, and applies the framework across Micro, Meso, Macro, and Cross-Scale Enablers.
 
 ### Explicit Directed Edges: Problem → Action → Falsifiable Review
 To keep **BUMPONOMICS** honest and testable against reality, each of Part I's five structural macro problems maps directly to proposed **BUMPONOMICS** actions and observable signals that would falsify or refine them in real pilots:
 
 | Part I Macro Problem *(Node)* | Targeted BUMPONOMICS® Action *(Edge)* | Falsifiable Review Signal *(What Would Prove Us Wrong)* |
 | :--- | :--- | :--- |
-| **1. Ecological Breach** | **TRADE-OFFS** ecological floors (`3.5.2`) + **+GIVE** two-part check (`4.2.1`) | Local pilots expand activity while continuing to deplete nature or push damage onto other regions. |
-| **2. Demographic Decline (Bandwidth & Burnout)** | **4Ds & Proof-of-Problem** (`3.4.2`–`3.4.3`) + **Negligible Gains** stopping rule (`3.5.1`) | Frontline participants burn out from reporting overhead or abandon the loop within 90 days. |
-| **3. Financialisation & Debt Treadmill** | **Problem-Bound Organisations** (`3.3.5`) + **Three Funding Pots & Problem Marketplace** (`4.2.3`) | Outcome-funded pilots fail to attract capital or trigger Cobra-Effect problem gaming. |
-| **4. Cognitive Automation & AI** | **Human Sovereignty & Large Living Networks** (`4.2.2`) | Formally sovereign humans systematically rubber-stamp AI drafts under everyday workloads. |
-| **5. Global Commons Paralysis** | **BUMPSCAPES™ & Bumpstrata™** (`3.6.2`–`3.6.3`) + **Ways of Organising & Adoption** (`3.3.5`, `5.2`) | Cross-boundary pilots stall in vetocracy or fail to shift incumbent behaviour even when problems are visible. |
+| **1. Ecological Breach** | **TRADE-OFFS** ecological floors (`4.5.2`) + **+GIVE** two-part check (`5.2.1`) | Local pilots expand activity while continuing to deplete nature or push damage onto other regions. |
+| **2. Demographic Decline (Bandwidth & Burnout)** | **4Ds & Proof-of-Problem** (`4.4.2`–`4.4.3`) + **Negligible Gains** stopping rule (`4.5.1`) | Frontline participants burn out from reporting overhead or abandon the loop within 90 days. |
+| **3. Financialisation & Debt Treadmill** | **Problem-Bound Organisations** (`4.3.4`) + **Three Funding Pots & Problem Marketplace** (`5.2.3`) | Outcome-funded pilots fail to attract capital or trigger Cobra-Effect problem gaming. |
+| **4. Cognitive Automation & AI** | **Human Sovereignty & Large Living Networks** (`5.2.2`) | Formally sovereign humans systematically rubber-stamp AI drafts under everyday workloads. |
+| **5. Global Commons Paralysis** | **BUMPSCAPES™ & Bumpstrata™** (`4.6.2`–`4.6.3`) + **Ways of Organising & Adoption** (`4.3.4`, `6.2`) | Cross-boundary pilots stall in vetocracy or fail to shift incumbent behaviour even when problems are visible. |
 
 > [!NOTE] Living 2D/3D Directed Graph — Coming Soon
 > Once the full multi-chapter book graph is ingested into **[the BUMPS® Platform](https://www.bumps.app)**, interactive 2D/3D directed **BUMPSCAPE™** views of *BUMPONOMICS®* will be published in a dedicated companion Appendix.

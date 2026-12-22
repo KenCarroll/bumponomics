@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "4.2.1 GIVE Over GDP"
+title: "5.2.1 GIVE Over GDP"
 ---
 
-<BumpsIcon name="give" eyebrow="Part IV · +GIVE Viability" />
+<BumpsIcon name="give" eyebrow="Part V · +GIVE Viability" />
 
-# <BumpsIcon name="give" :size="28" /> 4.2.1 GIVE Over GDP
+# <BumpsIcon name="give" :size="28" /> 5.2.1 GIVE Over GDP
 
 In 1934, standing before the U.S. Congress during the Great Depression, economist **Simon Kuznets** (*National Income, 1929–1932*) delivered the blueprint for modern national income accounting — and immediately warned: *"the welfare of a nation can scarcely be inferred from a measurement of national income."*
 
@@ -50,7 +50,7 @@ flowchart TD
 
 History is full of progress traps: monoculture farming that boosts short-term yields while stripping topsoil; debt-fuelled housing booms that inflate paper wealth while locking younger generations out; or cost-cutting that lifts quarterly margins while hollowing out trust.
 
-By pairing local **Compasses** with multi-party **TRADE-OFFS** and **+GIVE** reviews, a self-improving economy spots `-GIVE` contractions at *Discomfort* or *Disadvantage* — while society still holds the energy to change course. Next, **[4.2.2 Human Sovereignty in an AI Economy](./03-human-sovereignty-in-an-ai-economy.md)** examines how to protect human judgement inside an increasingly automated world.
+By pairing local **Compasses** with multi-party **TRADE-OFFS** and **+GIVE** reviews, a self-improving economy spots `-GIVE` contractions at *Discomfort* or *Disadvantage* — while society still holds the energy to change course. Next, **[5.2.2 Human Sovereignty in an AI Economy](./03-human-sovereignty-in-an-ai-economy.md)** examines how to protect human judgement inside an increasingly automated world.
 
 <ShareableQuote
   label="GIVE (+GIVE / -GIVE)"

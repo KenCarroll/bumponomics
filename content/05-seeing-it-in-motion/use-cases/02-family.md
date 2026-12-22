@@ -1,13 +1,13 @@
 ---
 layout: doc
-title: "5.3.2 Family"
+title: "6.2.2 Family"
 ---
 
-<BumpsIcon name="social" eyebrow="Part V · Micro Use-Cases" />
+<BumpsIcon name="social" eyebrow="Part VI · Micro Applications" />
 
-# <BumpsIcon name="social" :size="28" /> 5.3.2 Family
+# <BumpsIcon name="social" :size="28" /> 6.2.2 Family
 
-A household is a living multi-generational economy — balancing housing, bills, childcare, eldercare, school schedules, and emotional rest across people at completely different stages of life (Chapter 3.3.1).
+A household is a living multi-generational economy — balancing housing, bills, childcare, eldercare, school schedules, and emotional rest across people at completely different stages of life (Chapter 4.3.1).
 
 Conflict inside families rarely comes from bad intent. It erupts when unpaid care, invisible mental load, and differing lived perspectives go unnamed until exhaustion turns small misunderstandings into chronic resentment.
 
@@ -35,7 +35,7 @@ Picture a dual-income household with two young children and an ageing parent nea
 > [!NOTE] Real-World Case — Placeholder (Family)
 > **To be added:** One grounded household story (such as navigating eldercare or dual-career childcare strain) showing how **DEBASE** and multi-party **TRADE-OFFS** restored fairness and relieved chronic family burnout.
 
-Alongside home life, most adults spend a large share of their finite energy navigating work and livelihood — explored next in **[5.3.3 Career Progression](./03-career-progression.md)**.
+Alongside home life, most adults spend a large share of their finite energy navigating work and livelihood — explored next in **[6.2.3 Career Progression](./03-career-progression.md)**.
 
 > [!IMPORTANT] Key Points
 > - Families span multiple lifecycles and perspectives; **DEBASE** turns household friction into shared understanding without forcing identical viewpoints.

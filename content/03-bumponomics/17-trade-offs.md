@@ -1,16 +1,16 @@
 ---
 layout: doc
-title: "3.5.2 TRADE-OFFS"
+title: "4.5.2 TRADE-OFFS"
 ---
 
-<BumpsIcon name="sparring" eyebrow="Part III · Putting Them in Motion" />
+<BumpsIcon name="sparring" eyebrow="Part IV · Putting Them in Motion" />
 
-# <BumpsIcon name="tradeoffs" :size="28" /> 3.5.2 TRADE-OFFS
+# <BumpsIcon name="tradeoffs" :size="28" /> 4.5.2 TRADE-OFFS
 
 > *"The trouble with money is I just don't get it."*
 > — **The author** *(double meaning intended)*
 
-Every choice in life or business has a cost — and money is only **one** of the currencies you spend.
+Putting **SPARRING** in motion forces a hard accounting choice. Every move in life or business has a cost — and money is only **one** of the currencies you spend.
 
 Market prices are fast and useful for trading physical goods, and **BUMPONOMICS®** does not abolish them. The trouble starts when we ask **a single monetary number** to measure things prices cannot see: human health, mental bandwidth, fairness, community trust, and living ecosystems. When those real costs sit off the books, a decision can look profitable on paper while quietly exhausting people and draining the environment.
 
@@ -75,7 +75,7 @@ When two outcomes genuinely clash (such as urgent housing versus fragile habitat
 
 Multi-party **TRADE-OFFS** also carries real coordination costs (**Ronald Coase**, 1937). It is reserved for structural rule-setting and major spillovers — never as a substitute for fast, everyday market clearing.
 
-With both the **SPARRING** loop and honest **TRADE-OFFS** accounting now standing cleanly on their own, **[3.6 Visualising Problems](./36-visualising-problems.md)** translates the entire model into the visual domain — before **[Part IV — Strategy](../04-possible-directions-and-transition/00-part-4-summary.md)** turns to how different actors steer it strategically.
+With both the **SPARRING** loop and honest **TRADE-OFFS** accounting now standing cleanly on their own, **[4.6 Visualising Problems](./36-visualising-problems.md)** translates the entire model into the visual domain — before **[Part V — Theory Into Practice](../04-possible-directions-and-transition/00-part-4-summary.md)** turns to how different actors steer it strategically.
 
 <ShareableQuote
   label="TRADE-OFFS"

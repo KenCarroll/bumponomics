@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "5.1 A Worked Example End-to-End"
+title: "6.1.1 A Worked Example End-to-End"
 ---
 
-# 5.1 A Worked Example End-to-End
+# 6.1.1 A Worked Example End-to-End
 
 To see how **BUMPONOMICS®** works as a pragmatic playbook, let us walk one **illustrative everyday scenario** through the entire operating system from start to finish.
 
@@ -78,7 +78,7 @@ Picture a **30-person contractor** underbid by 15% by a corner-cutting rival. In
 | **Meso**<br>*(Enterprise)* | **Failing Local Retailer:** E-commerce competition drains footfall and cash flow. | Pivot spare storefront hours into paid local community workshops. | Rapid workshop demand creates retail scheduling and local zoning clashes. |
 | **Macro**<br>*(Societal)* | **Regional Carbon Emissions:** Rising industrial emissions overshoot ecological boundaries. | Launch a regional cap-and-trade network with verified ceilings. | Cross-border carbon tariff disputes with high-emission trading partners. |
 
-*Explore all nine cross-scale landscapes in **[Illustrative Landscapes Across Scales](/scenarios)**, or continue to **[5.2 Adoption Across Scales](./02-adoption-across-scales.md)** to see how this spreads across Micro, Meso, and Macro life.*
+*Explore all nine cross-scale landscapes in **[Illustrative Landscapes Across Scales](/scenarios)**, or continue to **[6.1.2 Adoption Across Scales](./02-adoption-across-scales.md)** to see how this spreads across Micro, Meso, and Macro life.*
 
 > [!NOTE] Real-World End-to-End Case & Live `bumps.app` Walkthrough — Placeholder
 > **To be added:** One verified real-world case study (business, public-sector, or household) accompanied by annotated **[bumps.app](https://www.bumps.app)** screenshots tracing the full arc from Situation and 4Ds corroboration through **SPARRING**, **TRADE-OFFS**, and verified **+GIVE** review.

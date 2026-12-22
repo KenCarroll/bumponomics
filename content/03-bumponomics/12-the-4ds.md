@@ -1,16 +1,16 @@
 ---
 layout: doc
-title: "3.4.2 The 4Ds"
+title: "4.4.2 The 4Ds"
 ---
 
-<BumpsIcon name="problem" eyebrow="Part III · Problems" />
+<BumpsIcon name="problem" eyebrow="Part IV · Problems" />
 
-# <BumpsIcon name="fourds" :size="28" /> 3.4.2 The 4Ds
+# <BumpsIcon name="fourds" :size="28" /> 4.4.2 The 4Ds
 
 > *"The biggest problem in the world could have been solved when it was small."*
 > — **Laozi**, *Tao Te Ching* (Chapter 63, trans. **Witter Bynner**, 1944)
 
-In modern markets, workplaces, and politics, scarce human attention is pulled in two destructive directions at once. Early, unpriced breakdowns — staff burnout, thinning soil, eroding trust — are ignored until they become expensive emergencies, while minor annoyances and vanity initiatives capture budgets with no real harm at stake.
+Once real problems are on the table, the expedition immediately hits a signal-to-noise dilemma. In modern markets, workplaces, and politics, scarce human attention is pulled in two destructive directions at once: early breakdowns are ignored until they become expensive emergencies, while minor annoyances capture budgets with no real harm at stake.
 
 Inside organisations, this blindness is structural. In his **Iceberg of Ignorance** study at Calsonic (**Sidney Yoshida**, 1989), only **4%** of frontline problems were known to senior executives and **9%** to middle managers — while **100%** were known to frontline staff.
 
@@ -40,7 +40,7 @@ The **1× → 2× → 4× → 8×** progression is not an empirical claim that h
 
 Keeping **the 4Ds** strictly a strain scale is deliberate. Real **BUMPS®** problems are **mission-critical, not optional** — ignoring them carries living consequence. Adding a positive fifth D such as *Delight* would blur non-optional harm with manufactured demand; positive joy, curiosity, craft, and flourishing belong instead to **States-of-Beings+**, **Compasses**, and **+GIVE**.
 
-Yet any severity scale invites gaming: **what stops every loud faction from claiming its own discomfort is an 8× emergency?** **[3.4.3 Proof-of-Problem](./13-proof-of-problem.md)** answers that exact problem.
+Yet any severity scale invites gaming: **what stops every loud faction from claiming its own discomfort is an 8× emergency?** **[4.4.3 Proof-of-Problem](./13-proof-of-problem.md)** answers that exact problem.
 
 <ShareableQuote
   label="The 4Ds"

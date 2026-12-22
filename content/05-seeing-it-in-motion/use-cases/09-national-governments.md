@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "5.3.9 National Governments"
+title: "6.4.2 National Governments"
 ---
 
-<BumpsIcon name="give" eyebrow="Part V · Macro Use-Cases" />
+<BumpsIcon name="give" eyebrow="Part VI · Macro Applications" />
 
-# <BumpsIcon name="give" :size="28" /> 5.3.9 National Governments
+# <BumpsIcon name="give" :size="28" /> 6.4.2 National Governments
 
 National governments set the overarching accounting rules, tax incentives, legal boundaries, and public infrastructure that shape every enterprise and household beneath them. Yet national policy routinely falls into **Goodhart's Law** (1975) — chasing headline GDP volume or short electoral targets while healthcare backlogs, housing strain, and ecological depletion compound underneath.
 
@@ -18,7 +18,7 @@ At the national layer, **BUMPS®** thinking focuses central authority on what on
 * <BumpsIcon name="review" :size="16" /> **Auditing Policy by OOSAWID, Not Intentions:** Judging laws, subsidies, and programmes by verified results (*Outcomes Of a System Are What It Does*). Because officials face electoral and turf incentives (**Buchanan & Tullock**, 1962), sunset clauses must expire automatically unless renewed by explicit vote.
 * <BumpsIcon name="tradeoffs" :size="16" /> **Redrawing Blind Accounting Boundaries:** Using multi-party **TRADE-OFFS** and **+GIVE** viability checks alongside fiscal accounts so unpriced pollution, burnout, and infrastructure decay stop registering as "growth".
 * <BumpsIcon name="boundary" :size="16" /> **Dissolving Perverse Incentives Instead of Layering Red Tape:** Testing whether a chronic national breakdown can be *Dissolved* by fixing a distorted tax, procurement, or regulatory rule before bolting on another permanent bureaucracy.
-* <BumpsIcon name="collaborate" :size="16" /> **Continuous Public Telemetry Over Periodic Party Theatre:** Making public services, tenders, and corroborated **4D** trends visible on an open **Marketplace of Problems** (Chapter 4.2.3) lets citizens participate continuously along a collective **Compass** — shifting formal elections away from routine partisan turnover towards legitimate structural re-organisation whenever national **BUMPSCAPES™** evolve (Chapter 4.2.4).
+* <BumpsIcon name="collaborate" :size="16" /> **Continuous Public Telemetry Over Periodic Party Theatre:** Making public services, tenders, and corroborated **4D** trends visible on an open **Marketplace of Problems** (Chapter 5.2.3) lets citizens participate continuously along a collective **Compass** — shifting formal elections away from routine partisan turnover towards legitimate structural re-organisation whenever national **BUMPSCAPES™** evolve (Chapter 5.2.4).
 
 ---
 
@@ -34,7 +34,7 @@ Picture a national health and housing system trapped in a classic **Wrong-Pocket
 > [!NOTE] Real-World Case — Placeholder (National Governments)
 > **To be added:** One concrete national policy or public-procurement audit illustrating how **OOSAWID** reviews and boundary redesign outperformed traditional top-down programme expansion.
 
-Finally, the largest pressures of our century — climate, trade, oceans, AI governance, and conflict — cross national borders entirely, bringing us to **[5.3.10 International Relations](./10-international-relations.md)**.
+Finally, the largest pressures of our century — climate, trade, oceans, AI governance, and conflict — cross national borders entirely, bringing us to **[6.4.3 International Relations](./10-international-relations.md)**.
 
 > [!IMPORTANT] Key Points
 > - National governments achieve far more by fixing distorted accounting boundaries and perverse incentives than by micromanaging local life.

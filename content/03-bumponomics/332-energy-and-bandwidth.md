@@ -1,16 +1,16 @@
 ---
 layout: doc
-title: "3.3.2 Energy and Bandwidth"
+title: "4.3.2 Energy and Bandwidth"
 ---
 
-<BumpsIcon name="participant" eyebrow="Part III · Participants" />
+<BumpsIcon name="participant" eyebrow="Part IV · Participants" />
 
-# <BumpsIcon name="energy" :size="28" /> 3.3.2 Energy and Bandwidth
+# <BumpsIcon name="energy" :size="28" /> 4.3.2 Energy and Bandwidth
 
 > *"Where there is no question of a problem to be solved or a difficulty to be surmounted, the course of suggestions flows on at random."*
 > — **John Dewey**, *How We Think* (1910)
 
-Sustaining any living **State-of-Being** (Chapter 3.3.1) inside a physical place obeys two unforgiving constraints: **thermodynamic energy** and **finite cognitive bandwidth**.
+Sustaining any living **State-of-Being** (Chapter 4.3.1) inside a physical place obeys two unforgiving constraints: **thermodynamic energy** and **finite cognitive bandwidth**.
 
 Ignoring either constraint produces economies that burn out people, exhaust ecosystems, and drown decision-makers in noise.
 
@@ -50,7 +50,7 @@ Modern economies make this constraint far harder by flooding daily life with **n
 
 An economy built for real living participants respects both limits: it accounts honestly for external energy throughput *and* protects finite human attention rather than treating human beings like tireless machines.
 
-Operating on finite energy and limited bandwidth inside a shifting environment forces every living participant to interpret what is happening around them from their own vantage point. That brings us to **[3.3.3 Sensemaking](./05-perspectives-and-debase.md)**.
+Operating on finite energy and limited bandwidth inside a shifting environment forces every living participant to interpret what is happening around them from their own vantage point. That brings us to **[4.3.3 Sensemaking](./05-perspectives-and-debase.md)**.
 
 > [!IMPORTANT] Key Points
 > - Every living organism must continuously acquire and dissipate energy to stay alive (**Schrödinger**, 1944; **Prigogine**, 1977).

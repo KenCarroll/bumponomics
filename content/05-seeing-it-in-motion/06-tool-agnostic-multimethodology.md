@@ -1,12 +1,12 @@
 ---
 layout: doc
-title: "5.6 Tool-Agnostic Multimethodology"
+title: "6.5.2 Tool-Agnostic Multimethodology"
 status: active
 ---
 
-<BumpsIcon name="playbook" eyebrow="Part V · Applications" />
+<BumpsIcon name="playbook" eyebrow="Part VI · Cross-Scale Enablers" />
 
-# <BumpsIcon name="playbook" :size="28" /> 5.6 Tool-Agnostic Multimethodology
+# <BumpsIcon name="playbook" :size="28" /> 6.5.2 Tool-Agnostic Multimethodology
 
 > *"I suppose it is tempting, if the only tool you have is a hammer, to treat everything as if it were a nail."*
 > — **Abraham H. Maslow**, *The Psychology of Science* (1966)
@@ -43,7 +43,7 @@ This mirrors **Jackson's EPIC** cycle (*Explore, Produce, Intervene, Check*) and
 | **Purposeful** | **Soft Systems Methodology** (**Checkland**, 1981) | Pairs with **DEBASE** when participants hold clashing worldviews about what the problem even is, structuring workable accommodation. |
 | **Societal and Emancipatory** | **Critical Systems Heuristics (CSH)** (**Ulrich**, 1983) | Pairs with **WHO'S R-ARSED** to expose hidden boundary judgements, excluded groups, and voiceless affected parties. |
 
-Consider how this works on the **High-Street Deliveries** scenario (Chapter 5.1) or **Transforming a Health System** (Chapter 5.5). A local **Swarm** can use **Critical Systems Heuristics** to surface excluded voices (such as unpaid family carers or school parents), **Soft Systems** and **DEBASE** to bridge clashing institutional views, and **System Dynamics** to anticipate policy delays.
+Consider how this works on the **High-Street Deliveries** scenario (Chapter 6.1.1) or **Transforming a Health System** (Chapter 6.4.4). A local **Swarm** can use **Critical Systems Heuristics** to surface excluded voices (such as unpaid family carers or school parents), **Soft Systems** and **DEBASE** to bridge clashing institutional views, and **System Dynamics** to anticipate policy delays.
 
 Meanwhile, the **Viable System Model** keeps a new local hub or care team operationally viable, while **Systems Engineering** or **Lean Six Sigma (DMAIC)** (*Define, Measure, Analyse, Improve, Control*) cuts waste and defects inside stable workflows — only after **SPARRING** confirms the process deserves to stay rather than be dissolved or evolved. Each discipline stays true to its own rigour while serving the same verified **4D** breakdown.
 
@@ -55,11 +55,11 @@ Historically, genuine multimethodology carried a steep practical barrier. Few sm
 
 Because **[the BUMPS® Platform](https://www.bumps.app)** is designed to be **tool-agnostic**, it lowers that barrier dramatically. Anyone working on a live corroborated problem inside the platform can **inject specialist AI skills** — for example, applying a **Viable System Model (VSM)** diagnostic skill, a **System Dynamics** feedback-loop skill, a **Critical Systems Heuristics** boundary check, or a **TRIZ** contradiction skill directly onto the problem landscape.
 
-Crucially, this obeys **Human Intelligence (HI) over AI** (Chapters 3.7.2 and 4.2.2). Injected AI skills generate **quarantined analytical drafts**, never autonomous mandates. Living participants still verify **Proof-of-Problem**, debate **TRADE-OFFS**, choose which falsifiable **SPARRING** moves to run, and attest real-world **Results**.
+Crucially, this obeys **Human Intelligence (HI) over AI** (Chapters 4.7.2 and 5.2.2). Injected AI skills generate **quarantined analytical drafts**, never autonomous mandates. Living participants still verify **Proof-of-Problem**, debate **TRADE-OFFS**, choose which falsifiable **SPARRING** moves to run, and attest real-world **Results**.
 
 Over time, linking diverse human methods and injectable AI skills to real-world outcomes creates a living, recoverable evidence base — putting philosopher of science **Hasok Chang's** pragmatist ideal (2022) of *"building good ontologies that will support coherent activities"* into daily economic practice.
 
-Next, **[5.7 Planning and Project Management](./07-planning-and-project-management.md)** shows how **SPARRING** works alongside everyday budgets, roadmaps, Waterfall, Agile, and digital project trackers.
+With **Part VI — Applications** complete across Micro, Meso, Macro, and cross-scale enablers, **[Conclusion](../conclusion.md)** brings all six parts together into **The Nine Rules of BUMPONOMICS®**.
 
 > [!IMPORTANT] Key Points
 > - **BUMPS®** is a **tool-agnostic operating layer**, hosting specialist methodologies around the same corroborated problem rather than competing with them or causing *"cognitive loss"* (**Jackson**, 2024; 2025).

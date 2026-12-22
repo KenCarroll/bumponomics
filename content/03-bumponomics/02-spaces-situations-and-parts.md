@@ -1,13 +1,13 @@
 ---
 layout: doc
-title: "3.2.1 Situations"
+title: "4.2.1 Situations"
 ---
 
-<BumpsIcon name="space" eyebrow="Part III · Places" />
+<BumpsIcon name="space" eyebrow="Part IV · Places" />
 
-# <BumpsIcon name="situation" :size="28" /> 3.2.1 Situations
+# <BumpsIcon name="situation" :size="28" /> 4.2.1 Situations
 
-When people try to make sense of a messy real-world breakdown, two opposite failures occur:
+The first practical obstacle on our expedition is bounding reality cleanly. When people try to make sense of a messy real-world breakdown, two opposite failures occur:
 * Either they dump every personal, organisational, and global concern into one overwhelming pile until nobody knows where to begin;
 * Or they rip a single symptom out of its living context and treat it as an isolated fault — missing the surrounding tools, rules, currents, and shocks that keep producing it.
 
@@ -40,7 +40,7 @@ Inside every Situation sit real **Parts** — human-made tools, rules, buildings
 ### Analysis and Synthesis: Two Sides of the Same Coin
 Systems thinker **Russell L. Ackoff** observed that modern institutions overwhelmingly default to **reductionism and analysis** — taking problems apart into isolated pieces to see *how* each piece works, while losing sight of the larger whole (**synthesis and holism**) that explains *why* the breakdown keeps recurring. **BUMPS®** thinking deliberately pairs both sides of the coin: examining concrete **Parts** through analysis while holding the surrounding **Space**, **Situation**, and wider **BUMPSCAPE™** in view through synthesis.
 
-Yet no Space or Situation stands completely alone — every household sits inside a neighbourhood, every firm inside a sector, and every sector inside a watershed. **[3.2.2 Local to Global](./03-holons-and-nested-scales.md)** addresses how Places connect across scales.
+Yet no Space or Situation stands completely alone — every household sits inside a neighbourhood, every firm inside a sector, and every sector inside a watershed. **[4.2.2 Local to Global](./03-holons-and-nested-scales.md)** addresses how Places connect across scales.
 
 > [!IMPORTANT] Key Points
 > - **Spaces** partition overwhelming reality into workable boundaries with a clear separation of concerns.

@@ -95,4 +95,4 @@ A metropolitan city experiences a sudden influx of asylum seekers. Local service
 ---
 
 > [!TIP] From Illustrative Scenarios to Live Real-World Cases
-> Ready to map a live, corroborated problem in your own household, organisation, or town? Start on paper with **[5.2 Adoption Across Scales](/05-seeing-it-in-motion/02-adoption-across-scales)** — or explore optional software tooling on **[the BUMPS® Platform](https://www.bumps.app)**.
+> Ready to map a live, corroborated problem in your own household, organisation, or town? Start on paper with **[6.1.2 Adoption Across Scales](/05-seeing-it-in-motion/02-adoption-across-scales)** — or explore optional software tooling on **[the BUMPS® Platform](https://www.bumps.app)**.

@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "4.2.4 Societal Implications"
+title: "5.2.4 Societal Implications"
 ---
 
-<BumpsIcon name="give" eyebrow="Part IV · Societal Implications" />
+<BumpsIcon name="give" eyebrow="Part V · Societal Implications" />
 
-# 4.2.4 Societal Implications
+# 5.2.4 Societal Implications
 
 A genuinely new economic operating system does not stay confined to spreadsheets or central banks. If **BUMPONOMICS®** succeeds at scale, its ripples reshape how power is exercised, what humanity chooses to build, how law adapts, and how we live inside nature.
 
@@ -36,7 +36,7 @@ Once humans recognise that **problems act like social magnets — attracting and
 ### <BumpsIcon name="economic" :size="18" /> Economic — Beyond Perpetual Growth
 The economic alteration is structural from the ground up. Today's **pension funds, savings, and institutional investments** are tethered to speculative perpetual corporate equity and endless throughput growth.
 
-As **BUMPONOMICS** matures, extractive perpetual corporations gradually give way to **problem-bound organisations** — discrete swarms that dissolve cleanly at negligible gains alongside durable charters that endure only while their persistent problem class remains live. Capital markets do not collapse; they evolve away from speculating on permanent organisational survival towards the three-pot funding structure (Chapter 4.2.3): **Stewardship Revenue Bonds** and durable utility charters protecting long-term retiree solvency, diversified **Outcome Funds**, and a **Marketplace of Problems** funding verified dissolution.
+As **BUMPONOMICS** matures, extractive perpetual corporations gradually give way to **problem-bound organisations** — discrete swarms that dissolve cleanly at negligible gains alongside durable charters that endure only while their persistent problem class remains live. Capital markets do not collapse; they evolve away from speculating on permanent organisational survival towards the three-pot funding structure (Chapter 5.2.3): **Stewardship Revenue Bonds** and durable utility charters protecting long-term retiree solvency, diversified **Outcome Funds**, and a **Marketplace of Problems** funding verified dissolution.
 
 ### <BumpsIcon name="technological" :size="18" /> Technological — Radical Selectivity in What We Produce
 The technological implications are equally profound. Strip away manufactured demand and speculative churn, and society confronts a stark personal litmus test: ***if no one paid you to chase contrived output, where would you intrinsically invest your TRADE-OFFS (Time, Resources, Attention, Direction, Energy)?***
@@ -59,7 +59,7 @@ Modern legal systems accumulate layers of static statutes designed largely to pr
 
 In a problem-transforming economy, **law itself adapts around real emerging problems and hard evidence of what actually works**. Rules become lighter, testable, and faster to update: giving temporary organisations simple legal status and clear handoff rules, enforcing hard ecological and fairness baselines, and retiring old laws once the problems behind them have dissolved.
 
-Seeing how these shifts play out across politics, capital, technology, nature, and law sets up the final practical test. In **[Part V — Applications](../05-seeing-it-in-motion/00-part-5-summary.md)**, we move from macro horizons to everyday reality — walking an end-to-end worked example and tracing how adoption unfolds across Micro, Meso, and Macro scales.
+Seeing how these shifts play out across politics, capital, technology, nature, and law sets up the final practical test. In **[Part VI — Applications](../05-seeing-it-in-motion/00-part-5-summary.md)**, we move from macro horizons to everyday reality — walking an end-to-end worked example and tracing how adoption unfolds across Micro, Meso, and Macro scales.
 
 ---
 

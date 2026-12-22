@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "3.2.3 The Technosphere"
+title: "4.2.3 The Technosphere"
 ---
 
-<BumpsIcon name="space" eyebrow="Part III · Places" />
+<BumpsIcon name="space" eyebrow="Part IV · Places" />
 
-# <BumpsIcon name="environment" :size="28" /> 3.2.3 The Technosphere
+# <BumpsIcon name="environment" :size="28" /> 4.2.3 The Technosphere
 
 > *"Today's solutions and systems are tomorrow's liabilities."*
 
@@ -45,13 +45,13 @@ Piling up non-biological clutter while eroding living ecosystems is not genuine 
 
 ## Today's Solutions Are Tomorrow's Liabilities
 
-Every static fix carries a hidden shelf life. As **Peter Senge** (*The Fifth Discipline*, 1990) observed, *"today's problems come from yesterday's 'solutions.'"* Because thermodynamics never pauses and underlying conditions keep shifting (**Bumpstrata™**, Chapter 3.6.3), yesterday's solutions and engineered systems quickly turn into **tomorrow's liabilities** — demanding ongoing **Time, Energy, and Resources** just to stay upright and relevant (**Joseph Tainter**, *The Collapse of Complex Societies*, 1988).
+Every static fix carries a hidden shelf life. As **Peter Senge** (*The Fifth Discipline*, 1990) observed, *"today's problems come from yesterday's 'solutions.'"* Because thermodynamics never pauses and underlying conditions keep shifting (**Bumpstrata™**, Chapter 4.6.3), yesterday's solutions and engineered systems quickly turn into **tomorrow's liabilities** — demanding ongoing **Time, Energy, and Resources** just to stay upright and relevant (**Joseph Tainter**, *The Collapse of Complex Societies*, 1988).
 
 Despite looking like progress, rigid accumulated structures act like balls and chains. They impose an illusion of certainty and predictability onto an inherently uncertain world (**Nassim Nicholas Taleb**, *Antifragile*, 2012). Like wild plants pushing up through concrete, living reality constantly presses against artificial structures that block adaptation — until the brittle foundation cracks and everything built upon it collapses like a stack of bricks.
 
 This reveals a deeper distinction: **"systems" are human constructs** (**Peter Checkland**, 1981). Living nature operates as **Large Living Networks (LLNs)** (**Fritjof Capra**, 1996) — dynamic patterns that look temporarily stable yet continuously grow and re-form far from equilibrium (**Ilya Prigogine & Isabelle Stengers**, 1984).
 
-Because living networks adapt through encounters with their environment and errors (**Karl Popper**, 1999), **networks thinking** and **problems thinking** point to a sharper strategy: **evolve rather than solve** (**James P. Carse**, 1986) — an essential precondition for **Mutually Assured Progress (MAP)** (Chapter 3.3.6).
+Because living networks adapt through encounters with their environment and errors (**Karl Popper**, 1999), **networks thinking** and **problems thinking** point to a sharper strategy: **evolve rather than solve** (**James P. Carse**, 1986) — an essential precondition for **Mutually Assured Progress (MAP)** (Chapter 4.3.5).
 
 ---
 
@@ -61,7 +61,7 @@ Wrapping daily life inside an ever-thicker **Technosphere** creates a subtler ri
 
 When that artificial shell severs our felt belonging to the living world (echoing **E.O. Wilson's** *Biophilia*, 1984, and **John Bellamy Foster's** *metabolic rift*, 1999), societies grow psychologically willing to trash their host environment — or fantasise that humanity has "outgrown" Earth and can simply leave it behind. Yet even off-world survival would first require mastering closed-loop, regenerative **biosphere collaboration** right here.
 
-With **Factor 1 — Places** (`Situations`, `Local to Global`, and `The Technosphere`) in place, **[3.3 Participants](./33-participants.md)** opens **Factor 2 — Participants**: the living organisms and organisations who experience, steer, and contest these places and Spaces.
+With **Factor 1 — Places** (`Situations`, `Local to Global`, and `The Technosphere`) in place, **[4.3 Participants](./33-participants.md)** opens **Factor 2 — Participants**: the living organisms and organisations who experience, steer, and contest these places and Spaces.
 
 <ShareableQuote
   label="The Technosphere"

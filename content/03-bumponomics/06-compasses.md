@@ -1,18 +1,18 @@
 ---
 layout: doc
-title: "3.3.4 Agency"
+title: "4.1.1 Setting a Compass"
 ---
 
-<BumpsIcon name="participant" eyebrow="Part III · Participants" />
+<BumpsIcon name="direction" eyebrow="Part IV · Setting Course" />
 
-# <BumpsIcon name="compass" :size="28" /> 3.3.4 Agency
+# <BumpsIcon name="compass" :size="28" /> 4.1.1 Setting a Compass
 
 > *"We are continually faced by great opportunities brilliantly disguised as insoluble problems."*
 > — **John W. Gardner** (1965)
 
-Once living participants surface how they make sense of a situation (Chapter 3.3.3), the next defining characteristic comes into play: **Agency** — driven by **Purpose**. Living beings do not merely react mechanically to stimuli; they carry care, meaning, and intentional aims that turn aimless change into **Progress** (Chapter 3.1).
+Every expedition into uncharted territory starts with one foundational choice: **Agency** — driven by **Purpose**. Living beings do not merely react mechanically to stimuli; they carry care, meaning, and intentional aims that turn aimless motion into direction.
 
-Running on finite energy and bandwidth (Chapter 3.3.2) inside a shifting fitness landscape, how do participants exercise that agency without burning out or getting trapped?
+When you set out to tackle a **HUMP** — a sprawling, untransformed problematic situation outside the comfortable *adjacent possible* — you cannot begin with a finished blueprint. Running on finite energy and bandwidth inside a shifting fitness landscape, how do participants set course without burning out or getting trapped?
 
 <figure class="editorial-figure">
   <img src="/images/agency-fitness-landscape.jpg" alt="Editorial illustration titled Agency in a Living Fitness Landscape showing a participant at a crossroads facing branching Options & Choices between a shadowed Threats (4Ds Pressure) ravine below and an ascending Opportunities (Higher Ground) plateau ahead." loading="lazy" />
@@ -45,9 +45,9 @@ Inside voluntary organisations where people hold real exit rights, Compasses sca
 
 Compasses establish a defining property of **BUMPONOMICS®**: **the framework itself is neutral.**
 
-Just like double-entry accounting or cartography, BUMPS® does not dictate where anyone's Compass points. A traditional business can point its Compass towards sharpening commercial performance inside today's market system; a cooperative, city council, or watershed coalition can point its Compass towards long-term ecological regeneration. Part III lays out the neutral operating framework; **[Part IV](../04-possible-directions-and-transition/01-possible-directions.md)** separates that neutral machinery from the author's own direction of travel.
+Just like double-entry accounting or cartography, BUMPS® does not dictate where anyone's Compass points. A traditional business can point its Compass towards sharpening commercial performance inside today's market system; a cooperative, city council, or watershed coalition can point its Compass towards long-term ecological regeneration. Part IV lays out the neutral operating framework; **[Part V](../04-possible-directions-and-transition/00-part-4-summary.md)** separates that neutral machinery from the author's own direction of travel.
 
-Yet individual agency rarely operates alone — humans survive, contest power, and act at scale inside groups. **[3.3.5 Ways of Organising](./09-polycentric-governance.md)** examines how relationships between participants produce emergent swarms, social power dynamics, and polycentric coordination across scales.
+Once a Compass sets clear direction inside honest boundaries, the next question on any expedition is **how real progress actually happens across complex living systems**. That brings us to **[4.1.2 A Theory of Progress](./01-conditions-for-progress.md)**.
 
 <ShareableQuote
   label="Compasses"

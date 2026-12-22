@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "5.3.7 Industries and Sectors"
+title: "6.3.4 Industries and Sectors"
 ---
 
-<BumpsIcon name="space" eyebrow="Part V · Meso Use-Cases" />
+<BumpsIcon name="space" eyebrow="Part VI · Meso Applications" />
 
-# <BumpsIcon name="space" :size="28" /> 5.3.7 Industries and Sectors
+# <BumpsIcon name="space" :size="28" /> 6.3.4 Industries and Sectors
 
 Individual companies rarely control the shared terrain they operate inside. Fragile global supply chains, broken technical standards, soaring insurance risk, skills shortages, and race-to-the-bottom pricing traps punish every honest firm in a sector simultaneously — yet single competitors cannot fix those rules alone.
 
@@ -22,7 +22,7 @@ At the industry and ecosystem scale, **BUMPS®** thinking creates structured spa
 > [!NOTE] Real-World Case — Placeholder (Industries and Sectors)
 > **To be added:** One concrete industry-ecosystem case (such as a multi-vendor standards consortium or shared supply-chain resilience coalition) paired with an optional **[bumps.app](https://www.bumps.app)** sector Space walkthrough.
 
-Moving from industry ecosystems into public geography opens the Macro layer, starting with **[5.3.8 Local Government](./08-local-government.md)**.
+Before stepping up to the Macro layer, **[6.3.5 Planning and Project Management](../07-planning-and-project-management.md)** shows how **SPARRING** operates upstream and around budgets, roadmaps, Waterfall, Agile, and digital project trackers.
 
 > [!IMPORTANT] Key Points
 > - Shared sector **Spaces** let competing firms coopete around common standards, supply resilience, and systemic bottlenecks without eroding healthy market competition.

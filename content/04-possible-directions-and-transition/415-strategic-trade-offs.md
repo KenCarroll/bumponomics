@@ -1,19 +1,19 @@
 ---
 layout: doc
-title: "4.1.5 Strategic Trade-Offs"
+title: "5.1.5 Strategic Trade-Offs"
 status: active
 ---
 
-<BumpsIcon name="tradeoffs" eyebrow="Part IV · Strategy" />
+<BumpsIcon name="tradeoffs" eyebrow="Part V · Strategy" />
 
-# <BumpsIcon name="tradeoffs" :size="28" /> 4.1.5 Strategic Trade-Offs
+# <BumpsIcon name="tradeoffs" :size="28" /> 5.1.5 Strategic Trade-Offs
 
 > *"The essence of strategy is choosing what not to do."*
 > — **Michael E. Porter**, *"What Is Strategy?"*, *Harvard Business Review* (1996)
 
 At its core, **Strategy is a Macro-level set of TRADE-OFFS**. Every serious organisation, city, or nation operates with strictly finite **T**ime, **R**esources, **A**ttention, **D**irection, and **E**nergy. Claiming to pursue every desirable goal at once is not strategy; it is a wish-list that hides who pays the bill.
 
-Chapter 3.5.2 introduced the **TRADE-OFFS** ledger for everyday decisions. At the **Macro and strategic scale**, however, trade-offs grow sharper and harder to see — because the people who make a strategic bet are rarely the same people who absorb its long-range side-effects.
+Chapter 4.5.2 introduced the **TRADE-OFFS** ledger for everyday decisions. At the **Macro and strategic scale**, however, trade-offs grow sharper and harder to see — because the people who make a strategic bet are rarely the same people who absorb its long-range side-effects.
 
 ---
 
@@ -39,9 +39,9 @@ Conventional strategy decks bury these tensions behind optimistic projections. *
 
 Pairing **DEBASE** and **WHO'S R-ARSED** with Macro **TRADE-OFFS** keeps strategic power accountable. When every major bet must disclose who bears the **T-R-A-D-E** costs and who absorbs the **O-F-F-S** consequences — paired with affected-party standing and upfront transition shields for voiceless regions and the living operating environment — powerful factions can no longer quietly externalise the downside of their preferred heading.
 
-Even honest Macro trade-offs remain **falsifiable hypotheses**, never permanent decrees. As **Scenario Planning** (Chapter 4.1.2) detects shifting terrain, sequenced **SPARRING** allows societies and organisations to tack early — expanding their room to manoeuvre (**+GIVE**) before an outdated strategic bet hardens into collapse.
+Even honest Macro trade-offs remain **falsifiable hypotheses**, never permanent decrees. As **Scenario Planning** (Chapter 5.1.2) detects shifting terrain, sequenced **SPARRING** allows societies and organisations to tack early — expanding their room to manoeuvre (**+GIVE**) before an outdated strategic bet hardens into collapse.
 
-Everything in **4.1** (`4.1.1`–`4.1.5`) remains neutral across destinations — general-purpose strategic machinery for any society or enterprise navigating a shifting world. In **[4.2 The Author's Compass](./42-the-authors-compass.md)** (`4.2.1`–`4.2.4`), I step out from behind the neutral instrument to share one transparent long-term heading — and its explicit Macro **TRADE-OFFS** — of my own.
+Everything in **5.1** (`5.1.1`–`5.1.5`) remains neutral across destinations — general-purpose strategic machinery for any society or enterprise navigating a shifting world. In **[5.2 The Author's Compass](./42-the-authors-compass.md)** (`5.2.1`–`5.2.4`), I step out from behind the neutral instrument to share one transparent long-term heading — and its explicit Macro **TRADE-OFFS** — of my own.
 
 <ShareableQuote
   label="Strategic Trade-Offs"

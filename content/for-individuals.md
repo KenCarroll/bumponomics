@@ -31,7 +31,7 @@ Modern culture treats problems either as a personal failure to hide or as a poli
 Explore the **Micro** layer on its own without wading into corporate or macroeconomic chapters:
 
 * **[1.1 Everyday Life (Micro)](/01-our-common-ground/01-personal-and-household-problems):** Everyday essentials, caregiving, finite mental bandwidth, and how wider systems press into daily life.
-* **[3.4.1 What's a Problem?](/03-bumponomics/10-what-a-problem-actually-is):** Why real problems are not optional *"challenges"*, and why isolated fixes shift strain into neighbouring parts of life.
-* **[3.4.2 The 4Ds](/03-bumponomics/12-the-4ds)** & **[3.4.3 Proof-of-Problem](/03-bumponomics/13-proof-of-problem):** Separating genuine, escalating harm from everyday noise.
-* **[3.5.1 The SPARRING Engine](/03-bumponomics/16-the-sparring-engine):** How natural human adaptation works — and why stopping at *negligible gains* matters.
-* **[5.2 Adoption Across Scales (Micro)](/05-seeing-it-in-motion/02-adoption-across-scales#micro-scale-everyday-life):** How the Micro layer connects upward into teams and communities *(with zero software required, or optional shared spaces on [the BUMPS® Platform](https://www.bumps.app))*.
+* **[4.4.1 What's a Problem?](/03-bumponomics/10-what-a-problem-actually-is):** Why real problems are not optional *"challenges"*, and why isolated fixes shift strain into neighbouring parts of life.
+* **[4.4.2 The 4Ds](/03-bumponomics/12-the-4ds)** & **[4.4.3 Proof-of-Problem](/03-bumponomics/13-proof-of-problem):** Separating genuine, escalating harm from everyday noise.
+* **[4.5.1 The SPARRING Engine](/03-bumponomics/16-the-sparring-engine):** How natural human adaptation works — and why stopping at *negligible gains* matters.
+* **[6.1.2 Adoption Across Scales (Micro)](/05-seeing-it-in-motion/02-adoption-across-scales#micro-scale-everyday-life):** How the Micro layer connects upward into teams and communities *(with zero software required, or optional shared spaces on [the BUMPS® Platform](https://www.bumps.app))*.

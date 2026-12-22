@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "4.1.1 Strategy and Possible Directions"
+title: "5.1.1 Strategy and Possible Directions"
 ---
 
-# 4.1.1 Strategy and Possible Directions
+# 5.1.1 Strategy and Possible Directions
 
-Strip away boardroom jargon and **Strategy** comes down to two plain questions: **what do you want to achieve, and how are you going to get there?**
+Strip away boardroom jargon and **Strategy** is the interim bridge between designing a progress engine and putting it to work. Weighing **WHO'S R-ARSED** and finite **TRADE-OFFS**, choosing *not* to absolve comes down to two plain questions across Micro, Meso, and Macro life: **what do you want to achieve, and how are you going to get there?**
 
 Decades of strategy research point to the same underlying mechanics:
 * **Honest Diagnosis Over Wishful Goals:** Strategist **Richard Rumelt** (*Good Strategy Bad Strategy*, 2011) argued that real strategy starts with an honest diagnosis of the central obstacle, paired with a clear guiding policy and coherent action — never fluff or slogans.
@@ -13,9 +13,9 @@ Decades of strategy research point to the same underlying mechanics:
 * **Emergent Adaptation Over Frozen Plans:** **Henry Mintzberg** (*The Rise and Fall of Strategic Planning*, 1994) showed that in shifting environments, viable strategy emerges through disciplined learning rather than rigid five-year binders.
 * **Clear Choices:** **A.G. Lafley and Roger Martin** (*Playing to Win*, 2013) framed strategy as an integrated set of choices about *where to play* and *how to win*.
 
-Look back at Part III through that lens. **BUMPONOMICS® and BUMPS® thinking are fundamentally a Strategy engine:** naming real **Situations** and **Problems** (*diagnosis*), authoring a **Compass** (*guiding policy and what not to do*), running **SPARRING** (*emergent coherent action*), and making **Macro-level TRADE-OFFS** explicit.
+Look back at Part IV through that lens. **BUMPONOMICS® and BUMPS® thinking are fundamentally a Strategy engine:** naming real **Situations** and **Problems** (*diagnosis*), authoring a **Compass** (*guiding policy and what not to do*), running **SPARRING** (*emergent coherent action*), and making **Macro-level TRADE-OFFS** explicit.
 
-In practice, **Strategy is a Macro-level set of TRADE-OFFS** (Chapter 3.5.2). Every strategic bearing commits finite **T**ime, **R**esources, **A**ttention, **D**irection, and **E**nergy to one path — while deliberately refusing other paths — and forces an honest accounting of how those choices reshape the **O**perating Environment, the **F**uture, **F**airness, and lived **S**tates-of-Beings.
+In practice, **Strategy is a Macro-level set of TRADE-OFFS** (Chapter 4.5.2). Every strategic bearing commits finite **T**ime, **R**esources, **A**ttention, **D**irection, and **E**nergy to one path — while deliberately refusing other paths — and forces an honest accounting of how those choices reshape the **O**perating Environment, the **F**uture, **F**airness, and lived **S**tates-of-Beings.
 
 ---
 
@@ -45,15 +45,15 @@ Neither is "cheating" the framework. Different actors hold different values, con
 
 Intellectual honesty requires drawing a sharp line between **the neutral Strategy engine** and **the author's own chosen heading**.
 
-Everything in **Part III** and branch **4.1** (`4.1.1`–`4.1.5`) is open, general-purpose strategic machinery — usable regardless of which destination you choose. In **[4.2 The Author's Compass](./42-the-authors-compass.md)** (`4.2.1–4.2.4`), I step out from behind the neutral instrument to answer the strategic question directly for myself: **what future should we aim for, and how do we get there?**
+Everything in **Part IV** and branch **5.1** (`5.1.1`–`5.1.5`) is open, general-purpose strategic machinery — usable regardless of which destination you choose. In **[5.2 The Author's Compass](./42-the-authors-compass.md)** (`5.2.1–5.2.4`), I step out from behind the neutral instrument to answer the strategic question directly for myself: **what future should we aim for, and how do we get there?**
 
-* **Expanding Living Variety Over Raw Volume (`4.2.1`):** Measuring progress by **+GIVE** (*Gross Increased Variety of Environment*) inside hard biophysical ceilings rather than blind GDP growth, and catching progress traps early.
-* **Human Sovereignty Over Automation (`4.2.2`):** Keeping **Human Intelligence (HI) over AI** so automated systems never capture human boundary judgements or truth.
-* **De-Risking Transition (`4.2.3–4.2.4`):** Exploring how capital, pensions, governance, and law could evolve across **PESTEL** dimensions if society chose to move in this direction.
+* **Expanding Living Variety Over Raw Volume (`5.2.1`):** Measuring progress by **+GIVE** (*Gross Increased Variety of Environment*) inside hard biophysical ceilings rather than blind GDP growth, and catching progress traps early.
+* **Human Sovereignty Over Automation (`5.2.2`):** Keeping **Human Intelligence (HI) over AI** so automated systems never capture human boundary judgements or truth.
+* **De-Risking Transition (`5.2.3–5.2.4`):** Exploring how capital, pensions, governance, and law could evolve across **PESTEL** dimensions if society chose to move in this direction.
 
-Before stepping into one specific long-term Compass in `4.2`, four neutral strategic disciplines remain — starting with **how you stress-test a long-range bearing when the landscape itself keeps moving**. That brings us to **[4.1.2 Scenario Planning](./412-scenario-planning.md)**.
+Before stepping into one specific long-term Compass in `5.2`, four neutral strategic disciplines remain — starting with **how you stress-test a long-range bearing when the landscape itself keeps moving**. That brings us to **[5.1.2 Scenario Planning](./412-scenario-planning.md)**.
 
 > [!IMPORTANT] Key Points
 > - **Strategy** is deciding what you want to achieve and how you will get there — uniting honest diagnosis (**Rumelt**), explicit trade-offs (**Porter**), emergent learning (**Mintzberg**), and clear choices (**Lafley & Martin**).
 > - **BUMPONOMICS® is a neutral Strategy engine:** the exact same machinery applies whether your aim is building a business, outcompeting a rival, raising a family, or regenerating an ecosystem.
-> - Branch **`4.2`** (`4.2.1–4.2.4`) transparently presents **the author's own strategic Compass** — clearly separated from the neutral framework itself.
+> - Branch **`5.2`** (`5.2.1–5.2.4`) transparently presents **the author's own strategic Compass** — clearly separated from the neutral framework itself.

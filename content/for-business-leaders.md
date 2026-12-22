@@ -34,7 +34,7 @@ Once a leader makes that shift — seeing the organisation as a **constellation 
 
 Explore the **Meso** layer at your own pace — without having to wade through macroeconomic theory first:
 
-* **Qualifying bottlenecks & adaptive loops:** **[3.4.2 The 4Ds](/03-bumponomics/12-the-4ds)**, **[3.4.3 Proof-of-Problem](/03-bumponomics/13-proof-of-problem)**, and **[3.5.1 The SPARRING Engine](/03-bumponomics/16-the-sparring-engine)**.
-* **Exposing hidden costs & fluid swarms:** **[3.5.2 TRADE-OFFS](/03-bumponomics/17-trade-offs)**, **[3.3.5 Ways of Organising](/03-bumponomics/09-polycentric-governance#swarms-as-emergent-relationships)**, and **[3.6.2 Problem Landscapes](/03-bumponomics/14-bumpscapes)**.
-* **Worked example & organisational adoption:** **[5.1 A Worked Example End-to-End](/05-seeing-it-in-motion/01-a-worked-example-end-to-end)** and **[5.2 Adoption Across Scales (Meso)](/05-seeing-it-in-motion/02-adoption-across-scales#meso-scale-organisations)**.
+* **Qualifying bottlenecks & adaptive loops:** **[4.4.2 The 4Ds](/03-bumponomics/12-the-4ds)**, **[4.4.3 Proof-of-Problem](/03-bumponomics/13-proof-of-problem)**, and **[4.5.1 The SPARRING Engine](/03-bumponomics/16-the-sparring-engine)**.
+* **Exposing hidden costs & fluid swarms:** **[4.5.2 TRADE-OFFS](/03-bumponomics/17-trade-offs)**, **[4.3.4 Ways of Organising](/03-bumponomics/09-polycentric-governance#swarms-as-emergent-relationships)**, and **[4.6.2 Problem Landscapes](/03-bumponomics/14-bumpscapes)**.
+* **Worked example & organisational adoption:** **[6.1.1 A Worked Example End-to-End](/05-seeing-it-in-motion/01-a-worked-example-end-to-end)** and **[6.1.2 Adoption Across Scales (Meso)](/05-seeing-it-in-motion/02-adoption-across-scales#meso-scale-organisations)**.
 * **Optional tooling at scale:** When multi-team, supplier, or customer landscapes outgrow informal visibility, explore **[the BUMPS® Platform](https://www.bumps.app)** — one optional platform built by **Bumpconductor B.V.** to map and transform problems across boundaries.

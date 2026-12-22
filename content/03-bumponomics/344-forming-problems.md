@@ -1,16 +1,16 @@
 ---
 layout: doc
-title: "3.4.4 Forming Problems"
+title: "4.4.4 Forming Problems"
 ---
 
-<BumpsIcon name="problem" eyebrow="Part III · Problems" />
+<BumpsIcon name="problem" eyebrow="Part IV · Problems" />
 
-# <BumpsIcon name="problem" :size="28" /> 3.4.4 Forming Problems
+# <BumpsIcon name="problem" :size="28" /> 4.4.4 Forming Problems
 
 > *"A problem clearly stated is a problem half solved."*
 > — **Dorothea Brande** (1893–1948)
 
-Even after a breakdown is corroborated through **The 4Ds** (Chapter 3.4.2) and **Proof-of-Problem** (Chapter 3.4.3), how people **form** and put words to a problem quietly determines whether anything useful happens next.
+Even after a breakdown is corroborated through **The 4Ds** (Chapter 4.4.2) and **Proof-of-Problem** (Chapter 4.4.3), how people **form** and put words to a problem quietly determines whether anything useful happens next.
 
 In cognitive psychology, **Amos Tversky** and **Daniel Kahneman** (*Science*, 1981) demonstrated that merely changing how the exact same reality is framed dramatically alters how human beings judge risk and act. Equally important, **Horst Rittel and Melvin Webber's** (1973) first law of **wicked problems** states that *"there is no definitive formulation of a wicked problem"* — how participants form, bound, and name a messy real-world breakdown determines whether they unlock collaboration or collapse into blame.
 
@@ -28,12 +28,12 @@ Forming a problem cleanly — especially a wicked one — means paying deliberat
 ### Shaping the Boundary (Dimensions 4–6)
 4. **Framing:** How you perceive the problem from your vantage point — noticing what your angle illuminates and what it quietly leaves in shadow.
 5. **Naming:** How you verbalise the problem in plain language. Loaded labels smuggle in hidden bias or premature solutions; plain naming keeps reality inspectable.
-6. **Containing:** How you scope and bound the problem so it stays actionable without pretending wider upstream forces do not exist — breaking overwhelming Macro **HUMPS** down into workable **BUMPS®** and consumable **LUMPS** (Chapter 3.2.2). Drawing that line is a working guess at a **Markov blanket** (Chapter 2.2.1) — and grouping related problems into a shared **Space** is a nested **Separation of Concerns** (**Edsger Dijkstra**, 1974) boundary judgement for finite human minds.
+6. **Containing:** How you scope and bound the problem so it stays actionable without pretending wider upstream forces do not exist — breaking overwhelming Macro **HUMPS** down into workable **BUMPS®** and consumable **LUMPS** (Chapter 4.2.2). Drawing that line is a working guess at a **Markov blanket** (Chapter 2.2.1) — and grouping related problems into a shared **Space** is a nested **Separation of Concerns** (**Edsger Dijkstra**, 1974) boundary judgement for finite human minds.
 
 ### Navigating Social Tension (Dimensions 7–9)
 7. **Blaming:** The human reflex to pin systemic breakdowns onto individual scapegoats rather than examining the shared rules and incentives keeping the problem alive.
 8. **Polarisation:** How charged naming and blaming push participants into rigid, extreme corners where curiosity and learning stop.
-9. **Common Ground:** Establishing neutral, safe places where differing participants can stand beside the shared evidence without losing face — putting **DEBASE** (Chapter 3.3.3) directly to work.
+9. **Common Ground:** Establishing neutral, safe places where differing participants can stand beside the shared evidence without losing face — putting **DEBASE** (Chapter 4.3.3) directly to work.
 
 ---
 
@@ -45,7 +45,7 @@ When a problem is formed cleanly — grounded in shared experience, bounded prov
 
 Crucially, forming a problem never means **locking it down**. Because real **BUMPS®** (*Big UnTransformed Meaningful Problematic Situations™*) are complex adaptive constellations of interacting **4D** problems, they shift and morph the moment you engage them. Clean formation simply gives participants a live starting point — which **SPARRING** then tests, learns from, and reshapes in motion.
 
-Yet even cleanly formed problems with identical severity behave completely differently depending on how tangled they are underneath. That brings us to **[3.4.5 Problem Complexity](./345-problem-complexity.md)**.
+Yet even cleanly formed problems with identical severity behave completely differently depending on how tangled they are underneath. That brings us to **[4.4.5 Problem Complexity](./345-problem-complexity.md)**.
 
 > [!IMPORTANT] Key Points
 > - How a problem is framed and named shapes every move that follows (**Tversky & Kahneman**, 1981).

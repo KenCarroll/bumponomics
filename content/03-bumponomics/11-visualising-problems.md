@@ -1,17 +1,17 @@
 ---
 layout: doc
-title: "3.6.1 The Visual Bump"
+title: "4.6.1 The Visual Bump"
 status: active
 ---
 
-<BumpsIcon name="bumpscape" eyebrow="Part III · Visualising Problems" />
+<BumpsIcon name="bumpscape" eyebrow="Part IV · Visualising Problems" />
 
-# <BumpsIcon name="problem" :size="28" /> 3.6.1 The Visual Bump
+# <BumpsIcon name="problem" :size="28" /> 4.6.1 The Visual Bump
 
 > *"A problem well put is half-solved."*
 > — **John Dewey**, *Logic: The Theory of Inquiry* (1938)
 
-One reason households, boardrooms, and governments struggle to transform serious problems is that problems remain **invisible**. Inside most rooms, a recurring breakdown behaves like an **invisible elephant**: everyone trips over it, nobody can point to it cleanly without sounding like they are attacking a colleague or admitting personal failure, and flat spreadsheets or issue lists strip away its living connections.
+With the core mechanics working on paper, the expedition hits a human communication wall: problems remain **invisible**. Inside most rooms, a recurring breakdown behaves like an **invisible elephant**: everyone trips over it, nobody can point to it cleanly without sounding personal, and flat spreadsheets strip away its living connections.
 
 Because there is no shared object in the middle of the room, conversations turn personal — people talk *at* each other instead of examining the reality between them.
 
@@ -55,13 +55,13 @@ Picture a **non-uniform**, segmented ring of moats around the bump's perimeter. 
 * **The Solver's and Entrepreneur's Moat:** Regulatory capture, licensing monopolies, procurement walls, data silos, or upfront capital barriers preventing capable swarms from transforming a visible problem.
 * **The Incumbent's Drawbridge:** Actors profiting from a *Revolve* state often enjoy easy access across their own segment while keeping moats wide and deep for challengers.
 
-**Power and Self-Service Depend on Access:** In practice, relational power (**WHO'S R-ARSED**, Chapter 3.3.5) often comes down to who controls the moat. A participant's ability to *self-serve* a problem depends directly on access to signals and information from other participants. Whenever a problem's **Orchestrator** doubles as a **Hinderer** or **Revolve** incumbent, they tightly gatekeep access to both participants and the wider ecosystem — preserving dependency by ensuring nobody can coordinate or act without crossing their tollbooth.
+**Power and Self-Service Depend on Access:** In practice, relational power (**WHO'S R-ARSED**, Chapter 4.3.4) often comes down to who controls the moat. A participant's ability to *self-serve* a problem depends directly on access to signals and information from other participants. Whenever a problem's **Orchestrator** doubles as a **Hinderer** or **Revolve** incumbent, they tightly gatekeep access to both participants and the wider ecosystem — preserving dependency by ensuring nobody can coordinate or act without crossing their tollbooth.
 
-The same moat dynamic plays out across public life and corporations. In democracies, citizens expect open civic access to shared public problems, yet government bodies often gatekeep data to steer action towards a partisan **political Compass**. Inside corporate hierarchies, power sits with whoever restricts access by job title — whereas opening an **internal Marketplace of Problems** (Chapter 4.2.3) unlocks genuine agility while keeping legitimate legal and safety sign-offs intact.
+The same moat dynamic plays out across public life and corporations. In democracies, citizens expect open civic access to shared public problems, yet government bodies often gatekeep data to steer action towards a partisan **political Compass**. Inside corporate hierarchies, power sits with whoever restricts access by job title — whereas opening an **internal Marketplace of Problems** (Chapter 5.2.3) unlocks genuine agility while keeping legitimate legal and safety sign-offs intact.
 
 Not every moat is harmful: clinical licensing rightly bars unqualified actors from surgery, whereas capture moats protect stagnant rents. Sometimes the highest-leverage **SPARRING** move is not attacking the peak of the bump at all — it is **bridging or draining one stakeholder's moat** so capable participants can finally reach it.
 
-Once a single problem is visible as a **Visual Bump** — together with the **Problem Moats** guarding access to it — the next visual zoom composes many corroborated, 4D-weighted bumps into one living terrain. That brings us to **[3.6.2 Problem Landscapes](./14-bumpscapes.md)**.
+Once a single problem is visible as a **Visual Bump** — together with the **Problem Moats** guarding access to it — the next visual zoom composes many corroborated, 4D-weighted bumps into one living terrain. That brings us to **[4.6.2 Problem Landscapes](./14-bumpscapes.md)**.
 
 > [!IMPORTANT] Key Points
 > - Visualising a problem as a tangible **Visual Bump** moves it from an invisible *"elephant in the room"* into a shared **boundary object** (**Star & Griesemer**, 1989).

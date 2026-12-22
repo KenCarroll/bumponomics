@@ -63,18 +63,33 @@ function buildBookSidebar(contentRoot) {
             d('02-todays-economic-system/10-major-economic-revolutions'),
             d('02-todays-economic-system/11-economic-transformation-lessons-from-history')
           ]
-        },
+        }
+      ]
+    },
+    {
+      text: 'Part III — Problem-Solving Problem Solving',
+      link: '/02-todays-economic-system/30-part-3-summary',
+      collapsed: false,
+      items: [
+        d('02-todays-economic-system/24-problem-solving-problem-solving'),
         d('02-todays-economic-system/12-an-idealised-economic-system')
       ]
     },
     {
-      text: 'Part III — BUMPONOMICS®',
+      text: 'Part IV — BUMPONOMICS®',
       link: '/03-bumponomics/00-part-3-summary',
       collapsed: false,
       items: [
-        d('03-bumponomics/01-conditions-for-progress'),
         {
-          text: '3.2 Places',
+          text: '4.1 Setting Course',
+          collapsed: false,
+          items: [
+            d('03-bumponomics/06-compasses'),
+            d('03-bumponomics/01-conditions-for-progress')
+          ]
+        },
+        {
+          text: '4.2 Places',
           link: '/03-bumponomics/32-places',
           collapsed: false,
           items: [
@@ -84,20 +99,19 @@ function buildBookSidebar(contentRoot) {
           ]
         },
         {
-          text: '3.3 Participants',
+          text: '4.3 Participants',
           link: '/03-bumponomics/33-participants',
           collapsed: false,
           items: [
             d('03-bumponomics/331-states-of-beings'),
             d('03-bumponomics/332-energy-and-bandwidth'),
             d('03-bumponomics/05-perspectives-and-debase'),
-            d('03-bumponomics/06-compasses'),
             d('03-bumponomics/09-polycentric-governance'),
             d('03-bumponomics/336-game-theory')
           ]
         },
         {
-          text: '3.4 Problems',
+          text: '4.4 Problems',
           link: '/03-bumponomics/34-problems',
           collapsed: false,
           items: [
@@ -110,7 +124,7 @@ function buildBookSidebar(contentRoot) {
           ]
         },
         {
-          text: '3.5 Putting Them in Motion',
+          text: '4.5 Putting Them in Motion',
           link: '/03-bumponomics/35-putting-them-in-motion',
           collapsed: false,
           items: [
@@ -119,7 +133,7 @@ function buildBookSidebar(contentRoot) {
           ]
         },
         {
-          text: '3.6 Visualising Problems',
+          text: '4.6 Visualising Problems',
           link: '/03-bumponomics/36-visualising-problems',
           collapsed: false,
           items: [
@@ -129,7 +143,7 @@ function buildBookSidebar(contentRoot) {
           ]
         },
         {
-          text: '3.7 Living and Artificial Intelligence',
+          text: '4.7 Living and Artificial Intelligence',
           collapsed: false,
           items: [
             d('03-bumponomics/337-large-living-networks'),
@@ -140,7 +154,7 @@ function buildBookSidebar(contentRoot) {
       ]
     },
     {
-      text: 'Part IV — Strategy',
+      text: 'Part V — Theory Into Practice',
       link: '/04-possible-directions-and-transition/00-part-4-summary',
       collapsed: false,
       items: [
@@ -150,7 +164,7 @@ function buildBookSidebar(contentRoot) {
         d('04-possible-directions-and-transition/414-integrating-with-existing-economic-systems'),
         d('04-possible-directions-and-transition/415-strategic-trade-offs'),
         {
-          text: "4.2 The Author's Compass",
+          text: "5.2 The Author's Compass",
           link: '/04-possible-directions-and-transition/42-the-authors-compass',
           collapsed: false,
           items: [
@@ -163,33 +177,56 @@ function buildBookSidebar(contentRoot) {
       ]
     },
     {
-      text: 'Part V — Applications',
+      text: 'Part VI — Applications',
       link: '/05-seeing-it-in-motion/00-part-5-summary',
       collapsed: false,
       items: [
-        d('05-seeing-it-in-motion/01-a-worked-example-end-to-end'),
-        d('05-seeing-it-in-motion/02-adoption-across-scales'),
         {
-          text: '5.3 Common Use-Cases',
-          link: '/05-seeing-it-in-motion/03-common-use-cases',
+          text: '6.1 Seeing It in Motion',
+          collapsed: false,
+          items: [
+            d('05-seeing-it-in-motion/01-a-worked-example-end-to-end'),
+            d('05-seeing-it-in-motion/02-adoption-across-scales')
+          ]
+        },
+        {
+          text: '6.2 Micro Applications',
           collapsed: false,
           items: [
             d('05-seeing-it-in-motion/use-cases/01-personal-life'),
             d('05-seeing-it-in-motion/use-cases/02-family'),
-            d('05-seeing-it-in-motion/use-cases/03-career-progression'),
+            d('05-seeing-it-in-motion/use-cases/03-career-progression')
+          ]
+        },
+        {
+          text: '6.3 Meso Applications',
+          collapsed: false,
+          items: [
             d('05-seeing-it-in-motion/use-cases/04-teams'),
             d('05-seeing-it-in-motion/use-cases/05-small-business'),
             d('05-seeing-it-in-motion/use-cases/06-corporations'),
             d('05-seeing-it-in-motion/use-cases/07-industries-and-sectors'),
-            d('05-seeing-it-in-motion/use-cases/08-local-government'),
-            d('05-seeing-it-in-motion/use-cases/09-national-governments'),
-            d('05-seeing-it-in-motion/use-cases/10-international-relations')
+            d('05-seeing-it-in-motion/07-planning-and-project-management')
           ]
         },
-        d('05-seeing-it-in-motion/04-a-shared-language-across-domains'),
-        d('05-seeing-it-in-motion/05-transforming-a-health-system'),
-        d('05-seeing-it-in-motion/06-tool-agnostic-multimethodology'),
-        d('05-seeing-it-in-motion/07-planning-and-project-management')
+        {
+          text: '6.4 Macro Applications',
+          collapsed: false,
+          items: [
+            d('05-seeing-it-in-motion/use-cases/08-local-government'),
+            d('05-seeing-it-in-motion/use-cases/09-national-governments'),
+            d('05-seeing-it-in-motion/use-cases/10-international-relations'),
+            d('05-seeing-it-in-motion/05-transforming-a-health-system')
+          ]
+        },
+        {
+          text: '6.5 Cross-Scale Enablers',
+          collapsed: false,
+          items: [
+            d('05-seeing-it-in-motion/04-a-shared-language-across-domains'),
+            d('05-seeing-it-in-motion/06-tool-agnostic-multimethodology')
+          ]
+        }
       ]
     },
     {
@@ -289,10 +326,11 @@ export default withPwa(defineConfig({
       { text: 'Home', link: '/' },
       { text: 'Introduction', link: '/introduction' },
       { text: 'Part I: Common Ground', link: '/01-our-common-ground/00-part-1-summary' },
-      { text: 'Part II: Today\'s System', link: '/02-todays-economic-system/00-part-2-summary' },
-      { text: 'Part III: BUMPONOMICS®', link: '/03-bumponomics/00-part-3-summary' },
-      { text: 'Part IV: Strategy', link: '/04-possible-directions-and-transition/00-part-4-summary' },
-      { text: 'Part V: Applications', link: '/05-seeing-it-in-motion/00-part-5-summary' },
+      { text: 'Part II: Economic Systems', link: '/02-todays-economic-system/00-part-2-summary' },
+      { text: 'Part III: Problem-Solving Problem Solving', link: '/02-todays-economic-system/30-part-3-summary' },
+      { text: 'Part IV: BUMPONOMICS®', link: '/03-bumponomics/00-part-3-summary' },
+      { text: 'Part V: Theory Into Practice', link: '/04-possible-directions-and-transition/00-part-4-summary' },
+      { text: 'Part VI: Applications', link: '/05-seeing-it-in-motion/00-part-5-summary' },
       { text: 'Conclusion', link: '/conclusion' },
       { text: 'Playbook (1 Page)', link: '/playbook' },
       { text: 'Key Points', link: '/key-takeaways' },

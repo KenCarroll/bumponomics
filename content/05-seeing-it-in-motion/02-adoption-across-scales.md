@@ -1,9 +1,9 @@
 ---
 layout: doc
-title: "5.2 Adoption Across Scales"
+title: "6.1.2 Adoption Across Scales"
 ---
 
-# 5.2 Adoption Across Scales
+# 6.1.2 Adoption Across Scales
 
 Real economic change does not wait for a global treaty. Better ideas alone rarely break entrenched network lock-in (**W. Brian Arthur**, *Increasing Returns and Path Dependence*, 1994). Like **Dave Snowden & The Cynefin Company's** *Vector Theory of Change*, **BUMPONOMICS®** refuses rigid end-state blueprints: it starts from present reality wherever a person, business, or community refuses to keep funding a broken loop, tests small falsifiable moves, and lets proven results compound across scales.
 
@@ -59,7 +59,7 @@ When a problem spans neighbourhoods, supply chains, watersheds, or industry stan
 > [!NOTE] Live Platform Showcase & Real-World Cases — Coming Soon
 > Annotated screenshots, live public Spaces, corroborated real-world cases, and historical **Bumpstrata™** traces from **[the BUMPS Platform](https://www.bumps.app)** will be added here upon platform launch.
 
-Next, **[5.3 Common Use-Cases](./03-common-use-cases.md)** maps how this exact method applies across ten everyday arenas — from personal life and families to corporations, industries, governments, and international relations.
+Next, we walk through concrete applications across **Micro**, **Meso**, and **Macro** scales — starting at the personal layer in **[6.2.1 Personal Life](./use-cases/01-personal-life.md)** (or browse all ten arenas at a glance in **[Applications Across Scales](./03-common-use-cases.md)**).
 
 > [!IMPORTANT] Key Points
 > - **BUMPONOMICS®** is an open lens and operating method usable at Micro, Meso, or Macro scale with zero software lock-in.

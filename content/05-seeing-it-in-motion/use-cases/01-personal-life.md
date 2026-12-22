@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "5.3.1 Personal Life"
+title: "6.2.1 Personal Life"
 ---
 
-<BumpsIcon name="participant" eyebrow="Part V · Micro Use-Cases" />
+<BumpsIcon name="participant" eyebrow="Part VI · Micro Applications" />
 
-# <BumpsIcon name="participant" :size="28" /> 5.3.1 Personal Life
+# <BumpsIcon name="participant" :size="28" /> 6.2.1 Personal Life
 
 Modern consumer economies constantly pull individual attention towards manufactured wants, productivity guilt, and quick-fix subscriptions — while real personal strain quietly stacks across housing, cost of living, health, rest, and loneliness (Chapter 1.1).
 
@@ -24,7 +24,7 @@ At the personal scale, **BUMPS®** thinking works directly in everyday thought �
 > [!NOTE] Real-World Case — Placeholder (Personal Life)
 > **To be added:** One grounded personal story illustrating how mapping a mental **BUMPSCAPE™** and running a lightweight **SPARRING** loop dissolved a recurring personal bottleneck without bolting on costly dependencies.
 
-Personal choices rarely stay purely individual — most immediately intersect with partners, children, and ageing parents in **[5.3.2 Family](./02-family.md)**.
+Personal choices rarely stay purely individual — most immediately intersect with partners, children, and ageing parents in **[6.2.2 Family](./02-family.md)**.
 
 > [!IMPORTANT] Key Points
 > - Personal **BUMPS®** thinking protects finite energy and cognitive bandwidth by separating real **4D** strain from manufactured noise.

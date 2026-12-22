@@ -1,12 +1,12 @@
 ---
 layout: doc
-title: "5.3.3 Career Progression"
+title: "6.2.3 Career Progression"
 status: active
 ---
 
-<BumpsIcon name="compass" eyebrow="Part V · Micro Use-Cases" />
+<BumpsIcon name="compass" eyebrow="Part VI · Micro Applications" />
 
-# <BumpsIcon name="compass" :size="28" /> 5.3.3 Career Progression
+# <BumpsIcon name="compass" :size="28" /> 6.2.3 Career Progression
 
 Conventional career advice treats work as a fixed ladder of job titles, credentials, and rigid five-year plans. In fast-shifting economies shaped by automation and organisational churn, static ladders snap without warning — leaving capable people trapped in obsolete roles or chasing promotions that drain their **States-of-Beings**.
 
@@ -16,7 +16,7 @@ Conventional career advice treats work as a fixed ladder of job titles, credenti
 
 Seeing work through a **BUMPS®** lens turns career progression from credential-chasing into live problem navigation:
 
-* <BumpsIcon name="bumpscape" :size="16" /> **Reading Organisational BUMPSCAPES™:** Every job exists because a real problem needs transforming (the **4D Consequence Test**, Chapter 3.3.5). Spotting which high-stakes problems inside a company or sector are genuinely escalating reveals where lasting value and influence actually sit.
+* <BumpsIcon name="bumpscape" :size="16" /> **Reading Organisational BUMPSCAPES™:** Every job exists because a real problem needs transforming (the **4D Consequence Test**, Chapter 4.3.4). Spotting which high-stakes problems inside a company or sector are genuinely escalating reveals where lasting value and influence actually sit.
 * <BumpsIcon name="compass" :size="16" /> **Navigating by Compass Instead of Rigid Plans:** Authoring a clear *Direction*, *Anti-Direction*, and *Non-Negotiable Boundaries* lets you adapt cleanly when industries shift, without drifting into reactive firefighting or sunk-cost inertia.
 * <BumpsIcon name="tradeoffs" :size="16" /> **Evaluating Roles by Full TRADE-OFFS:** Weighing a higher salary (*Resources*) honestly against commute hours (*Time*), autonomy (*Direction*), burnout risk (*Energy*), and family health (*States-of-Beings*) before signing a contract.
 
@@ -24,15 +24,15 @@ Seeing work through a **BUMPS®** lens turns career progression from credential-
 
 ## Career Durability in a Post-AI World: The AI Problem Moat
 
-Today's dominant AI is more accurately **Statistical Intelligence (SI)** — pattern engines trained on historical records rather than living participants sensing new reality (Chapter 3.7.2). That distinction gives every worker a plain, practical durability test:
+Today's dominant AI is more accurately **Statistical Intelligence (SI)** — pattern engines trained on historical records rather than living participants sensing new reality (Chapter 4.7.2). That distinction gives every worker a plain, practical durability test:
 
 * **Exposed Work (Shallow AI Moat):** Roles built around predictable, repeatable, process-bound tasks inside known historical patterns — work that does *not* require **DEBASE**, live **SPARRING**, or **WHO'S R-ARSED** judgement.
-* **Durable Work (Deep AI Moat — Unreachable by AI):** Roles anchored in problems with a **deep AI Problem Moat** (Chapter 3.6.1) — meaning problems AI cannot reach *because it is a **Statistical Intelligence (SI)** system* bound to historical records: messy, embodied, relational, or novel **4D** breakdowns demanding **DEBASE** across conflicting perspectives, adaptive **SPARRING** under surprise, and **WHO'S R-ARSED** judgement over power, ethics, and multi-party **TRADE-OFFS** (Chapter 4.2.2).
+* **Durable Work (Deep AI Moat — Unreachable by AI):** Roles anchored in problems with a **deep AI Problem Moat** (Chapter 4.6.1) — meaning problems AI cannot reach *because it is a **Statistical Intelligence (SI)** system* bound to historical records: messy, embodied, relational, or novel **4D** breakdowns demanding **DEBASE** across conflicting perspectives, adaptive **SPARRING** under surprise, and **WHO'S R-ARSED** judgement over power, ethics, and multi-party **TRADE-OFFS** (Chapter 5.2.2).
 
 > [!NOTE] Real-World Case — Placeholder (Career Progression)
 > **To be added:** One grounded career-transition story showing how spotting an unaddressed sector problem and running small falsifiable **SPARRING** moves outperformed traditional CV applications.
 
-Stepping up from individual careers into collaborative groups opens the Meso layer, starting with **[5.3.4 Teams](./04-teams.md)**.
+Stepping up from individual careers into collaborative groups opens the Meso layer, starting with **[6.3.1 Teams](./04-teams.md)**.
 
 > [!IMPORTANT] Key Points
 > - Lasting career value tracks real, corroborated problems — not static job descriptions or inflated titles.

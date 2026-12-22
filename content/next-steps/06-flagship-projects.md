@@ -26,7 +26,7 @@ The **Open Public Problems Initiative** aims to make the world's public problems
 
 ## The Historical Bumpstrata Dig
 
-Modern civilisation does not sit on blank ground. Every law, tax code, road network, school timetable, corporate charter, and international treaty began as somebody's response to an earlier problem — and many of today's most stubborn crises are actually **fossilised solutions** whose original contexts have long since vanished (**Bumpstrata™**, Chapter 3.6.3).
+Modern civilisation does not sit on blank ground. Every law, tax code, road network, school timetable, corporate charter, and international treaty began as somebody's response to an earlier problem — and many of today's most stubborn crises are actually **fossilised solutions** whose original contexts have long since vanished (**Bumpstrata™**, Chapter 4.6.3).
 
 Just as archaeologists excavate physical layers of earth to understand how an ancient city rose on top of older foundations, the **Historical Bumpstrata Dig** uses budgeted analytical AI to excavate the **historical Bumpstrata™ upon which our current civilisation is built** — using **key historical events as anchor points (decision points)** in human history:
 
@@ -34,7 +34,7 @@ Just as archaeologists excavate physical layers of earth to understand how an an
 * <BumpsIcon name="perspective" :size="16" /> **Sensemaking, DEBASE, and SPARRING:** Tracing how those participants sensed their **Situations**, whether they bridged perspectives through **DEBASE** or stayed trapped inside rival worldviews, which **TRADE-OFFS** were weighed or externalised, and what **SPARRING** moves and solutions were enacted.
 * <BumpsIcon name="evolve" :size="16" /> **What New Bumps Emerged:** Mapping the aftermath — showing how each era's chosen fixes hardened into the next layer of **Bumpstrata™**, generating the new bumps, lock-ins, and inherited bottlenecks our civilisation still navigates today.
 
-Crucially, this archaeological dig obeys strict **Human Intelligence (HI) over AI** governance (Chapters 3.7.2 and 4.2.2). AI tools run scoped archival passes — budgeted against real energy and cost **TRADE-OFFS** — to draft quarantined candidate strata traces with mandatory primary-source provenance. Historians, domain specialists, and living communities verify every primary source, challenge interpretations, and hold sole authority over every published attestation.
+Crucially, this archaeological dig obeys strict **Human Intelligence (HI) over AI** governance (Chapters 4.7.2 and 5.2.2). AI tools run scoped archival passes — budgeted against real energy and cost **TRADE-OFFS** — to draft quarantined candidate strata traces with mandatory primary-source provenance. Historians, domain specialists, and living communities verify every primary source, challenge interpretations, and hold sole authority over every published attestation.
 
 ---
 

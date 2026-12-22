@@ -1,13 +1,13 @@
 ---
 layout: doc
-title: "3.4.3 Proof-of-Problem"
+title: "4.4.3 Proof-of-Problem"
 ---
 
-<BumpsIcon name="problem" eyebrow="Part III · Problems" />
+<BumpsIcon name="problem" eyebrow="Part IV · Problems" />
 
-# <BumpsIcon name="boundary" :size="28" /> 3.4.3 Proof-of-Problem
+# <BumpsIcon name="boundary" :size="28" /> 4.4.3 Proof-of-Problem
 
-Any open system for surfacing problems immediately collides with a classic gaming failure: **severity inflation.** Well-funded special interests, loud executives, and media outrage cycles routinely inflate minor preferences into "emergencies" to capture budgets — while quiet, overworked frontline staff and vulnerable communities lack the time or megaphone to be heard.
+Even with the **4Ds** in hand, opening a shared problem ledger hits an immediate gaming problem: **severity inflation.** Well-funded special interests, loud executives, and media outrage cycles routinely inflate minor preferences into "emergencies" to capture budgets — while quiet, overworked frontline staff and vulnerable communities lack the time or megaphone to be heard.
 
 > [!NOTE] From the Field — Executive Disconnects & Failed PMOs
 > Across large European delivery transformations, repeated organisational realignments and heavyweight programme-management offices (PMOs) failed for one plain reason: **executives and workfloors were looking at completely different realities.** Without corroborated frontline **Proof-of-Problem**, governance layers tracked green status reports while real operational *Dysfunction* compounded underneath.
@@ -38,7 +38,7 @@ Two practical guardrails keep corroboration from either stifling discovery or be
 * **Freedom for Latent Probes:** Multi-party corroboration gates *collective and public resource mobilisation* — never stopping private or small-bet entrepreneurial probes exploring latent, unarticulated needs.
 * **Anti-Capture Competition and Liability:** Organisational separation alone failed credit-rating agencies in 2008. Credible verification requires competing **Result Verifiers**, rotating peer audits, financial liability for bad-faith attestation, and frictionless exit for participants.
 
-Once a breakdown is corroborated, the way participants **form, name, and bound** it determines whether people unite around shared evidence or fracture into blame. That brings us to **[3.4.4 Forming Problems](./344-forming-problems.md)**.
+Once a breakdown is corroborated, the way participants **form, name, and bound** it determines whether people unite around shared evidence or fracture into blame. That brings us to **[4.4.4 Forming Problems](./344-forming-problems.md)**.
 
 <ShareableQuote
   label="Proof-of-Problem"

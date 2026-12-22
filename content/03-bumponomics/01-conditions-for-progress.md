@@ -1,16 +1,16 @@
 ---
 layout: doc
-title: "3.1 A Theory of Progress"
+title: "4.1.2 A Theory of Progress"
 ---
 
-<BumpsIcon name="direction" eyebrow="Part III · Theory of Progress" />
+<BumpsIcon name="direction" eyebrow="Part IV · Setting Course" />
 
-# <BumpsIcon name="direction" :size="28" /> 3.1 A Theory of Progress
+# <BumpsIcon name="direction" :size="28" /> 4.1.2 A Theory of Progress
 
 > *"All life is problem solving."*
 > — **Karl Popper**, *All Life Is Problem Solving* (1999)
 
-Part II closed with **nine scale-free guiding principles** (Chapter 2.4), ending with a demanding rule: any serious economic system has to rest on a **viable, falsifiable theory of change**.
+Part III closed with **nine scale-free guiding principles** (Chapter 3.2), ending with a demanding rule: any serious economic system has to rest on a **viable, falsifiable theory of change**. Having set a **Compass** in **[4.1.1 Setting a Compass](./06-compasses.md)**, we now need to understand *how* an expedition into a **HUMP** actually moves a complex system.
 
 Yet *"change"* alone is never enough. Economies, workplaces, and ecosystems change constantly — often for the worse. What humanity actually needs is a **Theory of Progress**: *change with direction and purpose*.
 
@@ -45,17 +45,17 @@ Three deliberate features sit inside this heuristic:
 
 1. **Progress carries a sign (`±`):** Change is not automatically positive. An action that expands output while exhausting people or depleting a watershed is **negative progress** (`-`), even if financial ledgers celebrate it.
 2. **Three irreducible conditions — never one in isolation:**
-   * <BumpsIcon name="space" :size="16" /> **Places:** Real problems always emerge somewhere — across both physical places (a home, a town, a watershed, or the Geosphere) and **logical Spaces** (a team, a project, a supply chain, or a digital network) (`Chapters 3.2.1–3.2.3`).
-   * <BumpsIcon name="participant" :size="16" /> **Participants:** Real problems always happen to and through the living Biosphere — **Organisms** (human and non-human, including living ecosystems represented by trustees) and **Organisations** (teams, enterprises, communities, and institutions) with real stakes and States-of-Beings (`Chapters 3.3.1–3.3.6`).
-   * <BumpsIcon name="problem" :size="16" /> **Problems:** Real progress happens through how those participants transform the real problems standing in front of them — shifting from severe, irreversible breakdowns towards **better, more manageable problems** (`Chapters 3.4.1–3.4.6`).
-3. **The interaction function `f(...)`:** Places, Participants, and Problems do not sit still. They interact continuously (`Chapters 3.5.1–3.5.2`) to produce either widening living viability or compounding harm — before **`Chapter 3.6`** translates the entire model into the visual domain.
+   * <BumpsIcon name="space" :size="16" /> **Places:** Real problems always emerge somewhere — across both physical places (a home, a town, a watershed, or the Geosphere) and **logical Spaces** (a team, a project, a supply chain, or a digital network) (`Chapters 4.2.1–4.2.3`).
+   * <BumpsIcon name="participant" :size="16" /> **Participants:** Real problems always happen to and through the living Biosphere — **Organisms** (human and non-human, including living ecosystems represented by trustees) and **Organisations** (teams, enterprises, communities, and institutions) with real stakes and States-of-Beings (`Chapters 4.3.1–4.3.5`).
+   * <BumpsIcon name="problem" :size="16" /> **Problems:** Real progress happens through how those participants transform the real problems standing in front of them — shifting from severe, irreversible breakdowns towards **better, more manageable problems** (`Chapters 4.4.1–4.4.6`).
+3. **The interaction function `f(...)`:** Places, Participants, and Problems do not sit still. They interact continuously (`Chapters 4.5.1–4.5.2`) to produce either widening living viability or compounding harm — before **`Chapter 4.6`** translates the entire model into the visual domain.
 
 Remove any one of the three factors and the conditions for real progress collapse:
 * Remove **Places**, and national averages erase local constraints and lived reality.
 * Remove **Participants**, and technocratic plans crush human agency and hidden power dynamics.
 * Remove **Problems**, and organisations chase products, vanity metrics, and perpetual growth long after real needs have moved on.
 
-The rest of **Part III** unpacks each factor of the heuristic one branch at a time — starting with **[3.2 Places](./32-places.md)**.
+The rest of **Part IV** unpacks each factor of the heuristic one branch at a time — starting with **[4.2 Places](./32-places.md)**.
 
 <ShareableQuote
   label="Theory of Progress"

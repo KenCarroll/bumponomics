@@ -1,12 +1,12 @@
 ---
 layout: doc
-title: "3.7.1 Large Living Networks"
+title: "4.7.1 Large Living Networks"
 status: active
 ---
 
-<BumpsIcon name="collaborate" eyebrow="Part III · Living and Artificial Intelligence" />
+<BumpsIcon name="collaborate" eyebrow="Part IV · Living and Artificial Intelligence" />
 
-# <BumpsIcon name="collaborate" :size="28" /> 3.7.1 Large Living Networks
+# <BumpsIcon name="collaborate" :size="28" /> 4.7.1 Large Living Networks
 
 Human trust scales naturally to roughly 150 stable relationships (**Robin Dunbar**, 1992). Yet modern cities, watersheds, supply chains, and public services involve millions of people who will never meet face-to-face.
 
@@ -44,9 +44,9 @@ A **Large Living Network** operates across all three layers, like the **biospher
 
 Across the biosphere — from cellular webs to forest mycorrhizal networks (**Suzanne Simard et al.**, *Nature*, 1997) to human communities — living networks scale without a central brain through three linked mechanisms:
 
-1. **Stigmergic Coordination Across Living Swarms:** Small, trust-based **Swarms** (Chapter 3.3.5) stay within Dunbar's human scale (~150) while scaling across millions via **stigmergy** — indirect coordination through visible traces left in a shared environment (**Pierre-Paul Grassé**, 1959; **Francis Heylighen**, 2016). Instead of drowning finite human bandwidth in all-to-all meetings, each corroborated **4D** signal, **SPARRING** probe, or **OOSAWID** result left on a shared **BUMPSCAPE™** guides the next participant's move without central command.
+1. **Stigmergic Coordination Across Living Swarms:** Small, trust-based **Swarms** (Chapter 4.3.4) stay within Dunbar's human scale (~150) while scaling across millions via **stigmergy** — indirect coordination through visible traces left in a shared environment (**Pierre-Paul Grassé**, 1959; **Francis Heylighen**, 2016). Instead of drowning finite human bandwidth in all-to-all meetings, each corroborated **4D** signal, **SPARRING** probe, or **OOSAWID** result left on a shared **BUMPSCAPE™** guides the next participant's move without central command.
 2. **Directed Graphs of Progress and Prediction:** Inside a **BUMPSCAPE™** (across Places and Problems) and **Bumpstrata™** (stacked across time), each node — perspective, situation, problem, action, or result — acts as the living counterpart to a node inside a neural network, with directed edges carrying real relationships and **TRADE-OFFS**. Participants trace live causal paths from *who is in play* and *emerging obstacles* to *possible moves* and *predicted outcomes*. Whenever real-world results produce a **surprise**, the living graph updates its connections immediately through **SPARRING** — continuously retraining itself from lived reality rather than stale archives.
-3. **Real-Time Swarm Telemetry and Preserved Dissent:** Through **Participatory Problem Interaction** (Chapter 3.4.5), participants emit lightweight, low-friction **4D** signals — including sampled outreach and anonymous whistleblower channels so time-poor sufferers are never drowned out by high-bandwidth factions — while preserving human provenance and minority dissent (**DEBASE**, Chapter 3.3.3).
+3. **Real-Time Swarm Telemetry and Preserved Dissent:** Through **Participatory Problem Interaction** (Chapter 4.4.5), participants emit lightweight, low-friction **4D** signals — including sampled outreach and anonymous whistleblower channels so time-poor sufferers are never drowned out by high-bandwidth factions — while preserving human provenance and minority dissent (**DEBASE**, Chapter 4.3.3).
 
 <figure class="editorial-figure">
   <img src="/images/lln-directed-graph-of-progress.png" alt="Directed graph of progress from the BUMPS platform showing four stages: 01 Who's in Play (perspectives 'My job is changing' and 'AI Co: Grow market' feeding into the situation 'Growth of AI'), 02 What Are the Obstacles (problem 'Jobs at Risk'), 03 What Are Your Moves (branching actions 'Upskill' on the highlighted path versus 'Do nothing'), and 04 Where Does It Lead (results 'Master AI' leading to 'Thrive' versus 'Lose job' leading to 'Unemployed')." loading="lazy" />
@@ -60,10 +60,10 @@ Across the biosphere — from cellular webs to forest mycorrhizal networks (**Su
 Large networks can still rot into echo chambers, cartels, or surveillance traps unless three structural guardrails hold:
 
 * **Problem-Bound Membership:** Swarms gather around corroborated **4D** breakdowns and dissolve cleanly at *negligible gains* — preventing permanent insider cliques from hijacking the network.
-* **Forgiving Reciprocity With Clean Exit:** Grounded in repeated-game dynamics (Chapter 3.3.6), participants cooperate with forgiving tit-for-tat (**Nowak & Sigmund**, 1992) while keeping exit frictionless whenever a Space turns coercive.
-* **Human Sovereignty Over Automation:** AI tools may help cluster patterns or scan historical **Bumpstrata™**, yet living humans retain strict sovereignty over **Proof-of-Situation**, values, and final attestations — explored in depth in **[4.2.2 Human Sovereignty in an AI Economy](../04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy.md)**.
+* **Forgiving Reciprocity With Clean Exit:** Grounded in repeated-game dynamics (Chapter 4.3.5), participants cooperate with forgiving tit-for-tat (**Nowak & Sigmund**, 1992) while keeping exit frictionless whenever a Space turns coercive.
+* **Human Sovereignty Over Automation:** AI tools may help cluster patterns or scan historical **Bumpstrata™**, yet living humans retain strict sovereignty over **Proof-of-Situation**, values, and final attestations — explored in depth in **[5.2.2 Human Sovereignty in an AI Economy](../04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy.md)**.
 
-With **Large Living Networks** grounded as living **Problem Transformers** across **BUMPSCAPES™** and **Bumpstrata™**, **[3.7.2 Bridging AI and Large Living Networks](./38-bridging-ai-and-large-living-networks.md)** shows how silicon **LLMs** and AI agents plug into living networks without overriding first-hand reality.
+With **Large Living Networks** grounded as living **Problem Transformers** across **BUMPSCAPES™** and **Bumpstrata™**, **[4.7.2 Bridging AI and Large Living Networks](./38-bridging-ai-and-large-living-networks.md)** shows how silicon **LLMs** and AI agents plug into living networks without overriding first-hand reality.
 
 > [!IMPORTANT] Key Points
 > - **Why LLNs Outperform Standalone LLMs:** Digital information theory (**Shannon & Weaver**, 1949) captures only *structural* signal patterns; **Large Living Networks** unite all three nested layers (**Deacon**, 2011) — *structural*, *referential* (real **4D** reality), and *normative* (living stakes and **States-of-Beings+**).

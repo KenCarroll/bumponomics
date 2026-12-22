@@ -479,11 +479,11 @@ for (const f of mdFiles) {
 
   // Check 6: Retired Prose Chapter-Number Guard (QA-2026-12-18-001)
   if (!isChangelog) {
-    const retiredChRe = /(?:`|\bChapters?\s+|\bCh\.\s+|\()(3\.(?:9|10|1[1-7])|3\.5\.3|4\.[3-5])(?=[`)\s,–—-])/g;
+    const retiredChRe = /(?:`|\bChapters?\s+|\bCh\.\s+|\()(3\.(?:9|10|1[1-7])|4\.5\.3|5\.[3-5])(?=[`)\s,–—-])/g;
     let rm;
     while ((rm = retiredChRe.exec(txt)) !== null) {
       console.error(`❌ [RETIRED CHAPTER REF] ${relPath}`);
-      console.error(`   Cites retired chapter number "${rm[1]}". Update to current Part III/IV numbering.\n`);
+      console.error(`   Cites retired chapter number "${rm[1]}". Update to current Part IV/V numbering.\n`);
       totalErrors++;
     }
   }

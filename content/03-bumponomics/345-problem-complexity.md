@@ -1,12 +1,12 @@
 ---
 layout: doc
-title: "3.4.5 Problem Complexity"
+title: "4.4.5 Problem Complexity"
 status: active
 ---
 
-<BumpsIcon name="problem" eyebrow="Part III · Problems" />
+<BumpsIcon name="problem" eyebrow="Part IV · Problems" />
 
-# <BumpsIcon name="problem" :size="28" /> 3.4.5 Problem Complexity
+# <BumpsIcon name="problem" :size="28" /> 4.4.5 Problem Complexity
 
 > *"More is different."*
 > — **Philip W. Anderson**, *Science* (1972)
@@ -74,7 +74,7 @@ Reading a problem along three dials avoids collapsing living reality into one br
 | **Any `N` · High `K` · Low Divergence** | **Tightly Coupled:** Touching one part ripples everywhere. | Run safe-to-fail probes; decouple fragile links to lower `K`. |
 | **Any `N` · Any `K` · High Divergence** | **Socially Contested:** Conflicting realities or *Revolve* incentives. | Lead with **DEBASE** and **Proof-of-Problem**, pairing boundary redesign with safe-to-fail probes whenever `K` is high. |
 
-Complexity reveals a problem's *structure* today. Yet real problems also move, hold together, and tip over time — which brings us to **[3.4.6 Problem Dynamics](./346-problem-dynamics.md)**.
+Complexity reveals a problem's *structure* today. Yet real problems also move, hold together, and tip over time — which brings us to **[4.4.6 Problem Dynamics](./346-problem-dynamics.md)**.
 
 > [!IMPORTANT] Key Points
 > - The highest-leverage moves follow `Places → Participants → Problems`, while recognising switching costs and *Exit vs. Voice* (**Hirschman**, 1970).

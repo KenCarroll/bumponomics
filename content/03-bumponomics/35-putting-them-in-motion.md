@@ -1,16 +1,16 @@
 ---
 layout: doc
-title: "3.5 Putting Them in Motion"
+title: "4.5 Putting Them in Motion"
 ---
 
-<BumpsIcon name="sparring" eyebrow="Part III · Putting Them in Motion" />
+<BumpsIcon name="sparring" eyebrow="Part IV · Putting Them in Motion" />
 
-# <BumpsIcon name="sparring" :size="28" /> 3.5 Putting Them in Motion
+# <BumpsIcon name="sparring" :size="28" /> 4.5 Putting Them in Motion
 
 > *"If there is no struggle, there is no progress."*
 > — **Frederick Douglass**, *West India Emancipation* speech (1857)
 
-Having established the foundations of **Places** (`3.2`), **Participants** (`3.3`), and **Problems** (`3.4`), this branch opens the interaction function `f(...)` inside `Progress(±) = f(Places, Participants, Problems)` — before Chapter 3.6 translates the model into the visual domain.
+The fourth major bump on the expedition is acting without making things worse. Having established **Places** (`4.2`), **Participants** (`4.3`), and **Problems** (`4.4`), this branch opens the interaction function `f(...)` inside `Progress(±) = f(Places, Participants, Problems)` — before Chapter 4.6 translates the model into the visual domain.
 
 Real places, living participants, and corroborated problems never sit frozen. They interact continuously through actions, trade-offs, feedback, and adaptation — either widening living viability or compounding harm.
 
@@ -42,7 +42,7 @@ Yet for actors aiming at lasting viability, treating standalone solutions as the
 Most operational routines stop at fixing surface errors. Organisational theorists **Chris Argyris and Donald A. Schön** (*Organizational Learning*, 1978) distinguished **single-loop learning** from **double-loop learning** — later extended into **triple-loop learning** (rooted in **Gregory Bateson**, 1972; formalised by **Flood & Romm**, 1996, and **Romme & van Witteloostuijn**, 1999; applied to adaptive environmental governance by **Claudia Pahl-Wostl**, 2009). **SPARRING** operates across all three loops:
 
 1. **Single-Loop Learning (*Are we doing things right?*):** Adjusting a tactical **Action** inside existing rules when an observable result falls short.
-2. **Double-Loop Learning (*Are we doing the right things?*):** Stepping back down the **Ladder of Consequences** (Chapter 3.8) to question and redraw the underlying **Problem**, **Participants**, **Place**, or **Compass**.
+2. **Double-Loop Learning (*Are we doing the right things?*):** Stepping back down the **Ladder of Consequences** (Chapter 4.8) to question and redraw the underlying **Problem**, **Participants**, **Place**, or **Compass**.
 3. **Triple-Loop Learning (*How do we learn alongside our host environment?*):** Transforming how the system itself learns and governs — aligning **(1) itself**, **(2) its participants**, and **(3) its wider operating environment** towards living **States-of-Beings+** and **+GIVE**.
 
 ---
@@ -51,8 +51,8 @@ Most operational routines stop at fixing surface errors. Organisational theorist
 
 Turning understanding into real-world change triggers two tough operational traps — each answered by a subchapter in this branch:
 
-* <BumpsIcon name="sparring" :size="16" /> **[3.5.1 The SPARRING Engine](./16-the-sparring-engine.md):** *The problem of endless planning, solutionism, and sunk-cost polishing* — answered by observed human adaptive cycles that test falsifiable moves and stop cleanly at *negligible gains*.
-* <BumpsIcon name="tradeoffs" :size="16" /> **[3.5.2 TRADE-OFFS](./17-trade-offs.md):** *The problem of hidden bills shifted onto others and nature* — answered by honest multi-party accounting pairing five finite inputs (**TRADE**) against four living outcomes (**OFFS**).
+* <BumpsIcon name="sparring" :size="16" /> **[4.5.1 The SPARRING Engine](./16-the-sparring-engine.md):** *The problem of endless planning, solutionism, and sunk-cost polishing* — answered by observed human adaptive cycles that test falsifiable moves and stop cleanly at *negligible gains*.
+* <BumpsIcon name="tradeoffs" :size="16" /> **[4.5.2 TRADE-OFFS](./17-trade-offs.md):** *The problem of hidden bills shifted onto others and nature* — answered by honest multi-party accounting pairing five finite inputs (**TRADE**) against four living outcomes (**OFFS**).
 
 > [!NOTE] Real-World Mini-Case — Placeholder (Putting Them in Motion)
 > **To be added:** One concrete business, public-sector, or community **SPARRING** & **TRADE-OFFS** story showing a falsifiable move, an honest early stop at *negligible gains*, and hidden costs surfaced across *Self, Others, Shared Systems,* and *Living Ecosystems* — paired with an optional real **[bumps.app](https://www.bumps.app)** SPARRING/TRADE-OFFS screenshot.

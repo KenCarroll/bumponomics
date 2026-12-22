@@ -1,16 +1,16 @@
 ---
 layout: doc
-title: "3.4 Problems"
+title: "4.4 Problems"
 ---
 
-<BumpsIcon name="problem" eyebrow="Part III · Problems" />
+<BumpsIcon name="problem" eyebrow="Part IV · Problems" />
 
-# <BumpsIcon name="problem" :size="28" /> 3.4 Problems
+# <BumpsIcon name="problem" :size="28" /> 4.4 Problems
 
 > *"Use the difficulty."*
 > — **Michael Caine**, *Acting in Film* (1987)
 
-In `Progress(±) = f(Places, Participants, Problems)`, **Problems** is the third irreducible condition — and the real engine of economic value, organisation, and adaptation. Without live problems, enterprises and institutions have no reason to exist.
+With **Places** (`4.2`) and living **Participants** (`4.3`) mapped, the third major bump on the expedition is choosing what actually drives economic value and action. In `Progress(±) = f(Places, Participants, Problems)`, **Problems** is the third irreducible condition — without live problems, enterprises and institutions have no reason to exist.
 
 <figure class="editorial-figure">
   <img src="/images/problem-on-the-path.jpg" alt="Editorial illustration titled A Problem on the Path to Progress showing a Participant facing a boulder labelled The Problem (Real Obstacle on the Path) blocking a winding road towards Progress on the open horizon." loading="lazy" />
@@ -44,14 +44,14 @@ Turn on the news and the world appears full of problems that refuse to respect n
 
 ## <BumpsIcon name="problem" :size="19" /> The Problems of Problem Transformation Here
 
-Working directly with problems — independently of how we later visualise them in Chapter 3.6 — requires answering six foundational questions step by step:
+Working directly with problems — independently of how we later visualise them in Chapter 4.6 — requires answering six foundational questions step by step:
 
-* <BumpsIcon name="problem" :size="16" /> **[3.4.1 What's a Problem?](./10-what-a-problem-actually-is.md):** *The problem of euphemisms and manufactured demand* — distinguishing real, organic problems from optional *"challenges"* and artificial sales pitches.
-* <BumpsIcon name="fourds" :size="16" /> **[3.4.2 The 4Ds](./12-the-4ds.md):** *The problem of everyday noise drowning out collapse* — separating escalating strain (*Discomfort → Disadvantage → Dysfunction → Demise*) and how problems impact living States-of-Beings.
-* <BumpsIcon name="boundary" :size="16" /> **[3.4.3 Proof-of-Problem](./13-proof-of-problem.md):** *The problem of unilateral lobbying and severity inflation* — requiring multi-party corroboration and asymmetric friction.
-* <BumpsIcon name="perspective" :size="16" /> **[3.4.4 Forming Problems](./344-forming-problems.md):** *The problem of biased naming and polarisation* — framing, naming, containing, and holding common ground before testing solutions.
-* <BumpsIcon name="problem" :size="16" /> **[3.4.5 Problem Complexity](./345-problem-complexity.md):** *The problem of treating tangled systems like simple fixes* — changing Place and Participants first, real-time Participatory Problem Interaction (over offline Modelling), and the three axes of complexity (`N`, `K`, and Perspective Divergence).
-* <BumpsIcon name="bumpscape" :size="16" /> **[3.4.6 Problem Dynamics](./346-problem-dynamics.md):** *The problem of unseen lock-in and sudden collapse* — coherence via **TRADE-OFFS**, magnetic attraction and repulsion, basins of attraction, negative and positive tipping points, and critical slowing down.
+* <BumpsIcon name="problem" :size="16" /> **[4.4.1 What's a Problem?](./10-what-a-problem-actually-is.md):** *The problem of euphemisms and manufactured demand* — distinguishing real, organic problems from optional *"challenges"* and artificial sales pitches.
+* <BumpsIcon name="fourds" :size="16" /> **[4.4.2 The 4Ds](./12-the-4ds.md):** *The problem of everyday noise drowning out collapse* — separating escalating strain (*Discomfort → Disadvantage → Dysfunction → Demise*) and how problems impact living States-of-Beings.
+* <BumpsIcon name="boundary" :size="16" /> **[4.4.3 Proof-of-Problem](./13-proof-of-problem.md):** *The problem of unilateral lobbying and severity inflation* — requiring multi-party corroboration and asymmetric friction.
+* <BumpsIcon name="perspective" :size="16" /> **[4.4.4 Forming Problems](./344-forming-problems.md):** *The problem of biased naming and polarisation* — framing, naming, containing, and holding common ground before testing solutions.
+* <BumpsIcon name="problem" :size="16" /> **[4.4.5 Problem Complexity](./345-problem-complexity.md):** *The problem of treating tangled systems like simple fixes* — changing Place and Participants first, real-time Participatory Problem Interaction (over offline Modelling), and the three axes of complexity (`N`, `K`, and Perspective Divergence).
+* <BumpsIcon name="bumpscape" :size="16" /> **[4.4.6 Problem Dynamics](./346-problem-dynamics.md):** *The problem of unseen lock-in and sudden collapse* — coherence via **TRADE-OFFS**, magnetic attraction and repulsion, basins of attraction, negative and positive tipping points, and critical slowing down.
 
 > [!NOTE] Real-World Mini-Case — Placeholder (Problems)
 > **To be added:** One concrete business or public-sector case showing how **4Ds** qualification and multi-party **Proof-of-Problem** halted a vanity project — or surfaced an overlooked *Dysfunction* before it crossed into *Demise* — paired with an optional real **[bumps.app](https://www.bumps.app)** Problem screenshot.

@@ -1,16 +1,16 @@
 ---
 layout: doc
-title: "3.3.3 Sensemaking"
+title: "4.3.3 Sensemaking"
 ---
 
-<BumpsIcon name="participant" eyebrow="Part III · Participants" />
+<BumpsIcon name="participant" eyebrow="Part IV · Participants" />
 
-# <BumpsIcon name="perspective" :size="28" /> 3.3.3 Sensemaking
+# <BumpsIcon name="perspective" :size="28" /> 4.3.3 Sensemaking
 
 > *"Know the other and know yourself; in a hundred battles you will never be in peril."*
 > — **Sun Tzu**, *The Art of War* (Chapter 3)
 
-Operating with finite energy and bandwidth (Chapter 3.3.2) inside a shifting fitness landscape, living participants continuously make sense of complex adaptive situations from their own lived vantage point. Stand ten people around the exact same problematic situation and they rarely experience it identically.
+Operating with finite energy and bandwidth (Chapter 4.3.2) inside a shifting fitness landscape, living participants continuously make sense of complex adaptive situations from their own lived vantage point. Stand ten people around the exact same problematic situation and they rarely experience it identically.
 
 Depending on each participant's **States-of-Beings**, finite energy, needs, and role, one person sees an urgent breakdown, another sees a minor inconvenience, a third sees an opportunity, and someone insulated from the impact may genuinely say: ***"I see no problem."***
 
@@ -61,7 +61,7 @@ Six practical guardrails keep **DEBASE** grounded:
 >
 > Discovering **Plato's** *Allegory of the Cave* (*The Republic*, Book VII, c. 375 BCE) showed me this is not unusual — it is a recurring human pattern across history. When someone steps out into a wider landscape and returns talking about what they saw, those still facing familiar shadows rarely welcome the disruption. **Plato's** cave helped me understand my position relative to the world around me — and why **DEBASE** matters so much when meeting people where they actually stand.
 
-Once participants can see *how* others make sense of a situation, the next question is **how each participant exercises agency and purpose to steer**. That brings us to **[3.3.4 Agency](./06-compasses.md)**.
+Once participants can see *how* others make sense of a situation — alongside the self-authored **Compasses** set in **[4.1.1 Setting a Compass](./06-compasses.md)** — the next question is **how living beings actually organise and navigate power together**. That brings us to **[4.3.4 Ways of Organising](./09-polycentric-governance.md)**.
 
 <ShareableQuote
   label="DEBASE"

@@ -1,12 +1,12 @@
 ---
 layout: doc
-title: "5.5 Transforming a Health System"
+title: "6.4.4 Transforming a Health System"
 status: active
 ---
 
-<BumpsIcon name="stateOfBeing" eyebrow="Part V · Applications (Illustrative Use-Case)" />
+<BumpsIcon name="stateOfBeing" eyebrow="Part VI · Macro Applications" />
 
-# <BumpsIcon name="stateOfBeing" :size="28" /> 5.5 Transforming a Health System
+# <BumpsIcon name="stateOfBeing" :size="28" /> 6.4.4 Transforming a Health System
 
 > *"The purpose of a system is what it does."*
 > — **Stafford Beer**, *What Is Cybernetics?* (2002)
@@ -26,7 +26,7 @@ This chapter offers a **theoretical, illustrative application** of **BUMPONOMICS
 
 Even when conventional **systems thinking** claims to be holistic, naming **"THE health system"** immediately pulls attention inside that system's walls. Doctors, nurses, and health authorities end up staring at waiting lists, beds, and hospital budgets — yet they are unable to touch the upstream drivers of ill health (cold housing, isolation, chronic work stress, poor food, or exhausted family carers) because those sit outside their mandate or collide with other **TRADE-OFFS**.
 
-Viewed through **BUMPONOMICS**, a struggling health system is rarely a story of uncaring individuals. It is a **tightly coupled, high-divergence landscape** ([Chapter 3.4.5](../03-bumponomics/345-problem-complexity.md)) locked inside a deep **Revolve** basin ([Chapter 3.4.6](../03-bumponomics/346-problem-dynamics.md)) precisely because real human problems refuse to respect institutional walls:
+Viewed through **BUMPONOMICS**, a struggling health system is rarely a story of uncaring individuals. It is a **tightly coupled, high-divergence landscape** ([Chapter 4.4.5](../03-bumponomics/345-problem-complexity.md)) locked inside a deep **Revolve** basin ([Chapter 4.4.6](../03-bumponomics/346-problem-dynamics.md)) precisely because real human problems refuse to respect institutional walls:
 
 * **Split Accounting Boundaries:** GPs, acute hospitals, community nurses, emergency services, and municipal social services sit inside separate budgets and performance targets. As **Jake Chapman** documented across the NHS (*System Failure*, Demos, 2004), extra health funding routinely triggers local-government social-care cuts — filling hospital beds with people needing social care — while individual hospital star ratings break A&E cooperation between neighbouring trusts.
 * **Invisible Carer TRADE-OFFS:** Unpaid family carers absorb enormous hidden *Time, Attention, Energy,* and emotional strain — holding fragmented services together between appointments until carer exhaustion itself triggers an emergency crisis.
@@ -36,7 +36,7 @@ Viewed through **BUMPONOMICS**, a struggling health system is rarely a story of 
 
 ## Applying BUMPONOMICS® Across the Care Landscape
 
-Rather than launching another top-down structural merger, **BUMPONOMICS** applies its **Decision-Making Ladder of Consequences** ([Chapter 3.8](../03-bumponomics/37-decision-making.md)) and shared cross-domain grammar ([Chapter 5.4](./04-a-shared-language-across-domains.md)) across four practical shifts:
+Rather than launching another top-down structural merger, **BUMPONOMICS** applies its **Decision-Making Ladder of Consequences** ([Chapter 4.8](../03-bumponomics/37-decision-making.md)) and shared cross-domain grammar ([Chapter 6.5.1](./04-a-shared-language-across-domains.md)) across four practical shifts:
 
 | BUMPONOMICS Lens | Theoretical Shift Across GPs, Hospitals, Social Services & Families | Observable Outcome (**OOSAWID**) |
 | :--- | :--- | :--- |
@@ -55,7 +55,7 @@ Inside today's volume-driven targets, a hospital can register higher "activity" 
 
 The guiding Compass shifts cleanly to **States-of-Beings+**: preserving the dignity, independence, and wellbeing of patients, while protecting the finite energy of unpaid family carers and frontline clinicians. Over time, that shift strengthens the surrounding community environment (**+GIVE**) so fewer households ever face care alone.
 
-Complex care systems rarely yield to a single analytical method. **[5.6 Tool-Agnostic Multimethodology](./06-tool-agnostic-multimethodology.md)** shows how **BUMPS®** hosts specialist systems methodologies — and injectable AI skills on **[the BUMPS® Platform](https://www.bumps.app)** — around the same corroborated problem.
+Coordinating across Micro, Meso, and Macro institutions requires a common syntax that bridges incompatible specialist worlds. **[6.5.1 A Shared Language Across Domains](./04-a-shared-language-across-domains.md)** opens our final cross-scale enablers.
 
 > [!IMPORTANT] Key Points
 > - Fragmented health and social care is rarely a failure of caring staff — it is a classic **split-boundary Revolve trap** across GPs, Hospitals, Social Services, Health Authorities, and Emergency Services.

@@ -1,17 +1,17 @@
 ---
 layout: doc
-title: "4.1.2 Scenario Planning"
+title: "5.1.2 Scenario Planning"
 status: active
 ---
 
-<BumpsIcon name="compass" eyebrow="Part IV · Strategy" />
+<BumpsIcon name="compass" eyebrow="Part V · Strategy" />
 
-# <BumpsIcon name="compass" :size="28" /> 4.1.2 Scenario Planning
+# <BumpsIcon name="compass" :size="28" /> 5.1.2 Scenario Planning
 
 > *"Scenarios deal with two worlds: the world of facts and the world of perceptions. They explore for facts but they aim at perceptions inside the heads of decision makers."*
 > — **Pierre Wack**, *"Scenarios: Shooting the Rapids"*, *Harvard Business Review* (1985)
 
-Setting a **Compass** (Chapter 3.3.4) projects a bearing into the future — an informed bet about where you want to head based on what you know today. Yet any meaningful destination sits far across a changing horizon. Between today and that distant point, crises strike, technologies shift, alliances realign, and both your own **State-of-Being** and the **States-of-Beings** of others evolve.
+Setting a **Compass** (Chapter 4.1.1) projects a bearing into the future — an informed bet about where you want to head based on what you know today. Yet any meaningful destination sits far across a changing horizon. Between today and that distant point, crises strike, technologies shift, alliances realign, and both your own **State-of-Being** and the **States-of-Beings** of others evolve.
 
 A bearing chosen honestly in year one can quietly turn obsolete — or dangerous — by year five. **Scenario planning** and **horizon scanning** are how participants test long-range bets against a moving world without mistaking a compass bearing for a rigid, frozen prediction.
 
@@ -32,12 +32,12 @@ Paired with **Bill Sharpe's** **Three Horizons** framework (*Three Horizons: The
 
 ## Fitness-Landscape Radar Across Shifting Bumps and Humps
 
-Inside **BUMPONOMICS®**, scenario planning does not sit in an annual executive workshop binder. It runs continuously as a **fitness-landscape radar** across living **BUMPSCAPES™** (Chapter 3.6.2) — scanning how connected bumps, Macro **HUMPS**, **Trends**, and sudden **Events** deform the terrain ahead:
+Inside **BUMPONOMICS®**, scenario planning does not sit in an annual executive workshop binder. It runs continuously as a **fitness-landscape radar** across living **BUMPSCAPES™** (Chapter 4.6.2) — scanning how connected bumps, Macro **HUMPS**, **Trends**, and sudden **Events** deform the terrain ahead:
 
-| Horizon Radar Signal | What You Are Scanning For | Strategic Adjustment on the Ladder (Chapter 3.8) |
+| Horizon Radar Signal | What You Are Scanning For | Strategic Adjustment on the Ladder (Chapter 4.8) |
 | :--- | :--- | :--- |
 | **1. Shifting Trends and Weak Signals** | Slow demographic, ecological, or technological currents altering which problems are rising or fading. | Stress-test current **Space** boundaries and **H3** probes early before disruption peaks. |
-| **2. Critical Slowing Down** | Buffers thinning and recovery times lengthening across key **4D** indicators (Chapter 3.4.6). | Prepare contingency **SPARRING** moves before a negative tipping point triggers irreversible *Demise*. |
+| **2. Critical Slowing Down** | Buffers thinning and recovery times lengthening across key **4D** indicators (Chapter 4.4.6). | Prepare contingency **SPARRING** moves before a negative tipping point triggers irreversible *Demise*. |
 | **3. Shifting States-of-Beings** | Changes in your own finite energy, health, or family needs — or in the stakes of neighbours and partners. | Revisit **Step 1 (Compass)** and **Step 3 (Participants)** honestly; a destination that no longer fits living stakes deserves revision. |
 | **4. External Shocks and Crises** | Abrupt **Events** (supply freezes, policy reversals, climate extremes) that invalidate old assumptions overnight. | Pause sunk-cost plans cleanly, stabilise acute *Demise*, and re-read the altered **BUMPSCAPE™** before committing fresh **TRADE-OFFS**. |
 
@@ -51,7 +51,7 @@ Confirmation bias and sunk-cost attachment also tempt decision-makers to dismiss
 
 Combining **scenario planning**, **Three Horizons** (**Sharpe**, 2013), and live **fitness-landscape radar** resolves that tension. Participants hold their **Anti-Direction** and **Out-of-Bounds** guardrails firm, treat any long-range destination as a **falsifiable strategic hypothesis** (**Karl Popper**, *The Logic of Scientific Discovery*, 1959), and let corroborated horizon signals show when to stay the course — and when to redraw the bearing.
 
-Once a bearing is tested against plausible futures, one practical question remains: **what standing policy rules keep participants secure, adaptive, and cooperative under rivalrous pressure?** That brings us to **[4.1.3 Generalised Policy Principles](./413-generalised-policy-principles.md)**.
+Once a bearing is tested against plausible futures, one practical question remains: **what standing policy rules keep participants secure, adaptive, and cooperative under rivalrous pressure?** That brings us to **[5.1.3 Generalised Policy Principles](./413-generalised-policy-principles.md)**.
 
 > [!IMPORTANT] Key Points
 > - Projecting a **Compass** bearing into a distant horizon is always a **big bet** made with today's partial information — never a guaranteed forecast.
