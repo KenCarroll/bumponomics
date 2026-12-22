@@ -41,7 +41,7 @@ Notice where money sits: **inside Resources** — vital and fast, never the whol
 
 Earlier tools — from **Cost–Benefit Analysis** (**Dupuit**, 1844) to the **Balanced Scorecard** (**Kaplan & Norton**, 1992) and **Triple Bottom Line / ESG** (**Elkington**, 1994) — tried to widen financial accounting, yet either forced living realities back into artificial dollar estimates or turned into voluntary compliance checklists detached from real problems.
 
-> [!NOTE] From the Field — Metric Theatre Without Proof-of-Problem
+> [!NOTE] <BumpsIcon name="perspective" :size="16" /> From the Field — Metric Theatre Without Proof-of-Problem
 > Inside a major pan-European telecom operator, a finance-led delivery team was tasked with improving programme effectiveness across diverse European operations. Lacking real problem-focus or organisation-design grounding, the team poured enormous time and energy into bolting on popular management tools — **Balanced Scorecards, KPIs, and OKRs** — to fix *assumed* problems they had never actually verified on the ground.
 
 ---

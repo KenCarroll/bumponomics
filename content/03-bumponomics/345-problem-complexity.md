@@ -27,10 +27,10 @@ Look back at `Progress(±) = f(Places, Participants, Problems)`. Conventional in
 
 As economist **Albert O. Hirschman** (*Exit, Voice, and Loyalty*, 1970) showed, exit depends on bearable switching costs — and unchecked exit by mobile participants can drain the *Voice* a shared Space needs to self-correct. Changing Place is therefore legitimate self-preservation, never a substitute for transforming shared Places people cannot leave.
 
-> [!NOTE] From the Field — Leaving a Consuming Organisation
+> [!NOTE] <BumpsIcon name="perspective" :size="16" /> From the Field — Leaving a Consuming Organisation
 > I once worked inside a deeply problematic organisation and became completely consumed by its problems — to the point where the strain began affecting my family life. Rather than burning endless energy trying to repair an entrenched system from within, I applied the highest-leverage move available: **I changed the Place and the Participants.** I left the job.
 
-> [!NOTE] From the Field — Flying in Formation Around a Flock of Problems
+> [!NOTE] <BumpsIcon name="perspective" :size="16" /> From the Field — Flying in Formation Around a Flock of Problems
 > While running a department with several stressed teams, one team lacked both cohesion and coherence. Stepping back, I imagined that team as a **flock of problems**, with team members flying attached to those problems.
 >
 > Looking through that lens made one truth plain: one team member could never fly in formation because the complexity of those problems sat beyond their capabilities — even with heavy investment in *Time, Resources, and Energy*. Seeing the landscape clearly rather than blaming the person made the conversation kinder. Helping them move to another team suited to their capabilities served both the team's coherence and their own **State-of-Being**.

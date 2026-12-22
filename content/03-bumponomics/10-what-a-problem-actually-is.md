@@ -65,7 +65,7 @@ In a GDP-driven system requiring perpetual volume growth, marketing routinely in
 
 Conversely, wired as problem-striving creatures (**Maltz**, 1960; **Popper**, 1999), comfortable populations without visible shared problems often invent zero-sum status battles to fill the vacuum. Genuine problems **emerge organically** from living States-of-Beings and the operating environment, and require honest corroboration before society commits scarce energy.
 
-> [!NOTE] From the Field — When the Problem Is Solved, You Stop
+> [!NOTE] <BumpsIcon name="perspective" :size="16" /> From the Field — When the Problem Is Solved, You Stop
 > In an economics simulation with central banks, mines, railways, and house builders, one team ignored money entirely — swapping roles freely by capability, building every house faster than anyone before, and immediately stopping to relax and play. When economists asked why they did not build restaurants next, they answered: *"We have our houses. If a new need arises, we will start up again."* Manufactured problems appear only when people must invent problems for others so they do not end up with one themselves.
 
 Yet naming what a problem actually is solves only half of the puzzle. Not every real problem carries the same urgency — which is why **[4.4.2 The 4Ds](./12-the-4ds.md)** introduces the practical scale for separating everyday noise from escalating harm to living States-of-Beings.

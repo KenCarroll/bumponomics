@@ -9,7 +9,7 @@ title: "4.4.3 Proof-of-Problem"
 
 Even with the **4Ds** in hand, opening a shared problem ledger hits an immediate gaming problem: **severity inflation.** Well-funded special interests, loud executives, and media outrage cycles routinely inflate minor preferences into "emergencies" to capture budgets — while quiet, overworked frontline staff and vulnerable communities lack the time or megaphone to be heard.
 
-> [!NOTE] From the Field — Executive Disconnects & Failed PMOs
+> [!NOTE] <BumpsIcon name="perspective" :size="16" /> From the Field — Executive Disconnects & Failed PMOs
 > Across large European delivery transformations, repeated organisational realignments and heavyweight programme-management offices (PMOs) failed for one plain reason: **executives and workfloors were looking at completely different realities.** Without corroborated frontline **Proof-of-Problem**, governance layers tracked green status reports while real operational *Dysfunction* compounded underneath.
 
 Mapping **WHO'S R-ARSED** around problem qualification exposes the trap:

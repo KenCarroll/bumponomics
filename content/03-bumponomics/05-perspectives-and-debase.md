@@ -56,7 +56,7 @@ Six practical guardrails keep **DEBASE** grounded:
 5. *Stay curious.*
 6. *Seek enough mutual understanding to make better moves together — not necessarily unanimous consensus.*
 
-> [!NOTE] From the Author — Stepping Out of Plato's Cave
+> [!NOTE] <BumpsIcon name="perspective" :size="16" /> From the Author — Stepping Out of Plato's Cave
 > Strange things can happen when you choose a new path. It takes you to new places; you become excited, you want to talk about what you have discovered, and you want others to feel equally excited. Then it happens: your enthusiasm is not received as warmly as you hoped, and people quietly start avoiding the conversation.
 >
 > Discovering **Plato's** *Allegory of the Cave* (*The Republic*, Book VII, c. 375 BCE) showed me this is not unusual — it is a recurring human pattern across history. When someone steps out into a wider landscape and returns talking about what they saw, those still facing familiar shadows rarely welcome the disruption. **Plato's** cave helped me understand my position relative to the world around me — and why **DEBASE** matters so much when meeting people where they actually stand.

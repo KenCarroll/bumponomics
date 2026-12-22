@@ -55,7 +55,7 @@ Institutional silos and artificial **Problem Moats** act as those exact dividers
 > [!NOTE] When Seeing the Whole Landscape Feels Overwhelming
 > Moving from isolated issues to seeing an entire interconnected predicament — what **Bodhi Paul Chefurka** (2012) mapped as Stages 4 and 5 of his *Five Stages of Awareness* — can shatter the illusion of a single "Solution" and trigger genuine despair (shared personally in **[About](/about)**). **BUMPONOMICS®** is designed to honour both of Chefurka's doorways through that overwhelm: an **outer path** (breaking vast **HUMPS** into local, consumable **LUMPS** and community resilience) and an **inner path** (**DEBASE**, personal **Compasses**, and protecting your own **States-of-Beings**).
 
-> [!NOTE] From the Field — Merging Siloed Technical Domains
+> [!NOTE] <BumpsIcon name="perspective" :size="16" /> From the Field — Merging Siloed Technical Domains
 > When a major pan-European operator merged architects from separate video, voice, data, network, and IT domains into one end-to-end group, capable specialists literally could not communicate across boundaries — each domain spoke its own technical vocabulary and ran incompatible ways of working. Only a shared, plain-language focus on the **cross-boundary problems** customers actually experienced bridged those silos without erasing domain expertise.
 
 A **BUMPSCAPE™** shows how problems connect across *space* right now. **[4.6.3 Problem Strata](./15-bumpstrata.md)** addresses the complementary visual dimension across *time* and stacked layers: **how yesterday's leftover "solutions" pile up beneath today's stuck situations.**

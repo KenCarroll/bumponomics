@@ -27,7 +27,7 @@ In daily life, those pressures rarely arrive one at a time. They stack:
 * **Care & Dependence:** Raising young children, supporting family members with illness or disability, and navigating eldercare — vital human work that takes immense time and emotional energy yet often sits outside paid support.
 * **Health, Rest & Belonging:** Chronic stress, disrupted sleep, isolation, and declining physical or mental well-being — strains that quietly erode quality of life long before they appear as a medical emergency.
 
-> [!NOTE] From the Field — When Both Private Margin and Public Budgets Fail the Vulnerable
+> [!NOTE] <BumpsIcon name="perspective" :size="16" /> From the Field — When Both Private Margin and Public Budgets Fail the Vulnerable
 > First-hand experience navigating eldercare and dementia exposes how *both* profit-driven providers and budget-defending public bureaucracies break down when incentives detach from lived human reality. Paid home-care visits that arrive late, miss appointments, or neglect and abuse mentally vulnerable residents still register as billed output; for-profit care homes squeeze staffing margins; overstretched hospitals discharge unfit patients into unsafe homes; complaint channels stall without independent accountability; and stretched local authorities quietly steer decisions to protect municipal budgets rather than the elderly person's well-being. When neither private billing nor public cost-containment is anchored to verified human outcomes, the most vulnerable absorb the damage.
 
 ---

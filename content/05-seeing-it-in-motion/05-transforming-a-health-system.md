@@ -15,7 +15,7 @@ Few institutions matter more to living **States-of-Beings** than healthcare — 
 
 This chapter offers a **theoretical, illustrative application** of **BUMPONOMICS®** to transforming a health system — grounded in the lived vantage point of a family carer navigating across every institutional boundary at once.
 
-> [!NOTE] From the Field — Years of Navigating Care Across Silos
+> [!NOTE] <BumpsIcon name="perspective" :size="16" /> From the Field — Years of Navigating Care Across Silos
 > This use-case draws on my own years of caring for my mother, my aunt, and my uncle through the final chapters of their lives — losing my mother around three years ago, my aunt two years ago, and my uncle last year. Across those years, I interacted continuously with **GPs, Social Services, Hospitals, Health Authorities, Doctors, Nurses, and Emergency Services**.
 >
 > *(Author placeholder — to be enriched in your own words with specific lived moments where disconnected handovers, siloed budgets, or invisible carer strain stood out most clearly.)*

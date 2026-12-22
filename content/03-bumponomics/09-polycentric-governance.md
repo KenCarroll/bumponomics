@@ -74,7 +74,7 @@ Decentralised swarming is not anarchy. Building on **Robert Axelrod's** repeated
 
 Three safeguards hold overlapping Spaces together: **auditable blocking guardrails** (nested overrides with value-sharing against vetocracy), **graduated legal sanctions** (**Ostrom**, 1990), and **bounded trustees for voiceless parties** (as in Wales's 2015 Act) — limited to measurable biophysical thresholds and published trade-off bills, never open-ended vetoes.
 
-> [!NOTE] From the Field — Organisational Plumbing & Industry Standards Swarms
+> [!NOTE] <BumpsIcon name="perspective" :size="16" /> From the Field — Organisational Plumbing & Industry Standards Swarms
 > - **Connecting Silos (6+ Million Routers):** At a major UK broadband and TV operator, disconnected hardware, embedded-software, ISP, TV, and cloud teams had no live telemetry on six million routers — even though satellite TV ran over home WiFi. Amid *WHO'S R-ARSED* data-weaponising and resource hoarding, "organisational plumbing" linked those silos onto an existing cloud pipeline so leaders could see reality.
 > - **Industry Standards Forums as Boids Swarms:** Across broadband, WiFi, mobile, satellite, and home-automation forums, rival operators and suppliers produce overlapping standards. Like Reynolds's *Boids*, ecosystems spanning multiple forums succeed only when they avoid collisions, move at compatible speeds, gravitate to a shared centre — **and stay anchored to corroborated real-world problems.**
 

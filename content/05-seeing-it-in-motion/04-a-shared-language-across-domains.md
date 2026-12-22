@@ -25,7 +25,7 @@ Yet everyday English lacks the **dedicated syntax** needed to navigate complex, 
 
 **BUMPS** was created to supply that missing syntax: a concise, plain-English grammar built specifically for seeing, bounding, weighing, and transforming problems across any field.
 
-> [!NOTE] From the Field — Merging Siloed Technical Domains
+> [!NOTE] <BumpsIcon name="perspective" :size="16" /> From the Field — Merging Siloed Technical Domains
 > When a major pan-European operator merged architects from separate video, voice, data, network, and IT domains into one end-to-end group, capable specialists literally could not communicate across boundaries. Each domain spoke its own technical vocabulary and ran incompatible ways of working. Only a shared, plain-language focus on the **cross-boundary problems** customers actually experienced bridged those silos without erasing domain expertise.
 
 ---

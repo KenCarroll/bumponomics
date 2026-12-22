@@ -7,7 +7,7 @@ title: "6.1.2 Adoption Across Scales"
 
 Real economic change does not wait for a global treaty. Better ideas alone rarely break entrenched network lock-in (**W. Brian Arthur**, *Increasing Returns and Path Dependence*, 1994). Like **Dave Snowden & The Cynefin Company's** *Vector Theory of Change*, **BUMPONOMICS®** refuses rigid end-state blueprints: it starts from present reality wherever a person, business, or community refuses to keep funding a broken loop, tests small falsifiable moves, and lets proven results compound across scales.
 
-> [!NOTE] From the Field — The Biggest Surprise in Building BUMPS®
+> [!NOTE] <BumpsIcon name="perspective" :size="16" /> From the Field — The Biggest Surprise in Building BUMPS®
 > Across ten years of taking the BUMPS® platform from concept to reality, the single biggest surprise was discovering that **individuals (Micro), businesses and organisations (Meso), and societal institutions (Macro) are simply not problem-transforming.** Problems exist everywhere, hiding in plain sight — we simply cannot seem to see them, **yet they define everything we do.** Treated as a negative stigma or almost *"not a thing"*, most people and organisations genuinely lack a shared way of seeing and navigating them.
 
 Because people have finite time, energy, and resources, no one is expected to govern everything — people naturally focus on problems within their own circle of control and influence. Engaging wider communities in larger, harder-to-grasp problems works only when those problems are made **(1) visible, (2) accessible, and (3) actionable** for the people directly impacted. Adoption therefore unfolds across **three distinct scales**: Micro, Meso, and Macro.
