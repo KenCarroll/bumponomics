@@ -143,13 +143,14 @@ hero:
   <div class="section-eyebrow">FROM THEORY TO REALITY</div>
   <h2 class="section-heading">Already Being Tested in the Real World</h2>
   <p class="section-lead">
-    This open online book sets out the economic theory and playbook behind BUMPONOMICS. To put those ideas under real pressure, the methodology is already running as a live Problem Transformation Network on <strong>the BUMPS® Platform</strong>.
+    This open online book sets out the economic theory and playbook behind BUMPONOMICS. To put those ideas under real pressure, the methodology is already running as a live Problem Transformation Network on <a class="reality-inline-link" href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">the BUMPS® Platform ↗</a>.
   </p>
-  <div class="reality-actions">
-    <a class="reality-btn reality-btn-primary" href="/contents">Browse Table of Contents →</a>
-    <a class="reality-btn reality-btn-alt" href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">Explore the BUMPS® Platform ↗</a>
-  </div>
 </section>
+
+<div class="home-bottom-cta">
+  <a class="home-enter-btn" href="/introduction">Start Reading →</a>
+  <p class="home-enter-sub">or <a href="/contents">browse the Table of Contents</a></p>
+</div>
 
 </div>
 
@@ -649,49 +650,63 @@ hero:
 }
 
 .reality-section .section-lead {
-  margin-bottom: 1.5rem;
+  margin-bottom: 0;
 }
 
-.reality-actions {
+.reality-inline-link {
+  font-weight: 600;
+  color: var(--vp-c-brand-1);
+  text-decoration: none;
+}
+
+.reality-inline-link:hover {
+  text-decoration: underline;
+}
+
+.home-bottom-cta {
   display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
+  flex-direction: column;
   align-items: center;
+  text-align: center;
+  gap: 0.75rem;
+  margin-block: 2.75rem 0.5rem;
 }
 
-.reality-btn {
+.home-enter-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  height: 42px;
-  padding: 0 22px;
-  border-radius: 21px;
+  min-height: 46px;
+  padding: 0 32px;
+  border-radius: 23px;
   font-size: var(--bumps-type-base);
   font-weight: 600;
   text-decoration: none !important;
-  transition: color 0.2s, background-color 0.2s, border-color 0.2s;
-}
-
-.reality-btn-primary {
   background: var(--vp-button-brand-bg);
   color: var(--vp-button-brand-text) !important;
   border: 1px solid var(--vp-button-brand-border);
+  transition: color 0.2s, background-color 0.2s, border-color 0.2s;
 }
 
-.reality-btn-primary:hover {
+.home-enter-btn:hover {
   background: var(--vp-button-brand-hover-bg);
   color: var(--vp-button-brand-hover-text) !important;
 }
 
-.reality-btn-alt {
-  background: var(--vp-button-alt-bg);
-  color: var(--vp-button-alt-text) !important;
-  border: 1px solid var(--vp-button-alt-border);
+.home-enter-sub {
+  margin: 0;
+  font-size: var(--bumps-type-sm);
+  color: var(--vp-c-text-2);
 }
 
-.reality-btn-alt:hover {
-  background: var(--vp-button-alt-hover-bg);
-  color: var(--vp-button-alt-hover-text) !important;
+.home-enter-sub a {
+  color: var(--vp-c-brand-1);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.home-enter-sub a:hover {
+  text-decoration: underline;
 }
 
 @media (max-width: 639px) {
