@@ -44,6 +44,7 @@ Following **BUMPS®** thinking itself, Part IV begins by setting our **Compass**
 ### <BumpsIcon name="direction" :size="18" /> 4.1 Setting Course *(Compass before blueprint)*
 * **[4.1.1 Setting a Compass](./06-compasses.md):** Why an expedition into uncharted territory starts with **Agency** and a self-authored **Compass** (*Direction, Anti-Direction, Non-Negotiable Boundaries*) rather than a five-year plan — and why **BUMPS®** stays a neutral framework.
 * **[4.1.2 A Theory of Progress](./01-conditions-for-progress.md):** Why *change* alone is not enough — introducing a falsifiable **Theory of Progress** (*change with purpose*) grounded in `Progress(±) = f(Places, Participants, Problems)`.
+* **[4.1.3 Progress Over Growth](./01b-progress-over-growth.md):** Why getting bigger is not getting better — placing **Progress** at the centre of economics and recognising *Growth Without Progress*, *Progress Without Growth*, and *Progress Through Growth*.
 
 ### <BumpsIcon name="space" :size="18" /> [4.2 Places](./32-places.md) *(First bump: where reality actually unfolds)*
 * **[4.2.1 Situations](./02-spaces-situations-and-parts.md):** Drawing workable boundaries around living contexts shaped by Trends and Events.

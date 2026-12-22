@@ -55,7 +55,7 @@ Remove any one of the three factors and the conditions for real progress collaps
 * Remove **Participants**, and technocratic plans crush human agency and hidden power dynamics.
 * Remove **Problems**, and organisations chase products, vanity metrics, and perpetual growth long after real needs have moved on.
 
-The rest of **Part IV** unpacks each factor of the heuristic one branch at a time — starting with **[4.2 Places](./32-places.md)**.
+Before unpacking each factor of the heuristic one branch at a time, **[4.1.3 Progress Over Growth](./01b-progress-over-growth.md)** draws the decisive line between getting bigger and getting better.
 
 <ShareableQuote
   label="Theory of Progress"

@@ -64,6 +64,7 @@ title: "Table of Contents"
 **4.1 Setting Course**
 * **[4.1.1 Setting a Compass](./03-bumponomics/06-compasses.md):** Purpose, self-authored Compasses (*Direction, Anti-Direction, Boundaries*), and why BUMPS® is a neutral framework.
 * **[4.1.2 A Theory of Progress](./03-bumponomics/01-conditions-for-progress.md):** Why *change* alone is not enough — a **Theory of Progress** (*change with purpose*) grounded in real Places, Participants, and Problems.
+* **[4.1.3 Progress Over Growth](./03-bumponomics/01b-progress-over-growth.md):** Why growth is an increase in what we have while progress is an improvement in how we are — and why real progress can also come from doing less or ending cleanly.
 
 **[4.2 Places](./03-bumponomics/32-places.md)**
 * **[4.2.1 Situations](./03-bumponomics/02-spaces-situations-and-parts.md):** Drawing workable **Spaces**, reading **Situations, Trends & Events**, and identifying real **Parts**.

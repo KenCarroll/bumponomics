@@ -85,7 +85,8 @@ function buildBookSidebar(contentRoot) {
           collapsed: false,
           items: [
             d('03-bumponomics/06-compasses'),
-            d('03-bumponomics/01-conditions-for-progress')
+            d('03-bumponomics/01-conditions-for-progress'),
+            d('03-bumponomics/01b-progress-over-growth')
           ]
         },
         {

@@ -79,9 +79,9 @@ hero:
   <div class="hiai-banner">
     <img src="/chat-hi-ai.svg" alt="Human Intelligence over Artificial Intelligence" class="hiai-emblem" width="54" height="54" />
     <div class="hiai-content">
-      <div class="hiai-eyebrow">HUMAN INTELLIGENCE (HI) OVER AI</div>
+      <div class="hiai-eyebrow">HUMAN INTELLIGENCE OVER AI</div>
       <h3>Large Living Networks Over Large Language Models</h3>
-      <p>AI brings unmatched analytical scale, yet standalone Large Language Models flatten diverse human voices into synthetic consensus. BUMPONOMICS puts <strong>Human Intelligence over AI</strong> — building <strong>Large Living Networks (LLNs)</strong> where living people preserve genuine dissent, provenance, and sovereignty over values and truth. <a href="/03-bumponomics/337-large-living-networks">Read Chapter 4.7.1 →</a> · <a href="/03-bumponomics/38-bridging-ai-and-large-living-networks">4.7.2 →</a> · <a href="/04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy">5.2.2 →</a></p>
+      <p>AI brings unmatched analytical scale, yet standalone Large Language Models flatten diverse human voices into synthetic consensus. BUMPONOMICS puts <strong>Human Intelligence over AI</strong> — building <strong>Large Living Networks</strong> where living people preserve genuine dissent, provenance, and sovereignty over values and truth. <a href="/03-bumponomics/337-large-living-networks">Read Chapter 4.7.1 →</a> · <a href="/03-bumponomics/38-bridging-ai-and-large-living-networks">4.7.2 →</a> · <a href="/04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy">5.2.2 →</a></p>
     </div>
   </div>
 </div>
@@ -91,7 +91,7 @@ hero:
   <div class="section-eyebrow">THE PRACTICAL PAYOFF</div>
   <h2 id="clarity-section-heading" class="section-heading">Make Real Problems Visible, Accessible, and Actionable</h2>
   <p class="section-lead">
-    Entrenched problems rarely persist by accident — they persist because they stay out of sight, out of reach, or trapped behind hidden costs. Practising BUMPONOMICS brings real problems into the open and puts power and real costs in plain view.
+    Entrenched problems rarely persist by accident — they persist because they stay out of sight, out of reach, or trapped behind hidden costs. Practising BUMPONOMICS brings real problems into the open so society can steer towards genuine progress rather than endless expansion.
   </p>
 
   <ol class="clarity-triad">
@@ -121,19 +121,19 @@ hero:
     </li>
   </ol>
 
-  <div class="transparency-callout">
-    <div class="transparency-icon-wrap" aria-hidden="true">
-      <BumpsIcon name="tradeoffs" :size="24" badge />
+  <div class="progress-callout">
+    <div class="progress-icon-wrap" aria-hidden="true">
+      <BumpsIcon name="direction" :size="24" badge />
     </div>
-    <div class="transparency-body">
-      <div class="transparency-eyebrow">AND MAKES POWER &amp; REAL COSTS TRANSPARENT</div>
-      <h3>Exposing WHO'S R-ARSED &amp; the Real TRADE-OFFS</h3>
+    <div class="progress-body">
+      <div class="progress-eyebrow">PROGRESS OVER GROWTH</div>
+      <h3>Built for Progress, Not Endless Expansion</h3>
       <p>
-        Making problems visible also exposes <strong>WHO'S R-ARSED</strong> — who benefits from keeping a problem alive, who blocks change, who orchestrates it, and who suffers — alongside the full <strong>TRADE-OFFS</strong> across time, resources, people, shared systems, and living ecosystems. Costs can no longer be quietly shifted out of sight.
+        Growth asks how much more we can produce; progress asks how much better life actually becomes. <strong>BUMPONOMICS</strong> puts a progress engine at the centre of economics — improving living vitality and expanding real options without requiring perpetual material growth.
       </p>
-      <div class="transparency-links">
-        <a href="/03-bumponomics/09-polycentric-governance#power-and-position-in-groups">Ch. 4.3.4: WHO'S R-ARSED →</a>
-        <a href="/03-bumponomics/17-trade-offs">Ch. 4.5.2: TRADE-OFFS →</a>
+      <div class="progress-links">
+        <a href="/03-bumponomics/01b-progress-over-growth">Ch. 4.1.3: Progress Over Growth →</a>
+        <a href="/03-bumponomics/01-conditions-for-progress">Ch. 4.1.2: A Theory of Progress →</a>
       </div>
     </div>
   </div>
@@ -562,7 +562,7 @@ hero:
   color: var(--vp-c-text-2);
 }
 
-.transparency-callout {
+.progress-callout {
   display: flex;
   align-items: flex-start;
   gap: 1.15rem;
@@ -573,17 +573,17 @@ hero:
   background: color-mix(in srgb, var(--vp-c-brand-soft) 45%, var(--vp-c-bg));
 }
 
-.transparency-icon-wrap {
+.progress-icon-wrap {
   flex-shrink: 0;
   padding-block-start: 0.1rem;
 }
 
-.transparency-body {
+.progress-body {
   min-inline-size: 0;
   flex: 1;
 }
 
-.transparency-eyebrow {
+.progress-eyebrow {
   font-size: var(--bumps-type-xs);
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -591,7 +591,7 @@ hero:
   margin-block-end: 0.3rem;
 }
 
-.transparency-body h3 {
+.progress-body h3 {
   font-family: var(--bumps-font-display);
   margin: 0 0 0.45rem !important;
   font-size: var(--bumps-type-h3);
@@ -599,29 +599,28 @@ hero:
   color: var(--vp-c-text-1);
 }
 
-.transparency-body p {
+.progress-body p {
   margin: 0;
   font-size: var(--bumps-type-base);
   line-height: 1.6;
   color: var(--vp-c-text-2);
 }
 
-.transparency-links {
+.progress-links {
   display: flex;
   flex-wrap: wrap;
-  flex-wrap: balance;
   gap: 0.5rem 1.25rem;
   margin-block-start: 0.85rem;
 }
 
-.transparency-links a {
+.progress-links a {
   font-size: var(--bumps-type-base);
   font-weight: 600;
   color: var(--vp-c-brand-1);
   text-decoration: none;
 }
 
-.transparency-links a:hover {
+.progress-links a:hover {
   text-decoration: underline;
 }
 
@@ -630,7 +629,7 @@ hero:
     grid-template-columns: 1fr;
   }
 
-  .transparency-callout {
+  .progress-callout {
     flex-direction: column;
     gap: 0.85rem;
     padding: 1.2rem;
