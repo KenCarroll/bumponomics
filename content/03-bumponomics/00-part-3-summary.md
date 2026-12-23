@@ -10,39 +10,37 @@ title: "Part IV — BUMPONOMICS®"
 > *"A new type of thinking is essential if mankind is to survive and move toward higher levels."*
 > — **Albert Einstein** (*The New York Times*, 25 May 1946)
 
-Part I established our common ground across personal (Micro), organisational (Meso), and societal (Macro) life. Part II diagnosed today's economic system across seventeen economic schools, five technological revolutions, and eight national turnarounds. Part III made the **"Problem-Solving Problem Solving"** strategic choice and set **nine scale-free guiding principles** for an idealised economic design.
+Part I established our common ground across personal (Micro), organisational (Meso), and societal (Macro) life. Part II diagnosed today's economic system across seventeen economic schools, five technological revolutions, and eight national turnarounds. Part III worked through our strategy and set **nine scale-free guiding principles** for a **Viable Economic Model**.
 
 Parts I–III set the scene, diagnosis, and design brief. **Part IV is the progress engine itself.**
 
 ---
 
-## From Lived Crisis to a HUMP Expedition
+## Where This Began
 
 This framework did not begin in a seminar room. It began with a quiet personal realisation: for most of my life, I had taken action after action without consciously thinking I was responding to real problems.
 
-Once I saw that pattern, I could not unsee it. I started asking questions and exploring the wider situation — what this book later calls **DEBASE** — trying to discover whether what I felt was unique to me or shared by others.
+Once I saw that pattern, I could not unsee it. I started asking questions and exploring the wider situation — trying to discover whether what I felt was unique to me or shared by others.
 
-That discovery pulled me straight through what became the **4Ds**. First came **Discomfort**, then **Disadvantage** once the pattern could not be unseen, then **Dysfunction** when continuing inside a company doing meaningless work (**David Graeber**, *Bullshit Jobs*, 2018) became impossible — and finally the edge of **Demise**, through severe depression and suicidal crisis.
+That discovery pulled me through escalating strain: first quiet discomfort, then real disadvantage once the pattern could not be unseen, then dysfunction when continuing inside a company doing meaningless work (**David Graeber**, *Bullshit Jobs*, 2018) became impossible — and finally the edge of breakdown, through severe depression and suicidal crisis.
 
 In response, I set a rough direction towards a problem-transforming world, already carrying the tactile image of *"bumps"* from playful, turbulent flights I used to give my children.
 
-What lay ahead was not a neat *adjacent possible* move (**Stuart Kauffman**, 1995) — a small, comfortable step from existing tools. It was a **HUMP** (*Huge UnTransformed Meaningful Problematic Situation* — a **Hyper-BUMP**): a high-risk expedition into uncharted territory where few travel, turning something that first looks like science fiction into workable reality — the kind of journey conventional backers rarely fund.
+What lay ahead was not a neat *adjacent possible* move (**Stuart Kauffman**, 1995) — a small, comfortable step from existing tools. It was a high-risk leap into uncharted territory where few travel, turning something that first looks like science fiction into workable reality — the kind of work conventional backers rarely fund.
 
-The road was deeply bumpy. **How do we consume HUMPS? One bump at a time. How do we consume bumps? One LUMP at a time.** Crossing that terrain meant breaking a vast **HUMP** down into workable bumps and countless smaller **LUMPS** along the way.
-
-The real journey was messy, nonlinear, and hard-won. What follows is not a diary of that mess, but the clean map and deliberate choices that survived it — turning Part III's nine-principle design brief into the **BUMPONOMICS®** progress engine.
+The road was deeply bumpy, and the only way through was breaking one huge, messy problem down into smaller, manageable pieces along the way. What follows is not a diary of that mess, but the clean map and deliberate choices that survived it — turning Part III's nine-principle design brief into the **BUMPONOMICS®** progress engine.
 
 > [!IMPORTANT] Why Every Variable Matters
-> Nature already runs a 4.2-billion-year-old **natural economic system** — cycling energy, matter, adaptation, decay, and regeneration without spreadsheets or central planners. Any human system hoping to work *with* reality rather than against it has to account for **all** of the physical, biological, and social variables encountered across this expedition — thermodynamics, living States-of-Beings, finite lifecycles, energy, bandwidth, sensemaking, agency, and human-scale organising. Leave any of them off the ledger, and reality collects the bill.
+> Nature already runs a 4.2-billion-year-old **natural economic system** — cycling energy, matter, adaptation, decay, and regeneration without spreadsheets or central planners. Any human system hoping to work *with* reality rather than against it has to account for **all** of the physical, biological, and social variables below — thermodynamics, living States-of-Beings, finite lifecycles, energy, bandwidth, sensemaking, agency, and human-scale organising. Leave any of them off the ledger, and reality collects the bill.
 
 ---
 
-## How the Expedition Unfolds
+## How Part IV Unfolds
 
-Following **BUMPS®** thinking itself, Part IV begins by setting our **Compass** and course (`4.1`), then walks through each major design problem encountered along the road (`4.2–4.7`), before distilling every choice into the **Decision-Making Ladder of Consequences** (`4.8`):
+Following **BUMPS®** thinking itself, Part IV begins by setting our **Compass** and course (`4.1`), then walks through each major design problem encountered along the way (`4.2–4.7`), before distilling every choice into the **Decision-Making Ladder of Consequences** (`4.8`):
 
 ### <BumpsIcon name="direction" :size="18" /> 4.1 Setting Course *(Compass before blueprint)*
-* **[4.1.1 Setting a Compass](./06-compasses.md):** Why an expedition into uncharted territory starts with **Agency** and a self-authored **Compass** (*Direction, Anti-Direction, Non-Negotiable Boundaries*) rather than a five-year plan — and why **BUMPS®** stays a neutral framework.
+* **[4.1.1 Setting a Compass](./06-compasses.md):** Why stepping into uncharted territory starts with **Agency** and a self-authored **Compass** (*Direction, Anti-Direction, Non-Negotiable Boundaries*) rather than a five-year plan — and why **BUMPS®** stays a neutral framework.
 * **[4.1.2 A Theory of Progress](./01-conditions-for-progress.md):** Why *change* alone is not enough — introducing a falsifiable **Theory of Progress** (*change with purpose*) grounded in `Progress(±) = f(Places, Participants, Problems)`.
 * **[4.1.3 Progress Over Growth](./01b-progress-over-growth.md):** Why getting bigger is not getting better — placing **Progress** at the centre of economics and recognising *Growth Without Progress*, *Progress Without Growth*, and *Progress Through Growth*.
 

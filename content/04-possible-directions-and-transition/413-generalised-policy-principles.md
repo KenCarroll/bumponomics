@@ -4,7 +4,7 @@ title: "5.1.3 Generalised Policy Principles"
 status: active
 ---
 
-<BumpsIcon name="compass" eyebrow="Part V · Strategy" />
+<BumpsIcon name="compass" eyebrow="Part V · Theory Into Practice" />
 
 # <BumpsIcon name="compass" :size="28" /> 5.1.3 Generalised Policy Principles
 

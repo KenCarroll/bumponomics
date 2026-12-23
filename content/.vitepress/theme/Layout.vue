@@ -265,16 +265,17 @@ function hasActiveChild(items) {
 
         <details
           class="drawer-group"
-          :open="['/glossary', '/playbook', '/key-takeaways', '/principles', '/scenarios', '/foundations'].some(p => isActive(p))"
+          :open="['/glossary', '/illustrations', '/playbook', '/key-takeaways', '/principles', '/scenarios', '/foundations'].some(p => isActive(p))"
         >
           <summary
             class="drawer-main-summary"
-            :class="{ 'has-active-child': ['/glossary', '/playbook', '/key-takeaways', '/principles', '/scenarios', '/foundations'].some(p => isActive(p)) }"
+            :class="{ 'has-active-child': ['/glossary', '/illustrations', '/playbook', '/key-takeaways', '/principles', '/scenarios', '/foundations'].some(p => isActive(p)) }"
           >
             <span class="group-title">Quick Reference</span>
           </summary>
           <ul class="drawer-main-ul">
             <li><a href="/glossary" :class="{ 'is-active': isActive('/glossary') }" @click="toggleDrawer">Glossary of Terms</a></li>
+            <li><a href="/illustrations" :class="{ 'is-active': isActive('/illustrations') }" @click="toggleDrawer">Illustrations</a></li>
             <li><a href="/playbook" :class="{ 'is-active': isActive('/playbook') }" @click="toggleDrawer">Playbook (1 Page)</a></li>
             <li><a href="/key-takeaways" :class="{ 'is-active': isActive('/key-takeaways') }" @click="toggleDrawer">Key Points</a></li>
             <li><a href="/principles" :class="{ 'is-active': isActive('/principles') }" @click="toggleDrawer">Principles &amp; Constraints</a></li>

@@ -10,13 +10,13 @@ title: "4.1.1 Setting a Compass"
 > *"We are continually faced by great opportunities brilliantly disguised as insoluble problems."*
 > — **John W. Gardner** (1965)
 
-Every expedition into uncharted territory starts with one foundational choice: **Agency** — driven by **Purpose**. Living beings do not merely react mechanically to stimuli; they carry care, meaning, and intentional aims that turn aimless motion into direction.
+Setting course in a complex world starts with one foundational choice: **Agency** — driven by **Purpose**. Living beings do not merely react mechanically to stimuli; they carry care, meaning, and intentional aims that turn aimless motion into direction.
 
-When you set out to tackle a **HUMP** — a sprawling, untransformed problematic situation outside the comfortable *adjacent possible* — you cannot begin with a finished blueprint. Running on finite energy and bandwidth inside a shifting fitness landscape, how do participants set course without burning out or getting trapped?
+When you set out to tackle a sprawling, unresolved problem in shifting terrain, you cannot begin with a finished blueprint. Running on finite energy and bandwidth, how do participants set course without burning out or getting trapped?
 
 <figure class="editorial-figure">
-  <img src="/images/agency-fitness-landscape.jpg" alt="Editorial illustration titled Agency in a Living Fitness Landscape showing a participant at a crossroads facing branching Options & Choices between a shadowed Threats (4Ds Pressure) ravine below and an ascending Opportunities (Higher Ground) plateau ahead." loading="lazy" />
-  <figcaption><strong>Agency in a Living Fitness Landscape:</strong> living participants do not merely drift — guided by purpose, they weigh real options between threats (4Ds pressure) and opportunities for higher ground.</figcaption>
+  <img src="/images/agency-fitness-landscape.jpg" alt="Editorial book-plate illustration titled Agency in a Shifting Landscape showing a participant on a weathered rocky ridge facing dark storm-shadowed Threats and Breakdown rapids below, deceptive False Peaks and Traps to the left, and a narrow royal-blue Hard Choices trail winding across fog-shrouded chasms towards distant Higher Ground and Opportunity." loading="lazy" />
+  <figcaption><strong>Agency in a Shifting Landscape:</strong> real life is rarely pleasant green pasture — guided by purpose, participants navigate genuine threats, mist, and false peaks through hard choices towards hard-won higher ground.</figcaption>
 </figure>
 
 In complex environments, participants routinely fall into a three-way steering trap:
@@ -35,8 +35,8 @@ Every participant — whether an individual, a household, a business, a communit
 * <BumpsIcon name="boundary" :size="16" /> **Non-Negotiable Boundaries:** Hard safety, ethical, financial, or ecological guardrails they refuse to cross.
 
 <figure class="editorial-figure">
-  <img src="/images/bumps-compass.jpg" alt="Editorial illustration titled The Self-Authored Compass showing a compass rose encircled by a protective ring of Non-Negotiable Boundaries, a bold upward-right Direction arrow, and a dashed downward-left Anti-Direction arrow." loading="lazy" />
-  <figcaption><strong>The Self-Authored Compass:</strong> clear Direction and Anti-Direction held inside Non-Negotiable Boundaries — giving participants agency without rigid five-year plans.</figcaption>
+  <img src="/images/bumps-compass.jpg" alt="Editorial book-plate diagram titled The Self-Authored Compass showing a central compass rose ringed by Non-Negotiable Boundaries, a royal-blue Direction wedge pointing upper-right, an off-axis terracotta Anti-Direction wedge pointing lower-right rather than 180 degrees opposite, and a slate-grey Out of Bounds sector on the upper-left." loading="lazy" />
+  <figcaption><strong>The Self-Authored Compass:</strong> Direction and Anti-Direction are rarely neat 180° opposites — clear Non-Negotiable Boundaries and Out-of-Bounds guardrails keep participants steering honestly without rigid five-year plans.</figcaption>
 </figure>
 
 Inside voluntary organisations where people hold real exit rights, Compasses scale cleanly from *Direction → Mission → Sub-Domains → Projects*. Tax-funded public bodies carry no easy exit, so public missions require strict budget caps and sunset triggers to prevent bureaucratic mission creep. Under unequal power, Compasses also pair with **collective voice** — worker groups, unions, cooperatives, and protected reporting channels.
@@ -47,7 +47,7 @@ Compasses establish a defining property of **BUMPONOMICS®**: **the framework it
 
 Just like double-entry accounting or cartography, BUMPS® does not dictate where anyone's Compass points. A traditional business can point its Compass towards sharpening commercial performance inside today's market system; a cooperative, city council, or watershed coalition can point its Compass towards long-term ecological regeneration. Part IV lays out the neutral operating framework; **[Part V](../04-possible-directions-and-transition/00-part-4-summary.md)** separates that neutral machinery from the author's own direction of travel.
 
-Once a Compass sets clear direction inside honest boundaries, the next question on any expedition is **how real progress actually happens across complex living systems**. That brings us to **[4.1.2 A Theory of Progress](./01-conditions-for-progress.md)**.
+Once a Compass sets clear direction inside honest boundaries, the next question is **how real progress actually happens across complex living systems**. That brings us to **[4.1.2 A Theory of Progress](./01-conditions-for-progress.md)**.
 
 <ShareableQuote
   label="Compasses"

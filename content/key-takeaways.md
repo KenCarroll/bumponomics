@@ -34,9 +34,13 @@ This companion reference distils the core economic arguments of **BUMPONOMICS®*
 - **[2.3.3 Economic Transformation: Lessons from History](/02-todays-economic-system/11-economic-transformation-lessons-from-history):** **Roger Bootle & James Vitali's** eight post-war national turnarounds and ten empirical lessons (Policy Exchange, 2024), revealing political bottlenecks and setting up **Ackoff's** idealised design.
 ---
 
-## Part III — Problem-Solving Problem Solving
-- **[3.1 Problem-Solving Problem Solving](/02-todays-economic-system/24-problem-solving-problem-solving):** Choosing to build a new progress engine rather than patch symptoms — solving how humanity transforms problems first, then operationalising it across Micro, Meso, and Macro.
-- **[3.2 An Idealised Economic System](/02-todays-economic-system/12-an-idealised-economic-system):** Nine fractal, scale-free guiding principles across Micro, Meso, Macro, and PESTEL reality — bridging directly into Part IV.
+## Part III — What's Our Strategy?
+- **[3.1 What Strategy Actually Is](/02-todays-economic-system/31-what-strategy-actually-is):** Demystifies strategy as a universal Micro/Meso/Macro synthesis process (*Who, Why, Where, When, What, How*), breaking large manoeuvres into coordinated actions along a winding path.
+- **[3.2 Taking Stock: What Parts I and II Tell Us](/02-todays-economic-system/31b-taking-stock):** Synthesises the diagnosis from Parts I and II, answers the six strategy questions directly, and draws explicit **Out of Bounds** and **Anti-Direction** boundaries.
+- **[3.3 Navigating Uncertainty and Real Costs](/02-todays-economic-system/31c-navigating-uncertainty-and-real-costs):** Navigates shifting horizons (**Wack**, **Sharpe**), faces cross-scale, intergenerational (**Stern**), and unseen opportunity costs (**Bastiat**), and coordinates independent cohorts without central command (**Chapman**, **Reynolds**).
+- **[3.4 Many Directions, Common Means](/02-todays-economic-system/32-many-directions-common-means):** Weighs four real-world strategic directions, shows how diversity expands opportunity (**Ashby**, 1956), and concludes that diverse destinations rely on assembling one common progress engine.
+- **[3.5 Problem-Solving Problem Solving](/02-todays-economic-system/24-problem-solving-problem-solving):** Steps back to see problems hidden in plain sight — choosing to build and operationalise a reusable progress engine across Micro, Meso, and Macro rather than patch isolated crises.
+- **[3.6 A Viable Economic Model](/02-todays-economic-system/12-an-idealised-economic-system):** A **Viable Economic Model (VEM)** built on nine fractal, scale-free guiding principles — enabling people and organisations to build their own progress engines across Micro, Meso, Macro, and PESTEL reality.
 
 ---
 

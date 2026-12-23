@@ -1,20 +1,22 @@
 ---
 layout: doc
-title: "3.2 An Idealised Economic System"
+title: "3.6 A Viable Economic Model"
 ---
 
-<BumpsIcon name="direction" eyebrow="Part III · Problem-Solving Problem Solving" />
+<BumpsIcon name="direction" eyebrow="Part III · What's Our Strategy?" />
 
-# 3.2 An Idealised Economic System
+# <BumpsIcon name="direction" :size="28" /> 3.6 A Viable Economic Model
 
 > *"You never change things by fighting the existing reality. To change something, build a new model that makes the existing model obsolete."*
-> — **R. Buckminster Fuller**
+> — **Attributed to R. Buckminster Fuller**
 
 If we apply **Russell L. Ackoff's** idealised design method (Chapter 2.3.3) to today's economy — keeping his two constraints (**technologically feasible** and **operationally viable** in today's real world) and his one requirement (**capable of rapid and effective learning and adaptation**) — the question shifts from *what went wrong with earlier theories, revolutions, and national turnarounds* to a far more constructive one:
 
-**What would an idealised, self-adapting economic system deliberately build in from day one?**
+**What would a Viable Economic Model (VEM) deliberately build in from day one — enabling people, organisations, and societies to build their own progress engines and expand real opportunities to progress?**
 
-One humility guardrail sits at the threshold of that question. As poet **Alexander Pope** warned in *An Essay on Criticism* (1709) — popularly remembered as *"a little knowledge is a dangerous thing"* — **"a little learning is a dangerous thing."** No single economist, technocrat, or committee holds enough knowledge to engineer a rigid human economy from above. Idealised design therefore refuses fixed utopias: it specifies **guiding principles and self-correcting rules** that stay humble in the face of complex living reality.
+One humility guardrail sits at the threshold of that question. As poet **Alexander Pope** warned in *An Essay on Criticism* (1711) — popularly remembered as *"a little knowledge is a dangerous thing"* — **"a little learning is a dangerous thing."**
+
+No single economist, technocrat, or committee holds enough knowledge to engineer a rigid human economy from above. Borrowing Ackoff's idealised design method does not mean chasing a fantasy utopia: it means aiming for a **viable, self-adapting model** grounded in guiding principles that stay humble in the face of complex living reality.
 
 ---
 
@@ -37,17 +39,13 @@ That gives our idealised design a clear foundational assumption: **its core gove
 
 ---
 
-## The Key Variables We Have to Play With
+## Rewiring the Same Reality
 
-Before listing capabilities, notice a practical constraint: we do not get a spare planet or a brand-new human species. Any viable economic system has to be built from the **exact same core variables** — grouped into three layers:
+Before listing principles, notice one grounding truth: we do not get a spare planet or a brand-new human species. Any viable economic system has to work with the exact same reality — **one finite planet, living people with limited time and energy, the real problems emerging between them, and the ways they organise and act.**
 
-| Layer | Core Variables |
-| :--- | :--- |
-| **1. The Operating Environment** | **Geosphere *(The Physical Planet)*:** finite land, water, air, minerals, climate, and energy.<br>**Biosphere *(Living Systems & Human Participants)*:** living ecosystems and the people inside them — each carrying their own perspective, finite bandwidth, and stakes. |
-| **2. Tension & Collective Agency** | **Problems:** real gaps, breakdowns, and unmet needs emerging between living participants and their environment.<br>**Organisations:** groups, enterprises, communities, and institutions formed to coordinate effort around those problems. |
-| **3. Movement & Steering** | **Actions:** concrete moves, work, and resource allocations undertaken by participants and organisations.<br>**Outputs & Results:** products, services, solutions, and real-world side effects feeding back into the Geosphere and Biosphere.<br>**Direction *(Progress)*:** the yardstick and trajectory steering where the whole system moves next. |
+What we are ultimately moving towards is **progress** — expanding the real opportunity for people, organisations, and the living environment to improve how they are, even though in daily life it is concrete problems that force us to act.
 
-As systems thinker **Donella Meadows** (*Thinking in Systems*, 2008) showed, a system's **emergent behaviour** comes far less from replacing its individual parts than from **combining those same parts in different relationships** — rewiring the information flows, rules, feedback loops, and direction that connect them. Today's system wires those variables to maximise transaction volume. Designing a new economic system means rewiring the relationships between those exact same variables so they produce healthier emergent behaviour.
+As systems thinker **Donella Meadows** (*Thinking in Systems*, 2008) showed, a system's **emergent behaviour** comes far less from replacing its individual parts than from **rewiring the relationships, information flows, feedback loops, and direction** that connect them. Today's economy wires those same realities to maximise transaction volume. Designing a **Viable Economic Model** means rewiring them so people and organisations can build their own progress engines and expand our shared opportunity to progress.
 
 ---
 
@@ -55,7 +53,7 @@ As systems thinker **Donella Meadows** (*Thinking in Systems*, 2008) showed, a s
 
 In 1987, computer scientist **Craig Reynolds** showed with his famous *Boids* simulation that a flock of birds needs no central conductor: just three simple local rules (*stay close, match direction, avoid collisions*) produce remarkable global **cohesion, coherence, and adaptability**.
 
-An idealised economic system works the same way. Rather than imposing a giant central rulebook, it rewires our core variables through **nine simple, hard-to-argue-against principles** — each structured with a clear **Statement**, **Rationale**, and practical **Implication** (the standard architecture principles pattern, **The Open Group / TOGAF**):
+A **Viable Economic Model** works the same way. Rather than imposing a giant central rulebook, it rewires our core reality through **nine simple, hard-to-argue-against principles** — each structured with a clear **Statement**, **Rationale**, and practical **Implication** (the standard architecture principles pattern, **The Open Group / TOGAF**):
 
 ### 1. Work Across Every Scale
 * **Statement:** Operate with **fractal, recursive** governance and viability principles across personal life (**Micro**), organisations (**Meso**), and society and the planet (**Macro**) — backed at Macro scale by counter-cyclical stabilisers so lower scales stay resilient even when demand shifts.
@@ -85,7 +83,7 @@ An idealised economic system works the same way. Rather than imposing a giant ce
 ### 6. Organise Around Problems
 * **Statement:** Form organisations around live problems, adapting how participants work together as conditions change.
 * **Rationale:** Every business, team, and public body exists to address real human needs; when an **Organisation** outlives its problem, it drains finite time, talent, and capital.
-* **Implication:** Participants shift freely between cooperating, coordinating, collaborating, and competing around active problems — and organisations re-organise around the new problems that emerge rather than clinging to outdated structures.
+* **Implication:** Participants shift freely between cooperating, coordinating, collaborating, and competing around active problems — and organisations reorganise around the new problems that emerge rather than clinging to outdated structures.
 
 ### 7. Produce Better Results
 * **Statement:** Steer **Direction (Progress)** by real improvements in living **States-of-Beings** across **PESTEL** reality rather than raw transaction volume.
@@ -104,15 +102,15 @@ An idealised economic system works the same way. Rather than imposing a giant ce
 
 ---
 
-## From Idealised Design Brief to Living Framework
+## From Viable Design Brief to Living Framework
 
-Any new economic system that hopes to outperform today's — without repeating its blind spots — has to meet these nine simple principles. Notice that none of them requires science fiction, a central controller, or an imaginary society of saints. Every piece is technologically feasible with tools we already possess, operationally viable in today's world, and built explicitly for rapid learning and self-correction.
+Any **Viable Economic Model** that hopes to outperform today's — without repeating its blind spots — has to meet these nine simple principles. Notice that none of them requires science fiction, a central controller, or an imaginary society of saints. Every piece is technologically feasible with tools we already possess, operationally viable in today's world, and built explicitly so people, organisations, and societies can build and run their own progress engines.
 
-Part I established our common ground across personal (Micro), organisational (Meso), and societal (Macro) life. Part II traced how today's economic system slices across all three layers, layered seventeen schools of thought, five major economic revolutions, and eight historical national turnarounds, and distilled these **nine guiding principles**.
+Part I established our common ground across personal (Micro), organisational (Meso), and societal (Macro) life. Part II traced how today's economic system slices across all three layers, layered seventeen schools of thought, five major economic revolutions, and eight historical national turnarounds. Part III synthesised that diagnosis into a practical strategy and distilled these **nine guiding principles**.
 
-**[Part IV](../03-bumponomics/00-part-3-summary.md)** now uses these nine guiding principles as the direct foundation for building a new, idealised economic framework from the ground up.
+**[Part IV](../03-bumponomics/00-part-3-summary.md)** now uses these nine guiding principles as the direct foundation for building a concrete, viable economic framework from the ground up.
 
 > [!IMPORTANT] Key Points
-> - Like **Craig Reynolds's** *Boids* (1987), an idealised economic system generates global **cohesion, coherence, and viability** from simple local principles rather than top-down central control.
-> - Rewiring our existing variables rests on nine scale-free guiding principles: **Work Across Every Scale**, **Improve the Operating Environment**, **Improve Participants**, **Create Better Problems**, **Make Problems Visible**, **Organise Around Problems**, **Produce Better Results**, **Be Self-Improving**, and **Stay Falsifiable**.
-> - **Part IV** uses these nine guiding principles as the foundation for building a concrete economic framework from the ground up.
+> - Borrowing **Russell Ackoff's** feasibility and viability constraints — and **Craig Reynolds's** *Boids* (1987) — a **Viable Economic Model (VEM)** generates global **cohesion, coherence, and adaptability** from simple local principles rather than top-down utopian control.
+> - Rewiring our shared reality rests on nine scale-free guiding principles: **Work Across Every Scale**, **Improve the Operating Environment**, **Improve Participants**, **Create Better Problems**, **Make Problems Visible**, **Organise Around Problems**, **Produce Better Results**, **Be Self-Improving**, and **Stay Falsifiable**.
+> - **Part IV** turns this viable design brief into a concrete framework enabling people, organisations, and societies to build their own progress engines.

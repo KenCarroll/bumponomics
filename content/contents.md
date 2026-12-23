@@ -50,11 +50,15 @@ title: "Table of Contents"
 
 ---
 
-### <BumpsIcon name="direction" :size="20" /> [Part III — Problem-Solving Problem Solving](./02-todays-economic-system/30-part-3-summary.md)
-*The pivot from diagnosing today's economy to designing a new progress engine — still with zero BUMPS® jargon.*
+### <BumpsIcon name="direction" :size="20" /> [Part III — What's Our Strategy?](./02-todays-economic-system/30-part-3-summary.md)
+*Synthesis and choice — introducing Strategy in plain English (what we choose to do and not do) before building a new progress engine, still with zero BUMPS® jargon.*
 
-* **[3.1 Problem-Solving Problem Solving](./02-todays-economic-system/24-problem-solving-problem-solving.md):** Choosing to build a new progress engine rather than patch symptoms — grounded in practical product, systems design, and operations reality across Micro, Meso, and Macro.
-* **[3.2 An Idealised Economic System](./02-todays-economic-system/12-an-idealised-economic-system.md):** Asking whether we need a macro system, mapping core variables, and setting nine fractal, scale-free guiding principles — bridging directly into Part IV.
+* **[3.1 What Strategy Actually Is](./02-todays-economic-system/31-what-strategy-actually-is.md):** Demystifying strategy as a universal Micro/Meso/Macro synthesis process (*Who, Why, Where, When, What, How*) and charting a winding path through shifting terrain.
+* **[3.2 Taking Stock: What Parts I and II Tell Us](./02-todays-economic-system/31b-taking-stock.md):** Synthesising the diagnosis from Parts I and II, answering the six strategy questions directly, and drawing explicit **Out of Bounds** and **Anti-Direction** boundaries.
+* **[3.3 Navigating Uncertainty and Real Costs](./02-todays-economic-system/31c-navigating-uncertainty-and-real-costs.md):** Moving across shifting horizons (**Wack**, **Sharpe**), facing cross-scale, intergenerational (**Stern**), and unseen opportunity costs (**Bastiat**), and coordinating independent cohorts without central command.
+* **[3.4 Many Directions, Common Means](./02-todays-economic-system/32-many-directions-common-means.md):** Weighing four real-world strategic directions, why diversity expands opportunity (**Ashby**), and assembling a common set of underlying ingredients.
+* **[3.5 Problem-Solving Problem Solving](./02-todays-economic-system/24-problem-solving-problem-solving.md):** Noticing the obvious pattern hidden in plain sight (*problems are everywhere*) and choosing to build and operationalise a reusable progress engine across Micro, Meso, and Macro.
+* **[3.6 A Viable Economic Model](./02-todays-economic-system/12-an-idealised-economic-system.md):** Defining a **Viable Economic Model (VEM)** and nine fractal, scale-free guiding principles so people and organisations can build their own progress engines — bridging directly into Part IV.
 
 ---
 
@@ -148,6 +152,7 @@ title: "Table of Contents"
 
 ### <BumpsIcon name="review" :size="20" /> Reference & Guides
 * **[Glossary of Terms](./glossary.md):** Plain-English definitions of core **BUMPONOMICS®** and **BUMPS®** terms with direct chapter links.
+* **[Illustrations](./illustrations.md):** Every visual plate across Parts I–VI in reading order — searchable, filterable by Part, with zoom, direct image links, and download.
 * **[The Playbook on One Page](./playbook.md):** The entire **BUMPONOMICS®** method distilled into one actionable reference sheet.
 * **[Key Points — The Book at a Glance](./key-takeaways.md):** Chapter-by-chapter takeaways across all six parts.
 * **[Principles & Constraints](./principles.md):** Core operating guardrails and heuristics.

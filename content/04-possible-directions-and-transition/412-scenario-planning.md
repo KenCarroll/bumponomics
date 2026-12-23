@@ -4,12 +4,12 @@ title: "5.1.2 Scenario Planning"
 status: active
 ---
 
-<BumpsIcon name="compass" eyebrow="Part V · Strategy" />
+<BumpsIcon name="compass" eyebrow="Part V · Theory Into Practice" />
 
 # <BumpsIcon name="compass" :size="28" /> 5.1.2 Scenario Planning
 
-> *"Scenarios deal with two worlds: the world of facts and the world of perceptions. They explore for facts but they aim at perceptions inside the heads of decision makers."*
-> — **Pierre Wack**, *"Scenarios: Shooting the Rapids"*, *Harvard Business Review* (1985)
+> *"Chance favours only the prepared mind."*
+> — **Louis Pasteur**, Address at the University of Lille (7 December 1854)
 
 Setting a **Compass** (Chapter 4.1.1) projects a bearing into the future — an informed bet about where you want to head based on what you know today. Yet any meaningful destination sits far across a changing horizon. Between today and that distant point, crises strike, technologies shift, alliances realign, and both your own **State-of-Being** and the **States-of-Beings** of others evolve.
 
@@ -21,9 +21,7 @@ A bearing chosen honestly in year one can quietly turn obsolete — or dangerous
 
 Traditional planning treats the future as a single straight line extrapolated from yesterday's spreadsheets. When a sudden shock arrives, that single-line forecast shatters.
 
-At Royal Dutch/Shell in the 1970s and 1980s, strategist **Pierre Wack** (*Harvard Business Review*, 1985) pioneered modern **scenario planning** around a sharper discipline. Instead of predicting one future, teams build a small set of **plausible, internally consistent stories** of how today's driving forces could unfold — and stress-test big strategic bets against each one.
-
-Paired with **Bill Sharpe's** **Three Horizons** framework (*Three Horizons: The Patterning of Hope*, 2013), scenario planning reveals three overlapping waves unfolding simultaneously on any landscape:
+Chapter 3.3 introduced **Pierre Wack's** scenario discipline (*Harvard Business Review*, 1985) and **Bill Sharpe's** **Three Horizons** (*H1, H2, H3*, 2013) in plain English. Inside **BUMPONOMICS®**, we wire those three overlapping waves directly onto our living framework:
 * **Horizon 1 (H1 — Today's Dominant Pattern):** Current institutions and business models delivering familiar stability today, yet gradually losing fit as surrounding conditions shift.
 * **Horizon 2 (H2 — Turbulent Transition):** Emerging innovations, shocks, and experiments competing in the middle ground — some captured to prop up H1, others opening a bridge to H3.
 * **Horizon 3 (H3 — Emerging Viable Futures):** Pockets of the future already visible as weak signals today, pointing towards healthier long-term patterns (**States-of-Beings+** and **+GIVE**).

@@ -16,6 +16,7 @@ import BumpsIcon from './components/BumpsIcon.vue'
 import DynamicLandscape from './components/DynamicLandscape.vue'
 import ShareableQuote from './components/ShareableQuote.vue'
 import GlossaryExplorer from './components/GlossaryExplorer.vue'
+import IllustrationsGallery from './components/IllustrationsGallery.vue'
 import './style.css'
 
 export default {
@@ -38,5 +39,6 @@ export default {
     app.component('DynamicLandscape', DynamicLandscape)
     app.component('ShareableQuote', ShareableQuote)
     app.component('GlossaryExplorer', GlossaryExplorer)
+    app.component('IllustrationsGallery', IllustrationsGallery)
   }
 }

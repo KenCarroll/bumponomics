@@ -4,22 +4,22 @@ title: "5.1.5 Strategic Trade-Offs"
 status: active
 ---
 
-<BumpsIcon name="tradeoffs" eyebrow="Part V · Strategy" />
+<BumpsIcon name="tradeoffs" eyebrow="Part V · Theory Into Practice" />
 
 # <BumpsIcon name="tradeoffs" :size="28" /> 5.1.5 Strategic Trade-Offs
 
-> *"The essence of strategy is choosing what not to do."*
-> — **Michael E. Porter**, *"What Is Strategy?"*, *Harvard Business Review* (1996)
+> *"The bad economist confines himself to the visible effect; the good economist takes into account both the effect that can be seen and those effects that must be foreseen."*
+> — **Frédéric Bastiat**, *That Which Is Seen, and That Which Is Not Seen* (1850)
 
 At its core, **Strategy is a Macro-level set of TRADE-OFFS**. Every serious organisation, city, or nation operates with strictly finite **T**ime, **R**esources, **A**ttention, **D**irection, and **E**nergy. Claiming to pursue every desirable goal at once is not strategy; it is a wish-list that hides who pays the bill.
 
-Chapter 4.5.2 introduced the **TRADE-OFFS** ledger for everyday decisions. At the **Macro and strategic scale**, however, trade-offs grow sharper and harder to see — because the people who make a strategic bet are rarely the same people who absorb its long-range side-effects.
+Chapter 4.5.2 introduced the **TRADE-OFFS** ledger for everyday decisions. At the **Macro and strategic scale**, however, trade-offs grow sharper and harder to see — because the people who make a strategic bet are rarely the same people who absorb its long-range side effects.
 
 ---
 
 ## Three Macro Trade-Off Dilemmas
 
-Across enterprises, governments, and international alliances, strategic choices repeatedly collide with three structural dilemmas:
+Building on the three real-world cost collisions introduced in Chapter 3.3 (**Stern**, 2006; **Bastiat**, 1850), **BUMPONOMICS®** maps each strategic dilemma directly onto **4D** strain, **Bumpstrata™**, and **-GIVE**:
 
 * **Cross-Scale Collisions (Micro vs. Meso vs. Macro):** A Macro move — rapid decarbonisation, industrial reshoring, fiscal tightening, or AI acceleration — can improve an aggregate national indicator while inflicting acute Micro *Disadvantage* or *Dysfunction* on specific towns, industries, or households. When those localised losses are brushed off as statistical averages, trust collapses and political backlash stalls the entire transition.
 * **Intergenerational and Time-Horizon Trade-Offs:** Short-term relief — deferred infrastructure maintenance, structural debt, or ecological depletion — buys comfort today by exporting `-GIVE` onto future decades. Economist **Nicholas Stern** (*The Economics of Climate Change*, 2006) showed how steep financial discount rates quietly erase distant harm from today's spreadsheets, locking future generations into deeper **Bumpstrata™** progress traps (**Ronald Wright**, 2004).

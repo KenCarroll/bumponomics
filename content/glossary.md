@@ -46,4 +46,4 @@ A single alphabetical reference for every core term used across **BUMPONOMICS®*
 
 ---
 
-*See also:* **[The Nine Rules of BUMPONOMICS®](/conclusion#the-nine-rules-of-bumponomics)** · **[Hard Constraints of Reality](/principles)** · **[The Playbook on One Page](/playbook)** · **[Key Points at a Glance](/key-takeaways)**
+*See also:* **[Illustrations](/illustrations)** · **[The Nine Rules of BUMPONOMICS®](/conclusion#the-nine-rules-of-bumponomics)** · **[Hard Constraints of Reality](/principles)** · **[The Playbook on One Page](/playbook)** · **[Key Points at a Glance](/key-takeaways)**

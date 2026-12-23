@@ -66,7 +66,7 @@ Rather than asserting a theory from the top down, this book builds step by step 
 
 1. **Part I — Common Ground *(Zero Jargon)*:** Shared lived reality across personal life (Micro), organisations (Meso), and our shared planet (Macro).
 2. **Part II — Economic Systems *(Zero Jargon)*:** How today's economic system actually works, why its layers collide, and what seventeen schools of thought, five revolutions, and eight national turnarounds have already tried.
-3. **Part III — Problem-Solving Problem Solving *(The Pivot, Zero Jargon)*:** Choosing to build a new progress engine rather than patch symptoms, and setting nine simple, scale-free design principles.
+3. **Part III — What's Our Strategy? *(Synthesis & Choice, Zero Jargon)*:** Pausing to synthesise what Parts I and II revealed, introducing Strategy as choosing what to do and what not to do, making the *"problem-solving problem solving"* choice, and setting nine simple, scale-free design principles.
 4. **Part IV — BUMPONOMICS® *(The Progress Engine)*:** Building the neutral operating framework step by step — from setting a Compass and separating progress from growth to navigating places, people, problems, adaptive action, visual maps, AI, and decision order.
 5. **Part V — Theory Into Practice *(Strategy and Direction)*:** Deciding what to do with the engine across Micro, Meso, and Macro — testing scenarios, plugging into existing economies, weighing strategic trade-offs, and transparently laying out the author's own direction.
 6. **Part VI — Applications *(Practice Across Scales)*:** Walking a worked example end-to-end, tracing adoption across scales, and applying the framework to everyday Micro, Meso, Macro, and cross-scale situations.

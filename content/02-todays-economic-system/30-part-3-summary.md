@@ -1,23 +1,27 @@
 ---
 layout: doc
-title: "Part III — Problem-Solving Problem Solving"
+title: "Part III — What's Our Strategy?"
 status: active
 ---
 
-<BumpsIcon name="direction" eyebrow="Part III · The Pivot" />
+<BumpsIcon name="direction" eyebrow="Part III · What's Our Strategy?" />
 
-# Part III — Problem-Solving Problem Solving
+# Part III — What's Our Strategy?
 
-> *"You never change things by fighting the existing reality. To change something, build a new model that makes the existing model obsolete."*
-> — **R. Buckminster Fuller**
+> *"The essence of strategy is choosing what not to do."*
+> — **Michael E. Porter**, *"What Is Strategy?"*, *Harvard Business Review* (1996)
 
-Part I established our common ground across personal (Micro), organisational (Meso), and societal (Macro) life. Part II diagnosed today's economic system and layered seventeen economic schools, five technological revolutions, and eight post-war national turnarounds — showing why patching yesterday's rules keeps stalling.
+Part I looked squarely at lived reality across personal (**Micro**), organisational (**Meso**), and planetary (**Macro**) life. Part II took today's economic system apart — mapping its moving parts, layered systems-of-systems, emergent effects, seventeen economic schools, five technological waves, and eight national turnarounds.
 
-**Part III is the pivot of this book.** Before introducing any new framework, we make one clear strategic choice — **"Problem-Solving Problem Solving"** — and translate that choice into a rigorous, nine-principle design brief for an idealised economic system.
+Parts I and II were **analysis**: understanding *Past and History* so we can see clearly where we stand **Now**. **Part III is synthesis** — pausing before building anything new to work through our strategy step by step, still using **zero specialist jargon**.
 
 ---
 
-## What Part III Covers
+## How Part III Unfolds
 
-* **[3.1 Problem-Solving Problem Solving](./24-problem-solving-problem-solving.md):** Making the strategic choice to build a new progress engine rather than patch symptoms — grounded in hands-on product, systems design, and operations experience for operationalising across Micro, Meso, and Macro.
-* **[3.2 An Idealised Economic System](./12-an-idealised-economic-system.md):** Applying **Russell L. Ackoff's** idealised design constraints, mapping the core variables we have to work with, and setting **nine fractal, scale-free guiding principles** — bridging directly into **[Part IV](../03-bumponomics/00-part-3-summary.md)**.
+* **[3.1 What Strategy Actually Is](./31-what-strategy-actually-is.md):** Demystifying strategy as a universal process across Micro, Meso, and Macro — anchored in six plain human questions (*Who, Why, Where, When, What, How*) and charting a winding path through shifting terrain.
+* **[3.2 Taking Stock: What Parts I and II Tell Us](./31b-taking-stock.md):** Synthesising our diagnosis from Parts I and II, answering the six strategy questions directly, and drawing explicit **Out of Bounds** and **Anti-Direction** boundaries.
+* **[3.3 Navigating Uncertainty and Real Costs](./31c-navigating-uncertainty-and-real-costs.md):** Moving across shifting horizons (**Wack**, **Sharpe**), facing cross-scale, intergenerational (**Stern**), and unseen opportunity costs (**Bastiat**), and coordinating independent cohorts without central command (**Chapman**, **Reynolds**).
+* **[3.4 Many Directions, Common Means](./32-many-directions-common-means.md):** Weighing four real-world strategic directions, seeing why diversity expands opportunity (**Ashby**), and landing our strategic conclusion: assemble a shared, neutral progress engine.
+* **[3.5 Problem-Solving Problem Solving](./24-problem-solving-problem-solving.md):** Noticing the obvious pattern hidden in plain sight (*problems are everywhere*) and choosing to build and operationalise a reusable progress engine rather than patch isolated crises.
+* **[3.6 A Viable Economic Model](./12-an-idealised-economic-system.md):** Translating that choice through **Russell L. Ackoff's** viability constraints into a **Viable Economic Model (VEM)** and **nine fractal, scale-free guiding principles** — setting the design brief that launches **[Part IV](../03-bumponomics/00-part-3-summary.md)**.

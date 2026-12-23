@@ -9,7 +9,7 @@ title: "Part II — Economic Systems"
 
 Part I looked directly at the lived problems people encounter across personal (Micro), organisational (Meso), and societal (Macro) life.
 
-Now we examine the vertical slice that currently connects all three layers: **today's dominant economic system**. Rather than starting from ideology, Part II unpacks the actual anatomy of how today's economy works — **Planet (Resources) → Participants & Organisations → Products, Services & Solutions → Growth** — before auditing what seventeen major economic schools have already tried and defining what an idealised economic system would deliberately build in.
+Now we examine the vertical slice that currently connects all three layers: **today's dominant economic system**. Rather than starting from ideology, Part II unpacks the actual anatomy of how today's economy works — **Planet (Resources) → Participants & Organisations → Products, Services & Solutions → Growth** — before auditing what seventeen major economic schools, five technological waves, and eight national turnarounds have already tried.
 
 ---
 
@@ -27,4 +27,4 @@ Now we examine the vertical slice that currently connects all three layers: **to
 * **[2.3 Lessons from Economics and History](./23-lessons-from-economics-and-history.md):**
   * **[2.3.1 What Economics Has Already Tried](./09-what-economics-has-already-tried.md):** Auditing seventeen economic schools across their situations, problems, desired outcomes, promoted actions, and observed outcomes — plus why one narrow lens still dominates.
   * **[2.3.2 Major Economic Revolutions](./10-major-economic-revolutions.md):** Layering the five major historical waves — Agricultural, Commercial/Early Modern, Industrial (First and Second), Digital/Information, and Fourth Industrial / AI-Driven.
-  * **[2.3.3 Economic Transformation: Lessons from History](./11-economic-transformation-lessons-from-history.md):** Summarising **Roger Bootle & James Vitali's** study of eight post-war national turnarounds (Policy Exchange, 2024) and their ten empirical lessons — setting up the pivot into **[Part III — Problem-Solving Problem Solving](./30-part-3-summary.md)**.
+  * **[2.3.3 Economic Transformation: Lessons from History](./11-economic-transformation-lessons-from-history.md):** Summarising **Roger Bootle & James Vitali's** study of eight post-war national turnarounds (Policy Exchange, 2024) and their ten empirical lessons — setting up the pivot into **[Part III — What's Our Strategy?](./30-part-3-summary.md)**.

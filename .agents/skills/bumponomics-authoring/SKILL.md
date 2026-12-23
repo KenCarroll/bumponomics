@@ -8,13 +8,14 @@ description: 5-Stage Publishing House editorial, economic red-team, visual proof
 Activate this skill whenever drafting, editing, restructuring, or reviewing any chapter, diagram, or site page for *BUMPONOMICS®*. No milestone is presented to the author until it clears all five publishing stages.
 
 ## Stage 1 — Author & Developmental Editor (Structure & Pacing)
-1. **Bookend Symmetry:** Keep clear separation between Landing Page (`/`), pure Table of Contents (`/contents`), **Introduction** (`/introduction`), Parts I–V, and **Conclusion & Next Steps** (`/conclusion`).
-2. **5-Part Architecture & Zero Premature Jargon:**
+1. **Bookend Symmetry:** Keep clear separation between Landing Page (`/`), pure Table of Contents (`/contents`), **Introduction** (`/introduction`), Parts I–VI, and **Conclusion & Next Steps** (`/conclusion`).
+2. **6-Part Architecture & Zero Premature Jargon:**
    - **Part I — Common Ground** = Pure Micro, Meso, Macro lived reality — **zero BUMPS jargon** (`[PREMATURE BUMPS WALL]`).
-   - **Part II — Economic Systems** = Anatomy (`Planet → Participants & Organisations → Products, Services & Solutions → Growth`), 17 economic schools (`Situation → Problems → Desired Outcomes → Actions → Observed Outcomes` + Ackoff's Idealised Design), and `An Idealised Economic System` — **zero BUMPS jargon**.
-   - **Part III — BUMPONOMICS®** = Unified BUMPS® thinking unfolding directly from `Progress(±) = f(Places, Participants, Problems)` across Places (`3.2`), Participants (`3.3`), Problems (`3.4`), Putting Them in Motion (`3.5` — including the quiet Micro/Macro **SPARRING** reveal in `3.5.1`), and Visualising Problems (`3.6`).
-   - **Part IV — Strategy** = Grounding BUMPONOMICS® as a neutral Strategy engine (`4.1`) before transparently presenting the author's Compass (`4.2.1`–`4.2.4`: `GIVE`, `HI > AI`, Future Horizons, PESTEL).
-   - **Part V — Applications** = End-to-end worked example (`5.1`), adoption across scales (`5.2`), and ten common Micro/Meso/Macro use-cases (`5.3.1`–`5.3.10`).
+   - **Part II — Economic Systems** = Anatomy (`Planet → Participants & Organisations → Products, Services & Solutions → Growth`), 17 economic schools, 5 technological waves, and 8 national turnarounds — **zero BUMPS jargon**.
+   - **Part III — What's Our Strategy?** = Universal plain-English strategy (`3.1`–`3.4`), Problem-Solving Problem Solving (`3.5`), and A Viable Economic Model (`3.6`) — **zero BUMPS jargon**.
+   - **Part IV — BUMPONOMICS®** = Unified BUMPS® thinking unfolding directly from `Progress(±) = f(Places, Participants, Problems)` across Setting Course (`4.1`), Places (`4.2`), Participants (`4.3`), Problems (`4.4`), Putting Them in Motion (`4.5`), Visualising Problems (`4.6`), Living and Artificial Intelligence (`4.7`), and Decision Making (`4.8`).
+   - **Part V — Theory Into Practice** = Deploying BUMPONOMICS® operationally (`5.1.1`–`5.1.5`) before transparently presenting the author's Compass (`5.2.1`–`5.2.4`: `GIVE`, `HI > AI`, Future Horizons, PESTEL).
+   - **Part VI — Applications** = Seeing It in Motion (`6.1`), Micro (`6.2`), Meso (`6.3`), Macro (`6.4`), and Cross-Scale Enablers (`6.5`).
 3. **Plain-English Lead-With-The-Concept Rule (No Academic Walls):** Open naturally inside the real-world tension and introduce the chapter's core idea in plain English within the first ~150 words — **never** bury the concept behind robotic textbook template headers (`## The Situation & Problem:`, `## Existing Options Considered`, `## Why … Earns Its Place`) or multi-table literature reviews. Keep comparisons to earlier thinkers brief and woven cleanly into plain prose.
 4. **Cognitive Load, Readability & Single-Concept Heading Gate (Miller 1956 / Cowan 2001):** One chapter = one plain-sentence concern; **zero `&` compound headings** in frontmatter `title:` or `#` / `##` / `###` headings (hard fail `[COMPOUND HEADING]`); 1–5 `##` sections (hard fail `> 7`); max **1 markdown table** per narrative chapter; max 7 items in an unbroken list; target 400–900 words (warn `> 1,100`); max **80 words** per prose paragraph; average sentence length **≤ 26 words** (mechanically audited by `npm run test:governance`).
 
