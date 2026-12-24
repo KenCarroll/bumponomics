@@ -19,7 +19,7 @@ exit_tests:
 
 # <BumpsIcon name="compass" :size="28" /> 5.1.2 Scenario Planning
 
-> *"Chance favours only the prepared mind."*
+> *"In the fields of observation, chance favours only the prepared mind."*
 > — **Louis Pasteur**, Address at the University of Lille (7 December 1854)
 
 Setting a **Compass** (Chapter 4.1.1) projects a bearing into the future — an informed bet about where you want to head based on what you know today. Yet any meaningful destination sits far across a changing horizon. Between today and that distant point, crises strike, technologies shift, alliances realign, and both your own **State-of-Being** and the **States-of-Beings** of others evolve.

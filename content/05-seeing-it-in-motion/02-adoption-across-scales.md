@@ -14,7 +14,7 @@ exit_tests:
 
 # 6.1.2 Adoption Across Scales
 
-Real economic change does not wait for a global treaty. Better ideas alone rarely break entrenched network lock-in (**W. Brian Arthur**, *Increasing Returns and Path Dependence*, 1994). Like **Dave Snowden & The Cynefin Company's** *Vector Theory of Change*, **BUMPONOMICS®** refuses rigid end-state blueprints: it starts from present reality wherever a person, business, or community refuses to keep funding a broken loop, tests small falsifiable moves, and lets proven results compound across scales.
+Real economic change does not wait for a global treaty. Better ideas alone rarely break entrenched network lock-in (**W. Brian Arthur**, *Increasing Returns and Path Dependence in the Economy*, 1994). Like **Dave Snowden & The Cynefin Company's** *Vector Theory of Change*, **BUMPONOMICS®** refuses rigid end-state blueprints: it starts from present reality wherever a person, business, or community refuses to keep funding a broken loop, tests small falsifiable moves, and lets proven results compound across scales.
 
 > [!NOTE] <BumpsIcon name="perspective" :size="16" /> From the Field — The Biggest Surprise in Building BUMPS®
 > Across ten years of taking the BUMPS® platform from concept to reality, the single biggest surprise was discovering that **individuals (Micro), businesses and organisations (Meso), and societal institutions (Macro) are simply not problem-transforming.** Problems exist everywhere, hiding in plain sight — we simply cannot seem to see them, **yet they define everything we do.** Treated as a negative stigma or almost *"not a thing"*, most people and organisations genuinely lack a shared way of seeing and navigating them.

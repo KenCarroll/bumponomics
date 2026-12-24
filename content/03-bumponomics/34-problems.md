@@ -17,7 +17,7 @@ exit_tests:
 # <BumpsIcon name="problem" :size="28" /> 4.4 Problems
 
 > *"Use the difficulty."*
-> — **Michael Caine**, *Acting in Film* (1987)
+> — **Michael Caine**, *Acting in Film* (BBC masterclass, 1987; book, 1990)
 
 With **Places** (`4.2`) and living **Participants** (`4.3`) mapped, the third major bump on the expedition is choosing what actually drives economic value and action. In `Progress(±) = f(Places, Participants, Problems)`, **Problems** is the third irreducible condition — without live problems, enterprises and institutions have no reason to exist.
 
@@ -47,7 +47,7 @@ Turn on the news and the world appears full of problems that refuse to respect n
 * **Businesses:** Ask an enterprise about problem solving and many leaders look puzzled — softening problems into *"challenges"* or *"issues"* while scattering specialist tools across silos: **Operations Research** (since the 1960s), **Design Thinking**, **Lean Six Sigma**, **Systems Thinking**, and **TRIZ**.
 * **Sustainability and Policy:** Specialist frameworks such as **MuSIASEM** (*Multi-Scale Integrated Analysis of Societal and Ecosystem Metabolism*; **Mario Giampietro & Kozo Mayumi**, 2000; **Giampietro et al.**, 2009) and the **Water–Energy–Food Nexus** (popularised through the Bonn 2011 Nexus Conference) track vital biophysical flows across land, water, energy, and human time. Yet they remain highly technical and rarely reach everyday decision-makers.
 * **Universities:** Approaching a university about a multi-factor breakdown such as obesity means navigating disconnected departmental silos — nutrition, economics, urban planning, psychology, medicine — just to find cross-domain sight.
-* **Schools:** Industrial-era schooling still focuses heavily on standardised recall and preparing labour to serve the incumbent economic system (**Ken Robinson**, 2011), leaving almost no space for cultivating general problem-finding, sensemaking, or cross-domain problem transformation.
+* **Schools:** Industrial-era schooling still focuses heavily on standardised recall and preparing labour to serve the incumbent economic system (**Ken Robinson**, 2001), leaving almost no space for cultivating general problem-finding, sensemaking, or cross-domain problem transformation.
 
 ---
 

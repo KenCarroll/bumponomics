@@ -48,7 +48,7 @@ Inside **BUMPONOMICS®**, planning and project frameworks act as **downstream ex
 | :--- | :--- | :--- |
 | **Annual Plans and Budgets** | Allocate finite capital and set resource ceilings across departments. | Anchored to corroborated **BUMPSCAPES™** and honest **TRADE-OFFS**, keeping review gates open when reality shifts. |
 | **Waterfall and Critical Path** | Sequence complex engineering, regulatory, and safety-critical dependencies reliably. | Execute verified technical **Actions** once the problem is understood, while feeding field anomalies back into **SPARRING**. |
-| **Agile and Scrum** (**Beck et al.**, 2001) | Deliver iterative software and product increments in short feedback cycles. | Tie every sprint backlog item to corroborated **4D** strain and real **OOSAWID** results instead of unverified feature lists. |
+| **Agile** (**Beck et al.**, 2001) and **Scrum** (**Schwaber & Sutherland**, 1995) | Deliver iterative software and product increments in short feedback cycles. | Tie every sprint backlog item to corroborated **4D** strain and real **OOSAWID** results instead of unverified feature lists. |
 | **Project Dashboards and Trackers** | Give distributed teams shared visibility over tasks, handoffs, and deadlines. | Track progress alongside live problem signals so green milestones never mask worsening real-world **Results**. |
 
 This division of labour protects both sides. Project managers stop being blamed for delivering well-run projects that solved the wrong problem, while **SPARRING** gains reliable execution muscle whenever a real build is warranted.

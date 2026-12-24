@@ -20,6 +20,7 @@ exit_tests:
 # <BumpsIcon name="environment" :size="28" /> 4.2.3 The Technosphere
 
 > *"Today's solutions and systems are tomorrow's liabilities."*
+> — **The author**
 
 When people think of **Places**, they often picture an untouched natural **Geosphere** — land, water, climate, and living ecosystems. Yet the physical places and logical **Spaces** we actually inhabit today are no longer raw nature.
 

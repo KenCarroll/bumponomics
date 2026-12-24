@@ -14,7 +14,7 @@ exit_tests:
 
 # Part I — Common Ground
 
-> *"A problem well-put is half-solved."*
+> *"It is a familiar and significant saying that a problem well put is half-solved."*
 > — **John Dewey**, *Logic: The Theory of Inquiry* (1938)
 
 Before exploring any economic theory, it helps to start from undeniable common ground. Human life unfolds across three distinct layers — **personal and household life (Micro)**, **businesses and organisations (Meso)**, and **society and the living planet (Macro)**.

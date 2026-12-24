@@ -20,7 +20,7 @@ exit_tests:
 # <BumpsIcon name="sparring" :size="28" /> 4.5.1 The SPARRING Engine
 
 > *"Most people spend more time and energy going around problems than in trying to solve them."*
-> — **Henry Ford**, *My Life and Work* (1922)
+> — **Attributed to Henry Ford**
 
 Picture an ordinary Saturday morning at home: **removing old carpet from a wooden staircase.** You do not write a forty-page strategy deck. You assess the **Situation**, spot the real **Problems** (pulling up carpet, stripping dried glue, getting tools, keeping the stairs usable), try an **Action**, check the **Result**, **Review** what worked, and **Iterate until Negligible Gains** — stopping cleanly once the steps are flat enough for new carpet, rather than scraping every microscopic speck of glue.
 

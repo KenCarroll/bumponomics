@@ -16,7 +16,7 @@ exit_tests:
 # Part VI — Applications
 
 > *"There is nothing so practical as a good theory."*
-> — **Kurt Lewin**, *Field Theory in Social Science* (1951)
+> — **Kurt Lewin**, *Field Theory in Social Science* (1951; originally 1945)
 
 An economic theory only earns its keep when ordinary people, teams, enterprises, and communities can pick it up on a Monday morning and use it to change a real situation.
 

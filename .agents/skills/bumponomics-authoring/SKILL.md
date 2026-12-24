@@ -29,10 +29,10 @@ Stress-test every argument across three complementary panels:
 - **Panel B — Cross-Domain Specialist Panel:** Cybernetician (Ashby, Beer VSM/VEM, Koestler holons) · Soft-Systems Thinker (Ackoff, Checkland, Senge, Meadows — problem dissolution, mental models, leverage points) · Complexity Scientist (Arthur, Kauffman, Snowden — tipping points, path dependence, lock-in, fitness landscapes) · Political Scientist & Governance/Legal Practitioner (capture, blocking rights, liability, polarization) · Economic Historian & Anthropologist (Polanyi, Scott — cultural pluralism & *"Seeing Like a State"* legibility traps) · Cognitive/Organizational Psychologist (Tuesday-afternoon usability & acronym load) · AI/Sociotechnical Safety Reviewer (Goodhart's Law, nudging, Sybil attacks, small-team privacy).
 - **Panel C — Skeptical Practitioners, Decision-Makers & Everyday Citizens:** Working SME entrepreneur, frontline employee & household parent (*"survive next quarter"*) · Practising Politician / Elected Mayor or Minister (*"4-year election cycle & Treasury sign-off"*) · Institutional Financier / Pension Trustee (*"paying retirees in 2045 without perpetual equities"*) · Trade Union / Works Council Representative (*"worker security & 4D Consequence Test protection"*).
 
-**Mandatory External Attribution & Zero Fabrication Law:**
+**Mandatory Dedicated Live Fact-Checker Pass (`.agents/roles/fact_checker.md`):**
 - Never invent anecdotes, stats, timeframes, or policy prescriptions; preserve explicit placeholders for verbatim author stories (pine staircase, Dutch Works Councils / WOR, Broadband Forum).
 - Never state internal prioritization weights (e.g., `1×–8×`) as empirical facts.
-- **Every external concept, historical claim, or empirical fact MUST cite a verifiable source** (author, year, institution, or published work) or be omitted.
+- **Every external quote, author-year citation, historical claim, or empirical statistic MUST be live-verified** using a network-enabled Fact-Checker agent (`self` subagent with `search_web`, following `.agents/roles/fact_checker.md`) or be omitted.
 
 ## Stage 3 — Copy Editor & Proofreader (Voice & Governance)
 - Plain, authoritative CEFR B1/B2 **UK English** economic prose (*organisation, behaviour, labour, optimise, prioritise, neighbourhood*) — zero corporate/OKR jargon (*"scoreboard"*, *"scorecard"*, *"paradigm shift"*), zero engineering jargon (*"canonical contact"*, *"multi-space federation"*), zero euphemistic softening of *"problem"* into *"challenges"*, zero legacy `PTO`/`TEA` terms.

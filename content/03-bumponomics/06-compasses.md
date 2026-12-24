@@ -18,7 +18,7 @@ exit_tests:
 
 # <BumpsIcon name="compass" :size="28" /> 4.1.1 Setting a Compass
 
-> *"We are continually faced by great opportunities brilliantly disguised as insoluble problems."*
+> *"What we have before us are some breathtaking opportunities disguised as insoluble problems."*
 > — **John W. Gardner** (1965)
 
 Setting course in a complex world starts with one foundational choice: **Agency** — driven by **Purpose**. Living beings do not merely react mechanically to stimuli; they carry care, meaning, and intentional aims that turn aimless motion into direction.

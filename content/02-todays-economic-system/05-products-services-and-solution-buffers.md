@@ -22,7 +22,7 @@ exit_tests:
 # <BumpsIcon name="solution" :size="28" /> 2.2.3 The Solution-Driven World
 
 > *"We fail more often because we solve the wrong problem than because we get the wrong solution to the right problem."*
-> — **Russell L. Ackoff**, *The Art of Problem Solving* (1978)
+> — **Russell L. Ackoff**, *Redesigning the Future* (1974)
 
 Once an economic system draws its boundary inside a finite planet (Chapter 2.2.1) and organises participants into competing firms and households (Chapter 2.2.2), how does it turn raw resources and human effort into market output?
 

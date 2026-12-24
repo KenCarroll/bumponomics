@@ -35,7 +35,7 @@ That discovery pulled me through escalating strain: first quiet discomfort, then
 
 In response, I set a rough direction towards a problem-transforming world, already carrying the tactile image of *"bumps"* from playful, turbulent flights I used to give my children.
 
-What lay ahead was not a neat *adjacent possible* move (**Stuart Kauffman**, 1995) — a small, comfortable step from existing tools. It was a high-risk leap into uncharted territory where few travel, turning something that first looks like science fiction into workable reality — the kind of work conventional backers rarely fund.
+What lay ahead was not a neat *adjacent possible* move (**Stuart Kauffman**, 2000) — a small, comfortable step from existing tools. It was a high-risk leap into uncharted territory where few travel, turning something that first looks like science fiction into workable reality — the kind of work conventional backers rarely fund.
 
 The road was deeply bumpy, and the only way through was breaking one huge, messy problem down into smaller, manageable pieces along the way. What follows is not a diary of that mess, but the clean map and deliberate choices that survived it — turning Part III's nine-principle design brief into the **BUMPONOMICS®** progress engine.
 

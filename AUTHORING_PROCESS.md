@@ -40,10 +40,10 @@
   2. **Practising Politician *(Elected Mayor, MP, or Minister)*** — Asks: *"How do I champion this inside a 4-year election cycle, get Treasury sign-off, survive hostile media, and not lose my seat before long-term `+GIVE` payoffs arrive?"*
   3. **Institutional Financier & Pension Fund Trustee** — Asks: *"I have a fiduciary duty to pay 400,000 retirees in 2045; if perpetual equities shrink, what exact investable instrument replaces them?"*
   4. **Trade Union / Works Council Representative** — Asks: *"How are workers protected from retaliation, unpaid civic labour, or layoffs disguised as the 4D Consequence Test?"*
-* **Mandatory External Attribution & Zero Fabrication Law:**
+* **Mandatory Dedicated Live Fact-Checker Agent Pass (`.agents/roles/fact_checker.md`):**
   - Never invent origin stories, personal anecdotes, statistics, timeframes, or policy prescriptions. Hold explicit placeholders for verbatim author stories (pine staircase, Dutch Works Councils / WOR, Broadband Forum).
   - Never present an internal model weighting convention (such as the illustrative `1×–8×` 4Ds scale) as an empirical measurement.
-  - **Every external concept, historical claim, or empirical fact MUST cite a verifiable real-world source** (author, year, institution, or published work); if it cannot be verifiably attributed, omit it.
+  - **Every external quote, citation, historical claim, or empirical statistic MUST be live-verified against primary sources** via a network-enabled Fact-Checker agent (`self` subagent using `search_web` — never an offline `research` subagent) following [`.agents/roles/fact_checker.md`](./.agents/roles/fact_checker.md). Any claim that cannot be verifiably attributed must be omitted or corrected before release.
 
 ---
 

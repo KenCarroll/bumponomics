@@ -32,7 +32,7 @@ Every large-scale coordination system faces the same core test: **can it gather 
 
 Static hierarchies filter bad news out at every management layer until leaders govern spreadsheets instead of lived reality. Ad-driven social networks optimise for engagement, amplifying tribal conflict while burying quiet **4D** harm.
 
-Standalone **Large Language Models (LLMs)** face a deeper boundary rooted in information theory itself. When **Claude Shannon and Warren Weaver** (1949) founded digital information theory, they deliberately ignored what a signal is *about* or *for*, measuring only statistical transmission.
+Standalone **Large Language Models (LLMs)** face a deeper boundary rooted in information theory itself. When **Claude Shannon** (1948; with **Warren Weaver**, 1949) founded digital information theory, they deliberately ignored what a signal is *about* or *for*, measuring only statistical transmission.
 
 Biological anthropologist **Terrence Deacon** (*Incomplete Nature*, 2011) proposes three nested layers of living information: *structural* (the medium's pattern), *referential* (what the signal is about in physical reality), and *normative* (what it is *for* — survival, function, and value). Because bare signal statistics cannot generate real-world reference or living stakes, **standalone LLMs remain confined to the digital layer**, running frozen *attention* weights that flatten human testimony into *"synthetic consensus"*.
 

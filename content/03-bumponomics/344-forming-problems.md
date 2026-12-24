@@ -18,7 +18,7 @@ exit_tests:
 # <BumpsIcon name="problem" :size="28" /> 4.4.4 Forming Problems
 
 > *"A problem clearly stated is a problem half solved."*
-> — **Dorothea Brande** (1893–1948)
+> — **Attributed to Dorothea Brande** (1893–1948)
 
 Even after a breakdown is corroborated through **The 4Ds** (Chapter 4.4.2) and **Proof-of-Problem** (Chapter 4.4.3), how people **form** and put words to a problem quietly determines whether anything useful happens next.
 

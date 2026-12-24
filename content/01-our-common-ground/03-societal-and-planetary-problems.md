@@ -18,7 +18,7 @@ exit_tests:
 # 1.3 One Planet (Macro)
 
 > *"The one common experience of all humanity is the challenge of problems."*
-> — **R. Buckminster Fuller** (1895–1983)
+> — **Attributed to R. Buckminster Fuller** (1895–1983)
 
 Step up one final layer — from personal life (Micro) and organisations (Meso) to the wider societal, financial, and ecological systems that hold everything else together.
 
@@ -49,7 +49,7 @@ When an entire society's incentives make it difficult for people to rest, care f
 
 Over recent decades, returns on capital and financial asset values have frequently outpaced wage growth and economic output (documented extensively by **Thomas Piketty**, *Capital in the Twenty-First Century*, 2014, through the $r > g$ dynamic, and in **OECD** wealth-distribution analyses). Existing asset holders have seen rapid wealth expansion, while younger households face steeper barriers to homeownership and productive capital.
 
-Meanwhile, the *International Monetary Fund (IMF) Global Debt Database* (2024) shows combined public and private debt at record highs compared with global output. Because paying down growing debt demands ever-rising sales and tax revenues, the economy is trapped on a growth treadmill — where even a healthy pause in spending risks a credit squeeze and financial panic.
+Meanwhile, the *International Monetary Fund (IMF) Global Debt Database* (2024) shows combined public and private debt at record nominal highs and near historic highs compared with global output (around 235–237% of global GDP). Because paying down growing debt demands ever-rising sales and tax revenues, the economy is trapped on a growth treadmill — where even a healthy pause in spending risks a credit squeeze and financial panic.
 
 ### 4. Cognitive Automation
 

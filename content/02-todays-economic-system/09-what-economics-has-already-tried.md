@@ -188,7 +188,7 @@ In a 2024 audit of **480 economic theory modules across 20 UK universities**, **
 * **75%** of universities teach **no ecological economics at all**, treating environmental damage merely as a market externality to price.
 * **55%** omit historical power imbalances, while economics remains siloed from politics, sociology, geography, and history.
 
-Dissatisfaction now runs far beyond classrooms — Nobel laureates (**Angus Deaton**, 2024), heads of state (**Michael D. Higgins**, 2023), and a global survey of **10,000 economists** (**Andre & Falk**, 2021) have all warned that the discipline leaves society poorly equipped for today's problems, calling for work that is *"policy-relevant, multidisciplinary, risky and disruptive."*
+Dissatisfaction now runs far beyond classrooms — Nobel laureates (**Angus Deaton**, 2024), heads of state (**Michael D. Higgins**, 2023), and a global survey of **10,000 economists** (**André & Falk**, 2021) have all warned that the discipline leaves society poorly equipped for today's problems, calling for work that is *"policy-relevant, multidisciplinary, risky and disruptive."*
 
 As **Rethinking Economics International** (2024) concludes, what economics faces today is not merely a curriculum gap — it is *"a crisis of identity"* and *"a crisis of purpose."* As anthropologist **David Graeber** (2019) put it, mainstream economics increasingly *"looks like a science designed to solve problems that no longer exist"* — and complex, overlapping, entrenched problems are rarely unpicked with simple solutions.
 

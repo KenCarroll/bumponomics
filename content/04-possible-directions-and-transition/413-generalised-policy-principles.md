@@ -21,8 +21,8 @@ exit_tests:
 
 # <BumpsIcon name="compass" :size="28" /> 5.1.3 Generalised Policy Principles
 
-> *"If you want peace, prepare for war."*
-> — **Vegetius**, *De Re Militari* (c. 4th century CE)
+> *"Let him who desires peace prepare for war."*
+> — **Vegetius**, *De Re Militari* (Book 3, c. 4th century CE)
 
 Setting a **Compass** (`5.1.1`) and stress-testing it against plausible futures (`5.1.2`) tells an organisation, community, or nation *where* it is heading. It still leaves a harder question open: **what standing policy rules keep participants secure, adaptive, and cooperative once rivalrous pressures arrive?**
 
@@ -35,7 +35,7 @@ Conventional statecraft and corporate strategy answer that question by building 
 Durable security rarely comes from isolation. It grows when actors bind their fortunes to shared realities too large for any single party to carry alone:
 
 1. **Create Security Through Shared Problems:** Anchor resilience in mutual unmet needs and repeated games (Chapter 4.3.5). When participants rely on one another to transform real, recurring **4D** harm, the shadow of the future disciplines behaviour far more reliably than walls or one-off contracts.
-2. **Share a Common Compass Direction:** Agree on a shared directional vector and explicit **Anti-Direction** boundaries — what systems thinker **Jake Chapman** (*System Failure*, 2004) called a *minimum specification* (direction, red lines, permissions, and end-user feedback without prescribing *how*). Shared heading creates the conditions for an **infinite game** (**James P. Carse**, *Finite and Infinite Games*, 1986) even among partners with different internal models.
+2. **Share a Common Compass Direction:** Agree on a shared directional vector and explicit **Anti-Direction** boundaries — what systems thinker **Jake Chapman** (*System Failure*, 2002) called a *minimum specification* (direction, red lines, permissions, and end-user feedback without prescribing *how*). Shared heading creates the conditions for an **infinite game** (**James P. Carse**, *Finite and Infinite Games*, 1986) even among partners with different internal models.
 3. **Think as Big as Possible:** Small problems invite petty zero-sum turf wars. Framing shared problems at a scale beyond any single actor's capacity — what social psychologist **Muzafer Sherif** (1961) called *superordinate goals* — turns rivals into necessary partners and unlocks progress none could build alone.
 
 ---

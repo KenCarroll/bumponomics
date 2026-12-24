@@ -22,7 +22,7 @@ In 1934, standing before the U.S. Congress during the Great Depression, economis
 
 That warning was quietly forgotten as GDP became civilisation's master measure. Because GDP counts every market transaction — whether it builds lasting resilience or repairs preventable damage — an economy can post rising GDP while health, trust, and nature thin out.
 
-Newer indices like the **Human Development Index** (**Haq & Sen**, 1990), the **Genuine Progress Indicator** (**Daly & Cobb**, 1989), and **Doughnut Economics** (**Kate Raworth**, 2017) added vital social and ecological clarity, yet remained macro dashboards without a daily Micro/Meso feedback loop.
+Newer indices like the **Human Development Index** (**Haq & Sen**, 1990), the **Genuine Progress Indicator** (**Cobb, Halstead & Rowe**, 1995, building on **Daly & Cobb**, 1989), and **Doughnut Economics** (**Kate Raworth**, 2017) added vital social and ecological clarity, yet remained macro dashboards without a daily Micro/Meso feedback loop.
 
 ---
 

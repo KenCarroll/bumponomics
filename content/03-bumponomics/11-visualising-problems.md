@@ -19,8 +19,8 @@ exit_tests:
 
 # <BumpsIcon name="problem" :size="28" /> 4.6.1 The Visual Bump
 
-> *"A problem well put is half-solved."*
-> — **John Dewey**, *Logic: The Theory of Inquiry* (1938)
+> *"Graphical excellence is that which gives to the viewer the greatest number of ideas in the shortest time with the least ink in the smallest space."*
+> — **Edward R. Tufte**, *The Visual Display of Quantitative Information* (1983)
 
 With the core mechanics working on paper, the expedition hits a human communication wall: problems remain **invisible**. Inside most rooms, a recurring breakdown behaves like an **invisible elephant**: everyone trips over it, nobody can point to it cleanly without sounding personal, and flat spreadsheets strip away its living connections.
 

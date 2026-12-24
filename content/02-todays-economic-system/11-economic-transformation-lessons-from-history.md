@@ -63,7 +63,7 @@ Bootle and Vitali's own evidence exposes two deeper boundaries that conventional
 
 Layering **economic theories** (2.3.1), **technological revolutions** (2.3.2), and **national policy turnarounds** (2.3.3) clarifies why patching yesterday's architecture keeps stalling.
 
-Rather than bolting another policy patch onto an industrial-era operating system as AI accelerates, we can borrow **Russell L. Ackoff's** method of **idealised design** (*Redesigning the Future*, 1974; *Idealised Design*, with Jason Magidson & Herbert J. Addison, 2006). Ackoff proposed imagining the existing system destroyed overnight — leaving its environment intact — and asking what we would build to replace it today.
+Rather than bolting another policy patch onto an industrial-era operating system as AI accelerates, we can borrow **Russell L. Ackoff's** method of **idealised design** (*Redesigning the Future*, 1974; *Idealized Design*, with Jason Magidson & Herbert J. Addison, 2006). Ackoff proposed imagining the existing system destroyed overnight — leaving its environment intact — and asking what we would build to replace it today.
 
 Applying Ackoff's method while honouring his **two constraints and one requirement** keeps the design **ideal-seeking** rather than utopian:
 1. **Technologically feasible *(Constraint 1)*:** Built only from capabilities that exist today or that we demonstrably know how to develop.

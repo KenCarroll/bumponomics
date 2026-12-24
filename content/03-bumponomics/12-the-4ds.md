@@ -23,7 +23,7 @@ exit_tests:
 
 Once real problems are on the table, the expedition immediately hits a signal-to-noise dilemma. In modern markets, workplaces, and politics, scarce human attention is pulled in two destructive directions at once: early breakdowns are ignored until they become expensive emergencies, while minor annoyances capture budgets with no real harm at stake.
 
-Inside organisations, this blindness is structural. In his **Iceberg of Ignorance** study at Calsonic (**Sidney Yoshida**, 1989), only **4%** of frontline problems were known to senior executives and **9%** to middle managers — while **100%** were known to frontline staff.
+Inside organisations, this blindness is structural. Management scholars **Elizabeth Wolfe Morrison and Frances J. Milliken** (*"Organizational Silence"*, *Academy of Management Review*, 2000) documented how hierarchies systematically suppress and filter bad news moving upward — leaving senior decision-makers insulated from breakdowns that frontline staff encounter every day.
 
 ---
 
@@ -59,6 +59,6 @@ Yet any severity scale invites gaming: **what stops every loud faction from clai
 />
 
 > [!IMPORTANT] Key Points
-> - Frontline reality is structurally invisible from the top (**Yoshida**, 1989), while uncalibrated noise drowns out real breakdowns.
+> - Frontline reality is structurally filtered before reaching the top (**Morrison & Milliken**, 2000), while uncalibrated noise drowns out real breakdowns.
 > - **The 4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*) form a pure strain scale for **mission-critical** breakdowns — keeping positive flourishing in **States-of-Beings+** and **+GIVE** rather than muddying the filter with optional wants.
 > - Non-linear weighting ensures early discomfort is noticed without letting minor friction crowd out *Dysfunction* or *Demise*.

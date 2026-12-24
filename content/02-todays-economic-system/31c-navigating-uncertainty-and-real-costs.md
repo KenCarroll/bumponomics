@@ -65,7 +65,7 @@ Finally, how do thousands — or millions — of independent households, busines
 
 Rigid top-down blueprints fail because no centre can see local reality clearly (**James C. Scott**, *Seeing Like a State*, 1998). Yet pure chaos without shared alignment wastes energy in endless collisions.
 
-Systems thinker **Jake Chapman** (*System Failure*, 2004) described the workable middle ground as a **minimum specification**: agree on a clear general heading, explicit red lines, and honest end-user feedback — without micromanaging *how* each local group gets there.
+Systems thinker **Jake Chapman** (*System Failure*, 2002) described the workable middle ground as a **minimum specification**: agree on a clear general heading, explicit red lines, and honest end-user feedback — without micromanaging *how* each local group gets there.
 
 Just as **Craig Reynolds's** *Boids* simulation (1987) showed birds flying in coherent flocks through simple local rules, and **James P. Carse** (*Finite and Infinite Games*, 1986) showed how long-term players keep the game alive for everyone, independent cohorts stay coherent through clear boundaries, honest feedback, and mutual accountability.
 
@@ -74,4 +74,4 @@ That brings us directly to the central strategic question of Part III: **if mill
 > [!IMPORTANT] Key Points
 > - **Navigate Horizons, Not Single Forecasts:** Scenario thinking (**Wack**, 1985) and **Three Horizons** (**Sharpe**, 2013) keep today's essentials running (**H1**) while opening bridges (**H2**) towards healthier emerging patterns (**H3**).
 > - **Account for Real Costs Upfront:** Honest strategy faces cross-scale collisions, intergenerational bills (**Stern**, 2006), and unseen opportunity costs (**Bastiat**, 1850) before locking in irreversible bets.
-> - **Coherent Coordination Without Micromanagement:** Independent cohorts scale large manoeuvres through a *minimum specification* (**Chapman**, 2004) — shared direction, clear red lines, and real-world feedback rather than rigid central plans.
+> - **Coherent Coordination Without Micromanagement:** Independent cohorts scale large manoeuvres through a *minimum specification* (**Chapman**, 2002) — shared direction, clear red lines, and real-world feedback rather than rigid central plans.

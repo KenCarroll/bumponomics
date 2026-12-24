@@ -18,8 +18,8 @@ exit_tests:
 
 # 1.1 Everyday Life (Micro)
 
-> *"The ultimate goal of economics is to improve the living conditions of people in their everyday life."*
-> — **Paul Samuelson**, *Economics*
+> *"The ultimate goal of economic science is to improve the living conditions of people in their everyday lives."*
+> — **Paul A. Samuelson & William D. Nordhaus**, *Economics* (Ch. 1)
 
 Start with everyday life — whether someone is raising children, studying, caring for ageing parents, retired, living with illness or disability, looking for work, or earning a wage. Across every stage of life, real problems show up long before anyone opens a newspaper or reads an economic forecast.
 
