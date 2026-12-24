@@ -1,6 +1,20 @@
 ---
 layout: doc
 title: "2.2.1 The Operating Environment"
+objective: "Explain how economic accounting boundaries and power-shaped Markov blankets separate financial ledgers from the finite living Operating Environment."
+introduces:
+  - "Operating Environment"
+  - "system removal test"
+  - "Markov blanket boundary (Pearl and Friston)"
+  - "accounting boundary blind spot and externalities (Pigou)"
+out_of_scope:
+  - "Detailed breakdown of Micro, Meso, and Macro actor yardsticks (Chapter 2.2.2)"
+  - "Solution buffers and mass-market productisation (Chapter 2.2.3)"
+  - "Part IV framework vocabulary"
+exit_tests:
+  - "Defines a system via the removal test as a layered response to earlier problematic situations"
+  - "Applies Pearl (1988) and Friston (2013) Markov blanket sensing-and-acting boundaries across individuals, organisations, and problems"
+  - "Explains why actors with power draw the ledger boundary while less powerful communities and ecosystems absorb unpriced externalities (Pigou, 1920)"
 ---
 
 # 2.2.1 The Operating Environment

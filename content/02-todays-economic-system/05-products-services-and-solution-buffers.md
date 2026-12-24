@@ -1,6 +1,20 @@
 ---
 layout: doc
 title: "2.2.3 The Solution-Driven World"
+objective: "Demonstrate how turning needs into context-blind mass products and rigid solution buffers creates brittle dependency and turns second-order misfits into recurring market demand."
+introduces:
+  - "solution-driven world"
+  - "mass-market productisation loop"
+  - "counterproductivity (Illich) and local knowledge erasure (Scott)"
+  - "rigid solution buffers (Friston Free Energy Principle)"
+out_of_scope:
+  - "Multi-layer Systems-of-Systems and holons (Chapter 2.2.4)"
+  - "Macroeconomic growth limits and overshoot (Chapter 2.2.6)"
+  - "Part IV framework vocabulary"
+exit_tests:
+  - "Contrasts biodegradable non-human solutions (Dawkins 1982; Odling-Smee, Laland, and Feldman 2003) with stacked, tradable human solutions"
+  - "Grounds mass-market misfits in Scott (1998) and Illich (1973) and rigid solution buffers in Friston (2010)"
+  - "Contrasts solution-first innovation (Frank, 2026) with reality-first real problems"
 ---
 
 <BumpsIcon name="solution" eyebrow="Part II · Economic Systems" />

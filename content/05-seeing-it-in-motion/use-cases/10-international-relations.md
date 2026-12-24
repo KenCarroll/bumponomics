@@ -2,6 +2,14 @@
 layout: doc
 title: "6.4.3 International Relations"
 status: active
+objective: "Apply superordinate shared problems, DEBASE without artificial consensus, verifiable incremental SPARRING, and reciprocal trade clubs to unlock pragmatic cross-border coordination among rival states."
+introduces: []
+out_of_scope:
+  - "Proposing a global central planner or requiring ideological alignment between sovereign nations"
+  - "Domestic municipal or national healthcare restructuring"
+exit_tests:
+  - "Grounds cross-border cooperation in superordinate 4D problems (James, 1910; Sherif, 1961) and reframes the 17 UN SDGs as one interconnected BUMPSCAPE™ exposing cross-goal TRADE-OFFS"
+  - "Separates understanding via DEBASE from ideological agreement and pairs incremental verifiable SPARRING (Axelrod, 1984) with reciprocal border TRADE-OFFS clubs (Nordhaus, 2015) to neutralise free-riding"
 ---
 
 <BumpsIcon name="environment" eyebrow="Part VI · Macro Applications" />

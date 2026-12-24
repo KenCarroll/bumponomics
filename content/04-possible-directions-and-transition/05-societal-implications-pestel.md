@@ -1,6 +1,17 @@
 ---
 layout: doc
 title: "5.2.4 Societal Implications"
+objective: "Map the systemic societal implications of a viability-aligned economy across all six PESTEL dimensions — Political, Economic, Social, Technological, Environmental, and Legal."
+introduces:
+  - "General Problem Transformers"
+  - "Adaptive Problem-Grounded Law"
+out_of_scope:
+  - "Detailed financial design of the Three Funding Pots and Marketplace of Problems (covered in 5.2.3)."
+  - "End-to-end Micro, Meso, and Macro worked applications (covered in Part VI)."
+exit_tests:
+  - "Covers all six PESTEL dimensions (Political, Economic, Social, Technological, Environmental, Legal) grounded in Aguilar's framework."
+  - "Explains how visible problems act as social magnets and shift education towards General Problem Transformers."
+  - "Contrasts perpetual corporate equity, contrived technological churn, and static statutes with problem-bound organisations, selective durable tools, and adaptive law."
 ---
 
 <BumpsIcon name="give" eyebrow="Part V · Societal Implications" />

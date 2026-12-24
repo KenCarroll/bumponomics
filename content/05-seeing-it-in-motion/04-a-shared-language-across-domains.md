@@ -2,6 +2,16 @@
 layout: doc
 title: "6.5.1 A Shared Language Across Domains"
 status: active
+objective: "Establish BUMPS® as a domain-independent trading-zone grammar that enables incompatible specialist disciplines to coordinate around shared problems and match structural twins across sectors."
+introduces:
+  - "trading-zone grammar"
+out_of_scope:
+  - "Replacing or flattening deep specialist vocabularies in medicine, law, engineering, or ecology"
+  - "Hosting specific systems methodologies or injectable AI skills covered in Chapter 6.5.2"
+exit_tests:
+  - "Explains why everyday English lacks dedicated problem-transformation syntax and grounds BUMPS® as a trading-zone grammar (Galison, 1997) and boundary object (Star & Griesemer, 1989)"
+  - "Maps five shared BUMPS® grammar elements across incompatible disciplines while explicitly preserving specialist domain depth"
+  - "Connects Altshuller's TRIZ (1946) to modern semantic matching inside a Marketplace of Problems so structurally identical 4D problems share reusable Solutions across sectors"
 ---
 
 <BumpsIcon name="perspective" eyebrow="Part VI · Cross-Scale Enablers" />

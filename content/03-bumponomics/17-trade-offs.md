@@ -1,6 +1,17 @@
 ---
 layout: doc
 title: "4.5.2 TRADE-OFFS"
+objective: "Define the multi-party TRADE-OFFS ledger weighing five finite inputs against four living outcomes across four accounting boundaries so real costs stay visible."
+introduces:
+  - "TRADE-OFFS"
+  - "Four Accounting Boundaries"
+out_of_scope:
+  - "Replacing fast market prices for routine fungible exchange, which remains intact inside Resources."
+  - "Step-by-step adaptive execution of the SPARRING loop, covered in Chapter 4.5.1."
+exit_tests:
+  - "Defines all five TRADE inputs (Time, Resources including money, Attention, Direction, Energy) and all four OFFS outcomes (Operating Environment, Future, Fairness, States-of-Beings)."
+  - "Applies the four accounting boundaries (Self, Others, Shared Systems, Living Ecosystems) to expose shifted external bills and simultaneous bump allocation."
+  - "Explains how viability floors, Compass priority rankings, and fair reciprocity settle non-fungible clashes without collapsing all pillars into one shadow price."
 ---
 
 <BumpsIcon name="sparring" eyebrow="Part IV · Putting Them in Motion" />

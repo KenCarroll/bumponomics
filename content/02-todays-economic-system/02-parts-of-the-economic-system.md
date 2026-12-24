@@ -1,6 +1,15 @@
 ---
 layout: doc
 title: "2.2 Parts of the Economic System"
+objective: "Lay out the five-part living economic cycle inside the Operating Environment so readers see how every solution modifies the planet and shapes future problems."
+introduces:
+  - "five-part economic cycle (Planet, People, Problems, Organisations, Solutions)"
+out_of_scope:
+  - "Deep technical analysis of Markov blankets, holons, or evolutionary limits (Chapters 2.2.1–2.2.7)"
+  - "Historical economic schools (Chapter 2.3.1) and Part IV framework vocabulary"
+exit_tests:
+  - "Traces the complete closed loop from Planet through People, Problems, Organisations, and Solutions back to Planet"
+  - "Previews and links all seven component chapters (2.2.1 through 2.2.7)"
 ---
 
 # 2.2 Parts of the Economic System

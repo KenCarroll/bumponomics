@@ -1,6 +1,18 @@
 ---
 layout: doc
 title: "4.3.1 States-of-Beings"
+objective: "Anchor economic evaluation in shifting living States-of-Beings, non-negotiable biological needs, finite individual lifespans, and multi-generational lineage viability."
+introduces:
+  - "States-of-Beings"
+  - "Biological Needs and Finite Lifecycles"
+  - "LUCA Living Lineage"
+out_of_scope:
+  - "Thermodynamic energy flows and finite mental bandwidth, covered in Chapter 4.3.2."
+  - "The 4Ds escalation scale for measuring how problems degrade States-of-Beings, covered in Chapter 4.4.2."
+exit_tests:
+  - "Distinguishes States-of-Beings from Problems by showing that problems impact States-of-Beings rather than being identical to them."
+  - "Contrasts flat worker-consumer economic models against shifting biological needs and finite lifecycles across organisms."
+  - "Connects brief individual lifespans to the unbroken multi-billion-year living lineage back to LUCA to ground multi-generational viability."
 ---
 
 <BumpsIcon name="participant" eyebrow="Part IV · Participants" />

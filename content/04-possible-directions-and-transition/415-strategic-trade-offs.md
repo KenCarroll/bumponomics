@@ -2,6 +2,16 @@
 layout: doc
 title: "5.1.5 Strategic Trade-Offs"
 status: active
+objective: "Confront the three structural Macro trade-off dilemmas — cross-scale collisions, intergenerational horizons, and unseen portfolio costs — and show how shared BUMPSCAPE™ accountability keeps strategic bets honest and revisable."
+introduces:
+  - "Three Macro Trade-Off Dilemmas"
+out_of_scope:
+  - "Introducing the basic everyday TRADE-OFFS ledger (covered in 4.5.2)."
+  - "Declaring the author's own personal strategic heading and transition funding pots (covered in 5.2)."
+exit_tests:
+  - "Defines Strategy as a Macro-level set of TRADE-OFFS shaped as much by what is deliberately refused (Porter) as by what is pursued."
+  - "Maps all three Macro dilemmas — cross-scale collisions, intergenerational discounting (Stern), and unseen opportunity costs (Bastiat) — to concrete BUMPONOMICS® disciplines."
+  - "Shows how pairing DEBASE, WHO'S R-ARSED, affected-party standing, and upfront transition shields prevents silent externalisation of -GIVE."
 ---
 
 <BumpsIcon name="tradeoffs" eyebrow="Part V · Theory Into Practice" />

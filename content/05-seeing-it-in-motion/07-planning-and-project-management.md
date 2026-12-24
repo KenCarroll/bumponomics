@@ -2,6 +2,15 @@
 layout: doc
 title: "6.3.5 Planning and Project Management"
 status: active
+objective: "Position SPARRING upstream and around budgets, roadmaps, Waterfall, Agile, and digital trackers so delivery execution stays anchored to corroborated problems and real-world OOSAWID results."
+introduces: []
+out_of_scope:
+  - "Abolishing project management, budgets, milestones, or formal clinical and engineering verification procedures"
+  - "Teaching tactical Scrum ceremonies or software-specific tracker administration"
+exit_tests:
+  - "Contrasts traditional output compliance (time, cost, scope) and planning fallacy / strategic misrepresentation (Kahneman & Tversky, Flyvbjerg & Gardner) with upstream Proof-of-Problem sensing"
+  - "Maps annual budgets, Waterfall, Agile/Scrum, and project dashboards as downstream execution engines hosted inside a live SPARRING loop"
+  - "Explains how psychological safety (Edmondson; Papadonikolaki & Morgan) prevents defensive compliance in digital project tools while preserving formal accountability"
 ---
 
 <BumpsIcon name="playbook" eyebrow="Part VI · Meso Applications" />

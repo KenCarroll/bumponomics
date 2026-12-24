@@ -1,6 +1,15 @@
 ---
 layout: doc
 title: "6.1.2 Adoption Across Scales"
+objective: "Explain how BUMPONOMICS® adoption compounds across Micro, Meso, and Macro scales and clarify when informal use suffices versus the optional BUMPS Platform."
+introduces: []
+out_of_scope:
+  - "Treating the BUMPS Platform as mandatory or imposing software lock-in on independent adopters"
+  - "Expecting any individual or institution to govern problems outside their real circle of control and influence"
+exit_tests:
+  - "States the three conditions required to engage wider communities in larger problems: visible, accessible, and actionable"
+  - "Contrasts independent open-method use against optional BUMPS Platform adoption across Micro, Meso, and Macro coordination loads"
+  - "Explicitly grounds anti-lock-in governance in portable open exports and frictionless user exit rather than self-audit pledges alone"
 ---
 
 # 6.1.2 Adoption Across Scales

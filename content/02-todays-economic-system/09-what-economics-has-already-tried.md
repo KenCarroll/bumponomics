@@ -1,6 +1,18 @@
 ---
 layout: doc
 title: "2.3.1 What Economics Has Already Tried"
+objective: "Audit seventeen major schools of economic thought by their real-world outcomes and explain why institutional lock-in in economics education keeps one narrow lens dominant."
+introduces:
+  - "seventeen economic schools evidence audit"
+  - "curriculum lock-in in economics education (Rethinking Economics International, 2024)"
+out_of_scope:
+  - "Five technological economic revolutions (Chapter 2.3.2)"
+  - "Post-war national economic turnarounds (Chapter 2.3.3)"
+  - "Part IV framework vocabulary"
+exit_tests:
+  - "Audits all seventeen schools across situation, problems, desired outcomes, promoted actions, and observed outcomes"
+  - "Cites the 2024 Rethinking Economics International audit of 480 UK university modules (88.3% neoclassical baseline, 75% zero ecological economics)"
+  - "Shows why each school solved a real piece while stalling at a scale or incentive boundary"
 ---
 
 # 2.3.1 What Economics Has Already Tried

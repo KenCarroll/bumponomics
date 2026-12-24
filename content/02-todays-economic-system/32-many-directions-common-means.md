@@ -2,6 +2,17 @@
 layout: doc
 title: "3.4 Many Directions, Common Means"
 status: active
+objective: "Compare four competing societal directions, demonstrate why strategic diversity expands resilience, and conclude that strategy requires shared common means."
+introduces:
+  - "Four Real-World Strategic Directions"
+  - "Common Means Strategy"
+out_of_scope:
+  - "Selecting one uniform ideology or national destination for all societies."
+  - "Naming the universal substrate those common means operate on (handled in Chapter 3.5) or introducing Part IV framework vocabulary."
+exit_tests:
+  - "Evaluates the core aim, strength, and standalone blind spot of all four real-world strategic directions."
+  - "Uses Ashby's (1956) Law of Requisite Variety to justify protecting diverse directions instead of imposing monocultures."
+  - "Identifies the four shared underlying ingredients and lands the strategic conclusion to build common means rather than one uniform destination."
 ---
 
 <BumpsIcon name="direction" eyebrow="Part III · What's Our Strategy?" />

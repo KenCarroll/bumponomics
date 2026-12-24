@@ -1,6 +1,14 @@
 ---
 layout: doc
 title: "6.3.2 Small Business"
+objective: "Demonstrate how small businesses recover operating margin and sharpen commercial survival using corroborated 4D customer pain, fast internal SPARRING, and problem-level pivots."
+introduces: []
+out_of_scope:
+  - "Large-corporation bureaucracy audits or multi-thousand-person enterprise reorganisation"
+  - "Copying bloated enterprise software playbooks or engaging in race-to-the-bottom price wars"
+exit_tests:
+  - "Reframes startup pivots from blind product-tweaking into deliberate navigation across a live BUMPSCAPE™ while respecting cash-flow solvency as a hard Self floor"
+  - "Walks through an illustrative twenty-person regional service firm cancelling a costly rebrand, eliminating repeat-visit rework via weekly SPARRING, and pricing around verified customer scheduling pain"
 ---
 
 <BumpsIcon name="problem" eyebrow="Part VI · Meso Applications" />

@@ -1,6 +1,17 @@
 ---
 layout: doc
 title: "4.6.2 Problem Landscapes"
+objective: "Introduce BUMPSCAPES™ as dynamic, privacy-preserving problem landscapes that act as a shared coupling medium across places, Spaces, and silos while protecting local know-how."
+introduces:
+  - "BUMPSCAPES"
+  - "Shared Coupling Medium"
+out_of_scope:
+  - "Vertical historical layers of past solutions and SPARRING cycles across time, covered in Chapter 4.6.3."
+  - "Detailed real-world SDG or regional BUMPSCAPE™ walkthroughs, covered in Part VI."
+exit_tests:
+  - "Contrasts BUMPSCAPES™ against national statistical averages, technical GIS dashboards, and siloed plans."
+  - "Explains how Negative Vortexes, Positive Swirls, flocking Swarms, and Compass bearings let participants read a connected landscape without falling into local traps."
+  - "Shows how a live BUMPSCAPE™ restores a shared coupling medium across silos while acting as a translator that protects local practical know-how (mētis)."
 ---
 
 <BumpsIcon name="bumpscape" eyebrow="Part IV · Visualising Problems" />

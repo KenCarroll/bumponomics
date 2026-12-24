@@ -1,6 +1,15 @@
 ---
 layout: doc
 title: "Part V — Theory Into Practice"
+objective: "Orient the reader to Part V as the operational bridge from the finished BUMPONOMICS® engine to Micro, Meso, and Macro deployment strategy, separating neutral strategic machinery (5.1) from the author's own Compass (5.2)."
+introduces: []
+out_of_scope:
+  - "Detailed operational policy principles, scenario methods, or economic-model integration blueprints (covered in 5.1.2–5.1.5)."
+  - "Detailed financial mechanisms or societal PESTEL forecasts for the author's chosen heading (covered in 5.2.1–5.2.4)."
+exit_tests:
+  - "Clearly frames Strategy as a Macro-level set of TRADE-OFFS between finishing a theory and committing to real change."
+  - "Explicitly distinguishes the neutral strategic engine in Branch 5.1 from the author's transparent personal Compass in Branch 5.2."
+  - "Links directly to every Part V chapter from 5.1.1 through 5.2.4 with an accurate one-line scope summary."
 ---
 
 <BumpsIcon name="direction" eyebrow="Part V · Theory Into Practice" />

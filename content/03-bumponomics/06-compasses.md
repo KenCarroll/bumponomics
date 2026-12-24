@@ -1,6 +1,17 @@
 ---
 layout: doc
 title: "4.1.1 Setting a Compass"
+objective: "Establish how living participants navigate shifting terrain using a self-authored Compass while keeping the BUMPS® framework neutral across diverse goals."
+introduces:
+  - "Self-Authored Compass"
+  - "Framework Neutrality"
+out_of_scope:
+  - "The author's own strategic direction and policy preferences, which are separated into Part V."
+  - "The mechanics of how progress occurs across Places, Participants, and Problems, covered in Chapter 4.1.2."
+exit_tests:
+  - "Contrasts rigid five-year plans, reactive firefighting, and imposed ideological frameworks against a self-authored Compass."
+  - "Defines the three elements of a Compass: Direction, Anti-Direction, and Non-Negotiable Boundaries."
+  - "Explains why BUMPS® remains a neutral operating framework and why unequal power requires collective voice to keep boundaries real."
 ---
 
 <BumpsIcon name="direction" eyebrow="Part IV · Setting Course" />

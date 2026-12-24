@@ -2,6 +2,18 @@
 layout: doc
 title: "4.1.3 Progress Over Growth"
 status: active
+objective: "Separate quantitative growth from qualitative progress and place living States-of-Beings improvement at the centre of economic evaluation."
+introduces:
+  - "Growth Without Progress"
+  - "Progress Without Growth"
+  - "Progress Through Growth"
+out_of_scope:
+  - "Prescribing specific national GDP replacement policies or macroeconomic transition plans, covered in Parts V and VI."
+  - "Detailed lifecycle mechanics of organisms and Swarms, covered in Chapters 4.3.1 and 4.3.4."
+exit_tests:
+  - "Contrasts growth as getting bigger against progress as improving living States-of-Beings and their operating environment."
+  - "Defines the three distinct relationships between growth and progress: Growth Without Progress, Progress Without Growth, and Progress Through Growth."
+  - "Explains why genuine progress can also occur through getting smaller, doing less, or ending cleanly."
 ---
 
 <BumpsIcon name="direction" eyebrow="Part IV · Setting Course" />

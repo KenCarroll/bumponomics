@@ -2,6 +2,18 @@
 layout: doc
 title: "3.5 Problem-Solving Problem Solving"
 status: active
+objective: "Identify lived problems as the universal substrate for shared means and argue for embedding problem-transformation as an operational progress engine."
+introduces:
+  - "Problem-Solving Problem Solving"
+  - "Embedded Problem-Transformation"
+  - "Reusable Progress Engine"
+out_of_scope:
+  - "Formalising the nine guiding principles of the design brief (handled in Chapter 3.6)."
+  - "Introducing Part IV framework vocabulary or software tool specifications."
+exit_tests:
+  - "Contrasts conventional one-off problem-solving with embedded problem-transformation across Micro, Meso, and Macro life."
+  - "Explains why Learning Organisations, Agile and Lean, Data-Driven Optimisation, and Restructuring each stall without a live problem anchor."
+  - "Establishes the dual requirement of developing a progress engine and operationalising it in real-world conditions."
 ---
 
 <BumpsIcon name="direction" eyebrow="Part III · What's Our Strategy?" />

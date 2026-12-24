@@ -2,6 +2,18 @@
 layout: doc
 title: "4.4.6 Problem Dynamics"
 status: active
+objective: "Explain how Complex Adaptive Problems maintain coherence through ongoing TRADE-OFFS, exert magnetic attraction or repulsion, and cross lock-in, negative, or positive tipping regimes."
+introduces:
+  - "Complex Adaptive Problems (CAPs)"
+  - "Three Tipping Regimes"
+  - "Critical Slowing Down"
+out_of_scope:
+  - "Static structural complexity measurement along N, K, and Perspective Divergence, covered in Chapter 4.4.5."
+  - "Operating the SPARRING loop and multi-party TRADE-OFFS accounting, covered in Branch 4.5."
+exit_tests:
+  - "Explains how a problem holds coherence and cohesion through ongoing participation and TRADE-OFFS while exerting positive attraction or negative repulsion."
+  - "Contrasts Stabilising Lock-In, Negative Tipping Points with hysteresis, and Positive Tipping Points into +GIVE through basins of attraction."
+  - "Defines critical slowing down, rising variance, and rising persistence as empirical early-warning signals paired with living 4D corroboration."
 ---
 
 <BumpsIcon name="problem" eyebrow="Part IV · Problems" />
@@ -15,7 +27,7 @@ Complexity shows how tangled a problem is today. **Problem dynamics** reveals ho
 
 A real-world problem is never static — meaningful social and economic breakdowns behave as **Complex Adaptive Problems (CAPs)**. Outside physical stocks, ecological accumulation, and binding legal commitments that carry their own momentum, a human or organisational bump only maintains **coherence** (holding together as a recognisable pattern) and **cohesion** (keeping actors bound inside its orbit) while people keep participating in it.
 
-That participation is sustained through ongoing **TRADE-OFFS** — spending finite *Time, Resources, Attention, Direction, and Energy*. Change that participation, or engage the bump through **SPARRING**, and its form and behaviour begin to shift — sometimes quickly, and sometimes only after a lag as entrenched buffers unwind.
+That participation is sustained through ongoing finite commitments — spending *Time, Resources, Attention, Direction, and Energy* (Chapter 4.5.2). Change that participation, or engage the bump through adaptive action (Chapter 4.5.1), and its form and behaviour begin to shift — sometimes quickly, and sometimes only after a lag as entrenched buffers unwind.
 
 ---
 
@@ -25,17 +37,17 @@ Inside a connected landscape of problems, every active bump exerts a **magnetic 
 * **Positive Attraction (`+`):** Shared, corroborated strain can draw people into coordination, mutual aid, and temporary **Swarms** — though collective action only consolidates once trust and low coordination costs overcome free-riding (**Mancur Olson**, 1965).
 * **Negative Repulsion (`-`):** Unaddressed dysfunction, blame, and chronic overload push capable builders away into burnout or exit — while often attracting opportunistic rent-seekers who profit from managing the unresolved strain.
 
-Across time, a problem is **not** a living organism — it has no biological life or consciousness of its own. Yet like a weather system or a wave, it still moves through a recognisable **life-cycle** (a changing state-of-being) sustained by its Place, its Participants, and their ongoing **TRADE-OFFS**:
+Across time, a problem is **not** a living organism — it has no biological life or consciousness of its own. Yet like a weather system or a wave, it still moves through a recognisable **life-cycle** (a changing state-of-being) sustained by its Place, its Participants, and their ongoing finite commitments:
 
 ```mermaid
 flowchart TD
-    EM["1. Emergence<br/>Gap opens between Place,<br/>Participants and Environment"] --> CO["2. Coherence and Cohesion<br/>Sustained by ongoing TRADE-OFFS;<br/>exerts + attraction / - repulsion"]
+    EM["1. Emergence<br/>Gap opens between Place,<br/>Participants and Environment"] --> CO["2. Coherence and Cohesion<br/>Sustained by ongoing commitments;<br/>exerts + attraction / - repulsion"]
     CO -->|"Entrenched rules &amp; Revolve"| LI["3a. Stabilising Lock-In<br/>Deep basin absorbs surface fixes"]
     CO -->|"Unchecked 4D strain"| ES["3b. Escalation<br/>Strain intensifies as buffers thin"]
     LI -->|"Boundary redesign or<br/>eroding buffers"| TP["4. Tipping Point<br/>Critical Slowing Down"]
     ES --> TP
     TP -->|"Reinforcing failure"| DM["5a. Cascade into Demise<br/>Irreversible harm and hysteresis"]
-    TP -->|"SPARRING: Dissolve or Evolve"| GV["5b. Transformation into +GIVE<br/>Wider living variety"]
+    TP -->|"Adaptive Action: Dissolve or Evolve"| GV["5b. Transformation into +GIVE<br/>Wider living variety"]
     GV -.->|"New horizon opens"| EM
 ```
 
@@ -53,7 +65,7 @@ Stability is therefore a double-edged sword. A healthy watershed or fair local m
 
 ```mermaid
 flowchart LR
-    LOCK["Stabilising Lock-In<br/>(Deep Revolve Basin)<br/>Sunk costs and TRADE-OFFS<br/>maintain bump coherence"]
+    LOCK["Stabilising Lock-In<br/>(Deep Revolve Basin)<br/>Sunk costs and commitments<br/>maintain bump coherence"]
     EDGE["Near a Tipping Point<br/>(Shallow Basin)<br/>Critical Slowing Down:<br/>slow recovery and wider swings"]
     NEG["Destabilising Negative Tip<br/>(Dysfunction to Demise)<br/>Reinforcing cascade and hysteresis"]
     POS["Constructive Positive Tip<br/>(Dissolve or Evolve to +GIVE)<br/>Self-reinforcing healthier regime"]
@@ -71,9 +83,9 @@ Reading problems through basins of attraction exposes **three distinct tipping r
 
 | Tipping Regime | Underlying Mechanism | Practical Implication |
 | :--- | :--- | :--- |
-| **1. Stabilising Lock-In** | Path dependence (**W. Brian Arthur**, 1994), deep **Bumpstrata™**, and actors *Revolving* around symptoms absorb small fixes. | Pushing harder inside unchanged walls wastes energy; reshape the boundary, Place, or incentives instead. |
+| **1. Stabilising Lock-In** | Path dependence (**W. Brian Arthur**, 1994), deep legacy layers (Chapter 4.6.3), and actors *Revolving* around symptoms absorb small fixes. | Pushing harder inside unchanged walls wastes energy; reshape the boundary, Place, or incentives instead. |
 | **2. Negative Tipping Point** | Reinforcing loops overpower balancing loops, tipping a problem into cascading *Dysfunction* or *Demise* (**Scheffer**, 2009). | **Hysteresis** sets in — simply removing the final trigger no longer restores the prior healthy state. |
-| **3. Positive Tipping Point** | Corroborated proof, falling switching costs, and enabling rules make a healthier option self-reinforcing (**Timothy M. Lenton**, 2020). | Once enabling rules and falling switching costs shallow the basin, safe-to-fail **SPARRING** probes can flip a **Negative Vortex** into a **Positive Swirl** (`+GIVE`). |
+| **3. Positive Tipping Point** | Corroborated proof, falling switching costs, and enabling rules make a healthier option self-reinforcing (**Timothy M. Lenton**, 2020). | Once enabling rules and falling switching costs shallow the basin, safe-to-fail adaptive probes can flip a **Negative Vortex** into a **Positive Swirl** (`+GIVE`). |
 
 Two real-world asymmetries matter here. First, **temporary patching (*Resolve*) can accidentally deepen lock-in**: relieving just enough surface *Discomfort* stops a coalition from forming while leaving the root structure intact. Second, **hysteresis** means prevention is radically cheaper than rescue — rebuilding lost trust, depleted soil, or a burnt-out clinical ward takes far more energy than intervening before the ridge is crossed.
 
@@ -94,6 +106,6 @@ Seen through this dynamical lens, **The 4Ds** (*Discomfort → Disadvantage → 
 With all three irreducible Conditions for Progress (**Places**, **Participants**, and **Problems** — including their complexity and living dynamics) now established, **[4.5 Putting Them in Motion](./35-putting-them-in-motion.md)** opens the adaptive engine `f(...)` — before **[4.6 Visualising Problems](./36-visualising-problems.md)** translates the entire model into the visual domain.
 
 > [!IMPORTANT] Key Points
-> - Outside physical and legal inertia, a problem keeps coherence and cohesion while fed participation and **TRADE-OFFS** — exerting magnetic attraction (`+`) or repulsion (`-`).
+> - Outside physical and legal inertia, a problem keeps coherence and cohesion while fed participation and finite energy — exerting magnetic attraction (`+`) or repulsion (`-`).
 > - Stability cuts both ways: entrenched **Revolve** basins trap dysfunction, **negative tipping points** trigger irreversible *Demise* with hysteresis, and **positive tipping points** unlock self-reinforcing `+GIVE` (**Holling**, 1973; **Scheffer**, 2009; **Lenton**, 2020).
 > - **Critical slowing down** — taking longer to recover from ordinary shocks — gives communities an empirical early-warning signal before gradual erosion tips into collapse.

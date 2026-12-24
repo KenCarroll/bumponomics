@@ -1,6 +1,15 @@
 ---
 layout: doc
 title: "Part II — Economic Systems"
+objective: "Provide a clear map of Part II's anatomical analysis of today's dominant economic system and its three-lens historical audit."
+introduces: []
+out_of_scope:
+  - "Strategic synthesis and idealised design criteria (Part III)"
+  - "Part IV framework vocabulary and new economic architecture"
+exit_tests:
+  - "Lists and links all chapters from 2.1 through 2.3.3 in canonical reading order"
+  - "Frames the analysis around system anatomy and historical evidence rather than ideology"
+  - "Bridges directly into Part III without prematurely introducing Part IV framework vocabulary"
 ---
 
 <BumpsIcon name="situation" eyebrow="Part II · Economic Systems" />

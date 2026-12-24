@@ -1,6 +1,19 @@
 ---
 layout: doc
 title: "5.2.2 Human Sovereignty in an AI Economy"
+objective: "Establish four structural guardrails that keep Human Intelligence (HI) sovereign over Statistical Intelligence (SI) and define how BUMPS® bounds AI agents while focusing human effort on problems AI cannot reach."
+introduces:
+  - "Human-Only Sanctuaries"
+  - "Quarantined AI Proposals"
+  - "Human-Only Attestations"
+  - "Knowledge Bumps"
+out_of_scope:
+  - "Foundational Large Living Networks architecture and the asymmetric LLN-LLM bridge (covered in 4.7.1–4.7.2)."
+  - "Pension funding pots, public budgets, and central-bank transition mechanics (covered in 5.2.3)."
+exit_tests:
+  - "Specifies all four structural sovereignty guardrails: Human-Only Sanctuaries (100% Pure HI Mode), Quarantined AI Proposals, Human-Only Attestations, and Private Bot-Resistant Collective Sensing."
+  - "Distinguishes bounded, archive-based LUMPS handled by Statistical Intelligence (SI) from the living, relational, and moral frontier reserved for Human Intelligence (HI)."
+  - "Details active strategic counter-moves against AI capture, including operating outside statistical prediction and creating deliberate Knowledge Bumps."
 ---
 
 <BumpsIcon name="hiAiChat" eyebrow="Part V · Human Intelligence (HI) Over AI" />

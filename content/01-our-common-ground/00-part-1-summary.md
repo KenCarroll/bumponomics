@@ -1,6 +1,15 @@
 ---
 layout: doc
 title: "Part I — Common Ground"
+objective: "Orient readers to the three lived layers of human reality — personal (Micro), organisational (Meso), and societal-planetary (Macro) — before examining today's economic system."
+introduces: []
+out_of_scope:
+  - "Economic system mechanics and GDP accounting (deferred to Part II)"
+  - "Part IV framework vocabulary and formal design proposals"
+exit_tests:
+  - "Names all three layers (Micro, Meso, Macro) in plain English without assuming corporate or macroeconomic background"
+  - "Links directly to all three Part I chapters (1.1, 1.2, 1.3) and sets up the transition to Part II"
+  - "Contains zero Part IV framework vocabulary or prescriptive policy solutions"
 ---
 
 # Part I — Common Ground

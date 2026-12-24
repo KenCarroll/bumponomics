@@ -2,6 +2,19 @@
 layout: doc
 title: "5.1.3 Generalised Policy Principles"
 status: active
+objective: "Define eight scale-free policy principles organised into three pillars that keep organisations, communities, and nations secure, adaptive, and cooperative under rivalrous pressure."
+introduces:
+  - "Eight Generalised Policy Principles"
+  - "Swarm Telemetry"
+  - "Participatory Problem Modelling"
+  - "Acute Emergency Mode"
+out_of_scope:
+  - "Integrating BUMPONOMICS® into specific capitalist varieties or monetary systems (covered in 5.1.4)."
+  - "Macro-level cross-scale and intergenerational trade-off ledgers (covered in 5.1.5)."
+exit_tests:
+  - "Presents all eight scale-free policy principles across three clear pillars: infinite-game foundations, coordination without lock-in, and swarm telemetry."
+  - "Distinguishes real-time Participatory Problem Interaction as the preferred sensing tier from offline Participatory Problem Modelling as an initial fallback."
+  - "Defines a bounded Acute Emergency Mode with an automatic sunset returning control to DEBASE, SPARRING, and OOSAWID review."
 ---
 
 <BumpsIcon name="compass" eyebrow="Part V · Theory Into Practice" />

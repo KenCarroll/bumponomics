@@ -1,6 +1,18 @@
 ---
 layout: doc
 title: "2.3.2 Major Economic Revolutions"
+objective: "Layer five major technological and economic revolutions onto economic history to show how accelerating productive scale repeatedly outgrows industrial-era economic rules."
+introduces:
+  - "five major economic revolutions"
+  - "accelerating wave mismatch between technology and economic rules"
+out_of_scope:
+  - "Seventeen economic schools comparison (Chapter 2.3.1)"
+  - "Post-war national turnaround case studies (Chapter 2.3.3)"
+  - "Part IV framework vocabulary"
+exit_tests:
+  - "Profiles all five revolutions (Agricultural, Commercial, First and Second Industrial, Digital, and Fourth Industrial / AI-Driven) with core shifts, impacts, and new problems created"
+  - "Attributes historical benchmarks accurately (Encyclopaedia Britannica; Stockholms Banco 1661; Klaus Schwab / WEF 2016)"
+  - "Explains how accelerating technological waves outpace industrial-era volume accounting"
 ---
 
 # 2.3.2 Major Economic Revolutions

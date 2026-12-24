@@ -2,6 +2,17 @@
 layout: doc
 title: "4.4.5 Problem Complexity"
 status: active
+objective: "Establish upstream Place and Participant leverage, real-time Participatory Problem Interaction, and the three axes of problem complexity for matching responses to system shape."
+introduces:
+  - "Participatory Problem Interaction"
+  - "Three Axes of Problem Complexity"
+out_of_scope:
+  - "How problems evolve, lock in, or cross tipping points over time, covered in Chapter 4.4.6."
+  - "Full six-rung Decision-Making Ladder integrating Compass and Posture, covered in Chapter 4.8."
+exit_tests:
+  - "Explains why changing Place or Participants sits upstream of direct problem intervention while acknowledging switching costs and Exit versus Voice."
+  - "Distinguishes live Participatory Problem Interaction surfacing nouns and directed verbs from offline Participatory Problem Modelling."
+  - "Maps Structural Size (N), Relational Coupling (K), and Perspective Divergence to four distinct complexity profiles and fitting adaptive responses."
 ---
 
 <BumpsIcon name="problem" eyebrow="Part IV · Problems" />
@@ -52,9 +63,9 @@ flowchart TD
     PPI["Participatory Problem Interaction<br/>Live participants surface nouns and verbs<br/>into a living directed graph"] --> A
     PPI --> B
     PPI --> C
-    A["1. Structural Size (N)<br/>Parts, variables and Bumpstrata™ depth"] --> D["Three-Axis Complexity Profile"]
+    A["1. Structural Size (N)<br/>Parts, variables and legacy layers"] --> D["Three-Axis Complexity Profile"]
     B["2. Relational Coupling (K)<br/>Directed links, loops and shared roots"] --> D
-    C["3. Perspective Divergence<br/>Conflicting frames, power and TRADE-OFFS"] --> D
+    C["3. Perspective Divergence<br/>Conflicting frames, power and real costs"] --> D
 ```
 
 ---
@@ -63,9 +74,9 @@ flowchart TD
 
 Reading a problem along three dials avoids collapsing living reality into one brittle score — which invites gaming (**Charles Goodhart**, 1975):
 
-1. **Structural Size (`N` — The Nouns):** Counts distinct **Parts** and variables inside the boundary plus **Bumpstrata™** depth (stacked layers of legacy solutions). **W. Ross Ashby** (1956) proved that a steering group fails when internal variables outstrip its sensing and response variety; **Herbert A. Simon** (1962) showed large systems stay workable only when **nearly decomposable** into clean modules.
+1. **Structural Size (`N` — The Nouns):** Counts distinct **Parts** and variables inside the boundary plus the depth of stacked legacy solutions (Chapter 4.6.3). **W. Ross Ashby** (1956) proved that a steering group fails when internal variables outstrip its sensing and response variety; **Herbert A. Simon** (1962) showed large systems stay workable only when **nearly decomposable** into clean modules.
 2. **Relational Coupling (`K` — The Verbs):** Tracks how densely those nouns wire together and connect to neighbouring bumps. In **Stuart A. Kauffman's** **NK model** (1993), rising couplings (`K`) turn a smooth hill into a rugged landscape packed with local traps. **Charles Perrow** (*Normal Accidents*, 1984) added that **tight coupling** (little or no buffer slack) turns minor faults into rapid cascades, compounded by feedback loops and delays (**Donella H. Meadows**, 2008).
-3. **Perspective Divergence (The Human Multiplier):** Complexity spikes whenever participants disagree on the boundary, stakes, and **TRADE-OFFS** (**Horst Rittel & Melvin Webber**, 1973; **Ralph D. Stacey**, 1996) — read directly through **DEBASE** and **WHO'S R-ARSED**.
+3. **Perspective Divergence (The Human Multiplier):** Complexity spikes whenever participants disagree on the boundary, stakes, and real costs (Chapter 4.5.2; **Horst Rittel & Melvin Webber**, 1973; **Ralph D. Stacey**, 1996) — read directly through **DEBASE** and **WHO'S R-ARSED**.
 
 | Complexity Profile | Plain-English Shape | Fitting Response |
 | :--- | :--- | :--- |

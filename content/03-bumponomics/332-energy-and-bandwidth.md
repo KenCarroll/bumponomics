@@ -1,6 +1,18 @@
 ---
 layout: doc
 title: "4.3.2 Energy and Bandwidth"
+objective: "Explain how thermodynamic energy throughput and strictly finite human cognitive bandwidth constrain every living participant and demand high signal-to-noise institutions."
+introduces:
+  - "External Energy Extension"
+  - "Finite Cognitive Bandwidth"
+  - "Signal-to-Noise Ratio"
+out_of_scope:
+  - "How participants interpret divergent perspectives around a situation, covered in Chapter 4.3.3."
+  - "Multi-party TRADE-OFFS accounting for time, attention, and energy, covered in Chapter 4.5.2."
+exit_tests:
+  - "Explains how living organisms acquire and dissipate energy and how humans uniquely harness external energy to amplify both capability and ecological risk."
+  - "Grounds finite mental bandwidth and selective focus in inattentional blindness, cognitive heuristics, and scarcity research."
+  - "Shows why economies built for real participants raise the signal-to-noise ratio instead of exhausting human attention."
 ---
 
 <BumpsIcon name="participant" eyebrow="Part IV · Participants" />

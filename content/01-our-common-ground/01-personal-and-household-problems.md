@@ -1,6 +1,19 @@
 ---
 layout: doc
 title: "1.1 Everyday Life (Micro)"
+objective: "Establish that everyday household pressures consume finite mental bandwidth and reflect downstream strain from wider organisational and societal systems rather than individual failure."
+introduces:
+  - "Micro layer (personal and household life)"
+  - "cognitive bandwidth scarcity (Mullainathan and Shafir)"
+  - "stacked household pressures"
+out_of_scope:
+  - "Internal organisational management and corporate incentives (Chapter 1.2)"
+  - "Macroeconomic metrics, financialisation, and planetary boundaries (Chapter 1.3 and Part II)"
+  - "Personal budgeting advice, coaching worksheets, or Part IV framework vocabulary"
+exit_tests:
+  - "Cites Mullainathan and Shafir (2013) to ground how scarcity consumes mental bandwidth"
+  - "Covers essentials and stability, care and dependence, and health, rest, and belonging across non-employment life stages"
+  - "Demonstrates via the eldercare field note how both private margin and public budget incentives detach from human outcomes"
 ---
 
 # 1.1 Everyday Life (Micro)

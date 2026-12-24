@@ -1,6 +1,18 @@
 ---
 layout: doc
 title: "2.2.7 Emergent Effects"
+objective: "Document concrete self-defeating behaviours quietly rewarded by today's economic rules across everyday life, organisations, and society to prove that systemic outcomes require rule redesign rather than lecturing individuals."
+introduces:
+  - "Jevons rebound effect"
+  - "attention extraction and subscription sprawl"
+  - "shortened product lifetimes (Phoebus cartel) and aftermarket lock-in"
+  - "Goodhart's Law distortion and commons depletion (Hardin and Ostrom)"
+out_of_scope:
+  - "Comparative audit of seventeen economic schools (Chapter 2.3.1)"
+  - "Strategic redesign or Part IV framework vocabulary"
+exit_tests:
+  - "Maps emergent pathologies across all three scales: Micro (Jevons 1865, attention extraction, subscription sprawl), Meso (Phoebus cartel / Krajewski 2014, aftermarket lock-in, 2008 ratings / FCIC 2011), and Macro (Goodhart 1975, externalised costs, Hardin 1968 / Ostrom 1990)"
+  - "Concludes that systemic behaviours emerge from distorted rules and yardsticks rather than individual moral failure"
 ---
 
 # 2.2.7 Emergent Effects

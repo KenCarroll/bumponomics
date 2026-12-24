@@ -1,6 +1,19 @@
 ---
 layout: doc
 title: "1.2 Organisations (Meso)"
+objective: "Show that businesses, public bodies, and charities share interlocking operational pressures that persist because legacy fixes harden into drag and sensory distance blinds leadership."
+introduces:
+  - "Meso layer (organisations and businesses)"
+  - "sensory distance"
+  - "structural drag from legacy fixes"
+out_of_scope:
+  - "Household-level personal strain (Chapter 1.1)"
+  - "Planetary ecological limits and macroeconomic accounting (Chapter 1.3 and Part II)"
+  - "Management consulting prescriptions or Part IV framework vocabulary"
+exit_tests:
+  - "Groups recurring organisational pressures across cash flow and churn, supply chains and tech disruption, and hiring, rework, and burnout"
+  - "Cites the World Health Organization ICD-11 (2019) recognition of workplace burnout"
+  - "Explains sensory distance and career risk in naming structural problems openly"
 ---
 
 # 1.2 Organisations (Meso)

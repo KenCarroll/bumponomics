@@ -1,6 +1,14 @@
 ---
 layout: doc
 title: "Part VI — Applications"
+objective: "Orient readers to Part VI as a pragmatic, scale-by-scale playbook applying BUMPONOMICS® across Micro, Meso, Macro, and cross-scale enablers."
+introduces: []
+out_of_scope:
+  - "Inventing retrospective real-world case statistics before live corroborated cases are recorded on the BUMPS Platform"
+  - "Re-defining core Part IV mechanics or Part V transition strategy in full"
+exit_tests:
+  - "States explicitly that Part VI uses transparently illustrative everyday scenarios rather than fabricated real-world statistics"
+  - "Maps all five sections of Part VI (6.1 Seeing It in Motion, 6.2 Micro, 6.3 Meso, 6.4 Macro, and 6.5 Cross-Scale Enablers) with direct chapter links"
 ---
 
 <BumpsIcon name="playbook" eyebrow="Part VI · Applications" />

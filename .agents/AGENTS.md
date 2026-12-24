@@ -41,7 +41,7 @@
 ## 5. Quality, Verification & Dev Process Gates
 - **Strict Private Ontology Guard (Invisible Scaffolding)**: Never publish `@bumps/ontology`, raw code identifiers, or W3C `.ttl`/`.jsonld` files into `content/` or `content/public/` (mechanically enforced by `npm run test:governance`).
 - **Author Review & `status: draft` Gate Before Live Deploy of New Pages**: Every newly authored page or major rewrite MUST start with `status: draft` in frontmatter (which mechanically blocks `npm run test:governance` and production builds). Never promote to `status: active`, commit, push, or deploy newly authored pages to `www.bumponomics.com` before the author has explicitly reviewed and approved the draft copy.
-- **Automated Governance Linting**: All content and code must pass `npm run test:governance` before staging or committing.
+- **Automated Governance & Page Objective Contract Linting**: All content and code must pass both `npm run test:governance` and `npm run test:objectives` (verifying invisible YAML frontmatter `objective`, `introduces`, `out_of_scope`, `exit_tests`, zero duplicate concept owners, and zero premature framework-term leaks across book reading order) before staging or committing.
 - **Rule 8 — Mandatory Empirical Visual Proof & Preview Hygiene**:
   - Verify changes with a clean production build (`npm run build`).
   - **Mandatory Pre-Edit Skills for UI/Layout Changes:** Before editing ANY landing page, hero, CSS, or Vue layout component, agents MUST read both `visitor-to-member-conversion` and `modern-web-guidance` skills and align all page sections to a single shared container width token (`--bumps-home-max`).

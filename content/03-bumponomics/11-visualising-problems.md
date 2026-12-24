@@ -2,6 +2,17 @@
 layout: doc
 title: "4.6.1 The Visual Bump"
 status: active
+objective: "Turn an invisible single problem into a tangible Visual Bump boundary object and expose non-uniform Problem Moats that gate stakeholder access."
+introduces:
+  - "Visual Bump"
+  - "Problem Moats"
+out_of_scope:
+  - "Composing multiple connected problems across space into dynamic landscapes, covered in Chapter 4.6.2."
+  - "Slicing stacked problem history across time and SPARRING cycles, covered in Chapter 4.6.3."
+exit_tests:
+  - "Explains how a Visual Bump acts as a shared boundary object that shifts participants from arguing at each other to examining shared terrain side-by-side."
+  - "Shows why bumps connect through shared underground roots and why every drawn boundary is a falsifiable Markov blanket guess."
+  - "Defines non-uniform Problem Moats (Sufferer's Moat, Solver and Entrepreneur's Moat, Incumbent's Drawbridge) and explains how moat control underpins relational power and access."
 ---
 
 <BumpsIcon name="bumpscape" eyebrow="Part IV · Visualising Problems" />
@@ -31,7 +42,7 @@ Instead of hiding mindsets underwater inside a passive pyramid (like the convent
 Once a single problem becomes visible as terrain, three deeper realities immediately come into focus:
 * **There is never just one bump:** Every problem connects underground through shared roots to neighbouring problems — pushing down one peak in isolation simply shifts that energy into a rising bump next door.
 * **Perspectives sit *outside* the bump:** Because observers stand around the bump casting their own perspective cones, disagreement stops looking like stubbornness and starts looking like different vantage points on the same terrain.
-* **Every drawn boundary is a falsifiable Markov blanket guess:** Drawing a line around one **Visual Bump** — or grouping a collection of bumps into a **BUMPSCAPE™** — is a practical **Separation of Concerns** (**Edsger Dijkstra**, 1974) judgement on what sits inside versus outside the sensing-and-acting interface, tested continuously through **SPARRING**.
+* **Every drawn boundary is a falsifiable Markov blanket guess:** Drawing a line around one **Visual Bump** — or grouping a collection of bumps into a wider problem landscape (Chapter 4.6.2) — is a practical **Separation of Concerns** (**Edsger Dijkstra**, 1974) judgement on what sits inside versus outside the sensing-and-acting interface, tested continuously through **SPARRING**.
 
 <figure class="editorial-figure">
   <img src="/images/system-of-bumps.jpg" alt="Editorial illustration titled A System of Bumps — Interconnected Problems in Motion, showing overlapping System A, System B, and System C boundaries, an Isolated Fix pushing one bump down while energy shifts through underground Shared Roots so a New Bump Rises in System C." loading="lazy" />

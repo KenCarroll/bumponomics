@@ -1,6 +1,17 @@
 ---
 layout: doc
 title: "4.4.2 The 4Ds"
+objective: "Introduce the 4Ds escalation scale as a practical, homeostatic rule of thumb for separating early strain from systemic dysfunction and irreversible collapse."
+introduces:
+  - "4Ds"
+  - "Homeostatic Prioritisation"
+out_of_scope:
+  - "Anti-gaming corroboration rules that stop unilateral severity inflation, covered in Chapter 4.4.3."
+  - "Positive flourishing, curiosity, and joy, which belong to States-of-Beings+, Compasses, and +GIVE rather than the strain scale."
+exit_tests:
+  - "Defines all four escalating levels of the 4Ds (Discomfort, Disadvantage, Dysfunction, Demise) and clarifies that the 1x–2x–4x–8x progression is an illustrative non-linear convention."
+  - "Explains homeostatic prioritisation where whichever governing variable nears a hard threshold dynamically takes priority."
+  - "Justifies keeping the 4Ds strictly a strain scale for mission-critical breakdowns without adding optional positive desires."
 ---
 
 <BumpsIcon name="problem" eyebrow="Part IV · Problems" />

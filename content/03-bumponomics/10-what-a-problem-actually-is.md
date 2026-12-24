@@ -1,6 +1,18 @@
 ---
 layout: doc
 title: "4.4.1 What's a Problem?"
+objective: "Define a real problem as an unignorable gap carrying consequences for living States-of-Beings and separate organically emerging problems from optional goals and manufactured demand."
+introduces:
+  - "Organic Emergence vs. Manufactured Demand"
+  - "Difficulties vs. Messes"
+  - "Societal Magnetism of Problems"
+out_of_scope:
+  - "Severity weighting across escalating strain levels, covered in Chapter 4.4.2."
+  - "Multi-party corroboration mechanics to stop severity inflation, covered in Chapter 4.4.3."
+exit_tests:
+  - "Distinguishes non-optional problems from optional goals or polite euphemisms using the plain test of what happens if left unaddressed."
+  - "Clarifies how BUMPS® spans both predictable difficulties (tame) and interconnected messes (wicked) across constituent LUMPS."
+  - "Explains why organic problems drive genuine economic value while prohibiting manufactured demand and planned obsolescence."
 ---
 
 <BumpsIcon name="problem" eyebrow="Part IV · Problems" />
@@ -14,7 +26,7 @@ Problems are not minor annoyances to brush aside. They are basic to living syste
 
 Seen through that lens, **a problem (a bump) is a lived surprise** signalling that our mental model needs updating. How much energy we invest depends on **4D severity** (Chapter 4.4.2) and whether the surprise is a one-off or recurring pattern — making problems the necessary conditions for **learning with purpose**.
 
-The word *problem* comes from Ancient Greek **próblēma** (*πρόβλημα*): **"something thrown out in front of you."** A tree does not treat wind as a design flaw; it uses wind to grow deeper roots. Human culture runs on the same engine: every film is a sequence of **SPARRING** sessions, news runs on live problems, and **science** transforms problems into wider horizons.
+The word *problem* comes from Ancient Greek **próblēma** (*πρόβλημα*): **"something thrown out in front of you."** A tree does not treat wind as a design flaw; it uses wind to grow deeper roots. Human culture runs on the same engine: every film is a sequence of adaptive problem-solving moves, news runs on live problems, and **science** transforms problems into wider horizons.
 
 <figure class="editorial-figure">
   <img src="/images/life-without-vs-with-problems.jpg" alt="Editorial side-by-side book-plate titled Why Problems Make Life Interesting comparing Life Without Problems (Not Reality: flat monotonous line with no ups and downs, no stories, no science or solutions, no meaningful choices) against Life With Problems (Real Life: rolling terrain with ups and downs, stories and culture, science and progress, and meaningful choices)." loading="lazy" />
@@ -45,7 +57,7 @@ Climbing a mountain is a **challenge**; getting caught in a storm with broken ge
 * **Difficulties:** Predictable problems where everyone agrees on what is wrong, the goal, and what a good solution looks like — the aim is to **find a solution**.
 * **Messes:** Unbounded, interconnected breakdowns with conflicting perspectives and goals — where charging in with *"a solution"* makes things worse.
 
-**BUMPS®** covers **all** types of problems — not just messes. Whether a problem behaves as a *difficulty* or *mess*, *tame* or *wicked*, *simple*, *complicated*, or *complex* is determined by its underlying **ingredients and dynamics** (Chapters 4.4.5–4.4.6). In reality, one **BUMPS®** problem often breaks into **LUMPS** that mix all of these — pairing predictable difficulties ready for a clean **Solve** beside wicked messes requiring **DEBASE** and adaptive **SPARRING**.
+**BUMPS®** covers **all** types of problems — not just messes. Whether a problem behaves as a *difficulty* or *mess*, *tame* or *wicked*, *simple*, *complicated*, or *complex* is determined by its underlying **ingredients and dynamics** (Chapters 4.4.5–4.4.6). In reality, one **BUMPS®** problem often breaks into **LUMPS** that mix all of these — pairing predictable difficulties ready for a clean **Solve** beside wicked messes requiring **DEBASE** and iterative adaptation (Chapter 4.5.1).
 
 ---
 

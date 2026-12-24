@@ -2,6 +2,15 @@
 layout: doc
 title: "6.4.4 Transforming a Health System"
 status: active
+objective: "Illustrate theoretically how BUMPONOMICS® addresses split-boundary health and social-care fragmentation across GPs, hospitals, social services, emergency services, and unpaid family carers."
+introduces: []
+out_of_scope:
+  - "Overriding patient consent, medical confidentiality, statutory clinical-safety guardrails, or acute emergency protocols"
+  - "Reporting audited clinical trial outcomes rather than a theoretical application grounded in lived family caregiving"
+exit_tests:
+  - "Diagnoses fragmented care as a split-boundary Revolve trap across GPs, hospitals, social services, and unpaid family carers, citing Chapman (2004) on NHS social-care spillovers"
+  - "Maps four practical shifts across shared BUMPSCAPE™ visibility, 4D early warnings, WHO'S R-ARSED / carer TRADE-OFFS, and bounded cross-agency SPARRING swarms judged by OOSAWID"
+  - "Explicitly upholds three clinical boundaries: patient consent and safeguarding, preserving statutory safety guardrails, and keeping protocolised clinical authority in acute emergencies"
 ---
 
 <BumpsIcon name="stateOfBeing" eyebrow="Part VI · Macro Applications" />

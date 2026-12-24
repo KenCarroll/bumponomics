@@ -2,6 +2,17 @@
 layout: doc
 title: "5.1.2 Scenario Planning"
 status: active
+objective: "Show how participants stress-test long-range Compass bearings against plausible futures by combining Three Horizons scanning with a live fitness-landscape radar and pre-committed falsification triggers."
+introduces:
+  - "Fitness-Landscape Radar"
+  - "Horizon Radar Signals"
+out_of_scope:
+  - "Standing cooperative policy rules and swarm telemetry governance (covered in 5.1.3)."
+  - "Macroeconomic transition funding pots or monetary system integration (covered in 5.1.4 and 5.2.3)."
+exit_tests:
+  - "Wires Pierre Wack's scenario discipline and Bill Sharpe's Three Horizons (H1, H2, H3) onto BUMPONOMICS® Compass bearings."
+  - "Maps four distinct Horizon Radar Signals to concrete strategic adjustments without treating forecasts as rigid predictions."
+  - "Frames every long-range bearing as a falsifiable strategic hypothesis (Popper) protected against confirmation bias by pre-committed falsification triggers."
 ---
 
 <BumpsIcon name="compass" eyebrow="Part V · Theory Into Practice" />

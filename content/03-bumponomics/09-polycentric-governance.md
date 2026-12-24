@@ -1,6 +1,19 @@
 ---
 layout: doc
 title: "4.3.4 Ways of Organising"
+objective: "Define problem-bound Swarms, the Viable Economic and Environmental Model (VEM), relational power mapping via WHO'S R-ARSED, and polycentric coordination across Five Ways of Organising."
+introduces:
+  - "Swarms"
+  - "Viable Economic and Environmental Model (VEM)"
+  - "WHO'S R-ARSED"
+  - "Five Ways of Organising"
+out_of_scope:
+  - "Repeated-game and infinite-game incentive mechanics sustaining trust over time, covered in Chapter 4.3.5."
+  - "Scaling coordination across millions via Large Living Networks, covered in Chapter 4.7.1."
+exit_tests:
+  - "Contrasts static org charts and organisation-centric VSM against emergent Swarms and host-environment viability under VEM with worker-protection guardrails."
+  - "Maps relational power through WHO'S R-ARSED across four group positions (Weaponising, Hindering, Orchestrating, Suffering/Solving) and six strategic responses (Revolve, Absolve, Resolve, Solve, Evolve, Dissolve)."
+  - "Explains how participants shift across Five Ways of Organising inside polycentric governance backed by auditable blocking guardrails, graduated sanctions, and bounded trustees."
 ---
 
 <BumpsIcon name="participant" eyebrow="Part IV · Participants" />

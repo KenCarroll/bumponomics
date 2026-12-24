@@ -1,6 +1,14 @@
 ---
 layout: doc
 title: "6.3.1 Teams"
+objective: "Show how operational teams use Proof-of-Problem intake, blame-free falsifiable SPARRING, and DEBASE across handoffs to eliminate rework and status-meeting drag."
+introduces: []
+out_of_scope:
+  - "Replacing specific agile or waterfall delivery tools covered in Chapter 6.3.5"
+  - "Enterprise-wide corporate restructuring or sector-level standards coalitions"
+exit_tests:
+  - "Requires corroborated 4D Proof-of-Problem before committing team sprint capacity and upfront falsification criteria paired with psychological safety"
+  - "Walks through an illustrative twelve-person team scenario where WHO'S R-ARSED exposes ad-hoc sales promises driving rework and a reversible three-week intake gate cuts drag"
 ---
 
 <BumpsIcon name="collaborate" eyebrow="Part VI · Meso Applications" />

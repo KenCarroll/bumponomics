@@ -1,6 +1,14 @@
 ---
 layout: doc
 title: "6.2.1 Personal Life"
+objective: "Show how individuals apply 4Ds, a personal Compass, lightweight SPARRING, and full TRADE-OFFS to everyday decisions without software or self-help coaching."
+introduces: []
+out_of_scope:
+  - "Assigning personal productivity worksheets, timed exercises, or prescriptive lifestyle rules"
+  - "Multi-party household negotiation or workplace career strategy"
+exit_tests:
+  - "Distinguishes ordinary daily Discomfort from compounding Disadvantage, Dysfunction, or Demise to protect finite cognitive bandwidth"
+  - "Shows how a personal Compass and five-input TRADE-OFFS (Time, Resources, Attention, Direction, Energy) prevent symptom-patching purchases from draining long-term State-of-Being"
 ---
 
 <BumpsIcon name="participant" eyebrow="Part VI · Micro Applications" />

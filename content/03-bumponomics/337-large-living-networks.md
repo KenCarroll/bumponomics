@@ -2,6 +2,18 @@
 layout: doc
 title: "4.7.1 Large Living Networks"
 status: active
+objective: "Define Large Living Networks as biosphere-inspired Problem Transformers uniting structural, referential, and normative information to scale coordination beyond Dunbar's number and outperform standalone LLMs."
+introduces:
+  - "Large Living Networks"
+  - "Problem Transformers"
+  - "Stigmergic Coordination"
+out_of_scope:
+  - "Two-way operational bridging between silicon LLMs and Large Living Networks, covered in Chapter 4.7.2."
+  - "Strategic governance and economic policy for human sovereignty in an AI economy, covered in Chapter 5.2.2."
+exit_tests:
+  - "Explains why standalone LLMs stay confined to structural signal patterns while Large Living Networks unite structural, referential, and normative living information."
+  - "Details the three scaling mechanisms: stigmergic coordination across Swarms, directed graphs of progress and prediction, and real-time swarm telemetry with preserved dissent."
+  - "Specifies the three health guardrails keeping living networks adaptive: problem-bound membership, forgiving reciprocity with clean exit, and human sovereignty over automation."
 ---
 
 <BumpsIcon name="collaborate" eyebrow="Part IV · Living and Artificial Intelligence" />

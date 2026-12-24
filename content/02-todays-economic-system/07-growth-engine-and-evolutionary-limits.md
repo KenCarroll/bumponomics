@@ -1,6 +1,21 @@
 ---
 layout: doc
 title: "2.2.6 The Growth Engine"
+objective: "Explain the three structural evolutionary pressures — diminishing returns, host-environment overshoot, and sensory blindness — that eventually force dominant economic operating systems to yield to more adaptive rivals."
+introduces:
+  - "diminishing marginal returns to complexity (Tainter)"
+  - "operating curve lifecycle and Curve Jump"
+  - "host-environment overshoot (Meadows and Catton)"
+  - "Maximum Power Principle (Lotka and Odum)"
+  - "evolutionary succession"
+out_of_scope:
+  - "Catalogue of specific micro, meso, and macro emergent market distortions (Chapter 2.2.7)"
+  - "Historical audit of economic schools and national turnarounds (Chapters 2.3.1–2.3.3)"
+  - "Part IV framework vocabulary"
+exit_tests:
+  - "Details all three evolutionary pressures: diminishing marginal returns (Tainter, 1988), host-environment overshoot (Meadows et al., 1972; Catton, 1980; Lotka, 1922; Odum, 1971), and sensory blindness"
+  - "Defines the operating lifecycle (Form, Survive, Thrive, Metamorphose / Curve Jump, Demise, Die) and explains why curve jumping is required before demise"
+  - "Frames evolutionary succession around superior sensing, learning, and host-environment enrichment rather than moral outrage"
 ---
 
 # 2.2.6 The Growth Engine

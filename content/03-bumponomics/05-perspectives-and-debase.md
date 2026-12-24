@@ -1,6 +1,17 @@
 ---
 layout: doc
 title: "4.3.3 Sensemaking"
+objective: "Establish why participants facing the same situation hold genuinely different perspectives and introduce DEBASE as a calm discipline for building mutual understanding."
+introduces:
+  - "DEBASE"
+  - "Divergent Perspectives"
+out_of_scope:
+  - "Group organising structures and relational power mapping, covered in Chapter 4.3.4."
+  - "Formal multi-party problem corroboration rules, covered in Chapter 4.4.3."
+exit_tests:
+  - "Explains how comparing divergent perspectives surfaces corroborated shared reality, hidden asymmetries, and unseen blind spots alongside the 5W+H inquiry."
+  - "Defines DEBASE as Detaching from one's own base and Exploring a 360-degree spin around other participants' Behaviours, Attitudes, Senses, and Experiences and Expectations."
+  - "Lists the practical guardrails distinguishing mutual understanding from forced agreement or unanimous consensus."
 ---
 
 <BumpsIcon name="participant" eyebrow="Part IV · Participants" />
@@ -42,7 +53,7 @@ Standing around a shared problem immediately invites the full **`5W+H`** inquiry
 When participants see the same situation differently, **DEBASE** offers a calm discipline — **D**etaching from your own base and **E**xploring the full terrain to understand the human **BASE** of the other people involved:
 
 * **D — Detach:** Step off your own base and assumptions, recognising your view is only one lens — the developmental leap psychologist **Robert Kegan** (*In Over Our Heads*, 1994) identified as essential for navigating modern complexity without being trapped inside a single perspective.
-* **E — Explore:** Do a **360-degree spin** around the situation, the bump, and the wider **BUMPSCAPE™** — moving around to explore the other participants' **BASE** factors from every angle:
+* **E — Explore:** Do a **360-degree spin** around the situation, the bump, and the wider problem landscape — moving around to explore the other participants' **BASE** factors from every angle:
 * **B — Behaviours:** Observe what the other person actually does, not only what they say.
 * **A — Attitudes:** Notice what they think, believe, feel, and value.
 * **S — Senses:** Recognise how they physically sense and process the world (including real sensory or processing differences).

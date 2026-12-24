@@ -1,6 +1,19 @@
 ---
 layout: doc
 title: "4.2.1 Situations"
+objective: "Show how participants bound overwhelming reality cleanly by separating Spaces, unfolding Situations shaped by Trends and Events, and concrete Parts."
+introduces:
+  - "Spaces"
+  - "Situations"
+  - "Parts"
+  - "Trends and Events"
+out_of_scope:
+  - "Cross-scale nesting and matching Space size from local to global, covered in Chapter 4.2.2."
+  - "Accumulated human-made artefacts crowding out living variety, covered in Chapter 4.2.3."
+exit_tests:
+  - "Defines Spaces as observer-drawn boundaries providing separation of concerns and a marketplace of progress."
+  - "Explains how Situations unfold over time under the push and pull of external Trends and sudden Events."
+  - "Shows how identifying concrete Parts pairs reductionist analysis with holistic synthesis to keep diagnosis grounded."
 ---
 
 <BumpsIcon name="space" eyebrow="Part IV · Places" />
@@ -38,7 +51,7 @@ Problems do not fall out of the sky; they emerge out of real **Situations** when
 Inside every Situation sit real **Parts** — human-made tools, rules, buildings, software, contracts, supply chains, or living ecological elements — interacting through internal and external **Dynamics**. Just as removing a part from a human-made system immediately reveals what problem that part was answering (Chapter 2.2.1), identifying the concrete Parts inside a Situation stops debate from drifting into vague abstractions.
 
 ### Analysis and Synthesis: Two Sides of the Same Coin
-Systems thinker **Russell L. Ackoff** observed that modern institutions overwhelmingly default to **reductionism and analysis** — taking problems apart into isolated pieces to see *how* each piece works, while losing sight of the larger whole (**synthesis and holism**) that explains *why* the breakdown keeps recurring. **BUMPS®** thinking deliberately pairs both sides of the coin: examining concrete **Parts** through analysis while holding the surrounding **Space**, **Situation**, and wider **BUMPSCAPE™** in view through synthesis.
+Systems thinker **Russell L. Ackoff** observed that modern institutions overwhelmingly default to **reductionism and analysis** — taking problems apart into isolated pieces to see *how* each piece works, while losing sight of the larger whole (**synthesis and holism**) that explains *why* the breakdown keeps recurring. **BUMPS®** thinking deliberately pairs both sides of the coin: examining concrete **Parts** through analysis while holding the surrounding **Space**, **Situation**, and wider problem landscape in view through synthesis.
 
 Yet no Space or Situation stands completely alone — every household sits inside a neighbourhood, every firm inside a sector, and every sector inside a watershed. **[4.2.2 Local to Global](./03-holons-and-nested-scales.md)** addresses how Places connect across scales.
 

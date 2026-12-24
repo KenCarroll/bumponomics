@@ -2,6 +2,18 @@
 layout: doc
 title: "4.7.2 Bridging AI and Large Living Networks"
 status: active
+objective: "Contrast second-hand Statistical Intelligence archives against first-hand living network sensing and define the asymmetric BUMPS® bridge that places LLMs inside LLNs."
+introduces:
+  - "Statistical Intelligence (SI)"
+  - "Asymmetric BUMPS Bridge"
+  - "LLMs Inside LLNs"
+out_of_scope:
+  - "Internal mechanics of Large Living Networks and stigmergic Swarm scaling, covered in Chapter 4.7.1."
+  - "Broader societal transition choices for AI governance, covered in Chapter 5.2.2."
+exit_tests:
+  - "Contrasts LLMs as second-hand Statistical Intelligence trained on past human works against LLNs sensing full-bandwidth biosphere and geosphere reality first-hand."
+  - "Defines both directions of the asymmetric bridge: archive speed and bounded LUMPS execution from AI to the LLN, paired with fresh corroborated 4D reality and Compass guardrails from the LLN to AI."
+  - "Explains why living Human Intelligence retains sole sovereignty over Proof-of-Situation, values, and final attestations to prevent synthetic drift and model collapse."
 ---
 
 <BumpsIcon name="hiAiChat" eyebrow="Part IV · Living and Artificial Intelligence" />

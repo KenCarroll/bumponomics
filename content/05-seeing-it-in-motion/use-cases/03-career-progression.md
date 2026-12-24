@@ -2,6 +2,14 @@
 layout: doc
 title: "6.2.3 Career Progression"
 status: active
+objective: "Reframe career navigation from static credential ladders to reading organisational BUMPSCAPES™, weighing full TRADE-OFFS, and positioning behind a deep AI Problem Moat."
+introduces: []
+out_of_scope:
+  - "CV writing tips, interview coaching, or rigid five-year career plans"
+  - "Internal team sprint rituals or enterprise-wide organisational design"
+exit_tests:
+  - "Connects lasting career value to corroborated 4D problems via organisational BUMPSCAPES™, personal Compass boundaries, and full five-input TRADE-OFFS"
+  - "Contrasts exposed work behind a shallow AI moat with durable work behind a deep AI Problem Moat requiring DEBASE, live SPARRING, and WHO'S R-ARSED judgement beyond Statistical Intelligence"
 ---
 
 <BumpsIcon name="compass" eyebrow="Part VI · Micro Applications" />

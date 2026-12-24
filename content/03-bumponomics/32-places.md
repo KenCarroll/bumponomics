@@ -1,6 +1,15 @@
 ---
 layout: doc
 title: "4.2 Places"
+objective: "Frame Places as the first irreducible condition of progress by uniting physical Geosphere limits with observer-drawn logical Spaces."
+introduces: []
+out_of_scope:
+  - "Detailed definitions of Situations, nested scales, and the Technosphere, which are developed in Chapters 4.2.1 through 4.2.3."
+  - "Participant agency, sensemaking, and organising mechanics, which belong to Branch 4.3."
+exit_tests:
+  - "Distinguishes the physical Geosphere from logical Spaces as the two realities combined under Places."
+  - "Summarises the physical laws (thermodynamics, biological ageing, finite biophysical boundaries) and human constraints (bounded bandwidth, local knowledge, accumulated layers) governing every place."
+  - "Maps the three recurring place-based breakdowns to Subchapters 4.2.1, 4.2.2, and 4.2.3."
 ---
 
 <BumpsIcon name="space" eyebrow="Part IV · Places" />

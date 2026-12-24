@@ -1,6 +1,17 @@
 ---
 layout: doc
 title: "5.2.1 GIVE Over GDP"
+objective: "Present GIVE (Gross Increased Variety of Environment) as a distributed viability check across Micro, Meso, and Macro scales that respects hard biophysical caps and catches progress traps before lock-in."
+introduces:
+  - "GIVE Viability Guardrails"
+  - "Progress Trap Interception"
+out_of_scope:
+  - "AI governance guardrails and Human-Only Sanctuaries (covered in 5.2.2)."
+  - "Capital markets, pensions, and transition funding pots (covered in 5.2.3)."
+exit_tests:
+  - "Contrasts GDP and macro-only dashboards (HDI, GPI, Doughnut Economics) with GIVE as a distributed Micro-Meso-Macro viability check grounded in Ashby's Law of Requisite Variety."
+  - "Defines three guardrails keeping GIVE honest: distributed Compasses, absolute biophysical caps (against Jevons Paradox), and physical boundary units (against Goodhart's Law)."
+  - "Shows how early +GIVE reviews intercept Ronald Wright's progress-trap cycle at Discomfort or Disadvantage before irreversible lock-in."
 ---
 
 <BumpsIcon name="give" eyebrow="Part V · +GIVE Viability" />

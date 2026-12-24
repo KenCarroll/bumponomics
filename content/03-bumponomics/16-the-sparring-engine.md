@@ -1,6 +1,18 @@
 ---
 layout: doc
 title: "4.5.1 The SPARRING Engine"
+objective: "Codify observed human self-correction into the six-step SPARRING loop with upfront falsification signals, Cynefin domain matching, and an honest stopping rule at negligible gains."
+introduces:
+  - "SPARRING"
+  - "OOSAWID"
+  - "Iterate until Negligible Gains"
+out_of_scope:
+  - "Multi-party TRADE-OFFS accounting across five inputs and four living outcomes, covered in Chapter 4.5.2."
+  - "Visualising SPARRING history across time layers, covered in Chapter 4.6.3."
+exit_tests:
+  - "Defines all six steps of SPARRING (Situations, Problems, Actions, Results via OOSAWID, Review, Iterate until Negligible Gains) and reveals how the book itself models micro and macro SPARRING."
+  - "Establishes the five guardrails: separating Actions from reusable Solutions, falsifiability with psychological safety, Cynefin domain matching, low-bandwidth defaults, and biosphere or structured-toolkit inspiration."
+  - "Explains why stopping failing Actions or Swarms at negligible gains releases finite energy while keeping unresolved Dysfunction visible for fresher probes."
 ---
 
 <BumpsIcon name="sparring" eyebrow="Part IV · Putting Them in Motion" />
@@ -66,7 +78,7 @@ Five practical rules prevent **SPARRING** from turning into busywork or blind op
 | **Complex / Wicked** | Parallel **safe-to-fail probes**; amplify what works, dampen what fails. | Reserve exploration budget so *ING* does not lock onto local optima. |
 | **Chaotic** | Immediate stabilising action (*act–sense–respond*). | Stabilise *Demise* first; run formal corroboration once bleeding stops. |
 
-4. **Low-Bandwidth Defaults and Deliberation Costs:** Stress shrinks working memory (Chapter 4.3.2), and deliberation itself carries a real opportunity cost (**Frédéric Bastiat**, 1850). Everyday Micro **SPARRING** stays lightweight with automatic sunset triggers. Full **DEBASE** and multi-party **TRADE-OFFS** are reserved for high-externality or structural rule-setting decisions — never routine market exchange.
+4. **Low-Bandwidth Defaults and Deliberation Costs:** Stress shrinks working memory (Chapter 4.3.2), and deliberation itself carries a real opportunity cost (**Frédéric Bastiat**, 1850). Everyday Micro **SPARRING** stays lightweight with automatic sunset triggers. Full **DEBASE** and multi-party cost accounting (Chapter 4.5.2) are reserved for high-externality or structural rule-setting decisions — never routine market exchange.
 5. **Drawing Creative Moves From the Biosphere and Structured Toolkits:** Rather than inventing every *Action* or *Evolve* move from scratch, participants can treat Earth's 4.2-billion-year **Biosphere** as a tested library of evolutionary progress routes — copying nature's proven patterns (**Biomimicry**, **Janine Benyus**, 1997) alongside structured reframing methods such as **TRIZ** (**Genrich Altshuller**, 1946) and **SCAMPER** (**Bob Eberle**, 1971, from **Alex Osborn**, 1953: *Substitute, Combine, Adapt, Modify, Put to another use, Eliminate, Reverse*).
 
 Yet every move inside a SPARRING loop spends finite energy and shifts real consequences across people and nature. **[4.5.2 TRADE-OFFS](./17-trade-offs.md)** introduces the multi-party ledger that makes those real costs visible before action is taken.

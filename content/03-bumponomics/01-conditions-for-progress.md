@@ -1,6 +1,17 @@
 ---
 layout: doc
 title: "4.1.2 A Theory of Progress"
+objective: "Define a falsifiable Theory of Progress as change with purpose and anchor it in the three-factor heuristic linking Places, Participants, and Problems."
+introduces:
+  - "Theory of Progress"
+  - "Conditions for Progress"
+out_of_scope:
+  - "Distinguishing progress from quantitative growth, which is covered in Chapter 4.1.3."
+  - "Detailed mechanics of each factor (Places, Participants, Problems) and their operating loops, covered in Chapters 4.2 through 4.5."
+exit_tests:
+  - "Distinguishes aimless change from purposeful Progress using the three core truths grounded in real problems, micro-to-macro flocking, and shared superordinate problems."
+  - "Presents Progress(±) = f(Places, Participants, Problems) as a testable heuristic carrying a positive or negative sign."
+  - "Demonstrates how removing any one of Places, Participants, or Problems causes the conditions for real progress to collapse."
 ---
 
 <BumpsIcon name="direction" eyebrow="Part IV · Setting Course" />
@@ -59,7 +70,7 @@ Before unpacking each factor of the heuristic one branch at a time, **[4.1.3 Pro
 
 <ShareableQuote
   label="Theory of Progress"
-  quote="Micro actions leading to Macro movements that produce a Gross Increased Variety of the operating environment (+GIVE) — increasing opportunities based on Mutually Assured Progress."
+  quote="Micro actions leading to Macro movements that produce a Gross Increased Variety of the operating environment (+GIVE) — expanding real opportunities for shared progress."
 />
 
 > [!IMPORTANT] Key Points

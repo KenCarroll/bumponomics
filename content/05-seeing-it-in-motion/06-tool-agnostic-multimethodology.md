@@ -2,6 +2,16 @@
 layout: doc
 title: "6.5.2 Tool-Agnostic Multimethodology"
 status: active
+objective: "Position BUMPS® and SPARRING as a tool-agnostic operating layer that hosts diverse systems methodologies and injectable AI skills around corroborated problems under HI over AI governance."
+introduces:
+  - "tool-agnostic multimethodology"
+out_of_scope:
+  - "Replacing established systems methodologies (SE, SD, VSM, SSM, CSH, TRIZ) or blending them into an incoherent hybrid"
+  - "Granting autonomous decision authority to injected AI skills on the BUMPS Platform"
+exit_tests:
+  - "Explains how separating the corroborated Problem from the Method prevents cognitive loss (Jackson, 2019; 2024; 2025) and extends participant-led Action Research with upfront recoverability (Lewin, 1944; Checkland & Holwell, 1998)"
+  - "Maps five systemic perspectives (Mechanical, Interrelationships, Organismic, Purposeful, Societal/Emancipatory) and their specialist methodologies into SPARRING"
+  - "Specifies that injectable AI skills on the BUMPS Platform generate quarantined analytical drafts strictly governed by HI over AI human verification and attestation"
 ---
 
 <BumpsIcon name="playbook" eyebrow="Part VI · Cross-Scale Enablers" />

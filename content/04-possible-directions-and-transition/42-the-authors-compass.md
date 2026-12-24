@@ -1,6 +1,14 @@
 ---
 layout: doc
 title: "5.2 The Author's Compass"
+objective: "Declare the transition from the neutral Strategy engine of Branch 5.1 to the author's own explicit long-term Compass and its Macro trade-offs across Chapters 5.2.1 through 5.2.4."
+introduces: []
+out_of_scope:
+  - "Detailed exposition of GIVE, AI sovereignty guardrails, transition funding pots, or PESTEL societal shifts (covered in 5.2.1–5.2.4)."
+  - "General-purpose strategic machinery usable for alternative destinations (covered in 5.1)."
+exit_tests:
+  - "Explicitly separates the author's declared values and chosen direction from the neutral strategic instrument presented in Branch 5.1."
+  - "Links accurately to all four chapters of Branch 5.2 (5.2.1 through 5.2.4) with clear scope summaries."
 ---
 
 # 5.2 The Author's Compass

@@ -1,6 +1,18 @@
 ---
 layout: doc
 title: "4.2.2 Local to Global"
+objective: "Establish how nested Spaces match action to a problem's home scale using the same rules at every zoom level and decomposing HUMPS into BUMPS® and LUMPS."
+introduces:
+  - "Home Scale"
+  - "LUMPS"
+  - "HUMPS"
+out_of_scope:
+  - "Polycentric governance structures and relational power inside groups, covered in Chapter 4.3.4."
+  - "Visualising cross-scale problem landscapes, covered in Chapter 4.6.2."
+exit_tests:
+  - "Defines home scale and the four rules for connecting nested Spaces without central-control or local-isolation collisions."
+  - "Explains why upper layers operate on slower timescales to hold a stable Compass and boundary floor."
+  - "Distinguishes LUMPS (Micro), BUMPS® (Meso), and HUMPS (Macro) as consumable scales of problem decomposition."
 ---
 
 <BumpsIcon name="space" eyebrow="Part IV · Places" />

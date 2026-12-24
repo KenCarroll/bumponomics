@@ -1,6 +1,19 @@
 ---
 layout: doc
 title: "2.1 The Dominant Economic System"
+objective: "Diagnose today's GDP-driven economic engine across its regional variants and SWOT profile to show why it cannot self-correct when it damages living reality."
+introduces:
+  - "Gross Domestic Product (GDP) volume engine"
+  - "varieties of capitalism (Hall, Soskice, Milanovic)"
+  - "dominant system SWOT profile"
+out_of_scope:
+  - "Component-by-component breakdown of boundaries, participants, and solution buffers (Chapters 2.2.1–2.2.7)"
+  - "Historical comparison of economic schools and revolutions (Chapters 2.3.1–2.3.3)"
+  - "Part IV framework vocabulary or prescriptive policy reform"
+exit_tests:
+  - "Distinguishes four regional varieties of capitalism while showing they share an underlying GDP and capital-accumulation engine"
+  - "Presents balanced Strengths, Weaknesses, Opportunities, and Threats without villains-versus-victims caricature"
+  - "Explains why counting repair, burnout, and defensive spending as GDP prevents internal self-correction"
 ---
 
 # 2.1 The Dominant Economic System

@@ -2,6 +2,14 @@
 layout: doc
 title: "Part III — What's Our Strategy?"
 status: active
+objective: "Frame Part III as the strategic synthesis bridge between Parts I–II analysis and Part IV framework design, using zero specialist jargon."
+introduces: []
+out_of_scope:
+  - "Repeating the detailed Micro, Meso, and Macro analysis already established in Parts I and II."
+  - "Introducing Part IV framework vocabulary or formal model mechanics."
+exit_tests:
+  - "Contrasts Parts I–II analysis with Part III synthesis while maintaining zero specialist jargon."
+  - "Maps all six Part III chapters (3.1 through 3.6) from strategy fundamentals to the Viable Economic Model design brief."
 ---
 
 <BumpsIcon name="direction" eyebrow="Part III · What's Our Strategy?" />

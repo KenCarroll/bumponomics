@@ -1,6 +1,16 @@
 ---
 layout: doc
 title: "4.4.4 Forming Problems"
+objective: "Define nine dimensions across three triads for grounding, bounding, and naming corroborated problems cleanly without triggering blame, polarisation, or premature solution lock-in."
+introduces:
+  - "Nine Dimensions of Problem Formation"
+out_of_scope:
+  - "Measuring structural size, coupling, and divergence inside formed problems, covered in Chapter 4.4.5."
+  - "Dynamic trajectories, lock-in basins, and tipping points over time, covered in Chapter 4.4.6."
+exit_tests:
+  - "Organises all nine dimensions of problem formation into Grounding Reality, Shaping the Boundary, and Navigating Social Tension."
+  - "Explains how biased naming or solution-smuggling closes off cheaper Dissolve or Evolve moves and drives polarisation."
+  - "Establishes that problem formation is always provisional and revised through SPARRING as complex adaptive BUMPS® morph."
 ---
 
 <BumpsIcon name="problem" eyebrow="Part IV · Problems" />
@@ -43,11 +53,11 @@ When a problem is named with blame (*"lazy staff"* or *"selfish residents"*), pe
 
 When a problem is formed cleanly — grounded in shared experience, bounded provisionally, named without bias, and held on common ground — even people who disagree on politics or ideology can inspect the same reality and begin testing real moves.
 
-Crucially, forming a problem never means **locking it down**. Because real **BUMPS®** (*Big UnTransformed Meaningful Problematic Situations™*) are complex adaptive constellations of interacting **4D** problems, they shift and morph the moment you engage them. Clean formation simply gives participants a live starting point — which **SPARRING** then tests, learns from, and reshapes in motion.
+Crucially, forming a problem never means **locking it down**. Because real **BUMPS®** (*Big UnTransformed Meaningful Problematic Situations™*) are complex adaptive constellations of interacting **4D** problems, they shift and morph the moment you engage them. Clean formation simply gives participants a live starting point — which iterative action and review (Chapter 4.5.1) then tests, learns from, and reshapes in motion.
 
 Yet even cleanly formed problems with identical severity behave completely differently depending on how tangled they are underneath. That brings us to **[4.4.5 Problem Complexity](./345-problem-complexity.md)**.
 
 > [!IMPORTANT] Key Points
 > - How a problem is framed and named shapes every move that follows (**Tversky & Kahneman**, 1981).
 > - Clean problem formation balances nine dimensions across three triads: **Grounding Reality** (*Experience, Circumstance, Concern*), **Shaping the Boundary** (*Framing, Naming, Containing*), and **Navigating Social Tension** (*Blaming, Polarisation, Common Ground*).
-> - Problem formation is **provisional, never a rigid lock-down**: complex adaptive **BUMPS®** morph as you engage them, and **SPARRING** continuously revises the boundary as real feedback arrives.
+> - Problem formation is **provisional, never a rigid lock-down**: complex adaptive **BUMPS®** morph as you engage them, and continuous action-and-review loops revise the boundary as real feedback arrives.

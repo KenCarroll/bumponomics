@@ -1,6 +1,15 @@
 ---
 layout: doc
 title: "4.6 Visualising Problems"
+objective: "Separate visual translation from the standalone analytical model of Chapters 4.2 through 4.5 and map the three progressive visual zooms."
+introduces: []
+out_of_scope:
+  - "Detailed visual anatomy of a single bump, spatial landscapes, and historical strata, covered in Chapters 4.6.1 through 4.6.3."
+  - "Core analytical mechanics of Places, Participants, Problems, SPARRING, and TRADE-OFFS, which stand independently in Chapters 4.2 through 4.5."
+exit_tests:
+  - "Establishes that the underlying BUMPONOMICS® model works independently on paper or in dialogue before being translated into the visual domain."
+  - "Explains why shared visual geometry helps finite human working memory coordinate faster around complex terrain."
+  - "Maps the three progressive zooms (The Visual Bump, BUMPSCAPES™, and Bumpstrata™) to Subchapters 4.6.1, 4.6.2, and 4.6.3."
 ---
 
 <BumpsIcon name="bumpscape" eyebrow="Part IV · Visualising Problems" />

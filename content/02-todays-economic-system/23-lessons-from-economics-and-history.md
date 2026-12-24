@@ -1,6 +1,14 @@
 ---
 layout: doc
 title: "2.3 Lessons from Economics and History"
+objective: "Introduce the three historical lenses — economic schools, technological revolutions, and national turnarounds — used to audit what humanity has already tried."
+introduces: []
+out_of_scope:
+  - "Individual school audits, revolution timelines, or national turnaround cases (Chapters 2.3.1–2.3.3)"
+  - "Part III strategy synthesis and Part IV framework vocabulary"
+exit_tests:
+  - "Links directly to Chapters 2.3.1, 2.3.2, and 2.3.3 as complementary historical lenses"
+  - "Connects the anatomical diagnosis of Chapters 2.1–2.2.7 to the upcoming transition into Part III"
 ---
 
 # 2.3 Lessons from Economics and History

@@ -1,6 +1,15 @@
 ---
 layout: doc
 title: "4.5 Putting Them in Motion"
+objective: "Open the adaptive interaction function f(...) by grounding falsifiable action, treating standalone solutions as a strategic option of last resort, and framing triple-loop learning."
+introduces: []
+out_of_scope:
+  - "Detailed six-step SPARRING mechanics and Cynefin guardrails, covered in Chapter 4.5.1."
+  - "Detailed nine-pillar TRADE-OFFS ledger and four accounting boundaries, covered in Chapter 4.5.2."
+exit_tests:
+  - "Contrasts brittle master plans and automatic solutionism against falsifiable moves and cleaner upstream options such as Evolve, Dissolve, or Absolve."
+  - "Distinguishes single-loop, double-loop, and triple-loop learning across adaptive action and host-environment alignment."
+  - "Maps the two operational traps of endless planning and hidden externalised bills to Subchapters 4.5.1 and 4.5.2."
 ---
 
 <BumpsIcon name="sparring" eyebrow="Part IV · Putting Them in Motion" />

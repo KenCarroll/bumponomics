@@ -2,6 +2,17 @@
 layout: doc
 title: "3.2 Taking Stock: What Parts I and II Tell Us"
 status: active
+objective: "Synthesise the Parts I–II diagnosis into direct answers to the six strategy questions and define explicit Out of Bounds and Anti-Direction limits."
+introduces:
+  - "Four-Point Economic Diagnosis"
+  - "Navigable Channel"
+out_of_scope:
+  - "Forecasting multiple future horizons or modelling cross-scale and intergenerational costs (handled in Chapter 3.3)."
+  - "Prescribing a single uniform national destination or introducing Part IV framework vocabulary."
+exit_tests:
+  - "Distils Parts I and II into four root realities: colliding scales, volume blindness, stacked legacy complexity, and stalled policy patching."
+  - "Answers all six strategy questions (Who, Why, Where, When, What, How) for today's economic situation."
+  - "Separates explicit Out of Bounds limits from Anti-Direction red lines to define an open Navigable Channel."
 ---
 
 <BumpsIcon name="direction" eyebrow="Part III · What's Our Strategy?" />

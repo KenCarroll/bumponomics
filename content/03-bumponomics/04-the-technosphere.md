@@ -1,6 +1,18 @@
 ---
 layout: doc
 title: "4.2.3 The Technosphere"
+objective: "Distinguish accumulated non-biological complexity from self-adapting living variety and explain why static solutions become tomorrow's liabilities."
+introduces:
+  - "Technosphere"
+  - "Non-Biological Proliferation vs. Living Variety"
+  - "Evolve Rather Than Solve"
+out_of_scope:
+  - "Historical stacking of leftover solutions across time, which is visualised through Bumpstrata™ in Chapter 4.6.3."
+  - "Detailed architecture of Large Living Networks and AI bridging, covered in Chapters 4.7.1 and 4.7.2."
+exit_tests:
+  - "Contrasts non-biological proliferation in the technosphere against self-healing, co-evolving living variety in the biosphere."
+  - "Explains why static solutions and rigid human-built systems drain ongoing energy and become tomorrow's liabilities."
+  - "Shows how technology-mediated interfaces risk severing felt belonging to Earth and why evolving rather than solving underpins Mutually Assured Progress."
 ---
 
 <BumpsIcon name="space" eyebrow="Part IV · Places" />
@@ -45,13 +57,13 @@ Piling up non-biological clutter while eroding living ecosystems is not genuine 
 
 ## Today's Solutions Are Tomorrow's Liabilities
 
-Every static fix carries a hidden shelf life. As **Peter Senge** (*The Fifth Discipline*, 1990) observed, *"today's problems come from yesterday's 'solutions.'"* Because thermodynamics never pauses and underlying conditions keep shifting (**Bumpstrata™**, Chapter 4.6.3), yesterday's solutions and engineered systems quickly turn into **tomorrow's liabilities** — demanding ongoing **Time, Energy, and Resources** just to stay upright and relevant (**Joseph Tainter**, *The Collapse of Complex Societies*, 1988).
+Every static fix carries a hidden shelf life. As **Peter Senge** (*The Fifth Discipline*, 1990) observed, *"today's problems come from yesterday's 'solutions.'"* Because thermodynamics never pauses and underlying conditions keep shifting (leaving stacked layers of legacy solutions examined in Chapter 4.6.3), yesterday's solutions and engineered systems quickly turn into **tomorrow's liabilities** — demanding ongoing **Time, Energy, and Resources** just to stay upright and relevant (**Joseph Tainter**, *The Collapse of Complex Societies*, 1988).
 
 Despite looking like progress, rigid accumulated structures act like balls and chains. They impose an illusion of certainty and predictability onto an inherently uncertain world (**Nassim Nicholas Taleb**, *Antifragile*, 2012). Like wild plants pushing up through concrete, living reality constantly presses against artificial structures that block adaptation — until the brittle foundation cracks and everything built upon it collapses like a stack of bricks.
 
-This reveals a deeper distinction: **"systems" are human constructs** (**Peter Checkland**, 1981). Living nature operates as **Large Living Networks (LLNs)** (**Fritjof Capra**, 1996) — dynamic patterns that look temporarily stable yet continuously grow and re-form far from equilibrium (**Ilya Prigogine & Isabelle Stengers**, 1984).
+This reveals a deeper distinction: **"systems" are human constructs** (**Peter Checkland**, 1981). Living nature operates as **living adaptive networks** (**Fritjof Capra**, 1996; explored in depth in Chapter 4.7.1) — dynamic patterns that look temporarily stable yet continuously grow and re-form far from equilibrium (**Ilya Prigogine & Isabelle Stengers**, 1984).
 
-Because living networks adapt through encounters with their environment and errors (**Karl Popper**, 1999), **networks thinking** and **problems thinking** point to a sharper strategy: **evolve rather than solve** (**James P. Carse**, 1986) — an essential precondition for **Mutually Assured Progress (MAP)** (Chapter 4.3.5).
+Because living networks adapt through encounters with their environment and errors (**Karl Popper**, 1999), **networks thinking** and **problems thinking** point to a sharper strategy: **evolve rather than solve** (**James P. Carse**, 1986) — an essential precondition for shared, durable progress (Chapter 4.3.5).
 
 ---
 
@@ -65,10 +77,10 @@ With **Factor 1 — Places** (`Situations`, `Local to Global`, and `The Technosp
 
 <ShareableQuote
   label="The Technosphere"
-  quote="Today's solutions and systems are tomorrow's liabilities — shifting from rigid systems to evolving Large Living Networks is a precondition for Mutually Assured Progress."
+  quote="Today's solutions and systems are tomorrow's liabilities — shifting from rigid systems to evolving living networks is a precondition for durable shared progress."
 />
 
 > [!IMPORTANT] Key Points
 > - Today's physical **Geosphere** and logical **Spaces** are saturated by the **technosphere** (**Haff**, 2013) — human-made solutions, products, and infrastructure whose mass now exceeds all living biomass (**Elhacham et al.**, 2020).
 > - **Today's solutions are tomorrow's liabilities** (**Senge**, 1990; **Tainter**, 1988): rigid artificial systems drain ongoing energy and collapse like a stack of bricks when living networks push back.
-> - Because life operates as **Large Living Networks** rather than fixed human-built systems, **networks thinking** and **problems thinking** favour a strategy to **evolve rather than solve** — a precondition for **MAP**.
+> - Because life operates as evolving living networks rather than fixed human-built systems, **networks thinking** and **problems thinking** favour a strategy to **evolve rather than solve**.

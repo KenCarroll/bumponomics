@@ -1,6 +1,14 @@
 ---
 layout: doc
 title: "6.3.4 Industries and Sectors"
+objective: "Show how competing firms use shared sector BUMPSCAPES™, shared-floor coalitions, and supply-chain TRADE-OFFS to coopete on systemic breakdowns without eroding market competition."
+introduces: []
+out_of_scope:
+  - "Exposing proprietary trade secrets or enabling anti-competitive price collusion"
+  - "Internal single-company reorganisations or municipal governance"
+exit_tests:
+  - "Explains how privacy-preserving sector Spaces let rivals, suppliers, buyers, insurers, and standards bodies corroborate shared Dysfunction without revealing trade secrets"
+  - "Shows how shared-floor coalitions, joint quality Boundaries, and supply-chain TRADE-OFFS dissolve race-to-the-bottom traps and surface upstream ecological or single-point dependencies"
 ---
 
 <BumpsIcon name="space" eyebrow="Part VI · Meso Applications" />

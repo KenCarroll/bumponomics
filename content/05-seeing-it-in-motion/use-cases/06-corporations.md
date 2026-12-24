@@ -2,6 +2,14 @@
 layout: doc
 title: "6.3.3 Corporations"
 status: active
+objective: "Explain how large enterprises close boardroom-to-frontline sensory distance through Bumpstrata™ audits, draining artificial Problem Moats, and Continuous Transformation."
+introduces: []
+out_of_scope:
+  - "Removing legitimate legal, safety, IP, or fiduciary sign-off boundaries"
+  - "Cross-company sector standards coalitions or national regulatory reform"
+exit_tests:
+  - "Shows how enterprise BUMPSCAPES™, Bumpstrata™ audits, and draining role-based Problem Moats unlock an internal Marketplace of Problems and bounded cross-functional Swarms"
+  - "Connects problem-based organising to resilience by nature (Ashby), Micro/Meso/Macro agility, Continuous Transformation over big-bang restructures (Kotter), Failure Demand (Seddon), and eliminating pointless busywork (Graeber)"
 ---
 
 <BumpsIcon name="bumpstrata" eyebrow="Part VI · Meso Applications" />

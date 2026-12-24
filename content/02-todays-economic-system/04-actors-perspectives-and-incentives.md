@@ -1,6 +1,17 @@
 ---
 layout: doc
 title: "2.2.2 Participants"
+objective: "Show why rational participants across Micro, Meso, and Macro layers collide under conflicting yardsticks and why their differing lived perspectives serve as vital economic signals."
+introduces:
+  - "conflicting cross-layer yardsticks"
+  - "differing lived perspectives as economic signals"
+out_of_scope:
+  - "System boundary theory and Markov blankets (Chapter 2.2.1)"
+  - "Productisation churn and solution buffers (Chapter 2.2.3)"
+  - "Part IV framework vocabulary"
+exit_tests:
+  - "Separately profiles Micro households, Meso organisations (enterprises, capital allocators, civic institutions), and Macro actors (nation-states, biosphere, future generations)"
+  - "Identifies the three diagnostic signals produced by comparing aligned, diverging, and newly surfaced perspectives"
 ---
 
 # 2.2.2 Participants

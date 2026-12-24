@@ -1,6 +1,17 @@
 ---
 layout: doc
 title: "5.1.1 Strategy and Possible Directions"
+objective: "Establish that BUMPONOMICS® operates as a neutral Strategy engine usable across four distinct directions of travel, while explicitly separating the neutral instrument from the author's own chosen heading."
+introduces:
+  - "Neutral Strategy Engine"
+  - "Four Directions of Travel"
+out_of_scope:
+  - "Scenario stress-testing, standing policy rules, or economic-system integration stages (covered in 5.1.2–5.1.4)."
+  - "Advocating for a single mandatory national mission or unpacking the author's own Compass in detail (covered in 5.2)."
+exit_tests:
+  - "Demonstrates that the same BUMPS® strategic machinery applies across four distinct directions of travel from market optimisation to systemic regeneration."
+  - "Clarifies that BUMPONOMICS® sets hard biophysical ceilings and living viability floors without mandating one top-down mission."
+  - "Explicitly separates the general-purpose machinery of Branch 5.1 from the author's own Compass in Branch 5.2."
 ---
 
 <BumpsIcon name="direction" eyebrow="Part V · Theory Into Practice" />

@@ -1,6 +1,14 @@
 ---
 layout: doc
 title: "6.4.1 Local Government"
+objective: "Show how municipalities and regional authorities apply place-based BUMPSCAPES™, reversible civic SPARRING pilots, and transparent regional overrides with value-sharing to restore local adaptability."
+introduces: []
+out_of_scope:
+  - "National tax policy, macro monetary policy, or international trade treaties"
+  - "Imposing uniform central blueprints that erase local practical know-how (mētis)"
+exit_tests:
+  - "Matches civic Spaces to natural home scales (street, neighbourhood, river valley) to preserve local mētis (Scott, 1998) and separate widespread 4D Dysfunction from single-issue lobbying"
+  - "Explains how reversible civic SPARRING pilots protect municipal budgets and how nested regional Spaces resolve NIMBY deadlock via transparent overrides paired with local TRADE-OFFS value-sharing"
 ---
 
 <BumpsIcon name="holon" eyebrow="Part VI · Macro Applications" />

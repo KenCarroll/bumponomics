@@ -1,6 +1,20 @@
 ---
 layout: doc
 title: "2.2.4 Systems-of-Systems"
+objective: "Explain how standalone solutions layer over decades into nested holons and tightly coupled Systems-of-Systems that tame uncertainty yet accumulate brittle complexity without biological agency."
+introduces:
+  - "Systems-of-Systems (Maier)"
+  - "nested holons (Koestler)"
+  - "emergence, feedback loops, and tight coupling"
+  - "inanimate systems lacking biological agency"
+out_of_scope:
+  - "History of domain sciences and systems thinking methodologies (Chapter 2.2.5)"
+  - "Evolutionary growth limits and overshoot curves (Chapter 2.2.6)"
+  - "Part IV framework vocabulary"
+exit_tests:
+  - "Grounds holons in Koestler (1967) and independently managed Systems-of-Systems in Maier (1998)"
+  - "Illustrates emergence (Anderson, 1972), feedback loops (Meadows, 2008), and tight coupling/path dependence (Arthur, 1994; Perrow, 1984)"
+  - "Distinguishes inanimate technical stacks and AI emergence from living biological agency"
 ---
 
 # 2.2.4 Systems-of-Systems

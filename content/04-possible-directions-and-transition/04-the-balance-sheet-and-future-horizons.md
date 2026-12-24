@@ -1,6 +1,20 @@
 ---
 layout: doc
 title: "5.2.3 Future Horizons"
+objective: "Address the macroeconomic transition challenges of pensions, capital markets, worker security, public budgets, and credit creation through Three Funding Pots, the Marketplace of Problems, and a 4-Year Political Shield."
+introduces:
+  - "Three Funding Pots"
+  - "Marketplace of Problems"
+  - "Stewardship Revenue Bonds"
+  - "4-Year Political Shield"
+  - "Shared-Savings Funds"
+out_of_scope:
+  - "Broad Political, Social, Technological, Environmental, and Legal ripple effects across society (covered in 5.2.4)."
+  - "Reversible three-stage policy adoption across varieties of capitalism (covered in 5.1.4)."
+exit_tests:
+  - "Separates long-term retiree solvency from venture risk across Three Funding Pots (Core Stability, Transition Credit, and Problem-Solving Venture)."
+  - "Lists four explicit guardrails keeping the Marketplace of Problems honest, including Cobra-Effect early-action rewards and Polanyi's social boundary."
+  - "Addresses worker transition security, the 4-Year Political Shield (Shared-Savings Funds and Trial Budgets), and debt-deflation risks in central banking."
 ---
 
 # 5.2.3 Future Horizons

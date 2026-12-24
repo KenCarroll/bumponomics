@@ -1,6 +1,17 @@
 ---
 layout: doc
 title: "4.6.3 Problem Strata"
+objective: "Introduce Bumpstrata™ to visualise stacked historical layers of situations, problems, actions, and leftover solutions so institutions expose obsolete baggage and stop repeating dead ends."
+introduces:
+  - "Bumpstrata"
+  - "Problem Keyframes and Motion Vectors"
+out_of_scope:
+  - "Spatial mapping of connected live problems at a point in time, covered in Chapter 4.6.2."
+  - "Scaling living sensemaking networks across millions of participants, covered in Chapter 4.7.1."
+exit_tests:
+  - "Explains Bumpstrata™ through the MPEG analogy of vertical keyframes (I-Frames) and motion vectors showing how past solutions deform today's terrain."
+  - "Connects visible strata to revealing obsolete rules, preventing repeated failed reforms, and enabling human-scrutinised historical analysis."
+  - "Ties stacked legacy fixes back to why static solutions become tomorrow's liabilities unless living networks evolve."
 ---
 
 <BumpsIcon name="bumpscape" eyebrow="Part IV · Visualising Problems" />

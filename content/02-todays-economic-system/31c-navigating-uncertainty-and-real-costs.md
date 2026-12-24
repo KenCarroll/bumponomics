@@ -2,6 +2,18 @@
 layout: doc
 title: "3.3 Navigating Uncertainty and Real Costs"
 status: active
+objective: "Establish three plain-English disciplines for moving through shifting terrain: reading multiple horizons, accounting for real costs, and coordinating independent cohorts."
+introduces:
+  - "Three Horizons Navigation"
+  - "Cross-Scale and Intergenerational Cost Collisions"
+  - "Minimum Specification Coordination"
+out_of_scope:
+  - "Comparing competing strategic directions for society (handled in Chapter 3.4)."
+  - "Introducing Part IV framework vocabulary or quantitative pricing formulas."
+exit_tests:
+  - "Pairs Wack's (1985) scenario thinking with Sharpe's (2013) Three Horizons (H1, H2, H3) to explain why single-line forecasts fail."
+  - "Distinguishes cross-scale collisions, intergenerational costs (Stern, 2006), and unseen opportunity costs (Bastiat, 1850)."
+  - "Explains how independent cohorts coordinate without central micromanagement through Chapman's (2004) minimum specification and Reynolds's (1987) local rules."
 ---
 
 <BumpsIcon name="direction" eyebrow="Part III · What's Our Strategy?" />

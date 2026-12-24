@@ -1,6 +1,18 @@
 ---
 layout: doc
 title: "1.3 One Planet (Macro)"
+objective: "Map five interlocking macro breakdowns across society and the biosphere to show why none can be resolved cleanly inside a single departmental or national silo."
+introduces:
+  - "Macro layer (society and the living planet)"
+  - "five interlocking macro breakdowns"
+  - "Ackoff's mess (system of problems)"
+out_of_scope:
+  - "Detailed anatomy of GDP accounting and market incentives (Part II)"
+  - "Strategic redesign frameworks or Part IV framework vocabulary"
+exit_tests:
+  - "Presents all five interlocking breakdowns: ecological carrying-capacity breach, demographic decline, financialisation, cognitive automation, and global commons paralysis"
+  - "Attributes external claims to verifiable sources (Rockstrom et al. 2009 / Richardson et al. 2023, WHO 2019, UN 2024, Piketty 2014, IMF 2024, Olson 1965, Ackoff 1974)"
+  - "Connects Micro, Meso, and Macro collisions to the opening question of Part II"
 ---
 
 # 1.3 One Planet (Macro)

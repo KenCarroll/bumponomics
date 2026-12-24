@@ -1,6 +1,14 @@
 ---
 layout: doc
 title: "6.2.2 Family"
+objective: "Demonstrate how households use DEBASE, explicit multi-input TRADE-OFFS, and reversible SPARRING to surface invisible unpaid care and reduce chronic family resentment."
+introduces: []
+out_of_scope:
+  - "Forcing identical viewpoints across generations or prescribing rigid household chore templates"
+  - "Formal legal or public-sector social-care restructuring"
+exit_tests:
+  - "Explains how DEBASE lets family members across generations step off their own base to understand differing lived experiences, including when one person sees no problem"
+  - "Walks through an illustrative dual-income household scenario counting Time, Attention, Energy, and Fairness alongside money in a reversible two-week adjustment"
 ---
 
 <BumpsIcon name="social" eyebrow="Part VI · Micro Applications" />

@@ -1,6 +1,15 @@
 ---
 layout: doc
 title: "4.4 Problems"
+objective: "Frame Problems as the third irreducible condition of progress, diagnose society's fragmented problem-solving culture, and map the six problem subchapters."
+introduces: []
+out_of_scope:
+  - "Detailed definitions of the 4Ds, Proof-of-Problem, problem formation, complexity, and dynamics, covered in Chapters 4.4.1 through 4.4.6."
+  - "Visual representations of problems and landscapes, covered in Branch 4.6."
+exit_tests:
+  - "Establishes four foundational realities of problems, including why BUMPS® is plural and why problems transform rather than vanish."
+  - "Surveys the absence of a shared cross-domain problem-solving discipline across libraries, businesses, sustainability frameworks, universities, and schools."
+  - "Maps the six foundational problem-transformation questions to Subchapters 4.4.1 through 4.4.6."
 ---
 
 <BumpsIcon name="problem" eyebrow="Part IV · Problems" />

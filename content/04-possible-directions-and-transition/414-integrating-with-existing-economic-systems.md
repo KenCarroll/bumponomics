@@ -2,6 +2,18 @@
 layout: doc
 title: "5.1.4 Integrating With Existing Economic Systems"
 status: active
+objective: "Demonstrate how policymakers and institutions attach BUMPONOMICS® as a living sensing and steering overlay onto existing monetary systems across four varieties of capitalism through a reversible three-stage adoption path."
+introduces:
+  - "Three-Stage Policy Adoption"
+  - "Shadow Sensing"
+  - "Parallel Outcome Pilots"
+out_of_scope:
+  - "Replacing currency, abolishing markets, or designing pension funding pots in detail (covered in 5.2.3)."
+  - "Mapping cross-scale and intergenerational Macro trade-off dilemmas (covered in 5.1.5)."
+exit_tests:
+  - "Explains how BUMPONOMICS® attaches three lightweight mechanisms onto existing monetary flows without requiring day-one abolition of money or markets."
+  - "Identifies a tailored entry point offsetting the structural blind spot of each of four economic models (Liberal, Coordinated, State-Directed, and Emerging)."
+  - "Sequences policymaker adoption across three reversible stages from Shadow Sensing to Parallel Outcome Pilots to Adaptive Institutional Scaling."
 ---
 
 <BumpsIcon name="compass" eyebrow="Part V · Theory Into Practice" />

@@ -2,6 +2,20 @@
 layout: doc
 title: "2.2.5 Systems Thinking"
 status: active
+objective: "Trace how domain sciences, systems engineering, and systems thinking built the modern technosphere while showing why starting with 'the system' traps action inside institutional walls."
+introduces:
+  - "technosphere (Haff)"
+  - "domain sciences and systems engineering"
+  - "reductionist versus holistic thinking"
+  - "problems thinking"
+out_of_scope:
+  - "Detailed growth-engine dynamics and ecological overshoot (Chapter 2.2.6)"
+  - "Specific emergent market pathologies (Chapter 2.2.7)"
+  - "Part IV framework vocabulary"
+exit_tests:
+  - "Compares domain sciences, systems engineering, and systems thinking across strengths, achievements, and blind spots"
+  - "Cites key thinkers (Haff, Smuts, Ackoff, Bertalanffy, Forrester, Senge, Meadows, Checkland, Ulrich, Jackson) and Plsek's rock-versus-live-bird analogy"
+  - "Explains why framing breakdowns around existing institutional walls points towards tool-agnostic problems thinking"
 ---
 
 # 2.2.5 Systems Thinking

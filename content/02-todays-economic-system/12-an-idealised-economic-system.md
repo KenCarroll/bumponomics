@@ -1,6 +1,18 @@
 ---
 layout: doc
 title: "3.6 A Viable Economic Model"
+objective: "Translate the strategic conclusion into a Viable Economic Model (VEM) governed by fractal rules, macro stabilisers, and nine scale-free guiding principles."
+introduces:
+  - "Viable Economic Model (VEM)"
+  - "Fractal Economic Governance"
+  - "Nine Scale-Free Guiding Principles"
+out_of_scope:
+  - "Building the concrete operational framework that implements these nine principles (handled in Part IV)."
+  - "Introducing Part IV framework vocabulary or software implementation details."
+exit_tests:
+  - "Applies Ackoff's feasibility, viability, and rapid-learning constraints while explaining why fractal Micro–Meso–Macro rules still require macro stabilisers (Keynes, 1936)."
+  - "Frames systemic change as rewiring relationships and feedback loops (Meadows, 2008) rather than inventing a new species or spare planet."
+  - "Specifies all nine guiding principles with Statement, Rationale, and Implication, culminating in Popper's (1934) falsifiability requirement."
 ---
 
 <BumpsIcon name="direction" eyebrow="Part III · What's Our Strategy?" />

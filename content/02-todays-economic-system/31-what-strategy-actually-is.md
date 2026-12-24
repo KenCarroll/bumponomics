@@ -2,6 +2,19 @@
 layout: doc
 title: "3.1 What Strategy Actually Is"
 status: active
+objective: "Demystify strategy as a universal, scale-free synthesis process anchored in six plain human questions and a winding path bounded by explicit limits."
+introduces:
+  - "Six Plain Strategy Questions"
+  - "Scope Boundary (Out of Bounds)"
+  - "Anti-Direction Boundary"
+  - "Strategy as a Winding Path"
+out_of_scope:
+  - "Applying the six questions to Parts I and II economic evidence (handled in Chapter 3.2)."
+  - "Introducing Part IV framework vocabulary or formal scoring mechanisms."
+exit_tests:
+  - "Defines strategy through the six plain questions (Who, Why, Where, When, What, How) across Micro, Meso, and Macro scales."
+  - "Distinguishes honest diagnosis, emergent adaptation, Scope Boundaries, and Anti-Direction using Rumelt (2011), Porter (1996), Mintzberg (1994), and Lafley & Martin (2013)."
+  - "Illustrates why viable journeys tack along a winding path rather than follow a rigid straight-line plan."
 ---
 
 <BumpsIcon name="direction" eyebrow="Part III · What's Our Strategy?" />

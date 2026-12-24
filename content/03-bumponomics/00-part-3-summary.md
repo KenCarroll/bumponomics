@@ -1,6 +1,15 @@
 ---
 layout: doc
 title: "Part IV — BUMPONOMICS®"
+objective: "Introduce Part IV as the BUMPONOMICS® progress engine and map how its eight branches turn Part III's nine-principle design brief into a workable framework."
+introduces: []
+out_of_scope:
+  - "Detailed mechanics of individual Part IV building blocks, which are defined in Chapters 4.1 through 4.8."
+  - "Author-specific strategic direction and transition choices, which belong to Part V."
+exit_tests:
+  - "Explains why Part IV moves from the scene-setting, diagnosis, and design brief of Parts I–III into the progress engine itself."
+  - "Grounds the framework in the author's origin story and the physical, biological, and social variables of nature's 4.2-billion-year natural economic system."
+  - "Maps all eight branches of Part IV from Setting Course (4.1) through Decision Making (4.8)."
 ---
 
 <BumpsIcon name="sparring" eyebrow="Part IV · The Framework" />

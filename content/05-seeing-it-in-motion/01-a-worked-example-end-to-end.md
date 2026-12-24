@@ -1,6 +1,15 @@
 ---
 layout: doc
 title: "6.1.1 A Worked Example End-to-End"
+objective: "Walk one illustrative high-street delivery scenario end-to-end through 4Ds, Proof-of-Problem, WHO'S R-ARSED, SPARRING, TRADE-OFFS, and +GIVE review."
+introduces: []
+out_of_scope:
+  - "Presenting the illustrative market-town scenario as a verified historical municipal case study"
+  - "Requiring software adoption before small local groups can run initial SPARRING loops offline"
+exit_tests:
+  - "Traces the high-street delivery scenario through all four sequential steps from 4D corroboration and power mapping to a reversible 6-week pilot and Week 6 review"
+  - "Includes an upfront falsification criterion and shows how the temporary Swarm pivots around wholesaler resistance in Week 2 and dissolves cleanly at Negligible Gains"
+  - "Illustrates how one SPARRING loop generates the next emergent problem across Micro, Meso, and Macro scales, plus a two-move quarterly SME survival example"
 ---
 
 # 6.1.1 A Worked Example End-to-End

@@ -1,6 +1,14 @@
 ---
 layout: doc
 title: "6.4.2 National Governments"
+objective: "Demonstrate how national governments shift from Goodharted targets and siloed budgets to OOSAWID policy audits, redrawn accounting boundaries, sunset clauses, and open public telemetry."
+introduces: []
+out_of_scope:
+  - "Micromanaging local street-level delivery or partisan campaign messaging"
+  - "Cross-border multilateral diplomacy covered in Chapter 6.4.3"
+exit_tests:
+  - "Connects OOSAWID audits with automatic sunset clauses (citing Buchanan & Tullock, 1962), multi-party TRADE-OFFS / +GIVE accounting boundaries, and continuous public telemetry on an open Marketplace of Problems"
+  - "Walks through an illustrative national Wrong-Pocket Problem linking cold housing to winter hospital admissions via a reversible two-winter Shared-Savings Fund across three pilot regions"
 ---
 
 <BumpsIcon name="give" eyebrow="Part VI · Macro Applications" />

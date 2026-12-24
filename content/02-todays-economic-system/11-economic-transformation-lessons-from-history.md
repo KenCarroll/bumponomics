@@ -1,6 +1,18 @@
 ---
 layout: doc
 title: "2.3.3 Economic Transformation: Lessons from History"
+objective: "Distil empirical lessons from eight post-war national turnarounds to reveal the political and GDP-yardstick limits of conventional reform and introduce Ackoff's idealised design."
+introduces:
+  - "eight post-war national turnarounds (Bootle and Vitali, 2024)"
+  - "ten empirical turnaround lessons"
+  - "Ackoff's idealised design (two constraints and one requirement)"
+out_of_scope:
+  - "Full strategic synthesis and viable economic model specification (Part III)"
+  - "Part IV framework vocabulary"
+exit_tests:
+  - "Summarises all eight post-war national turnarounds and ten empirical lessons from Bootle and Vitali (Policy Exchange, 2024)"
+  - "Identifies the two structural limits exposed by the study: political bottlenecks around short-term losers and reliance on a GDP-per-capita yardstick"
+  - "Introduces Russell Ackoff's idealised design (1974 / 2006) with its two constraints (technologically feasible, operationally viable) and one requirement (rapid learning and adaptation)"
 ---
 
 # 2.3.3 Economic Transformation: Lessons from History
