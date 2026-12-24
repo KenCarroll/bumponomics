@@ -26,7 +26,7 @@ Seeing work through a **BUMPS®** lens turns career progression from credential-
 
 * <BumpsIcon name="bumpscape" :size="16" /> **Reading Organisational BUMPSCAPES™:** Every job exists because a real problem needs transforming (the **4D Consequence Test**, Chapter 4.3.4). Spotting which high-stakes problems inside a company or sector are genuinely escalating reveals where lasting value and influence actually sit.
 * <BumpsIcon name="compass" :size="16" /> **Navigating by Compass Instead of Rigid Plans:** Authoring a clear *Direction*, *Anti-Direction*, and *Non-Negotiable Boundaries* lets you adapt cleanly when industries shift, without drifting into reactive firefighting or sunk-cost inertia.
-* <BumpsIcon name="tradeoffs" :size="16" /> **Evaluating Roles by Full TRADE-OFFS:** Weighing a higher salary (*Resources*) honestly against commute hours (*Time*), autonomy (*Direction*), burnout risk (*Energy*), and family health (*States-of-Beings*) before signing a contract.
+* <BumpsIcon name="tradeoffs" :size="16" /> **Evaluating Roles by Full TRADE-OFFS:** Weighing a higher salary (*Resources*) honestly against commute hours (*Time*), mental focus (*Attention*), autonomy (*Direction*), burnout risk (*Energy*), and family health (*States-of-Beings*) before signing a contract.
 
 ---
 

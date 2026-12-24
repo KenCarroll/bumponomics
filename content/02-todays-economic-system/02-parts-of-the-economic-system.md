@@ -38,9 +38,9 @@ Follow the loop around once:
 
 ---
 
-## What the Next Six Chapters Unpack
+## What the Next Seven Chapters Unpack
 
-The next six chapters examine each of these core components in turn — and show what happens when layered solutions are wired to chase endless expansion:
+The next seven chapters examine each of these core components in turn — and show what happens when layered solutions are wired to chase endless expansion:
 
 * **[2.2.1 The Operating Environment](./03-system-boundaries-and-operating-environment.md):** How economic accounting draws a boundary between financial ledgers and the finite living planet.
 * **[2.2.2 Participants](./04-actors-perspectives-and-incentives.md):** Why people and organisations across Micro, Meso, and Macro layers collide inside conflicting yardsticks.

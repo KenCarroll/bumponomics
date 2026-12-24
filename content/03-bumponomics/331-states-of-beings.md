@@ -48,11 +48,11 @@ Because entropy acts on living tissue (Chapter 4.2), individual organisms eventu
 ## Brief Guests in an Enduring Lineage
 
 <figure class="editorial-figure">
-  <img src="/images/lifespans-vs-luca.jpg" alt="Editorial timescale illustration titled Brief Guests in an Enduring Lineage comparing Human (~80 years), Bristlecone Pine (~5,000 years), Seagrass Colony (~100,000 years), LUCA Living Lineage (~5.2 Billion years), and Earth Geosphere (~4.54 Billion years)." loading="lazy" />
+  <img src="/images/lifespans-vs-luca.jpg" alt="Editorial timescale illustration titled Brief Guests in an Enduring Lineage comparing Human (~80 years), Bristlecone Pine (~5,000 years), Seagrass Colony (~100,000 years), LUCA Living Lineage (~4.2 Billion years), and Earth Geosphere (~4.54 Billion years)." loading="lazy" />
   <figcaption><strong>Brief Guests in an Enduring Lineage:</strong> every individual organism lives for a flash beside the 4.2-billion-year living lineage stretching back to LUCA (<strong>Moody et al.</strong>, 2024).</figcaption>
 </figure>
 
-Yet life itself is an unbroken lineage stretching back roughly **5.2 billion years** to **LUCA** — the *Last Universal Common Ancestor* (**Moody et al.**, *Nature Ecology & Evolution*, 2024), which already lived inside an interactive microbial ecosystem.
+Yet life itself is an unbroken lineage stretching back roughly **4.2 billion years** to **LUCA** — the *Last Universal Common Ancestor* (**Moody et al.**, *Nature Ecology & Evolution*, 2024), which already lived inside an interactive microbial ecosystem.
 
 Life endured for over four billion years not because any single organism lived forever, but because each generation sustained its own **State-of-Being** while leaving the shared operating environment viable for those who followed. An economic system aligned with reality honours both timescales at once: protecting living States-of-Beings *today* without exhausting the lineage tomorrow.
 

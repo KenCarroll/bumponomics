@@ -27,7 +27,7 @@ Think of a river town flooding after heavy rain because of upstream land clearan
 
 ## Zooming In and Out Without Collision
 
-Like zooming in and out on a map — from street to town, town to river valley, river valley to country, and country to planet — real Places sit inside larger Places. **BUMPONOMICS®** connects those layers using three plain rules:
+Like zooming in and out on a map — from street to town, town to river valley, river valley to country, and country to planet — real Places sit inside larger Places. **BUMPONOMICS®** connects those layers using four plain rules:
 
 1. **Match the Size of the Space to the Problem:** Keep action as close as possible to the people living with the consequences. A problem only moves up to a wider Space when it genuinely spills across a local boundary — like upstream flooding crossing council lines into a shared river valley.
 2. **Same Rules at Every Zoom Level:** Answering Principle 1 (Chapter 3.6), the exact same way of naming situations, weighing real stakes, and checking results works at a kitchen table (Micro), inside a business or town (Meso), and across a region or nation (Macro) — ending the clash between everyday life, corporate targets, and national policy.

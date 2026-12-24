@@ -12,7 +12,7 @@ out_of_scope:
 exit_tests:
   - "Contrasts non-biological proliferation in the technosphere against self-healing, co-evolving living variety in the biosphere."
   - "Explains why static solutions and rigid human-built systems drain ongoing energy and become tomorrow's liabilities."
-  - "Shows how technology-mediated interfaces risk severing felt belonging to Earth and why evolving rather than solving underpins Mutually Assured Progress."
+  - "Shows how technology-mediated interfaces risk severing felt belonging to Earth and why evolving rather than solving underpins shared, durable progress."
 ---
 
 <BumpsIcon name="space" eyebrow="Part IV · Places" />
@@ -63,7 +63,7 @@ Despite looking like progress, rigid accumulated structures act like balls and c
 
 This reveals a deeper distinction: **"systems" are human constructs** (**Peter Checkland**, 1981). Living nature operates as **living adaptive networks** (**Fritjof Capra**, 1996; explored in depth in Chapter 4.7.1) — dynamic patterns that look temporarily stable yet continuously grow and re-form far from equilibrium (**Ilya Prigogine & Isabelle Stengers**, 1984).
 
-Because living networks adapt through encounters with their environment and errors (**Karl Popper**, 1999), **networks thinking** and **problems thinking** point to a sharper strategy: **evolve rather than solve** (**James P. Carse**, 1986) — an essential precondition for shared, durable progress (Chapter 4.3.5).
+Because living networks adapt through encounters with their environment and errors (**Karl Popper**, 1999), **networks thinking** and **problems thinking** point to a sharper strategy: **evolve rather than solve** (**James P. Carse**, 1986). Rigid standalone solutions trap actors into defending sunk costs, whereas evolving living networks adapt together — an essential precondition for shared, durable progress (Chapter 4.3.5).
 
 ---
 

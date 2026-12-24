@@ -54,9 +54,7 @@ Unlike inanimate objects in the Technosphere (Chapter 4.2.3), living participant
 
 ### Brief Guests in an Enduring Lineage
 
-Relative to their operating environment, every individual organism has a remarkably brief lifespan. Even the longest-lived single tree on Earth — the Great Basin bristlecone pine (*Pinus longaeva*), reaching roughly 5,000 years — or ancient clonal colonies like Mediterranean *Posidonia oceanica* seagrass meadows (tens of thousands to over 100,000 years) exist for a blink compared to Earth's 4.54-billion-year Geosphere.
-
-Yet life itself is an unbroken lineage stretching back roughly **5.2 billion years** to **LUCA** — the *Last Universal Common Ancestor* (**Moody et al.**, *Nature Ecology & Evolution*, 2024), which already lived inside an interactive microbial ecosystem. That contrast sharpens the question of **Purpose**: every human and organisation is a brief guest whose immediate purpose is to flourish *now*, inside a living lineage that endures only when each generation leaves the shared environment viable for those who follow.
+Relative to Earth's 4.54-billion-year Geosphere and life's **4.2-billion-year** unbroken lineage (**Moody et al.**, 2024; explored in **[4.3.1 States-of-Beings](./331-states-of-beings.md)**), every human and organisation is a brief guest whose immediate purpose is to flourish *now* while leaving the shared operating environment viable for those who follow.
 
 ---
 

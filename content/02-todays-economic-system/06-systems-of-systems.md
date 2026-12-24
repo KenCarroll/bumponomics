@@ -68,7 +68,7 @@ Humans build these layered **Systems-of-Systems** for a deeply practical reason:
 
 Yet non-living systems share a decisive limit: **they possess no biological agency.** Unlike a forest or a human body, a power grid, tax code, or supply chain cannot independently heal, adapt, or co-evolve when its environment shifts — it only runs until humans redesign or replace it.
 
-Now, with the rapid rise of **artificial intelligence**, something unprecedented is entering those layers. Software systems are beginning to act, optimise, and interact at machine speed across finance, logistics, media, and governance — generating **new emergent behaviours** that even their creators are still struggling to understand, yet still without biological life, lived stakes, or genuine **States-of-Beings**.
+Now, with the rapid rise of **artificial intelligence**, something unprecedented is entering those layers. Software systems are beginning to act, optimise, and interact at machine speed across finance, logistics, media, and governance — generating **new emergent behaviours** that even their creators are still struggling to understand, yet still without biological life, lived stakes, or genuine living wellbeing.
 
 Understanding how humanity built — and tried to steer — these layered **Systems-of-Systems** through domain sciences, systems engineering, and systems thinking brings us to **[2.2.5 Systems Thinking](./225-systems-thinking.md)**.
 

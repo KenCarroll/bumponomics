@@ -81,7 +81,7 @@ These models differ sharply in *who holds the steering wheel* — private invest
 * **Demand for Durable Value:** Growing numbers of households, businesses, investors, and public institutions are actively seeking ways to align financial viability with human and ecological health.
 
 ### Threats *(Pressing on System Boundaries)*
-* **Growing Participant Alienation:** When an economic system fails to improve the lived **States-of-Beings** of ordinary people — or the living environment they depend on — widening alienation erodes civic trust and legitimacy.
+* **Growing Participant Alienation:** When an economic system fails to improve the lived wellbeing of ordinary people — or the living environment they depend on — widening alienation erodes civic trust and legitimacy.
 * **Biophysical Tipping Points:** Climate instability, biodiversity loss, and freshwater stress cross non-linear thresholds that do not wait for slow price adjustments.
 * **Demographic & Fiscal Compression:** Ageing populations and shrinking workforces strain pensions, healthcare, and growth-dependent debt models simultaneously.
 * **Automation Outpacing Institutions:** Rapid cognitive automation and geopolitical fragmentation risk widening inequality faster than legacy institutions can adapt.
