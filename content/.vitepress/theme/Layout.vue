@@ -154,7 +154,7 @@ function hasActiveChild(items) {
             fetchpriority="high"
           />
           <figcaption>
-            In a landscape that keeps surprising us, how can we think and act — individually and collectively — to survive and thrive?
+            In a landscape of constant surprise, how can we think and act better together to thrive?
           </figcaption>
         </figure>
       </div>
