@@ -20,9 +20,9 @@ hero:
 
 <section class="shift-section">
   <div class="section-eyebrow">TOWARDS A VIABLE ECONOMY</div>
-  <h2 class="section-heading">What makes an economic system viable over the long run?</h2>
+  <h2 class="section-heading">What makes us viable over the long run?</h2>
   <p class="section-lead">
-    Today's economic system has delivered remarkable abundance, yet its primary measure of progress leaves vital human, social, and ecological realities outside the frame. BUMPONOMICS proposes a self-correcting economic theory and pragmatic playbook for real change — aligning human well-being, enterprise, and our living operating environment.
+    Long-term viability depends on a union of success across every scale — everyday life (Micro), enterprises and institutions (Meso), and society and our living planet (Macro). Today's economic system has delivered remarkable abundance, yet its primary measure of progress leaves vital human, social, and ecological realities outside the frame, pulling those three layers apart. BUMPONOMICS offers a practical blueprint for a self-correcting progress engine that brings them back into alignment.
   </p>
 
 <div class="shift-table" role="region" aria-label="Comparison between Today's GDP Economy and BUMPONOMICS">
