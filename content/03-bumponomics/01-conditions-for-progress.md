@@ -21,7 +21,7 @@ exit_tests:
 > *"All life is problem solving."*
 > — **Karl Popper**, *All Life Is Problem Solving* (1999)
 
-Part III closed with **nine scale-free guiding principles** (Chapter 3.6), ending with a demanding rule: any serious economic system has to rest on a **viable, falsifiable theory of change**. Having set a **Compass** in **[4.1.1 Setting a Compass](./06-compasses.md)**, we now need to understand *how* purposeful action actually moves a complex living system.
+Part III closed with **nine scale-free guiding principles** (Chapter 3.8), ending with a demanding rule: any serious economic system has to rest on a **viable, falsifiable theory of change**. Having set a **Compass** in **[4.1.1 Setting a Compass](./06-compasses.md)**, we now need to understand *how* purposeful action actually moves a complex living system.
 
 Yet *"change"* alone is never enough. Economies, workplaces, and ecosystems change constantly — often for the worse. What humanity actually needs is a **Theory of Progress**: *change with direction and purpose*.
 

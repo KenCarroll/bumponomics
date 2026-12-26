@@ -55,7 +55,7 @@ Standing at different layers gives each participant a genuinely different **pers
 2. **Where perspectives diverge**, hidden asymmetries appear — showing where one actor's short-term gain is quietly coming at another's expense.
 3. **Where someone surfaces something unseen**, an early blind spot is caught before it compounds into crisis.
 
-In **[2.2.3 The Solution-Driven World](./05-products-services-and-solution-buffers.md)**, we examine how today's economy channels participants and organisations into producing endless products and rigid solution buffers.
+In **[2.2.3 Solutions](./05-products-services-and-solution-buffers.md)**, we examine how today's economy channels participants and organisations into producing endless products and rigid solution buffers.
 
 > [!IMPORTANT] Key Points
 > - Micro (households), Meso (organisations and capital), and Macro (states, biosphere, and future generations) collide because each layer optimises a different yardstick.

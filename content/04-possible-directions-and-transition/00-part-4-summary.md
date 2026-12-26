@@ -19,7 +19,7 @@ exit_tests:
 > *"Plans are only good intentions unless they immediately degenerate into hard work."*
 > — **Peter F. Drucker**, *Management: Tasks, Responsibilities, Practices* (1973)
 
-Part III worked through our plain-English strategy and set **nine scale-free guiding principles** (`3.1`–`3.6`). Part IV completed the first phase of our **HUMP** expedition: building a neutral, self-correcting progress engine — while keeping it open to ongoing **SPARRING** as reality shifts.
+Part III worked through our plain-English strategy and set **nine scale-free guiding principles** (`3.1`–`3.8`). Part IV completed the first phase of our **HUMP** expedition: building a neutral, self-correcting progress engine — while keeping it open to ongoing **SPARRING** as reality shifts.
 
 Now the expedition enters a different phase: **deployment strategy — translating theory into practice** across **Micro** (personal and household life), **Meso** (teams, businesses, and sectors), and **Macro** (communities, governments, and planetary limits).
 

@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "2.2.4 Systems-of-Systems"
+title: "2.2.4 Systems"
 objective: "Explain how standalone solutions layer over decades into nested holons and tightly coupled Systems-of-Systems that tame uncertainty yet accumulate brittle complexity without biological agency."
 introduces:
   - "Systems-of-Systems (Maier)"
@@ -8,7 +8,7 @@ introduces:
   - "emergence, feedback loops, and tight coupling"
   - "inanimate systems lacking biological agency"
 out_of_scope:
-  - "History of domain sciences and systems thinking methodologies (Chapter 2.2.5)"
+  - "Open network topology and permeable boundaries (Chapter 2.2.5)"
   - "Evolutionary growth limits and overshoot curves (Chapter 2.2.6)"
   - "Part IV framework vocabulary"
 exit_tests:
@@ -17,7 +17,7 @@ exit_tests:
   - "Distinguishes inanimate technical stacks and AI emergence from living biological agency"
 ---
 
-# 2.2.4 Systems-of-Systems
+# 2.2.4 Systems
 
 Chapter 2.2.3 looked at how today's economy turns everyday needs into standalone products, services, and solution buffers. Over decades, however, those solutions never stay standalone — they **layer on top of one another** and interlock into vast **Systems-of-Systems** (**Mark W. Maier**, *Architecting Principles for Systems-of-Systems*, 1998).
 
@@ -70,7 +70,7 @@ Yet non-living systems share a decisive limit: **they possess no biological agen
 
 Now, with the rapid rise of **artificial intelligence**, something unprecedented is entering those layers. Software systems are beginning to act, optimise, and interact at machine speed across finance, logistics, media, and governance — generating **new emergent behaviours** that even their creators are still struggling to understand, yet still without biological life, lived stakes, or genuine living wellbeing.
 
-Understanding how humanity built — and tried to steer — these layered **Systems-of-Systems** through domain sciences, systems engineering, and systems thinking brings us to **[2.2.5 Systems Thinking](./225-systems-thinking.md)**.
+Yet no system ever exists in a vacuum — every element inside a bounded system remains wired to countless outside relationships across biological, technological, and human webs. That brings us to **[2.2.5 Networks](./226-networks.md)**.
 
 > [!IMPORTANT] Key Points
 > - Standalone products and solutions layer over time into nested **holons** (**Koestler**, 1967) and independently managed **Systems-of-Systems** (**Maier**, 1998), helping tame our environment and reduce uncertainty.

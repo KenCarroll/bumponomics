@@ -40,15 +40,17 @@ Follow the loop around once:
 
 ## What the Next Seven Chapters Unpack
 
-The next seven chapters examine each of these core components in turn — and show what happens when layered solutions are wired to chase endless expansion:
+The next seven chapters examine each of these core components in turn — and show what happens when layered solutions and tightly wired networks are harnessed to chase endless expansion:
 
-* **[2.2.1 The Operating Environment](./03-system-boundaries-and-operating-environment.md):** How economic accounting draws a boundary between financial ledgers and the finite living planet.
-* **[2.2.2 Participants](./04-actors-perspectives-and-incentives.md):** Why people and organisations across Micro, Meso, and Macro layers collide inside conflicting yardsticks.
-* **[2.2.3 The Solution-Driven World](./05-products-services-and-solution-buffers.md):** How converting needs into recurring products and rigid solution buffers creates brittle dependency.
-* **[2.2.4 Systems-of-Systems](./06-systems-of-systems.md):** How standalone solutions layer over time into nested holons and tightly coupled Systems-of-Systems.
-* **[2.2.5 Systems Thinking](./225-systems-thinking.md):** How domain sciences, systems engineering, and systems thinking built much of today's technosphere — and where focusing on *"the system"* hits its limit.
-* **[2.2.6 The Growth Engine](./07-growth-engine-and-evolutionary-limits.md):** Why wiring all of these parts into an always-on expansion engine runs into diminishing returns and evolutionary limits.
-* **[2.2.7 Emergent Effects](./08-emergent-effects.md):** How narrow incentives quietly produce rebound consumption, shortened product lifetimes, and distorted macro yardsticks.
+| Chapter | What It Unpacks |
+| :--- | :--- |
+| **[2.2.1 The Operating Environment](./03-system-boundaries-and-operating-environment.md)** | How economic accounting draws a boundary between financial ledgers and the finite living planet. |
+| **[2.2.2 Participants](./04-actors-perspectives-and-incentives.md)** | Why people and organisations across Micro, Meso, and Macro layers collide inside conflicting yardsticks. |
+| **[2.2.3 Solutions](./05-products-services-and-solution-buffers.md)** | How converting needs into recurring products and rigid solution buffers creates brittle dependency. |
+| **[2.2.4 Systems](./06-systems-of-systems.md)** | How standalone solutions layer over time into nested holons and tightly coupled Systems-of-Systems. |
+| **[2.2.5 Networks](./226-networks.md)** | Why no "system" exists in a vacuum — showing how every system is a bounded slice of wider geological, biological, technological, and human networks. |
+| **[2.2.6 The Growth Engine](./07-growth-engine-and-evolutionary-limits.md)** | Why wiring all of these parts into an always-on expansion engine runs into diminishing returns and evolutionary limits. |
+| **[2.2.7 Emergent Effects](./08-emergent-effects.md)** | How narrow incentives quietly produce rebound consumption, shortened product lifetimes, and distorted macro yardsticks. |
 
 > [!IMPORTANT] Key Points
 > - An economic system is a living feedback loop inside **the Operating Environment**: **Planet → People → Problems → Organisations → Solutions → Planet**.

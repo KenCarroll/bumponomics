@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="title desc">
+  <title id="title">Nested Networks of Reality</title>
+  <desc id="desc">Four stacked isometric network planes from bottom to top: Geological Networks, Biological Networks, Technology Networks, and Human Networks, pierced by vertical dashed connections showing continuous interdependence across all four layers.</desc>
+  <defs>
+    <style>
+      .frame-bg { fill: #faf8f3; }
+      .frame-border { fill: none; stroke: #1e2d4f; stroke-width: 2.2; }
+      .title-text { font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif; font-size: 30px; font-weight: 700; fill: #18274a; letter-spacing: 2.5px; }
+      .layer-title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #18274a; }
+      .layer-sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13.5px; fill: #4a5568; }
+      .layer-num { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; }
+      .leader { fill: none; stroke: #64748b; stroke-width: 1.3; }
+      .v-thread { fill: none; stroke: #3451b2; stroke-width: 1.35; stroke-dasharray: 4 5; opacity: 0.55; }
+    </style>
+
+    <!-- Soft layer washes -->
+    <linearGradient id="geoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8c8a8" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#c98b5b" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="bioGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#cbe7dc" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#6fa892" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="techGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d8e0ee" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#8b9cc0" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="humGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d5e0ff" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#6682e0" stop-opacity="0.72"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Archival paper background & navy border -->
+  <rect width="1200" height="675" class="frame-bg"/>
+  <rect x="26" y="26" width="1148" height="623" class="frame-border"/>
+
+  <!-- Header -->
+  <line x1="64" y1="68" x2="318" y2="68" stroke="#18274a" stroke-width="1.2" opacity="0.45"/>
+  <text x="600" y="77" text-anchor="middle" class="title-text">NESTED NETWORKS OF REALITY</text>
+  <line x1="882" y1="68" x2="1136" y2="68" stroke="#18274a" stroke-width="1.2" opacity="0.45"/>
+
+  <!-- ========================================================= -->
+  <!-- LAYER 4 (FOUNDATION): GEOLOGICAL NETWORKS  (center 380, 520) -->
+  <!-- ========================================================= -->
+  <g id="layer-geo">
+    <polygon points="380,446 650,522 380,598 110,522" fill="url(#geoGrad)" stroke="#7c4a26" stroke-width="1.8"/>
+    <!-- River basin / fault / mineral veins -->
+    <path d="M180,522 C240,505 290,535 355,515 C415,498 470,532 565,518" fill="none" stroke="#6b3d1e" stroke-width="2.2" opacity="0.78"/>
+    <path d="M250,485 C300,502 330,520 380,545 C430,565 480,550 530,538" fill="none" stroke="#854f2a" stroke-width="1.6" opacity="0.72"/>
+    <path d="M295,568 C335,542 370,518 425,488" fill="none" stroke="#6b3d1e" stroke-width="1.5" opacity="0.65"/>
+    <path d="M355,515 L395,555 M425,512 L475,492 M270,525 L235,548" fill="none" stroke="#7c4a26" stroke-width="1.3" opacity="0.65"/>
+    <!-- Nodes -->
+    <circle cx="270" cy="525" r="4.5" fill="#6b3d1e"/>
+    <circle cx="355" cy="515" r="5.5" fill="#6b3d1e"/>
+    <circle cx="425" cy="512" r="5" fill="#6b3d1e"/>
+    <circle cx="490" cy="532" r="4.5" fill="#6b3d1e"/>
+    <circle cx="380" cy="545" r="4.5" fill="#6b3d1e"/>
+  </g>
+
+  <!-- Vertical inter-layer threads (Geo -> Bio -> Tech -> Human) -->
+  <g id="vertical-threads">
+    <line x1="270" y1="525" x2="270" y2="188" class="v-thread"/>
+    <line x1="355" y1="515" x2="355" y2="178" class="v-thread"/>
+    <line x1="425" y1="512" x2="425" y2="175" class="v-thread"/>
+    <line x1="490" y1="532" x2="490" y2="196" class="v-thread"/>
+    <line x1="380" y1="545" x2="380" y2="210" class="v-thread"/>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- LAYER 3: BIOLOGICAL NETWORKS  (center 380, 408)           -->
+  <!-- ========================================================= -->
+  <g id="layer-bio">
+    <polygon points="380,332 650,408 380,484 110,408" fill="url(#bioGrad)" stroke="#235c47" stroke-width="1.8"/>
+    <!-- Organic mycelium / food web curves -->
+    <path d="M195,412 Q265,375 355,402 T535,405" fill="none" stroke="#1e5642" stroke-width="2" opacity="0.8"/>
+    <path d="M270,413 Q325,442 380,432 T490,420" fill="none" stroke="#23644c" stroke-width="1.6" opacity="0.78"/>
+    <path d="M310,368 Q365,392 425,398 T510,382" fill="none" stroke="#1e5642" stroke-width="1.5" opacity="0.72"/>
+    <path d="M270,413 L355,402 L425,398 L490,420 L380,432 Z" fill="none" stroke="#1a4d3a" stroke-width="1.3" opacity="0.68"/>
+    <path d="M355,402 L380,432 M310,368 L270,413 M425,398 L460,446" fill="none" stroke="#235c47" stroke-width="1.2" opacity="0.65"/>
+    <!-- Nodes -->
+    <circle cx="270" cy="413" r="5" fill="#1b523e"/>
+    <circle cx="355" cy="402" r="6" fill="#1b523e"/>
+    <circle cx="425" cy="398" r="5.5" fill="#1b523e"/>
+    <circle cx="490" cy="420" r="5" fill="#1b523e"/>
+    <circle cx="380" cy="432" r="5" fill="#1b523e"/>
+    <circle cx="310" cy="368" r="4" fill="#2d745a"/>
+    <circle cx="460" cy="446" r="4" fill="#2d745a"/>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- LAYER 2: TECHNOLOGY NETWORKS  (center 380, 296)           -->
+  <!-- ========================================================= -->
+  <g id="layer-tech">
+    <polygon points="380,220 650,296 380,372 110,296" fill="url(#techGrad)" stroke="#33456b" stroke-width="1.8"/>
+    <!-- Geometric mesh / power & fibre links -->
+    <g stroke="#293a5e" stroke-width="1.6" opacity="0.82">
+      <line x1="215" y1="296" x2="270" y2="300"/>
+      <line x1="270" y1="300" x2="355" y2="288"/>
+      <line x1="355" y1="288" x2="425" y2="286"/>
+      <line x1="425" y1="286" x2="490" y2="308"/>
+      <line x1="490" y1="308" x2="555" y2="294"/>
+      <line x1="270" y1="300" x2="380" y2="322"/>
+      <line x1="380" y1="322" x2="490" y2="308"/>
+      <line x1="355" y1="288" x2="380" y2="322"/>
+      <line x1="355" y1="288" x2="385" y2="252"/>
+      <line x1="385" y1="252" x2="425" y2="286"/>
+      <line x1="270" y1="300" x2="310" y2="262"/>
+      <line x1="310" y1="262" x2="385" y2="252"/>
+    </g>
+    <!-- Tech square/hex nodes -->
+    <rect x="265" y="295" width="10" height="10" rx="2" fill="#253659"/>
+    <rect x="349" y="282" width="12" height="12" rx="2" fill="#253659"/>
+    <rect x="419" y="280" width="11" height="11" rx="2" fill="#253659"/>
+    <rect x="485" y="303" width="10" height="10" rx="2" fill="#253659"/>
+    <rect x="375" y="317" width="10" height="10" rx="2" fill="#253659"/>
+    <rect x="381" y="248" width="8" height="8" rx="1.5" fill="#475d8c"/>
+    <rect x="306" y="258" width="8" height="8" rx="1.5" fill="#475d8c"/>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- LAYER 1 (TOP): HUMAN NETWORKS  (center 380, 184)          -->
+  <!-- ========================================================= -->
+  <g id="layer-human">
+    <polygon points="380,108 650,184 380,260 110,184" fill="url(#humGrad)" stroke="#243c8f" stroke-width="2"/>
+    <!-- Social hubs & bridging weak ties -->
+    <g stroke="#243c8f" stroke-width="1.8" opacity="0.85">
+      <line x1="270" y1="188" x2="355" y2="178"/>
+      <line x1="355" y1="178" x2="425" y2="175"/>
+      <line x1="425" y1="175" x2="490" y2="196"/>
+      <line x1="270" y1="188" x2="380" y2="210"/>
+      <line x1="380" y1="210" x2="490" y2="196"/>
+      <line x1="355" y1="178" x2="380" y2="210"/>
+      <line x1="355" y1="178" x2="390" y2="142"/>
+      <line x1="390" y1="142" x2="425" y2="175"/>
+      <line x1="220" y1="184" x2="270" y2="188"/>
+      <line x1="490" y1="196" x2="545" y2="182"/>
+    </g>
+    <!-- Weak tie dashed bridge -->
+    <path d="M220,184 Q380,118 545,182" fill="none" stroke="#3451b2" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <!-- Human nodes with subtle halo -->
+    <circle cx="355" cy="178" r="11" fill="#3451b2" opacity="0.18"/>
+    <circle cx="355" cy="178" r="6.5" fill="#243c8f"/>
+    <circle cx="425" cy="175" r="10" fill="#3451b2" opacity="0.18"/>
+    <circle cx="425" cy="175" r="6" fill="#243c8f"/>
+    <circle cx="270" cy="188" r="5.5" fill="#243c8f"/>
+    <circle cx="490" cy="196" r="5.5" fill="#243c8f"/>
+    <circle cx="380" cy="210" r="5.5" fill="#243c8f"/>
+    <circle cx="390" cy="142" r="4.5" fill="#3451b2"/>
+    <circle cx="220" cy="184" r="4.5" fill="#3451b2"/>
+    <circle cx="545" cy="182" r="4.5" fill="#3451b2"/>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- RIGHT-HAND CALLOUT LABELS & LEADER LINES                  -->
+  <!-- ========================================================= -->
+  <!-- 1. Human Networks -->
+  <polyline points="650,184 715,184" class="leader"/>
+  <circle cx="650" cy="184" r="3.5" fill="#243c8f"/>
+  <text x="732" y="164" class="layer-num" fill="#3451b2">Layer 4 · Social &amp; Economic</text>
+  <text x="732" y="188" class="layer-title">Human Networks</text>
+  <text x="732" y="209" class="layer-sub">Families, communities, firms, trade &amp; weak ties</text>
+
+  <!-- 2. Technology Networks -->
+  <polyline points="650,296 715,296" class="leader"/>
+  <circle cx="650" cy="296" r="3.5" fill="#253659"/>
+  <text x="732" y="276" class="layer-num" fill="#33456b">Layer 3 · Human-Made Infrastructure</text>
+  <text x="732" y="300" class="layer-title">Technology Networks</text>
+  <text x="732" y="321" class="layer-sub">Power grids, Internet, logistics &amp; digital platforms</text>
+
+  <!-- 3. Biological Networks -->
+  <polyline points="650,408 715,408" class="leader"/>
+  <circle cx="650" cy="408" r="3.5" fill="#1b523e"/>
+  <text x="732" y="388" class="layer-num" fill="#235c47">Layer 2 · Living Biosphere</text>
+  <text x="732" y="412" class="layer-title">Biological Networks</text>
+  <text x="732" y="433" class="layer-sub">Mycelium, food webs, pollinators, neural &amp; immune webs</text>
+
+  <!-- 4. Geological Networks -->
+  <polyline points="650,522 715,522" class="leader"/>
+  <circle cx="650" cy="522" r="3.5" fill="#6b3d1e"/>
+  <text x="732" y="502" class="layer-num" fill="#7c4a26">Layer 1 · Physical Foundation</text>
+  <text x="732" y="526" class="layer-title">Geological Networks</text>
+  <text x="732" y="547" class="layer-sub">Watersheds, aquifers, mineral veins &amp; climate flows</text>
+
+  <!-- Vertical interdependence bracket on far left -->
+  <path d="M84,184 L70,184 L70,522 L84,522" fill="none" stroke="#3451b2" stroke-width="1.5" opacity="0.7"/>
+  <text x="56" y="353" text-anchor="middle" transform="rotate(-90 56 353)" class="layer-num" fill="#3451b2">Vertical Interdependence — No Layer Exists in a Vacuum</text>
+</svg>

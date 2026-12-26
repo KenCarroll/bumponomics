@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "3.6 A Viable Economic Model"
+title: "3.8 A Viable Economic Model"
 objective: "Translate the strategic conclusion into a Viable Economic Model (VEM) governed by fractal rules, macro stabilisers, and nine scale-free guiding principles."
 introduces:
   - "Viable Economic Model (VEM)"
@@ -17,7 +17,7 @@ exit_tests:
 
 <BumpsIcon name="direction" eyebrow="Part III · What's Our Strategy?" />
 
-# <BumpsIcon name="direction" :size="28" /> 3.6 A Viable Economic Model
+# <BumpsIcon name="direction" :size="28" /> 3.8 A Viable Economic Model
 
 > *"You never change things by fighting the existing reality. To change something, build a new model that makes the existing model obsolete."*
 > — **Attributed to R. Buckminster Fuller**

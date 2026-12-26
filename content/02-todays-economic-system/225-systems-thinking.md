@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "2.2.5 Systems Thinking"
+title: "3.5 Systems Thinking"
 status: active
 objective: "Trace how domain sciences, systems engineering, and systems thinking built the modern technosphere while showing why starting with 'the system' traps action inside institutional walls."
 introduces:
@@ -9,8 +9,9 @@ introduces:
   - "reductionist versus holistic thinking"
   - "problems thinking"
 out_of_scope:
-  - "Detailed growth-engine dynamics and ecological overshoot (Chapter 2.2.6)"
-  - "Specific emergent market pathologies (Chapter 2.2.7)"
+  - "Network topology, complexity science, and networks thinking (Chapter 3.6)"
+  - "Problem-transformation as the third lens (Chapter 3.7)"
+  - "Viable Economic Model design principles (Chapter 3.8)"
   - "Part IV framework vocabulary"
 exit_tests:
   - "Compares domain sciences, systems engineering, and systems thinking across strengths, achievements, and blind spots"
@@ -18,7 +19,9 @@ exit_tests:
   - "Explains why framing breakdowns around existing institutional walls points towards tool-agnostic problems thinking"
 ---
 
-# 2.2.5 Systems Thinking
+<BumpsIcon name="direction" eyebrow="Part III · What's Our Strategy?" />
+
+# <BumpsIcon name="direction" :size="28" /> 3.5 Systems Thinking
 
 > *"A system is more than the sum of its parts."*
 > — **Donella H. Meadows**, *Thinking in Systems* (2008)
@@ -72,7 +75,7 @@ That is why moving beyond institutional deadlocks requires shifting the primary 
 
 Crucially, **problems thinking** is **tool- and methodology-agnostic**. Rather than replacing specialist disciplines, it hosts them around the same live problem — letting practitioners apply Systems Engineering, System Dynamics, the Viable System Model, Soft Systems Methodology, or Critical Systems Heuristics (including specialist AI-assisted analytical skills) where each fits best.
 
-When those walled-off institutions and layered engineering stacks are harnessed to an always-on expansion mandate, the entire stack collides with hard physical and evolutionary ceilings. That brings us to **[2.2.6 The Growth Engine](./07-growth-engine-and-evolutionary-limits.md)**.
+Yet even the sharpest systems map rests on one simplification: drawing a box around *"the system"* as if it sat in a vacuum. Every element inside remains wired to outside relationships across its wider environment (Chapter 2.2.5). That brings us to our second lens: **[3.6 Networks Thinking](./227-networks-thinking.md)**.
 
 > [!IMPORTANT] Key Points
 > - **Domain sciences** mastered isolated parts and **systems engineering** integrated them into much of today's global **technosphere** (**Haff**, 2013).

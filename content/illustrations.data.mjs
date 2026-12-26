@@ -26,7 +26,7 @@ const PART_GROUPS = [
       '02-todays-economic-system/04-actors-perspectives-and-incentives',
       '02-todays-economic-system/05-products-services-and-solution-buffers',
       '02-todays-economic-system/06-systems-of-systems',
-      '02-todays-economic-system/225-systems-thinking',
+      '02-todays-economic-system/226-networks',
       '02-todays-economic-system/07-growth-engine-and-evolutionary-limits',
       '02-todays-economic-system/08-emergent-effects',
       '02-todays-economic-system/23-lessons-from-economics-and-history',
@@ -45,6 +45,8 @@ const PART_GROUPS = [
       '02-todays-economic-system/31b-taking-stock',
       '02-todays-economic-system/31c-navigating-uncertainty-and-real-costs',
       '02-todays-economic-system/32-many-directions-common-means',
+      '02-todays-economic-system/225-systems-thinking',
+      '02-todays-economic-system/227-networks-thinking',
       '02-todays-economic-system/24-problem-solving-problem-solving',
       '02-todays-economic-system/12-an-idealised-economic-system'
     ]

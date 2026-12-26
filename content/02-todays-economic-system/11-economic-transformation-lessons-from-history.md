@@ -70,9 +70,9 @@ Applying Ackoff's method while honouring his **two constraints and one requireme
 2. **Operationally viable *(Constraint 2)*:** Capable of surviving and functioning in today's real world under current laws and human behaviour.
 3. **Capable of rapid and effective learning and adaptation *(Requirement)*:** Designed to observe its own outcomes and be continuously redesigned by its participants as conditions shift.
 
-Before drafting a formal design brief, **[Part III — What's Our Strategy?](./30-part-3-summary.md)** steps back to synthesise what we learned (`3.1`–`3.5`) — leading directly into **[3.6 A Viable Economic Model](./12-an-idealised-economic-system.md)** and Part IV.
+Before drafting a formal design brief, **[Part III — What's Our Strategy?](./30-part-3-summary.md)** steps back to synthesise what we learned (`3.1`–`3.7`) — leading directly into **[3.8 A Viable Economic Model](./12-an-idealised-economic-system.md)** and Part IV.
 
 > [!IMPORTANT] Key Points
 > - **Roger Bootle & James Vitali** (*Economic Transformation: Lessons From History*, Policy Exchange, 2024) show across eight post-war countries that real turnarounds require long-term strategy, coordinated packages, micro-level bottleneck reform, and sustained political support — never a single silver bullet.
 > - Their evidence also highlights two deep limits: political deadlock around short-term losers in democracies, and a narrow per-capita GDP yardstick that misses wider social and demographic strain.
-> - Synthesising theories (2.3.1), revolutions (2.3.2), and national turnarounds (2.3.3) sets up the strategic synthesis in **Part III** (`3.1`–`3.5`) and **Russell Ackoff's** *idealised design* brief (1974 / 2006) in **Chapter 3.6**.
+> - Synthesising theories (2.3.1), revolutions (2.3.2), and national turnarounds (2.3.3) sets up the strategic synthesis in **Part III** (`3.1`–`3.7`) and **Russell Ackoff's** *idealised design* brief (1974 / 2006) in **Chapter 3.8**.

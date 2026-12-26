@@ -72,7 +72,7 @@ Synthesising Parts I and II — and weighing our real options honestly — leads
 
 **Do not try to force humanity onto one uniform destination. Instead, focus on assembling the common means that let diverse people, organisations, and societies steer towards their own directions — and navigate inevitable collisions without spiralling into mutual ruin.**
 
-That raises one decisive question: **what is the single shared reality that sits beneath every direction, every scale, and every human endeavour — the common ground those shared means actually have to work on?** That brings us to **[3.5 Problem-Solving Problem Solving](./24-problem-solving-problem-solving.md)**.
+That raises one decisive question: **what thinking lens actually helps us assemble those common means across complex, connected reality?** Before turning to problems directly, it pays to inspect the two strongest lenses humanity has already built — starting with **[3.5 Systems Thinking](./225-systems-thinking.md)**.
 
 > [!IMPORTANT] Key Points
 > - **Four Real Directions, No Single Monopoly:** Market optimisation, institutional reform, local stewardship, and systemic transformation each hold real strengths and real limits — diversity of directions expands resilience and opportunity (**Ashby**, 1956).

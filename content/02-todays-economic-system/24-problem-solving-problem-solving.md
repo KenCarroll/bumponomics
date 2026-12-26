@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "3.5 Problem-Solving Problem Solving"
+title: "3.7 Problem-Solving Problem Solving"
 status: active
 objective: "Identify lived problems as the universal substrate for shared means and argue for embedding problem-transformation as an operational progress engine."
 introduces:
@@ -8,7 +8,7 @@ introduces:
   - "Embedded Problem-Transformation"
   - "Reusable Progress Engine"
 out_of_scope:
-  - "Formalising the nine guiding principles of the design brief (handled in Chapter 3.6)."
+  - "Formalising the nine guiding principles of the design brief (handled in Chapter 3.8)."
   - "Introducing Part IV framework vocabulary or software tool specifications."
 exit_tests:
   - "Contrasts conventional one-off problem-solving with embedded problem-transformation across Micro, Meso, and Macro life."
@@ -18,14 +18,12 @@ exit_tests:
 
 <BumpsIcon name="direction" eyebrow="Part III · What's Our Strategy?" />
 
-# <BumpsIcon name="direction" :size="28" /> 3.5 Problem-Solving Problem Solving
+# <BumpsIcon name="direction" :size="28" /> 3.7 Problem-Solving Problem Solving
 
 > *"We cannot solve our problems with the same thinking we used when we created them."*
 > — **Attributed to Albert Einstein** *(paraphrasing his 1946 call for "a new type of thinking")*
 
-Chapter 3.4 left us with a sharp strategic question: if we refuse to force humanity onto one uniform destination and instead build **common means** that work across every direction, **what universal reality do those shared means actually operate on?**
-
-Stepping back from Parts I and II (`2.1`–`2.3`) and our strategic synthesis (`3.1`–`3.4`), three plain choices sit on the table:
+Chapters 3.5 and 3.6 examined the two sharpest thinking lenses modern science has produced — **Systems Thinking** (inside the box) and **Networks Thinking** (across open connections) — and saw where each hits its limit without a living anchor. Stepping back from Parts I and II (`2.1`–`2.3`) and our strategic synthesis (`3.1`–`3.6`), three plain choices sit on the table:
 
 1. **Accept the status quo:** Leave today's rules untouched and hope technology or market corrections somehow outrun the strain.
 2. **Keep patching symptoms:** Bolt another round of taxes, subsidies, or reporting rules onto a foundation whose incentives still pull personal life, organisations, and nature apart.
@@ -75,9 +73,9 @@ From the start, that meant holding two halves together at the same time:
 
 I only came across **Russell L. Ackoff's** *idealised design* method much later in the journey. Yet when I read his rules — technologically feasible, operationally viable, and capable of rapid learning — they gave a rigorous name to the exact product-and-operations instinct already guiding this work.
 
-With that direction clear, **[3.6 A Viable Economic Model](./12-an-idealised-economic-system.md)** turns this approach into a nine-principle design brief.
+With that direction clear, **[3.8 A Viable Economic Model](./12-an-idealised-economic-system.md)** turns this approach into a nine-principle design brief.
 
 > [!IMPORTANT] Key Points
 > - Stepping back from Parts I and II (`2.1`–`2.3`) reveals an obvious pattern hidden in plain sight: **problems are everywhere**, yet society rarely focuses on getting better at transforming them.
 > - Popular operating models — **Learning Organisations**, **Agile and Lean**, **Data-Driven Optimisation**, and **Restructuring** — each stall when disconnected from real, lived problems.
-> - Moving beyond one-off *"problem-solving"* to **embed problem-transformation** builds a reusable **progress engine** across **Micro, Meso, and Macro** life — setting up the formal design brief in **Chapter 3.6**.
+> - Moving beyond one-off *"problem-solving"* to **embed problem-transformation** builds a reusable **progress engine** across **Micro, Meso, and Macro** life — setting up the formal design brief in **Chapter 3.8**.

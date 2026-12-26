@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "2.2.3 The Solution-Driven World"
+title: "2.2.3 Solutions"
 objective: "Demonstrate how turning needs into context-blind mass products and rigid solution buffers creates brittle dependency and turns second-order misfits into recurring market demand."
 introduces:
   - "solution-driven world"
@@ -19,7 +19,7 @@ exit_tests:
 
 <BumpsIcon name="solution" eyebrow="Part II · Economic Systems" />
 
-# <BumpsIcon name="solution" :size="28" /> 2.2.3 The Solution-Driven World
+# <BumpsIcon name="solution" :size="28" /> 2.2.3 Solutions
 
 > *"We fail more often because we solve the wrong problem than because we get the wrong solution to the right problem."*
 > — **Russell L. Ackoff**, *Redesigning the Future* (1974)
@@ -83,7 +83,7 @@ Modern business and policy often celebrate **"innovation"** as an automatic virt
 | Optional *(unless problem-driven)* | Not optional — ignoring it brings real decline |
 | Subjective value *(untethered from need)* | Objective value measured by real consequences |
 
-Over time, those standalone products, services, and solution buffers do not sit in isolation — they stack and interlock across decades into deeply coupled **Systems-of-Systems**. That brings us to **[2.2.4 Systems-of-Systems](./06-systems-of-systems.md)**.
+Over time, those standalone products, services, and solution buffers do not sit in isolation — they stack and interlock across decades into deeply coupled **Systems-of-Systems**. That brings us to **[2.2.4 Systems](./06-systems-of-systems.md)**.
 
 > [!IMPORTANT] Key Points
 > - Other species build biodegradable, survival-bound solutions (**Dawkins**, 1982; **Odling-Smee, Laland & Feldman**, 2003); only humans let stacked, non-biodegradable, tradable solutions become the operating system itself.
