@@ -39,7 +39,7 @@ const PART_GROUPS = [
   {
     id: 'part-3',
     label: 'Part III',
-    name: "Part III — What's Our Strategy?",
+    name: 'Part III — Choosing a Strategy',
     files: [
       '02-todays-economic-system/30-part-3-summary',
       '02-todays-economic-system/31-what-strategy-actually-is',

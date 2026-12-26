@@ -69,7 +69,7 @@ function buildBookSidebar(contentRoot) {
       ]
     },
     {
-      text: "Part III — What's Our Strategy?",
+      text: 'Part III — Choosing a Strategy',
       link: '/02-todays-economic-system/30-part-3-summary',
       collapsed: false,
       items: [
@@ -353,7 +353,7 @@ export default withPwa(defineConfig({
       { text: 'Introduction', link: '/introduction' },
       { text: 'Part I: Common Ground', link: '/01-our-common-ground/00-part-1-summary' },
       { text: 'Part II: Economic Systems', link: '/02-todays-economic-system/00-part-2-summary' },
-      { text: "Part III: What's Our Strategy?", link: '/02-todays-economic-system/30-part-3-summary' },
+      { text: 'Part III: Choosing a Strategy', link: '/02-todays-economic-system/30-part-3-summary' },
       { text: 'Part IV: BUMPONOMICS®', link: '/03-bumponomics/00-part-3-summary' },
       { text: 'Part V: Theory Into Practice', link: '/04-possible-directions-and-transition/00-part-4-summary' },
       { text: 'Part VI: Applications', link: '/05-seeing-it-in-motion/00-part-5-summary' },

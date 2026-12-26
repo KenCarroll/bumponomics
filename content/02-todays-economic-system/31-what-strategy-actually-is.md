@@ -17,7 +17,7 @@ exit_tests:
   - "Illustrates why viable journeys tack along a winding path rather than follow a rigid straight-line plan."
 ---
 
-<BumpsIcon name="direction" eyebrow="Part III · What's Our Strategy?" />
+<BumpsIcon name="direction" eyebrow="Part III · Choosing a Strategy" />
 
 # <BumpsIcon name="direction" :size="28" /> 3.1 What Is Strategy?
 

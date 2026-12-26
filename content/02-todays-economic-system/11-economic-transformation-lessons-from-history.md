@@ -72,7 +72,7 @@ Applying Ackoff's method while honouring his **two constraints and one requireme
 2. **Operationally viable *(Constraint 2)*:** Capable of surviving and functioning in today's real world under current laws and human behaviour.
 3. **Capable of rapid and effective learning and adaptation *(Requirement)*:** Designed to observe its own outcomes and be continuously redesigned by its participants as conditions shift.
 
-Before drafting a formal design brief, **[Part III — What's Our Strategy?](./30-part-3-summary.md)** clarifies strategy (`3.1`), completes our **Situational Analysis (`3.2`)**, and moves through **Strategic Synthesis (`3.3`)** — leading directly into **[3.3.4 A Viable Economic Model](./12-an-idealised-economic-system.md)** and Part IV.
+Before drafting a formal design brief, **[Part III — Choosing a Strategy](./30-part-3-summary.md)** clarifies strategy (`3.1`), completes our **Situational Analysis (`3.2`)**, and moves through **Strategic Synthesis (`3.3`)** — leading directly into **[3.3.4 A Viable Economic Model](./12-an-idealised-economic-system.md)** and Part IV.
 
 > [!IMPORTANT] Key Points
 > - **Roger Bootle & James Vitali** (*Economic Transformation: Lessons From History*, Policy Exchange, 2024) show across eight post-war countries that real turnarounds require long-term strategy, coordinated packages, micro-level bottleneck reform, and sustained political support — never a single silver bullet.

@@ -52,7 +52,7 @@ title: "Table of Contents"
 
 ---
 
-### <BumpsIcon name="direction" :size="20" /> [Part III — What's Our Strategy?](./02-todays-economic-system/30-part-3-summary.md)
+### <BumpsIcon name="direction" :size="20" /> [Part III — Choosing a Strategy](./02-todays-economic-system/30-part-3-summary.md)
 *Bridging analysis and action — clarifying **What Is Strategy? (`3.1`)**, completing our **Situational Analysis (`3.2`)**, and moving into **Strategic Synthesis (`3.3`)** in plain English, still with zero BUMPS® jargon.*
 
 * **[3.1 What Is Strategy?](./02-todays-economic-system/31-what-strategy-actually-is.md):** Demystifying strategy as a universal Micro/Meso/Macro synthesis discipline (*Who, Why, Where, When, What, How*) and charting a winding path through shifting terrain.

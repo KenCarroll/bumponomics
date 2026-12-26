@@ -12,7 +12,7 @@ Activate this skill whenever drafting, editing, restructuring, or reviewing any 
 2. **6-Part Architecture & Zero Premature Jargon:**
    - **Part I — Common Ground** = Pure Micro, Meso, Macro lived reality — **zero BUMPS jargon** (`[PREMATURE BUMPS WALL]`).
    - **Part II — Economic Systems** = Anatomy (`Planet → Participants & Organisations → Products, Services & Solutions → Growth`), 17 economic schools, 5 technological waves, and 8 national turnarounds — **zero BUMPS jargon**.
-   - **Part III — What's Our Strategy?** = Universal plain-English strategy (`3.1`–`3.4`), Problem-Solving Problem Solving (`3.5`), and A Viable Economic Model (`3.6`) — **zero BUMPS jargon**.
+   - **Part III — Choosing a Strategy** = Plain-English strategy (`3.1`), Situational Analysis (`3.2.1`–`3.2.6`), and Strategic Synthesis (`3.3.1`–`3.3.4`) — **zero BUMPS jargon**.
    - **Part IV — BUMPONOMICS®** = Unified BUMPS® thinking unfolding directly from `Progress(±) = f(Places, Participants, Problems)` across Setting Course (`4.1`), Places (`4.2`), Participants (`4.3`), Problems (`4.4`), Putting Them in Motion (`4.5`), Visualising Problems (`4.6`), Living and Artificial Intelligence (`4.7`), and Decision Making (`4.8`).
    - **Part V — Theory Into Practice** = Deploying BUMPONOMICS® operationally (`5.1.1`–`5.1.5`) before transparently presenting the author's Compass (`5.2.1`–`5.2.4`: `GIVE`, `HI > AI`, Future Horizons, PESTEL).
    - **Part VI — Applications** = Seeing It in Motion (`6.1`), Micro (`6.2`), Meso (`6.3`), Macro (`6.4`), and Cross-Scale Enablers (`6.5`).

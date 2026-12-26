@@ -35,7 +35,7 @@ This companion reference distils the core economic arguments of **BUMPONOMICS®*
 - **[2.3.3 National Turnarounds](/02-todays-economic-system/11-economic-transformation-lessons-from-history):** **Roger Bootle & James Vitali's** eight post-war national turnarounds and ten empirical lessons (Policy Exchange, 2024), revealing political bottlenecks and setting up **Ackoff's** idealised design.
 ---
 
-## Part III — What's Our Strategy?
+## Part III — Choosing a Strategy
 - **[3.1 What Is Strategy?](/02-todays-economic-system/31-what-strategy-actually-is):** Demystifies strategy as a universal Micro/Meso/Macro synthesis process (*Who, Why, Where, When, What, How*), breaking large manoeuvres into coordinated actions along a winding path.
 - **[3.2.1 Where We Stand](/02-todays-economic-system/31b-taking-stock):** Synthesises the diagnosis from Parts I and II, answers the six plain diagnostic questions directly, and draws explicit **Out of Bounds** and **Anti-Direction** limits.
 - **[3.2.2 Systems Thinking](/02-todays-economic-system/225-systems-thinking):** Domain sciences and systems engineering built much of today's technosphere, while systems thinking (**Bertalanffy**, **Forrester**, **Ackoff**, **Checkland**, **Meadows**) exposed feedback loops and delays — yet starting with *"the system"* still traps attention inside institutional walls.

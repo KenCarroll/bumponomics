@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "Part III — What's Our Strategy?"
+title: "Part III — Choosing a Strategy"
 status: active
 objective: "Frame Part III as the strategic synthesis bridge between Parts I–II analysis and Part IV framework design, using zero specialist jargon."
 introduces: []
@@ -12,9 +12,9 @@ exit_tests:
   - "Maps all eleven Part III chapters (3.1 to 3.3.4) from strategy fundamentals through situational stocktaking and human lenses to the Viable Economic Model design brief."
 ---
 
-<BumpsIcon name="direction" eyebrow="Part III · What's Our Strategy?" />
+<BumpsIcon name="direction" eyebrow="Part III · Choosing a Strategy" />
 
-# Part III — What's Our Strategy?
+# Part III — Choosing a Strategy
 
 > *"The essence of strategy is choosing what not to do."*
 > — **Michael E. Porter**, *"What Is Strategy?"*, *Harvard Business Review* (1996)
