@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "3.2.3 Many Directions, Common Means"
+title: "3.3.2 Many Directions, Common Means"
 status: active
 objective: "Compare four competing societal directions, demonstrate why strategic diversity expands resilience, and conclude that strategy requires shared common means."
 introduces:
@@ -8,16 +8,16 @@ introduces:
   - "Common Means Strategy"
 out_of_scope:
   - "Selecting one uniform ideology or national destination for all societies."
-  - "Naming the universal substrate those common means operate on (handled in Chapter 3.2.4) or introducing Part IV framework vocabulary."
+  - "Naming the universal substrate those common means operate on (handled in Chapter 3.3.3) or introducing Part IV framework vocabulary."
 exit_tests:
   - "Evaluates the core aim, strength, and standalone blind spot of all four real-world strategic directions."
   - "Uses Ashby's (1956) Law of Requisite Variety to justify protecting diverse directions instead of imposing monocultures."
   - "Identifies the four shared underlying ingredients and lands the strategic conclusion to build common means rather than one uniform destination."
 ---
 
-<BumpsIcon name="direction" eyebrow="Part III · 3.2 Strategic Synthesis" />
+<BumpsIcon name="direction" eyebrow="Part III · 3.3 Strategic Synthesis" />
 
-# <BumpsIcon name="direction" :size="28" /> 3.2.3 Many Directions, Common Means
+# <BumpsIcon name="direction" :size="28" /> 3.3.2 Many Directions, Common Means
 
 > *"Uniformity is not nature's way; diversity is nature's way."*
 > — **Vandana Shiva**, *India Divided: Diversity and Democracy Under Attack* (2003)
@@ -74,7 +74,7 @@ Synthesising Parts I and II — and weighing our real options honestly — leads
 
 **Do not try to force humanity onto one uniform destination. Instead, focus on assembling the common means that let diverse people, organisations, and societies steer towards their own directions — and navigate inevitable collisions without spiralling into mutual ruin.**
 
-That raises one decisive question: **what shared, real-world anchor can bring all of our Situational Analysis lenses (`3.1`) and these four strategic ingredients into motion together?** That brings us directly to **[3.2.4 Problem-Solving Problem Solving](./24-problem-solving-problem-solving.md)**.
+That raises one decisive question: **what shared, real-world anchor can bring all of our Situational Analysis lenses (`3.2`) and these four strategic ingredients into motion together?** That brings us directly to **[3.3.3 Problem-Solving Problem Solving](./24-problem-solving-problem-solving.md)**.
 
 > [!IMPORTANT] Key Points
 > - **Four Real Directions, No Single Monopoly:** Market optimisation, institutional reform, local stewardship, and systemic transformation each hold real strengths and real limits — diversity of directions expands resilience and opportunity (**Ashby**, 1956).

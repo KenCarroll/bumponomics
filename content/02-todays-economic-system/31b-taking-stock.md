@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "3.1.1 Where We Stand"
+title: "3.2.1 Where We Stand"
 status: active
 objective: "Synthesise the Parts I–II diagnosis into six plain diagnostic questions and explicit hard limits we refuse before examining wider thinking lenses and strategy."
 introduces:
@@ -8,8 +8,7 @@ introduces:
   - "Six Plain Diagnostic Questions"
   - "Hard Situational Limits"
 out_of_scope:
-  - "Formalising strategy, Scope Boundaries, Anti-Direction, and the Winding Path (handled in Chapter 3.2.1)."
-  - "Forecasting multiple future horizons or modelling cross-scale and intergenerational costs (handled in Chapter 3.2.2)."
+  - "Forecasting multiple future horizons or modelling cross-scale and intergenerational costs (handled in Chapter 3.3.1)."
   - "Prescribing a single uniform national destination or introducing Part IV framework vocabulary."
 exit_tests:
   - "Distils Parts I and II into four root realities: colliding scales, volume blindness, stacked legacy complexity, and stalled policy patching."
@@ -17,14 +16,14 @@ exit_tests:
   - "Draws explicit hard limits separating what we refuse to impose from what remains open to honest experimentation."
 ---
 
-<BumpsIcon name="direction" eyebrow="Part III · 3.1 Situational Analysis" />
+<BumpsIcon name="direction" eyebrow="Part III · 3.2 Situational Analysis" />
 
-# <BumpsIcon name="direction" :size="28" /> 3.1.1 Where We Stand
+# <BumpsIcon name="direction" :size="28" /> 3.2.1 Where We Stand
 
 > *"If we could first know where we are, and whither we are tending, we could then better judge what to do, and how to do it."*
 > — **Abraham Lincoln**, *"House Divided" Speech* (16 June 1858)
 
-Before choosing a new strategic course, we need an honest **situational analysis**: pausing to take stock of what Parts I and II actually proved, answering six plain human questions (*Who, Why, Where, When, What, How*), and drawing clear boundaries separating what sits open from what we refuse.
+Applying Chapter 3.1's discipline directly to Parts I and II opens our **Situational Analysis**: pausing to take stock of what the evidence actually proved, answering the six plain questions (*Who, Why, Where, When, What, How*), and drawing our **Out of Bounds** and **Anti-Direction** limits explicitly.
 
 ---
 
@@ -44,13 +43,13 @@ Stepping back from the detail of Parts I and II, four stubborn realities stand o
 Putting six plain human questions (*Who, Why, Where, When, What, How*) directly to that diagnosis gives us a clear, grounded starting position:
 
 | Question | Our Grounded Economic Answer |
-| :--- | :--- |
-| <BumpsIcon name="social" :size="16" /> **Who** | Everyone living inside the system — individuals and families (**Micro**), teams, enterprises, and public bodies (**Meso**), and communities, governments, and living ecosystems (**Macro**). No single elite or committee owns the journey. |
-| <BumpsIcon name="deciding" :size="16" /> **Why** | Escalating discomfort, disadvantage, burnout, institutional gridlock, and ecological overshoot — paired with the real opportunity to align modern technology and human ingenuity with living vitality. |
-| <BumpsIcon name="direction" :size="16" /> **Where** | Towards an economy that actively improves human wellbeing, organisational health, and the living environment together — rather than trading one off against another. |
-| <BumpsIcon name="time" :size="16" /> **When** | **Now**, because demographic shifts, ecological limits, institutional strain, and rapid AI automation are converging simultaneously, closing the window for comfortable delay. |
-| <BumpsIcon name="what" :size="16" /> **What** | Finite human time, cognitive bandwidth, physical resources, energy, and social trust — none of which can be treated as infinite or free. |
-| <BumpsIcon name="skill" :size="16" /> **How** | Through reversible, real-world learning that stays honest about living nature — recognising that competition and even aggression are natural responses alongside cooperation, while steering those forces so we do not lose our people or destroy the environment we depend on. |
+| :---: | :--- |
+| <span class="q-cell-stack"><BumpsIcon name="social" :size="20" /><strong>Who</strong></span> | Everyone living inside the system — individuals and families (**Micro**), teams, enterprises, and public bodies (**Meso**), and communities, governments, and living ecosystems (**Macro**). No single elite or committee owns the journey. |
+| <span class="q-cell-stack"><BumpsIcon name="deciding" :size="20" /><strong>Why</strong></span> | Escalating discomfort, disadvantage, burnout, institutional gridlock, and ecological overshoot — paired with the real opportunity to align modern technology and human ingenuity with living vitality. |
+| <span class="q-cell-stack"><BumpsIcon name="direction" :size="20" /><strong>Where</strong></span> | Towards an economy that actively improves human wellbeing, organisational health, and the living environment together — rather than trading one off against another. |
+| <span class="q-cell-stack"><BumpsIcon name="time" :size="20" /><strong>When</strong></span> | **Now**, because demographic shifts, ecological limits, institutional strain, and rapid AI automation are converging simultaneously, closing the window for comfortable delay. |
+| <span class="q-cell-stack"><BumpsIcon name="what" :size="20" /><strong>What</strong></span> | Finite human time, cognitive bandwidth, physical resources, energy, and social trust — none of which can be treated as infinite or free. |
+| <span class="q-cell-stack"><BumpsIcon name="skill" :size="20" /><strong>How</strong></span> | Through reversible, real-world learning that stays honest about living nature — recognising that competition and even aggression are natural responses alongside cooperation, while steering those forces so we do not lose our people or destroy the environment we depend on. |
 
 ---
 
@@ -61,7 +60,7 @@ Before moving further, our diagnosis also lets us state plainly **what we refuse
 * **What We Refuse to Impose *(Scope Limits)*:** We refuse to prescribe one uniform ideology or national destination for eight billion people. We refuse to wait for a mythical benign central planner to fix everything from the top down. And we refuse to pretend money, markets, or existing institutions can simply be switched off overnight.
 * **What We Refuse to Tolerate *(Red Lines)*:** We refuse endless material expansion that hollows out human health, community cohesion, or planetary life support. We refuse concentrating opaque decision power in unaccountable bureaucracies or automated machines. And we refuse buying short-term comfort today by exporting ecological or financial collapse onto future generations.
 
-Everything between those limits remains open to honest experimentation. Yet before turning to strategy itself (`3.2`), one further piece of situational analysis matters: **what thinking lenses has humanity already built to understand complex systems, open networks, steering, and human behaviour itself?** That opens **[3.1.2 Systems Thinking](./225-systems-thinking.md)**.
+Everything between those limits remains open to honest experimentation. Yet before turning to **Strategic Synthesis (`3.3`)**, one further piece of situational analysis matters: **what thinking lenses has humanity already built to understand complex systems, open networks, steering, and human behaviour itself?** That opens **[3.2.2 Systems Thinking](./225-systems-thinking.md)**.
 
 > [!IMPORTANT] Key Points
 > - **Honest Diagnosis:** Parts I and II show four root realities — colliding Micro/Meso/Macro yardsticks, volume blindness, stacked legacy complexity, and political deadlock around single-issue patches.

@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "3.2.4 Problem-Solving Problem Solving"
+title: "3.3.3 Problem-Solving Problem Solving"
 status: active
 objective: "Identify lived problems as the universal substrate for shared means and argue for embedding problem-transformation as an operational progress engine."
 introduces:
@@ -8,7 +8,7 @@ introduces:
   - "Embedded Problem-Transformation"
   - "Reusable Progress Engine"
 out_of_scope:
-  - "Formalising the nine guiding principles of the design brief (handled in Chapter 3.2.5)."
+  - "Formalising the nine guiding principles of the design brief (handled in Chapter 3.3.4)."
   - "Introducing Part IV framework vocabulary or software tool specifications."
 exit_tests:
   - "Contrasts conventional one-off problem-solving with embedded problem-transformation across Micro, Meso, and Macro life."
@@ -16,14 +16,14 @@ exit_tests:
   - "Establishes the dual requirement of developing a progress engine and operationalising it in real-world conditions."
 ---
 
-<BumpsIcon name="direction" eyebrow="Part III · 3.2 Strategic Synthesis" />
+<BumpsIcon name="direction" eyebrow="Part III · 3.3 Strategic Synthesis" />
 
-# <BumpsIcon name="direction" :size="28" /> 3.2.4 Problem-Solving Problem Solving
+# <BumpsIcon name="direction" :size="28" /> 3.3.3 Problem-Solving Problem Solving
 
 > *"We cannot solve our problems with the same thinking we used when we created them."*
 > — **Attributed to Albert Einstein** *(paraphrasing his 1946 call for "a new type of thinking")*
 
-Our **Situational Analysis** (`3.1.1`–`3.1.6`) examined where we stand alongside five major lenses modern inquiry has built — **Systems Thinking**, **Networks Thinking**, **Cybernetics**, **Studying the Human**, and **Human Conflict** — and our strategy work (`3.2.1`–`3.2.3`) showed why diverse directions rely on assembling common means. Stepping back from Parts I and II (`2.1`–`2.3`) and our synthesis so far, three plain choices sit on the table:
+Our **Situational Analysis** (`3.2.1`–`3.2.6`) examined where we stand alongside five major lenses modern inquiry has built — **Systems Thinking**, **Networks Thinking**, **Cybernetics**, **Studying the Human**, and **Human Conflict** — and our strategic synthesis (`3.3.1`–`3.3.2`) showed why diverse directions rely on assembling common means. Stepping back from Parts I and II (`2.1`–`2.3`) and our work so far, three plain choices sit on the table:
 
 1. **Accept the status quo:** Leave today's rules untouched and hope technology or market corrections somehow outrun the strain.
 2. **Keep patching symptoms:** Bolt another round of taxes, subsidies, or reporting rules onto a foundation whose incentives still pull personal life, organisations, and nature apart.
@@ -73,9 +73,9 @@ From the start, that meant holding two halves together at the same time:
 
 I only came across **Russell L. Ackoff's** *idealised design* method (Chapter 2.3.3) much later in the journey. Yet when I read his rules — technologically feasible, operationally viable, and capable of rapid learning — they gave a rigorous name to the exact product-and-operations instinct already guiding this work.
 
-With that direction clear, **[3.2.5 A Viable Economic Model](./12-an-idealised-economic-system.md)** turns this approach into a nine-principle design brief.
+With that direction clear, **[3.3.4 A Viable Economic Model](./12-an-idealised-economic-system.md)** turns this approach into a nine-principle design brief.
 
 > [!IMPORTANT] Key Points
-> - Stepping back from Parts I and II (`2.1`–`2.3`) and our Situational Analysis (`3.1`) reveals an obvious pattern hidden in plain sight: **problems are everywhere**, yet society rarely focuses on getting better at transforming them.
+> - Stepping back from Parts I and II (`2.1`–`2.3`) and our Situational Analysis (`3.2`) reveals an obvious pattern hidden in plain sight: **problems are everywhere**, yet society rarely focuses on getting better at transforming them.
 > - Popular operating models — **Learning Organisations**, **Agile and Lean**, **Data-Driven Optimisation**, and **Restructuring** — each stall when disconnected from real, lived problems.
-> - Moving beyond one-off *"problem-solving"* to **embed problem-transformation** builds a reusable **progress engine** across **Micro, Meso, and Macro** life — setting up the formal design brief in **Chapter 3.2.5**.
+> - Moving beyond one-off *"problem-solving"* to **embed problem-transformation** builds a reusable **progress engine** across **Micro, Meso, and Macro** life — setting up the formal design brief in **Chapter 3.3.4**.

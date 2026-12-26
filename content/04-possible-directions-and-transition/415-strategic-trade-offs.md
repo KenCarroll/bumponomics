@@ -29,7 +29,7 @@ Chapter 4.5.2 introduced the **TRADE-OFFS** ledger for everyday decisions. At th
 
 ## Three Macro Trade-Off Dilemmas
 
-Building on the three real-world cost collisions introduced in Chapter 3.2.2 (**Stern**, 2006; **Bastiat**, 1850), **BUMPONOMICS®** maps each strategic dilemma directly onto **4D** strain, **Bumpstrata™**, and **-GIVE**:
+Building on the three real-world cost collisions introduced in Chapter 3.3.1 (**Stern**, 2006; **Bastiat**, 1850), **BUMPONOMICS®** maps each strategic dilemma directly onto **4D** strain, **Bumpstrata™**, and **-GIVE**:
 
 * **Cross-Scale Collisions (Micro vs. Meso vs. Macro):** A Macro move — rapid decarbonisation, industrial reshoring, fiscal tightening, or AI acceleration — can improve an aggregate national indicator while inflicting acute Micro *Disadvantage* or *Dysfunction* on specific towns, industries, or households. When those localised losses are brushed off as statistical averages, trust collapses and political backlash stalls the entire transition.
 * **Intergenerational and Time-Horizon Trade-Offs:** Short-term relief — deferred infrastructure maintenance, structural debt, or ecological depletion — buys comfort today by exporting `-GIVE` onto future decades. Economist **Nicholas Stern** (*The Economics of Climate Change*, 2006) showed how steep financial discount rates quietly erase distant harm from today's spreadsheets, locking future generations into deeper **Bumpstrata™** progress traps (**Ronald Wright**, 2004).

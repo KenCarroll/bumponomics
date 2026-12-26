@@ -73,8 +73,9 @@ function buildBookSidebar(contentRoot) {
       link: '/02-todays-economic-system/30-part-3-summary',
       collapsed: false,
       items: [
+        d('02-todays-economic-system/31-what-strategy-actually-is'),
         {
-          text: '3.1 Situational Analysis',
+          text: '3.2 Situational Analysis',
           collapsed: false,
           items: [
             d('02-todays-economic-system/31b-taking-stock'),
@@ -86,10 +87,9 @@ function buildBookSidebar(contentRoot) {
           ]
         },
         {
-          text: '3.2 Strategic Synthesis',
+          text: '3.3 Strategic Synthesis',
           collapsed: false,
           items: [
-            d('02-todays-economic-system/31-what-strategy-actually-is'),
             d('02-todays-economic-system/31c-navigating-uncertainty-and-real-costs'),
             d('02-todays-economic-system/32-many-directions-common-means'),
             d('02-todays-economic-system/24-problem-solving-problem-solving'),

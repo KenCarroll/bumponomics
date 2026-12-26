@@ -373,5 +373,26 @@ body {
   text-decoration-color: var(--vp-c-brand-1);
 }
 
+/* Stacked icon-above-label table cells (e.g. 5W+H strategy tables) */
+.vp-doc .q-cell-stack {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-width: 60px;
+  text-align: center;
+  line-height: 1.25;
+}
+
+@media (max-width: 640px) {
+  .vp-doc .q-cell-stack {
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 6px;
+    min-width: 0;
+  }
+}
+
 
 

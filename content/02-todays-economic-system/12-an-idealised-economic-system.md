@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "3.2.5 A Viable Economic Model"
+title: "3.3.4 A Viable Economic Model"
 status: active
 objective: "Translate the strategic conclusion into a Viable Economic Model (VEM) governed by fractal rules, macro stabilisers, and nine scale-free guiding principles."
 introduces:
@@ -16,9 +16,9 @@ exit_tests:
   - "Specifies all nine guiding principles with Statement, Rationale, and Implication, culminating in Popper's (1934) falsifiability requirement."
 ---
 
-<BumpsIcon name="direction" eyebrow="Part III · 3.2 Strategic Synthesis" />
+<BumpsIcon name="direction" eyebrow="Part III · 3.3 Strategic Synthesis" />
 
-# <BumpsIcon name="direction" :size="28" /> 3.2.5 A Viable Economic Model
+# <BumpsIcon name="direction" :size="28" /> 3.3.4 A Viable Economic Model
 
 > *"You never change things by fighting the existing reality. To change something, build a new model that makes the existing model obsolete."*
 > — **Attributed to R. Buckminster Fuller**
@@ -64,7 +64,7 @@ As systems thinker **Donella Meadows** (*Thinking in Systems*, 2008) showed, a s
 
 ## Nine Simple Principles to Steer Emergent Behaviour
 
-As **Craig Reynolds's** *Boids* simulation (Chapter 3.2.2) showed, a flock needs no central conductor: just three simple local rules (*stay close, match direction, avoid collisions*) produce global **cohesion, coherence, and adaptability**. In human societies — where people hold competing interests and real conflicts — simple principles serve as shared constitutional guardrails for negotiating differences rather than mechanical flocking.
+As **Craig Reynolds's** *Boids* simulation (Chapter 3.3.1) showed, a flock needs no central conductor: just three simple local rules (*stay close, match direction, avoid collisions*) produce global **cohesion, coherence, and adaptability**. In human societies — where people hold competing interests and real conflicts — simple principles serve as shared constitutional guardrails for negotiating differences rather than mechanical flocking.
 
 A **Viable Economic Model** works the same way. Rather than imposing a giant central rulebook, it rewires our core reality through **nine simple, hard-to-argue-against principles** — each structured with a clear **Statement**, **Rationale**, and practical **Implication** (the standard architecture principles pattern, **The Open Group / TOGAF**):
 

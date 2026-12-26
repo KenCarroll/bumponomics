@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "3.2.2 Uncertainty and Consequences"
+title: "3.3.1 Uncertainty and Consequences"
 status: active
 objective: "Establish three plain-English disciplines for moving through shifting terrain: reading multiple horizons, accounting for real costs, and coordinating independent cohorts."
 introduces:
@@ -8,7 +8,7 @@ introduces:
   - "Cross-Scale and Intergenerational Cost Collisions"
   - "Minimum Specification Coordination"
 out_of_scope:
-  - "Comparing competing strategic directions for society (handled in Chapter 3.2.3)."
+  - "Comparing competing strategic directions for society (handled in Chapter 3.3.2)."
   - "Introducing Part IV framework vocabulary or quantitative pricing formulas."
 exit_tests:
   - "Pairs Wack's (1985) scenario thinking with Sharpe's (2013) Three Horizons (H1, H2, H3) to explain why single-line forecasts fail."
@@ -16,16 +16,16 @@ exit_tests:
   - "Explains how independent cohorts coordinate without central micromanagement through Chapman's (2002) minimum specification and Reynolds's (1987) local rules."
 ---
 
-<BumpsIcon name="direction" eyebrow="Part III · 3.2 Strategic Synthesis" />
+<BumpsIcon name="direction" eyebrow="Part III · 3.3 Strategic Synthesis" />
 
-# <BumpsIcon name="direction" :size="28" /> 3.2.2 Uncertainty and Consequences
+# <BumpsIcon name="direction" :size="28" /> 3.3.1 Uncertainty and Consequences
 
 > *"Scenarios deal with two worlds: the world of facts and the world of perceptions. They explore for facts but they aim at perceptions inside the heads of decision makers."*
 > — **Pierre Wack**, *"Scenarios: Shooting the Rapids"*, *Harvard Business Review* (1985)
 
-Knowing where we stand (`3.1.1`) still leaves a practical reality squarely in front of us: **the ground never stops moving.** Between **Now** and any distant **Future**, technologies break open, demographics shift, climate shocks arrive, and people's own priorities evolve.
+Knowing where we stand (`3.2.1`) — and seeing the complexity, human study, and conflict dynamics across our Situational Analysis (`3.2`) — leaves a practical reality squarely in front of us: **the ground never stops moving.** Between **Now** and any distant **Future**, technologies break open, demographics shift, climate shocks arrive, and people's own priorities evolve.
 
-That is why our strategy map in Chapter 3.2.1 never draws a straight ruler line. Real strategy requires three plain-English disciplines for moving through shifting terrain without fooling ourselves: **reading multiple time horizons**, **facing real costs honestly**, and **coordinating independent people without central command**.
+That is why our strategy map in Chapter 3.1 never draws a straight ruler line. Real strategy requires three plain-English disciplines for moving through shifting terrain without fooling ourselves: **reading multiple time horizons**, **facing real costs honestly**, and **coordinating independent people without central command**.
 
 ---
 
@@ -69,7 +69,7 @@ Systems thinker **Jake Chapman** (*System Failure*, 2002) described the workable
 
 Just as **Craig Reynolds's** *Boids* simulation (1987) showed birds flying in coherent flocks through simple local rules, and **James P. Carse** (*Finite and Infinite Games*, 1986) showed how long-term players keep the game alive for everyone, independent cohorts stay coherent through clear boundaries, honest feedback, and mutual accountability.
 
-That brings us directly to the central strategic question of Part III: **if millions of independent actors hold different values, climates, and priorities, should we even try to push everyone towards one single destination?** That opens **[3.2.3 Many Directions, Common Means](./32-many-directions-common-means.md)**.
+That brings us directly to the central strategic question of Part III: **if millions of independent actors hold different values, climates, and priorities, should we even try to push everyone towards one single destination?** That opens **[3.3.2 Many Directions, Common Means](./32-many-directions-common-means.md)**.
 
 > [!IMPORTANT] Key Points
 > - **Navigate Horizons, Not Single Forecasts:** Scenario thinking (**Wack**, 1985) and **Three Horizons** (**Sharpe**, 2013) keep today's essentials running (**H1**) while opening bridges (**H2**) towards healthier emerging patterns (**H3**).

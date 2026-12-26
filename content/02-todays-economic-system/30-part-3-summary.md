@@ -8,8 +8,8 @@ out_of_scope:
   - "Repeating the detailed Micro, Meso, and Macro analysis already established in Parts I and II."
   - "Introducing Part IV framework vocabulary or formal model mechanics."
 exit_tests:
-  - "Contrasts Parts I–II analysis with Part III's two-branch bridge from Situational Analysis (3.1) to Strategic Synthesis (3.2) while maintaining zero specialist jargon."
-  - "Maps all eleven Part III chapters (3.1.1 to 3.2.5) from situational stocktaking and human lenses through strategy to the Viable Economic Model design brief."
+  - "Contrasts Parts I–II analysis with Part III's three-part bridge from What Is Strategy (3.1) through Situational Analysis (3.2) to Strategic Synthesis (3.3) while maintaining zero specialist jargon."
+  - "Maps all eleven Part III chapters (3.1 to 3.3.4) from strategy fundamentals through situational stocktaking and human lenses to the Viable Economic Model design brief."
 ---
 
 <BumpsIcon name="direction" eyebrow="Part III · What's Our Strategy?" />
@@ -27,20 +27,20 @@ Parts I and II were **analysis**: understanding *Past and History* so we can see
 
 ## How Part III Unfolds
 
-Part III bridges **Analysis** and **Action** in two clean stages: first completing our **Situational Analysis (`3.1`)**, then moving into **Strategic Synthesis (`3.2`)**.
+Part III bridges **Analysis** and **Action** in three clean stages: clarifying **What Is Strategy? (`3.1`)**, completing our **Situational Analysis (`3.2`)**, and moving into **Strategic Synthesis (`3.3`)**.
 
 | Chapter | What It Covers |
 | :--- | :--- |
-| **3.1 Situational Analysis** | *Where we stand and the five lenses humanity built for complexity and human behaviour* |
-| **[3.1.1 Where We Stand](./31b-taking-stock.md)** | Synthesising Parts I–II across *Who, Why, Where, When, What, How* and setting explicit boundaries. |
-| **[3.1.2 Systems Thinking](./225-systems-thinking.md)** | How domain sciences, systems engineering, and systems thinking built the technosphere — and hit institutional walls. |
-| **[3.1.3 Networks Thinking](./227-networks-thinking.md)** | How network science, complexity science (**Holland**, **Kauffman**, **Mitchell**), and polycentric governance (**Ostrom**) map open terrain. |
-| **[3.1.4 Cybernetics](./228-cybernetics.md)** | The steersman's science (*kybernetes*) — feedback (**Wiener**), Requisite Variety (**Ashby**), observer awareness (**von Foerster**), and viability (**Beer**). |
-| **[3.1.5 Studying the Human](./229-studying-the-human.md)** | How humans study themselves across **Philosophy**, **Psychology**, **Sociology**, and **Anthropology and Human Ecology**. |
-| **[3.1.6 Human Conflict](./230-human-conflict.md)** | Emotional triggers (**LeDoux**, **Goleman**), intractable identity spirals (**Burgess & Burgess**), and **conflict transformation** (**Lederach**, **Follett**). |
-| **3.2 Strategic Synthesis** | *Choosing what we will do — and refuse — before building a new progress engine* |
-| **[3.2.1 What Is Strategy?](./31-what-strategy-actually-is.md)** | Strategy as a universal Micro/Meso/Macro synthesis discipline (**Rumelt**, **Porter**, **Mintzberg**, **Lafley & Martin**) along a winding path. |
-| **[3.2.2 Uncertainty and Consequences](./31c-navigating-uncertainty-and-real-costs.md)** | Shifting horizons (**Wack**, **Sharpe**), cross-scale, intergenerational (**Stern**), and opportunity costs (**Bastiat**), and independent cohorts. |
-| **[3.2.3 Many Directions, Common Means](./32-many-directions-common-means.md)** | Weighing four strategic directions, why diversity expands opportunity (**Ashby**), and choosing to assemble common means. |
-| **[3.2.4 Problem-Solving Problem Solving](./24-problem-solving-problem-solving.md)** | Noticing the elephant in the room (*problems are everywhere*) and embedding problem-transformation as a progress engine. |
-| **[3.2.5 A Viable Economic Model](./12-an-idealised-economic-system.md)** | Applying **Russell L. Ackoff's** viability constraints into a **Viable Economic Model (VEM)** and nine fractal principles — launching **[Part IV](../03-bumponomics/00-part-3-summary.md)**. |
+| **[3.1 What Is Strategy?](./31-what-strategy-actually-is.md)** | Strategy's origins and universal Micro/Meso/Macro discipline (**Clausewitz**, **Chandler**, **Rumelt**, **Porter**, **Mintzberg**) along a winding path. |
+| **3.2 Situational Analysis** | *Where we stand and the five lenses humanity built for complexity and human behaviour* |
+| **[3.2.1 Where We Stand](./31b-taking-stock.md)** | Applying *Who, Why, Where, When, What, How* to Parts I–II and drawing explicit **Out of Bounds** and **Anti-Direction** limits. |
+| **[3.2.2 Systems Thinking](./225-systems-thinking.md)** | How domain sciences, systems engineering, and systems thinking built the technosphere — and hit institutional walls. |
+| **[3.2.3 Networks Thinking](./227-networks-thinking.md)** | How network science, complexity science (**Holland**, **Kauffman**, **Mitchell**), and polycentric governance (**Ostrom**) map open terrain. |
+| **[3.2.4 Cybernetics](./228-cybernetics.md)** | The steersman's science (*kybernetes*) — feedback (**Wiener**), Requisite Variety (**Ashby**), observer awareness (**von Foerster**), and viability (**Beer**). |
+| **[3.2.5 Studying the Human](./229-studying-the-human.md)** | How humans study themselves across **Philosophy**, **Psychology**, **Sociology**, and **Anthropology and Human Ecology**. |
+| **[3.2.6 Human Conflict](./230-human-conflict.md)** | Emotional triggers (**LeDoux**, **Goleman**), intractable identity spirals (**Burgess & Burgess**), and **conflict transformation** (**Lederach**, **Follett**). |
+| **3.3 Strategic Synthesis** | *Choosing what we will do — and refuse — before building a new progress engine* |
+| **[3.3.1 Uncertainty and Consequences](./31c-navigating-uncertainty-and-real-costs.md)** | Shifting horizons (**Wack**, **Sharpe**), cross-scale, intergenerational (**Stern**), and opportunity costs (**Bastiat**), and independent cohorts. |
+| **[3.3.2 Many Directions, Common Means](./32-many-directions-common-means.md)** | Weighing four strategic directions, why diversity expands opportunity (**Ashby**), and choosing to assemble common means. |
+| **[3.3.3 Problem-Solving Problem Solving](./24-problem-solving-problem-solving.md)** | Noticing the elephant in the room (*problems are everywhere*) and embedding problem-transformation as a progress engine. |
+| **[3.3.4 A Viable Economic Model](./12-an-idealised-economic-system.md)** | Applying **Russell L. Ackoff's** viability constraints into a **Viable Economic Model (VEM)** and nine fractal principles — launching **[Part IV](../03-bumponomics/00-part-3-summary.md)**. |
