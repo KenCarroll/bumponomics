@@ -23,6 +23,7 @@ title: "Table of Contents"
 * <BumpsIcon name="give" :size="17" /> **[Key Points — The Book at a Glance](./key-takeaways.md):** A single scannable reference distilling every chapter's core arguments across Parts I–VI.
 * <BumpsIcon name="perspective" :size="17" /> **[Intellectual Foundations & Related Fields](./foundations.md):** How *BUMPONOMICS®* connects to Systems Thinking, Complexity Science, Cybernetics, TRIZ, Game Theory, Collective Intelligence, Circular & Doughnut Economics, and Stakeholder Capitalism.
 * <BumpsIcon name="playbook" :size="17" /> **[Illustrative Landscapes Across Scales](./scenarios.md):** Nine transparently illustrative scenarios across Micro (Personal), Meso (Professional), and Macro (Social) scales showing how every Action creates the next emergent Problem.
+* <BumpsIcon name="bumpscape" :size="17" /> **[Illustrations — Visual Navigation](./illustrations.md):** Browse and navigate the book visually through every chapter illustration, archival plate, and diagram in reading order.
 
 ---
 
@@ -67,7 +68,7 @@ title: "Table of Contents"
 ---
 
 ### <BumpsIcon name="sparring" :size="20" /> [Part IV — BUMPONOMICS®](./03-bumponomics/00-part-3-summary.md)
-*The expedition into a HUMP (Hyper-BUMP) — setting our Compass and course, encountering real design problems along the road, weighing options, and making choices.*
+*The Progress Engine — turning Part III's nine-principle blueprint into a neutral, self-correcting operating framework across Compasses, Places, Participants, Problems, adaptive action, visual maps, AI, and decision order.*
 
 **4.1 Setting Course**
 * **[4.1.1 Setting a Compass](./03-bumponomics/06-compasses.md):** Purpose, self-authored Compasses (*Direction, Anti-Direction, Boundaries*), and why BUMPS® is a neutral framework.

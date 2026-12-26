@@ -5,7 +5,7 @@ title: "Key Points — The Book at a Glance"
 
 # Key Points — *BUMPONOMICS®* at a Glance
 
-This companion reference distils the core economic arguments of **BUMPONOMICS®** (*Living Edition v1.0*) across all five Parts — designed for rapid review, teaching, critique, and executive briefings.
+This companion reference distils the core economic arguments of **BUMPONOMICS®** (*Living Edition v1.0*) across all six Parts — designed for rapid review, teaching, critique, and executive briefings.
 
 > [!TIP] Short on time? Read by layer:
 > Jump straight into **[Micro (Individuals & Families)](/for-individuals)**, **[Meso (Businesses & Teams)](/for-business-leaders)**, **[Macro (Policy & Society)](/for-policymakers)** — or grab **[The Nine Rules of BUMPONOMICS®](/conclusion#the-nine-rules-of-bumponomics)** in 60 seconds.
@@ -48,7 +48,7 @@ This companion reference distils the core economic arguments of **BUMPONOMICS®*
 
 ---
 
-## Part IV — BUMPONOMICS® *(The Expedition Into a HUMP)*
+## Part IV — BUMPONOMICS® *(The Progress Engine)*
 - **[4.1.1 Setting a Compass](/03-bumponomics/06-compasses):** Purpose and self-authored Compasses (*Direction, Anti-Direction, Boundaries*) set course without rigid blueprints and establish BUMPS® as a neutral framework.
 - **[4.1.2 A Theory of Progress](/03-bumponomics/01-conditions-for-progress):** Replaces aimless *change* with a **Theory of Progress** (*change with purpose*) grounded in `Progress(±) = f(Places, Participants, Problems)` — driven by real problems, flocking (**Reynolds**), and shared problems (**Sherif**).
 - **[4.1.3 Progress Over Growth](/03-bumponomics/01b-progress-over-growth):** Separates quantity (*growth*) from living improvement (*progress*), mapping *Growth Without Progress*, *Progress Without Growth*, and *Progress Through Growth* — including progress through contraction and clean endings.

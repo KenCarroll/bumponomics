@@ -154,7 +154,7 @@ function hasActiveChild(items) {
             fetchpriority="high"
           />
           <figcaption>
-            From the kitchen table to the boardroom to the planet — how do we turn our problems into stepping stones for progress?
+            The landscape never stops shifting. How do we learn to adapt in real time — individually and collectively — and where could that take us?
           </figcaption>
         </figure>
       </div>

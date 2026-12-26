@@ -1,7 +1,7 @@
 ---
 id: 3c889597-fdeb-4e10-ae8c-9c1d0f520b50
 title: "BUMPONOMICS® — An Economy That Works for Life"
-description: "A new direction for economics and a pragmatic playbook for real change — turning today's real-world problems into viable progress."
+description: "A practical blueprint for building your own scalable progress engine — helping individuals, organisations, and nations shift beyond GDP growth towards sustainable progress."
 order: 0
 status: active
 layout: home
@@ -9,7 +9,7 @@ layout: home
 hero:
   name: "BUMPONOMICS®"
   text: "An Economy That Works for Life."
-  tagline: "A new direction for economics and a pragmatic playbook for real change — turning today's real-world problems into viable progress."
+  tagline: "A practical blueprint for building your own scalable progress engine — helping individuals, organisations, and nations shift beyond GDP growth towards sustainable progress."
   actions:
     - theme: brand
       text: Read the Book →

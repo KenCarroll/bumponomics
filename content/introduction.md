@@ -8,9 +8,9 @@ title: "Introduction"
 ## TL;DR — The Book in 60 Seconds
 
 > [!IMPORTANT] Respecting Your Finite Time and Attention
-> * **The Situation:** Today's economic system measures total sales volume while staying blind to human vitality, organisational burnout, and natural limits — pulling everyday life (Micro), enterprises (Meso), and society and the living planet (Macro) apart.
-> * **The Shift:** **BUMPONOMICS®** puts a progress engine at the centre of economics. Instead of hiding problems, blaming people, or patching symptoms with endless products, affected people surface real breakdowns, test small reversible moves, weigh honest costs, and stop once extra effort stops paying off.
-> * **The Payoff:** Groups organise around live problems and dissolve cleanly once those problems transform — improving living vitality and expanding real options inside natural limits. *(Short on time? Jump straight to **[The BUMPONOMICS® Playbook on One Page](/playbook)**.)*
+> * **The Situation:** Our world is a constantly shifting landscape — yet today's economic system still measures raw sales volume (GDP) while staying blind to human vitality, organisational burnout, and natural limits, pulling everyday life (Micro), enterprises (Meso), and society and the living planet (Macro) apart.
+> * **The Shift:** **BUMPONOMICS®** offers a practical blueprint for building your own scalable progress engine. Instead of hiding breakdowns or chasing blind GDP growth, affected people adapt in real time — surfacing real problems, testing small reversible moves, weighing honest costs, and stopping once extra effort stops paying off.
+> * **The Payoff:** Individuals, organisations, and nations shift beyond GDP growth towards sustainable progress — organising around live problems, dissolving cleanly once they transform, and expanding real options inside natural limits. *(Short on time? Jump straight to **[The BUMPONOMICS® Playbook on One Page](/playbook)**.)*
 
 ---
 
@@ -18,7 +18,7 @@ title: "Introduction"
 
 This book was not written only for economists — and it is **not a coaching or self-help manual**. It is a work-in-progress, evolving in the open through critique and real-world testing, written for anyone living inside an economic system that feels increasingly misaligned with real life.
 
-You do not have to wait for governments, markets, or anyone else to fix the system for you. This book gives you the knowledge to **build and run your own progress engine** — and apply it at whichever scale matters to you:
+You do not have to wait for governments, markets, or anyone else to fix the system for you. This book gives you a **practical blueprint to build and run your own scalable progress engine** — adapting in real time across whichever scale matters to you:
 
 * **Micro:** In your own daily life, household, and career.
 * **Meso:** Inside your team, business, organisation, or industry.
@@ -66,7 +66,7 @@ Rather than asserting a theory from the top down, this book builds step by step 
 
 1. **Part I — Common Ground *(Zero Jargon)*:** Shared lived reality across personal life (Micro), organisations (Meso), and our shared planet (Macro).
 2. **Part II — Economic Systems *(Zero Jargon)*:** How today's economic system actually works, why its layers collide, and what seventeen schools of thought, five revolutions, and eight national turnarounds have already tried.
-3. **Part III — What's Our Strategy? *(Synthesis & Choice, Zero Jargon)*:** Pausing to synthesise what Parts I and II revealed, introducing Strategy as choosing what to do and what not to do, making the *"problem-solving problem solving"* choice, and setting nine simple, scale-free design principles.
+3. **Part III — What's Our Strategy? *(Synthesis & Choice, Zero Jargon)*:** Synthesising what Parts I and II revealed, demystifying Strategy across scales, comparing systems thinking, networks thinking, and cybernetics, making the *"problem-solving problem solving"* choice, and distilling a **Viable Economic Model** built on nine scale-free principles.
 4. **Part IV — BUMPONOMICS® *(The Progress Engine)*:** Building the neutral operating framework step by step — from setting a Compass and separating progress from growth to navigating places, people, problems, adaptive action, visual maps, AI, and decision order.
 5. **Part V — Theory Into Practice *(Strategy and Direction)*:** Deciding what to do with the engine across Micro, Meso, and Macro — testing scenarios, plugging into existing economies, weighing strategic trade-offs, and transparently laying out the author's own direction.
 6. **Part VI — Applications *(Practice Across Scales)*:** Walking a worked example end-to-end, tracing adoption across scales, and applying the framework to everyday Micro, Meso, Macro, and cross-scale situations.
