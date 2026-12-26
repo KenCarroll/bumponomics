@@ -337,4 +337,41 @@ body {
   color: var(--vp-c-text-3) !important;
 }
 
+/* Inline chapter references & glossary term reminders */
+.vp-doc a.bumps-ref-chapter {
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: color-mix(in srgb, var(--vp-c-brand-1) 55%, transparent);
+  text-underline-offset: 3px;
+  font-weight: 500;
+}
+
+.vp-doc a.bumps-ref-chapter:hover,
+.vp-doc a.bumps-ref-chapter:focus-visible {
+  text-decoration-style: solid;
+  text-decoration-color: var(--vp-c-brand-1);
+}
+
+.vp-doc a.bumps-ref-term {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-thickness: 1.5px;
+  text-decoration-color: color-mix(in srgb, var(--vp-c-brand-1) 45%, transparent);
+  text-underline-offset: 3px;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+
+.vp-doc a.bumps-ref-term strong {
+  color: inherit;
+}
+
+.vp-doc a.bumps-ref-term:hover,
+.vp-doc a.bumps-ref-term:focus-visible {
+  color: var(--vp-c-brand-1);
+  text-decoration-style: solid;
+  text-decoration-color: var(--vp-c-brand-1);
+}
+
+
 

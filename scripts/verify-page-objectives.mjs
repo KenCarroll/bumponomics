@@ -3,8 +3,8 @@
 /**
  * BUMPONOMICS® Page Objective Contract & Book-Order Concept DAG Validator
  *
- * Mechanically enforces QA-2026-12-24-001 & QA-2026-12-24-002 across all
- * narrative chapters in exact book reading order (Parts I–VI):
+ * Mechanically enforces QA-2026-12-24-001, QA-2026-12-24-002 & QA-2026-12-26-001
+ * across all narrative chapters in exact book reading order (Parts I–VI):
  *   1. Every chapter declares an invisible YAML frontmatter contract:
  *      - objective (string, >= 20 chars)
  *      - introduces (string array, may be empty for summaries/applications)
@@ -14,6 +14,12 @@
  *   3. Book-Order Concept DAG: canonical framework terms declared in a
  *      chapter's `introduces` list cannot be used in body prose of earlier
  *      non-summary chapters.
+ *   4. Contract Chapter-Ref & Part-Summary Count Integrity (QA-2026-12-26-001):
+ *      - Chapter numbers cited in `objective`, `out_of_scope`, or `exit_tests`
+ *        must exist in the live book.
+ *      - Part summaries citing a chapter count or full Part range (e.g.
+ *        "all eleven Part III chapters (3.1 to 3.11)") must match the live
+ *        chapter count and terminal chapter of that Part.
  */
 
 import fs from 'node:fs';
@@ -58,6 +64,7 @@ function parseContractFrontmatter(raw) {
   const lines = fm.split(/\r?\n/);
 
   const result = {
+    title: null,
     objective: null,
     introduces: null,
     out_of_scope: null,
@@ -67,11 +74,11 @@ function parseContractFrontmatter(raw) {
   let currentArrayKey = null;
 
   for (const line of lines) {
-    const scalarMatch = line.match(/^(objective):\s*(.*)$/);
+    const scalarMatch = line.match(/^(title|objective):\s*(.*)$/);
     if (scalarMatch) {
       currentArrayKey = null;
       const val = scalarMatch[2].trim().replace(/^["']|["']$/g, '');
-      result.objective = val;
+      result[scalarMatch[1]] = val;
       continue;
     }
 
@@ -195,7 +202,92 @@ for (let idx = 0; idx < chapters.length; idx++) {
     }
   }
 
-  chapterData.push({ rel, relLabel, index: idx, body: stripFrontmatterAndLinks(raw) });
+  chapterData.push({
+    rel,
+    relLabel,
+    index: idx,
+    title: contract.title || '',
+    contract,
+    body: stripFrontmatterAndLinks(raw)
+  });
+}
+
+// Check 4: Contract Chapter-Ref & Part-Summary Count Integrity (QA-2026-12-26-001)
+const NUMBER_WORDS = {
+  one: 1, two: 2, three: 3, four: 4, five: 5, six: 6,
+  seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12,
+  thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16, seventeen: 17, eighteen: 18
+};
+const ROMAN_TO_PART = { I: 1, II: 2, III: 3, IV: 4, V: 5, VI: 6 };
+
+const validChapterNums = new Set();
+const partChapters = new Map(); // partNum (1..6) -> ordered array of chapter numbers
+
+for (const ch of chapterData) {
+  const m = ch.title.match(/^(\d+(?:\.\d+)+)\b/);
+  if (!m) continue;
+  const num = m[1];
+  validChapterNums.add(num);
+  // Register 2-level section prefixes (e.g. "4.1.1" -> "4.1") as valid references
+  const parts = num.split('.');
+  if (parts.length === 3) {
+    validChapterNums.add(`${parts[0]}.${parts[1]}`);
+  }
+  const partNum = Number(parts[0]);
+  if (!partChapters.has(partNum)) partChapters.set(partNum, []);
+  partChapters.get(partNum).push(num);
+}
+
+for (const ch of chapterData) {
+  const contractTexts = [
+    ch.contract.objective || '',
+    ...(ch.contract.out_of_scope || []),
+    ...(ch.contract.exit_tests || [])
+  ];
+
+  // 4a. Any explicitly cited "Chapter(s) X.Y[.Z]" in contract strings must exist
+  for (const text of contractTexts) {
+    const refRe = /\bChapters?\s+(\d+(?:\.\d+)+)(?:\s+(?:to|through|and|–|-)\s+(\d+(?:\.\d+)+))?/gi;
+    let rm;
+    while ((rm = refRe.exec(text)) !== null) {
+      for (const cited of [rm[1], rm[2]].filter(Boolean)) {
+        if (!validChapterNums.has(cited)) {
+          console.error(`❌ [STALE CONTRACT CHAPTER REF] ${ch.relLabel} cites non-existent "Chapter ${cited}" in contract text: "${text}"`);
+          totalErrors++;
+        }
+      }
+    }
+  }
+
+  // 4b. Part summaries citing chapter counts or full Part ranges must match live counts
+  const partTitleMatch = ch.title.match(/^Part\s+(I|II|III|IV|V|VI)\b/);
+  if (partTitleMatch) {
+    const roman = partTitleMatch[1];
+    const partNum = ROMAN_TO_PART[roman];
+    const liveList = partChapters.get(partNum) || [];
+    const liveCount = liveList.length;
+    const liveLast = liveList[liveList.length - 1];
+
+    for (const text of contractTexts) {
+      const countRe = new RegExp(`\\ball\\s+(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|\\d+)\\s+Part\\s+${roman}\\s+chapters\\b`, 'i');
+      const cm = text.match(countRe);
+      if (cm) {
+        const rawNum = cm[1].toLowerCase();
+        const stated = NUMBER_WORDS[rawNum] ?? Number(rawNum);
+        if (stated !== liveCount) {
+          console.error(`❌ [STALE PART SUMMARY COUNT] ${ch.relLabel} contract states "${cm[0]}" (${stated}), but Part ${roman} currently has ${liveCount} chapters.`);
+          totalErrors++;
+        }
+      }
+
+      const rangeRe = new RegExp(`\\(${partNum}\\.1\\s*(?:to|through|–|-)\\s*(${partNum}\\.\\d+(?:\\.\\d+)?)\\)`, 'i');
+      const rgm = text.match(rangeRe);
+      if (rgm && liveLast && rgm[1] !== liveLast) {
+        console.error(`❌ [STALE PART SUMMARY RANGE] ${ch.relLabel} contract cites "(${partNum}.1 … ${rgm[1]})", but Part ${roman} currently ends at ${liveLast}.`);
+        totalErrors++;
+      }
+    }
+  }
 }
 
 // Book-Order Concept DAG Check: strict framework terms cannot appear before their introducing chapter

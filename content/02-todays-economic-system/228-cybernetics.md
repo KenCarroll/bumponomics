@@ -9,8 +9,10 @@ introduces:
   - "second-order cybernetics (von Foerster)"
   - "Viable System Model recursion (Beer)"
 out_of_scope:
-  - "Problem-transformation as the universal anchor (Chapter 3.8)"
-  - "Nine fractal guiding principles of a Viable Economic Model (Chapter 3.9)"
+  - "How humans study themselves across philosophy, psychology, sociology, anthropology, and human ecology (Chapter 3.8)"
+  - "Human conflict and conflict transformation (Chapter 3.9)"
+  - "Problem-transformation as the universal anchor (Chapter 3.10)"
+  - "Nine fractal guiding principles of a Viable Economic Model (Chapter 3.11)"
   - "Part IV framework vocabulary or technical control-theory equations"
 exit_tests:
   - "Explains cybernetics from Greek kybernetes ('steersman') and contrasts it cleanly with complexity science (steering inside the terrain vs. mapping the terrain)"
@@ -61,9 +63,9 @@ Cybernetics gives us the exact operating principles for staying upright in a tur
 
 Yet a steersman still faces one decisive question that feedback mechanics alone cannot answer: **what real-world signals deserve our finite attention first, and what makes a course correction genuinely worthwhile?**
 
-Without anchoring directly to the **real, lived problems** confronting people, organisations, and ecosystems, even brilliant cybernetic feedback loops risk optimising narrow proxies instead of improving actual life. That brings us directly to our decisive strategic choice: **[3.8 Problem-Solving Problem Solving](./24-problem-solving-problem-solving.md)**.
+Without anchoring directly to the **real, lived problems** confronting people, organisations, and ecosystems, even brilliant cybernetic feedback loops risk optimising narrow proxies instead of improving actual life. Before naming that living anchor, however, one more lens deserves a clear look — how human beings have studied **themselves**. That brings us to **[3.8 Studying the Human](./229-studying-the-human.md)**.
 
 > [!IMPORTANT] Key Points
 > - **Cybernetics** (*kybernetes*, "steersman") is the science of steering and viability through feedback — pairing with **complexity science** (`3.6`) so we understand both *the terrain* and *how to navigate it*.
 > - Four pillars anchor strategic steering: **circular causality** (**Wiener**, 1948), **Requisite Variety** (**Ashby**, 1956), **second-order observer awareness** (**von Foerster**, 1974), and **recursive viability** (**Beer**, 1972).
-> - Feedback mechanics still need a living anchor — concrete real-world problems — leading directly into **Chapter 3.8**.
+> - Feedback mechanics still need a living human anchor — leading next to how humans study themselves (**Chapter 3.8**), human conflict (**Chapter 3.9**), and concrete real-world problems (**Chapter 3.10**).

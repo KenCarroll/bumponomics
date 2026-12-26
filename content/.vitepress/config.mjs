@@ -4,6 +4,7 @@ import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
 import { dirname } from 'path'
+import { bumpsRefAutoLinker } from './refAutoLinker.mjs'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = dirname(__filename)
@@ -79,6 +80,8 @@ function buildBookSidebar(contentRoot) {
         d('02-todays-economic-system/225-systems-thinking'),
         d('02-todays-economic-system/227-networks-thinking'),
         d('02-todays-economic-system/228-cybernetics'),
+        d('02-todays-economic-system/229-studying-the-human'),
+        d('02-todays-economic-system/230-human-conflict'),
         d('02-todays-economic-system/24-problem-solving-problem-solving'),
         d('02-todays-economic-system/12-an-idealised-economic-system')
       ]
@@ -304,6 +307,7 @@ export default withPwa(defineConfig({
         }
         return defaultFence ? defaultFence(tokens, idx, options, env, self) : self.renderToken(tokens, idx, options)
       }
+      bumpsRefAutoLinker(md, path.resolve(__dirname, '../'))
     }
   },
   themeConfig: {

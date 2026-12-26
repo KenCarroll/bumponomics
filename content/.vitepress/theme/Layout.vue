@@ -7,6 +7,7 @@ import UserAuthButton from './components/UserAuthButton.vue'
 import RightReaderDrawer from './components/RightReaderDrawer.vue'
 import ReaderDock from './components/ReaderDock.vue'
 import HomeShareButton from './components/HomeShareButton.vue'
+import RefHoverCard from './components/RefHoverCard.vue'
 import { currentUser, initFirebase } from './firebase.js'
 import { initBookmarks, syncBookmarksWithUser } from './bookmarks.js'
 
@@ -191,6 +192,7 @@ function hasActiveChild(items) {
         :initial-tab="rightDrawerTab"
         @close="closeRightDrawer"
       />
+      <RefHoverCard />
     </template>
   </Layout>
 

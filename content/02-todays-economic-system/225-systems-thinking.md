@@ -11,8 +11,8 @@ introduces:
 out_of_scope:
   - "Network topology, complexity science, and networks thinking (Chapter 3.6)"
   - "Cybernetics and feedback steering mechanics (Chapter 3.7)"
-  - "Problem-transformation as the decisive lens (Chapter 3.8)"
-  - "Viable Economic Model design principles (Chapter 3.9)"
+  - "Problem-transformation as the decisive lens (Chapter 3.10)"
+  - "Viable Economic Model design principles (Chapter 3.11)"
   - "Part IV framework vocabulary"
 exit_tests:
   - "Compares domain sciences, systems engineering, and systems thinking across strengths, achievements, and blind spots"

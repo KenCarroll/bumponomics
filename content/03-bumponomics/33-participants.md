@@ -4,7 +4,7 @@ title: "4.3 Participants"
 objective: "Frame living Organisms and Organisations as the second irreducible condition of progress and map their physical foundations, adaptive capacities, and AI boundary."
 introduces: []
 out_of_scope:
-  - "Deep-dive mechanics of States-of-Beings, energy and bandwidth, DEBASE, Swarms, and Game Theory, covered in Chapters 4.3.1 through 4.3.5."
+  - "Deep-dive mechanics of States-of-Beings, energy and bandwidth, DEBASE, Swarms, and Game Theory, covered in Chapters 4.3.1 to 4.3.5."
   - "Detailed governance of human sovereignty in an AI economy, covered in Chapter 5.2.2."
 exit_tests:
   - "Defines Participants across Organisms (including ecosystems represented by trustees) and Organisations while distinguishing the framework from conscious-Gaia claims."

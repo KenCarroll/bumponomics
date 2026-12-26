@@ -9,7 +9,7 @@ out_of_scope:
   - "Introducing Part IV framework vocabulary or formal model mechanics."
 exit_tests:
   - "Contrasts Parts I–II analysis with Part III synthesis while maintaining zero specialist jargon."
-  - "Maps all six Part III chapters (3.1 through 3.6) from strategy fundamentals to the Viable Economic Model design brief."
+  - "Maps all eleven Part III chapters (3.1 to 3.11) from strategy fundamentals to the Viable Economic Model design brief."
 ---
 
 <BumpsIcon name="direction" eyebrow="Part III · What's Our Strategy?" />
@@ -36,5 +36,7 @@ Parts I and II were **analysis**: understanding *Past and History* so we can see
 | **[3.5 Systems Thinking](./225-systems-thinking.md)** | Inspecting our first thinking lens — how domain sciences, systems engineering, and systems thinking built the modern technosphere, and where focusing on *"the system"* hits its limit. |
 | **[3.6 Networks Thinking](./227-networks-thinking.md)** | Inspecting our second thinking lens — how network science, complexity science (**Holland**, **Kauffman**, **Mitchell**), and polycentric governance (**Ostrom**) map the open, connected terrain. |
 | **[3.7 Cybernetics](./228-cybernetics.md)** | Inspecting the steersman's science (*kybernetes*) — how circular feedback (**Wiener**), Requisite Variety (**Ashby**), second-order awareness (**von Foerster**), and recursive viability (**Beer**) keep living systems upright inside complexity. |
-| **[3.8 Problem-Solving Problem Solving](./24-problem-solving-problem-solving.md)** | Turning to the decisive living anchor — noticing the elephant in the room (*problems are everywhere*) and embedding problem-transformation as a reusable progress engine. |
-| **[3.9 A Viable Economic Model](./12-an-idealised-economic-system.md)** | Translating that choice through **Russell L. Ackoff's** viability constraints into a **Viable Economic Model (VEM)** and **nine fractal, scale-free guiding principles** — launching **[Part IV](../03-bumponomics/00-part-3-summary.md)**. |
+| **[3.8 Studying the Human](./229-studying-the-human.md)** | Inspecting how humans study themselves — across **Philosophy** (**Aristotle**, **Husserl**), **Psychology** (**Wundt**), **Sociology** (**Durkheim**), and **Anthropology and Human Ecology** (**Boas**, **Hawley**, **Bronfenbrenner**) — and why fragmented human studies still need a shared anchor. |
+| **[3.9 Human Conflict](./230-human-conflict.md)** | Facing how everyday emotional triggers (**LeDoux**, **Goleman**) escalate tractable disputes into intractable identity spirals (**Burgess & Burgess**), and how **conflict transformation** (**Lederach**, **Follett**) points towards shared reality. |
+| **[3.10 Problem-Solving Problem Solving](./24-problem-solving-problem-solving.md)** | Turning to the decisive living anchor — noticing the elephant in the room (*problems are everywhere*) and embedding problem-transformation as a reusable progress engine. |
+| **[3.11 A Viable Economic Model](./12-an-idealised-economic-system.md)** | Translating that choice through **Russell L. Ackoff's** viability constraints into a **Viable Economic Model (VEM)** and **nine fractal, scale-free guiding principles** — launching **[Part IV](../03-bumponomics/00-part-3-summary.md)**. |
