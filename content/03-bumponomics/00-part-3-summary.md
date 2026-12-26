@@ -84,7 +84,7 @@ Following **BUMPS®** thinking itself, Part IV begins by setting our **Compass**
 
 ### <BumpsIcon name="collaborate" :size="18" /> 4.7 Living and Artificial Intelligence *(Sixth bump: scaling sensemaking without losing living truth)*
 * **[4.7.1 Large Living Networks](./337-large-living-networks.md):** Biosphere-like **Problem Transformers** uniting structural, referential, and normative information (**Shannon & Weaver**, 1949; **Deacon**, 2011) to outperform standalone LLMs through continuous real-time retraining.
-* **[4.7.2 Bridging AI and Large Living Networks](./38-bridging-ai-and-large-living-networks.md):** Contrasting second-hand **LLM** archives (*works of humans*) with first-hand **LLN** sensing of the biosphere and geosphere, and defining the asymmetric **BUMPS®** interface that keeps living reality at the helm.
+* **[4.7.2 AI and Living Networks](./38-bridging-ai-and-large-living-networks.md):** Contrasting second-hand **LLM** archives (*works of humans*) with first-hand **LLN** sensing of the biosphere and geosphere, and defining the asymmetric **BUMPS®** interface that keeps living reality at the helm.
 
 ### <BumpsIcon name="direction" :size="18" /> [4.8 Decision Making](./37-decision-making.md) *(Where the journey got us)*
 * Extending **Donella Meadows'** twelve leverage points into the six-rung **Decision-Making Ladder of Consequences**: **Compass → Place → Participants → Problems → Posture → Action**.

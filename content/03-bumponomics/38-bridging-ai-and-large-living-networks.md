@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "4.7.2 Bridging AI and Large Living Networks"
+title: "4.7.2 AI and Living Networks"
 status: active
 objective: "Contrast second-hand Statistical Intelligence archives against first-hand living network sensing and define the asymmetric BUMPS® bridge that places LLMs inside LLNs."
 introduces:
@@ -18,7 +18,7 @@ exit_tests:
 
 <BumpsIcon name="hiAiChat" eyebrow="Part IV · Living and Artificial Intelligence" />
 
-# <BumpsIcon name="hiAiChat" :size="28" /> 4.7.2 Bridging AI and Large Living Networks
+# <BumpsIcon name="hiAiChat" :size="28" /> 4.7.2 AI and Living Networks
 
 At the outer frontier of our expedition sits the hardest technological choice of our era: pairing machine speed with living truth. Most debates trap people in a false choice — either surrender human judgement to autonomous machines, or reject digital intelligence altogether.
 

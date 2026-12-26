@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "3.3 Navigating Uncertainty and Real Costs"
+title: "3.3 Uncertainty and Consequences"
 status: active
 objective: "Establish three plain-English disciplines for moving through shifting terrain: reading multiple horizons, accounting for real costs, and coordinating independent cohorts."
 introduces:
@@ -18,7 +18,7 @@ exit_tests:
 
 <BumpsIcon name="direction" eyebrow="Part III · What's Our Strategy?" />
 
-# <BumpsIcon name="direction" :size="28" /> 3.3 Navigating Uncertainty and Real Costs
+# <BumpsIcon name="direction" :size="28" /> 3.3 Uncertainty and Consequences
 
 > *"Scenarios deal with two worlds: the world of facts and the world of perceptions. They explore for facts but they aim at perceptions inside the heads of decision makers."*
 > — **Pierre Wack**, *"Scenarios: Shooting the Rapids"*, *Harvard Business Review* (1985)

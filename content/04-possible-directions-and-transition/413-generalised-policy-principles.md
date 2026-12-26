@@ -1,10 +1,10 @@
 ---
 layout: doc
-title: "5.1.3 Generalised Policy Principles"
+title: "5.1.3 Policy Principles"
 status: active
 objective: "Define eight scale-free policy principles organised into three pillars that keep organisations, communities, and nations secure, adaptive, and cooperative under rivalrous pressure."
 introduces:
-  - "Eight Generalised Policy Principles"
+  - "Eight Policy Principles"
   - "Swarm Telemetry"
   - "Participatory Problem Modelling"
   - "Acute Emergency Mode"
@@ -19,7 +19,7 @@ exit_tests:
 
 <BumpsIcon name="compass" eyebrow="Part V · Theory Into Practice" />
 
-# <BumpsIcon name="compass" :size="28" /> 5.1.3 Generalised Policy Principles
+# <BumpsIcon name="compass" :size="28" /> 5.1.3 Policy Principles
 
 > *"Let him who desires peace prepare for war."*
 > — **Vegetius**, *De Re Militari* (Book 3, c. 4th century CE)
@@ -66,7 +66,7 @@ In practice, that telemetry splits into two distinct tiers — with real-time in
 
 **Acute Emergency Mode (3 a.m. Shocks):** When a sudden flood, pandemic, or cyberattack hits, societies cannot wait for multi-week deliberation. Pre-authorised, strictly bounded **incident command** acts immediately to halt acute *Demise* — governed by an **automatic sunset** that hands control straight back to **DEBASE**, **SPARRING**, and **OOSAWID** review once immediate danger stabilises.
 
-With eight standing policy rules in place, **[5.1.4 Integrating With Existing Economic Systems](./414-integrating-with-existing-economic-systems.md)** shows how policymakers and institutions plug **BUMPONOMICS®** directly into today's monetary and capitalist systems without waiting for day-one abolition.
+With eight standing policy rules in place, **[5.1.4 Working with Existing Systems](./414-integrating-with-existing-economic-systems.md)** shows how policymakers and institutions plug **BUMPONOMICS®** directly into today's monetary and capitalist systems without waiting for day-one abolition.
 
 > [!IMPORTANT] Key Points
 > - **Infinite-Game Foundations:** Security through shared problems, a common Compass direction, and thinking big enough to exceed individual capacity turn zero-sum rivalry into repeated mutual progress.

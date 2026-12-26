@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "5.1.4 Integrating With Existing Economic Systems"
+title: "5.1.4 Working with Existing Systems"
 status: active
 objective: "Demonstrate how policymakers and institutions attach BUMPONOMICS® as a living sensing and steering overlay onto existing monetary systems across four varieties of capitalism through a reversible three-stage adoption path."
 introduces:
@@ -18,7 +18,7 @@ exit_tests:
 
 <BumpsIcon name="compass" eyebrow="Part V · Theory Into Practice" />
 
-# <BumpsIcon name="compass" :size="28" /> 5.1.4 Integrating With Existing Economic Systems
+# <BumpsIcon name="compass" :size="28" /> 5.1.4 Working with Existing Systems
 
 Every serious policymaker, central banker, and business leader asks the same practical question first: *"We cannot switch off money, taxes, bond markets, or mixed economies overnight. How does **BUMPONOMICS®** integrate with the economic system we already run?"*
 

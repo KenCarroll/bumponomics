@@ -31,7 +31,7 @@ Applying **BUMPS®** thinking at the municipal and regional level restores local
 > [!NOTE] Real-World Case — Placeholder (Local Government)
 > **To be added:** One concrete municipal or watershed pilot showing how place-based **BUMPSCAPES™** and reversible **SPARRING** cycles improved local outcomes while cutting wasted enforcement or administrative spend.
 
-When local pressures spill beyond municipal boundaries into tax law, macro credit, and national infrastructure, they meet **[6.4.2 National Governments](./09-national-governments.md)**.
+When local pressures spill beyond municipal boundaries into tax law, macro credit, and national infrastructure, they meet **[6.4.2 National Government](./09-national-governments.md)**.
 
 > [!IMPORTANT] Key Points
 > - Place-based **BUMPSCAPES™** give local authorities corroborated civic sensing instead of noisy, unrepresentative consultations.

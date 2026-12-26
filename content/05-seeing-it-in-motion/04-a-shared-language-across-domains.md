@@ -65,7 +65,7 @@ Soviet inventor **Genrich Altshuller** (from 1946) built **TRIZ** (*Theory of In
 
 Inside a live **Marketplace of Problems** (Chapter 5.2.3), modern **semantic matching** — with AI acting as a fast pattern assistant inside a **Large Living Network** (Chapter 4.7.2) — extends Altshuller's discovery beyond mechanical patents into living human, civic, and ecological domains. Once problems share one **BUMPS®** grammar, structural twins across hospitals, councils, and supply chains become immediately matchable so proven **Solutions** transfer without reinventing the wheel.
 
-Alongside a shared cross-domain language, real-world teams also rely on specialist analytical tools. **[6.5.2 Tool-Agnostic Multimethodology](./06-tool-agnostic-multimethodology.md)** shows how **BUMPS®** hosts established systems methodologies — and injectable AI skills on **[the BUMPS® Platform](https://www.bumps.app)** — around the same corroborated problem.
+Alongside a shared cross-domain language, real-world teams also rely on specialist analytical tools. **[6.5.2 Blending Methods and Tools](./06-tool-agnostic-multimethodology.md)** shows how **BUMPS®** hosts established systems methodologies — and injectable AI skills on **[the BUMPS® Platform](https://www.bumps.app)** — around the same corroborated problem.
 
 > [!IMPORTANT] Key Points
 > - Like English across global science, **BUMPS®** serves as a **domain-independent language** — adding the missing syntax specifically built for diagnosing and transforming cross-domain problems.

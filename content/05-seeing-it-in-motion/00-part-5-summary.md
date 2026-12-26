@@ -32,7 +32,7 @@ Because **BUMPONOMICS®** is designed as a **pragmatic playbook for real change*
 Mirroring **Part I — Common Ground**, Part VI applies the **BUMPONOMICS®** progress engine directly across **Micro**, **Meso**, and **Macro** life — closing with the cross-scale bridges that connect them:
 
 ### 6.1 Seeing It in Motion
-* **[6.1.1 A Worked Example End-to-End](./01-a-worked-example-end-to-end.md):** Walking one everyday town-centre problem all the way through *Situation → 4Ds & Proof-of-Problem → WHO'S R-ARSED → SPARRING → TRADE-OFFS → Swarm → +GIVE* — offline and on **[the BUMPS Platform](https://www.bumps.app)**.
+* **[6.1.1 An End-to-End Example](./01-a-worked-example-end-to-end.md):** Walking one everyday town-centre problem all the way through *Situation → 4Ds & Proof-of-Problem → WHO'S R-ARSED → SPARRING → TRADE-OFFS → Swarm → +GIVE* — offline and on **[the BUMPS Platform](https://www.bumps.app)**.
 * **[6.1.2 Adoption Across Scales](./02-adoption-across-scales.md):** How adoption unfolds across Micro, Meso, and Macro — and when informal visibility is enough versus moving to **[the BUMPS Platform](https://www.bumps.app)**.
 
 ### 6.2 Micro Applications *(Individuals and Households)*
@@ -43,9 +43,9 @@ Mirroring **Part I — Common Ground**, Part VI applies the **BUMPONOMICS®** pr
 * **[6.3.5 Planning and Project Management](./07-planning-and-project-management.md):** Placing **SPARRING** upstream and around budgets, roadmaps, Waterfall, Agile, and digital project trackers.
 
 ### 6.4 Macro Applications *(Society and Public Systems)*
-* **[6.4.1 Local Government](./use-cases/08-local-government.md)** · **[6.4.2 National Governments](./use-cases/09-national-governments.md)** · **[6.4.3 International Relations](./use-cases/10-international-relations.md)**
+* **[6.4.1 Local Government](./use-cases/08-local-government.md)** · **[6.4.2 National Government](./use-cases/09-national-governments.md)** · **[6.4.3 International Relations](./use-cases/10-international-relations.md)**
 * **[6.4.4 Transforming a Health System](./05-transforming-a-health-system.md):** A theoretical, illustrative application grounded in lived family caregiving across GPs, social services, hospitals, and emergency services.
 
 ### 6.5 Cross-Scale Enablers
 * **[6.5.1 A Shared Language Across Domains](./04-a-shared-language-across-domains.md):** Using **BUMPS®** as a domain-independent syntax so specialists across incompatible disciplines can coordinate around shared problems.
-* **[6.5.2 Tool-Agnostic Multimethodology](./06-tool-agnostic-multimethodology.md):** Hosting specialist systems methodologies (**SE**, **SD**, **VSM**, **SSM**, **CSH**, **TRIZ**) and injectable AI skills inside **SPARRING** under **HI over AI** governance.
+* **[6.5.2 Blending Methods and Tools](./06-tool-agnostic-multimethodology.md):** Hosting specialist systems methodologies (**SE**, **SD**, **VSM**, **SSM**, **CSH**, **TRIZ**) and injectable AI skills inside **SPARRING** under **HI over AI** governance.

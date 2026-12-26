@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "2.3.1 What Economics Has Already Tried"
+title: "2.3.1 Schools of Economic Thought"
 objective: "Audit seventeen major schools of economic thought by their real-world outcomes and explain why institutional lock-in in economics education keeps one narrow lens dominant."
 introduces:
   - "seventeen economic schools evidence audit"
@@ -15,7 +15,7 @@ exit_tests:
   - "Shows why each school solved a real piece while stalling at a scale or incentive boundary"
 ---
 
-# 2.3.1 What Economics Has Already Tried
+# 2.3.1 Schools of Economic Thought
 
 No major school of economic thought was invented in a vacuum. Every landmark theory was a serious response to a concrete situation and problem of its own era — feudal monopolies, industrial poverty, mass unemployment, stagflation, or ecological overshoot.
 

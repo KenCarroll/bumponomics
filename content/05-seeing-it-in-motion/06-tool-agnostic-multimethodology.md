@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "6.5.2 Tool-Agnostic Multimethodology"
+title: "6.5.2 Blending Methods and Tools"
 status: active
 objective: "Position BUMPS® and SPARRING as a tool-agnostic operating layer that hosts diverse systems methodologies and injectable AI skills around corroborated problems under HI over AI governance."
 introduces:
@@ -16,7 +16,7 @@ exit_tests:
 
 <BumpsIcon name="playbook" eyebrow="Part VI · Cross-Scale Enablers" />
 
-# <BumpsIcon name="playbook" :size="28" /> 6.5.2 Tool-Agnostic Multimethodology
+# <BumpsIcon name="playbook" :size="28" /> 6.5.2 Blending Methods and Tools
 
 > *"I suppose it is tempting, if the only tool you have is a hammer, to treat everything as if it were a nail."*
 > — **Abraham H. Maslow**, *The Psychology of Science* (1966)

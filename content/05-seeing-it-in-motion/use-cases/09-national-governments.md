@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "6.4.2 National Governments"
+title: "6.4.2 National Government"
 objective: "Demonstrate how national governments shift from Goodharted targets and siloed budgets to OOSAWID policy audits, redrawn accounting boundaries, sunset clauses, and open public telemetry."
 introduces: []
 out_of_scope:
@@ -13,7 +13,7 @@ exit_tests:
 
 <BumpsIcon name="give" eyebrow="Part VI · Macro Applications" />
 
-# <BumpsIcon name="give" :size="28" /> 6.4.2 National Governments
+# <BumpsIcon name="give" :size="28" /> 6.4.2 National Government
 
 National governments set the overarching accounting rules, tax incentives, legal boundaries, and public infrastructure that shape every enterprise and household beneath them. Yet national policy routinely falls into **Goodhart's Law** (1975) — chasing headline GDP volume or short electoral targets while healthcare backlogs, housing strain, and ecological depletion compound underneath.
 
@@ -39,7 +39,7 @@ Picture a national health and housing system trapped in a classic **Wrong-Pocket
 3. **SPARRING and TRADE-OFFS:** Instead of a multi-billion megaproject, parliament authorises a capped, reversible two-winter **Shared-Savings Fund** across three pilot regions — letting local councils upgrade worst-affected homes (**LUMPS**) and crediting verified hospital savings directly back to municipal budgets inside the same electoral cycle.
 4. **Observable Shift:** Emergency admissions fall measurably, households gain warmer, healthier homes (**+GIVE**), and once audited by **OOSAWID** results, the cross-budget rule is scaled nationally while keeping local delivery flexible.
 
-> [!NOTE] Real-World Case — Placeholder (National Governments)
+> [!NOTE] Real-World Case — Placeholder (National Government)
 > **To be added:** One concrete national policy or public-procurement audit illustrating how **OOSAWID** reviews and boundary redesign outperformed traditional top-down programme expansion.
 
 Finally, the largest pressures of our century — climate, trade, oceans, AI governance, and conflict — cross national borders entirely, bringing us to **[6.4.3 International Relations](./10-international-relations.md)**.

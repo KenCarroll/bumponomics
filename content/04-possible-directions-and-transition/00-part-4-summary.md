@@ -31,10 +31,10 @@ Because **Strategy is fundamentally a Macro-level set of TRADE-OFFS** — commit
 
 ## What Part V Covers
 
-* **[5.1.1 Strategy and Possible Directions](./01-possible-directions.md):** Putting the finished **BUMPONOMICS®** engine to work across Micro, Meso, and Macro life — showing how **SPARRING**, **Compasses**, **WHO'S R-ARSED**, and **TRADE-OFFS** serve any chosen direction.
+* **[5.1.1 Possible Directions](./01-possible-directions.md):** Putting the finished **BUMPONOMICS®** engine to work across Micro, Meso, and Macro life — showing how **SPARRING**, **Compasses**, **WHO'S R-ARSED**, and **TRADE-OFFS** serve any chosen direction.
 * **[5.1.2 Scenario Planning](./412-scenario-planning.md):** Stress-testing long-range Compass bearings across plausible futures (**Wack**, 1985), **Three Horizons** (**Sharpe**, 2013), and live **fitness-landscape radar** as bumps, **HUMPS**, and **States-of-Beings** shift.
-* **[5.1.3 Generalised Policy Principles](./413-generalised-policy-principles.md):** Eight scale-free **BUMPS®** policy principles — from shared-problem security and flocking rules to **Mutually Assured Progress** and real-time **Participatory Problem Interaction** (*swarm telemetry*).
-* **[5.1.4 Integrating With Existing Economic Systems](./414-integrating-with-existing-economic-systems.md):** How policymakers and institutions plug **BUMPONOMICS®** onto existing monetary and capitalist models (**Hall & Soskice**, 2001) through a reversible three-stage path.
+* **[5.1.3 Policy Principles](./413-generalised-policy-principles.md):** Eight scale-free **BUMPS®** policy principles — from shared-problem security and flocking rules to **Mutually Assured Progress** and real-time **Participatory Problem Interaction** (*swarm telemetry*).
+* **[5.1.4 Working with Existing Systems](./414-integrating-with-existing-economic-systems.md):** How policymakers and institutions plug **BUMPONOMICS®** onto existing monetary and capitalist models (**Hall & Soskice**, 2001) through a reversible three-stage path.
 * **[5.1.5 Strategic Trade-Offs](./415-strategic-trade-offs.md):** Treating **Strategy as a Macro-level set of TRADE-OFFS** — confronting cross-scale Micro–Meso–Macro collisions, intergenerational horizons (**Stern**, 2006), and unseen portfolio opportunity costs (**Bastiat**, 1850; **Porter**, 1996).
 * **[5.2 The Author's Compass](./42-the-authors-compass.md):**
   * **[5.2.1 GIVE Over GDP](./02-give-over-gdp-and-progress-traps.md):** Exploring **GIVE** (*Gross Increased Variety of Environment*) as a distributed viability check respecting hard biophysical limits and catching progress traps early.

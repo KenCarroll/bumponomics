@@ -29,9 +29,9 @@ Parts I and II were **analysis**: understanding *Past and History* so we can see
 
 | Chapter | What It Covers |
 | :--- | :--- |
-| **[3.1 What Strategy Actually Is](./31-what-strategy-actually-is.md)** | Demystifying strategy as a universal Micro/Meso/Macro process (*Who, Why, Where, When, What, How*) along a winding path. |
-| **[3.2 Taking Stock: What Parts I and II Tell Us](./31b-taking-stock.md)** | Synthesising our diagnosis from Parts I and II, answering the six strategy questions, and drawing explicit **Out of Bounds** and **Anti-Direction** boundaries. |
-| **[3.3 Navigating Uncertainty and Real Costs](./31c-navigating-uncertainty-and-real-costs.md)** | Moving across shifting horizons (**Wack**, **Sharpe**), facing cross-scale, intergenerational (**Stern**), and unseen opportunity costs (**Bastiat**), and coordinating independent cohorts. |
+| **[3.1 What Is Strategy?](./31-what-strategy-actually-is.md)** | Demystifying strategy as a universal Micro/Meso/Macro process (*Who, Why, Where, When, What, How*) along a winding path. |
+| **[3.2 Where We Stand](./31b-taking-stock.md)** | Synthesising our diagnosis from Parts I and II, answering the six strategy questions, and drawing explicit **Out of Bounds** and **Anti-Direction** boundaries. |
+| **[3.3 Uncertainty and Consequences](./31c-navigating-uncertainty-and-real-costs.md)** | Moving across shifting horizons (**Wack**, **Sharpe**), facing cross-scale, intergenerational (**Stern**), and unseen opportunity costs (**Bastiat**), and coordinating independent cohorts. |
 | **[3.4 Many Directions, Common Means](./32-many-directions-common-means.md)** | Weighing four real-world strategic directions, seeing why diversity expands opportunity (**Ashby**), and landing our strategic conclusion: assemble the common means. |
 | **[3.5 Systems Thinking](./225-systems-thinking.md)** | Inspecting our first thinking lens — how domain sciences, systems engineering, and systems thinking built the modern technosphere, and where focusing on *"the system"* hits its limit. |
 | **[3.6 Networks Thinking](./227-networks-thinking.md)** | Inspecting our second thinking lens — how network science, complexity science (**Holland**, **Kauffman**, **Mitchell**), and polycentric governance (**Ostrom**) map the open, connected terrain. |

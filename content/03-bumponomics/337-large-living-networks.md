@@ -75,7 +75,7 @@ Large networks can still rot into echo chambers, cartels, or surveillance traps 
 * **Forgiving Reciprocity With Clean Exit:** Grounded in repeated-game dynamics (Chapter 4.3.5), participants cooperate with forgiving tit-for-tat (**Nowak & Sigmund**, 1992) while keeping exit frictionless whenever a Space turns coercive.
 * **Human Sovereignty Over Automation:** AI tools may help cluster patterns or scan historical **Bumpstrata™**, yet living humans retain strict sovereignty over **Proof-of-Situation**, values, and final attestations — explored in depth in **[5.2.2 Human Sovereignty in an AI Economy](../04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy.md)**.
 
-With **Large Living Networks** grounded as living **Problem Transformers** across **BUMPSCAPES™** and **Bumpstrata™**, **[4.7.2 Bridging AI and Large Living Networks](./38-bridging-ai-and-large-living-networks.md)** shows how silicon **LLMs** and AI agents plug into living networks without overriding first-hand reality.
+With **Large Living Networks** grounded as living **Problem Transformers** across **BUMPSCAPES™** and **Bumpstrata™**, **[4.7.2 AI and Living Networks](./38-bridging-ai-and-large-living-networks.md)** shows how silicon **LLMs** and AI agents plug into living networks without overriding first-hand reality.
 
 > [!IMPORTANT] Key Points
 > - **Why LLNs Outperform Standalone LLMs:** Digital information theory (**Shannon & Weaver**, 1949) captures only *structural* signal patterns; **Large Living Networks** unite all three nested layers (**Deacon**, 2011) — *structural*, *referential* (real **4D** reality), and *normative* (living stakes and **States-of-Beings+**).

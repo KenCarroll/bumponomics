@@ -34,6 +34,6 @@ Explore each dedicated application subchapter below:
 ## 6.4 Macro Applications
 
 * <BumpsIcon name="holon" :size="16" /> **[6.4.1 Local Government](./use-cases/08-local-government.md):** Place-based civic **BUMPSCAPES™**, local *mētis*, and small reversible municipal **SPARRING** pilots.
-* <BumpsIcon name="give" :size="16" /> **[6.4.2 National Governments](./use-cases/09-national-governments.md):** Auditing policy by **OOSAWID**, redrawing blind accounting boundaries, and dissolving perverse incentives.
+* <BumpsIcon name="give" :size="16" /> **[6.4.2 National Government](./use-cases/09-national-governments.md):** Auditing policy by **OOSAWID**, redrawing blind accounting boundaries, and dissolving perverse incentives.
 * <BumpsIcon name="environment" :size="16" /> **[6.4.3 International Relations](./use-cases/10-international-relations.md):** Pragmatic cross-border coordination around superordinate shared problems using **DEBASE** and verifiable incremental **SPARRING**.
 * <BumpsIcon name="stateOfBeing" :size="16" /> **[6.4.4 Transforming a Health System](./05-transforming-a-health-system.md):** Connecting GPs, hospitals, social services, emergency services, and unpaid family carers around shared **4D** sensing and **States-of-Beings+**.

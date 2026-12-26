@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "6.1.1 A Worked Example End-to-End"
+title: "6.1.1 An End-to-End Example"
 objective: "Walk one illustrative high-street delivery scenario end-to-end through 4Ds, Proof-of-Problem, WHO'S R-ARSED, SPARRING, TRADE-OFFS, and +GIVE review."
 introduces: []
 out_of_scope:
@@ -12,7 +12,7 @@ exit_tests:
   - "Illustrates how one SPARRING loop generates the next emergent problem across Micro, Meso, and Macro scales, plus a two-move quarterly SME survival example"
 ---
 
-# 6.1.1 A Worked Example End-to-End
+# 6.1.1 An End-to-End Example
 
 To see how **BUMPONOMICS®** works as a pragmatic playbook, let us walk one **illustrative everyday scenario** through the entire operating system from start to finish.
 

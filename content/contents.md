@@ -45,7 +45,7 @@ title: "Table of Contents"
   * **[2.2.7 The Growth Engine](./02-todays-economic-system/07-growth-engine-and-evolutionary-limits.md):** Diminishing marginal returns, overshoot and the Maximum Power Principle, sensory blindness, and evolutionary succession.
   * **[2.2.8 Emergent Effects](./02-todays-economic-system/08-emergent-effects.md):** Real-world behaviours quietly rewarded by today's rules — from cartels, shortened product lifetimes, and aftermarket lock-in to attention extraction, Goodhart's Law, and commons depletion.
 * **[2.3 Lessons from Economics and History](./02-todays-economic-system/23-lessons-from-economics-and-history.md):**
-  * **[2.3.1 What Economics Has Already Tried](./02-todays-economic-system/09-what-economics-has-already-tried.md):** Auditing seventeen major schools of economic thought across situations, problems, desired outcomes, actions, and observed outcomes — plus why one narrow lens still dominates.
+  * **[2.3.1 Schools of Economic Thought](./02-todays-economic-system/09-what-economics-has-already-tried.md):** Auditing seventeen major schools of economic thought across situations, problems, desired outcomes, actions, and observed outcomes — plus why one narrow lens still dominates.
   * **[2.3.2 Major Economic Revolutions](./02-todays-economic-system/10-major-economic-revolutions.md):** Layering the five major historical waves — Agricultural, Commercial/Early Modern, Industrial, Digital/Information, and Fourth Industrial / AI-Driven.
   * **[2.3.3 National Turnarounds](./02-todays-economic-system/11-economic-transformation-lessons-from-history.md):** Summarising **Roger Bootle & James Vitali's** eight post-war national turnarounds (Policy Exchange, 2024) and ten empirical lessons.
 
@@ -54,9 +54,9 @@ title: "Table of Contents"
 ### <BumpsIcon name="direction" :size="20" /> [Part III — What's Our Strategy?](./02-todays-economic-system/30-part-3-summary.md)
 *Synthesis and choice — introducing Strategy in plain English (what we choose to do and not do) before building a new progress engine, still with zero BUMPS® jargon.*
 
-* **[3.1 What Strategy Actually Is](./02-todays-economic-system/31-what-strategy-actually-is.md):** Demystifying strategy as a universal Micro/Meso/Macro synthesis process (*Who, Why, Where, When, What, How*) and charting a winding path through shifting terrain.
-* **[3.2 Taking Stock: What Parts I and II Tell Us](./02-todays-economic-system/31b-taking-stock.md):** Synthesising the diagnosis from Parts I and II, answering the six strategy questions directly, and drawing explicit **Out of Bounds** and **Anti-Direction** boundaries.
-* **[3.3 Navigating Uncertainty and Real Costs](./02-todays-economic-system/31c-navigating-uncertainty-and-real-costs.md):** Moving across shifting horizons (**Wack**, **Sharpe**), facing cross-scale, intergenerational (**Stern**), and unseen opportunity costs (**Bastiat**), and coordinating independent cohorts without central command.
+* **[3.1 What Is Strategy?](./02-todays-economic-system/31-what-strategy-actually-is.md):** Demystifying strategy as a universal Micro/Meso/Macro synthesis process (*Who, Why, Where, When, What, How*) and charting a winding path through shifting terrain.
+* **[3.2 Where We Stand](./02-todays-economic-system/31b-taking-stock.md):** Synthesising the diagnosis from Parts I and II, answering the six strategy questions directly, and drawing explicit **Out of Bounds** and **Anti-Direction** boundaries.
+* **[3.3 Uncertainty and Consequences](./02-todays-economic-system/31c-navigating-uncertainty-and-real-costs.md):** Moving across shifting horizons (**Wack**, **Sharpe**), facing cross-scale, intergenerational (**Stern**), and unseen opportunity costs (**Bastiat**), and coordinating independent cohorts without central command.
 * **[3.4 Many Directions, Common Means](./02-todays-economic-system/32-many-directions-common-means.md):** Weighing four real-world strategic directions, why diversity expands opportunity (**Ashby**), and assembling a common set of underlying ingredients.
 * **[3.5 Systems Thinking](./02-todays-economic-system/225-systems-thinking.md):** How domain sciences, systems engineering, and systems thinking built much of today's technosphere — and where focusing on *"the system"* hits its limit.
 * **[3.6 Networks Thinking](./02-todays-economic-system/227-networks-thinking.md):** How network science, complexity science (**Holland**, **Kauffman**, **Mitchell**), and polycentric governance (**Ostrom**, **Castells**) steer open adaptive networks — and why pure networks thinking still needs real-world problems as its anchor.
@@ -105,7 +105,7 @@ title: "Table of Contents"
 
 **4.7 Living and Artificial Intelligence**
 * **[4.7.1 Large Living Networks](./03-bumponomics/337-large-living-networks.md):** Multi-layered living **Problem Transformers** uniting structural, referential, and normative information (**Shannon & Weaver**, 1949; **Deacon**, 2011) across directed graphs of progress.
-* **[4.7.2 Bridging AI and Large Living Networks](./03-bumponomics/38-bridging-ai-and-large-living-networks.md):** Contrasting second-hand **LLM** archives (*works of humans*) with first-hand **LLN** sensing of the biosphere and geosphere, and defining the asymmetric **BUMPS®** interface that keeps living reality at the helm.
+* **[4.7.2 AI and Living Networks](./03-bumponomics/38-bridging-ai-and-large-living-networks.md):** Contrasting second-hand **LLM** archives (*works of humans*) with first-hand **LLN** sensing of the biosphere and geosphere, and defining the asymmetric **BUMPS®** interface that keeps living reality at the helm.
 
 **Capstone**
 * **[4.8 Decision Making](./03-bumponomics/37-decision-making.md):** Extending **Donella Meadows'** twelve leverage points into the six-rung **Decision-Making Ladder of Consequences** (*Compass → Place → Participants → Problems → Posture → Action*).
@@ -113,10 +113,10 @@ title: "Table of Contents"
 ---
 
 ### <BumpsIcon name="give" :size="20" /> [Part V — Theory Into Practice](./04-possible-directions-and-transition/00-part-4-summary.md)
-* **[5.1.1 Strategy and Possible Directions](./04-possible-directions-and-transition/01-possible-directions.md):** Grounding **BUMPONOMICS®** in classic strategy thinking as a neutral Strategy engine applicable to any goal, and comparing possible directions.
+* **[5.1.1 Possible Directions](./04-possible-directions-and-transition/01-possible-directions.md):** Grounding **BUMPONOMICS®** in classic strategy thinking as a neutral Strategy engine applicable to any goal, and comparing possible directions.
 * **[5.1.2 Scenario Planning](./04-possible-directions-and-transition/412-scenario-planning.md):** Stress-testing long-range Compass bearings across plausible futures (**Wack**, 1985), **Three Horizons** (**Sharpe**, 2013), and live **fitness-landscape radar**.
-* **[5.1.3 Generalised Policy Principles](./04-possible-directions-and-transition/413-generalised-policy-principles.md):** Eight scale-free **BUMPS®** policy principles — from shared-problem security and flocking rules to **Mutually Assured Progress** and real-time **Participatory Problem Interaction** (*swarm telemetry*).
-* **[5.1.4 Integrating With Existing Economic Systems](./04-possible-directions-and-transition/414-integrating-with-existing-economic-systems.md):** Plugging **BUMPONOMICS®** onto existing monetary and capitalist systems (**Hall & Soskice**, 2001) across Liberal, Coordinated, State-Directed, and Emerging economies.
+* **[5.1.3 Policy Principles](./04-possible-directions-and-transition/413-generalised-policy-principles.md):** Eight scale-free **BUMPS®** policy principles — from shared-problem security and flocking rules to **Mutually Assured Progress** and real-time **Participatory Problem Interaction** (*swarm telemetry*).
+* **[5.1.4 Working with Existing Systems](./04-possible-directions-and-transition/414-integrating-with-existing-economic-systems.md):** Plugging **BUMPONOMICS®** onto existing monetary and capitalist systems (**Hall & Soskice**, 2001) across Liberal, Coordinated, State-Directed, and Emerging economies.
 * **[5.1.5 Strategic Trade-Offs](./04-possible-directions-and-transition/415-strategic-trade-offs.md):** Treating **Strategy as a Macro-level set of TRADE-OFFS** — confronting cross-scale collisions, intergenerational horizons (**Stern**, 2006), and unseen portfolio opportunity costs (**Bastiat**, 1850; **Porter**, 1996).
 * **[5.2 The Author's Compass](./04-possible-directions-and-transition/42-the-authors-compass.md):**
   * **[5.2.1 GIVE Over GDP](./04-possible-directions-and-transition/02-give-over-gdp-and-progress-traps.md):** **GIVE** (*Gross Increased Variety of Environment*) as a distributed viability check respecting hard biophysical limits and catching progress traps early.
@@ -130,14 +130,14 @@ title: "Table of Contents"
 *Mirroring Part I across **Micro**, **Meso**, and **Macro** scales — plus the cross-scale enablers connecting them.*
 
 * **6.1 Seeing It in Motion:**
-  * **[6.1.1 A Worked Example End-to-End](./05-seeing-it-in-motion/01-a-worked-example-end-to-end.md):** Walking an illustrative problem end-to-end — from raw Situation and 4Ds to SPARRING, TRADE-OFFS, Swarms, and +GIVE.
+  * **[6.1.1 An End-to-End Example](./05-seeing-it-in-motion/01-a-worked-example-end-to-end.md):** Walking an illustrative problem end-to-end — from raw Situation and 4Ds to SPARRING, TRADE-OFFS, Swarms, and +GIVE.
   * **[6.1.2 Adoption Across Scales](./05-seeing-it-in-motion/02-adoption-across-scales.md):** How BUMPONOMICS® takes hold across Micro, Meso, and Macro scales — independently or collaboratively on **[the BUMPS® Platform](https://www.bumps.app)**.
 * **6.2 Micro Applications:** [6.2.1 Personal Life](./05-seeing-it-in-motion/use-cases/01-personal-life.md) · [6.2.2 Family](./05-seeing-it-in-motion/use-cases/02-family.md) · [6.2.3 Career Progression](./05-seeing-it-in-motion/use-cases/03-career-progression.md)
 * **6.3 Meso Applications:** [6.3.1 Teams](./05-seeing-it-in-motion/use-cases/04-teams.md) · [6.3.2 Small Business](./05-seeing-it-in-motion/use-cases/05-small-business.md) · [6.3.3 Corporations](./05-seeing-it-in-motion/use-cases/06-corporations.md) · [6.3.4 Industries and Sectors](./05-seeing-it-in-motion/use-cases/07-industries-and-sectors.md) · [6.3.5 Planning and Project Management](./05-seeing-it-in-motion/07-planning-and-project-management.md)
-* **6.4 Macro Applications:** [6.4.1 Local Government](./05-seeing-it-in-motion/use-cases/08-local-government.md) · [6.4.2 National Governments](./05-seeing-it-in-motion/use-cases/09-national-governments.md) · [6.4.3 International Relations](./05-seeing-it-in-motion/use-cases/10-international-relations.md) · [6.4.4 Transforming a Health System](./05-seeing-it-in-motion/05-transforming-a-health-system.md)
+* **6.4 Macro Applications:** [6.4.1 Local Government](./05-seeing-it-in-motion/use-cases/08-local-government.md) · [6.4.2 National Government](./05-seeing-it-in-motion/use-cases/09-national-governments.md) · [6.4.3 International Relations](./05-seeing-it-in-motion/use-cases/10-international-relations.md) · [6.4.4 Transforming a Health System](./05-seeing-it-in-motion/05-transforming-a-health-system.md)
 * **6.5 Cross-Scale Enablers:**
   * **[6.5.1 A Shared Language Across Domains](./05-seeing-it-in-motion/04-a-shared-language-across-domains.md):** Using **BUMPS®** as a domain-independent trading-zone grammar (**Galison**, 1997) so specialists across incompatible disciplines coordinate around shared problems.
-  * **[6.5.2 Tool-Agnostic Multimethodology](./05-seeing-it-in-motion/06-tool-agnostic-multimethodology.md):** Hosting specialist systems methodologies (**SE**, **SD**, **VSM**, **SSM**, **CSH**, **TRIZ**) and injectable AI skills inside **SPARRING** under **HI over AI** governance.
+  * **[6.5.2 Blending Methods and Tools](./05-seeing-it-in-motion/06-tool-agnostic-multimethodology.md):** Hosting specialist systems methodologies (**SE**, **SD**, **VSM**, **SSM**, **CSH**, **TRIZ**) and injectable AI skills inside **SPARRING** under **HI over AI** governance.
 
 ---
 

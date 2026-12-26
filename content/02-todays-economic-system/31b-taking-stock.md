@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "3.2 Taking Stock: What Parts I and II Tell Us"
+title: "3.2 Where We Stand"
 status: active
 objective: "Synthesise the Parts I–II diagnosis into direct answers to the six strategy questions and define explicit Out of Bounds and Anti-Direction limits."
 introduces:
@@ -17,7 +17,7 @@ exit_tests:
 
 <BumpsIcon name="direction" eyebrow="Part III · What's Our Strategy?" />
 
-# <BumpsIcon name="direction" :size="28" /> 3.2 Taking Stock: What Parts I and II Tell Us
+# <BumpsIcon name="direction" :size="28" /> 3.2 Where We Stand
 
 > *"If we could first know where we are, and whither we are tending, we could then better judge what to do, and how to do it."*
 > — **Abraham Lincoln**, *"House Divided" Speech* (16 June 1858)
@@ -61,7 +61,7 @@ Putting the six universal questions from Chapter 3.1 to that diagnosis gives us 
 * **What Sits Out of Bounds *(Scope Boundary)*:** We refuse to prescribe one uniform ideology or national destination for eight billion people. We refuse to wait for a mythical benign central planner to fix everything from the top down. And we refuse to pretend money, markets, or existing institutions can simply be switched off overnight.
 * **What Sits in Our Anti-Direction *(Red Lines)*:** We refuse endless material expansion that hollows out human health, community cohesion, or planetary life support. We refuse concentrating opaque decision power in unaccountable bureaucracies or automated machines. And we refuse buying short-term comfort today by exporting ecological or financial collapse onto future generations.
 
-Everything inside that **Navigable Channel** remains open to honest experimentation. Yet even with clear diagnosis and firm boundaries, real terrain never holds still. Why do strategic journeys always tack rather than travel in straight lines — and how do we face uncertainty and real costs honestly? That brings us to **[3.3 Navigating Uncertainty and Real Costs](./31c-navigating-uncertainty-and-real-costs.md)**.
+Everything inside that **Navigable Channel** remains open to honest experimentation. Yet even with clear diagnosis and firm boundaries, real terrain never holds still. Why do strategic journeys always tack rather than travel in straight lines — and how do we face uncertainty and real costs honestly? That brings us to **[3.3 Uncertainty and Consequences](./31c-navigating-uncertainty-and-real-costs.md)**.
 
 > [!IMPORTANT] Key Points
 > - **Honest Diagnosis:** Parts I and II show four root realities — colliding Micro/Meso/Macro yardsticks, volume blindness, stacked legacy complexity, and political deadlock around single-issue patches.

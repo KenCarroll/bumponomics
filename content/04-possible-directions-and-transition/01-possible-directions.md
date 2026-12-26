@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "5.1.1 Strategy and Possible Directions"
+title: "5.1.1 Possible Directions"
 objective: "Establish that BUMPONOMICS® operates as a neutral Strategy engine usable across four distinct directions of travel, while explicitly separating the neutral instrument from the author's own chosen heading."
 introduces:
   - "Neutral Strategy Engine"
@@ -16,7 +16,7 @@ exit_tests:
 
 <BumpsIcon name="direction" eyebrow="Part V · Theory Into Practice" />
 
-# <BumpsIcon name="direction" :size="28" /> 5.1.1 Strategy and Possible Directions
+# <BumpsIcon name="direction" :size="28" /> 5.1.1 Possible Directions
 
 Part III established **Strategy** in plain English (`3.1`–`3.9`), and Part IV built the **BUMPONOMICS®** progress engine itself. Now **Part V** puts that finished engine to work operationally across Micro, Meso, and Macro life.
 

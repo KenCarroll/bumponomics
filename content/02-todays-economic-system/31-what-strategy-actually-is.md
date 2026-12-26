@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "3.1 What Strategy Actually Is"
+title: "3.1 What Is Strategy?"
 status: active
 objective: "Demystify strategy as a universal, scale-free synthesis process anchored in six plain human questions and a winding path bounded by explicit limits."
 introduces:
@@ -19,7 +19,7 @@ exit_tests:
 
 <BumpsIcon name="direction" eyebrow="Part III · What's Our Strategy?" />
 
-# <BumpsIcon name="direction" :size="28" /> 3.1 What Strategy Actually Is
+# <BumpsIcon name="direction" :size="28" /> 3.1 What Is Strategy?
 
 > *"The kernel of a strategy contains three elements: a diagnosis, a guiding policy, and coherent action."*
 > — **Richard Rumelt**, *Good Strategy Bad Strategy* (2011)
@@ -59,7 +59,7 @@ Decades of strategy research converge on four practical disciplines:
   <figcaption><strong>Strategy as a Winding Path:</strong> real journeys never travel in a straight ruler line — clear <strong>Direction</strong>, <strong>Scope Boundaries</strong>, and <strong>Anti-Direction</strong> let us tack and adapt across shifting terrain without losing our bearing.</figcaption>
 </figure>
 
-Once we see strategy as a universal, scale-free synthesis process, the first practical step is to **apply those six questions and boundaries honestly to what Parts I and II just showed us**. That brings us to **[3.2 Taking Stock: What Parts I and II Tell Us](./31b-taking-stock.md)**.
+Once we see strategy as a universal, scale-free synthesis process, the first practical step is to **apply those six questions and boundaries honestly to what Parts I and II just showed us**. That brings us to **[3.2 Where We Stand](./31b-taking-stock.md)**.
 
 > [!IMPORTANT] Key Points
 > - **Strategy** is a universal synthesis process identical across **Micro, Meso, and Macro** life — answering *Who, Why, Where, When, What,* and *How*.

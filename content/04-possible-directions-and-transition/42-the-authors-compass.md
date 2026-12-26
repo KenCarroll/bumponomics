@@ -13,7 +13,7 @@ exit_tests:
 
 # 5.2 The Author's Compass
 
-Branch **5.1** (**5.1.1 Strategy and Possible Directions**, **5.1.2 Scenario Planning**, **5.1.3 Generalised Policy Principles**, **5.1.4 Integrating With Existing Economic Systems**, and **5.1.5 Strategic Trade-Offs**) established that **BUMPS®** and **BUMPONOMICS®** form a **neutral Strategy engine**. Different households, enterprises, communities, and nations can point it towards very different goals.
+Branch **5.1** (**5.1.1 Possible Directions**, **5.1.2 Scenario Planning**, **5.1.3 Policy Principles**, **5.1.4 Working with Existing Systems**, and **5.1.5 Strategic Trade-Offs**) established that **BUMPS®** and **BUMPONOMICS®** form a **neutral Strategy engine**. Different households, enterprises, communities, and nations can point it towards very different goals.
 
 Rather than smuggling personal values in under the disguise of "neutral science", this branch declares **the author's own chosen direction of travel** — and its **Macro-level TRADE-OFFS** — openly. It shows what happens when finite societal energy and capital are pointed towards expanding living viability, protecting human sovereignty, and navigating macroeconomic transition honestly.
 
