@@ -82,7 +82,7 @@ Building on repeated games, **BUMPONOMICS®** introduces the **MAP Principle** (
   <figcaption><strong>MAP vs. MA(4)D:</strong> introducing a shared future situation re-orients participants' relative positions from zero-sum collision (<strong>MA(4)D</strong>) towards converging <strong>Mutually Assured Progress</strong>.</figcaption>
 </figure>
 
-With **Compasses** (4.1), **Places** (4.2), and **Participants** (4.3) — from individual **States-of-Beings** and **Sensemaking** to **Swarms** and **Game Theory** (building directly on human triggers and conflict transformation in Chapter 3.9) — now established, **[4.4 Problems](./34-problems.md)** opens the third irreducible condition of progress.
+With **Compasses** (4.1), **Places** (4.2), and **Participants** (4.3) — from individual **States-of-Beings** and **Sensemaking** to **Swarms** and **Game Theory** (building directly on human triggers and conflict transformation in Chapter 3.1.6) — now established, **[4.4 Problems](./34-problems.md)** opens the third irreducible condition of progress.
 
 > [!IMPORTANT] Key Points
 > - Living behaviour shifts dramatically when participants move from one-off finite games to **repeated, infinite games** (**Carse**, 1986; **Axelrod**, 1984), sustained by **Forgiving Tit-for-Tat** (**Nowak & Sigmund**, 1992).

@@ -280,7 +280,7 @@ for (const ch of chapterData) {
         }
       }
 
-      const rangeRe = new RegExp(`\\(${partNum}\\.1\\s*(?:to|through|–|-)\\s*(${partNum}\\.\\d+(?:\\.\\d+)?)\\)`, 'i');
+      const rangeRe = new RegExp(`\\(${partNum}\\.1(?:\\.1)?\\s*(?:to|through|–|-)\\s*(${partNum}\\.\\d+(?:\\.\\d+)?)\\)`, 'i');
       const rgm = text.match(rangeRe);
       if (rgm && liveLast && rgm[1] !== liveLast) {
         console.error(`❌ [STALE PART SUMMARY RANGE] ${ch.relLabel} contract cites "(${partNum}.1 … ${rgm[1]})", but Part ${roman} currently ends at ${liveLast}.`);

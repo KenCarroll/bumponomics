@@ -53,19 +53,22 @@ title: "Table of Contents"
 ---
 
 ### <BumpsIcon name="direction" :size="20" /> [Part III — What's Our Strategy?](./02-todays-economic-system/30-part-3-summary.md)
-*Synthesis and choice — introducing Strategy in plain English (what we choose to do and not do) before building a new progress engine, still with zero BUMPS® jargon.*
+*Bridging analysis and action — completing our **Situational Analysis (`3.1`)** before moving into **Strategic Synthesis (`3.2`)** in plain English, still with zero BUMPS® jargon.*
 
-* **[3.1 What Is Strategy?](./02-todays-economic-system/31-what-strategy-actually-is.md):** Demystifying strategy as a universal Micro/Meso/Macro synthesis process (*Who, Why, Where, When, What, How*) and charting a winding path through shifting terrain.
-* **[3.2 Where We Stand](./02-todays-economic-system/31b-taking-stock.md):** Synthesising the diagnosis from Parts I and II, answering the six strategy questions directly, and drawing explicit **Out of Bounds** and **Anti-Direction** boundaries.
-* **[3.3 Uncertainty and Consequences](./02-todays-economic-system/31c-navigating-uncertainty-and-real-costs.md):** Moving across shifting horizons (**Wack**, **Sharpe**), facing cross-scale, intergenerational (**Stern**), and unseen opportunity costs (**Bastiat**), and coordinating independent cohorts without central command.
-* **[3.4 Many Directions, Common Means](./02-todays-economic-system/32-many-directions-common-means.md):** Weighing four real-world strategic directions, why diversity expands opportunity (**Ashby**), and assembling a common set of underlying ingredients.
-* **[3.5 Systems Thinking](./02-todays-economic-system/225-systems-thinking.md):** How domain sciences, systems engineering, and systems thinking built much of today's technosphere — and where focusing on *"the system"* hits its limit.
-* **[3.6 Networks Thinking](./02-todays-economic-system/227-networks-thinking.md):** How network science, complexity science (**Holland**, **Kauffman**, **Mitchell**), and polycentric governance (**Ostrom**, **Castells**) steer open adaptive networks — and why pure networks thinking still needs real-world problems as its anchor.
-* **[3.7 Cybernetics](./02-todays-economic-system/228-cybernetics.md):** The science of steering and viability (*kybernetes*) through circular feedback (**Wiener**), Requisite Variety (**Ashby**), second-order awareness (**von Foerster**), and recursive viability (**Beer**).
-* **[3.8 Studying the Human](./02-todays-economic-system/229-studying-the-human.md):** How humans have studied themselves across **Philosophy** (**Aristotle**, **Husserl**), **Psychology** (**Wundt**), **Sociology** (**Durkheim**), and **Anthropology and Human Ecology** (**Boas**, **Hawley**, **Bronfenbrenner**) — and why fragmented human studies still need a shared anchor.
-* **[3.9 Human Conflict](./02-todays-economic-system/230-human-conflict.md):** Emotional triggers (**LeDoux**, **Goleman**), tractable vs. intractable escalation spirals (**Burgess & Burgess**), and massively parallel **conflict transformation** (**Lederach**, **Follett**).
-* **[3.10 Problem-Solving Problem Solving](./02-todays-economic-system/24-problem-solving-problem-solving.md):** Noticing the obvious pattern hidden in plain sight (*problems are everywhere*) and choosing to build and operationalise a reusable progress engine across Micro, Meso, and Macro.
-* **[3.11 A Viable Economic Model](./02-todays-economic-system/12-an-idealised-economic-system.md):** Defining a **Viable Economic Model (VEM)** and nine fractal, scale-free guiding principles so people and organisations can build their own progress engines — bridging directly into Part IV.
+**3.1 Situational Analysis**
+* **[3.1.1 Where We Stand](./02-todays-economic-system/31b-taking-stock.md):** Synthesising the diagnosis from Parts I and II across *Who, Why, Where, When, What, How*, and drawing explicit **Out of Bounds** and **Anti-Direction** boundaries.
+* **[3.1.2 Systems Thinking](./02-todays-economic-system/225-systems-thinking.md):** How domain sciences, systems engineering, and systems thinking built much of today's technosphere — and where focusing on *"the system"* hits its limit.
+* **[3.1.3 Networks Thinking](./02-todays-economic-system/227-networks-thinking.md):** How network science, complexity science (**Holland**, **Kauffman**, **Mitchell**), and polycentric governance (**Ostrom**, **Castells**) steer open adaptive networks — and why pure networks thinking still needs real-world problems as its anchor.
+* **[3.1.4 Cybernetics](./02-todays-economic-system/228-cybernetics.md):** The science of steering and viability (*kybernetes*) through circular feedback (**Wiener**), Requisite Variety (**Ashby**), second-order awareness (**von Foerster**), and recursive viability (**Beer**).
+* **[3.1.5 Studying the Human](./02-todays-economic-system/229-studying-the-human.md):** How humans have studied themselves across **Philosophy** (**Aristotle**, **Husserl**), **Psychology** (**Wundt**), **Sociology** (**Durkheim**), and **Anthropology and Human Ecology** (**Boas**, **Hawley**, **Bronfenbrenner**) — and why fragmented human studies still need a shared anchor.
+* **[3.1.6 Human Conflict](./02-todays-economic-system/230-human-conflict.md):** Emotional triggers (**LeDoux**, **Goleman**), tractable vs. intractable escalation spirals (**Burgess & Burgess**), and massively parallel **conflict transformation** (**Lederach**, **Follett**).
+
+**3.2 Strategic Synthesis**
+* **[3.2.1 What Is Strategy?](./02-todays-economic-system/31-what-strategy-actually-is.md):** Demystifying strategy as a universal Micro/Meso/Macro synthesis discipline (*Who, Why, Where, When, What, How*) and charting a winding path through shifting terrain.
+* **[3.2.2 Uncertainty and Consequences](./02-todays-economic-system/31c-navigating-uncertainty-and-real-costs.md):** Moving across shifting horizons (**Wack**, **Sharpe**), facing cross-scale, intergenerational (**Stern**), and unseen opportunity costs (**Bastiat**), and coordinating independent cohorts without central command.
+* **[3.2.3 Many Directions, Common Means](./02-todays-economic-system/32-many-directions-common-means.md):** Weighing four real-world strategic directions, why diversity expands opportunity (**Ashby**), and assembling a common set of underlying ingredients.
+* **[3.2.4 Problem-Solving Problem Solving](./02-todays-economic-system/24-problem-solving-problem-solving.md):** Noticing the obvious pattern hidden in plain sight (*problems are everywhere*) and choosing to build and operationalise a reusable progress engine across Micro, Meso, and Macro.
+* **[3.2.5 A Viable Economic Model](./02-todays-economic-system/12-an-idealised-economic-system.md):** Defining a **Viable Economic Model (VEM)** and nine fractal, scale-free guiding principles so people and organisations can build their own progress engines — bridging directly into Part IV.
 
 ---
 

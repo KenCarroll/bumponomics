@@ -166,8 +166,8 @@ function checkFile(filePath) {
   // Check 0b: Strict "Zero BUMPS Thinking Before Part III" wall (content/01-* and content/02-*)
   if (filePath.endsWith('.md') && /^content\/0[12]-/.test(relPath)) {
     const PREMATURE_BUMPS_RULES = [
-      /\b(BUMPONOMICS|BUMPSCAPES|Bumpstrata|BUMPSKILLS|SPARRING|WHO'S R-ARSED|R-ARSED|TRADE-OFFS|Proof-of-Problem|Dissolve to Solve|Visual Bump|BUMPS-Berg|bumps?)\b/i,
-      /\b(4Ds|DEBASE|\+GIVE|GIVE)\b/
+      /\b(BUMPONOMICS|BUMPSCAPES|Bumpstrata|BUMPSKILLS|SPARRING|WHO'S R-ARSED|R-ARSED|TRADE-OFFS|Proof-of-Problem|Dissolve to Solve|Visual Bump|BUMPS-Berg|States-of-Beings|bumps?)\b/i,
+      /\b(4Ds|DEBASE|\+GIVE|GIVE|PESTEL)\b/
     ];
     for (let i = 0; i < lines.length; i++) {
       // Strip markdown link URLs so a link pointing forward to ../03-introducing-bumps-thinking/ doesn't trip prose checks
@@ -479,7 +479,7 @@ for (const f of mdFiles) {
 
   // Check 6: Retired Prose Chapter-Number Guard (QA-2026-12-18-001)
   if (!isChangelog) {
-    const retiredChRe = /(?:`|\bChapters?\s+|\bCh\.\s+|\()(3\.1[2-7]|4\.5\.3|5\.[3-5])(?=[`)\s,–—-])/g;
+    const retiredChRe = /(?:`|\bChapters?\s+|\bCh\.\s+|\()(3\.(?:[3-9]|1[0-7])|4\.5\.3|5\.[3-5])(?=[`)\s,–—-])/g;
     let rm;
     while ((rm = retiredChRe.exec(txt)) !== null) {
       console.error(`❌ [RETIRED CHAPTER REF] ${relPath}`);

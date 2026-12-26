@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "3.9 Human Conflict"
+title: "3.1.6 Human Conflict"
 status: active
 objective: "Explain how everyday emotional triggers escalate tractable disagreements into intractable identity conflicts across Micro, Meso, and Macro scales, and introduce constructive conflict transformation as a direct precursor to problem-transformation."
 introduces:
@@ -9,28 +9,29 @@ introduces:
   - "Conflict Transformation (Lederach)"
   - "Massively Parallel Constructive Action"
 out_of_scope:
-  - "Problem-transformation as the universal economic engine (Chapter 3.10)"
-  - "Nine fractal guiding principles of a Viable Economic Model (Chapter 3.11)"
+  - "Strategy fundamentals, uncertainty, and strategic directions (Chapters 3.2.1 to 3.2.3)"
+  - "Problem-transformation as the universal economic engine (Chapter 3.2.4)"
+  - "Nine fractal guiding principles of a Viable Economic Model (Chapter 3.2.5)"
   - "Part IV framework vocabulary or formal participant mechanics"
 exit_tests:
   - "Explains personal emotional triggers via LeDoux (1996) and Goleman (1995) alongside finite mental bandwidth"
   - "Distinguishes tractable disputes from intractable issue-to-identity escalation spirals citing Guy and Heidi Burgess (Beyond Intractability, 2003–present)"
-  - "Frames conflict transformation (Lederach, 2003) and massively parallel constructive action across Micro, Meso, and Macro scales, bridging directly into Chapter 3.10"
+  - "Frames conflict transformation (Lederach, 2003) and massively parallel constructive action across Micro, Meso, and Macro scales, completing Situational Analysis and bridging into Chapter 3.2.1"
 ---
 
-<BumpsIcon name="direction" eyebrow="Part III · What's Our Strategy?" />
+<BumpsIcon name="direction" eyebrow="Part III · 3.1 Situational Analysis" />
 
-# <BumpsIcon name="direction" :size="28" /> 3.9 Human Conflict
+# <BumpsIcon name="direction" :size="28" /> 3.1.6 Human Conflict
 
 > *"As conflict—difference—is here in the world, as we cannot avoid it, we should, I think, use it. Instead of condemning it, we should set it to work for us."*
 > — **Mary Parker Follett**, *"Constructive Conflict"* (1925)
 
-Studying the human across philosophy, psychology, sociology, and anthropology (Chapter 3.8) exposes a reality no serious economic strategy can gloss over: **human beings disagree, collide, and escalate.** Living people are not cool mathematical calculators. We carry nervous systems, lived histories, loyalties, and personal **triggers** that can ignite a kitchen table, a workplace meeting, or a public square in seconds.
+Studying the human across philosophy, psychology, sociology, and anthropology (Chapter 3.1.5) exposes a reality no serious economic strategy can gloss over: **human beings disagree, collide, and escalate.** Living people are not cool mathematical calculators. We carry nervous systems, lived histories, loyalties, and personal **triggers** that can ignite a kitchen table, a workplace meeting, or a public square in seconds.
 
 Any viable strategy has to work with how human conflict actually unfolds — neither pretending disagreement will vanish under good intentions nor letting every clash spiral into mutual destruction.
 
 <figure class="editorial-figure">
-  <img src="/images/human-conflict-transformation.jpg" alt="Editorial book-plate diagram titled Human Conflict: Escalation vs. Transformation, contrasting Left Panel 1. Destructive Escalation Spiral (Tractable Issue through Trigger and Depleted Bandwidth into an Issue-to-Identity Spiral between Side A and Side B and Intractable Conflict with Hyper-Polarisation and Mutual Escalation) against Right Panel 2. Constructive Conflict Transformation (Shared Reality through Protect Bandwidth and Step Off Fixed Views into Side A and Side B converging on a shared horizon, separating dignity from conditions with Forgiving Reciprocity, and Massively Parallel Action via Independent Cohorts and Common Ground)." loading="lazy" />
+  <img src="/images/human-conflict-transformation.jpg" alt="Editorial book-plate diagram titled Human Conflict: Escalation vs. Transformation, contrasting Left Panel 1. Destructive Escalation Spiral (Tractable Issue through Trigger and Depleted Bandwidth into an Issue-to-Identity Spiral between Side A and Side B and Intractable Conflict with Hyper-Polarisation and Mutual Escalation) against Right Panel 2. Constructive Conflict Transformation (Shared Reality through Protect Bandwidth and Step Off Fixed Views into Side A and Side B converging on a shared horizon, separating dignity from conditions with Forgiving Reciprocity, and Massively Parallel Action via Independent Communities and Common Ground)." loading="lazy" />
   <figcaption><strong>Escalation vs. Transformation:</strong> depleted mental bandwidth and unexamined triggers pull tractable disagreements into intractable identity spirals — whereas protecting bandwidth, stepping off fixed views, and massively parallel action redirect conflict back towards shared reality.</figcaption>
 </figure>
 
@@ -59,7 +60,7 @@ Because deep differences rarely disappear permanently, peacebuilder **John Paul 
 | :--- | :--- | :--- |
 | **Micro** *(Personal Triggers)* | Fast amygdala threat loops (**LeDoux**, 1996) overwhelm depleted bandwidth, turning minor rubs into defensive reflex. | Environments that protect mental bandwidth, slow the pace, and help people step off fixed assumptions. |
 | **Meso** *(Teams & Communities)* | Issue-to-identity spirals turn workable operational differences into tribal blame and zero-sum turf wars. | Institutional habits that separate human dignity from shared material conditions, backed by forgiving reciprocity and clear rules. |
-| **Macro** *(Societal Polarisation)* | Material grievances, hyper-polarisation, and bad-faith outrage outpace any single top-down mediator, court, or grand treaty. | **Massively parallel** constructive action (**Burgess & Burgess**) across independent cohorts (Chapter 3.3) and polycentric networks (Chapter 3.6). |
+| **Macro** *(Societal Polarisation)* | Material grievances, hyper-polarisation, and bad-faith outrage outpace any single top-down mediator, court, or grand treaty. | **Massively parallel** constructive action (**Burgess & Burgess**) across independent communities and polycentric networks (Chapter 3.1.3). |
 
 ---
 
@@ -67,9 +68,9 @@ Because deep differences rarely disappear permanently, peacebuilder **John Paul 
 
 One of the sharpest practical lessons from **Guy and Heidi Burgess** is that intractable societal conflicts are never healed by one heroic leader or a single top-down decree. They shift through **massively parallel** constructive action — thousands of ordinary people, teams, and institutions refusing escalation spirals and building practical common ground across every layer at once.
 
-Notice what peacebuilders discovered the hard way: **deep human conflicts cannot be "solved" once and for all — they have to be transformed continuously around shared, verifiable reality.** That exact insight now unlocks our decisive strategic turn: **[3.10 Problem-Solving Problem Solving](./24-problem-solving-problem-solving.md)**.
+Notice what peacebuilders discovered the hard way: **deep human conflicts cannot be "solved" once and for all — they have to be transformed continuously around shared, verifiable reality.** With our **Situational Analysis (`3.1`)** now complete — spanning where we stand, systems, networks, cybernetics, human study, and human conflict — we are ready to move cleanly into **Strategic Synthesis (`3.2`)**, starting with **[3.2.1 What Is Strategy?](./31-what-strategy-actually-is.md)**.
 
 > [!IMPORTANT] Key Points
 > - Human beings carry real nervous systems and emotional **triggers** (**LeDoux**, 1996; **Goleman**, 1995) that fire faster whenever mental bandwidth is depleted.
 > - **Guy and Heidi Burgess** (*Beyond Intractability*, 2003–present) show how ordinary **tractable disputes** — often resting on real material or institutional stakes — escalate through *issue-to-identity* spirals into **intractable conflicts**.
-> - Following **John Paul Lederach** (2003) and **Mary Parker Follett** (1925), moving from one-off *"conflict resolution"* to ongoing **conflict transformation** and **massively parallel** action leads directly into **Chapter 3.10**.
+> - Following **John Paul Lederach** (2003) and **Mary Parker Follett** (1925), moving from one-off *"conflict resolution"* to ongoing **conflict transformation** and **massively parallel** action completes our Situational Analysis and opens **Section 3.2 Strategic Synthesis**.

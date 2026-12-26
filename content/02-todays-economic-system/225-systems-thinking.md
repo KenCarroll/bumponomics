@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "3.5 Systems Thinking"
+title: "3.1.2 Systems Thinking"
 status: active
 objective: "Trace how domain sciences, systems engineering, and systems thinking built the modern technosphere while showing why starting with 'the system' traps action inside institutional walls."
 introduces:
@@ -9,10 +9,10 @@ introduces:
   - "reductionist versus holistic thinking"
   - "problems thinking"
 out_of_scope:
-  - "Network topology, complexity science, and networks thinking (Chapter 3.6)"
-  - "Cybernetics and feedback steering mechanics (Chapter 3.7)"
-  - "Problem-transformation as the decisive lens (Chapter 3.10)"
-  - "Viable Economic Model design principles (Chapter 3.11)"
+  - "Network topology, complexity science, and networks thinking (Chapter 3.1.3)"
+  - "Cybernetics and feedback steering mechanics (Chapter 3.1.4)"
+  - "Problem-transformation as the decisive lens (Chapter 3.2.4)"
+  - "Viable Economic Model design principles (Chapter 3.2.5)"
   - "Part IV framework vocabulary"
 exit_tests:
   - "Compares domain sciences, systems engineering, and systems thinking across strengths, achievements, and blind spots"
@@ -20,14 +20,14 @@ exit_tests:
   - "Explains why framing breakdowns around existing institutional walls points towards tool-agnostic problems thinking"
 ---
 
-<BumpsIcon name="direction" eyebrow="Part III · What's Our Strategy?" />
+<BumpsIcon name="direction" eyebrow="Part III · 3.1 Situational Analysis" />
 
-# <BumpsIcon name="direction" :size="28" /> 3.5 Systems Thinking
+# <BumpsIcon name="direction" :size="28" /> 3.1.2 Systems Thinking
 
 > *"A system is more than the sum of its parts."*
 > — **Donella H. Meadows**, *Thinking in Systems* (2008)
 
-Seeing how standalone products interlock into layered **Systems-of-Systems** raises an immediate question: **how did humanity learn to design, build, and understand such vast interconnected machinery in the first place?**
+Taking stock (Chapter 3.1.1) — surrounded by Parts I and II's **Systems-of-Systems** — raises an immediate question: **how did humanity learn to design, build, and understand such vast interconnected machinery?**
 
 The answer sits across three distinct intellectual traditions — **domain sciences**, **systems engineering**, and **systems thinking**. Together, they built much of today's physical and digital **technosphere** (**Peter Haff**, 2013) — yet each also carries a quiet blind spot that explains why our most sophisticated institutions still struggle with cross-boundary breakdowns.
 
@@ -60,7 +60,7 @@ Mechanistic command-and-control tries to force predictability by effectively *"t
 
 | Discipline | Primary Strength | What It Built | Core Blind Spot |
 | :--- | :--- | :--- | :--- |
-| **Domain Sciences** | Deep specialist mastery by isolating variables inside one field. | Modern medicine, physics, chemistry, materials, and computing. | Blind to side-effects that cross into neighbouring disciplines. |
+| **Domain Sciences** | Deep specialist mastery by isolating variables inside one field. | Modern medicine, physics, chemistry, materials, and computing. | Blind to side effects that cross into neighbouring disciplines. |
 | **Systems Engineering** | Integrating thousands of technical parts into reliable, scalable stacks. | Much of today's **technosphere** — grids, telecoms, aviation, and digital infrastructure. | Assumes clear specifications and stable boundaries; struggles with living human agency. |
 | **Systems Thinking** | Seeing wholes, feedback loops, delays, and unintended consequences. | Rich diagnostics of lock-in, overshoot, and institutional failure. | Focusing on *"the system"* often traps actors inside existing institutional walls. |
 
@@ -74,9 +74,9 @@ Inside those walls, dedicated clinicians, teachers, or engineers hold **limited 
 
 That is why moving beyond institutional deadlocks requires shifting the primary anchor from **systems thinking** to **problems thinking** — starting with real, corroborated breakdowns affecting living people and ecosystems regardless of which walls they cross.
 
-Crucially, **problems thinking** is **tool- and methodology-agnostic**. Rather than replacing specialist disciplines, it hosts them around the same live problem — letting practitioners apply Systems Engineering, System Dynamics, the Viable System Model, Soft Systems Methodology, or Critical Systems Heuristics (including specialist AI-assisted analytical skills) where each fits best.
+Crucially, **problems thinking** is **tool- and methodology-agnostic**. Rather than replacing specialist disciplines, it hosts them around the same live problem — letting practitioners apply Systems Engineering, System Dynamics, Soft Systems Methodology, or Critical Systems Heuristics (including specialist AI-assisted analytical skills) where each fits best.
 
-Yet even the sharpest systems map rests on one simplification: drawing a box around *"the system"* as if it sat in a vacuum. Every element inside remains wired to outside relationships across its wider environment (Chapter 2.2.6). That brings us to our second lens: **[3.6 Networks Thinking](./227-networks-thinking.md)**.
+Yet even the sharpest systems map rests on one simplification: drawing a box around *"the system"* as if it sat in a vacuum. Every element inside remains wired to outside relationships across its wider environment (Chapter 2.2.6). That brings us to our second lens: **[3.1.3 Networks Thinking](./227-networks-thinking.md)**.
 
 > [!IMPORTANT] Key Points
 > - **Domain sciences** mastered isolated parts and **systems engineering** integrated them into much of today's global **technosphere** (**Haff**, 2013).

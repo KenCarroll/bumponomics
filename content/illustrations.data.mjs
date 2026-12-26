@@ -42,15 +42,15 @@ const PART_GROUPS = [
     name: "Part III — What's Our Strategy?",
     files: [
       '02-todays-economic-system/30-part-3-summary',
-      '02-todays-economic-system/31-what-strategy-actually-is',
       '02-todays-economic-system/31b-taking-stock',
-      '02-todays-economic-system/31c-navigating-uncertainty-and-real-costs',
-      '02-todays-economic-system/32-many-directions-common-means',
       '02-todays-economic-system/225-systems-thinking',
       '02-todays-economic-system/227-networks-thinking',
       '02-todays-economic-system/228-cybernetics',
       '02-todays-economic-system/229-studying-the-human',
       '02-todays-economic-system/230-human-conflict',
+      '02-todays-economic-system/31-what-strategy-actually-is',
+      '02-todays-economic-system/31c-navigating-uncertainty-and-real-costs',
+      '02-todays-economic-system/32-many-directions-common-means',
       '02-todays-economic-system/24-problem-solving-problem-solving',
       '02-todays-economic-system/12-an-idealised-economic-system'
     ]

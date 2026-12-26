@@ -1,6 +1,7 @@
 ---
 layout: doc
-title: "3.11 A Viable Economic Model"
+title: "3.2.5 A Viable Economic Model"
+status: active
 objective: "Translate the strategic conclusion into a Viable Economic Model (VEM) governed by fractal rules, macro stabilisers, and nine scale-free guiding principles."
 introduces:
   - "Viable Economic Model (VEM)"
@@ -15,9 +16,9 @@ exit_tests:
   - "Specifies all nine guiding principles with Statement, Rationale, and Implication, culminating in Popper's (1934) falsifiability requirement."
 ---
 
-<BumpsIcon name="direction" eyebrow="Part III · What's Our Strategy?" />
+<BumpsIcon name="direction" eyebrow="Part III · 3.2 Strategic Synthesis" />
 
-# <BumpsIcon name="direction" :size="28" /> 3.11 A Viable Economic Model
+# <BumpsIcon name="direction" :size="28" /> 3.2.5 A Viable Economic Model
 
 > *"You never change things by fighting the existing reality. To change something, build a new model that makes the existing model obsolete."*
 > — **Attributed to R. Buckminster Fuller**
@@ -63,7 +64,7 @@ As systems thinker **Donella Meadows** (*Thinking in Systems*, 2008) showed, a s
 
 ## Nine Simple Principles to Steer Emergent Behaviour
 
-In 1987, computer scientist **Craig Reynolds** showed with his famous *Boids* simulation that a flock of birds needs no central conductor: just three simple local rules (*stay close, match direction, avoid collisions*) produce remarkable global **cohesion, coherence, and adaptability**.
+As **Craig Reynolds's** *Boids* simulation (Chapter 3.2.2) showed, a flock needs no central conductor: just three simple local rules (*stay close, match direction, avoid collisions*) produce global **cohesion, coherence, and adaptability**. In human societies — where people hold competing interests and real conflicts — simple principles serve as shared constitutional guardrails for negotiating differences rather than mechanical flocking.
 
 A **Viable Economic Model** works the same way. Rather than imposing a giant central rulebook, it rewires our core reality through **nine simple, hard-to-argue-against principles** — each structured with a clear **Statement**, **Rationale**, and practical **Implication** (the standard architecture principles pattern, **The Open Group / TOGAF**):
 
@@ -78,7 +79,7 @@ A **Viable Economic Model** works the same way. Rather than imposing a giant cen
 * **Implication:** No financial gain counts as progress if it pushes unpriced damage onto neighbours, staff, ecosystems, or future generations.
 
 ### 3. Improve Participants
-* **Statement:** Strengthen the lived **States-of-Beings** and capability of those participating in the system.
+* **Statement:** Strengthen the lived wellbeing, vitality, and capability of those participating in the system.
 * **Rationale:** An economy exists to serve living participants, never to exhaust them — whether individuals (**Micro**), teams (**Meso**), or whole communities (**Macro**).
 * **Implication:** Any model that relies on chronic burnout, insecurity, or shrinking human dignity fails its basic test regardless of monetary output.
 
@@ -90,15 +91,15 @@ A **Viable Economic Model** works the same way. Rather than imposing a giant cen
 ### 5. Make Problems Visible
 * **Statement:** Bring real problems into the open across Micro, Meso, and Macro life so people can see and act on them honestly.
 * **Rationale:** Nobody can fix what is kept hidden, denied, or profitable to leave broken.
-* **Implication:** Real problems become the true marketplace of progress, rewarding **Actions** that genuinely transform them rather than enterprises that profit from recurring symptoms.
+* **Implication:** Real problems become the true marketplace of progress, rewarding actions that genuinely transform them rather than enterprises that profit from recurring symptoms — backed by collective or polycentric resourcing wherever public goods or low ability to pay cannot rely on private purchasing power alone (developed in Part IV).
 
 ### 6. Organise Around Problems
 * **Statement:** Form organisations around live problems, adapting how participants work together as conditions change.
-* **Rationale:** Every business, team, and public body exists to address real human needs; when an **Organisation** outlives its problem, it drains finite time, talent, and capital.
+* **Rationale:** Every business, team, and public body exists to address real human needs; when an organisation outlives its problem, it drains finite time, talent, and capital.
 * **Implication:** Participants shift freely between cooperating, coordinating, collaborating, and competing around active problems — and organisations reorganise around the new problems that emerge rather than clinging to outdated structures.
 
 ### 7. Produce Better Results
-* **Statement:** Steer **Direction (Progress)** by real improvements in living **States-of-Beings** across **PESTEL** reality rather than raw transaction volume.
+* **Statement:** Steer progress by real improvements in lived wellbeing across everyday, institutional, and ecological reality rather than raw transaction volume.
 * **Rationale:** Money and turnover are tools, never the point of human life; counting repair and damage as growth blinds the whole system.
 * **Implication:** Outputs and policies earn support only when observable results improve lived reality across Micro, Meso, and Macro.
 

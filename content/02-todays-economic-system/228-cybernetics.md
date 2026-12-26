@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "3.7 Cybernetics"
+title: "3.1.4 Cybernetics"
 status: active
 objective: "Introduce cybernetics — the science of steering and viability through feedback — as the practical counterpart to complexity science, while showing why steering still requires concrete lived problems as its anchor."
 introduces:
@@ -9,10 +9,10 @@ introduces:
   - "second-order cybernetics (von Foerster)"
   - "Viable System Model recursion (Beer)"
 out_of_scope:
-  - "How humans study themselves across philosophy, psychology, sociology, anthropology, and human ecology (Chapter 3.8)"
-  - "Human conflict and conflict transformation (Chapter 3.9)"
-  - "Problem-transformation as the universal anchor (Chapter 3.10)"
-  - "Nine fractal guiding principles of a Viable Economic Model (Chapter 3.11)"
+  - "How humans study themselves across philosophy, psychology, sociology, anthropology, and human ecology (Chapter 3.1.5)"
+  - "Human conflict and conflict transformation (Chapter 3.1.6)"
+  - "Problem-transformation as the universal anchor (Chapter 3.2.4)"
+  - "Nine fractal guiding principles of a Viable Economic Model (Chapter 3.2.5)"
   - "Part IV framework vocabulary or technical control-theory equations"
 exit_tests:
   - "Explains cybernetics from Greek kybernetes ('steersman') and contrasts it cleanly with complexity science (steering inside the terrain vs. mapping the terrain)"
@@ -20,9 +20,9 @@ exit_tests:
   - "Explains why cybernetic steering still needs real, lived problems to know what outcomes actually matter"
 ---
 
-<BumpsIcon name="direction" eyebrow="Part III · What's Our Strategy?" />
+<BumpsIcon name="direction" eyebrow="Part III · 3.1 Situational Analysis" />
 
-# <BumpsIcon name="direction" :size="28" /> 3.7 Cybernetics
+# <BumpsIcon name="direction" :size="28" /> 3.1.4 Cybernetics
 
 > *"Cybernetics is the science of effective organization."*
 > — **Stafford Beer**, *Brain of the Firm* (1972)
@@ -37,7 +37,7 @@ Born in the 1940s at the crossroads of mathematics, biology, and engineering —
 
 Keeping the two lenses distinct clarifies two very different questions any household, enterprise, or society has to answer:
 
-| Dimension | Complexity Science *(Chapter 3.6)* | Cybernetics *(The Steersman's Science)* |
+| Dimension | Complexity Science *(Chapter 3.1.3)* | Cybernetics *(The Steersman's Science)* |
 | :--- | :--- | :--- |
 | **Core Question** | *"How do open, connected networks self-organise and produce new patterns?"* | *"How does a living system sense reality, adjust course, and stay viable?"* |
 | **Primary Mechanism** | Local interactions, network topology, emergence, and tipping points. | **Feedback loops** — sensing real outcomes and continuously adjusting behaviour. |
@@ -63,9 +63,9 @@ Cybernetics gives us the exact operating principles for staying upright in a tur
 
 Yet a steersman still faces one decisive question that feedback mechanics alone cannot answer: **what real-world signals deserve our finite attention first, and what makes a course correction genuinely worthwhile?**
 
-Without anchoring directly to the **real, lived problems** confronting people, organisations, and ecosystems, even brilliant cybernetic feedback loops risk optimising narrow proxies instead of improving actual life. Before naming that living anchor, however, one more lens deserves a clear look — how human beings have studied **themselves**. That brings us to **[3.8 Studying the Human](./229-studying-the-human.md)**.
+Even the sharpest cybernetic feedback loops risk optimising narrow proxies instead of improving actual life unless they stay grounded in concrete human and ecological reality. Before naming that living anchor, however, one more lens deserves a clear look — how human beings have studied **themselves**. That brings us to **[3.1.5 Studying the Human](./229-studying-the-human.md)**.
 
 > [!IMPORTANT] Key Points
-> - **Cybernetics** (*kybernetes*, "steersman") is the science of steering and viability through feedback — pairing with **complexity science** (`3.6`) so we understand both *the terrain* and *how to navigate it*.
+> - **Cybernetics** (*kybernetes*, "steersman") is the science of steering and viability through feedback — pairing with **complexity science** (`3.1.3`) so we understand both *the terrain* and *how to navigate it*.
 > - Four pillars anchor strategic steering: **circular causality** (**Wiener**, 1948), **Requisite Variety** (**Ashby**, 1956), **second-order observer awareness** (**von Foerster**, 1974), and **recursive viability** (**Beer**, 1972).
-> - Feedback mechanics still need a living human anchor — leading next to how humans study themselves (**Chapter 3.8**), human conflict (**Chapter 3.9**), and concrete real-world problems (**Chapter 3.10**).
+> - Feedback mechanics still need a living human anchor — leading next to how humans study themselves (**Chapter 3.1.5**), human conflict (**Chapter 3.1.6**), and our strategic choices in **Section 3.2**.

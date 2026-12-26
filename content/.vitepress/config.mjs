@@ -73,17 +73,29 @@ function buildBookSidebar(contentRoot) {
       link: '/02-todays-economic-system/30-part-3-summary',
       collapsed: false,
       items: [
-        d('02-todays-economic-system/31-what-strategy-actually-is'),
-        d('02-todays-economic-system/31b-taking-stock'),
-        d('02-todays-economic-system/31c-navigating-uncertainty-and-real-costs'),
-        d('02-todays-economic-system/32-many-directions-common-means'),
-        d('02-todays-economic-system/225-systems-thinking'),
-        d('02-todays-economic-system/227-networks-thinking'),
-        d('02-todays-economic-system/228-cybernetics'),
-        d('02-todays-economic-system/229-studying-the-human'),
-        d('02-todays-economic-system/230-human-conflict'),
-        d('02-todays-economic-system/24-problem-solving-problem-solving'),
-        d('02-todays-economic-system/12-an-idealised-economic-system')
+        {
+          text: '3.1 Situational Analysis',
+          collapsed: false,
+          items: [
+            d('02-todays-economic-system/31b-taking-stock'),
+            d('02-todays-economic-system/225-systems-thinking'),
+            d('02-todays-economic-system/227-networks-thinking'),
+            d('02-todays-economic-system/228-cybernetics'),
+            d('02-todays-economic-system/229-studying-the-human'),
+            d('02-todays-economic-system/230-human-conflict')
+          ]
+        },
+        {
+          text: '3.2 Strategic Synthesis',
+          collapsed: false,
+          items: [
+            d('02-todays-economic-system/31-what-strategy-actually-is'),
+            d('02-todays-economic-system/31c-navigating-uncertainty-and-real-costs'),
+            d('02-todays-economic-system/32-many-directions-common-means'),
+            d('02-todays-economic-system/24-problem-solving-problem-solving'),
+            d('02-todays-economic-system/12-an-idealised-economic-system')
+          ]
+        }
       ]
     },
     {

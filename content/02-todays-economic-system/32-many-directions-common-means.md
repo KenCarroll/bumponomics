@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "3.4 Many Directions, Common Means"
+title: "3.2.3 Many Directions, Common Means"
 status: active
 objective: "Compare four competing societal directions, demonstrate why strategic diversity expands resilience, and conclude that strategy requires shared common means."
 introduces:
@@ -8,19 +8,19 @@ introduces:
   - "Common Means Strategy"
 out_of_scope:
   - "Selecting one uniform ideology or national destination for all societies."
-  - "Naming the universal substrate those common means operate on (handled in Chapter 3.5) or introducing Part IV framework vocabulary."
+  - "Naming the universal substrate those common means operate on (handled in Chapter 3.2.4) or introducing Part IV framework vocabulary."
 exit_tests:
   - "Evaluates the core aim, strength, and standalone blind spot of all four real-world strategic directions."
   - "Uses Ashby's (1956) Law of Requisite Variety to justify protecting diverse directions instead of imposing monocultures."
   - "Identifies the four shared underlying ingredients and lands the strategic conclusion to build common means rather than one uniform destination."
 ---
 
-<BumpsIcon name="direction" eyebrow="Part III · What's Our Strategy?" />
+<BumpsIcon name="direction" eyebrow="Part III · 3.2 Strategic Synthesis" />
 
-# <BumpsIcon name="direction" :size="28" /> 3.4 Many Directions, Common Means
+# <BumpsIcon name="direction" :size="28" /> 3.2.3 Many Directions, Common Means
 
 > *"Uniformity is not nature's way; diversity is nature's way."*
-> — **Vandana Shiva**
+> — **Vandana Shiva**, *India Divided: Diversity and Democracy Under Attack* (2003)
 
 When societies ask *"what is our strategy?"*, the temptation is to hunt for one single, uniform destination — a single national plan, one ideology, or one headline target that everyone is told to march towards.
 
@@ -64,6 +64,8 @@ Yet look closely at what all four directions in that table — and every parent,
 3. **Coordinated action across scales:** Breaking large manoeuvres into smaller moves that independent actors can execute coherently without central micromanagement.
 4. **Rapid feedback and self-correction:** Testing moves against real-world outcomes and adapting early when conditions shift.
 
+Of course, incumbents who profit from hidden costs or opacity rarely welcome honest sensing voluntarily — which is precisely why shared, verifiable evidence and open boundaries are structural necessities rather than polite wishes.
+
 ---
 
 ## The Strategic Conclusion
@@ -72,7 +74,7 @@ Synthesising Parts I and II — and weighing our real options honestly — leads
 
 **Do not try to force humanity onto one uniform destination. Instead, focus on assembling the common means that let diverse people, organisations, and societies steer towards their own directions — and navigate inevitable collisions without spiralling into mutual ruin.**
 
-That raises one decisive question: **what thinking lens actually helps us assemble those common means across complex, connected reality?** Before turning to problems directly, it pays to inspect the two strongest lenses humanity has already built — starting with **[3.5 Systems Thinking](./225-systems-thinking.md)**.
+That raises one decisive question: **what shared, real-world anchor can bring all of our Situational Analysis lenses (`3.1`) and these four strategic ingredients into motion together?** That brings us directly to **[3.2.4 Problem-Solving Problem Solving](./24-problem-solving-problem-solving.md)**.
 
 > [!IMPORTANT] Key Points
 > - **Four Real Directions, No Single Monopoly:** Market optimisation, institutional reform, local stewardship, and systemic transformation each hold real strengths and real limits — diversity of directions expands resilience and opportunity (**Ashby**, 1956).
