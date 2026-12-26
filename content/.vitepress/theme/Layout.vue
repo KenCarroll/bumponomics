@@ -154,7 +154,7 @@ function hasActiveChild(items) {
             fetchpriority="high"
           />
           <figcaption>
-            The landscape never stops shifting. How do we learn to adapt in real time — individually and collectively — and where could that take us?
+            In a landscape that keeps surprising us, how can we think and act — individually and collectively — to survive and thrive?
           </figcaption>
         </figure>
       </div>
