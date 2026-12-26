@@ -24,6 +24,7 @@ const PART_GROUPS = [
       '02-todays-economic-system/02-parts-of-the-economic-system',
       '02-todays-economic-system/03-system-boundaries-and-operating-environment',
       '02-todays-economic-system/04-actors-perspectives-and-incentives',
+      '02-todays-economic-system/223-organisations',
       '02-todays-economic-system/05-products-services-and-solution-buffers',
       '02-todays-economic-system/06-systems-of-systems',
       '02-todays-economic-system/226-networks',
@@ -47,6 +48,7 @@ const PART_GROUPS = [
       '02-todays-economic-system/32-many-directions-common-means',
       '02-todays-economic-system/225-systems-thinking',
       '02-todays-economic-system/227-networks-thinking',
+      '02-todays-economic-system/228-cybernetics',
       '02-todays-economic-system/24-problem-solving-problem-solving',
       '02-todays-economic-system/12-an-idealised-economic-system'
     ]

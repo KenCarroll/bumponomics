@@ -10,8 +10,9 @@ introduces:
   - "problems thinking"
 out_of_scope:
   - "Network topology, complexity science, and networks thinking (Chapter 3.6)"
-  - "Problem-transformation as the third lens (Chapter 3.7)"
-  - "Viable Economic Model design principles (Chapter 3.8)"
+  - "Cybernetics and feedback steering mechanics (Chapter 3.7)"
+  - "Problem-transformation as the decisive lens (Chapter 3.8)"
+  - "Viable Economic Model design principles (Chapter 3.9)"
   - "Part IV framework vocabulary"
 exit_tests:
   - "Compares domain sciences, systems engineering, and systems thinking across strengths, achievements, and blind spots"
@@ -75,7 +76,7 @@ That is why moving beyond institutional deadlocks requires shifting the primary 
 
 Crucially, **problems thinking** is **tool- and methodology-agnostic**. Rather than replacing specialist disciplines, it hosts them around the same live problem — letting practitioners apply Systems Engineering, System Dynamics, the Viable System Model, Soft Systems Methodology, or Critical Systems Heuristics (including specialist AI-assisted analytical skills) where each fits best.
 
-Yet even the sharpest systems map rests on one simplification: drawing a box around *"the system"* as if it sat in a vacuum. Every element inside remains wired to outside relationships across its wider environment (Chapter 2.2.5). That brings us to our second lens: **[3.6 Networks Thinking](./227-networks-thinking.md)**.
+Yet even the sharpest systems map rests on one simplification: drawing a box around *"the system"* as if it sat in a vacuum. Every element inside remains wired to outside relationships across its wider environment (Chapter 2.2.6). That brings us to our second lens: **[3.6 Networks Thinking](./227-networks-thinking.md)**.
 
 > [!IMPORTANT] Key Points
 > - **Domain sciences** mastered isolated parts and **systems engineering** integrated them into much of today's global **technosphere** (**Haff**, 2013).

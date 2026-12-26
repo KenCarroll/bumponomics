@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "2.2.4 Systems"
+title: "2.2.5 Systems"
 objective: "Explain how standalone solutions layer over decades into nested holons and tightly coupled Systems-of-Systems that tame uncertainty yet accumulate brittle complexity without biological agency."
 introduces:
   - "Systems-of-Systems (Maier)"
@@ -8,8 +8,8 @@ introduces:
   - "emergence, feedback loops, and tight coupling"
   - "inanimate systems lacking biological agency"
 out_of_scope:
-  - "Open network topology and permeable boundaries (Chapter 2.2.5)"
-  - "Evolutionary growth limits and overshoot curves (Chapter 2.2.6)"
+  - "Open network topology and permeable boundaries (Chapter 2.2.6)"
+  - "Evolutionary growth limits and overshoot curves (Chapter 2.2.7)"
   - "Part IV framework vocabulary"
 exit_tests:
   - "Grounds holons in Koestler (1967) and independently managed Systems-of-Systems in Maier (1998)"
@@ -17,9 +17,11 @@ exit_tests:
   - "Distinguishes inanimate technical stacks and AI emergence from living biological agency"
 ---
 
-# 2.2.4 Systems
+<BumpsIcon name="holon" eyebrow="Part II · Economic Systems" />
 
-Chapter 2.2.3 looked at how today's economy turns everyday needs into standalone products, services, and solution buffers. Over decades, however, those solutions never stay standalone — they **layer on top of one another** and interlock into vast **Systems-of-Systems** (**Mark W. Maier**, *Architecting Principles for Systems-of-Systems*, 1998).
+# <BumpsIcon name="holon" :size="28" /> 2.2.5 Systems
+
+Chapter 2.2.4 looked at how today's economy turns everyday needs into standalone products, services, and solution buffers. Over decades, however, those solutions never stay standalone — they **layer on top of one another** and interlock into vast **Systems-of-Systems** (**Mark W. Maier**, *Architecting Principles for Systems-of-Systems*, 1998).
 
 Think of something as ordinary as tapping a payment card at a corner shop. That single one-second transaction silently depends on an entire stack of older systems layered across decades: local retail software, mobile telecoms, fibre-optic backbones, satellite timing, power grids, banking clearinghouses, legal contracts, rare-earth mining, and maritime shipping.
 
@@ -70,7 +72,7 @@ Yet non-living systems share a decisive limit: **they possess no biological agen
 
 Now, with the rapid rise of **artificial intelligence**, something unprecedented is entering those layers. Software systems are beginning to act, optimise, and interact at machine speed across finance, logistics, media, and governance — generating **new emergent behaviours** that even their creators are still struggling to understand, yet still without biological life, lived stakes, or genuine living wellbeing.
 
-Yet no system ever exists in a vacuum — every element inside a bounded system remains wired to countless outside relationships across biological, technological, and human webs. That brings us to **[2.2.5 Networks](./226-networks.md)**.
+Yet no system ever exists in a vacuum — every element inside a bounded system remains wired to countless outside relationships across biological, technological, and human webs. That brings us to **[2.2.6 Networks](./226-networks.md)**.
 
 > [!IMPORTANT] Key Points
 > - Standalone products and solutions layer over time into nested **holons** (**Koestler**, 1967) and independently managed **Systems-of-Systems** (**Maier**, 1998), helping tame our environment and reduce uncertainty.

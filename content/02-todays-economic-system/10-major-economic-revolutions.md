@@ -82,7 +82,7 @@ Putting Chapters 2.3.1 and 2.3.2 side by side clarifies the growing mismatch:
 * **Economic theories** solved real pieces of earlier eras — price discovery, demand stabilisation, commons governance, human capabilities, visible care, and biophysical limits — yet each stalled at a boundary.
 * **Economic revolutions** kept multiplying our productive speed and scale — from farm surpluses to steam factories, global data networks, and now artificial intelligence — while our underlying economic operating system remained locked in industrial-era volume accounting.
 
-Before asking what a fresh, self-adapting economic system would look like, there is one more real-world layer to add: what happens when individual nations deliberately try to turn their own economies around? **[2.3.3 Economic Transformation: Lessons from History](./11-economic-transformation-lessons-from-history.md)** examines eight post-war national turnarounds before bridging into **Russell Ackoff's** idealised design.
+Before asking what a fresh, self-adapting economic system would look like, there is one more real-world layer to add: what happens when individual nations deliberately try to turn their own economies around? **[2.3.3 National Turnarounds](./11-economic-transformation-lessons-from-history.md)** examines eight post-war national turnarounds before bridging into **Russell Ackoff's** idealised design.
 
 > [!IMPORTANT] Key Points
 > - Five major **economic revolutions** — Agricultural, Commercial/Early Modern, Industrial (First and Second), Digital/Information, and the ongoing Fourth Industrial / AI-driven wave — repeatedly reshaped how goods are produced, traded, and valued.

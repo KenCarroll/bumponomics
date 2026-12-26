@@ -5,14 +5,16 @@ objective: "Lay out the five-part living economic cycle inside the Operating Env
 introduces:
   - "five-part economic cycle (Planet, People, Problems, Organisations, Solutions)"
 out_of_scope:
-  - "Deep technical analysis of Markov blankets, holons, or evolutionary limits (Chapters 2.2.1–2.2.7)"
+  - "Deep technical analysis of Markov blankets, holons, or evolutionary limits (Chapters 2.2.1–2.2.8)"
   - "Historical economic schools (Chapter 2.3.1) and Part IV framework vocabulary"
 exit_tests:
   - "Traces the complete closed loop from Planet through People, Problems, Organisations, and Solutions back to Planet"
-  - "Previews and links all seven component chapters (2.2.1 through 2.2.7)"
+  - "Previews and links all eight component chapters (2.2.1 through 2.2.8)"
 ---
 
-# 2.2 Parts of the Economic System
+<BumpsIcon name="part" eyebrow="Part II · Economic Systems" />
+
+# <BumpsIcon name="part" :size="28" /> 2.2 Parts of the Economic System
 
 Before looking closely at why today's economy collides with human wellbeing and ecological limits, it helps to step back and see its moving parts in one picture.
 
@@ -38,21 +40,22 @@ Follow the loop around once:
 
 ---
 
-## What the Next Seven Chapters Unpack
+## What the Next Eight Chapters Unpack
 
-The next seven chapters examine each of these core components in turn — and show what happens when layered solutions and tightly wired networks are harnessed to chase endless expansion:
+The next eight chapters examine each of these core components in turn — and show what happens when layered solutions and tightly wired networks are harnessed to chase endless expansion:
 
 | Chapter | What It Unpacks |
 | :--- | :--- |
 | **[2.2.1 The Operating Environment](./03-system-boundaries-and-operating-environment.md)** | How economic accounting draws a boundary between financial ledgers and the finite living planet. |
-| **[2.2.2 Participants](./04-actors-perspectives-and-incentives.md)** | Why people and organisations across Micro, Meso, and Macro layers collide inside conflicting yardsticks. |
-| **[2.2.3 Solutions](./05-products-services-and-solution-buffers.md)** | How converting needs into recurring products and rigid solution buffers creates brittle dependency. |
-| **[2.2.4 Systems](./06-systems-of-systems.md)** | How standalone solutions layer over time into nested holons and tightly coupled Systems-of-Systems. |
-| **[2.2.5 Networks](./226-networks.md)** | Why no "system" exists in a vacuum — showing how every system is a bounded slice of wider geological, biological, technological, and human networks. |
-| **[2.2.6 The Growth Engine](./07-growth-engine-and-evolutionary-limits.md)** | Why wiring all of these parts into an always-on expansion engine runs into diminishing returns and evolutionary limits. |
-| **[2.2.7 Emergent Effects](./08-emergent-effects.md)** | How narrow incentives quietly produce rebound consumption, shortened product lifetimes, and distorted macro yardsticks. |
+| **[2.2.2 Participants](./04-actors-perspectives-and-incentives.md)** | Why living people carry finite bandwidth and why differing perspectives across Micro, Meso, and Macro are vital economic signals. |
+| **[2.2.3 Organisations](./223-organisations.md)** | Why and how people organise across Micro, Meso, and Macro scales — and why their conflicting institutional yardsticks collide. |
+| **[2.2.4 Solutions](./05-products-services-and-solution-buffers.md)** | How converting needs into recurring products and rigid solution buffers creates brittle dependency. |
+| **[2.2.5 Systems](./06-systems-of-systems.md)** | How standalone solutions layer over time into nested holons and tightly coupled Systems-of-Systems. |
+| **[2.2.6 Networks](./226-networks.md)** | Why no "system" exists in a vacuum — showing how every system is a bounded slice of wider geological, biological, technological, and human networks. |
+| **[2.2.7 The Growth Engine](./07-growth-engine-and-evolutionary-limits.md)** | Why wiring all of these parts into an always-on expansion engine runs into diminishing returns and evolutionary limits. |
+| **[2.2.8 Emergent Effects](./08-emergent-effects.md)** | How narrow incentives quietly produce rebound consumption, shortened product lifetimes, and distorted macro yardsticks. |
 
 > [!IMPORTANT] Key Points
 > - An economic system is a living feedback loop inside **the Operating Environment**: **Planet → People → Problems → Organisations → Solutions → Planet**.
 > - Every solution modifies the environment it lives in, shaping the next generation of problems.
-> - Chapters `2.2.1` through `2.2.7` unpack each component of this loop before turning to economic history (`2.3.1`–`2.3.3`).
+> - Chapters `2.2.1` through `2.2.8` unpack each component of this loop before turning to economic history (`2.3.1`–`2.3.3`).

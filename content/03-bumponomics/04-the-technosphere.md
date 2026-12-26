@@ -37,9 +37,9 @@ Earth-system geologist **Peter Haff** (2013) named this vast, interconnected lay
   <figcaption><strong>Technosphere vs. Biosphere:</strong> anthropogenic mass now exceeds all living biomass on Earth (<strong>Elhacham et al.</strong>, <em>Nature</em>, 2020) — increasing raw non-biological clutter while crowding out living variety.</figcaption>
 </figure>
 
-The exact same piling-up happens inside our logical **Spaces**. Organisations, cities, and households operate inside dense stacks of legacy software, overlapping regulations, proprietary devices, and maintenance contracts left behind by decades of standalone solutions (Chapter 2.2.3).
+The exact same piling-up happens inside our logical **Spaces**. Organisations, cities, and households operate inside dense stacks of legacy software, overlapping regulations, proprietary devices, and maintenance contracts left behind by decades of standalone solutions (Chapter 2.2.4).
 
-The result is a **massive increase in environmental complexity**. Unlike the biodegradable dams, nests, or mounds built by other species (Chapter 2.2.3), human-made solutions persist and accumulate — every new rule, device, or infrastructure layer interacts with the layers already there, making daily navigation harder, raising upkeep costs, and multiplying hidden failure points.
+The result is a **massive increase in environmental complexity**. Unlike the biodegradable dams, nests, or mounds built by other species (Chapter 2.2.4), human-made solutions persist and accumulate — every new rule, device, or infrastructure layer interacts with the layers already there, making daily navigation harder, raising upkeep costs, and multiplying hidden failure points.
 
 ---
 

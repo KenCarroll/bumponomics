@@ -1,63 +1,57 @@
 ---
 layout: doc
 title: "2.2.2 Participants"
-objective: "Show why rational participants across Micro, Meso, and Macro layers collide under conflicting yardsticks and why their differing lived perspectives serve as vital economic signals."
+objective: "Show that living people — operating with finite biological bandwidth and distinct lived perspectives across Micro, Meso, and Macro roles — are the real actors inside any economy, and that their differing perspectives are vital economic signals."
 introduces:
-  - "conflicting cross-layer yardsticks"
+  - "living participants and finite bandwidth"
   - "differing lived perspectives as economic signals"
 out_of_scope:
   - "System boundary theory and Markov blankets (Chapter 2.2.1)"
-  - "Productisation churn and solution buffers (Chapter 2.2.3)"
+  - "Formal organisational structures and conflicting institutional yardsticks (Chapter 2.2.3)"
   - "Part IV framework vocabulary"
 exit_tests:
-  - "Separately profiles Micro households, Meso organisations (enterprises, capital allocators, civic institutions), and Macro actors (nation-states, biosphere, future generations)"
-  - "Identifies the three diagnostic signals produced by comparing aligned, diverging, and newly surfaced perspectives"
+  - "Distinguishes real living participants (carrying finite time, energy, care, and lived stakes) from abstract 'rational agents' in textbook models"
+  - "Identifies the three diagnostic signals produced by comparing aligned, diverging, and newly surfaced perspectives across Micro, Meso, and Macro vantage points"
 ---
 
-# 2.2.2 Participants
+<BumpsIcon name="participant" eyebrow="Part II · Economic Systems" />
 
-Once the boundary between the financial ledger and the living operating environment is visible, a human question follows: **why do rational people across different layers of society keep colliding inside today's economic system?**
+# <BumpsIcon name="participant" :size="28" /> 2.2.2 Participants
 
-The answer sits in how each layer is pulled by a different yardstick. Looking at the three layers separately makes those collisions clear without muddling them together.
+Once the boundary between financial ledgers and the living operating environment is visible (Chapter 2.2.1), the next part of the economic loop is the most obvious — and the most easily flattened by spreadsheets: **living people.**
 
----
-
-## Micro — Everyday Life
-
-At the personal and household layer, people seek reliable essentials (housing, food, care, health), fair livelihood, and finite biological rest. Yet under today's accounting rules, households routinely absorb inflation, job volatility, burnout, and unpaid care work — such as raising children or caring for elderly relatives — that sits largely off corporate and national ledgers.
+Traditional economic models often reduce people to interchangeable *"consumers"* or *"labour units"* maximising abstract utility. In lived reality, every economic participant is a **biological human being** — raising children, ageing, recovering from illness, learning, caring for neighbours, and operating inside strictly finite clock time, physical energy, and mental attention (**Sendhil Mullainathan & Eldar Shafir**, *Scarcity*, 2013).
 
 ---
 
-## Meso — Organisations
+## One Person, Multiple Vantage Points
 
-At the organisational layer, three groups pull in distinct directions:
+The exact same human being rarely occupies just one neat economic category. On a single Tuesday, one person may wake up as a parent (**Micro**), spend eight hours as a manager or frontline nurse (**Meso**), and vote, pay taxes, and breathe shared air as a citizen (**Macro**).
 
-* **Enterprises & Entrepreneurs:** Aim to serve customers and survive competition, yet face constant pressure to cut corners whenever rivals profit by pushing social or ecological costs outside their own books.
-* **Financial & Capital Allocators:** Optimise risk-adjusted financial yield and liquidity, sending capital towards the fastest paper returns even when detached from physical or ecological health.
-* **Civic & Public Institutions:** Steward infrastructure, legal fairness, and social cohesion, yet struggle to keep pace when global capital and technology move faster than local rules and tight budgets.
+Yet today's economic system slices that single life across conflicting incentives. What a person needs at home — steady housing, time with family, clean air, and real rest — routinely collides with the quarterly margin targets, overtime schedules, or fiscal cuts they are asked to enforce at work.
 
----
-
-## Macro — Society and the Biosphere
-
-At the widest layer, national and planetary realities pull apart:
-
-* **Nation-States:** Compete for fiscal stability, security, and headline GDP growth under geopolitical rivalry, favouring short-term national advantage over shared global limits.
-* **The Living Biosphere & Future Generations:** Carry no price tag and hold no vote in today's markets — yet inherit every ecological shortcut, depleted resource, and unpaid debt, responding through hard physical tipping points rather than price negotiations.
+Meanwhile, two vast groups of living stakeholders hold real physical stakes in every economic decision yet carry **no market vote at all**: the **living biosphere** and **future generations**.
 
 ---
 
 ## Why Differing Perspectives Are Vital Signals
 
-Standing at different layers gives each participant a genuinely different **perspective** — shaped by their lived reality and constraints. Rather than awkward noise to average away, comparing how different participants experience the exact same economic condition reveals three essential signals:
+Standing in different roles and layers gives each participant a genuinely different **perspective** — shaped by their lived constraints, experience, and exposure to real consequences.
 
-1. **Where perspectives align**, a shared structural condition comes into focus.
-2. **Where perspectives diverge**, hidden asymmetries appear — showing where one actor's short-term gain is quietly coming at another's expense.
-3. **Where someone surfaces something unseen**, an early blind spot is caught before it compounds into crisis.
+Rather than inconvenient noise to average away, comparing how different participants experience the exact same economic condition reveals **three essential diagnostic signals**:
 
-In **[2.2.3 Solutions](./05-products-services-and-solution-buffers.md)**, we examine how today's economy channels participants and organisations into producing endless products and rigid solution buffers.
+1. **Where perspectives align**, a shared structural condition comes into clear focus.
+2. **Where perspectives diverge**, hidden asymmetries appear — exposing where one group's short-term gain is quietly landing as unpriced strain on someone else.
+3. **Where someone surfaces something unseen**, an early blind spot is caught long before lagging spreadsheets or crises register it.
+
+<figure class="editorial-figure">
+  <img src="/images/participants-colliding-perspectives.svg" alt="Editorial book-plate diagram titled Participants and Perspectives showing Micro (Individuals and Homes), Meso (Organisations and Capital), and Macro (States and Biosphere) viewing the same real-world condition and surfacing three diagnostic signals: Alignment, Divergence, and Early Blind-Spot Warnings." loading="lazy" />
+  <figcaption><strong>Participants and Perspectives:</strong> comparing how Micro, Meso, and Macro vantage points experience the exact same condition turns disagreement into actionable economic signal.</figcaption>
+</figure>
+
+Few complex problems, however, can be handled by isolated individuals alone. To coordinate effort, pool resources, and act at scale, participants form **Organisations** — across Micro, Meso, and Macro life. That brings us to **[2.2.3 Organisations](./223-organisations.md)**.
 
 > [!IMPORTANT] Key Points
-> - Micro (households), Meso (organisations and capital), and Macro (states, biosphere, and future generations) collide because each layer optimises a different yardstick.
-> - Separating the three layers makes it clear how costs pushed off one ledger quietly land on another.
-> - Differing lived perspectives are vital early economic signals, not noise to average away.
+> - Real economic participants are living people with finite time, energy, and mental bandwidth (**Mullainathan & Shafir**, 2013) — never flat textbook *"consumers"* or *"labour units"*.
+> - Differing lived perspectives across **Micro, Meso, and Macro** vantage points are vital economic signals exposing alignment, hidden cost-shifting, and early blind spots.
+> - Because few complex problems can be solved alone, participants band together into **Organisations** — examined next in **Chapter 2.2.3**.

@@ -7,7 +7,7 @@ introduces:
   - "varieties of capitalism (Hall, Soskice, Milanovic)"
   - "dominant system SWOT profile"
 out_of_scope:
-  - "Component-by-component breakdown of boundaries, participants, and solution buffers (Chapters 2.2.1–2.2.7)"
+  - "Component-by-component breakdown of boundaries, participants, organisations, and solution buffers (Chapters 2.2.1–2.2.8)"
   - "Historical comparison of economic schools and revolutions (Chapters 2.3.1–2.3.3)"
   - "Part IV framework vocabulary or prescriptive policy reform"
 exit_tests:

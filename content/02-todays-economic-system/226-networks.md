@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "2.2.5 Networks"
+title: "2.2.6 Networks"
 status: active
 objective: "Show that every 'system' is simply a bounded slice of wider biological, ecological, human, business, and technological networks — never existing in a vacuum — and explain how network topology governs resilience and cascading failure."
 introduces:
@@ -10,8 +10,8 @@ introduces:
   - "scale-free hubs and cascading failure (Barabási)"
 out_of_scope:
   - "History of network science, complexity science, and networks thinking methodologies (Chapter 3.6)"
-  - "Evolutionary growth limits and overshoot curves (Chapter 2.2.6)"
-  - "Specific emergent market pathologies (Chapter 2.2.7)"
+  - "Evolutionary growth limits and overshoot curves (Chapter 2.2.7)"
+  - "Specific emergent market pathologies (Chapter 2.2.8)"
   - "Part IV framework vocabulary or formal living-network architecture (Chapter 4.7.1)"
 exit_tests:
   - "Explains why any bounded system is an analytical slice of wider open networks and never exists in a vacuum"
@@ -21,12 +21,12 @@ exit_tests:
 
 <BumpsIcon name="swarm" eyebrow="Part II · Economic Systems" />
 
-# <BumpsIcon name="swarm" :size="28" /> 2.2.5 Networks
+# <BumpsIcon name="swarm" :size="28" /> 2.2.6 Networks
 
 > *"The web of life consists of networks within networks."*
 > — **Fritjof Capra**, *The Web of Life* (1996)
 
-Chapter 2.2.4 showed how humanity builds layered **Systems** out of stacked solutions. Yet look closely at any system — a hospital, a supply chain, a company, or a national economy — and a deeper structural truth appears: **every system is really a network of items and relationships.**
+Chapter 2.2.5 showed how humanity builds layered **Systems** out of stacked solutions. Yet look closely at any system — a hospital, a supply chain, a company, or a national economy — and a deeper structural truth appears: **every system is really a network of items and relationships.**
 
 More importantly, **whatever we label a "system" never exists in a vacuum.** Draw any boundary around a firm, a ministry, or a household, and every person, machine, material, and rule inside that box remains wired to countless other items and relationships across its wider operating environment.
 
@@ -65,9 +65,9 @@ Three further discoveries explain why modern interconnected economies behave in 
 * **Small-World Shortcuts:** Mathematician **Duncan J. Watts** (*Small Worlds*, 1999) demonstrated that a handful of cross-cutting links turns a vast clustered world into a tight network where breakthroughs — and contagion — cross continents in a few hops.
 * **Scale-Free Hubs and Cascades:** Physicist **Albert-László Barabási** (*Linked*, 2002) proved that real-world networks rarely share links evenly; they concentrate into dominant **hubs** (major ports, clearing banks, digital platforms). Hubs multiply efficiency in calm weather, yet expose the entire economy to cascading collapse whenever a key hub fails.
 
-When those tightly wired, hub-heavy networks are harnessed to an always-on expansion mandate, shocks travel faster than industrial-era institutions can absorb — colliding directly with hard physical and evolutionary ceilings. That brings us to **[2.2.6 The Growth Engine](./07-growth-engine-and-evolutionary-limits.md)**.
+When those tightly wired, hub-heavy networks are harnessed to an always-on expansion mandate, shocks travel faster than industrial-era institutions can absorb — colliding directly with hard physical and evolutionary ceilings. That brings us to **[2.2.7 The Growth Engine](./07-growth-engine-and-evolutionary-limits.md)**.
 
 > [!IMPORTANT] Key Points
 > - Every **"system"** is a bounded analytical slice cut across continuous **geological, biological, technological, and human networks** — and **never exists in a vacuum** (**Capra**, 1996).
 > - Network topology — centralised, decentralised, or distributed (**Baran**, 1964), bridged by weak ties (**Granovetter**, 1973), small-world shortcuts (**Watts**, 1999), and scale-free hubs (**Barabási**, 2002) — governs both creative spread and cascading fragility.
-> - Harnessing tightly wired networks to endless expansion drives the physical and evolutionary limits examined in **Chapter 2.2.6** *(while **Systems Thinking** and **Networks Thinking** as strategic lenses follow in Part III)*.
+> - Harnessing tightly wired networks to endless expansion drives the physical and evolutionary limits examined in **Chapter 2.2.7** *(while **Systems Thinking** and **Networks Thinking** as strategic lenses follow in Part III)*.

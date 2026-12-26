@@ -47,6 +47,7 @@ function buildBookSidebar(contentRoot) {
           items: [
             d('02-todays-economic-system/03-system-boundaries-and-operating-environment'),
             d('02-todays-economic-system/04-actors-perspectives-and-incentives'),
+            d('02-todays-economic-system/223-organisations'),
             d('02-todays-economic-system/05-products-services-and-solution-buffers'),
             d('02-todays-economic-system/06-systems-of-systems'),
             d('02-todays-economic-system/226-networks'),
@@ -77,6 +78,7 @@ function buildBookSidebar(contentRoot) {
         d('02-todays-economic-system/32-many-directions-common-means'),
         d('02-todays-economic-system/225-systems-thinking'),
         d('02-todays-economic-system/227-networks-thinking'),
+        d('02-todays-economic-system/228-cybernetics'),
         d('02-todays-economic-system/24-problem-solving-problem-solving'),
         d('02-todays-economic-system/12-an-idealised-economic-system')
       ]

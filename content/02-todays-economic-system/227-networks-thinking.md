@@ -9,8 +9,9 @@ introduces:
   - "self-organisation and phase transitions"
   - "polycentric networked governance (Ostrom)"
 out_of_scope:
-  - "Problem-transformation as the third strategic lens (Chapter 3.7)"
-  - "Viable Economic Model design brief (Chapter 3.8)"
+  - "Cybernetics and feedback steering mechanics (Chapter 3.7)"
+  - "Problem-transformation as the decisive strategic lens (Chapter 3.8)"
+  - "Viable Economic Model design brief (Chapter 3.9)"
   - "Part IV framework vocabulary or formal living-network architecture (Chapter 4.7.1)"
 exit_tests:
   - "Traces how network science (Euler, Watts & Strogatz, Barabási & Albert), complexity science (Holland, Kauffman, Mitchell), and networked governance (Castells, Ostrom, Christakis & Fowler) reshaped how we work with open networks"
@@ -25,7 +26,7 @@ exit_tests:
 > *"Complex adaptive systems are quite different from most systems that have been studied scientifically. They exhibit coherence under change, via conditional action and anticipation, and they do so without central direction."*
 > — **John H. Holland**, *Hidden Order* (1995)
 
-Chapter 3.5 traced how **Systems Thinking** taught modern institutions to see feedback loops and delays inside bounded boxes. Chapter 2.2.5 exposed the deeper reality underneath: **no box exists in a vacuum** — every household, firm, ecosystem, and economy sits inside open, nested networks.
+Chapter 3.5 traced how **Systems Thinking** taught modern institutions to see feedback loops and delays inside bounded boxes. Chapter 2.2.6 exposed the deeper reality underneath: **no box exists in a vacuum** — every household, firm, ecosystem, and economy sits inside open, nested networks.
 
 Over the past century — and accelerating sharply since the 1990s — a distinct body of science emerged to understand how to navigate that connected world: **Networks Thinking** and **Complexity Science**.
 
@@ -61,9 +62,9 @@ Comparing the two lenses side by side clarifies why so many well-intentioned ins
 
 Yet pure networks thinking still hits one quiet limit of its own: **a network map alone has no built-in compass.** Knowing how nodes and edges connect does not tell you *which* connections are healthy, *who* is bearing hidden harm, or *which* breakdowns urgently need attention today.
 
-Without anchoring directly to the **real, lived problems** compelling people and ecosystems to adapt, network science can easily stay an elegant academic mapping exercise. That brings us to the third — and decisive — strategic lens: **[3.7 Problem-Solving Problem Solving](./24-problem-solving-problem-solving.md)**.
+Without anchoring directly to the **real, lived problems** compelling people and ecosystems to adapt, network science can easily stay an elegant academic mapping exercise. Even more immediately, understanding *how* an interconnected landscape behaves still leaves a practical question open: **how do you actually steer and stay viable inside it?** That brings us to complexity science's historical partner: **[3.7 Cybernetics](./228-cybernetics.md)**.
 
 > [!IMPORTANT] Key Points
 > - **Networks Thinking** unites network science (**Watts & Strogatz**, 1998; **Barabási & Albert**, 1999), complexity science (**Holland**, 1995; **Kauffman**, 1995; **Mitchell**, 2009), and polycentric governance (**Ostrom**, 1990; **Castells**, 1996).
 > - Unlike walled-off **systems thinking** (`3.5`), networks thinking recognises there is **no central controller** — change happens by shifting local rules, strengthening bridges, and steering distributed feedback.
-> - Pure networks thinking still needs a living anchor — concrete real-world problems — leading directly into **Chapter 3.7**.
+> - Complexity science maps the open terrain; **Chapter 3.7** turns to **Cybernetics** to see how living systems actually steer inside it.

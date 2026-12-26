@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "2.2.7 Emergent Effects"
+title: "2.2.8 Emergent Effects"
 objective: "Document concrete self-defeating behaviours quietly rewarded by today's economic rules across everyday life, organisations, and society to prove that systemic outcomes require rule redesign rather than lecturing individuals."
 introduces:
   - "Jevons rebound effect"
@@ -15,9 +15,11 @@ exit_tests:
   - "Concludes that systemic behaviours emerge from distorted rules and yardsticks rather than individual moral failure"
 ---
 
-# 2.2.7 Emergent Effects
+<BumpsIcon name="situation" eyebrow="Part II · Economic Systems" />
 
-In Chapter 2.2.4, we saw how layered **Systems-of-Systems** produce **emergence** — whole-system behaviours that no single part planned on its own. When you combine competing participants (Chapter 2.2.2), mass-productised solutions (Chapter 2.2.3), tightly wired networks (Chapter 2.2.5), and a throughput-driven growth engine (Chapter 2.2.6), the result is not merely occasional rule-breaking by bad actors.
+# <BumpsIcon name="situation" :size="28" /> 2.2.8 Emergent Effects
+
+In Chapter 2.2.5, we saw how layered **Systems-of-Systems** produce **emergence** — whole-system behaviours that no single part planned on its own. When you combine competing participants and organisations (Chapters 2.2.2–2.2.3), mass-productised solutions (Chapter 2.2.4), tightly wired networks (Chapter 2.2.6), and a throughput-driven growth engine (Chapter 2.2.7), the result is not merely occasional rule-breaking by bad actors.
 
 It is a predictable pattern of **weird, self-defeating behaviours** that the system itself quietly rewards — even when most people inside it are simply trying to do their jobs:
 

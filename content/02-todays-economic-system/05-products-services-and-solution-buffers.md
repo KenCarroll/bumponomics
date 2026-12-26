@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "2.2.3 Solutions"
+title: "2.2.4 Solutions"
 objective: "Demonstrate how turning needs into context-blind mass products and rigid solution buffers creates brittle dependency and turns second-order misfits into recurring market demand."
 introduces:
   - "solution-driven world"
@@ -8,8 +8,8 @@ introduces:
   - "counterproductivity (Illich) and local knowledge erasure (Scott)"
   - "rigid solution buffers (Friston Free Energy Principle)"
 out_of_scope:
-  - "Multi-layer Systems-of-Systems and holons (Chapter 2.2.4)"
-  - "Macroeconomic growth limits and overshoot (Chapter 2.2.6)"
+  - "Multi-layer Systems-of-Systems and holons (Chapter 2.2.5)"
+  - "Macroeconomic growth limits and overshoot (Chapter 2.2.7)"
   - "Part IV framework vocabulary"
 exit_tests:
   - "Contrasts biodegradable non-human solutions (Dawkins 1982; Odling-Smee, Laland, and Feldman 2003) with stacked, tradable human solutions"
@@ -19,12 +19,12 @@ exit_tests:
 
 <BumpsIcon name="solution" eyebrow="Part II · Economic Systems" />
 
-# <BumpsIcon name="solution" :size="28" /> 2.2.3 Solutions
+# <BumpsIcon name="solution" :size="28" /> 2.2.4 Solutions
 
 > *"We fail more often because we solve the wrong problem than because we get the wrong solution to the right problem."*
 > — **Russell L. Ackoff**, *Redesigning the Future* (1974)
 
-Once an economic system draws its boundary inside a finite planet (Chapter 2.2.1) and organises participants into competing firms and households (Chapter 2.2.2), how does it turn raw resources and human effort into market output?
+Once an economic system draws its boundary inside a finite planet (Chapter 2.2.1) and organises participants into competing firms, institutions, and households (Chapters 2.2.2–2.2.3), how does it turn raw resources and human effort into market output?
 
 By converting almost every human need, relationship, and breakdown into **products, services, and standalone solutions.**
 
@@ -83,7 +83,7 @@ Modern business and policy often celebrate **"innovation"** as an automatic virt
 | Optional *(unless problem-driven)* | Not optional — ignoring it brings real decline |
 | Subjective value *(untethered from need)* | Objective value measured by real consequences |
 
-Over time, those standalone products, services, and solution buffers do not sit in isolation — they stack and interlock across decades into deeply coupled **Systems-of-Systems**. That brings us to **[2.2.4 Systems](./06-systems-of-systems.md)**.
+Over time, those standalone products, services, and solution buffers do not sit in isolation — they stack and interlock across decades into deeply coupled **Systems-of-Systems**. That brings us to **[2.2.5 Systems](./06-systems-of-systems.md)**.
 
 > [!IMPORTANT] Key Points
 > - Other species build biodegradable, survival-bound solutions (**Dawkins**, 1982; **Odling-Smee, Laland & Feldman**, 2003); only humans let stacked, non-biodegradable, tradable solutions become the operating system itself.

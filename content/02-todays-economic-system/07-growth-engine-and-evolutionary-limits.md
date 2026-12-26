@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "2.2.6 The Growth Engine"
+title: "2.2.7 The Growth Engine"
 objective: "Explain the three structural evolutionary pressures — diminishing returns, host-environment overshoot, and sensory blindness — that eventually force dominant economic operating systems to yield to more adaptive rivals."
 introduces:
   - "diminishing marginal returns to complexity (Tainter)"
@@ -9,7 +9,7 @@ introduces:
   - "Maximum Power Principle (Lotka and Odum)"
   - "evolutionary succession"
 out_of_scope:
-  - "Catalogue of specific micro, meso, and macro emergent market distortions (Chapter 2.2.7)"
+  - "Catalogue of specific micro, meso, and macro emergent market distortions (Chapter 2.2.8)"
   - "Historical audit of economic schools and national turnarounds (Chapters 2.3.1–2.3.3)"
   - "Part IV framework vocabulary"
 exit_tests:
@@ -18,9 +18,11 @@ exit_tests:
   - "Frames evolutionary succession around superior sensing, learning, and host-environment enrichment rather than moral outrage"
 ---
 
-# 2.2.6 The Growth Engine
+<BumpsIcon name="trend" eyebrow="Part II · Economic Systems" />
 
-When societies confront compounding ecological, financial, and demographic breakdowns, the instinctive reaction is often moral outrage — blaming greedy executives, short-sighted politicians, or careless consumers.
+# <BumpsIcon name="trend" :size="28" /> 2.2.7 The Growth Engine
+
+What today's economy celebrates as *"growth"* is really perpetual expansion in monetary transaction volume — an always-on **Growth Engine** wired across every household, enterprise, and network (`2.2.1`–`2.2.6`). When that engine produces compounding ecological, financial, and demographic breakdowns, the instinctive reaction is often moral outrage — blaming greedy executives, short-sighted politicians, or careless consumers.
 
 Looking through the lens of evolutionary and complexity economics reveals a calmer, more useful truth: **no operating system stays dominant forever simply because it succeeded in the past.**
 
@@ -32,7 +34,7 @@ Every complex adaptive system — whether a biological species, a forest ecosyst
 
 In its early expansion phase, an economic operating system yields massive gains from relatively simple moves: opening trade routes, mechanising basic production, expanding credit, and tapping abundant low-cost energy.
 
-As the system matures and grows more complex, the curve flattens — a pattern documented historically by anthropologist **Joseph Tainter** (*The Collapse of Complex Societies*, 1988) as diminishing marginal returns to sociopolitical complexity. Maintaining the same increment of real human well-being requires ever-larger inputs of energy, debt, compliance bureaucracy, and ecological extraction. Effort rises while real progress slows.
+As the system matures and grows more complex, the curve flattens — a pattern documented historically by anthropologist **Joseph Tainter** (*The Collapse of Complex Societies*, 1988) as diminishing marginal returns to sociopolitical complexity. Maintaining the same increment of real human wellbeing requires ever-larger inputs of energy, debt, compliance bureaucracy, and ecological extraction. Effort rises while real progress slows.
 
 <SCurveDiagram />
 
@@ -66,7 +68,7 @@ In nature, when a dominant system becomes rigid, depletes its niche, and loses t
 
 A rival economic approach does not succeed merely by criticising the old machine or endlessly patching its symptoms. It succeeds because it is **more viable** — able to sense earlier, learn faster, align incentives across personal, organisational, and planetary scales, and enrich its host environment rather than exhausting it.
 
-Before asking what a rival economic approach could look like, it helps to see **what kinds of real-world behaviours today's system quietly rewards** across households, organisations, and the planet. That brings us to **[2.2.7 Emergent Effects](./08-emergent-effects.md)**.
+Before asking what a rival economic approach could look like, it helps to see **what kinds of real-world behaviours today's system quietly rewards** across households, organisations, and the planet. That brings us to **[2.2.8 Emergent Effects](./08-emergent-effects.md)**.
 
 > [!IMPORTANT] Key Points
 > - Dominant systems follow a predictable lifecycle from emergence to stagnation when success hardens into rigidity and depletes their host environment.

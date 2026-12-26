@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="title desc">
+  <title id="title">Participants and Colliding Perspectives</title>
+  <desc id="desc">Archival editorial diagram showing three distinct vantage points — Micro (Everyday Life), Meso (Organisations), and Macro (Society and Biosphere) — looking at the exact same real-world economic condition and surfacing three diagnostic signals: Alignment, Divergence, and Unseen Blind Spots.</desc>
+  <defs>
+    <style>
+      .bg { fill: #faf8f3; }
+      .border { fill: none; stroke: #1e2d4f; stroke-width: 2.2; }
+      .title { font-family: 'Source Serif 4', Georgia, serif; font-size: 28px; font-weight: 700; fill: #18274a; letter-spacing: 2px; }
+      .h-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #18274a; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13px; fill: #475569; }
+      .eyebrow { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; }
+      .card { rx: 10; ry: 10; stroke-width: 1.8; }
+      .ray { fill: none; stroke-width: 2; stroke-dasharray: 5 5; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="640" class="bg"/>
+  <rect x="26" y="26" width="1148" height="588" class="border"/>
+
+  <!-- Header -->
+  <line x1="64" y1="68" x2="292" y2="68" stroke="#18274a" stroke-width="1.2" opacity="0.45"/>
+  <text x="600" y="77" text-anchor="middle" class="title">PARTICIPANTS &amp; PERSPECTIVES</text>
+  <line x1="908" y1="68" x2="1136" y2="68" stroke="#18274a" stroke-width="1.2" opacity="0.45"/>
+
+  <!-- Central shared economic reality -->
+  <g transform="translate(600, 290)">
+    <circle r="92" fill="#e6ecf9" stroke="#3451b2" stroke-width="2.2"/>
+    <circle r="66" fill="#ffffff" stroke="#3451b2" stroke-width="1.4" stroke-dasharray="4 4"/>
+    <text y="-14" text-anchor="middle" class="eyebrow" fill="#3451b2">Same Reality</text>
+    <text y="10" text-anchor="middle" class="h-label">One Shared</text>
+    <text y="32" text-anchor="middle" class="h-label">Condition</text>
+  </g>
+
+  <!-- Rays from 3 vantage points -->
+  <path d="M295,215 L512,268" class="ray" stroke="#3451b2"/>
+  <path d="M600,152 L600,198" class="ray" stroke="#33456b"/>
+  <path d="M905,215 L688,268" class="ray" stroke="#1e5642"/>
+
+  <!-- Left Vantage: MICRO -->
+  <g transform="translate(64, 155)">
+    <rect width="232" height="122" class="card" fill="#edf2ff" stroke="#3451b2"/>
+    <text x="18" y="28" class="eyebrow" fill="#3451b2">Micro · Everyday Life</text>
+    <text x="18" y="54" class="h-label">Individuals &amp; Homes</text>
+    <text x="18" y="78" class="sub">Sees living costs, finite time,</text>
+    <text x="18" y="97" class="sub">burnout, health &amp; unpaid care</text>
+  </g>
+
+  <!-- Top Vantage: MESO -->
+  <g transform="translate(454, 100)">
+    <rect width="292" height="54" class="card" fill="#edf1f7" stroke="#33456b"/>
+    <text x="146" y="23" text-anchor="middle" class="eyebrow" fill="#33456b">Meso · Organisations &amp; Capital</text>
+    <text x="146" y="42" text-anchor="middle" class="sub">Sees margins, yield, budgets &amp; quarterly targets</text>
+  </g>
+
+  <!-- Right Vantage: MACRO -->
+  <g transform="translate(904, 155)">
+    <rect width="232" height="122" class="card" fill="#e6f3ed" stroke="#1e5642"/>
+    <text x="18" y="28" class="eyebrow" fill="#1e5642">Macro · Society &amp; Planet</text>
+    <text x="18" y="54" class="h-label">States &amp; Biosphere</text>
+    <text x="18" y="78" class="sub">Sees GDP, debt, security,</text>
+    <text x="18" y="97" class="sub">watersheds &amp; future horizons</text>
+  </g>
+
+  <!-- Divider to bottom signals strip -->
+  <line x1="64" y1="422" x2="1136" y2="422" stroke="#18274a" stroke-width="1" opacity="0.25"/>
+  <text x="600" y="450" text-anchor="middle" class="eyebrow" fill="#18274a">Three Diagnostic Economic Signals Surfaced by Comparing Perspectives</text>
+
+  <!-- Signal 1 -->
+  <g transform="translate(64, 470)">
+    <rect width="336" height="110" class="card" fill="#ffffff" stroke="#3451b2"/>
+    <text x="18" y="30" class="eyebrow" fill="#3451b2">1. Where Perspectives Align</text>
+    <text x="18" y="54" class="h-label">Shared Structural Reality</text>
+    <text x="18" y="78" class="sub">Multiple layers feel the same strain —</text>
+    <text x="18" y="96" class="sub">confirming a genuine systemic breakdown.</text>
+  </g>
+
+  <!-- Signal 2 -->
+  <g transform="translate(432, 470)">
+    <rect width="336" height="110" class="card" fill="#ffffff" stroke="#b45309"/>
+    <text x="18" y="30" class="eyebrow" fill="#b45309">2. Where Perspectives Diverge</text>
+    <text x="18" y="54" class="h-label">Hidden Cost-Shifting</text>
+    <text x="18" y="78" class="sub">One layer's gain is quietly landing as</text>
+    <text x="18" y="96" class="sub">unpriced harm on another layer.</text>
+  </g>
+
+  <!-- Signal 3 -->
+  <g transform="translate(800, 470)">
+    <rect width="336" height="110" class="card" fill="#ffffff" stroke="#1e5642"/>
+    <text x="18" y="30" class="eyebrow" fill="#1e5642">3. What Someone Sees Alone</text>
+    <text x="18" y="54" class="h-label">Early Blind-Spot Warning</text>
+    <text x="18" y="78" class="sub">Surfaces an emerging risk or opportunity</text>
+    <text x="18" y="96" class="sub">long before aggregate spreadsheets catch it.</text>
+  </g>
+</svg>

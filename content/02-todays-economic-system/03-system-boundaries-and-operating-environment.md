@@ -17,7 +17,9 @@ exit_tests:
   - "Explains why actors with power draw the ledger boundary while less powerful communities and ecosystems absorb unpriced externalities (Pigou, 1920)"
 ---
 
-# 2.2.1 The Operating Environment
+<BumpsIcon name="environment" eyebrow="Part II · Economic Systems" />
+
+# <BumpsIcon name="environment" :size="28" /> 2.2.1 The Operating Environment
 
 A simple principle guides this entire enquiry: **judge an economic system by what it actually produces in practice** — not by its textbook elegance, political promises, or stated intentions.
 
