@@ -349,12 +349,17 @@ function checkFile(filePath) {
       'content/02-todays-economic-system/12-an-idealised-economic-system.md'     // 9-principle idealised design spec
     ]);
 
+    const CATALOGUE_FORMAT_ALLOWLIST = new Set([
+      'content/02-todays-economic-system/09-what-economics-has-already-tried.md' // 17-school structured catalogue
+    ]);
+
     if (plainWords > 1100 && !SURVEY_WORD_ALLOWLIST.has(relPath)) {
-      flags.push(`Words:${plainWords}⚠️`);
-      totalWarnings++;
+      console.error(`❌ [CHAPTER TOO LONG] ${relPath}: ${plainWords} words (hard max 1,100w for narrative chapters — split or tighten).`);
+      totalErrors++;
+      flags.push(`Words:${plainWords}❌`);
     }
 
-    // Section intro / hub pages excluded from standalone narrative depth/voice gates
+    // Section intro / hub pages (true orientation hubs bounded at 200–600 words)
     const SECTION_INTRO_PAGES = new Set([
       'content/02-todays-economic-system/02-parts-of-the-economic-system.md',
       'content/02-todays-economic-system/23-lessons-from-economics-and-history.md',
@@ -362,9 +367,6 @@ function checkFile(filePath) {
       'content/02-todays-economic-system/31b-taking-stock.md',
       'content/02-todays-economic-system/330-strategic-synthesis.md',
       'content/03-bumponomics/32-places.md',
-      'content/03-bumponomics/33-participants.md',
-      'content/03-bumponomics/34-problems.md',
-      'content/03-bumponomics/35-putting-them-in-motion.md',
       'content/03-bumponomics/36-visualising-problems.md',
       'content/04-possible-directions-and-transition/42-the-authors-compass.md',
       'content/05-seeing-it-in-motion/03-common-use-cases.md'
@@ -372,8 +374,15 @@ function checkFile(filePath) {
     // Note: Key Points callouts are intentionally OPTIONAL on narrative chapters so chapters
     // can close on a resonant human line rather than a stamped 3-bullet slide-deck template.
 
-    // QA-2026-12-27-002: Human Developmental Editor Depth Floor & Bullet-Padding Gate
-    const isDraftPage = /^status:\s*draft\b/im.test(content);
+    if (SECTION_INTRO_PAGES.has(relPath)) {
+      if (plainWords < 200 || plainWords > 600) {
+        console.error(`❌ [HUB WORD BAND] ${relPath}: ${plainWords} words (section intro/hub pages must sit within 200–600w).`);
+        totalErrors++;
+        flags.push(`HubWords:${plainWords}w❌`);
+      }
+    }
+
+    // QA-2026-12-27-002: Human Developmental Editor Depth Floor & Bullet-Padding Gate (hard fail on all chapters)
     if (!SECTION_INTRO_PAGES.has(relPath)) {
       const listOrTableLines = bodyLines.filter((l) => /^\s*([-*]|\d+\.)\s+/.test(l) || /^\s*\|.+\|\s*$/.test(l));
       const listOrTableWords = listOrTableLines
@@ -386,149 +395,109 @@ function checkFile(filePath) {
       const listPct = Math.round((listOrTableWords / Math.max(plainWords, 1)) * 100);
 
       if (plainWords < 550) {
-        if (isDraftPage) {
-          console.error(`❌ [THIN CHAPTER STUB] ${relPath}: only ${plainWords} words (minimum 550w for standalone non-summary chapters — QA-2026-12-27-002).`);
-          totalErrors++;
-          flags.push(`Thin:${plainWords}w❌`);
-        } else {
-          flags.push(`Thin:${plainWords}w⚠️`);
-          totalWarnings++;
-        }
+        console.error(`❌ [THIN CHAPTER STUB] ${relPath}: only ${plainWords} words (hard min 550w for standalone narrative chapters — QA-2026-12-27-002).`);
+        totalErrors++;
+        flags.push(`Thin:${plainWords}w❌`);
       }
 
-      if (listPct > 55) {
-        if (isDraftPage) {
-          console.error(`❌ [BULLET-HEAVY OUTLINE] ${relPath}: ${listPct}% of words are in lists/tables (max 55% for prose-first chapters — QA-2026-12-27-002).`);
-          totalErrors++;
-          flags.push(`ListPct:${listPct}%❌`);
-        } else {
-          flags.push(`ListPct:${listPct}%⚠️`);
-          totalWarnings++;
-        }
+      if (listPct > 55 && !CATALOGUE_FORMAT_ALLOWLIST.has(relPath)) {
+        console.error(`❌ [BULLET-HEAVY OUTLINE] ${relPath}: ${listPct}% of words are in lists/tables (hard max 55% for prose-first chapters — QA-2026-12-27-002).`);
+        totalErrors++;
+        flags.push(`ListPct:${listPct}%❌`);
       }
     }
 
-    // QA-2026-12-27-003: Live Placeholder Detector for Active Chapters
+    // QA-2026-12-27-003: Live Placeholder Detector for Active Chapters (hard fail)
     if (/>\s*\[!NOTE\][^\n]*Placeholder|\*\*To be added:\*\*/i.test(body)) {
-      flags.push('Placeholder⚠️');
-      totalWarnings++;
+      console.error(`❌ [LIVE PLACEHOLDER] ${relPath}: contains unfinished Placeholder / "To be added" box (QA-2026-12-27-003).`);
+      totalErrors++;
+      flags.push('Placeholder❌');
     }
 
-    // QA-2026-12-27-006: Anti-AI / Anti-Consultant-Cushioning Voice Gate
+    // QA-2026-12-27-006: Anti-AI / Anti-Consultant-Cushioning Voice Gate (hard fail)
     if (!SECTION_INTRO_PAGES.has(relPath)) {
       const proseWithoutTitle = bodyLines.filter((l) => !/^#\s+/.test(l)).join('\n');
       const emDashCount = (proseWithoutTitle.match(/ — /g) || []).length;
       const crutchCount = (proseWithoutTitle.match(/\b(quietly|cleanly|genuinely|crucially|terrain)\b|That brings us to\b/gi) || []).length;
       const ordinalChainCount = (proseWithoutTitle.match(/^(First|Second|Third|Fourth),/gm) || []).length;
 
-      if (emDashCount > 4) {
-        if (isDraftPage) {
-          console.error(`❌ [AI EM-DASH SPAM] ${relPath}: ${emDashCount} spaced em-dashes (max 4 per chapter — QA-2026-12-27-006). Use full stops, commas, or colons.`);
-          totalErrors++;
-          flags.push(`EmDash:${emDashCount}❌`);
-        } else {
-          flags.push(`EmDash:${emDashCount}⚠️`);
-          totalWarnings++;
-        }
+      if (emDashCount > 4 && !CATALOGUE_FORMAT_ALLOWLIST.has(relPath)) {
+        console.error(`❌ [AI EM-DASH SPAM] ${relPath}: ${emDashCount} spaced em-dashes (hard max 4 per chapter — QA-2026-12-27-006). Use full stops, commas, or colons.`);
+        totalErrors++;
+        flags.push(`EmDash:${emDashCount}❌`);
       }
 
       if (crutchCount > 3) {
-        if (isDraftPage) {
-          console.error(`❌ [CONSULTANT/AI CUSHIONING] ${relPath}: ${crutchCount} LLM/consultant crutch words (quietly/cleanly/genuinely/crucially/terrain/"That brings us to", max 3 — QA-2026-12-27-006).`);
-          totalErrors++;
-          flags.push(`Crutch:${crutchCount}❌`);
-        } else {
-          flags.push(`Crutch:${crutchCount}⚠️`);
-          totalWarnings++;
-        }
+        console.error(`❌ [CONSULTANT/AI CUSHIONING] ${relPath}: ${crutchCount} LLM/consultant crutch words (quietly/cleanly/genuinely/crucially/terrain/"That brings us to", hard max 3 — QA-2026-12-27-006).`);
+        totalErrors++;
+        flags.push(`Crutch:${crutchCount}❌`);
       }
 
       if (ordinalChainCount >= 3) {
-        if (isDraftPage) {
-          console.error(`❌ [AI ORDINAL CHAIN] ${relPath}: ${ordinalChainCount} mechanical "First,/Second,/Third," paragraph openers (max 2 — QA-2026-12-27-006).`);
-          totalErrors++;
-          flags.push(`OrdChain:${ordinalChainCount}❌`);
-        } else {
-          flags.push(`OrdChain:${ordinalChainCount}⚠️`);
-          totalWarnings++;
-        }
+        console.error(`❌ [AI ORDINAL CHAIN] ${relPath}: ${ordinalChainCount} mechanical "First,/Second,/Third," paragraph openers (hard max 2 — QA-2026-12-27-006).`);
+        totalErrors++;
+        flags.push(`OrdChain:${ordinalChainCount}❌`);
       }
 
-      // QA-2026-12-27-007: Sentence-Rhythm & Bold-Bullet Spam Gate
+      // QA-2026-12-27-007: Sentence-Rhythm & Bold-Bullet Spam Gate (hard fail)
       const boldBulletCount = (proseWithoutTitle.match(/^\s*[-*]\s+(?:<[^>]+>\s*)?\*\*[^*]+\*\*/gm) || []).length;
       const shortPunchySents = proseSentences.filter((s) => s.split(/\s+/).length <= 9).length;
 
-      if (boldBulletCount > 5) {
-        if (isDraftPage) {
-          console.error(`❌ [BOLD-BULLET SPAM] ${relPath}: ${boldBulletCount} bold-lead-in bullets (max 5 — QA-2026-12-27-007). Write connected book prose.`);
-          totalErrors++;
-          flags.push(`BoldBul:${boldBulletCount}❌`);
-        } else {
-          flags.push(`BoldBul:${boldBulletCount}⚠️`);
-          totalWarnings++;
-        }
+      if (boldBulletCount > 5 && !CATALOGUE_FORMAT_ALLOWLIST.has(relPath)) {
+        console.error(`❌ [BOLD-BULLET SPAM] ${relPath}: ${boldBulletCount} bold-lead-in bullets (hard max 5 — QA-2026-12-27-007). Write connected book prose.`);
+        totalErrors++;
+        flags.push(`BoldBul:${boldBulletCount}❌`);
       }
 
       if (plainWords >= 550 && shortPunchySents === 0) {
-        if (isDraftPage) {
-          console.error(`❌ [FLAT SENTENCE RHYTHM] ${relPath}: 0 short punchy sentences (<= 9 words — QA-2026-12-27-007). Mix short hits with fuller sentences.`);
-          totalErrors++;
-          flags.push('FlatRhythm❌');
-        } else {
-          flags.push('FlatRhythm⚠️');
-          totalWarnings++;
-        }
+        console.error(`❌ [FLAT SENTENCE RHYTHM] ${relPath}: 0 short punchy sentences (<= 9 words — QA-2026-12-27-007). Mix short hits with fuller sentences.`);
+        totalErrors++;
+        flags.push('FlatRhythm❌');
       }
 
-      // QA-2026-12-27-013: Scannability Gate — 4+ consecutive bold-lead-in paragraphs with 0 tables and 0 figures
+      // QA-2026-12-27-013: Scannability Gate — 4+ bold-lead-in paragraphs with 0 tables and 0 figures (hard fail)
       const hasFigureOrDiagram = /<figure\b|```mermaid/i.test(body);
       const boldLeadParas = (proseWithoutTitle.match(/^\*\*[^*\n]{2,45}\*\*\s+[a-z]/gm) || []).length;
       if (boldLeadParas >= 4 && tableCount === 0 && !hasFigureOrDiagram) {
-        if (isDraftPage) {
-          console.error(`❌ [SCANNABILITY WALL] ${relPath}: ${boldLeadParas} bold-lead-in prose paragraphs with 0 tables/figures (QA-2026-12-27-013). Add a crisp summary table or visual so readers can scan at a glance.`);
-          totalErrors++;
-          flags.push(`ScanWall:${boldLeadParas}❌`);
-        } else {
-          flags.push(`ScanWall:${boldLeadParas}⚠️`);
-          totalWarnings++;
-        }
+        console.error(`❌ [SCANNABILITY WALL] ${relPath}: ${boldLeadParas} bold-lead-in prose paragraphs with 0 tables/figures (QA-2026-12-27-013). Add a crisp summary table or visual so readers can scan at a glance.`);
+        totalErrors++;
+        flags.push(`ScanWall:${boldLeadParas}❌`);
       }
 
-      // QA-2026-12-27-014: Citation-Diet Cap — prevent academic name-dropping / literature-review drift
+      // QA-2026-12-27-014: Citation-Diet Cap — prevent academic name-dropping / literature-review drift (hard fail)
       const isHistoricalSurvey =
         relPath.endsWith('09-what-economics-has-already-tried.md') ||
         relPath.endsWith('11-economic-transformation-lessons-from-history.md');
       const inlineYearCites = (proseWithoutTitle.match(/\((?:[^()\n]{0,60})?\b(?:1[6-9]\d{2}|20[0-2]\d)\b[^()\n]{0,20}\)/g) || []).length;
       if (!isHistoricalSurvey && inlineYearCites > 6) {
-        if (isDraftPage) {
-          console.error(`❌ [CITATION SPAM] ${relPath}: ${inlineYearCites} inline year-citations (max 6 on narrative chapters — QA-2026-12-27-014). Lead with original argument; keep 2–5 load-bearing anchors and move wider lineage to foundations.md.`);
-          totalErrors++;
-          flags.push(`CiteSpam:${inlineYearCites}❌`);
-        } else {
-          flags.push(`CiteSpam:${inlineYearCites}⚠️`);
-          totalWarnings++;
-        }
+        console.error(`❌ [CITATION SPAM] ${relPath}: ${inlineYearCites} inline year-citations (hard max 6 on narrative chapters — QA-2026-12-27-014). Lead with original argument; keep 2–5 load-bearing anchors and move wider lineage to foundations.md.`);
+        totalErrors++;
+        flags.push(`CiteSpam:${inlineYearCites}❌`);
       }
     }
 
     if (maxParaWords > 80) {
-      flags.push(`Para:${maxParaWords}w⚠️`);
-      totalWarnings++;
+      console.error(`❌ [PARAGRAPH TOO LONG] ${relPath}: max paragraph is ${maxParaWords}w (hard max 80w). Break into shorter paragraphs.`);
+      totalErrors++;
+      flags.push(`Para:${maxParaWords}w❌`);
     }
 
     if (tableCount > 1) {
-      flags.push(`Tables:${tableCount}⚠️`);
-      totalWarnings++;
+      console.error(`❌ [TOO MANY TABLES] ${relPath}: ${tableCount} markdown tables (hard max 1 per chapter).`);
+      totalErrors++;
+      flags.push(`Tables:${tableCount}❌`);
     }
 
     if (avgSentWords > 26) {
-      flags.push(`AvgSent:${avgSentWords}w⚠️`);
-      totalWarnings++;
+      console.error(`❌ [SENTENCES TOO LONG] ${relPath}: average sentence length is ${avgSentWords}w (hard max 26w).`);
+      totalErrors++;
+      flags.push(`AvgSent:${avgSentWords}w❌`);
     }
 
     if (hasTemplateH2) {
-      flags.push('TemplateH2⚠️');
-      totalWarnings++;
+      console.error(`❌ [TEMPLATE H2] ${relPath}: uses banned robotic textbook template H2 heading.`);
+      totalErrors++;
+      flags.push('TemplateH2❌');
     }
 
     if (compoundHeadings.length > 0) {

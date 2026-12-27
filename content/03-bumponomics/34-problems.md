@@ -17,49 +17,50 @@ exit_tests:
 # <BumpsIcon name="problem" :size="28" /> 4.4 Problems
 
 > *"Use the difficulty."*
-> — **Michael Caine**, *Acting in Film* (BBC masterclass, 1987; book, 1990)
+> — **Michael Caine**, *Acting in Film* (1990)
 
-With **Places** (`4.2`) and living **Participants** (`4.3`) mapped, the third major bump on the expedition is choosing what actually drives economic value and action. In `Progress(±) = f(Places, Participants, Problems)`, **Problems** is the third irreducible condition — without live problems, enterprises and institutions have no reason to exist.
+With **Places** (`4.2`) and living **Participants** (`4.3`) mapped, the third major bump on the expedition is choosing what actually drives economic value and action. In `Progress(±) = f(Places, Participants, Problems)`, **Problems** is the third irreducible condition. Without live problems, enterprises and institutions have no reason to exist.
 
 <figure class="editorial-figure">
   <img src="/images/problem-on-the-path.jpg" alt="Editorial illustration titled A Problem on the Path to Progress showing a Participant facing a boulder labelled The Problem (Real Obstacle on the Path) blocking a winding road towards Progress on the open horizon." loading="lazy" />
-  <figcaption><strong>A Problem on the Path to Progress:</strong> a real obstacle standing between a living participant and where they need to go — compelling action, adaptation, and real value creation.</figcaption>
+  <figcaption><strong>A Problem on the Path to Progress:</strong> a real obstacle standing between a living participant and where they need to go, compelling action, adaptation, and real value creation.</figcaption>
 </figure>
 
 ---
 
 ## <BumpsIcon name="stateOfBeing" :size="19" /> Foundational Realities of Problems
 
-Before introducing **BUMPS®** problem-transformation tools, four hard realities govern how problems behave in living and economic systems:
+Before introducing **BUMPS®** problem-transformation tools, four hard realities govern how problems behave in living and economic systems.
 
-* **Problems Are Real Gaps, Not Moods:** Grounded in biological and thermodynamic reality (**Karl Friston**, 2010), a problem arises whenever a genuine gap opens between what living participants need to stay viable and what their situation currently delivers.
-* **Problems Transform — They Do Not Vanish (Why `BUMPS®`, Never Singular):** Problems never exist in isolation — the moment one obstacle is overcome, another emerges on the wider horizon, which is why the name is **BUMPS®**, never singular *BUMP*. Real progress never reaches a "problem-free" utopia; it transforms severe, irreversible breakdowns into **better, more manageable problems**.
-* **Invisibility Breeds Denial and Capture:** When problems stay vague, unnamed, or softened into *"challenges"*, the loudest or best-funded voice defines urgency while quiet, compounding harm goes unseen.
-* **Problems Connect Across Space and Time:** No major breakdown sits alone. Pushing down on one symptom shifts energy across shared roots, while yesterday's leftover fixes harden into tomorrow's obstacles.
+**Problems are real gaps, not moods.** Grounded in biological and thermodynamic reality (**Karl Friston**, 2010), a problem arises whenever a concrete gap opens between what living participants need to stay viable and what their situation currently delivers.
+
+**Problems transform rather than vanish.** That is why the name is plural **BUMPS®**, never singular *BUMP*. Problems never exist in isolation. The moment one obstacle is overcome, another emerges on the wider horizon. Real progress never reaches a problem-free utopia; it transforms severe, irreversible breakdowns into **better, more manageable problems**.
+
+**Invisibility breeds denial and capture.** When problems stay vague, unnamed, or softened into *"challenges"*, the loudest or best-funded voice defines urgency while slow, compounding harm goes unseen. And **problems connect across space and time.** Pushing down on one symptom shifts energy across shared roots, while yesterday's leftover fixes harden into tomorrow's obstacles.
 
 ---
 
 ## <BumpsIcon name="perspective" :size="19" /> The State of Problem Solving Today
 
-Turn on the news and the world appears full of problems that refuse to respect neat disciplinary walls — spanning politics, environment, society, technology, economics, and law all at once. Yet society still lacks a shared, everyday discipline for seeing and navigating problems across domains (outside the scientific method for those trained in it):
+Turn on the news and the world is packed with breakdowns that cross every neat boundary, spanning politics, environment, society, technology, economics, and law at once. Yet society still lacks a shared, everyday discipline for seeing and navigating problems across domains.
 
-* **Bookshops and Libraries:** Ask a library or bookshop where their section on *general problem solving* sits and staff usually pause. First they point towards maths, then business, and occasionally self-help or cognitive behavioural therapy (CBT).
-* **Businesses:** Ask an enterprise about problem solving and many leaders look puzzled — softening problems into *"challenges"* or *"issues"* while scattering specialist tools across silos: **Operations Research** (since the 1960s), **Design Thinking**, **Lean Six Sigma**, **Systems Thinking**, and **TRIZ**.
-* **Sustainability and Policy:** Specialist frameworks such as **MuSIASEM** (*Multi-Scale Integrated Analysis of Societal and Ecosystem Metabolism*; **Mario Giampietro & Kozo Mayumi**, 2000; **Giampietro et al.**, 2009) and the **Water–Energy–Food Nexus** (popularised through the Bonn 2011 Nexus Conference) track vital biophysical flows across land, water, energy, and human time. Yet they remain highly technical and rarely reach everyday decision-makers.
-* **Universities:** Approaching a university about a multi-factor breakdown such as obesity means navigating disconnected departmental silos — nutrition, economics, urban planning, psychology, medicine — just to find cross-domain sight.
-* **Schools:** Industrial-era schooling still focuses heavily on standardised recall and preparing labour to serve the incumbent economic system (**Ken Robinson**, 2001), leaving almost no space for cultivating general problem-finding, sensemaking, or cross-domain problem transformation.
+Walk into a bookshop or library and ask where the section on *general problem solving* sits. Staff usually pause, then point towards maths, business, or self-help. Ask a typical company about problem solving and many leaders look puzzled, softening problems into *"challenges"* or *"issues"* while scattering specialist methods (**Operations Research**, **Design Thinking**, **Lean Six Sigma**, **Systems Thinking**, and **TRIZ**) across disconnected departments.
+
+The same fragmentation runs through policy and education. Specialist sustainability frameworks like **MuSIASEM** (**Mario Giampietro & Kozo Mayumi**, 2000) and the **Water–Energy–Food Nexus** track vital biophysical flows across land, water, energy, and time, yet remain highly technical and rarely reach everyday decision-makers. Universities split multi-factor breakdowns like obesity across separate faculties (nutrition, economics, urban planning, psychology, medicine), while industrial-era schools still prioritise standardised recall over general problem-finding and sensemaking (**Ken Robinson**, 2001).
 
 ---
 
-## <BumpsIcon name="problem" :size="19" /> The Problems of Problem Transformation Here
+## <BumpsIcon name="problem" :size="19" /> Six Questions Governing Problem Transformation
 
-Working directly with problems — independently of how we later visualise them in Chapter 4.6 — requires answering six foundational questions step by step:
+Working directly with problems, before we even translate them into visual maps in Chapter 4.6, requires answering six foundational questions step by step:
 
-* <BumpsIcon name="problem" :size="16" /> **[4.4.1 What's a Problem?](./10-what-a-problem-actually-is.md):** *The problem of euphemisms and manufactured demand* — distinguishing real, organic problems from optional *"challenges"* and artificial sales pitches.
-* <BumpsIcon name="fourds" :size="16" /> **[4.4.2 The 4Ds](./12-the-4ds.md):** *The problem of everyday noise drowning out collapse* — separating escalating strain (*Discomfort → Disadvantage → Dysfunction → Demise*) and how problems impact living States-of-Beings.
-* <BumpsIcon name="boundary" :size="16" /> **[4.4.3 Proof-of-Problem](./13-proof-of-problem.md):** *The problem of unilateral lobbying and severity inflation* — requiring multi-party corroboration and asymmetric friction.
-* <BumpsIcon name="perspective" :size="16" /> **[4.4.4 Forming Problems](./344-forming-problems.md):** *The problem of biased naming and polarisation* — framing, naming, containing, and holding common ground before testing solutions.
-* <BumpsIcon name="problem" :size="16" /> **[4.4.5 Problem Complexity](./345-problem-complexity.md):** *The problem of treating tangled systems like simple fixes* — changing Place and Participants first, real-time Participatory Problem Interaction (over offline Modelling), and the three axes of complexity (`N`, `K`, and Perspective Divergence).
-* <BumpsIcon name="bumpscape" :size="16" /> **[4.4.6 Problem Dynamics](./346-problem-dynamics.md):** *The problem of unseen lock-in and sudden collapse* — coherence via **TRADE-OFFS**, magnetic attraction and repulsion, basins of attraction, negative and positive tipping points, and critical slowing down.
+| Subchapter | Core Question It Answers |
+| :--- | :--- |
+| <BumpsIcon name="problem" :size="16" /> **[4.4.1 What's a Problem?](./10-what-a-problem-actually-is.md)** | Separating real, organic problems from euphemisms (*"challenges"*) and manufactured sales demand. |
+| <BumpsIcon name="fourds" :size="16" /> **[4.4.2 The 4Ds](./12-the-4ds.md)** | Stopping everyday noise from drowning out escalating strain (*Discomfort → Disadvantage → Dysfunction → Demise*). |
+| <BumpsIcon name="boundary" :size="16" /> **[4.4.3 Proof-of-Problem](./13-proof-of-problem.md)** | Blocking unilateral lobbying and severity inflation through multi-party corroboration and asymmetric friction. |
+| <BumpsIcon name="perspective" :size="16" /> **[4.4.4 Forming Problems](./344-forming-problems.md)** | Framing, naming, containing, and holding common ground without polarisation before testing solutions. |
+| <BumpsIcon name="problem" :size="16" /> **[4.4.5 Problem Complexity](./345-problem-complexity.md)** | Changing Place and Participants first, live Participatory Problem Interaction, and the three axes of complexity (`N`, `K`, and Perspective Divergence). |
+| <BumpsIcon name="bumpscape" :size="16" /> **[4.4.6 Problem Dynamics](./346-problem-dynamics.md)** | Tracking coherence via **TRADE-OFFS**, basins of attraction, tipping points, and critical slowing down. |
 
 That begins by defining what a problem actually is in **[4.4.1 What's a Problem?](./10-what-a-problem-actually-is.md)**.
