@@ -22,7 +22,7 @@ In 1934, standing before the U.S. Congress during the Great Depression, economis
 
 Everyone ignored him. GDP became civilisation's master yardstick. Because GDP rings up every market transaction (whether it builds lasting health or cleans up preventable wreckage), an economy can post booming GDP while human health, civic trust, and nature rot underneath.
 
-Newer indices like the **Human Development Index** (**Haq & Sen**, 1990), the **Genuine Progress Indicator** (**Cobb, Halstead & Rowe**, 1995, building on **Daly & Cobb**, 1989), and **Doughnut Economics** (**Kate Raworth**, 2017) added vital social and ecological clarity. Yet they stayed macro dashboards without a daily Micro and Meso feedback loop.
+Newer indices like the **Human Development Index**, the **Genuine Progress Indicator**, and **Doughnut Economics** (**Kate Raworth**, 2017) added vital social and ecological clarity (see [Intellectual Foundations](/foundations)). Yet they stayed macro dashboards without a daily Micro and Meso feedback loop.
 
 ---
 
@@ -42,8 +42,8 @@ Just as important, **GIVE runs at all three scales: Micro, Meso, and Macro.** At
 ### Three Guardrails That Keep GIVE Honest
 
 1. **A Distributed Check, Never a Central Planner's Dashboard:** People, firms, and communities steer by self-authored **Compasses**. **GIVE** works as a distributed check across local **TRADE-OFFS** ledgers.
-2. **Variety Inside Absolute Biophysical Caps:** Widening living variety never means chewing up more matter or energy. Because efficiency gains alone often spike total use (**Jevons Paradox**, 1865), hard biophysical caps (including digital and AI power footprints) stand as non-negotiable ceilings.
-3. **Defending Against Metric Gaming (Goodhart's Law):** Economist **Charles Goodhart** (1975), distilled by **Marilyn Strathern** (1997), warned that *"when a measure becomes a target, it ceases to be a good measure."* Viability reviews therefore track physical boundary units (water quality, soil carbon, staff retention, biodiversity) corroborated across multiple perspectives.
+2. **Variety Inside Absolute Biophysical Caps:** Widening living variety never means chewing up more matter or energy. Because efficiency gains alone often spike total use (the **Jevons Paradox**), hard biophysical caps (including digital and AI power footprints) stand as non-negotiable ceilings.
+3. **Defending Against Metric Gaming (Goodhart's Law):** Economist **Charles Goodhart** (1975) warned that when a measure becomes a target, it ceases to be a good measure. Viability reviews therefore track physical boundary units (water quality, soil carbon, staff retention, biodiversity) corroborated across multiple perspectives.
 
 ---
 

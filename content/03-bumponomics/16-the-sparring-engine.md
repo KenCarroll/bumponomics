@@ -29,7 +29,7 @@ Humans already know how to self-correct in real life. Inside big companies and g
 
 ## Six Steps of Observed Human Adaptation
 
-**BUMPONOMICS®** does not invent an artificial bureaucracy to replace human judgement. Earlier loops, including **Action Research** (**Lewin**, 1944), **PDCA** (**Deming**, 1986), **OODA** (**Boyd**, 1970s–90s), **STAR** (DDI, 1970s), and **OKRs** (**Grove**, 1983), each captured a slice of learning. Yet none offered a participant-led, multi-party economic loop anchored in verified problems and an honest stopping rule.
+**BUMPONOMICS®** does not invent an artificial bureaucracy to replace human judgement. Earlier loops, including **Action Research**, **PDCA**, **OODA**, **STAR**, and **OKRs**, each captured a slice of learning (see [Intellectual Foundations](/foundations) for their lineage). Yet none offered a participant-led, multi-party economic loop anchored in verified problems and an honest stopping rule.
 
 We do not "manage" problems like shameful mistakes. We **spar** with them, especially **Complex Adaptive Problems (CAPs)** that shift, push back, and resist one-off fixes. **SPARRING** codifies natural human adaptation into a **six-step, five-diamond process**, diverging wide first at each active stage before converging on a grounded move:
 
@@ -69,7 +69,7 @@ Five practical rules keep **SPARRING** from drifting into busywork or blind opti
 
 1. **Separating Actions from Reusable Solutions:** An **Action** is a local move; a **Solution** is a reusable blueprint. Every Review runs **Peter Senge's** *Shifting the Burden* test (*The Fifth Discipline*, 1990) so imported solutions never hollow out local human capability.
 2. **Falsifiability With Psychological Safety:** Following **Karl Popper** (1959) and **Amy Edmondson** (1999), every bet declares upfront what observable signal and deadline will prove it wrong, rewarding honest early stops without blame.
-3. **Matching Complexity (Dave Snowden's *Cynefin*, 1999):** Bounded exploration stops **ING** from trapping teams on local peaks (**Stuart Kauffman**, 1993). Stopping a failing Action or Swarm at negligible gains is mandatory even if *Dysfunction* remains: the problem stays visible for a fresher probe:
+3. **Matching Complexity (Dave Snowden's *Cynefin*, 1999):** Bounded exploration stops **ING** from trapping teams on local peaks. Stopping a failing Action or Swarm at negligible gains is mandatory even if *Dysfunction* remains: the problem stays visible for a fresher probe:
 
 | Cynefin Domain | SPARRING Move | Guardrail |
 | :--- | :--- | :--- |
@@ -77,8 +77,8 @@ Five practical rules keep **SPARRING** from drifting into busywork or blind opti
 | **Complex / Wicked** | Parallel **safe-to-fail probes**; amplify what works, dampen what fails. | Reserve exploration budget so *ING* does not lock onto local optima. |
 | **Chaotic** | Immediate stabilising action (*act–sense–respond*). | Stabilise *Demise* first; run formal corroboration once bleeding stops. |
 
-4. **Low-Bandwidth Defaults and Deliberation Costs:** Stress shrinks working memory (Chapter 4.3.2), and deliberation itself carries a real opportunity cost (**Frédéric Bastiat**, 1850). Everyday Micro **SPARRING** stays light with automatic sunset triggers. Full **DEBASE** and multi-party cost accounting (Chapter 4.5.2) stay reserved for high-externality or structural rule-setting choices, never routine shopping.
-5. **Borrowing Moves From the Biosphere and Toolkits:** Instead of inventing every *Action* or *Evolve* move from scratch, participants can treat Earth's 4.2-billion-year **Biosphere** as a tested library (**Biomimicry**, **Janine Benyus**, 1997) alongside structured reframing toolkits like **TRIZ** (**Genrich Altshuller**, 1946) and **SCAMPER** (**Bob Eberle**, 1971, from **Alex Osborn**, 1953: *Substitute, Combine, Adapt, Modify, Put to another use, Eliminate, Reverse*).
+4. **Low-Bandwidth Defaults and Deliberation Costs:** Stress shrinks working memory (Chapter 4.3.2), and deliberation itself carries a real opportunity cost. Everyday Micro **SPARRING** stays light with automatic sunset triggers. Full **DEBASE** and multi-party cost accounting (Chapter 4.5.2) stay reserved for high-externality or structural rule-setting choices, never routine shopping.
+5. **Borrowing Moves From the Biosphere and Toolkits:** Instead of inventing every *Action* or *Evolve* move from scratch, participants can treat Earth's 4.2-billion-year **Biosphere** as a tested library (**Biomimicry**) alongside structured reframing toolkits like **TRIZ** and **SCAMPER** (*Substitute, Combine, Adapt, Modify, Put to another use, Eliminate, Reverse*).
 
 Every move inside a SPARRING loop spends finite energy and shifts real bills across people and nature. **[4.5.2 TRADE-OFFS](./17-trade-offs.md)** sets out the multi-party ledger that puts those real costs on the table before anyone acts.
 

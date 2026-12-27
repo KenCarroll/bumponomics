@@ -22,6 +22,7 @@ Read the chapter straight through at normal reading speed and report ONLY genuin
 6. **Category Sanity Check (Input vs. Outcome):** Verify every list or framework groups like with like — e.g., never mix an emergent outcome (like *Social Trust*) into a list of physical reserves/inputs, or an optional *desire* into a non-optional *need*.
 7. **3-Second Scan Test:** If a chapter introduces `>= 4` parallel items, clocks, or pillars, can a tired reader identify all of them in 3 seconds via a crisp table, visual diagram, or clear structure — or are they buried in consecutive walls of prose?
 8. **The Two Daughters Test:** Would this chapter genuinely equip a real young adult navigating friendships, social pressures, careers, family planning, building a business, or voting — or does it read like an abstract seminar lecture?
+9. **Citation Diet Check (`QA-2026-12-27-014`):** Flag any chapter reading like a literature review (`> 5–6` inline academic citations) instead of leading with the author's own original insight. Keep only 2–5 load-bearing anchors per chapter; move extended lineage to `foundations.md`.
 
 ---
 

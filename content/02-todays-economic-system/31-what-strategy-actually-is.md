@@ -13,7 +13,7 @@ out_of_scope:
   - "Introducing Part IV framework vocabulary or formal scoring mechanisms."
 exit_tests:
   - "Defines strategy through all six plain questions (5W+H: Who, Why, Where From/To, When, What, How) paired with their explicit opposites (Who Not, Why Not, Where Not, When Not, What Not, How Not) across Micro, Meso, and Macro scales."
-  - "Traces strategy from ancient statecraft (Sun Tzu, Clausewitz) and post-war corporate expansion (Chandler, 1962; Freedman, 2013) through Rumelt (2011), Porter (1996), and Mintzberg (1994)."
+  - "Traces strategy from ancient statecraft (Sun Tzu, Clausewitz) and post-war corporate expansion (Chandler, 1962) through Rumelt (2011), Porter (1996), and Mintzberg (1994)."
   - "Illustrates why viable journeys tack along a winding path rather than follow a rigid straight-line plan."
 ---
 
@@ -38,11 +38,11 @@ When you sail across an ocean or climb a mountain, you never travel in a ruler-s
 
 Long before corporate slide decks, the word **strategy** came from the Ancient Greek *strategos* ("general"). For over two millennia, from **Sun Tzu** (*The Art of War*) to **Carl von Clausewitz** (*On War*, 1832), strategy meant the practical art of survival and statecraft under uncertainty, scarce resources, and opposing wills.
 
-It only became a booming business industry after the Second World War. As giant multi-division corporations outgrew founder intuition (**Alfred D. Chandler Jr.**, *Strategy and Structure*, 1962), business schools and management consultancies turned *"corporate strategy"* into a high-fee profession. Historian **Lawrence Freedman** (*Strategy: A History*, 2013) traced how ideas migrated from battlefields and politics into boardrooms, getting wrapped in thick jargon along the way.
+It only became a booming business industry after the Second World War. As giant multi-division corporations outgrew founder intuition (**Alfred D. Chandler Jr.**, *Strategy and Structure*, 1962), business schools and management consultancies turned *"corporate strategy"* into a high-fee profession, wrapping battlefield and political craft in thick boardroom jargon.
 
 Strip away that consulting fog, and centuries of strategic thought boil down to four hard-won lessons:
 
-* **Adapting Inside Uncertainty:** **Carl von Clausewitz** (*On War*, 1832) warned that chance, incomplete information, and opposing wills mean no fixed blueprint survives contact with live reality.
+* **Adapting Inside Uncertainty:** **Clausewitz** warned that chance, incomplete information, and opposing wills mean no fixed blueprint survives contact with live reality.
 * **Honest Diagnosis Over Wishful Slogans:** **Richard Rumelt** (*Good Strategy Bad Strategy*, 2011) showed that real strategy starts with an honest diagnosis of the central obstacle, paired with a guiding policy and coherent action.
 * **Explicit Boundaries (*Navigable Channel*):** **Michael Porter** (*"What Is Strategy?"*, *Harvard Business Review*, 1996) demonstrated that strategy is defined as much by what sits **Out of Bounds** (*Scope Boundary*) and which **Anti-Direction** we rule out as by where we aim.
 * **Emergent Learning Over Rigid Plans:** **Henry Mintzberg** (*The Rise and Fall of Strategic Planning*, 1994) showed that in shifting conditions, viable strategy emerges through disciplined learning rather than straight-line five-year binders.

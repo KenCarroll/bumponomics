@@ -39,9 +39,9 @@ Networks are not a metaphor borrowed from computing. Every layer of physical, li
 | Network Realm | Real-World Examples | What Flows Across the Relationships |
 | :--- | :--- | :--- |
 | **Geological Networks** | River basins, groundwater aquifers, tectonic fault systems, atmospheric currents, and mineral veins. | Water, heat, sediment, minerals, and planetary energy flows anchoring every layer above. |
-| **Biological and Ecological Networks** | Brains, immune systems, underground mycorrhizal fungal webs (**Suzanne Simard et al.**, *Nature*, 1997), and food webs (**Robert T. Paine**, 1966). | Nutrients, carbon, water, chemical distress signals, pollination, and living regeneration. |
-| **Technology Networks** | The Internet (**Paul Baran**, 1964), power grids, mobile telecoms, transport corridors, and digital platforms. | Electricity, data, software updates, logistics, and automated coordination at machine speed. |
-| **Human and Business Networks** | Families, civic communities, weak ties (**Mark Granovetter**, 1973), multi-tier supply chains, trade ports, and interbank clearinghouses. | Trust, practical know-how, goods, capital, contracts, cultural norms, and cascading solvency shocks. |
+| **Biological and Ecological Networks** | Brains, immune systems, underground mycorrhizal fungal webs, and keystone food webs. | Nutrients, carbon, water, chemical distress signals, pollination, and living regeneration. |
+| **Technology Networks** | The Internet, power grids, mobile telecoms, transport corridors, and digital platforms. | Electricity, data, software updates, logistics, and automated coordination at machine speed. |
+| **Human and Business Networks** | Families, civic communities, loose acquaintances, multi-tier supply chains, trade ports, and interbank clearinghouses. | Trust, practical know-how, goods, capital, contracts, cultural norms, and cascading solvency shocks. |
 
 When analysts draw a box around *"the healthcare system"* or *"the banking system"*, that box is a mental shortcut, never a brick wall. A hospital budget connects straight to local housing dampness, air quality, family carers, global drug supply chains, power grids, and tax policy. Cut a cost inside one spreadsheet and the shock travels straight out along those outside links, surfacing months later as burned-out staff, strained families, or packed emergency wards.
 

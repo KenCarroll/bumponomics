@@ -493,6 +493,22 @@ function checkFile(filePath) {
           totalWarnings++;
         }
       }
+
+      // QA-2026-12-27-014: Citation-Diet Cap — prevent academic name-dropping / literature-review drift
+      const isHistoricalSurvey =
+        relPath.endsWith('09-what-economics-has-already-tried.md') ||
+        relPath.endsWith('11-economic-transformation-lessons-from-history.md');
+      const inlineYearCites = (proseWithoutTitle.match(/\((?:[^()\n]{0,60})?\b(?:1[6-9]\d{2}|20[0-2]\d)\b[^()\n]{0,20}\)/g) || []).length;
+      if (!isHistoricalSurvey && inlineYearCites > 6) {
+        if (isDraftPage) {
+          console.error(`❌ [CITATION SPAM] ${relPath}: ${inlineYearCites} inline year-citations (max 6 on narrative chapters — QA-2026-12-27-014). Lead with original argument; keep 2–5 load-bearing anchors and move wider lineage to foundations.md.`);
+          totalErrors++;
+          flags.push(`CiteSpam:${inlineYearCites}❌`);
+        } else {
+          flags.push(`CiteSpam:${inlineYearCites}⚠️`);
+          totalWarnings++;
+        }
+      }
     }
 
     if (maxParaWords > 80) {

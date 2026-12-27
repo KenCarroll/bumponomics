@@ -15,7 +15,7 @@ out_of_scope:
   - "Part IV framework vocabulary or formal participant mechanics"
 exit_tests:
   - "Contrasts philosophy (including phenomenology), psychology, sociology, and anthropology and human ecology across their core lens and what each resists reducing humans to"
-  - "Cites Aristotle, Smith (1759), Wundt (1879), Husserl (1936), Durkheim (1895), Boas, Hawley (1950), Bronfenbrenner (1979), and Henrich, Heine, and Norenzayan (2010)"
+  - "Cites Aristotle, Smith (1759), Wundt (1879), Husserl, Durkheim (1895), Bronfenbrenner (1979), and Henrich, Heine, and Norenzayan (2010)"
   - "Explains why fragmented human studies lead next into human conflict (Chapter 3.2.1.2) and our strategic choices in Section 3.3"
 ---
 
@@ -42,12 +42,12 @@ From **Aristotle's** *Nicomachean Ethics* on human flourishing (*eudaimonia*) to
 
 | Discipline | Core Lens | What It Resists Reducing Humans To | Key Anchor |
 | :--- | :--- | :--- | :--- |
-| **Philosophy** *(including Phenomenology)* | Ethics, purpose, knowledge, and first-person lived experience (*lifeworld*). | Purely technical optimisation stripped of values, meaning, or moral stakes. | **Aristotle** (*Nicomachean Ethics*); **Edmund Husserl** (1936) |
+| **Philosophy** *(including Phenomenology)* | Ethics, purpose, knowledge, and first-person lived experience (*lifeworld*). | Purely technical optimisation stripped of values, meaning, or moral stakes. | **Aristotle** (*Nicomachean Ethics*); **Edmund Husserl** |
 | **Psychology** | Attention, memory, emotion, learning, personality, and everyday behaviour across research and clinical care. | Pure rational calculators ignoring real mental limits and habits. | **Wilhelm Wundt** (1879) |
 | **Sociology** | Institutions, class, power, media, and group norms steering human action. | Isolated individuals detached from the society around them. | **Émile Durkheim** (1895) |
-| **Anthropology and Human Ecology** | Whole-human holism across culture, language, biology, history, and nested social and physical environments. | Ahistorical actors severed from community, culture, and nature. | **Franz Boas**; **Amos Hawley** (1950); **Urie Bronfenbrenner** (1979) |
+| **Anthropology and Human Ecology** | Whole-human holism across culture, language, biology, history, and nested social and physical environments. | Ahistorical actors severed from community, culture, and nature. | **Franz Boas**; **Urie Bronfenbrenner** (1979) |
 
-Notice how naturally those four lenses map onto everyday life. **Philosophy** holds the foundational question of *what ought to be* and lived subjective meaning, while **psychology** zooms into the **Micro** world of mind and behaviour. **Sociology** maps the **Meso** world of organisations, norms, and institutional power. **Anthropology** (**Franz Boas**) and **human ecology** (**Amos H. Hawley**, 1950; **Urie Bronfenbrenner**, 1979) step back to the **Macro** picture of human populations adapting inside nested cultural and ecological environments.
+Notice how naturally those four lenses map onto everyday life. **Philosophy** holds the foundational question of *what ought to be* and lived subjective meaning, while **psychology** zooms into the **Micro** world of mind and behaviour. **Sociology** maps the **Meso** world of organisations, norms, and institutional power. **Anthropology** and **human ecology** step back to the **Macro** picture of human populations adapting inside nested cultural and ecological environments (see [Intellectual Foundations](/foundations) for the wider lineage).
 
 ---
 
@@ -57,7 +57,7 @@ As those fields matured, they ran headlong into the same split between reduction
 
 In 2010, anthropologists and psychologists **Joseph Henrich, Steven Heine, and Ara Norenzayan** (*Behavioral and Brain Sciences*) exposed how deep that blind spot ran. Mainstream behavioural science had spent decades drawing universal claims about *"human nature"* from **WEIRD** samples: **W**estern, **E**ducated, **I**ndustrialised, **R**ich, and **D**emocratic university students. Across perception, fairness, and cooperation, those samples turned out to be statistical outliers rather than humanity's baseline.
 
-**Edmund Husserl** (*The Crisis of European Sciences*, 1936) had warned of a similar trap decades earlier. When science treats human beings purely as abstract objects, it loses touch with the lived *lifeworld* where real meaning and motivation begin.
+**Edmund Husserl** warned of a similar trap decades earlier. When science treats human beings purely as abstract objects, it loses touch with the lived *lifeworld* where real meaning and motivation begin.
 
 Mainstream economics largely walked past this entire body of knowledge. Even though economics started life as a branch of moral philosophy (**Adam Smith**, *The Theory of Moral Sentiments*, 1759), modern textbooks stripped out ethics, phenomenology, sociology, anthropology, and human ecology. They mostly borrowed selective cognitive biases and nudges through behavioural economics (Chapter 2.3.1), leaving a flattened model of human agency right where it stood.
 

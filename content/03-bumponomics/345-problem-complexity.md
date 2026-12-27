@@ -53,7 +53,7 @@ When participants engage a problem directly, you cannot guess its complexity fro
 
 Living participants around the problem surface two concrete ingredients together: **The Nouns** (the real **Parts**, variables, Spaces, Participants, and neighbouring problems in play) and **The Verbs** (the active relationships, push-and-pull forces, and causal links wiring those nouns into a **directed graph**).
 
-Because every person holds only partial local knowledge (**F. A. Hayek**, 1945), and some have strong incentives to hide awkward links, live interaction runs iteratively to expose contradictions between perspectives rather than assuming instant agreement.
+Because every person holds only partial local knowledge, and some have strong incentives to hide awkward links, live interaction runs iteratively to expose contradictions between perspectives rather than assuming instant agreement.
 
 ```mermaid
 flowchart TD
@@ -69,11 +69,11 @@ flowchart TD
 
 ## The Three Axes of Problem Complexity
 
-Reading a problem across three dials avoids flattening living reality into one brittle score that invites gaming (**Charles Goodhart**, 1975):
+Reading a problem across three dials avoids flattening living reality into one brittle score that invites gaming:
 
-1. **Structural Size (`N` — The Nouns):** Counts distinct **Parts** and variables inside the boundary plus the depth of stacked legacy solutions (Chapter 4.6.3). **W. Ross Ashby** (1956) proved that a steering group fails when internal variables outstrip its response variety; **Herbert A. Simon** (1962) showed large systems stay manageable only when **nearly decomposable** into modular pieces.
-2. **Relational Coupling (`K` — The Verbs):** Tracks how tightly those nouns wire together and hook into neighbouring bumps. In **Stuart A. Kauffman's** **NK model** (1993), rising couplings (`K`) turn a smooth hill into a rugged landscape packed with local traps. **Charles Perrow** (*Normal Accidents*, 1984) added that **tight coupling** (zero buffer slack) turns minor faults into rapid cascades, amplified by feedback loops and delays (**Donella H. Meadows**, 2008).
-3. **Perspective Divergence (The Human Multiplier):** Complexity jumps whenever participants clash over the boundary, stakes, and real bills (Chapter 4.5.2; **Horst Rittel & Melvin Webber**, 1973; **Ralph D. Stacey**, 1996), read directly through **DEBASE** and **WHO'S R-ARSED**.
+1. **Structural Size (`N` — The Nouns):** Counts distinct **Parts** and variables inside the boundary plus the depth of stacked legacy solutions (Chapter 4.6.3). A steering group fails whenever internal variables outstrip its own response variety, and large systems stay manageable only when **nearly decomposable** into modular pieces.
+2. **Relational Coupling (`K` — The Verbs):** Tracks how tightly those nouns wire together and hook into neighbouring bumps. In **Stuart A. Kauffman's** **NK model** (1993), rising couplings (`K`) turn a smooth hill into a rugged landscape packed with local traps. Tight coupling with zero buffer slack turns minor faults into rapid cascades, amplified by feedback loops and time delays.
+3. **Perspective Divergence (The Human Multiplier):** Complexity jumps whenever participants clash over the boundary, stakes, and real bills (Chapter 4.5.2; **Horst Rittel & Melvin Webber**, 1973; see [Intellectual Foundations](/foundations) for the complexity lineage), read directly through **DEBASE** and **WHO'S R-ARSED**.
 
 | Complexity Profile | Plain-English Shape | Fitting Response |
 | :--- | :--- | :--- |

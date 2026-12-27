@@ -16,7 +16,7 @@ out_of_scope:
   - "Part IV framework vocabulary"
 exit_tests:
   - "Compares domain sciences, systems engineering, and systems thinking across strengths, achievements, and blind spots"
-  - "Cites key thinkers (Haff, Smuts, Ackoff, Bertalanffy, Forrester, Senge, Meadows, Checkland, Ulrich, Jackson) and Plsek's rock-versus-live-bird analogy"
+  - "Cites key thinkers (Haff, Ackoff, Meadows, Jackson) and Plsek's rock-versus-live-bird analogy"
   - "Explains why framing breakdowns around existing institutional walls points towards tool-agnostic problems thinking"
 ---
 
@@ -47,8 +47,8 @@ Then those engineered stacks collided with living societies and ecosystems. Prac
 From the mid-twentieth century onwards, thinkers across biology, engineering, and management built **systems thinking** to pair **reductionist thinking** with **holistic thinking**:
 
 * **Reductionist Thinking (Analysis):** Pulls a complex reality apart into isolated pieces to master *how* each part works. Its blind spot is missing what emerges *between* the parts.
-* **Holistic Thinking (Synthesis):** Coined by **Jan Smuts** (*Holism and Evolution*, 1926) and operationalised by **Russell L. Ackoff** (*Redesigning the Future*, 1974), holistic thinking zooms out to see how parts interact inside a larger whole. Neither replaces the other; we need sharp reductionist craft and honest holistic sight together.
-* **System Dynamics, Soft and Critical Systems:** **Ludwig von Bertalanffy** (*General System Theory*, 1968), **Jay W. Forrester** (*Industrial Dynamics*, 1961), **Peter Senge** (*The Fifth Discipline*, 1990), and **Donella H. Meadows** (*Thinking in Systems*, 2008) traced how **feedback loops** and **time delays** steer whole-system behaviour. **Peter Checkland** (*Systems Thinking, Systems Practice*, 1981), **Werner Ulrich** (*Critical Heuristics of Social Planning*, 1983), and **Michael C. Jackson** (*Critical Systems Thinking and the Management of Complexity*, 2019; *Critical Systems Thinking: A Practitioner's Guide*, 2024) pushed further, shifting inquiry from rigid machines towards messy human situations, boundary critique, and multiple perspectives.
+* **Holistic Thinking (Synthesis):** Operationalised by **Russell L. Ackoff** (*Redesigning the Future*, 1974), holistic thinking zooms out to see how parts interact inside a larger whole. Neither replaces the other; we need sharp reductionist craft and honest holistic sight together.
+* **System Dynamics, Soft and Critical Systems:** **Donella H. Meadows** (*Thinking in Systems*, 2008) traced how **feedback loops** and **time delays** steer whole-system behaviour, building on decades of system dynamics. **Michael C. Jackson** (*Critical Systems Thinking: A Practitioner's Guide*, 2024) pushed the tradition further, shifting inquiry from rigid machines towards messy human situations, boundary critique, and multiple perspectives (see [Intellectual Foundations](/foundations) for the full systems lineage).
 
 ### Throwing a Rock vs. Throwing a Live Bird
 

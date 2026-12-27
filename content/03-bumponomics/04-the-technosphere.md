@@ -31,7 +31,7 @@ Earth-system geologist **Peter Haff** (2013) named this vast, tangled layer of h
 
 <figure class="editorial-figure">
   <img src="/images/technosphere-vs-biosphere.jpg" alt="Editorial balance-scale illustration contrasting the heavier Technosphere pan (Non-biological mass and clutter: buildings, roads, shipping containers, servers, cables, plastic, and paperwork) against the lighter Biosphere pan (Living, self-adapting variety: trees, river, soil roots, and birds)." loading="lazy" />
-  <figcaption><strong>Technosphere vs. Biosphere:</strong> anthropogenic mass now exceeds all living biomass on Earth (<strong>Elhacham et al.</strong>, <em>Nature</em>, 2020), piling up non-biological clutter while crowding out living variety.</figcaption>
+  <figcaption><strong>Technosphere vs. Biosphere:</strong> human-made anthropogenic mass now exceeds all living biomass on Earth, piling up non-biological clutter while crowding out living variety.</figcaption>
 </figure>
 
 The exact same piling-up happens inside our logical **Spaces**. Companies, cities, and households wade through thick stacks of legacy software, overlapping regulations, proprietary gadgets, and service contracts left behind by decades of standalone solutions (Chapter 2.2.4).
@@ -55,13 +55,13 @@ Piling up dead clutter while stripping away living ecosystems is not real richne
 
 ## Today's Solutions Are Tomorrow's Liabilities
 
-Every static fix carries an expiry date. As **Peter Senge** (*The Fifth Discipline*, 1990) noted, *"today's problems come from yesterday's 'solutions.'"* Because thermodynamics never sleeps and conditions never stop moving (leaving stacked strata of old solutions we map in Chapter 4.6.3), yesterday's solutions and engineered systems turn into **tomorrow's liabilities**. They burn continuous **Time, Energy, and Resources** just to stay upright (**Joseph Tainter**, *The Collapse of Complex Societies*, 1988).
+Every static fix carries an expiry date. Today's problems routinely grow out of yesterday's celebrated "solutions." Because thermodynamics never sleeps and conditions never stop moving (leaving stacked strata of old solutions we map in Chapter 4.6.3), yesterday's solutions and engineered systems turn into **tomorrow's liabilities**. They burn continuous **Time, Energy, and Resources** just to stay upright (**Joseph Tainter**, *The Collapse of Complex Societies*, 1988).
 
 Rigid accumulated structures look like progress, yet they act like balls and chains. They force an illusion of certainty onto an uncertain world (**Nassim Nicholas Taleb**, *Antifragile*, 2012). Like wild plants cracking open a concrete car park, living reality pushes relentlessly against artificial walls that block adaptation until the brittle stack gives way.
 
-That exposes a deep truth: **"systems" are human constructs** (**Peter Checkland**, 1981). Nature runs as **living adaptive networks** (**Fritjof Capra**, 1996; examined in Chapter 4.7.1): dynamic patterns that look stable for a moment while constantly growing and reforming far from equilibrium (**Ilya Prigogine & Isabelle Stengers**, 1984).
+That exposes a deep truth: **"systems" are human constructs.** Nature runs as **living adaptive networks** (examined in Chapter 4.7.1): dynamic patterns that look stable for a moment while constantly growing and reforming far from equilibrium.
 
-Because living networks learn through contact with reality and error (**Karl Popper**, 1999), **networks thinking** and **problems thinking** point to a sharper posture: **evolve rather than solve** (**James P. Carse**, 1986). Rigid standalone solutions trap people into defending sunk costs. Evolving living networks adapt together, which is the precondition for shared, durable progress (Chapter 4.3.5).
+Because living networks learn through contact with reality and error, **networks thinking** and **problems thinking** point to a sharper posture: **evolve rather than solve** (**James P. Carse**, 1986; see [Intellectual Foundations](/foundations) for the ecological and complexity lineage). Rigid standalone solutions trap people into defending sunk costs. Evolving living networks adapt together, which is the precondition for shared, durable progress (Chapter 4.3.5).
 
 ---
 
@@ -69,7 +69,7 @@ Because living networks learn through contact with reality and error (**Karl Pop
 
 Wrapping daily life inside an ever-thicker **Technosphere** carries a quieter danger: **we are trading our direct interface with nature for a technology-mediated one.** Every screen, dashboard, and automated buffer pre-filters raw signals from the living world into a programmed feed, narrowing humanity's oldest learning channel.
 
-When that artificial shell severs our felt belonging to Earth (echoing **E.O. Wilson's** *Biophilia*, 1984, and **John Bellamy Foster's** *metabolic rift*, 1999), societies grow psychologically willing to trash their host environment, or daydream about leaving Earth behind. Yet even surviving off-world would first demand mastering closed-loop, regenerative **biosphere collaboration** right here.
+When that artificial shell severs our felt belonging to Earth, societies grow psychologically willing to trash their host environment, or daydream about leaving Earth behind. Yet even surviving off-world would first demand mastering closed-loop, regenerative **biosphere collaboration** right here.
 
 With **Factor 1 — Places** (`Situations`, `Local to Global`, and `The Technosphere`) in place, **[4.3 Participants](./33-participants.md)** opens **Factor 2 — Participants**: the living organisms and organisations who experience, steer, and contest these places.
 

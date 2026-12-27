@@ -12,7 +12,7 @@ out_of_scope:
   - "Macroeconomic growth limits and overshoot (Chapter 2.2.7)"
   - "Part IV framework vocabulary"
 exit_tests:
-  - "Contrasts biodegradable non-human solutions (Dawkins 1982; Odling-Smee, Laland, and Feldman 2003) with stacked, tradable human solutions"
+  - "Contrasts biodegradable non-human solutions with stacked, tradable human solutions"
   - "Grounds mass-market misfits in Scott (1998) and Illich (1973) and rigid solution buffers in Friston (2010)"
   - "Contrasts solution-first innovation (Frank, 2026) with reality-first real problems"
 ---
@@ -32,7 +32,7 @@ By converting almost every human need, relationship, and breakdown into **produc
 
 ## Why the Solution-Driven World Is Uniquely Human
 
-Other species build physical solutions too, just on completely different terms. Beavers engineer dams and canals. Termites construct passively ventilated mounds and fungus farms. Birds weave nests, spiders spin webs, and crows, chimps, and sea otters use tools. Evolutionary biology calls this the **extended phenotype** (**Richard Dawkins**, 1982) and **niche construction** (**Odling-Smee, Laland & Feldman**, 2003).
+Other species build physical solutions too, just on completely different terms. Beavers engineer dams and canals. Termites construct passively ventilated mounds and fungus farms. Birds weave nests, spiders spin webs, and crows, chimps, and sea otters use tools. Evolutionary biology calls this the **extended phenotype** and **niche construction** (see [Intellectual Foundations](/foundations) for the biological lineage).
 
 Yet non-human solutions stay strictly energy-bounded, biodegradable, and tied to immediate survival. When a beaver moves on, the dam rots back into the river.
 

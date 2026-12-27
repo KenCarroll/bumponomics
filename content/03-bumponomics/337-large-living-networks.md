@@ -22,7 +22,7 @@ exit_tests:
 
 Human trust scales naturally to roughly 150 stable relationships (**Robin Dunbar**, 1992). Yet cities, watersheds, supply chains, and health services tie together millions of people who will never shake hands.
 
-To bridge that gap, industrial society built two dominant machines: **centralised bureaucracies** that strip away local truth in pursuit of legibility (**James C. Scott**, 1998), and **attention-monopoly platforms** that monetise outrage instead of real problem transformation. **BUMPONOMICS®** points to a third, living architecture: **Large Living Networks (LLNs)**, nested webs of real participants and problem-bound **Swarms** sensing, corroborating, and transforming shared reality across scales.
+To bridge that gap, industrial society built two dominant machines: **centralised bureaucracies** that strip away local truth in pursuit of legibility (Chapter 2.2.4), and **attention-monopoly platforms** that monetise outrage instead of real problem transformation. **BUMPONOMICS®** points to a third, living architecture: **Large Living Networks (LLNs)**, nested webs of real participants and problem-bound **Swarms** sensing, corroborating, and transforming shared reality across scales.
 
 ---
 
@@ -32,7 +32,7 @@ Every large-scale coordination system faces one blunt test: **can it gather disp
 
 Static hierarchies filter bad news out at every layer until leaders manage spreadsheets instead of lived life. Ad-driven social networks optimise for engagement, pouring petrol on tribal fights while burying **4D** harm.
 
-Standalone **Large Language Models (LLMs)** hit a deeper wall built into information theory itself. When **Claude Shannon** (1948; with **Warren Weaver**, 1949) founded digital information theory, they deliberately left out what a signal is *about* or *for*, measuring only statistical transmission.
+Standalone **Large Language Models (LLMs)** hit a deeper wall built into information theory itself. Classical digital information theory (Chapter 4.3.2) deliberately left out what a signal is *about* or *for*, measuring only statistical transmission.
 
 Biological anthropologist **Terrence Deacon** (*Incomplete Nature*, 2011) maps three nested layers of living information: *structural* (the medium's pattern), *referential* (what the signal points to in physical reality), and *normative* (what it is *for*: survival, function, and value). Bare signal statistics cannot manufacture real-world reference or living stakes. **Standalone LLMs stay trapped inside the digital layer**, running frozen *attention* weights that flatten human testimony into *"synthetic consensus"*.
 
@@ -54,9 +54,9 @@ A **Large Living Network** runs across all three layers, just like the **biosphe
 
 ## How a Large Living Network Works
 
-Across the biosphere, from cellular webs to forest mycorrhizal networks (**Suzanne Simard et al.**, *Nature*, 1997) to human towns, living networks scale without a central brain through three linked mechanisms:
+Across the biosphere, from cellular webs to underground forest mycorrhizal networks (Chapter 2.2.6) to human towns, living networks scale without a central brain through three linked mechanisms:
 
-1. **Stigmergic Coordination Across Living Swarms:** Small, trust-based **Swarms** (Chapter 4.3.4) stay inside Dunbar's human scale (~150) while scaling across millions via **stigmergy**: indirect coordination through visible traces left in a shared environment (**Pierre-Paul Grassé**, 1959; **Francis Heylighen**, 2016). Instead of drowning human bandwidth in endless meetings, each corroborated **4D** signal, **SPARRING** probe, or **OOSAWID** result left on a shared **BUMPSCAPE™** guides the next participant's move without central command.
+1. **Stigmergic Coordination Across Living Swarms:** Small, trust-based **Swarms** (Chapter 4.3.4) stay inside Dunbar's human scale (~150) while scaling across millions via **stigmergy**: indirect coordination through visible traces left in a shared environment (**Francis Heylighen**, 2016; see [Intellectual Foundations](/foundations)). Instead of drowning human bandwidth in endless meetings, each corroborated **4D** signal, **SPARRING** probe, or **OOSAWID** result left on a shared **BUMPSCAPE™** guides the next participant's move without central command.
 2. **Directed Graphs of Progress and Prediction:** Inside a **BUMPSCAPE™** (across Places and Problems) and **Bumpstrata™** (stacked across time), each node (perspective, situation, problem, action, result) acts as the living counterpart to a node inside a neural network, with directed edges carrying real relationships and **TRADE-OFFS**. People trace live causal paths from *who is in play* and *emerging obstacles* to *possible moves* and *predicted outcomes*. Whenever real results deliver a **surprise**, the living graph updates its connections on the spot through **SPARRING**.
 3. **Real-Time Swarm Telemetry and Preserved Dissent:** Through **Participatory Problem Interaction** (Chapter 4.4.5), participants emit lightweight **4D** signals, including sampled outreach and anonymous whistleblower channels so time-poor sufferers are never drowned out by loud factions, while preserving human provenance and minority dissent (**DEBASE**, Chapter 4.3.3).
 
@@ -72,7 +72,7 @@ Across the biosphere, from cellular webs to forest mycorrhizal networks (**Suzan
 Large networks can still rot into echo chambers, cartels, or surveillance traps unless three guardrails hold:
 
 * **Problem-Bound Membership:** Swarms gather around corroborated **4D** breakdowns and dissolve at *negligible gains*, stopping permanent insider cliques from hijacking the network.
-* **Forgiving Reciprocity With Clean Exit:** Grounded in repeated-game dynamics (Chapter 4.3.5), participants cooperate with forgiving tit-for-tat (**Nowak & Sigmund**, 1992) while keeping exit easy whenever a Space turns coercive.
+* **Forgiving Reciprocity With Clean Exit:** Grounded in repeated-game dynamics (Chapter 4.3.5), participants cooperate with forgiving tit-for-tat while keeping exit easy whenever a Space turns coercive.
 * **Human Sovereignty Over Automation:** AI tools can help cluster patterns or scan historical **Bumpstrata™**, yet living humans keep strict sovereignty over **Proof-of-Situation**, values, and final attestations, explored in **[5.2.2 Human Sovereignty in an AI Economy](../04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy.md)**.
 
 With **Large Living Networks** grounded as living **Problem Transformers** across **BUMPSCAPES™** and **Bumpstrata™**, **[4.7.2 AI and Living Networks](./38-bridging-ai-and-large-living-networks.md)** shows how silicon **LLMs** and AI agents plug into living networks without overriding first-hand reality.

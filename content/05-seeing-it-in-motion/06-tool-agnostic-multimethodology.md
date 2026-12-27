@@ -28,7 +28,7 @@ Real breakdowns never obey one neat discipline. A strained regional health servi
 
 ## Why One Method Never Sees the Whole Problem
 
-Across four decades of Action Research, systems scholar **Michael C. Jackson** (*Critical Systems Thinking*, 2019; 2024; 2025) showed why single-method camps fail on complex problems. Drawing on philosopher **Stephen C. Pepper's** *World Hypotheses* (1942), Jackson showed that each major systems tradition captures one real, partial slice of truth.
+Across four decades of Action Research, systems scholar **Michael C. Jackson** (*Critical Systems Thinking*, 2024) showed why single-method camps fail on complex problems. Drawing on philosophical *world hypotheses*, Jackson showed that each major systems tradition captures one real, partial slice of truth (see [Intellectual Foundations](/foundations) for the full systems lineage).
 
 Stretch one methodology to fit every breakdown and you suffer what Jackson calls **"cognitive loss"**. Cram human values and political clashes into rigid engineering specs, and social trust snaps. Stretch an organisational cybernetic model into an open-ended philosophical seminar, and it loses its diagnostic bite.
 
@@ -46,11 +46,11 @@ This mirrors **Jackson's EPIC** cycle (*Explore, Produce, Intervene, Check*) and
 
 | Systemic Perspective | Specialist Methodologies | Role Inside BUMPS® and SPARRING |
 | :--- | :--- | :--- |
-| **Mechanical** | **Systems Engineering**, **Lean Six Sigma (DMAIC)**, **TRIZ** (**Altshuller**, 1946) | Cuts waste, tightens variation, and builds reliable technical workflows for clear or complicated parts of a breakdown. |
-| **Interrelationships** | **System Dynamics** (**Forrester**, 1961), Causal Loop Diagrams | Maps feedback loops, time delays, and side-effects before committing to multi-party **TRADE-OFFS**. |
-| **Organismic** | **Viable System Model** (**Beer**, 1972) | Diagnoses operational viability, information channels, and variety balance inside active **Swarms** and stewardship charters. |
-| **Purposeful** | **Soft Systems Methodology** (**Checkland**, 1981) | Pairs with **DEBASE** when participants clash over what the problem even is, structuring workable accommodation. |
-| **Societal and Emancipatory** | **Critical Systems Heuristics (CSH)** (**Ulrich**, 1983) | Pairs with **WHO'S R-ARSED** to expose hidden boundary judgements, excluded groups, and voiceless affected parties. |
+| **Mechanical** | **Systems Engineering**, **Lean Six Sigma (DMAIC)**, **TRIZ** | Cuts waste, tightens variation, and builds reliable technical workflows for clear or complicated parts of a breakdown. |
+| **Interrelationships** | **System Dynamics**, Causal Loop Diagrams | Maps feedback loops, time delays, and side-effects before committing to multi-party **TRADE-OFFS**. |
+| **Organismic** | **Viable System Model** | Diagnoses operational viability, information channels, and variety balance inside active **Swarms** and stewardship charters. |
+| **Purposeful** | **Soft Systems Methodology** | Pairs with **DEBASE** when participants clash over what the problem even is, structuring workable accommodation. |
+| **Societal and Emancipatory** | **Critical Systems Heuristics (CSH)** | Pairs with **WHO'S R-ARSED** to expose hidden boundary judgements, excluded groups, and voiceless affected parties. |
 
 Look at how that works on **High-Street Deliveries** (Chapter 6.1.1) or **Transforming a Health System** (Chapter 6.4.4). A local **Swarm** can use **Critical Systems Heuristics** to surface missing voices (unpaid family carers or school parents), **Soft Systems** and **DEBASE** to bridge clashing institutional angles, and **System Dynamics** to spot policy delays.
 

@@ -20,7 +20,7 @@ exit_tests:
 
 # <BumpsIcon name="collaborate" :size="28" /> 4.3.4 Ways of Organising
 
-Individual **Agency** (Chapter 4.1.1) and **Sensemaking** (Chapter 4.3.3) rarely stay solo for long. Humans survive, build, and argue in groups (**R.M. MacIver**, *Society: Its Structure and Changes*, 1931). Evolutionary anthropologist **Robin Dunbar** (1992) showed that human brains naturally hold roughly **150 stable, trust-based relationships** (*Dunbar's number*), nested inside tighter circles of close allies.
+Individual **Agency** (Chapter 4.1.1) and **Sensemaking** (Chapter 4.3.3) rarely stay solo for long. Humans survive, build, and argue in groups. Evolutionary anthropologist **Robin Dunbar** (1992) showed that human brains naturally hold roughly **150 stable, trust-based relationships** (*Dunbar's number*), nested inside tighter circles of close allies.
 
 Try coordinating beyond that scale, and societies keep bouncing between two ditches: **rigid central hierarchies** that cannot see dispersed local reality (**Friedrich Hayek**, 1945) and **fragmented markets** where isolated players strip shared commons bare.
 
@@ -30,15 +30,15 @@ Try coordinating beyond that scale, and societies keep bouncing between two ditc
 
 Most managers are trained to see an organisation as a static org chart: fixed boxes, permanent titles, and guarded turf. Once hierarchies harden around yesterday's problem, smart people spend entire careers defending silos long after the real need moved on.
 
-In **BUMPONOMICS®**, **Swarms** are not an org chart. They are an **emergent property of relationships between participants** gathering around live problem attractors (**Craig Reynolds**, *Flocks, Herds, and Schools*, 1987). Seen this way, an organisation's true shape is its **constellation of live problems**: **people come and go, while the problems remain.**
+In **BUMPONOMICS®**, **Swarms** are not an org chart. They are an **emergent property of relationships between participants** gathering around live problem attractors, much like flocks of birds or schools of fish coordinating through local rules rather than a central boss. Seen this way, an organisation's true shape is its **constellation of live problems**: **people come and go, while the problems remain.**
 
-Building on and deliberately inverting cybernetician **Stafford Beer's** *Viable System Model* (**VSM**, 1972; 1979), **BUMPONOMICS®** introduces a **Viable Economic and Environmental Model (VEM)**. Beer's VSM focused on keeping *each individual organisation* viable inside a shifting environment. A **VEM** places long-term viability in the **living host environment and States-of-Beings**.
+Building on and deliberately inverting cybernetician **Stafford Beer's** *Viable System Model* (**VSM**, 1972), **BUMPONOMICS®** introduces a **Viable Economic and Environmental Model (VEM)**. Beer's VSM focused on keeping *each individual organisation* viable inside a shifting environment. A **VEM** places long-term viability in the **living host environment and States-of-Beings**.
 
 Like healthy cells renewing through programmed turnover (*apoptosis*), organisational structures are meant to be finite. Burning energy to prop up a static organisation after its problem has moved fights reality. Swarms form, adapt, and **demise well** so human energy re-forms around live problems. Meanwhile, lasting stewardship charters (grids, water, hospitals) and **durable commercial enterprises** serving persistent, evolving customer problems legitimately endure while carrying real R&D and working-capital risk.
 
 <figure class="editorial-figure">
   <img src="/images/vsm-vs-vem.jpg" alt="Editorial diagram titled From VSM to VEM: Where Viability Belongs comparing Stafford Beer's VSM (1972) on the left (The Organisation spending energy to stay viable inside a Changing Environment) with BUMPONOMICS VEM on the right (Viable Host Environment containing finite swarms that Form, Adapt, and Demise Cleanly)." loading="lazy" />
-  <figcaption><strong>From VSM to VEM:</strong> unlike organisation-centric viability (<strong>Stafford Beer</strong>, 1972), a <strong>Viable Economic / Environmental Model (VEM)</strong> keeps the living host environment viable while organisations form, adapt, and demise well as problems shift.</figcaption>
+  <figcaption><strong>From VSM to VEM:</strong> unlike organisation-centric viability, a <strong>Viable Economic / Environmental Model (VEM)</strong> keeps the living host environment viable while organisations form, adapt, and demise well as problems shift.</figcaption>
 </figure>
 
 Two worker-protection guardrails stop that flexibility from turning into gig-economy insecurity. First, **The 4D Consequence Test (Co-Determined)** audits delayed safety or upkeep harm before retiring a role, protecting people's transitions without handing incumbents permanent vetoes over obsolete roles (**Lindbeck & Snower**, 1988). Second, **Portable Worker Security** anchors income, sick pay, and pensions in portable cooperatives or social-security wrappers so workers stay safe when a Swarm closes.
@@ -71,11 +71,11 @@ To map relational power without cartoon "villains and victims", **BUMPONOMICS®*
 
 ## Coordinating Across Many Centres
 
-Decentralised swarming is not anarchy. It builds on **Robert Axelrod's** repeated-game reciprocity (1984) and **Elinor Ostrom's** Nobel-winning work on *polycentric governance* (many overlapping, semi-independent decision centres rather than one boss or total chaos, 1990).
+Decentralised swarming is not anarchy. It builds on repeated-game reciprocity and **Elinor Ostrom's** Nobel-winning work on *polycentric governance* (many overlapping, semi-independent decision centres rather than one boss or total chaos, 1990; see [Intellectual Foundations](/foundations)).
 
 As live problems shift, participants move deliberately across **Five Ways of Organising (WoO)**: <BumpsIcon name="cooperate" :size="15" /> **Cooperate** (shared goodwill), <BumpsIcon name="coordinate" :size="15" /> **Coordinate** (harmonise schedules and interfaces), <BumpsIcon name="collaborate" :size="15" /> **Collaborate** (joint creation around a shared problem), <BumpsIcon name="coopete" :size="15" /> **Coopete** (shared baseline rules alongside rival services), and <BumpsIcon name="compete" :size="15" /> **Compete** (fair rivalry inside clear limits).
 
-Three safeguards keep overlapping Spaces from stalling: **auditable blocking guardrails** (nested overrides with value-sharing against vetocracy), **graduated legal sanctions** (**Ostrom**, 1990), and **bounded trustees for voiceless parties** (as in Wales's 2015 Act), limited strictly to measurable biophysical thresholds and published trade-off bills.
+Three safeguards keep overlapping Spaces from stalling: **auditable blocking guardrails** (nested overrides with value-sharing against vetocracy), **graduated legal sanctions**, and **bounded trustees for voiceless parties** (as in Wales's Well-being of Future Generations Act), limited strictly to measurable biophysical thresholds and published trade-off bills.
 
 > [!NOTE] <BumpsIcon name="perspective" :size="16" /> From the Field — Organisational Plumbing & Industry Standards Swarms
 > At a major UK broadband and TV operator, disconnected hardware, embedded-software, ISP, TV, and cloud teams had no live telemetry on six million routers, even though satellite TV ran over home WiFi. Amid *WHO'S R-ARSED* data-weaponising and resource hoarding, "organisational plumbing" linked those silos onto an existing cloud pipeline so leaders could finally see reality.

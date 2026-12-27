@@ -10,7 +10,7 @@ out_of_scope:
   - "Detailed accounting or valuation models (handled in Part IV)."
 exit_tests:
   - "Audits five strictly finite resources (human time, cognitive bandwidth, physical materials and capital, net energy / EROI, and living ecosystems) with verifiable economic anchors."
-  - "Confronts the neoclassical substitution counter-argument (Solow, 1974 vs. Georgescu-Roegen, 1971; Daly, 1996) honestly."
+  - "Confronts the neoclassical substitution counter-argument (Georgescu-Roegen, 1971; Daly, 1996) honestly."
   - "Draws explicit What-Not boundaries ruling out treating unpaid care, attention, or ecosystems as free or infinite, bridging into Chapter 3.2.6."
 ---
 
@@ -31,24 +31,24 @@ Strip away the financial layer and look at physical and human reality. Every hou
 | # | Finite Resource | Hard Ceiling | What Drains It Out of Sight |
 | :---: | :--- | :--- | :--- |
 | **1** | <BumpsIcon name="time" :size="16" /> **Human Time** | 24 hours a day, rich or poor. | Broken commutes, red tape, avoidable rework. |
-| **2** | <BumpsIcon name="attention" :size="16" /> **Cognitive Bandwidth & Attention** | Bounded focus & working memory (**Mullainathan & Shafir**, 2013). | Chronic money stress, fatigue, outrage feeds. |
-| **3** | <BumpsIcon name="resources" :size="16" /> **Physical Materials & Capital** | Finite ores, land, tools, and infrastructure (**Georgescu-Roegen**, 1971). | Disposable churn, planned obsolescence, unrecycled waste. |
-| **4** | <BumpsIcon name="energy" :size="16" /> **Net Energy (EROI)** | Usable surplus left after extraction (**Hall**, 2017). | Falling net yields & heavy grid-rebuild costs. |
-| **5** | <BumpsIcon name="environment" :size="16" /> **Living Ecosystems & Planetary Boundaries** | Nine Earth-system ceilings (**Rockström et al.**, 2009; **Raworth**, 2017). | Climate change, freshwater loss, nutrient runoff, biodiversity collapse. |
+| **2** | <BumpsIcon name="attention" :size="16" /> **Cognitive Bandwidth & Attention** | Bounded focus & working memory. | Chronic money stress, fatigue, outrage feeds. |
+| **3** | <BumpsIcon name="resources" :size="16" /> **Physical Materials & Capital** | Finite ores, land, tools, and infrastructure. | Disposable churn, planned obsolescence, unrecycled waste. |
+| **4** | <BumpsIcon name="energy" :size="16" /> **Net Energy (EROI)** | Usable surplus left after extraction. | Falling net yields & heavy grid-rebuild costs. |
+| **5** | <BumpsIcon name="environment" :size="16" /> **Living Ecosystems & Planetary Boundaries** | Nine Earth-system ceilings. | Climate change, freshwater loss, nutrient runoff, biodiversity collapse. |
 
 Look at how easily each ceiling gets crossed while money ledgers still look healthy.
 
-**Human time** and **cognitive bandwidth** are hard personal ceilings. Hours burned in gridlock or pointless admin are stolen straight from family, health, and craft, even when the industries profiting from that delay book it as revenue. Meanwhile, chronic financial stress and constant noise measurably shrink working memory and clear judgement (**Mullainathan & Shafir**, *Scarcity*, 2013; Chapter 1.1).
+**Human time** and **cognitive bandwidth** are hard personal ceilings. Hours burned in gridlock or pointless admin are stolen straight from family, health, and craft, even when the industries profiting from that delay book it as revenue. Meanwhile, chronic financial stress and constant noise measurably shrink working memory and clear judgement (Chapter 1.1).
 
 **Physical materials** and **net energy** set the hard industrial floor. Every manufactured tool, cable, or building draws down finite physical stocks and obeys the laws of entropy (**Nicholas Georgescu-Roegen**, *The Entropy Law and the Economic Process*, 1971). Systems ecologist **Charles A. S. Hall** (*Energy Return on Investment*, 2017) showed that gross energy numbers mislead us: what actually powers civilisation is *net energy*, the surplus left after paying the physical cost of mining, refining, and building power grids.
 
-**Living ecosystems and planetary boundaries** sit underneath all four. **Johan Rockström and the Stockholm Resilience Centre** (2009; updated **Richardson et al.**, 2023) mapped nine hard Earth-system ceilings — climate stability, freshwater cycles, land use, biodiversity, nutrient loading, oceans, air, ozone, and chemical pollution — the exact ecological ceiling **Kate Raworth** (*Doughnut Economics*, 2017) placed around human prosperity (Chapter 1.3). No factory can manufacture a living river basin or a stable climate once it tips.
+**Living ecosystems and planetary boundaries** sit underneath all four. Researchers at the Stockholm Resilience Centre (**Richardson et al.**, 2023) mapped nine hard Earth-system ceilings — climate stability, freshwater cycles, land use, biodiversity, nutrient loading, oceans, air, ozone, and chemical pollution — the exact ecological ceiling **Kate Raworth** (*Doughnut Economics*, 2017) placed around human prosperity (Chapter 1.3). No factory can manufacture a living river basin or a stable climate once it tips.
 
 ---
 
 ## Testing the Substitution Argument
 
-A traditional growth economist will jump straight in here: *scarcity is never fixed; when something runs short, prices rise and human ingenuity invents a substitute, replacing whale oil with kerosene and copper wire with fibre optics* (**Robert Solow**, 1974).
+A traditional growth economist will jump straight in here: *scarcity is never fixed; when something runs short, prices rise and human ingenuity invents a substitute, replacing whale oil with kerosene and copper wire with fibre optics* (see [Intellectual Foundations](/foundations) for the neoclassical debate).
 
 Substitution works brilliantly for many industrial components. I spent decades in telecoms watching fibre and silicon replace bulky hardware.
 

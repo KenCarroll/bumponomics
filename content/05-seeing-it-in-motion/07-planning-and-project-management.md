@@ -37,7 +37,7 @@ Studying thousands of megaprojects, **Bent Flyvbjerg and Dan Gardner** (*How Big
 
 ## Where Project Management Fits Inside SPARRING
 
-Once a problem is corroborated and an intervention is chosen, disciplined project management earns its keep. As **Dave Snowden and Mary E. Boone** (*Cynefin*, 2007) stressed, clear and complicated builds (a bridge, a clinic booking upgrade, a supply changeover) need real schedules, milestones, and technical sequencing.
+Once a problem is corroborated and an intervention is chosen, disciplined project management earns its keep. As the **Cynefin** framework (Chapter 4.5.1) stresses, clear and complicated builds (a bridge, a clinic booking upgrade, a supply changeover) need real schedules, milestones, and technical sequencing.
 
 Inside **BUMPONOMICS®**, planning and delivery methods work as **downstream execution engines** hosted inside a live **SPARRING** loop:
 
@@ -45,7 +45,7 @@ Inside **BUMPONOMICS®**, planning and delivery methods work as **downstream exe
 | :--- | :--- | :--- |
 | **Annual Plans and Budgets** | Allocate finite capital and set resource ceilings across departments. | Anchored to corroborated **BUMPSCAPES™** and honest **TRADE-OFFS**, keeping review gates open when reality shifts. |
 | **Waterfall and Critical Path** | Sequence complex engineering, regulatory, and safety-critical dependencies reliably. | Execute verified technical **Actions** once the problem is understood, feeding field anomalies straight back into **SPARRING**. |
-| **Agile** (**Beck et al.**, 2001) and **Scrum** (**Schwaber & Sutherland**, 1995) | Deliver iterative software and product increments in short feedback cycles. | Tie every sprint item to corroborated **4D** strain and real **OOSAWID** results instead of unverified feature lists. |
+| **Agile** and **Scrum** | Deliver iterative software and product increments in short feedback cycles. | Tie every sprint item to corroborated **4D** strain and real **OOSAWID** results instead of unverified feature lists. |
 | **Project Dashboards and Trackers** | Give distributed teams shared visibility over tasks, handoffs, and deadlines. | Track delivery alongside live problem signals so green milestones never hide worsening **Results**. |
 
 That split protects both sides. Project managers stop taking the blame for running tight projects that solved the wrong problem, while **SPARRING** gains solid execution muscle whenever a real build is needed.
@@ -58,8 +58,8 @@ Even sharp project plans fail when the software built to coordinate delivery sil
 
 When workplace culture punishes uncertainty or plan changes, workers retreat into **defensive compliance**: typing the minimum mandatory entries into dashboards while burying early anomalies and design flaws. Small snags then pile up silently into costly delays and structural failures.
 
-Pairing falsifiable **SPARRING** with **psychological safety** (**Amy Edmondson**, 1999) breaks that silence. As Papadonikolaki and Morgan (2026) stress in safety-critical work, psychological safety means **interpersonal safety** to challenge assumptions and flag emerging problems early. It backs up formal verification, safety checks, and accountability rather than replacing them.
+Pairing falsifiable **SPARRING** with **psychological safety** (**Amy Edmondson**, 1999) breaks that silence. As **Papadonikolaki and Morgan** stress in safety-critical work, psychological safety means **interpersonal safety** to challenge assumptions and flag emerging problems early. It backs up formal verification, safety checks, and accountability rather than replacing them.
 
-That echoes **Forgiving Reciprocity With Bounds** (Chapter 4.3.5). Inside a healthy company, flagging that a plan no longer fits reality falsifies a bad assumption early (**Karl Popper**, 1959). When governance gates pair that honesty with real authority to pause or pivot, teams correct course early or stop at *negligible gains* instead of running months of sunk-cost theatre.
+That echoes **Forgiving Reciprocity With Bounds** (Chapter 4.3.5). Inside a healthy company, flagging that a plan no longer fits reality falsifies a bad assumption early (see [Intellectual Foundations](/foundations)). When governance gates pair that honesty with real authority to pause or pivot, teams correct course early or stop at *negligible gains* instead of running months of sunk-cost theatre.
 
 Stepping out of company delivery into public geography and civic institutions opens the Macro layer, starting with **[6.4.1 Local Government](./use-cases/08-local-government.md)**.

@@ -14,7 +14,7 @@ out_of_scope:
   - "Viable Economic Model design brief (Chapter 3.3.6)"
   - "Part IV framework vocabulary or formal living-network architecture (Chapter 4.7.1)"
 exit_tests:
-  - "Traces how network science (Euler, Watts & Strogatz, Barabási & Albert), complexity science (Holland, Kauffman, Mitchell), and networked governance (Castells, Ostrom, Christakis & Fowler) reshaped how we work with open networks"
+  - "Traces how network science (Barabási & Albert), complexity science (Holland), and networked governance (Castells, Ostrom) reshaped how we work with open networks"
   - "Contrasts walled-off systems thinking against open networks thinking across boundaries, steering mechanisms, and failure modes"
   - "Explains why pure networks thinking still stalls as abstract graph mapping unless anchored to concrete, lived problems"
 ---
@@ -33,9 +33,9 @@ Over the past century, and accelerating fast since the 1990s, a distinct body of
 
 Instead of designing a machine from one master blueprint, networks thinking draws on three converging traditions:
 
-* **Graph Theory and Network Science:** Starting from **Leonhard Euler's** *Seven Bridges of Königsberg* (1736) and **Paul Erdős and Alfréd Rényi's** random graphs (1959), modern network scientists (**Duncan J. Watts and Steven H. Strogatz**, *Nature*, 1998; **Albert-László Barabási and Réka Albert**, *Science*, 1999) uncovered universal laws governing clustering, bridges, percolation thresholds, and cascading failure across biological, social, and technical webs.
-* **Complexity Science and Complex Adaptive Systems:** Researchers around the Santa Fe Institute, including **John H. Holland** (*Hidden Order*, 1995), **Stuart Kauffman** (*At Home in the Universe*, 1995), **W. Brian Arthur** (1994), and **Melanie Mitchell** (*Complexity*, 2009), showed how millions of autonomous agents following simple local rules generate **self-organisation**, adaptation, and sudden **phase transitions** without any central controller.
-* **Networked Society and Polycentric Governance:** Sociologist **Manuel Castells** (*The Rise of the Network Society*, 1996) mapped how digital networks reorganised global power and production. **Nicholas Christakis and James Fowler** (*Connected*, 2009) showed how health, habits, and trust spread three degrees across social ties. And Nobel laureate **Elinor Ostrom** (*Governing the Commons*, 1990) proved that overlapping, polycentric community networks govern shared resources far more reliably than rigid central ministries.
+* **Graph Theory and Network Science:** From eighteenth-century bridge puzzles to modern empirical network science (**Albert-László Barabási and Réka Albert**, *Science*, 1999), researchers uncovered universal laws governing clustering, bridges, percolation thresholds, and cascading failure across biological, social, and technical webs.
+* **Complexity Science and Complex Adaptive Systems:** Researchers around the Santa Fe Institute, led by **John H. Holland** (*Hidden Order*, 1995), showed how millions of autonomous agents following simple local rules generate **self-organisation**, adaptation, and sudden **phase transitions** without any central controller.
+* **Networked Society and Polycentric Governance:** **Manuel Castells** (*The Rise of the Network Society*, 1996) mapped how digital networks reorganised global power and production, while Nobel laureate **Elinor Ostrom** (*Governing the Commons*, 1990) proved that overlapping, polycentric community networks govern shared resources far more reliably than rigid central ministries (see [Intellectual Foundations](/foundations) for the broader network-science literature).
 
 ---
 
@@ -57,7 +57,7 @@ Putting the two lenses side by side shows why well-intentioned institutional ref
 
 **Networks thinking** is a massive leap past rigid, command-and-control planning. It explains why small local shifts can trigger rapid societal tipping points, why diversity and distributed paths beat fragile monocultures, and why **cultivating conditions** outperforms writing thicker rulebooks.
 
-Yet pure networks thinking hits a hard limit of its own: **a network map has no built-in compass.** Graphs do not care. Knowing how nodes and edges connect does not tell you *which* connections are healthy, *who* is bearing hidden harm, or *which* breakdowns urgently need attention today.
+Yet pure networks thinking hits a hard limit of its own: **a network map has no built-in compass.** Graphs do not care. Knowing how nodes and edges connect does not tell you *which* connections are healthy, *who* is bearing hidden harm, or *which* breakdowns urgently need attention today. You can map a whole city's transit, power, or social web and still have no grounded rule for deciding what deserves action first.
 
 Without anchoring directly to the **real, lived problems** pushing people and ecosystems to adapt, network science can easily remain an elegant academic graph exercise. Even more urgently, mapping how an interconnected world behaves still leaves one practical question open: **how do you actually steer and stay viable inside it?**
 
