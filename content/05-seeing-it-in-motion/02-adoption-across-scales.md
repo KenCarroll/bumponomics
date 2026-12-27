@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "5.1.2 Adoption Across Scales"
+title: "4.9.1 Adoption Across Scales"
 objective: "Explain how BUMPONOMICS® adoption compounds across Micro, Meso, and Macro scales and clarify when informal use suffices versus the optional BUMPS Platform."
 introduces: []
 out_of_scope:
@@ -12,7 +12,7 @@ exit_tests:
   - "Explicitly grounds anti-lock-in governance in portable open exports and frictionless user exit rather than self-audit pledges alone"
 ---
 
-# 5.1.2 Adoption Across Scales
+# 4.9.1 Adoption Across Scales
 
 Real economic change does not wait for a global treaty. Better ideas alone rarely break entrenched network lock-in (**W. Brian Arthur**, *Increasing Returns and Path Dependence in the Economy*, 1994). Like **Dave Snowden & The Cynefin Company's** *Vector Theory of Change*, **BUMPONOMICS®** skips rigid end-state blueprints. It starts right where you stand: the moment a person, firm, or town stops funding a broken loop, tests small falsifiable moves, and lets proven results compound across scales.
 
@@ -66,4 +66,4 @@ Anyone can use the **BUMPONOMICS®** lens and method independently (in a househo
 | **Meso (Teams, Businesses, Worker Groups)** | Clear framing for Compasses, problem constellations, and internal alignment. | Built for when multiple perspectives, evidence trails, multi-party TRADE-OFFS, and Reviews outgrow spreadsheets. |
 | **Macro (Cities, Watersheds, Coalitions)** | Useful for local listening sessions, boundary critique, and Human-Only Sanctuaries. | Built for privacy-preserving **BUMPSCAPES™**, corroborated Proof-of-Problem at scale, and quarantined AI clustering with human-only attestations. |
 
-Next, we walk through concrete applications across **Micro**, **Meso**, and **Macro** scales, starting at the personal layer in **[5.2.1 Personal Life](./use-cases/01-personal-life.md)** (or browse all ten arenas at a glance in **[Applications Across Scales](./03-common-use-cases.md)**).
+Adoption across scales only works when specialists from incompatible fields can actually talk to one another without drowning in jargon. **[4.9.2 A Shared Language Across Domains](./04-a-shared-language-across-domains.md)** shows how **BUMPS®** provides that shared border syntax.

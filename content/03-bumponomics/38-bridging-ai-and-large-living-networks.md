@@ -9,7 +9,7 @@ introduces:
   - "LLMs Inside LLNs"
 out_of_scope:
   - "Internal mechanics of Large Living Networks and stigmergic Swarm scaling, covered in Chapter 4.7.1."
-  - "Broader societal transition choices for AI governance, covered in Chapter 5.2.2."
+  - "Broader societal transition choices for AI governance, covered in Human Sovereignty in an AI Economy (Conclusion)."
 exit_tests:
   - "Contrasts LLMs as second-hand Statistical Intelligence trained on past human works against LLNs sensing full-bandwidth biosphere and geosphere reality first-hand."
   - "Defines both directions of the asymmetric bridge: archive speed and bounded LUMPS execution from AI to the LLN, paired with fresh corroborated 4D reality and Compass guardrails from the LLN to AI."

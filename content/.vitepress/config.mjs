@@ -195,7 +195,18 @@ function buildBookSidebar(contentRoot) {
             d('03-bumponomics/38-bridging-ai-and-large-living-networks')
           ]
         },
-        d('03-bumponomics/37-decision-making')
+        d('03-bumponomics/37-decision-making'),
+        {
+          text: '4.9 Integration and Compatibility',
+          collapsed: false,
+          items: [
+            d('05-seeing-it-in-motion/02-adoption-across-scales'),
+            d('05-seeing-it-in-motion/04-a-shared-language-across-domains'),
+            d('05-seeing-it-in-motion/06-tool-agnostic-multimethodology'),
+            d('04-possible-directions-and-transition/413-generalised-policy-principles'),
+            d('04-possible-directions-and-transition/414-integrating-with-existing-economic-systems')
+          ]
+        }
       ]
     },
     {
@@ -203,70 +214,38 @@ function buildBookSidebar(contentRoot) {
       link: '/05-seeing-it-in-motion/00-part-5-summary',
       collapsed: false,
       items: [
+        d('05-seeing-it-in-motion/use-cases/01-personal-life'),
+        d('05-seeing-it-in-motion/use-cases/02-family'),
+        d('05-seeing-it-in-motion/use-cases/03-career-progression'),
+        d('05-seeing-it-in-motion/use-cases/04-teams'),
+        d('05-seeing-it-in-motion/use-cases/05-small-business'),
+        d('05-seeing-it-in-motion/use-cases/06-corporations'),
+        d('05-seeing-it-in-motion/use-cases/07-industries-and-sectors'),
+        d('05-seeing-it-in-motion/use-cases/08-local-government'),
+        d('05-seeing-it-in-motion/use-cases/09-national-governments'),
+        d('05-seeing-it-in-motion/use-cases/10-international-relations'),
         {
-          text: '5.1 Seeing It in Motion',
+          text: '5.11 Worked Examples',
           collapsed: false,
           items: [
             d('05-seeing-it-in-motion/01-a-worked-example-end-to-end'),
-            d('05-seeing-it-in-motion/02-adoption-across-scales')
-          ]
-        },
-        {
-          text: '5.2 Micro Applications',
-          collapsed: false,
-          items: [
-            d('05-seeing-it-in-motion/use-cases/01-personal-life'),
-            d('05-seeing-it-in-motion/use-cases/02-family'),
-            d('05-seeing-it-in-motion/use-cases/03-career-progression')
-          ]
-        },
-        {
-          text: '5.3 Meso Applications',
-          collapsed: false,
-          items: [
-            d('05-seeing-it-in-motion/use-cases/04-teams'),
-            d('05-seeing-it-in-motion/use-cases/05-small-business'),
-            d('05-seeing-it-in-motion/use-cases/06-corporations'),
-            d('05-seeing-it-in-motion/use-cases/07-industries-and-sectors'),
-            d('05-seeing-it-in-motion/07-planning-and-project-management')
-          ]
-        },
-        {
-          text: '5.4 Macro Applications',
-          collapsed: false,
-          items: [
-            d('05-seeing-it-in-motion/use-cases/08-local-government'),
-            d('05-seeing-it-in-motion/use-cases/09-national-governments'),
-            d('05-seeing-it-in-motion/use-cases/10-international-relations'),
+            d('05-seeing-it-in-motion/07-planning-and-project-management'),
             d('05-seeing-it-in-motion/05-transforming-a-health-system')
-          ]
-        },
-        {
-          text: '5.5 Cross-Scale Deployment',
-          collapsed: false,
-          items: [
-            d('05-seeing-it-in-motion/04-a-shared-language-across-domains'),
-            d('05-seeing-it-in-motion/06-tool-agnostic-multimethodology'),
-            d('04-possible-directions-and-transition/413-generalised-policy-principles'),
-            d('04-possible-directions-and-transition/414-integrating-with-existing-economic-systems')
-          ]
-        },
-        {
-          text: "5.6 The Author's Compass",
-          link: '/04-possible-directions-and-transition/42-the-authors-compass',
-          collapsed: false,
-          items: [
-            d('04-possible-directions-and-transition/02-give-over-gdp-and-progress-traps'),
-            d('04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy'),
-            d('04-possible-directions-and-transition/04-the-balance-sheet-and-future-horizons'),
-            d('04-possible-directions-and-transition/05-societal-implications-pestel')
           ]
         }
       ]
     },
     {
       text: 'Conclusion',
-      link: '/conclusion'
+      link: '/conclusion',
+      collapsed: false,
+      items: [
+        d('04-possible-directions-and-transition/42-the-authors-compass'),
+        d('04-possible-directions-and-transition/02-give-over-gdp-and-progress-traps'),
+        d('04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy'),
+        d('04-possible-directions-and-transition/04-the-balance-sheet-and-future-horizons'),
+        d('04-possible-directions-and-transition/05-societal-implications-pestel')
+      ]
     },
     {
       text: 'Next Steps',

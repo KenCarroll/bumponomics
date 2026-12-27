@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "5.3.3 Corporations"
+title: "5.6 Large Businesses"
 objective: "Explain how large enterprises close boardroom-to-frontline sensory distance through Bumpstrata™ audits, draining artificial Problem Moats, and Continuous Transformation."
 introduces: []
 out_of_scope:
@@ -11,9 +11,9 @@ exit_tests:
   - "Connects problem-based organising to resilience by nature (Ashby), Micro/Meso/Macro agility, Continuous Transformation over big-bang restructures (Kotter), Failure Demand (Seddon), and eliminating pointless busywork (Graeber)"
 ---
 
-<BumpsIcon name="bumpstrata" eyebrow="Part V · Meso Applications" />
+<BumpsIcon name="bumpstrata" eyebrow="Part V · Practical Applications" />
 
-# <BumpsIcon name="bumpstrata" :size="28" /> 5.3.3 Corporations
+# <BumpsIcon name="bumpstrata" :size="28" /> 5.6 Large Businesses
 
 Once a company scales past a few hundred people across business units and borders, **sensory distance** takes over. Boardroom dashboards show smooth quarterly averages while frontline staff, customers, and suppliers wrestle every day with buried **Bumpstrata™**, siloed incentives, and costly metric theatre.
 
@@ -45,4 +45,4 @@ Organising around live problems instead of frozen org charts reshapes corporate 
 
 **Meaningful work crowds out admin busywork.** Tying every role to corroborated **UnTransformed Meaningful Problems** (the **4D Consequence Test**, Chapter 4.3.4) strips out what anthropologist **David Graeber** (*Bullshit Jobs*, 2018) diagnosed as hollow internal status theatre. Good people get their weeks back for work that actually counts, and boards finally see real **OOSAWID** results from the floor instead of polished slide decks that hide operational decay.
 
-Yet many of a corporation's hardest operational and strategic breakdowns sit outside its own gates, running straight across whole value chains in **[5.3.4 Industries and Sectors](./07-industries-and-sectors.md)**.
+Yet many of a corporation's hardest operational and strategic breakdowns sit outside its own gates, running straight across whole value chains in **[5.7 Industries and Sectors](./07-industries-and-sectors.md)**.

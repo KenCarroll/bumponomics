@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "5.6.1 GIVE Over GDP"
+title: "GIVE Over GDP"
 objective: "Present GIVE (Gross Increased Variety of Environment) as a distributed viability check across Micro, Meso, and Macro scales that respects hard biophysical caps and catches progress traps before lock-in."
 introduces:
   - "GIVE Viability Guardrails"
@@ -14,9 +14,9 @@ exit_tests:
   - "Shows how early +GIVE reviews intercept Ronald Wright's progress-trap cycle at Discomfort or Disadvantage before irreversible lock-in."
 ---
 
-<BumpsIcon name="give" eyebrow="Part V · +GIVE Viability" />
+<BumpsIcon name="give" eyebrow="Conclusion · The Author's Compass" />
 
-# <BumpsIcon name="give" :size="28" /> 5.6.1 GIVE Over GDP
+# <BumpsIcon name="give" :size="28" /> GIVE Over GDP
 
 In 1934, standing before the U.S. Congress during the Great Depression, economist **Simon Kuznets** (*National Income, 1929–1932*) delivered the blueprint for modern national income accounting. He issued a blunt warning on the spot: *"the welfare of a nation can scarcely be inferred from a measurement of national income."*
 
@@ -61,7 +61,7 @@ flowchart TD
 
 History is littered with them. Monoculture farming lifts yields for a decade while stripping topsoil. Debt-fuelled housing booms inflate paper wealth while pricing out the next generation. Cost-cutting boosts quarterly margins while hollowing out trust.
 
-Pairing local **Compasses** with multi-party **TRADE-OFFS** and **+GIVE** reviews lets a self-improving economy catch `-GIVE` contractions at *Discomfort* or *Disadvantage*, while people still have the energy to turn the wheel. Next, **[5.6.2 Human Sovereignty in an AI Economy](./03-human-sovereignty-in-an-ai-economy.md)** looks at how to guard human judgement inside an automated world.
+Pairing local **Compasses** with multi-party **TRADE-OFFS** and **+GIVE** reviews lets a self-improving economy catch `-GIVE` contractions at *Discomfort* or *Disadvantage*, while people still have the energy to turn the wheel. Next, **[Human Sovereignty in an AI Economy](./03-human-sovereignty-in-an-ai-economy.md)** looks at how to guard human judgement inside an automated world.
 
 <ShareableQuote
   label="GIVE (+GIVE / -GIVE)"

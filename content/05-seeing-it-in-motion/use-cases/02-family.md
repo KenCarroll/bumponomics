@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "5.2.2 Family"
+title: "5.2 Family"
 objective: "Demonstrate how households use DEBASE, explicit multi-input TRADE-OFFS, and reversible SPARRING to surface invisible unpaid care and reduce chronic family resentment."
 introduces: []
 out_of_scope:
@@ -11,9 +11,9 @@ exit_tests:
   - "Walks through an illustrative dual-income household scenario counting Time, Attention, Energy, and Fairness alongside money in a reversible two-week adjustment"
 ---
 
-<BumpsIcon name="social" eyebrow="Part V · Micro Applications" />
+<BumpsIcon name="social" eyebrow="Part V · Practical Applications" />
 
-# <BumpsIcon name="social" :size="28" /> 5.2.2 Family
+# <BumpsIcon name="social" :size="28" /> 5.2 Family
 
 A household is a living multi-generational economy. Under one roof, it balances housing, bills, childcare, eldercare, school runs, and rest across people at completely different stages of life (Chapter 4.3.1). National accounts leave out almost all unpaid family care, yet every household knows that unpaid care, scheduling, and emotional steadiness are what keep daily life standing.
 
@@ -43,4 +43,4 @@ Within two weeks, silent resentment drops and sleep recovers. Both partners can 
 
 Yet the ledger also exposes a hard boundary. Once an ageing parent's dementia or medical needs grow past what a working family can carry safely, no kitchen-table tweak can replace dependable local care services. Naming that wall honestly stops the family from blaming itself for a wider **Meso** and **Macro** care breakdown.
 
-Right beside home life, most adults spend a huge share of their finite energy navigating work and livelihood. We look at that next in **[5.2.3 Career Progression](./03-career-progression.md)**.
+Right beside home life, most adults spend a huge share of their finite energy navigating work and livelihood. We look at that next in **[5.3 Career Progression](./03-career-progression.md)**.

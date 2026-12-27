@@ -9,7 +9,7 @@ introduces:
   - "Stigmergic Coordination"
 out_of_scope:
   - "Two-way operational bridging between silicon LLMs and Large Living Networks, covered in Chapter 4.7.2."
-  - "Strategic governance and economic policy for human sovereignty in an AI economy, covered in Chapter 5.6.2."
+  - "Strategic governance and economic policy for human sovereignty in an AI economy, covered in Human Sovereignty in an AI Economy (Conclusion)."
 exit_tests:
   - "Explains why standalone LLMs stay confined to structural signal patterns while Large Living Networks unite structural, referential, and normative living information."
   - "Details the three scaling mechanisms: stigmergic coordination across Swarms, directed graphs of progress and prediction, and real-time swarm telemetry with preserved dissent."
@@ -73,6 +73,6 @@ Large networks can still rot into echo chambers, cartels, or surveillance traps 
 
 * **Problem-Bound Membership:** Swarms gather around corroborated **4D** breakdowns and dissolve at *negligible gains*, stopping permanent insider cliques from hijacking the network.
 * **Forgiving Reciprocity With Clean Exit:** Grounded in repeated-game dynamics (Chapter 4.3.5), participants cooperate with forgiving tit-for-tat while keeping exit easy whenever a Space turns coercive.
-* **Human Sovereignty Over Automation:** AI tools can help cluster patterns or scan historical **Bumpstrata™**, yet living humans keep strict sovereignty over **Proof-of-Situation**, values, and final attestations, explored in **[5.6.2 Human Sovereignty in an AI Economy](../04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy.md)**.
+* **Human Sovereignty Over Automation:** AI tools can help cluster patterns or scan historical **Bumpstrata™**, yet living humans keep strict sovereignty over **Proof-of-Situation**, values, and final attestations, explored in **[Human Sovereignty in an AI Economy](../04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy.md)**.
 
 With **Large Living Networks** grounded as living **Problem Transformers** across **BUMPSCAPES™** and **Bumpstrata™**, **[4.7.2 AI and Living Networks](./38-bridging-ai-and-large-living-networks.md)** shows how silicon **LLMs** and AI agents plug into living networks without overriding first-hand reality.

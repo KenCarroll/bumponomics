@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "5.2.1 Personal Life"
+title: "5.1 Personal Life"
 objective: "Show how individuals apply 4Ds, a personal Compass, lightweight SPARRING, and full TRADE-OFFS to everyday decisions without software or self-help coaching."
 introduces: []
 out_of_scope:
@@ -11,9 +11,9 @@ exit_tests:
   - "Shows how a personal Compass and five-input TRADE-OFFS (Time, Resources, Attention, Direction, Energy) prevent symptom-patching purchases from draining long-term State-of-Being"
 ---
 
-<BumpsIcon name="participant" eyebrow="Part V · Micro Applications" />
+<BumpsIcon name="participant" eyebrow="Part V · Practical Applications" />
 
-# <BumpsIcon name="participant" :size="28" /> 5.2.1 Personal Life
+# <BumpsIcon name="participant" :size="28" /> 5.1 Personal Life
 
 Modern consumer economies pull individual attention nonstop towards manufactured wants, status anxiety, and quick-fix subscriptions. Meanwhile, real personal strain piles up across housing, living costs, health, sleep, and loneliness (Chapter 1.1).
 
@@ -45,4 +45,4 @@ Notice how different that feels from self-help slogans. Nobody lectured her abou
 
 There is an honest boundary here too. Not every individual holds enough financial margin to move house or escape a harsh rental market on their own. When personal **LUMPS** slam into structural walls like regional housing scarcity or unaffordable childcare, individual clarity never pretends willpower fixes macro dysfunction. Instead, it marks the exact line where personal action ends and collective **Meso** or **Macro** action begins.
 
-Personal choices rarely stay solo for long. Most collide straight into partners, children, and ageing parents, which we look at next in **[5.2.2 Family](./02-family.md)**.
+Personal choices rarely stay solo for long. Most collide straight into partners, children, and ageing parents, which we look at next in **[5.2 Family](./02-family.md)**.

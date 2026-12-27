@@ -1,19 +1,19 @@
 ---
 layout: doc
-title: "5.4.2 National Government"
+title: "5.9 National Governments"
 objective: "Demonstrate how national governments shift from Goodharted targets and siloed budgets to OOSAWID policy audits, redrawn accounting boundaries, sunset clauses, and open public telemetry."
 introduces: []
 out_of_scope:
   - "Micromanaging local street-level delivery or partisan campaign messaging"
-  - "Cross-border multilateral diplomacy covered in Chapter 5.4.3"
+  - "Cross-border multilateral diplomacy covered in Chapter 5.10"
 exit_tests:
   - "Connects OOSAWID audits with automatic sunset clauses (citing Buchanan & Tullock, 1962), multi-party TRADE-OFFS / +GIVE accounting boundaries, and continuous public telemetry on an open Marketplace of Problems"
   - "Walks through an illustrative national Wrong-Pocket Problem linking cold housing to winter hospital admissions via a reversible two-winter Shared-Savings Fund across three pilot regions"
 ---
 
-<BumpsIcon name="give" eyebrow="Part V · Macro Applications" />
+<BumpsIcon name="give" eyebrow="Part V · Practical Applications" />
 
-# <BumpsIcon name="give" :size="28" /> 5.4.2 National Government
+# <BumpsIcon name="give" :size="28" /> 5.9 National Governments
 
 National governments set the overarching accounting rules, tax incentives, legal boundaries, and public infrastructure that shape every enterprise and household beneath them. Yet national policy routinely falls into **Goodhart's Law** (1975) — chasing headline GDP volume or short electoral targets while healthcare backlogs, housing strain, and ecological depletion compound underneath.
 
@@ -43,7 +43,7 @@ Instead of committing billions upfront, parliament authorises a capped, reversib
 
 Verified reductions in winter respiratory admissions credit a pre-agreed share of hospital savings straight back into municipal housing funds inside the exact same electoral cycle. After two winters, **OOSAWID** audits confirm lower emergency admissions and warmer, healthier households (**+GIVE**), allowing the cross-budget accounting rule to scale nationally while keeping street-level execution local.
 
-Finally, the largest pressures of our century — climate, trade, oceans, AI governance, and conflict — cross national borders entirely, bringing us to **[5.4.3 International Relations](./10-international-relations.md)**.
+Finally, the largest pressures of our century — climate, trade, oceans, AI governance, and conflict — cross national borders entirely, bringing us to **[5.10 International Relations](./10-international-relations.md)**.
 
 > [!IMPORTANT] Key Points
 > - National governments achieve far more by fixing distorted accounting boundaries and perverse incentives than by micromanaging local delivery.

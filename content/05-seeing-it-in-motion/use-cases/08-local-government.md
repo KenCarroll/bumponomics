@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "5.4.1 Local Government"
+title: "5.8 Local Government"
 objective: "Show how municipalities and regional authorities apply place-based BUMPSCAPES™, reversible civic SPARRING pilots, and transparent regional overrides with value-sharing to restore local adaptability."
 introduces: []
 out_of_scope:
@@ -11,9 +11,9 @@ exit_tests:
   - "Explains how reversible civic SPARRING pilots protect municipal budgets and how nested regional Spaces resolve NIMBY deadlock via transparent overrides paired with local TRADE-OFFS value-sharing"
 ---
 
-<BumpsIcon name="holon" eyebrow="Part V · Macro Applications" />
+<BumpsIcon name="holon" eyebrow="Part V · Practical Applications" />
 
-# <BumpsIcon name="holon" :size="28" /> 5.4.1 Local Government
+# <BumpsIcon name="holon" :size="28" /> 5.8 Local Government
 
 Towns, cities, and regional authorities live closest to everyday reality: housing, local roads, schools, eldercare, bins, parks, and shared watersheds. Yet council teams stay squeezed between tight central budgets, loud town-hall hearings dominated by a tiny vocal minority, and siloed departments treating connected street-level breakdowns like separate ticket queues.
 
@@ -41,4 +41,4 @@ Regional housing moves ahead, legitimate neighbourhood strain gets funded honest
 
 Notice what shifted at the root. Neither side got flattened by a distant planner, and nobody got to export hidden strain over the town border for free. Putting the real **TRADE-OFFS** on one shared local map turned a decade-long ideological stalemate into a workable bargain that both incoming families and existing neighbours could actually live with and verify over time.
 
-Once local pressures spill past municipal borders into national tax codes, macro credit, housing finance, welfare rules, and cross-regional infrastructure, they meet **[5.4.2 National Government](./09-national-governments.md)**.
+Once local pressures spill past municipal borders into national tax codes, macro credit, housing finance, welfare rules, and cross-regional infrastructure, they meet **[5.9 National Government](./09-national-governments.md)**.

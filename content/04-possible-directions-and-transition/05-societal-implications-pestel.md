@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "5.6.4 Societal Implications"
+title: "Societal Implications"
 objective: "Map the systemic societal implications of a viability-aligned economy across all six PESTEL dimensions — Political, Economic, Social, Technological, Environmental, and Legal."
 introduces:
   - "General Problem Transformers"
@@ -14,9 +14,9 @@ exit_tests:
   - "Contrasts perpetual corporate equity, contrived technological churn, and static statutes with problem-bound organisations, selective durable tools, and adaptive law."
 ---
 
-<BumpsIcon name="give" eyebrow="Part V · Societal Implications" />
+<BumpsIcon name="give" eyebrow="Conclusion · The Author's Compass" />
 
-# 5.6.4 Societal Implications
+# Societal Implications
 
 A real economic shift never stays neatly trapped inside spreadsheets or central banks. If **BUMPONOMICS®** takes hold at scale, its shockwaves reshape how power works, what we bother building, how laws adapt, and how we live inside nature.
 
@@ -70,4 +70,4 @@ Modern legal codes pile up thick layers of static statutes built mostly to guard
 
 In a problem-transforming economy, **law adapts around real emerging problems and hard evidence of what actually works**. Rules become lighter, testable, and faster to retire: giving temporary organisations clear legal standing and clean handoffs, enforcing hard ecological and fairness floors, and sunsetting old laws once the problems behind them dissolve.
 
-With **Part V — Practical Applications** complete across everyday Micro, Meso, and Macro life, cross-scale deployment, and my own strategic Compass, **[Conclusion](../conclusion.md)** pulls all five parts together into **The Nine Rules of BUMPONOMICS®**.
+That is how I personally use **BUMPS®** to set a bearing across economics, AI, finance, and society. To put these ideas to work yourself — online, offline, or through falsification and research — continue into **[Next Steps](../next-steps/index.md)**.

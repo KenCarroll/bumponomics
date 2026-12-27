@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "5.5.2 Blending Methods and Tools"
+title: "4.9.3 Blending Methods and Tools"
 status: active
 objective: "Position BUMPS® and SPARRING as a tool-agnostic operating layer that hosts diverse systems methodologies and injectable AI skills around corroborated problems under HI over AI governance."
 introduces:
@@ -14,9 +14,9 @@ exit_tests:
   - "Specifies that injectable AI skills on the BUMPS Platform generate quarantined analytical drafts strictly governed by HI over AI human verification and attestation"
 ---
 
-<BumpsIcon name="playbook" eyebrow="Part V · Cross-Scale Enablers" />
+<BumpsIcon name="playbook" eyebrow="Part IV · Integration and Compatibility" />
 
-# <BumpsIcon name="playbook" :size="28" /> 5.5.2 Blending Methods and Tools
+# <BumpsIcon name="playbook" :size="28" /> 4.9.3 Blending Methods and Tools
 
 As psychologist **Abraham H. Maslow** warned (*The Psychology of Science*, 1966), if the only tool you own is a hammer, everything starts looking like a nail.
 
@@ -68,4 +68,4 @@ Every injected skill obeys **Human Intelligence (HI) over AI** (Chapters 4.7.2 a
 
 Over time, wiring diverse human methods and injectable AI skills to real outcomes builds a living, recoverable evidence base, putting philosopher of science **Hasok Chang's** pragmatist ideal (2022) of *"building good ontologies that will support coherent activities"* into daily economic work.
 
-From shared language and blended methods inside **SPARRING**, we turn next to the standing rules that keep wider deployment coherent under pressure in **[5.5.3 Policy Principles](../04-possible-directions-and-transition/413-generalised-policy-principles.md)**.
+From shared language and blended methods inside **SPARRING**, we turn next to the standing rules that keep wider deployment coherent under pressure in **[4.9.4 Policy Principles](../04-possible-directions-and-transition/413-generalised-policy-principles.md)**.

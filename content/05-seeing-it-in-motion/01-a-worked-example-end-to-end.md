@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "5.1.1 An End-to-End Example"
+title: "5.11.1 An End-to-End Example"
 objective: "Walk one illustrative high-street delivery scenario end-to-end through 4Ds, Proof-of-Problem, WHO'S R-ARSED, SPARRING, TRADE-OFFS, and +GIVE review."
 introduces: []
 out_of_scope:
@@ -12,7 +12,7 @@ exit_tests:
   - "Illustrates how one SPARRING loop generates the next emergent problem across Micro, Meso, and Macro scales, plus a two-move quarterly SME survival example"
 ---
 
-# 5.1.1 An End-to-End Example
+# 5.11.1 An End-to-End Example
 
 Theory sounds tidy on paper. To see how **BUMPONOMICS®** actually runs in practice, let us walk one **illustrative everyday scenario** through the whole loop from start to finish.
 
@@ -77,4 +77,4 @@ Picture a **30-person contractor** underbid 15% by a corner-cutting rival. Inste
 | **Meso**<br>*(Enterprise)* | **Failing Local Retailer:** Online rivals drain footfall and cash flow. | Pivot quiet shop hours into paid local community workshops. | Rising workshop demand triggers scheduling and local zoning clashes. |
 | **Macro**<br>*(Societal)* | **Regional Carbon Emissions:** Industrial emissions overshoot ecological caps. | Launch a regional cap-and-trade network with verified ceilings. | Cross-border carbon tariff disputes with high-emission trading partners. |
 
-*Explore all nine cross-scale landscapes in **[Illustrative Landscapes Across Scales](/scenarios)**, or continue to **[5.1.2 Adoption Across Scales](./02-adoption-across-scales.md)** to see how adoption spreads across Micro, Meso, and Macro life.*
+*Explore all nine cross-scale landscapes in **[Illustrative Landscapes Across Scales](/scenarios)**, or continue to **[4.9.1 Adoption Across Scales](./02-adoption-across-scales.md)** to see how adoption spreads across Micro, Meso, and Macro life.*

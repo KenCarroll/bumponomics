@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "5.5.4 Working with Existing Systems"
+title: "4.9.5 Working with Existing Systems"
 status: active
 objective: "Demonstrate how policymakers and institutions attach BUMPONOMICS® as a living sensing and steering overlay onto existing monetary systems across four varieties of capitalism through a reversible three-stage adoption path."
 introduces:
@@ -16,9 +16,9 @@ exit_tests:
   - "Sequences policymaker adoption across three reversible stages from Shadow Sensing to Parallel Outcome Pilots to Adaptive Institutional Scaling."
 ---
 
-<BumpsIcon name="compass" eyebrow="Part V · Practical Applications" />
+<BumpsIcon name="compass" eyebrow="Part IV · Integration and Compatibility" />
 
-# <BumpsIcon name="compass" :size="28" /> 5.5.4 Working with Existing Systems
+# <BumpsIcon name="compass" :size="28" /> 4.9.5 Working with Existing Systems
 
 Every serious policymaker, central banker, and company director asks the exact same first question: *"We cannot switch off money, taxes, bond markets, or mixed economies overnight. How does **BUMPONOMICS®** plug into the economic system we already run?"*
 
@@ -61,4 +61,4 @@ In every one of those models, integration works best through reversible **SPARRI
 
 **Stage 3 (Adaptive Institutional Scaling, Years 3+):** Successful pilots routinely fail during central *"rollouts"* because splitting policy design from local operations cuts the feedback wire (**Jake Chapman**). Instead of forcing rigid top-down templates, scale proven rules by giving local operators autonomy inside clear **TRADE-OFFS** and **+GIVE** viability floors, paired with automatic demand buffers, portable social security, and phased reallocation so dissolving wasteful *Revolve* payrolls never triggers aggregate-demand or debt-deflation shocks (Chapter 5.6.3).
 
-With the neutral applications, enablers, and deployment rules of Sections `5.1`–`5.5` complete, **[5.6 The Author's Compass](./42-the-authors-compass.md)** now declares my own chosen long-term heading openly.
+With **Part IV — BUMPONOMICS®** complete — from Compasses and **SPARRING** through cross-scale integration with existing tools, policies, and economies — **[Part V — Practical Applications](../05-seeing-it-in-motion/00-part-5-summary.md)** puts the engine to work directly across ten everyday application areas and three worked examples.

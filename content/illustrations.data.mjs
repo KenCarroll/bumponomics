@@ -99,7 +99,12 @@ const PART_GROUPS = [
       '03-bumponomics/15-bumpstrata',
       '03-bumponomics/337-large-living-networks',
       '03-bumponomics/38-bridging-ai-and-large-living-networks',
-      '03-bumponomics/37-decision-making'
+      '03-bumponomics/37-decision-making',
+      '05-seeing-it-in-motion/02-adoption-across-scales',
+      '05-seeing-it-in-motion/04-a-shared-language-across-domains',
+      '05-seeing-it-in-motion/06-tool-agnostic-multimethodology',
+      '04-possible-directions-and-transition/413-generalised-policy-principles',
+      '04-possible-directions-and-transition/414-integrating-with-existing-economic-systems'
     ]
   },
   {
@@ -108,8 +113,6 @@ const PART_GROUPS = [
     name: 'Part V — Practical Applications',
     files: [
       '05-seeing-it-in-motion/00-part-5-summary',
-      '05-seeing-it-in-motion/01-a-worked-example-end-to-end',
-      '05-seeing-it-in-motion/02-adoption-across-scales',
       '05-seeing-it-in-motion/use-cases/01-personal-life',
       '05-seeing-it-in-motion/use-cases/02-family',
       '05-seeing-it-in-motion/use-cases/03-career-progression',
@@ -117,15 +120,19 @@ const PART_GROUPS = [
       '05-seeing-it-in-motion/use-cases/05-small-business',
       '05-seeing-it-in-motion/use-cases/06-corporations',
       '05-seeing-it-in-motion/use-cases/07-industries-and-sectors',
-      '05-seeing-it-in-motion/07-planning-and-project-management',
       '05-seeing-it-in-motion/use-cases/08-local-government',
       '05-seeing-it-in-motion/use-cases/09-national-governments',
       '05-seeing-it-in-motion/use-cases/10-international-relations',
-      '05-seeing-it-in-motion/05-transforming-a-health-system',
-      '05-seeing-it-in-motion/04-a-shared-language-across-domains',
-      '05-seeing-it-in-motion/06-tool-agnostic-multimethodology',
-      '04-possible-directions-and-transition/413-generalised-policy-principles',
-      '04-possible-directions-and-transition/414-integrating-with-existing-economic-systems',
+      '05-seeing-it-in-motion/01-a-worked-example-end-to-end',
+      '05-seeing-it-in-motion/07-planning-and-project-management',
+      '05-seeing-it-in-motion/05-transforming-a-health-system'
+    ]
+  },
+  {
+    id: 'conclusion',
+    label: 'Conclusion',
+    name: "Conclusion — The Author's Compass",
+    files: [
       '04-possible-directions-and-transition/42-the-authors-compass',
       '04-possible-directions-and-transition/02-give-over-gdp-and-progress-traps',
       '04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy',

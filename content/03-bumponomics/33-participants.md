@@ -5,7 +5,7 @@ objective: "Frame living Organisms and Organisations as the second irreducible c
 introduces: []
 out_of_scope:
   - "Deep-dive mechanics of States-of-Beings, energy and bandwidth, DEBASE, Swarms, and Game Theory, covered in Chapters 4.3.1 to 4.3.5."
-  - "Detailed governance of human sovereignty in an AI economy, covered in Chapter 5.6.2."
+  - "Detailed governance of human sovereignty in an AI economy, covered in Human Sovereignty in an AI Economy (Conclusion)."
 exit_tests:
   - "Defines Participants across Organisms (including ecosystems represented by trustees) and Organisations while distinguishing the framework from conscious-Gaia claims."
   - "Summarises the physical foundations (States-of-Beings, Needs, Energy, Finite Bandwidth) and adaptive capacities (Sensemaking, Agency, Ways of Organising) of living participants."
@@ -52,7 +52,7 @@ Finally, social species survive and build in groups through **Ways of Organising
 
 ## <BumpsIcon name="technological" :size="19" /> What About Artificial Intelligence?
 
-Today, artificial intelligence belongs inside the **Technosphere** (Chapter 4.2.3) as a powerful **tool**, not a living Participant. Software can analyse patterns and act at machine speed, yet it holds no biological life, no lived **States-of-Beings**, and no personal stakes in the consequences of its moves (explored further in **[5.6.2 Human Sovereignty in an AI Economy](../04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy.md)**).
+Today, artificial intelligence belongs inside the **Technosphere** (Chapter 4.2.3) as a powerful **tool**, not a living Participant. Software can analyse patterns and act at machine speed, yet it holds no biological life, no lived **States-of-Beings**, and no personal stakes in the consequences of its moves (explored further in **[Human Sovereignty in an AI Economy](../04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy.md)**).
 
 Some researchers argue that synthetic systems are moving towards real intelligence and autonomous agency. Because **BUMPONOMICS®** stays open to falsifiable evidence rather than dogma, the boundary is explicit: **if a non-organic system ever demonstrates verifiable, independent agency and real stakes of its own, the category of Participants will have to expand to recognise a new, non-organic form of life.** Until that threshold is ever proven, living organisms and human organisations remain the sole holders of stakes and accountability.
 

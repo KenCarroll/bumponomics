@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "5.5.3 Policy Principles"
+title: "4.9.4 Policy Principles"
 status: active
 objective: "Define eight scale-free policy principles organised into three pillars that keep organisations, communities, and nations secure, adaptive, and cooperative under rivalrous pressure."
 introduces:
@@ -17,9 +17,9 @@ exit_tests:
   - "Defines a bounded Acute Emergency Mode with an automatic sunset returning control to DEBASE, SPARRING, and OOSAWID review."
 ---
 
-<BumpsIcon name="compass" eyebrow="Part V · Practical Applications" />
+<BumpsIcon name="compass" eyebrow="Part IV · Integration and Compatibility" />
 
-# <BumpsIcon name="compass" :size="28" /> 5.5.3 Policy Principles
+# <BumpsIcon name="compass" :size="28" /> 4.9.4 Policy Principles
 
 Setting a **Compass** (Chapter 4.1.1) and stress-testing it against shifting horizons (Chapter 3.3.4) tells an organisation, town, or nation *where* it is heading. One harder question stays on the table: **what standing policy rules keep participants secure, adaptive, and cooperative once rivalrous pressures hit?**
 
@@ -68,4 +68,4 @@ In practice, that telemetry splits into two clear tiers, with live interaction a
 
 **Acute Emergency Mode (3 a.m. Shocks):** When a sudden flood, pandemic, or cyberattack hits, nobody can wait for a three-week consultation. Pre-authorised, tightly bounded **incident command** acts immediately to halt acute *Demise*, governed by an **automatic sunset** that hands control straight back to **DEBASE**, **SPARRING**, and **OOSAWID** review once the bleeding stops.
 
-With eight standing policy rules in place, **[5.5.4 Working with Existing Systems](./414-integrating-with-existing-economic-systems.md)** shows how policymakers and institutions plug **BUMPONOMICS®** directly into today's monetary and capitalist systems without waiting for day-one abolition.
+With eight standing policy rules in place, **[4.9.5 Working with Existing Systems](./414-integrating-with-existing-economic-systems.md)** shows how policymakers and institutions plug **BUMPONOMICS®** directly into today's monetary and capitalist systems without waiting for day-one abolition.
