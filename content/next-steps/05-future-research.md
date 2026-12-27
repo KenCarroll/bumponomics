@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "Future Research: Patterns in Problems"
+title: "Appendix B — Future Research"
 ---
 
-<BumpsIcon name="future" eyebrow="Next Steps" />
+<BumpsIcon name="future" eyebrow="Appendix" />
 
-# <BumpsIcon name="future" :size="28" /> Future Research: Patterns in Problems
+# <BumpsIcon name="future" :size="28" /> Appendix B — Future Research: Patterns in Problems
 
 Every serious framework leaves open questions at its frontier. As real-world **BUMPSCAPES™** and **Bumpstrata™** histories accumulate across households, enterprises, and regions, **BUMPONOMICS®** opens an intriguing line of future empirical research: **searching for mathematical and structural patterns in problems themselves.**
 

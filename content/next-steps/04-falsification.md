@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "Falsifying BUMPONOMICS®"
+title: "Appendix A — Falsifying BUMPONOMICS®"
 ---
 
-<BumpsIcon name="review" eyebrow="Next Steps" />
+<BumpsIcon name="review" eyebrow="Appendix" />
 
-# <BumpsIcon name="review" :size="28" /> Falsifying BUMPONOMICS®
+# <BumpsIcon name="review" :size="28" /> Appendix A — Falsifying BUMPONOMICS®
 
 Throughout this book, we have held economic theories, corporate programmes, and public policies to one strict standard drawn from philosopher of science **Karl Popper** (*The Logic of Scientific Discovery*, 1959): **any serious claim must state upfront what observable evidence would prove it wrong.**
 

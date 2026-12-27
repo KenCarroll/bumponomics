@@ -254,7 +254,13 @@ function buildBookSidebar(contentRoot) {
       items: [
         d('next-steps/01-bumps-app'),
         d('next-steps/02-bumpskills'),
-        d('next-steps/03-in-real-life'),
+        d('next-steps/03-in-real-life')
+      ]
+    },
+    {
+      text: 'Appendix',
+      collapsed: false,
+      items: [
         d('next-steps/04-falsification'),
         d('next-steps/05-future-research'),
         d('next-steps/06-flagship-projects')

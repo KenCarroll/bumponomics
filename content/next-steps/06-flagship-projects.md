@@ -1,12 +1,12 @@
 ---
 layout: doc
-title: "Flagship Projects: Open Public Problems and Historical Bumpstrata"
+title: "Appendix C — Flagship Projects"
 status: active
 ---
 
-<BumpsIcon name="bumpscape" eyebrow="Next Steps" />
+<BumpsIcon name="bumpscape" eyebrow="Appendix" />
 
-# <BumpsIcon name="bumpscape" :size="28" /> Flagship Projects: Open Public Problems and Historical Bumpstrata
+# <BumpsIcon name="bumpscape" :size="28" /> Appendix C — Flagship Projects: Open Public Problems and Historical Bumpstrata
 
 Beyond everyday adoption inside households, teams, and enterprises, the [BUMPS® Platform](https://www.bumps.app) enables two ambitious public-interest projects. Together, they test what happens when problem transformation moves from isolated local fixes to open, civilisation-scale memory and coordination.
 
