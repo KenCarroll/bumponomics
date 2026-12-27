@@ -246,8 +246,8 @@ hero:
 }
 
 .VPHero .name {
-  font-size: clamp(2.35rem, 6.4vw, 4.6rem) !important;
-  line-height: 1.04 !important;
+  font-size: clamp(2.35rem, 8.2vw, 5.5rem) !important;
+  line-height: 1.02 !important;
   font-weight: 800 !important;
   letter-spacing: -0.02em !important;
   max-width: none !important;
