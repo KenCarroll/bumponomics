@@ -26,7 +26,7 @@ exit_tests:
 > *"The proper study of mankind is man."*
 > — **Alexander Pope**, *An Essay on Man*, Epistle II (1733)
 
-Chapters 3.2.2 to 3.2.4 examined three powerful lenses for understanding whole systems, open networks, and feedback steering. Yet every economy is ultimately lived by human beings — people who feel, remember, worry, cooperate, resist, and build meaning together.
+Chapters 3.2.2 to 3.2.4 examined **How** humanity has studied whole systems, open networks, and feedback steering. Now we turn to the **Who** at the centre of every economy: human beings — people who feel, remember, worry, cooperate, resist, and build meaning together.
 
 Before choosing our common strategic means, one question deserves a direct look: **how have humans actually studied themselves?** Long before modern laboratories, philosophy asked what a good life and a fair society mean — and over the past century and a half, psychology, sociology, anthropology, and human ecology branched out to study mind, society, and culture empirically. Together they reveal far more than textbook economics ever captured, yet they also split into separate silos.
 

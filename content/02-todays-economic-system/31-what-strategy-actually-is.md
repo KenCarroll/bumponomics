@@ -63,7 +63,7 @@ Strip away the boardroom language, and those four disciplines boil down to the c
 
 What changes across scales is not the logic itself, but the **scale, the resources involved, and the challenge of breaking large manoeuvres into smaller actions** — actions that must be coordinated across cohorts of independent actors so their collective movement stays **coherent and cohesive** towards desired outcomes.
 
-Because every real strategy begins with an honest diagnosis, our first step is **Situational Analysis (`3.2`)** — applying these six questions and boundaries directly to what Parts I and II just showed us. That opens **[3.2.1 Where We Stand](./31b-taking-stock.md)**.
+Notice that these **5Ws and How** (and their opposites) operate twice across Part III: first diagnostically in **Situational Analysis (`3.2`)** to see what exists today, and then transformatively in **Strategic Synthesis (`3.3`)** to turn that diagnosis into deliberate strategic choices. That opens **[3.2.1 Where We Stand](./31b-taking-stock.md)**.
 
 > [!IMPORTANT] Key Points
 > - **Strategy** is a universal synthesis process identical across **Micro, Meso, and Macro** life — answering *Who, Why, Where, When, What,* and *How*.

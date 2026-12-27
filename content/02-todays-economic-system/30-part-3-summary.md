@@ -27,7 +27,7 @@ Parts I and II were **analysis**: understanding *Past and History* so we can see
 
 ## How Part III Unfolds
 
-Part III bridges **Analysis** and **Action** in three clean stages: clarifying **What Is Strategy? (`3.1`)**, completing our **Situational Analysis (`3.2`)**, and moving into **Strategic Synthesis (`3.3`)**.
+Part III bridges **Analysis** and **Action** in three clean stages: clarifying **What Is Strategy? (`3.1`)**, applying its **5Ws and How** diagnostically in **Situational Analysis (`3.2`)**, and transforming that diagnosis into deliberate choices in **Strategic Synthesis (`3.3`)**.
 
 | Chapter | What It Covers |
 | :--- | :--- |

@@ -23,9 +23,9 @@ exit_tests:
 > *"Scenarios deal with two worlds: the world of facts and the world of perceptions. They explore for facts but they aim at perceptions inside the heads of decision makers."*
 > — **Pierre Wack**, *"Scenarios: Shooting the Rapids"*, *Harvard Business Review* (1985)
 
-Knowing where we stand (`3.2.1`) — and seeing the complexity, human study, and conflict dynamics across our Situational Analysis (`3.2`) — leaves a practical reality squarely in front of us: **the ground never stops moving.** Between **Now** and any distant **Future**, technologies break open, demographics shift, climate shocks arrive, and people's own priorities evolve.
+Moving from **Situational Analysis (`3.2`)** into **Strategic Synthesis (`3.3`)** means transforming our diagnostic **5Ws and How** into live choices — starting with **When** (reading shifting horizons), **What** (facing real costs honestly), and **How** (coordinating independent people without central command). Between **Now** and any distant **Future**, technologies break open, demographics shift, climate shocks arrive, and people's own priorities evolve.
 
-That is why our strategy map in Chapter 3.1 never draws a straight ruler line. Real strategy requires three plain-English disciplines for moving through shifting terrain without fooling ourselves: **reading multiple time horizons**, **facing real costs honestly**, and **coordinating independent people without central command**.
+That is why our strategy map in Chapter 3.1 never draws a straight ruler line.
 
 ---
 

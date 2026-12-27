@@ -23,7 +23,7 @@ exit_tests:
 > *"We cannot solve our problems with the same thinking we used when we created them."*
 > — **Attributed to Albert Einstein** *(paraphrasing his 1946 call for "a new type of thinking")*
 
-Our **Situational Analysis** (`3.2.1`–`3.2.6`) examined where we stand alongside five major lenses modern inquiry has built — **Systems Thinking**, **Networks Thinking**, **Cybernetics**, **Studying the Human**, and **Human Conflict** — and our strategic synthesis (`3.3.1`–`3.3.2`) showed why diverse directions rely on assembling common means. Stepping back from Parts I and II (`2.1`–`2.3`) and our work so far, three plain choices sit on the table:
+Our **Situational Analysis** (`3.2.1`–`3.2.6`) diagnosed our starting **5Ws and How** across systems, networks, cybernetics, human study, and human conflict, and our strategic synthesis (`3.3.1`–`3.3.2`) transformed **When**, **What**, and **Where** into a clear conclusion: assemble the common means. Turning now to the decisive **What** and **How**, three plain choices sit on the table:
 
 1. **Accept the status quo:** Leave today's rules untouched and hope technology or market corrections somehow outrun the strain.
 2. **Keep patching symptoms:** Bolt another round of taxes, subsidies, or reporting rules onto a foundation whose incentives still pull personal life, organisations, and nature apart.

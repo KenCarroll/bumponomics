@@ -27,7 +27,7 @@ exit_tests:
 > *"A system is more than the sum of its parts."*
 > — **Donella H. Meadows**, *Thinking in Systems* (2008)
 
-Taking stock (Chapter 3.2.1) — surrounded by Parts I and II's **Systems-of-Systems** — raises an immediate question: **how did humanity learn to design, build, and understand such vast interconnected machinery?**
+Taking stock (Chapter 3.2.1) raises a practical **How** question: **how did humanity learn to design, build, and understand today's Systems-of-Systems?**
 
 The answer sits across three distinct intellectual traditions — **domain sciences**, **systems engineering**, and **systems thinking**. Together, they built much of today's physical and digital **technosphere** (**Peter Haff**, 2013) — yet each also carries a quiet blind spot that explains why our most sophisticated institutions still struggle with cross-boundary breakdowns.
 

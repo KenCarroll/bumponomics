@@ -22,7 +22,7 @@ exit_tests:
 > *"Uniformity is not nature's way; diversity is nature's way."*
 > — **Vandana Shiva**, *India Divided: Diversity and Democracy Under Attack* (2003)
 
-When societies ask *"what is our strategy?"*, the temptation is to hunt for one single, uniform destination — a single national plan, one ideology, or one headline target that everyone is told to march towards.
+Turning next to **Where To** and **Where Not**, societies asking *"what is our strategy?"* often feel tempted to hunt for one single, uniform destination — a single national plan, one ideology, or one headline target that everyone is told to march towards.
 
 History and living biology both warn against that trap. **We will always — and should — have many different variations in our directions.**
 
