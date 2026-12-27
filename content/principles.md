@@ -10,9 +10,9 @@ title: "Hard Constraints of Reality"
 > **Conditions for Progress:** `Progress (±) = f(Places, Participants, Problems)` — connecting the places people care about, the participants affected, and the real problems they face.
 
 To keep the book's spine clean, **BUMPONOMICS®** separates three distinct layers that conventional frameworks blur together:
-* **Assumptions *(Open to Test)*:** Falsifiable hypotheses about how reality, humans, and organisations behave — laid out in the **[Introduction](/introduction#our-foundational-assumptions-open-to-test)**.
+* **Premises *(Open to Test)*:** Falsifiable starting bets about how reality, humans, and organisations behave — laid out in the **[Introduction](/introduction#three-starting-premises-open-to-test)**.
 * **Hard Constraints *(This Page)*:** Six immovable realities we have to abide by in our current state. You can ignore them, yet reality always collects the bill.
-* **Operating Rules *(One Canonical List)*:** How to act inside those constraints — distilled into **[The Nine Rules of BUMPONOMICS®](/conclusion#the-nine-rules-of-bumponomics)** and **[The Playbook on One Page](/playbook)**.
+* **Operating Rules:** How to act inside those constraints — distilled into **[The Nine Rules of BUMPONOMICS®](/conclusion#the-nine-rules-of-bumponomics)** and **[The Playbook on One Page](/playbook)**.
 
 ---
 
@@ -32,6 +32,6 @@ To keep the book's spine clean, **BUMPONOMICS®** separates three distinct layer
 
 ## From Hard Constraints to Everyday Action
 
-Inside these six immovable constraints, **BUMPONOMICS®** maintains **one single canonical operating rulebook** — **[The Nine Rules of BUMPONOMICS®](/conclusion#the-nine-rules-of-bumponomics)** (covering **4Ds**, **Solutions as Last Resort**, **SPARRING**, **TRADE-OFFS**, **The MAP Principle**, **+GIVE**, and **Human Sovereignty**) — alongside **[The Playbook on One Page](/playbook)** for live field use.
+Inside these six immovable constraints, **BUMPONOMICS®** distils daily action into **[The Nine Rules of BUMPONOMICS®](/conclusion#the-nine-rules-of-bumponomics)** (covering **4Ds**, **Solutions as Last Resort**, **SPARRING**, **TRADE-OFFS**, **The MAP Principle**, **+GIVE**, and **Human Sovereignty**) — alongside **[The Playbook on One Page](/playbook)** for live field use.
 
 *See also:* **[Key Points — The Book at a Glance](/key-takeaways)** · **[Illustrative Scenarios](/scenarios)** · **[Intellectual Foundations](/foundations)**

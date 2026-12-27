@@ -19,13 +19,13 @@ exit_tests:
 > *"Plans are only good intentions unless they immediately degenerate into hard work."*
 > — **Peter F. Drucker**, *Management: Tasks, Responsibilities, Practices* (1973)
 
-Part III worked through Strategy (`3.1`), Situational Analysis (`3.2`), and plain-English Strategic Synthesis (`3.3`) to set **nine scale-free guiding principles**. Part IV completed the first phase of our **HUMP** expedition: building a neutral, self-correcting progress engine — while keeping it open to ongoing **SPARRING** as reality shifts.
+Part III worked through Strategy (`3.1`), Situational Analysis (`3.2`), and Strategic Synthesis (`3.3`) to set **nine scale-free guiding principles**. Part IV built a neutral, self-correcting progress engine — while keeping it open to ongoing **SPARRING** as reality shifts.
 
 Now the expedition enters a different phase: **deployment strategy — translating theory into practice** across **Micro** (personal and household life), **Meso** (teams, businesses, and sectors), and **Macro** (communities, governments, and planetary limits).
 
 Between designing a framework and putting it to work sits a decisive interim step: **Strategy**. Looking honestly at **WHO'S R-ARSED** and weighing finite **TRADE-OFFS**, anyone who finishes a theory faces a real fork — simply **Absolve** and leave it on a shelf, or decide *not* to absolve and commit to turning it into real change.
 
-Because **Strategy is fundamentally a Macro-level set of TRADE-OFFS** — committing finite *Time, Resources, Attention, Direction, and Energy* towards chosen living outcomes while setting others aside — Part V shows how the engine steers across Micro, Meso, and Macro regardless of where you point it (`5.1`), before transparently laying out **the author's own strategic Compass** (`5.2`).
+Because **Strategy is fundamentally a Macro-level set of TRADE-OFFS** — committing finite *Time, Resources, Attention, Direction, and Energy* towards chosen living outcomes while setting others aside — Part V shows how the engine steers across Micro, Meso, and Macro regardless of where you point it (`5.1`), before transparently laying out **my own strategic Compass** (`5.2`).
 
 ---
 

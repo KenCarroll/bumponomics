@@ -104,6 +104,10 @@ const BLACKLISTED_PATTERNS = [
   {
     pattern: /\b(we|you)\s+must\b/i,
     reason: 'Preachy imperative phrasing ("we must" / "you must") alienates readers. Write in calm, peer-to-peer observational prose.'
+  },
+  {
+    pattern: /\b(zero\s+(specialist\s+|spoken\s+|BUMPS®?\s+)?jargon|One\s+Canonical\s+List|\(Coming\s+Soon\))\b/i,
+    reason: 'Internal editorial-meta leak (QA-2026-12-27-009): never expose internal authoring rules ("Zero Jargon", "One Canonical List") or unfinished "(Coming Soon)" stubs to readers.'
   }
 ];
 

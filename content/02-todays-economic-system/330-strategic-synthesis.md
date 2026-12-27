@@ -22,7 +22,7 @@ exit_tests:
 
 In **Section 3.2 Situational Analysis**, we used Chapter 3.1's **5Ws and How** diagnostically — examining living humans and conflict (`3.2.1`), our four root drivers (`3.2.2`), our inherited terrain (`3.2.3`), our converging timing window (`3.2.4`), our five finite reserves (`3.2.5`), and our complexity lenses (`3.2.6`).
 
-**Section 3.3 Strategic Synthesis** takes that exact same **5W+H** discipline and flips it forward — transforming our honest diagnosis of *what is* into deliberate strategic choices about **how we move next**, still using **zero specialist jargon**.
+**Section 3.3 Strategic Synthesis** takes that exact same **5W+H** discipline and flips it forward — transforming our honest diagnosis of *what is* into deliberate strategic choices about **how we move next**.
 
 ---
 
@@ -39,7 +39,7 @@ Each row below mirrors the diagnostic table in **Section 3.2**, turning what we 
 | <span class="q-cell-stack"><BumpsIcon name="what" :size="20" /><strong>What</strong></span> | **[3.3.5 What — Problem-Solving Problem Solving](./24-problem-solving-problem-solving.md):** Anchoring on real, lived problems and embedding problem-transformation as a reusable progress engine. | Setting aside disconnected solutions, symptom-patching, or operating models untethered from lived reality. |
 | <span class="q-cell-stack"><BumpsIcon name="skill" :size="20" /><strong>How</strong></span> | **[3.3.6 How — A Viable Economic Model](./12-an-idealised-economic-system.md):** Rewiring the same reality through nine fractal, falsifiable guiding principles across every scale. | Leaving out rigid central rulebooks, unfalsifiable dogma, or methods that exhaust people and ecosystems. |
 
-Together, these six strategic choices complete **Part III** and hand an explicit, plain-English design brief directly to **Part IV**. That synthesis begins with **[3.3.1 Who — Independent Cohorts](./331-who-synthesis.md)**.
+Together, these six strategic choices complete **Part III** and hand an explicit design brief directly to **Part IV**. That synthesis begins with **[3.3.1 Who — Independent Cohorts](./331-who-synthesis.md)**.
 
 > [!IMPORTANT] Key Points
 > - **From Diagnosis to Choice:** Section `3.3` mirrors Section `3.2` one-for-one, transforming *Who, Why, Where, When, What,* and *How* from observation into explicit strategic commitments.

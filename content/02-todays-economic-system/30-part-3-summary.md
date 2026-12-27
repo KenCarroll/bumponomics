@@ -2,13 +2,13 @@
 layout: doc
 title: "Part III — Choosing a Strategy"
 status: active
-objective: "Frame Part III as the strategic synthesis bridge between Parts I–II analysis and Part IV framework design, using zero specialist jargon."
+objective: "Frame Part III as the strategic synthesis bridge between Parts I–II analysis and Part IV framework design, without Part IV framework vocabulary."
 introduces: []
 out_of_scope:
   - "Repeating the detailed Micro, Meso, and Macro analysis already established in Parts I and II."
   - "Introducing Part IV framework vocabulary or formal model mechanics."
 exit_tests:
-  - "Contrasts Parts I–II analysis with Part III's three-part bridge from What Is Strategy (3.1) through Situational Analysis (3.2) to Strategic Synthesis (3.3) while maintaining zero specialist jargon."
+  - "Contrasts Parts I–II analysis with Part III's three-part bridge from What Is Strategy (3.1) through Situational Analysis (3.2) to Strategic Synthesis (3.3) without Part IV framework vocabulary."
   - "Maps all twenty Part III chapters (3.1 to 3.3.6) mirroring Who, Why, Where, When, What, and How across Situational Analysis and Strategic Synthesis."
 ---
 
@@ -21,7 +21,7 @@ exit_tests:
 
 Part I looked squarely at lived reality across personal (**Micro**), organisational (**Meso**), and planetary (**Macro**) life. Part II took today's economic system apart — mapping its moving parts, layered systems-of-systems, emergent effects, seventeen economic schools, five technological waves, and eight national turnarounds.
 
-Parts I and II were **analysis**: understanding *Past and History* so we can see clearly where we stand **Now**. **Part III completes that situational analysis and turns it into synthesis** — working through **Who, Why, Where, When, What, and How** twice, still using **zero specialist jargon**.
+Parts I and II were **analysis**: understanding *Past and History* so we can see clearly where we stand **Now**. **Part III completes that situational analysis and turns it into synthesis** — working through **Who, Why, Where, When, What, and How** twice.
 
 ---
 

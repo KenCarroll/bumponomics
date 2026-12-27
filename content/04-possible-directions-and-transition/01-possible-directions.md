@@ -18,7 +18,7 @@ exit_tests:
 
 # <BumpsIcon name="direction" :size="28" /> 5.1.1 Possible Directions
 
-Part III set out **Strategy (`3.1`)**, **Situational Analysis (`3.2`)**, and **Strategic Synthesis (`3.3`)** in plain English. Part IV built the **BUMPONOMICS®** progress engine itself. Now **Part V** puts that finished engine to work operationally across Micro, Meso, and Macro life.
+Part III set out **Strategy (`3.1`)**, **Situational Analysis (`3.2`)**, and **Strategic Synthesis (`3.3`)**. Part IV built the **BUMPONOMICS®** progress engine itself. Now **Part V** puts that finished engine to work operationally across Micro, Meso, and Macro life.
 
 Look back at Part IV as a practitioner: **BUMPONOMICS® and BUMPS® thinking form a neutral Strategy engine.** They name real **Situations** and **Problems** (*diagnosis*), author a **Compass** (*guiding policy and boundaries*), run **SPARRING** (*emergent coherent action*), and put **Macro-level TRADE-OFFS** on the table.
 

@@ -13,9 +13,9 @@ exit_tests:
 
 # 5.2 The Author's Compass
 
-Branch **5.1** (**5.1.1 Possible Directions**, **5.1.2 Scenario Planning**, **5.1.3 Policy Principles**, **5.1.4 Working with Existing Systems**, and **5.1.5 Strategic Trade-Offs**) established that **BUMPS®** and **BUMPONOMICS®** form a **neutral Strategy engine**. Different households, enterprises, communities, and nations can point it towards very different goals.
+Section **5.1** (**5.1.1 Possible Directions**, **5.1.2 Scenario Planning**, **5.1.3 Policy Principles**, **5.1.4 Working with Existing Systems**, and **5.1.5 Strategic Trade-Offs**) established that **BUMPS®** and **BUMPONOMICS®** form a **neutral Strategy engine**. Different households, enterprises, communities, and nations can point it towards very different goals.
 
-Rather than smuggling personal values in under the disguise of "neutral science", this branch declares **the author's own chosen Compass** — and its **Macro-level TRADE-OFFS** — openly:
+Rather than smuggling personal values in under the disguise of "neutral science", this section declares **my own chosen Compass** — and its **Macro-level TRADE-OFFS** — openly:
 
 * **Direction:** Pointing finite human ingenuity, capital, and public stewardship towards expanding **+GIVE** (*Gross Increased Variety of Environment*) and measurable living **States-of-Beings+** across Micro, Meso, and Macro life.
 * **Anti-Direction:** Moving away from volume-blind GDP chasing, concentrated algorithmic control over human judgement, and short-term solvency bought by exporting ecological or social breakdown onto future generations.
@@ -25,7 +25,7 @@ Declaring these choices upfront invites readers to agree, disagree, or point the
 
 ---
 
-## What This Branch Covers
+## What This Section Covers
 
 * **[5.2.1 GIVE Over GDP](./02-give-over-gdp-and-progress-traps.md):** Replacing blind volume growth with **GIVE** (*Gross Increased Variety of Environment*) as a distributed viability check that respects biophysical limits and catches progress traps early.
 * **[5.2.2 Human Sovereignty in an AI Economy](./03-human-sovereignty-in-an-ai-economy.md):** Keeping **Human Intelligence (HI) over AI** through quarantined AI drafts, Human-Only Sanctuaries, and human-only attestations.

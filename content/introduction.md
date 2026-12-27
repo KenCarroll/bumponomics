@@ -27,7 +27,7 @@ The more people who adopt it, the stronger it becomes. Yet its philosophy is sim
 * **Meso:** Inside your team, business, organisation, or industry.
 * **Macro:** Across your community, public institutions, and the wider economy.
 
-Everything in these pages is open, testable, and built to work with zero software — or collaboratively at scale on the [BUMPS® Platform](https://www.bumps.app). As the book unfolds, you will meet a compact set of shared terms and visual maps introduced one at a time, only when a real obstacle demands them; the first three parts use **zero specialist jargon**.
+Everything in these pages is open, testable, and built to work with zero software — or collaboratively at scale on the [BUMPS® Platform](https://www.bumps.app). As the book unfolds, you will meet a compact set of shared terms and visual maps introduced one at a time, only when a real obstacle demands them.
 
 > *"We are each unique and valuable to our species. We advance by overcoming common obstacles that limit our progress. Often these can only be addressed together. As our horizon expands, we discover an endless supply of ever more complex problems."*
 > — **The BUMPS® Philosophy**
@@ -62,11 +62,11 @@ Every economic theory rests on starting assumptions — most leave them buried. 
 
 Rather than asserting a theory from the top down, this book builds step by step from everyday lived reality to a working framework:
 
-1. **Part I — Common Ground *(Zero Jargon)*:** Shared lived reality across personal life (Micro), organisations (Meso), and our shared planet (Macro).
-2. **Part II — Economic Systems *(Zero Jargon)*:** How today's economic system actually works, why its layers collide, and what seventeen schools of thought, five revolutions, and eight national turnarounds have already tried.
-3. **Part III — Choosing a Strategy *(Situational Analysis & Synthesis, Zero Jargon)*:** Demystifying Strategy (`3.1`), completing our **Situational Analysis (`3.2`)** across systems, networks, cybernetics, human study, and human conflict, and moving through **Strategic Synthesis (`3.3`)** into a **Viable Economic Model** built on nine scale-free principles.
+1. **Part I — Common Ground:** Shared lived reality across personal life (Micro), organisations (Meso), and our shared planet (Macro).
+2. **Part II — Economic Systems:** How today's economic system actually works, why its layers collide, and what seventeen schools of thought, five revolutions, and eight national turnarounds have already tried.
+3. **Part III — Choosing a Strategy *(Situational Analysis & Synthesis)*:** Demystifying Strategy (`3.1`), completing our **Situational Analysis (`3.2`)** across systems, networks, cybernetics, human study, and human conflict, and moving through **Strategic Synthesis (`3.3`)** into a **Viable Economic Model** built on nine scale-free principles.
 4. **Part IV — BUMPONOMICS® *(The Progress Engine)*:** Building the neutral operating framework step by step — from setting a Compass and separating progress from growth to navigating places, people, problems, adaptive action, visual maps, AI, and decision order.
-5. **Part V — Theory Into Practice *(Strategy and Direction)*:** Deciding what to do with the engine across Micro, Meso, and Macro — testing scenarios, plugging into existing economies, weighing strategic trade-offs, and transparently laying out the author's own direction.
+5. **Part V — Theory Into Practice *(Strategy and Direction)*:** Deciding what to do with the engine across Micro, Meso, and Macro — testing scenarios, plugging into existing economies, weighing strategic trade-offs, and transparently laying out my own direction.
 6. **Part VI — Applications *(Practice Across Scales)*:** Walking a worked example end-to-end, tracing adoption across scales, and applying the framework to everyday Micro, Meso, Macro, and cross-scale situations.
 
 Ready to begin? Start with **[Part I — Common Ground](/01-our-common-ground/00-part-1-summary)**.

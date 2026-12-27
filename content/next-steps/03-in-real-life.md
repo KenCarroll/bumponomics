@@ -30,6 +30,6 @@ Over time, practising **BUMPS®** thinking in real life turns problem transforma
 Next, no economic theory deserves blind faith — **[Falsifying BUMPONOMICS®](./04-falsification.md)** turns the book's own falsifiability standard directly onto **BUMPONOMICS®** and **BUMPS®** thinking itself.
 
 > [!IMPORTANT] Key Points
-> - **BUMPS®** thinking requires zero software and zero spoken jargon: it operates directly in live household, workplace, and civic judgement.
+> - **BUMPS®** thinking requires zero software and no acronyms out loud: it operates directly in live household, workplace, and civic judgement.
 > - Using **DEBASE**, **Proof-of-Problem**, and honest **TRADE-OFFS** in ordinary conversations dissolves defensive blame and halts premature solutionism before budgets or trust are burned.
 > - Catching real **4D** strain early and stopping cleanly at *negligible gains* frees finite energy for what genuinely matters in life.

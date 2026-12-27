@@ -29,7 +29,7 @@ A heading that made total sense in year one can turn obsolete or dangerous by ye
 
 Conventional planning stretches yesterday's spreadsheet forward into one straight line. The first unexpected shock snaps it in half.
 
-Chapter 3.3.4 introduced **Pierre Wack's** scenario discipline (*Harvard Business Review*, 1985) and **Bill Sharpe's** **Three Horizons** (*H1, H2, H3*, 2013) in plain English. Inside **BUMPONOMICS®**, we wire those three overlapping waves straight onto our living framework:
+Chapter 3.3.4 introduced **Pierre Wack's** scenario discipline (*Harvard Business Review*, 1985) and **Bill Sharpe's** **Three Horizons** (*H1, H2, H3*, 2013). Inside **BUMPONOMICS®**, we wire those three overlapping waves straight onto our living framework:
 
 * **Horizon 1 (H1, Today's Dominant Pattern):** Current institutions and business models delivering familiar stability today, even as they steadily lose fit with shifting reality.
 * **Horizon 2 (H2, Turbulent Transition):** New tools, shocks, and live experiments battling in the middle ground. Some get captured to prop up H1; others open a workable bridge to H3.
