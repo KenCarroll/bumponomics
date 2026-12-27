@@ -20,12 +20,11 @@ exit_tests:
 
 # <BumpsIcon name="what" :size="28" /> 3.3.5 What — Problem-Solving Problem Solving
 
-> *"We cannot solve our problems with the same thinking we used when we created them."*
-> — **Attributed to Albert Einstein** *(paraphrasing his 1946 call for "a new type of thinking")*
+Our **Situational Analysis** (`3.2.1`–`3.2.6`) laid out our starting **5Ws and How**. Our **Strategic Synthesis** (`3.3.1`–`3.3.4`) turned **Who**, **Why**, **Where**, and **When** into a clear posture: equip independent cohorts with common means across shifting horizons.
 
-Our **Situational Analysis** (`3.2.1`–`3.2.6`) diagnosed our starting **5Ws and How**, and our **Strategic Synthesis** (`3.3.1`–`3.3.4`) transformed **Who**, **Why**, **Where**, and **When** into a clear conclusion: equip independent cohorts with common means across shifting horizons. Turning now to the decisive **What**, three plain choices sit on the table:
+Turning now to the decisive **What**, three plain choices sit on the table:
 
-1. **Accept the status quo:** Leave today's rules untouched and hope technology or market corrections somehow outrun the strain.
+1. **Accept the status quo:** Leave today's rules alone and hope technology or market corrections somehow outrun the strain.
 2. **Keep patching symptoms:** Bolt another round of taxes, subsidies, or reporting rules onto a foundation whose incentives still pull personal life, organisations, and nature apart.
 3. **Think of something different:** Step back from patching yesterday's rules and look at the whole picture with fresh eyes.
 
@@ -33,49 +32,44 @@ Our **Situational Analysis** (`3.2.1`–`3.2.6`) diagnosed our starting **5Ws an
 
 ## Hidden in Plain Sight
 
-When you step back and look closely at everyday life, organisations, and the wider economy, one seemingly obvious pattern sits **hidden in plain sight — like the proverbial elephant in the room**: **problems are everywhere.**
+Step back and look at everyday life, organisations, and the wider economy, and one blunt truth sits **hidden in plain sight, like the elephant in the room**: **problems are everywhere.**
 
-Every day, real problems are what compel people to act, give organisations their reason to exist, and decide whether life gets better or worse. Yet if problems are everywhere — and dealing with them well is critical to our success — **why are we not focused on getting dramatically better at tackling them?**
+Every day, real problems are what push people to act, give organisations their reason to exist, and decide whether life gets better or worse. Yet if problems are everywhere, and handling them well decides almost everything, **why are we not obsessed with getting dramatically better at tackling them?**
 
-Modern societies pour trillions into chasing individual crises one by one — housing shortages, overstretched health systems, workplace burnout, public debt, and ecological decline — while barely pausing to ask how we see, organise around, and transform problems in the first place.
+Modern societies pour trillions into chasing individual crises one by one (housing shortages, overstretched health services, workplace burnout, public debt, ecological decline) while barely stopping to ask how we see, organise around, and transform problems in the first place.
 
-Choosing the third path meant stepping back from chasing just one single issue. Instead, it meant focusing on **"problem-solving problem solving"** — and moving beyond conventional *"problem-solving"* towards **embedding problem-transformation** as the common engine across every domain and direction.
+Choosing that third path meant stepping back from chasing one single issue. It meant focusing on **"problem-solving problem solving"**, moving past conventional *"problem-solving"* towards **embedding problem-transformation** as the common engine across every domain and direction.
 
 ---
 
 ## Why Common Operating Models Fall Short
 
-Over recent decades, many respected approaches have tried to give organisations and societies better common means for adapting to change. Each brings real value, yet each stalls when it lacks a live problem anchor:
+Over the past few decades, plenty of respected approaches have tried to give organisations and societies better ways to adapt. Each brings real value, yet every one of them stalls when it lacks a live problem anchor:
 
 | Commonly Touted Option | Core Idea | Where It Hits Its Limit |
 | :--- | :--- | :--- |
 | **Learning Organisations** *(Peter Senge, 1990)* | Build shared vision, mental-model reflection, and continuous learning loops. | Without a live, verifiable problem anchor, learning drifts into workshops and theory while frontline breakdowns keep compounding. |
-| **Agile and Lean** *(Womack & Jones, 1996; Agile Manifesto, 2001)* | Work in short cycles, eliminate waste, and ship small increments rapidly. | Speeds up delivery of outputs, yet routinely ships faster *solutions* to unverified problems — and rarely scales cleanly beyond single teams. |
+| **Agile and Lean** *(Womack & Jones, 1996; Agile Manifesto, 2001)* | Work in short cycles, eliminate waste, and ship small increments rapidly. | Speeds up delivery of outputs, yet routinely ships faster *solutions* to unverified problems, and rarely scales well beyond single teams. |
 | **Data-Driven and AI-First** | Instrument operations with dashboards, metrics, and automated optimisation. | Optimises whatever proxy is easiest to count (**Goodhart's Law**, 1975) while staying blind to human vitality, power, and living context. |
 | **Restructuring and Policy Rewrites** | Redraw org charts, governance rules, or high-level strategy decks. | Shuffles boxes on paper without changing the daily unit of work people actually experience on the ground. |
 
-Notice the shared blind spot across all four options: **each tries to improve how we learn, ship, measure, or reorganise without anchoring directly to the real problems driving human action.**
+Look at the shared blind spot running through all four rows: **each tries to improve how we learn, ship, measure, or reorganise without anchoring directly to the real problems driving human action.**
 
-Even conventional *"problem-solving"* carries a quiet trap. It treats a problem as a broken part you fix once and make disappear forever. In living reality, problems never vanish permanently — every real action transforms a harder, more damaging problem into a smaller, more manageable one.
+Even everyday *"problem-solving"* carries a trap. It treats a problem like a broken bolt you swap once and forget forever. In living reality, problems never vanish for good. Every real action transforms a harder, more damaging problem into a smaller, more manageable one.
 
-**Embedding problem-transformation** — our successor to one-off problem-solving — puts that living reality at the centre. Learning, agility, data, and governance all become sharper when they serve one clear test: *are we actually transforming real problems into healthier conditions across Micro, Meso, and Macro life?*
+**Embedding problem-transformation** puts that living reality at the centre. Learning, agility, data, and governance all sharpen up the moment they answer one test: *are we actually transforming real problems into healthier conditions across Micro, Meso, and Macro life?*
 
 ---
 
 ## Thinking About How to Run It
 
-Imagining a better approach on paper is easy. Drawing on years of hands-on **product design, systems design, and real-world operations**, one practical lesson stays front of mind: **a new approach only matters if it can actually be run in the real world.**
+Drawing a better diagram on paper is cheap. After decades in hands-on **product design, systems design, and live operations**, one lesson never leaves you: **a new approach only counts if real people can actually run it in the real world.**
 
-From the start, that meant holding two halves together at the same time:
+From day one, that meant holding two halves together at the exact same time:
 
-* **Developing the progress engine itself** — grounded in how living people, organisations, and physical environments actually behave.
-* **Operationalising it across every scale** — applying it practically to real **Micro** (personal and household), **Meso** (team, business, and sector), and **Macro** (civic, national, and planetary) problems.
+* **Developing the progress engine itself**, grounded in how living people, organisations, and physical environments actually behave.
+* **Operationalising it across every scale**, applying it practically to real **Micro** (personal and household), **Meso** (team, business, and sector), and **Macro** (civic, national, and planetary) problems.
 
-I only came across **Russell L. Ackoff's** *idealised design* method (Chapter 2.3.3) much later in the journey. Yet when I read his rules — technologically feasible, operationally viable, and capable of rapid learning — they gave a rigorous name to the exact product-and-operations instinct already guiding this work.
+I only came across **Russell L. Ackoff's** *idealised design* method (Chapter 2.3.3) much later in the journey. When I read his rules (technologically feasible, operationally viable, and capable of rapid learning), they gave a rigorous name to the exact product-and-operations instinct already driving this work.
 
-With that direction clear, **[3.3.6 How — A Viable Economic Model](./12-an-idealised-economic-system.md)** turns this approach into a nine-principle design brief.
-
-> [!IMPORTANT] Key Points
-> - Stepping back from Parts I and II (`2.1`–`2.3`) and our Situational Analysis (`3.2`) reveals an obvious pattern hidden in plain sight: **problems are everywhere**, yet society rarely focuses on getting better at transforming them.
-> - Popular operating models — **Learning Organisations**, **Agile and Lean**, **Data-Driven Optimisation**, and **Restructuring** — each stall when disconnected from real, lived problems.
-> - Moving beyond one-off *"problem-solving"* to **embed problem-transformation** builds a reusable **progress engine** across **Micro, Meso, and Macro** life — setting up the formal design brief in **Chapter 3.3.6**.
+With that anchor locked in, **[3.3.6 How — A Viable Economic Model](./12-an-idealised-economic-system.md)** turns this approach into a nine-principle design brief.

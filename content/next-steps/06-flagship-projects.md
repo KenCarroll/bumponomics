@@ -8,7 +8,7 @@ status: active
 
 # <BumpsIcon name="bumpscape" :size="28" /> Flagship Projects: Open Public Problems and Historical Bumpstrata
 
-Beyond everyday adoption inside households, teams, and enterprises, **[the BUMPS® Platform](https://www.bumps.app)** enables two ambitious public-interest projects. Together, they test what happens when problem transformation moves from isolated local fixes to open, civilisation-scale memory and coordination.
+Beyond everyday adoption inside households, teams, and enterprises, the [BUMPS® Platform](https://www.bumps.app) enables two ambitious public-interest projects. Together, they test what happens when problem transformation moves from isolated local fixes to open, civilisation-scale memory and coordination.
 
 ---
 
@@ -44,11 +44,11 @@ Large public knowledge projects risk capture, bias, or institutional drift unles
 
 * **Human Sovereignty Over Automation:** Quarantined analytical AI assists with clustering and archival excavation; living humans retain strict sovereignty over **Proof-of-Problem**, value judgements, and final attestations.
 * **Open Public Commons Without Lock-In:** Public problem landscapes and excavated **Bumpstrata™** records are governed through polycentric stewardship for open inspection and portable reuse, never locked behind a single private sponsor or monopoly.
-* **Recursive Self-Correction:** Both the **Open Public Problems Initiative** and the **Historical Bumpstrata Dig** remain open to public critique, falsification, and **SPARRING** review inside **[the BUMPS® Platform](https://www.bumps.app)** itself.
+* **Recursive Self-Correction:** Both the **Open Public Problems Initiative** and the **Historical Bumpstrata Dig** remain open to public critique, falsification, and **SPARRING** review inside the [BUMPS® Platform](https://www.bumps.app) itself.
 
-Interested in contributing research, historical scholarship, civic data, or pilot communities to either initiative? Connect via **[the BUMPS® Platform](https://www.bumps.app)** or the **[Contact](/connect)** page.
+Interested in contributing research, historical scholarship, civic data, or pilot communities to either initiative? Connect via the [BUMPS® Platform](https://www.bumps.app) or the **[Contact](/connect)** page.
 
 > [!IMPORTANT] Key Points
-> - The **Open Public Problems Initiative** aims to make the world's public problems visible, accessible, and actionable at scale as open, corroborated **BUMPSCAPES™** on **[the BUMPS® Platform](https://www.bumps.app)**.
+> - The **Open Public Problems Initiative** aims to make the world's public problems visible, accessible, and actionable at scale as open, corroborated **BUMPSCAPES™** on the [BUMPS® Platform](https://www.bumps.app).
 > - The **Historical Bumpstrata Dig** uses budgeted analytical AI — under strict human scholarly verification — to examine pivotal historical events as decision-point anchors, tracing **Participants**, **Compasses**, **DEBASE**, **SPARRING**, and what new bumps emerged into the **Bumpstrata™** beneath modern civilisation.
 > - Both projects enforce **HI over AI** human sovereignty, open public portability, and recursive **SPARRING** self-correction.

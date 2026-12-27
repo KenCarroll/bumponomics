@@ -17,14 +17,14 @@ exit_tests:
 
 # 2.3.2 Major Economic Revolutions
 
-Chapter 2.3.1 looked at seventeen major schools of economic thought — how thinkers tried to explain and organise economic life. Alongside those theories, human history has been reshaped by five major **economic revolutions**: deep structural waves in energy, technology, and organisation that repeatedly changed how goods are produced, traded, and valued (**Encyclopaedia Britannica**).
+Chapter 2.3.1 reviewed seventeen schools of economic thought. Alongside those ideas, human history has been reshaped by five massive **economic revolutions**: deep structural waves in energy, tools, and organisation that repeatedly rewrote how goods are made, traded, and valued (**Encyclopaedia Britannica**).
 
 <figure class="editorial-figure">
   <img src="/images/economic-revolutions-waves.jpg" alt="Editorial watercolour illustration titled Five Accelerating Economic Waves showing five rising overlapping waves from left to right: 1. Agricultural, 2. Commercial, 3. Industrial, 4. Digital, and 5. AI Era, accelerating from millennia to decades." loading="lazy" />
-  <figcaption><strong>Five Accelerating Economic Waves:</strong> each technological wave compresses the time between breakthroughs — outpacing industrial-era economic rules.</figcaption>
+  <figcaption><strong>Five Accelerating Economic Waves:</strong> each technological wave compresses the time between breakthroughs, outpacing industrial-era economic rules.</figcaption>
 </figure>
 
-Layering these historical waves on top of economic theory reveals a striking pattern. Every revolution solved the bottlenecks of its era while generating larger, faster, and more tightly coupled problems that quickly outgrew the economic rules built for the previous age.
+Laying these waves over economic history exposes an unmistakable pattern. Every revolution cracked the bottlenecks of its era while creating bigger, faster, more tightly wired problems that quickly outgrew the accounting rules built for the previous age.
 
 ---
 
@@ -44,47 +44,30 @@ Layering these historical waves on top of economic theory reveals a striking pat
 
 ### 1. The Agricultural Revolution (c. 10,000 BCE; Later Waves 17th–20th c.)
 
-* **The Shift:** Humanity moved from nomadic hunting and gathering to settled farming and animal domestication. Later waves — including British and Scottish farming improvements and the 20th-century Green Revolution — multiplied crop yields further (**Encyclopaedia Britannica**).
-* **Economic Impact:** Reliable food surpluses enabled permanent towns, property rights, tax systems, and specialised trades. Later leaps in farm productivity freed labour for growing cities.
-* **New Problems Created:** Settled surpluses also introduced land concentration, single-crop vulnerability, taxation conflicts, and sharper hierarchy.
+Humanity shifted from nomadic hunting and gathering to settled farming and animal domestication, with later waves (British and Scottish farming improvements and the twentieth-century Green Revolution) multiplying crop yields again (**Encyclopaedia Britannica**). Reliable food surpluses unlocked permanent towns, property rights, tax systems, and specialised trades. Yet settled surpluses also brought land concentration, single-crop fragility, tax conflicts, and sharper social hierarchy.
 
 ### 2. Commercial Expansion (c. 15th–18th Centuries)
 
-* **The Shift:** Long-distance maritime trade, colonial empires, mercantilism, and early financial institutions — including joint-stock companies and Europe's earliest banknotes, issued by **Stockholms Banco** in 1661.
-* **Economic Impact:** Connected regional markets across continents and laid the groundwork for modern banking, credit, and global supply chains.
-* **New Problems Created:** Imperial extraction displaced indigenous societies and established ways of life, fuelled speculative bubbles, and concentrated power in chartered monopolies — the bottlenecks **Adam Smith** later challenged (Chapter 2.3.1).
+Long-distance maritime trade, colonial empires, mercantilism, and early financial inventions (including joint-stock companies and Europe's earliest banknotes, issued by **Stockholms Banco** in 1661) wired regional markets across oceans. They laid the foundations of modern banking, credit, and global trade. At the exact same time, imperial extraction displaced indigenous societies, fuelled speculative bubbles, and concentrated power inside chartered monopolies, the very bottlenecks **Adam Smith** challenged in Chapter 2.3.1.
 
 ### 3. The Industrial Revolutions (Mid-18th to Early 20th Century)
 
-* **First Industrial Revolution (c. 1760–1840):** Water and steam power, mechanised textiles, iron, and the factory system moved production out of workshops into cities (**Encyclopaedia Britannica**).
-* **Second Industrial Revolution (c. 1870–1914):** Steel, electricity, chemicals, internal combustion engines, assembly lines, and telegraph/rail networks scaled mass production and global trade.
-* **Economic Impact:** Unlocked sustained per-capita output growth, wage labour, urbanisation, corporate finance, and early labour movements.
-* **New Problems Created:** Factory towns brought severe worker exploitation, recurring downturns, urban pollution, and fossil-fuel dependence — triggering the Marxist, Neoclassical, Pigouvian, and Keynesian responses in Chapter 2.3.1.
+The **First Industrial Revolution** (c. 1760–1840) harnessed water and steam power, mechanised textiles, iron, and the factory system, pulling work out of cottages into cities (**Encyclopaedia Britannica**). The **Second Industrial Revolution** (c. 1870–1914) added steel, electricity, chemicals, combustion engines, assembly lines, and rail and telegraph networks.
+
+Together they unleashed sustained per-capita growth, wage labour, and corporate finance. Yet factory towns also brought harsh worker exploitation, recurring crashes, urban smog, and fossil-fuel dependence, triggering the Marxist, Neoclassical, Pigouvian, and Keynesian debates of Chapter 2.3.1.
 
 ### 4. The Digital Revolution (Mid-to-Late 20th Century)
 
-* **The Shift:** Transistors, computing, automation, telecommunications, and the internet transformed how information is stored and moved.
-* **Economic Impact:** Shifted wealth and productivity towards software, data, services, and globally distributed supply chains.
-* **New Problems Created:** Network effects bred platform concentration, hollowed out regional manufacturing, accelerated financial contagion, and flooded human attention with nonstop noise.
+Transistors, computing, automation, telecommunications, and the internet transformed how information moves. Wealth and productivity shifted rapidly towards software, data, services, and global supply chains. Yet network effects also bred dominant platform monopolies, hollowed out regional manufacturing, sped up financial contagion, and flooded human attention with relentless noise.
 
 ### 5. The Fourth Industrial / AI-Driven Wave (21st Century, Ongoing)
 
-* **The Shift:** Convergence of AI, robotics, cloud/IoT infrastructure, and biotechnology — widely framed as the **Fourth Industrial Revolution** (**Klaus Schwab**, World Economic Forum, 2016) — automating or augmenting cognitive work alongside physical systems.
-* **Economic Impact:** Still unfolding across labour markets, energy demand, productivity, and regulation.
-* **New Problems Created:** AI directly enters human judgement, creativity, and governance while running on an industrial-era operating system that prices neither human bandwidth nor planetary limits.
+Now AI, robotics, cloud and IoT infrastructure, and biotechnology are converging into what **Klaus Schwab** (World Economic Forum, 2016) framed as the **Fourth Industrial Revolution**, automating and augmenting cognitive work alongside physical machines. The shift is rewriting labour markets, energy demand, and regulation in real time. Worse, AI enters human judgement and governance while running on an industrial-era operating system that prices neither human bandwidth nor planetary limits.
 
 ---
 
 ## Why Revolutions Outpace Economic Rules
 
-Putting Chapters 2.3.1 and 2.3.2 side by side clarifies the growing mismatch:
+Putting Chapters 2.3.1 and 2.3.2 side by side exposes the widening gap. Economic theories answered real pieces of earlier eras (price discovery, demand stabilisation, commons rules, human capabilities, visible care, biophysical limits), yet each stalled at a boundary. Meanwhile, technological revolutions kept multiplying our speed and scale while our core ledger stayed stuck in industrial-era volume counting.
 
-* **Economic theories** solved real pieces of earlier eras — price discovery, demand stabilisation, commons governance, human capabilities, visible care, and biophysical limits — yet each stalled at a boundary.
-* **Economic revolutions** kept multiplying our productive speed and scale — from farm surpluses to steam factories, global data networks, and now artificial intelligence — while our underlying economic operating system remained locked in industrial-era volume accounting.
-
-Before asking what a fresh, self-adapting economic system would look like, there is one more real-world layer to add: what happens when individual nations deliberately try to turn their own economies around? **[2.3.3 National Turnarounds](./11-economic-transformation-lessons-from-history.md)** examines eight post-war national turnarounds before bridging into **Russell Ackoff's** idealised design.
-
-> [!IMPORTANT] Key Points
-> - Five major **economic revolutions** — Agricultural, Commercial/Early Modern, Industrial (First and Second), Digital/Information, and the ongoing Fourth Industrial / AI-driven wave — repeatedly reshaped how goods are produced, traded, and valued.
-> - Each wave solved earlier bottlenecks while creating larger, faster problems that outgrew the economic rules built for the previous era.
-> - Next, **Chapter 2.3.3** adds a third practical layer — eight post-war national economic turnarounds — before pivoting into **Part III — Choosing a Strategy** (`3.1` What Is Strategy? → `3.2` Situational Analysis → `3.3` Strategic Synthesis).
+Before asking what a self-adapting economic model could look like, there is one more intensely practical layer to check: what actually happens when real countries try to turn their own economies around? We examine eight post-war national turnarounds next in **[2.3.3 National Turnarounds](./11-economic-transformation-lessons-from-history.md)**.

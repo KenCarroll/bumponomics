@@ -21,21 +21,19 @@ exit_tests:
 
 # <BumpsIcon name="holon" :size="28" /> 2.2.5 Systems
 
-Chapter 2.2.4 looked at how today's economy turns everyday needs into standalone products, services, and solution buffers. Over decades, however, those solutions never stay standalone — they **layer on top of one another** and interlock into vast **Systems-of-Systems** (**Mark W. Maier**, *Architecting Principles for Systems-of-Systems*, 1998).
+Chapter 2.2.4 showed how today's economy converts everyday needs into standalone products, services, and solution buffers. Over decades, those solutions never stay standalone. They **stack on top of one another** and interlock into vast **Systems-of-Systems** (**Mark W. Maier**, *Architecting Principles for Systems-of-Systems*, 1998).
 
-Think of something as ordinary as tapping a payment card at a corner shop. That single one-second transaction silently depends on an entire stack of older systems layered across decades: local retail software, mobile telecoms, fibre-optic backbones, satellite timing, power grids, banking clearinghouses, legal contracts, rare-earth mining, and maritime shipping.
+Think of tapping a bank card at a corner shop. That one-second tap depends silently on an entire stack of older systems layered across decades: local retail software, mobile telecoms, fibre backbones, satellite timing, power grids, banking clearinghouses, legal contracts, rare-earth mining, and container shipping.
 
 ---
 
 ## How Solutions Layer Into Holons
 
-In 1967, author and systems thinker **Arthur Koestler** (*The Ghost in the Machine*) coined the word **holon** to describe a unit that is simultaneously a **complete whole on its own** and a **working part of a larger whole**. A cell is a whole inside an organ; a household is a whole inside a town; a power station is a whole inside a national grid.
+In 1967, author and systems thinker **Arthur Koestler** (*The Ghost in the Machine*) coined the word **holon** for a unit that is simultaneously a **complete whole on its own** and a **working part of a larger whole**. A cell is a whole inside an organ; a household is a whole inside a town; a power station is a whole inside a national grid.
 
-Human technology and economies grow the exact same way — by stacking older working solutions as foundations for newer ones:
+Human technology and economies grow the exact same way, stacking older working solutions as foundations for newer ones. Railways enabled national mail and industrial factories; electricity enabled home appliances and telecoms; digital computing enabled global supply chains and artificial intelligence.
 
-* **Each generation builds on yesterday's infrastructure:** Railways enabled national mail and industrial factories; electricity enabled home appliances and telecommunications; digital computing enabled global supply chains and artificial intelligence.
-* **Independent systems remain independently managed:** As **Mark Maier** (1998) noted, a true **System-of-Systems** is not controlled by one central designer — its parts (grids, banks, hospitals, logistics firms, regulators) are owned, funded, and governed separately, yet have to operate together every minute.
-* **Emergent capability appears at the seams:** Combining independent systems unlocks extraordinary speed, convenience, and reach that no single product or firm could ever deliver alone.
+As **Mark Maier** (1998) pointed out, a true **System-of-Systems** has no single central designer. Its moving parts (grids, banks, hospitals, logistics firms, regulators) are owned, funded, and governed separately, yet have to operate together every minute. Combining them unlocks astonishing speed and convenience that no single firm could ever build alone.
 
 ```mermaid
 flowchart BT
@@ -48,33 +46,28 @@ flowchart BT
 
 ## Three Systems Laws in Plain Sight
 
-Layered **Systems-of-Systems** make three foundational systems-thinking ideas immediately visible in everyday economic life:
+Layered **Systems-of-Systems** put three foundational systems laws right in front of our eyes:
 
-1. **Emergence:** When parts connect, whole new properties appear that no single part possesses on its own — as physicist **Philip W. Anderson** put it, *"more is different"* (1972). Traffic jams, housing bubbles, thriving high streets, and financial crashes are all **emergent properties** of how independent actors and systems interact, not plans written by one mastermind.
-2. **Feedback Loops:** Every action sends signals back through the stack (**Donella Meadows**, *Thinking in Systems*, 2008). **Balancing loops** stabilise a system (like a thermostat or a fair price signal); **reinforcing loops** amplify whatever is already happening — compounding wealth, debt, hype, or ecological loss until something hits a hard ceiling.
-3. **Tight Coupling & Path Dependence:** Once layers lock onto one another (**W. Brian Arthur**, 1994; **Charles Perrow**, *Normal Accidents*, 1984), small local failures stop staying local and cascade unpredictably across the whole stack.
+1. **Emergence:** When parts connect, brand-new properties appear that no single part holds on its own. As physicist **Philip W. Anderson** put it, *"more is different"* (1972). Traffic jams, housing bubbles, thriving high streets, and financial crashes are all **emergent properties** of how independent actors interact, not plots scripted by one mastermind.
+2. **Feedback Loops:** Every action sends signals back through the stack (**Donella Meadows**, *Thinking in Systems*, 2008). **Balancing loops** stabilise a system (like a thermostat or a fair price signal); **reinforcing loops** amplify whatever is already running, compounding wealth, debt, hype, or ecological loss until something slams into a ceiling.
+3. **Tight Coupling & Path Dependence:** Once layers lock onto one another (**W. Brian Arthur**, 1994; **Charles Perrow**, *Normal Accidents*, 1984), small local failures stop staying local and ripple unpredictably across the whole stack.
 
 ---
 
 ## The Hidden Cost of Layered Complexity
 
-Layering solutions into nested holons delivers immense capability — until three quiet vulnerabilities build up across the stack:
+Stacking solutions into nested holons delivers immense capability, until stubborn vulnerabilities start piling up underneath.
 
-1. **Forgotten Assumptions:** New layers are built on top of legacy rules, software, or infrastructure long after everyone forgets *which old problem* the buried layer was designed to solve.
-2. **Brittle Cascading Shocks:** A drought in one shipping canal, a cyber outage at one cloud provider, or a credit freeze at one bank can stall thousands of seemingly unrelated businesses and households within hours.
-3. **Maintenance Overhead:** Every surviving layer demands continuous energy, capital, regulation, and human attention just to keep standing — leaving less room for genuine renewal.
+One is **forgotten assumptions**. New layers get bolted onto legacy rules, software, or infrastructure long after everyone forgets *which old problem* the buried layer was built to hold back. Another is **brittle cascading shocks**: a drought in one shipping canal, an outage at one cloud provider, or a credit freeze at one bank can stall thousands of unrelated firms and households within hours.
 
-### Taming Uncertainty — Without Biological Agency
+Then comes **maintenance overhead**. Every surviving layer demands continuous energy, capital, regulation, and human attention just to stay upright. Eventually, keeping yesterday's stack running eats the room needed for real renewal.
 
-Humans build these layered **Systems-of-Systems** for a deeply practical reason: they **tame our operating environment and reduce uncertainty** (**Karl Friston**, 2010). Clean water pipes, electrical grids, climate-controlled buildings, and global logistics shield daily life from weather, scarcity, and disruption.
+### Taming Uncertainty Without Biological Agency
 
-Yet non-living systems share a decisive limit: **they possess no biological agency.** Unlike a forest or a human body, a power grid, tax code, or supply chain cannot independently heal, adapt, or co-evolve when its environment shifts — it only runs until humans redesign or replace it.
+Humans build these layered **Systems-of-Systems** for a deeply practical reason: they **tame our operating environment and reduce uncertainty** (**Karl Friston**, 2010). Clean water pipes, electrical grids, warm buildings, and global logistics shield daily life from weather and scarcity.
 
-Now, with the rapid rise of **artificial intelligence**, something unprecedented is entering those layers. Software systems are beginning to act, optimise, and interact at machine speed across finance, logistics, media, and governance — generating **new emergent behaviours** that even their creators are still struggling to understand, yet still without biological life, lived stakes, or genuine living wellbeing.
+Yet non-living systems share one hard limit: **they hold no biological agency.** Unlike a forest or a human body, a power grid, tax code, or supply chain cannot heal, adapt, or co-evolve on its own when the world shifts. It simply runs until humans redesign or replace it.
 
-Yet no system ever exists in a vacuum — every element inside a bounded system remains wired to countless outside relationships across biological, technological, and human webs. That brings us to **[2.2.6 Networks](./226-networks.md)**.
+Now, with the rapid rise of **artificial intelligence**, something unfamiliar is entering those stacks. Software is beginning to act, optimise, and interact at machine speed across finance, logistics, media, and governance, generating **new emergent behaviours** that even its creators struggle to predict, still without biological life, lived stakes, or real wellbeing.
 
-> [!IMPORTANT] Key Points
-> - Standalone products and solutions layer over time into nested **holons** (**Koestler**, 1967) and independently managed **Systems-of-Systems** (**Maier**, 1998), helping tame our environment and reduce uncertainty.
-> - Layered systems make **emergence** (**Anderson**, 1972), **feedback loops** (**Meadows**, 2008), and **tight coupling** (**Perrow**, 1984) visible — yet inanimate systems have no biological agency to evolve on their own, while AI now adds unfamiliar emergent behaviours without living stakes.
-> - Next, **Chapter 2.2.6** examines the **Networks** underneath — showing why no bounded system sits in a vacuum, and how biological, technical, and human webs transmit shocks across boundaries.
+And no system ever sits in a vacuum. Every piece inside a bounded system stays wired to outside relationships across biological, technical, and human webs. We look at those open webs next in **[2.2.6 Networks](./226-networks.md)**.

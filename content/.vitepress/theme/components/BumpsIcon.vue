@@ -53,7 +53,11 @@ import {
   mdiAccountMusicOutline,
   mdiHeartBrokenOutline,
   mdiCalendarClockOutline,
-  mdiShapePlus
+  mdiShapePlus,
+  mdiArrowExpandAll,
+  mdiEyeOutline,
+  mdiDoorOpen,
+  mdiPlayCircleOutline
 } from '@mdi/js'
 
 const props = defineProps({
@@ -142,7 +146,11 @@ const MDI_MAP = {
   collaborate: mdiAccountGroupOutline,
   coopete: mdiScaleBalance,
   compete: mdiSwordCross,
-  what: mdiShapePlus
+  what: mdiShapePlus,
+  opportunity: mdiArrowExpandAll,
+  visible: mdiEyeOutline,
+  accessible: mdiDoorOpen,
+  actionable: mdiPlayCircleOutline
 }
 
 const customBrandImg = computed(() => {

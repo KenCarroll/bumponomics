@@ -18,63 +18,56 @@ exit_tests:
 
 # 5.2.4 Societal Implications
 
-A genuinely new economic operating system does not stay confined to spreadsheets or central banks. If **BUMPONOMICS®** succeeds at scale, its ripples reshape how power is exercised, what humanity chooses to build, how law adapts, and how we live inside nature.
+A real economic shift never stays neatly trapped inside spreadsheets or central banks. If **BUMPONOMICS®** takes hold at scale, its shockwaves reshape how power works, what we bother building, how laws adapt, and how we live inside nature.
 
-To map those systemic outcomes clearly, we can examine them through the **PESTEL** framework (*Political, Economic, Social, Technological, Environmental, Legal* — originating in **Francis Aguilar's** *Scanning the Business Environment*, 1967).
+To map those outcomes without missing a corner, we walk through all six **PESTEL** dimensions (*Political, Economic, Social, Technological, Environmental, Legal*, originated by **Francis Aguilar**, *Scanning the Business Environment*, 1967).
 
 ---
 
 ## Political and Social Shifts: Power in Plain Sight
 
-### <BumpsIcon name="political" :size="18" /> Political — From Periodic Party Voting to Continuous Civic Action
-Politics today asks citizens to cast one blunt vote every four or five years for a bundled party manifesto — leaving lobbying, tenders, and unpriced spillovers largely opaque between elections.
+### <BumpsIcon name="political" :size="18" /> Political: From Periodic Party Voting to Continuous Civic Action
+Politics today hands citizens one blunt ballot every four or five years for a bundled party manifesto. Between elections, lobbying, public tenders, and unpriced spillovers mostly disappear behind closed doors.
 
-When **BUMPS®** operates at Macro state scale with a visible, accessible, and actionable **Marketplace of Problems**, citizens gain **continuous public telemetry** on public services, tenders, macro trends, and Micro/Meso movements. Politics refocuses directly onto corroborated **4D** problems and a collective **Compass**, surfacing second- and third-order **TRADE-OFFS** before policy locks in.
+When **BUMPS®** runs at Macro state scale with an open, actionable **Marketplace of Problems**, citizens get **continuous public telemetry** on public services, tenders, macro trends, and Micro/Meso movements. Politics locks back onto corroborated **4D** problems and a collective **Compass**, surfacing second- and third-order **TRADE-OFFS** before laws harden.
 
-Rather than waiting years to swap partisan bundles, citizens effectively **"vote" continuously** by contributing perspectives, corroboration, and scrutiny in plain sight (**Hélène Landemore**, *Open Democracy*, 2020). Formal elections shift from routine tribal theatre towards **structural re-organisation** whenever underlying **BUMPSCAPES™** change fundamentally — while preserving constitutional checks and minority protections.
+Instead of waiting years to trade one tribal bundle for another, citizens **"vote" continuously** by contributing perspectives, corroboration, and scrutiny in plain sight (**Hélène Landemore**, *Open Democracy*, 2020). Formal elections shift from routine partisan theatre towards **structural re-organisation** whenever underlying **BUMPSCAPES™** change fundamentally, while keeping constitutional checks and minority rights intact.
 
-### <BumpsIcon name="social" :size="18" /> Social — Problems as Visible Social Magnets
-Most people experience organisational and civic power as an opaque game whose real rules are never spoken aloud.
+### <BumpsIcon name="social" :size="18" /> Social: Problems as Visible Social Magnets
+Most people experience organisational and civic power as a rigged game whose real rules are never spoken out loud.
 
-Once humans recognise that **problems act like social magnets — attracting and repelling people, energy, and coalitions** — the game changes completely. The underlying rules of coordination become known and openly communicated. Power shifts away from static titles and gatekeepers towards those who genuinely transform consequential harm — tested openly through co-determined **4D Consequence** reviews rather than institutional inertia.
+Once people see that **problems act like social magnets**, pulling in and pushing away coalitions, energy, and money, the game changes. The real rules of coordination sit in plain sight. Power shifts away from static titles and gatekeepers towards people who actually transform consequential harm, tested openly through co-determined **4D Consequence** reviews rather than institutional inertia.
 
-**Education** shifts just as deeply: from training people as standardised inputs for static GDP job slots to developing a population of **General Problem Transformers** — skilled in navigating **Micro and Meso problems** as the universal base skillset (**BUMPSKILLS™**). On top of that foundation, learners build deep **specialisation around target problem themes** inside an education system that stays responsive to changing **BUMPSCAPES™** rather than locking curricula to yesterday's economy.
+**Education** shifts just as hard: away from stamping out standardised inputs for yesterday's GDP job slots, towards raising **General Problem Transformers** fluent in **Micro and Meso problems** as a universal baseline (**BUMPSKILLS™**). On top of that base, learners build deep **specialisation around target problem themes** inside an education system that tracks live **BUMPSCAPES™** instead of clinging to dead curricula.
 
 ---
 
 ## Economic and Technological Shifts: What We Build
 
-### <BumpsIcon name="economic" :size="18" /> Economic — Beyond Perpetual Growth
-The economic alteration is structural from the ground up. Today's **pension funds, savings, and institutional investments** are tethered to speculative perpetual corporate equity and endless throughput growth.
+### <BumpsIcon name="economic" :size="18" /> Economic: Beyond Perpetual Growth
+The economic shift reaches the foundations. Today's **pension funds, savings, and institutional investments** are bolted onto speculative perpetual corporate equity and endless throughput growth.
 
-As **BUMPONOMICS** matures, extractive perpetual corporations gradually give way to **problem-bound organisations** — discrete swarms that dissolve cleanly at negligible gains alongside durable charters that endure only while their persistent problem class remains live. Capital markets do not collapse; they evolve away from speculating on permanent organisational survival towards the three-pot funding structure (Chapter 5.2.3): **Stewardship Revenue Bonds** and durable utility charters protecting long-term retiree solvency, diversified **Outcome Funds**, and a **Marketplace of Problems** funding verified dissolution.
+As **BUMPONOMICS** matures, extractive perpetual corporations give way to **problem-bound organisations**: temporary swarms that close at negligible gains alongside durable charters enduring only while their persistent problem class remains live. Capital markets do not crash; they migrate into the three-pot structure (Chapter 5.2.3): **Stewardship Revenue Bonds** and utility charters securing retiree solvency, diversified **Outcome Funds**, and a **Marketplace of Problems** paying for verified dissolution.
 
-### <BumpsIcon name="technological" :size="18" /> Technological — Radical Selectivity in What We Produce
-The technological implications are equally profound. Strip away manufactured demand and speculative churn, and society confronts a stark personal litmus test: ***if no one paid you to chase contrived output, where would you intrinsically invest your TRADE-OFFS (Time, Resources, Attention, Direction, Energy)?***
+### <BumpsIcon name="technological" :size="18" /> Technological: Radical Selectivity in What We Produce
+Strip away manufactured demand and speculative churn, and you hit one sharp personal test: ***if no one paid you to chase contrived output, where would you actually invest your TRADE-OFFS (Time, Resources, Attention, Direction, Energy)?***
 
-Most people would invest first in family, health, food, craft, care, and their living surroundings. Complex, specialised technology — medicine, clean grids, aviation, basic science — still emerges wherever a shared problem warrants coordinated human **TRADE-OFFS** and patient stewardship capital.
+Most people would put family, health, food, craft, care, and their living surroundings first. Complex, specialised technology (medicine, clean grids, aviation, basic science) still gets built wherever a shared problem justifies coordinated human **TRADE-OFFS** and patient stewardship capital.
 
-What drops drastically is the mountain of disposable, contrived goods and manipulative software — redirecting ingenuity, backed by **Human Intelligence (HI) over AI** and **Large Living Networks**, towards durable, repairable tools that widen living variety without permanent solution scaffolding.
+What collapses is the mountain of disposable junk and manipulative software. Human ingenuity, backed by **Human Intelligence (HI) over AI** and **Large Living Networks**, turns towards durable, repairable tools that widen living variety instead of piling up permanent clutter.
 
 ---
 
 ## Environmental and Legal Shifts: Living Reality
 
-### <BumpsIcon name="environment" :size="18" /> Environmental — Integration Over Control
-Dominant industrial economics has treated nature as a warehouse of inputs and a dumping ground for waste — attempting to **separate humanity from nature in order to control it**.
+### <BumpsIcon name="environment" :size="18" /> Environmental: Integration Over Control
+Industrial economics treated nature as a warehouse of raw parts and a free tip for waste, trying to **separate humanity from nature to control it**.
 
-Under **BUMPONOMICS**, **TRADE-OFFS** and **+GIVE** invert that posture. Capital and human effort shift towards **nurturing and developing organic lifeforms and living ecosystems** rather than exploiting them. Humanity moves from insulating itself inside artificial enclosures of inanimate, non-adapting objects (Chapter 2.2.3) towards **integrating actively with living nature** — turning daily interaction back into living co-evolution and expanding biological variety as the foundation of lasting prosperity.
+Under **BUMPONOMICS**, **TRADE-OFFS** and **+GIVE** flip that stance on its head. Capital and human effort shift towards **nurturing living ecosystems** instead of stripping them. Humanity steps out of its insulated shell of dead, non-adapting objects (Chapter 2.2.3) back into **living co-evolution with nature**, expanding biological variety as the bedrock of real prosperity.
 
-### <BumpsIcon name="legal" :size="18" /> Legal — Adaptive Law Grounded in What Actually Works
-Modern legal systems accumulate layers of static statutes designed largely to protect legacy property claims, perpetual corporate charters, and yesterday's institutional compromises.
+### <BumpsIcon name="legal" :size="18" /> Legal: Adaptive Law Grounded in What Actually Works
+Modern legal codes pile up thick layers of static statutes built mostly to guard legacy property claims, perpetual corporate charters, and yesterday's political deals.
 
-In a problem-transforming economy, **law itself adapts around real emerging problems and hard evidence of what actually works**. Rules become lighter, testable, and faster to update: giving temporary organisations simple legal status and clear handoff rules, enforcing hard ecological and fairness baselines, and retiring old laws once the problems behind them have dissolved.
+In a problem-transforming economy, **law adapts around real emerging problems and hard evidence of what actually works**. Rules become lighter, testable, and faster to retire: giving temporary organisations clear legal standing and clean handoffs, enforcing hard ecological and fairness floors, and sunsetting old laws once the problems behind them dissolve.
 
-Seeing how these shifts play out across politics, capital, technology, nature, and law sets up the final practical test. In **[Part VI — Applications](../05-seeing-it-in-motion/00-part-5-summary.md)**, we move from macro horizons to everyday reality — walking an end-to-end worked example and tracing how adoption unfolds across Micro, Meso, and Macro scales.
-
----
-
-> [!IMPORTANT] Key Points
-> - **Power & Politics:** Making problems visible as social magnets on a shared landscape — with second- and third-order impacts exposed — fundamentally alters how political and social power operate.
-> - **Economy & Technology:** Temporary problem-transforming organisations shift capital away from perpetual corporate equity speculation towards Stewardship Bonds, Outcome Funds, and Problem Marketplaces — cutting contrived technological churn while backing genuinely enabling tools.
-> - **Environment & Law:** Society shifts from separating from nature to integrating with living ecosystems, backed by adaptive law anchored to emerging problems and empirical evidence of what works.
+Now comes the real-world test. In **[Part VI — Applications](../05-seeing-it-in-motion/00-part-5-summary.md)**, we step down from macro horizons into daily life, walking an end-to-end worked example and tracing how adoption unfolds across Micro, Meso, and Macro scales.

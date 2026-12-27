@@ -17,47 +17,39 @@ exit_tests:
 
 # <BumpsIcon name="problem" :size="28" /> 4.4.4 Forming Problems
 
-> *"A problem clearly stated is a problem half solved."*
-> — **Attributed to Dorothea Brande** (1893–1948)
+Even after a breakdown clears **The 4Ds** (Chapter 4.4.2) and **Proof-of-Problem** (Chapter 4.4.3), how people **form** and put words to it decides whether anything useful happens next.
 
-Even after a breakdown is corroborated through **The 4Ds** (Chapter 4.4.2) and **Proof-of-Problem** (Chapter 4.4.3), how people **form** and put words to a problem quietly determines whether anything useful happens next.
-
-In cognitive psychology, **Amos Tversky** and **Daniel Kahneman** (*Science*, 1981) demonstrated that merely changing how the exact same reality is framed dramatically alters how human beings judge risk and act. Equally important, **Horst Rittel and Melvin Webber's** (1973) first law of **wicked problems** states that *"there is no definitive formulation of a wicked problem"* — how participants form, bound, and name a messy real-world breakdown determines whether they unlock collaboration or collapse into blame.
+Psychologists **Amos Tversky** and **Daniel Kahneman** (*Science*, 1981) proved that simply changing how the exact same reality gets framed flips how people judge risk and act. **Horst Rittel and Melvin Webber's** (1973) first law of **wicked problems** goes further: *"there is no definitive formulation of a wicked problem."* As **Dorothea Brande** noted, stating a problem well gets you halfway there. State it badly, and the room collapses into blame.
 
 ---
 
 ## Nine Dimensions of Forming a Problem
 
-Forming a problem cleanly — especially a wicked one — means paying deliberate attention to **nine distinct dimensions**, grouped into three practical triads:
+Forming a problem well, especially a messy one, means paying deliberate attention to **nine dimensions**, grouped into three practical triads:
 
 ### Grounding Reality (Dimensions 1–3)
-1. **Experience:** How you personally arrived at this problem — the concrete encounters, delays, or losses that brought it into view.
-2. **Circumstance:** The real physical, institutional, and economic conditions under which the problem arises, rather than an abstract textbook scenario.
-3. **Concern:** The specific subject of interest or living stake that actually matters — separating what is genuinely at risk from passing distractions.
+1. **Experience:** How you personally ran into this problem: the real encounters, delays, or losses that put it in front of you.
+2. **Circumstance:** The actual physical, institutional, and economic conditions producing it, rather than a sterile textbook sketch.
+3. **Concern:** The specific living stake actually at risk, separating what matters from passing noise.
 
 ### Shaping the Boundary (Dimensions 4–6)
-4. **Framing:** How you perceive the problem from your vantage point — noticing what your angle illuminates and what it quietly leaves in shadow.
-5. **Naming:** How you verbalise the problem in plain language. Loaded labels smuggle in hidden bias or premature solutions; plain naming keeps reality inspectable.
-6. **Containing:** How you scope and bound the problem so it stays actionable without pretending wider upstream forces do not exist — breaking overwhelming Macro **HUMPS** down into workable **BUMPS®** and consumable **LUMPS** (Chapter 4.2.2). Drawing that line is a working guess at a **Markov blanket** (Chapter 2.2.1) — and grouping related problems into a shared **Space** is a nested **Separation of Concerns** (**Edsger Dijkstra**, 1974) boundary judgement for finite human minds.
+4. **Framing:** How you view the problem from where you stand, noticing what your angle lights up and what it leaves in shadow.
+5. **Naming:** How you put the problem into plain words. Loaded labels smuggle in hidden bias or pet solutions; plain naming keeps reality open to inspection.
+6. **Containing:** How you bound the problem so it stays workable without pretending wider forces do not exist, breaking vast Macro **HUMPS** into workable **BUMPS®** and consumable **LUMPS** (Chapter 4.2.2). Drawing that line is a working guess at a **Markov blanket** (Chapter 2.2.1). Grouping linked problems into a shared **Space** is a nested **Separation of Concerns** (**Edsger Dijkstra**, 1974) judgement built for finite human minds.
 
 ### Navigating Social Tension (Dimensions 7–9)
-7. **Blaming:** The human reflex to pin systemic breakdowns onto individual scapegoats rather than examining the shared rules and incentives keeping the problem alive.
-8. **Polarisation:** How charged naming and blaming push participants into rigid, extreme corners where curiosity and learning stop.
-9. **Common Ground:** Establishing neutral, safe places where differing participants can stand beside the shared evidence without losing face — putting **DEBASE** (Chapter 4.3.3) directly to work.
+7. **Blaming:** The reflex to pin systemic breakdowns onto easy scapegoats instead of inspecting the rules and incentives keeping the problem alive.
+8. **Polarisation:** How loaded naming and blaming drive people into rigid corners where curiosity and learning die.
+9. **Common Ground:** Building neutral, safe ground where differing participants can stand beside shared evidence without losing face, putting **DEBASE** (Chapter 4.3.3) to work.
 
 ---
 
-## Why Clean Problem Formation Matters
+## Why Honest Problem Formation Matters
 
-Compare two ways of forming the exact same breakdown inside a busy outpatient clinic. Formed poorly, management declares *"lazy receptionists are causing appointment backlogs"* (Blaming) and buys an expensive booking app (solution-smuggling). Receptionists grow defensive, clinicians ignore the new tool, and missed appointments keep rising.
+Compare two ways of forming the exact same breakdown inside a busy outpatient clinic. Formed badly, management declares *"lazy receptionists are causing appointment backlogs"* (Blaming) and buys an expensive booking app (solution-smuggling). Receptionists shut down, clinicians ignore the app, and missed appointments climb.
 
-Formed cleanly across the three triads, the clinic grounds shared **Experience** and **Circumstance** (phone lines jammed between 8:00 and 9:00 a.m. by repeat test-result calls), **Contains** the boundary to morning triage rather than blaming staff, and **Names** the breakdown plainly: *"patients cannot tell whether their test results are ready without calling reception."* Held on **Common Ground**, clinicians, receptionists, and patients immediately see cheaper moves — such as automated result-ready notices — that dissolve the backlog without a single blame meeting.
+Formed well across the three triads, the clinic grounds shared **Experience** and **Circumstance** (phone lines jammed between 8:00 and 9:00 a.m. by repeat test-result calls), **Contains** the boundary to morning triage instead of blaming staff, and **Names** the breakdown plainly: *"patients cannot tell whether their test results are ready without ringing reception."* Standing on **Common Ground**, clinicians, receptionists, and patients spot cheaper moves immediately, such as automated result-ready texts, dissolving the backlog without one blame meeting.
 
-Crucially, forming a problem never means **locking it down**. Because real **BUMPS®** (*Big UnTransformed Meaningful Problematic Situations™*) are complex adaptive constellations of interacting **4D** problems, they shift and morph the moment you engage them. Clean formation simply gives participants a live starting point — which iterative action and review (Chapter 4.5.1) then tests, learns from, and reshapes in motion.
+Forming a problem never means **locking it in concrete**. Real **BUMPS®** (*Big UnTransformed Meaningful Problematic Situations™*) are complex adaptive clusters of interacting **4D** problems. They shift the moment you touch them. Honest formation simply hands everyone a live starting line, which iterative action and review (Chapter 4.5.1) test and reshape in motion.
 
-Yet even cleanly formed problems with identical severity behave completely differently depending on how tangled they are underneath. That brings us to **[4.4.5 Problem Complexity](./345-problem-complexity.md)**.
-
-> [!IMPORTANT] Key Points
-> - How a problem is framed and named shapes every move that follows (**Tversky & Kahneman**, 1981).
-> - Clean problem formation balances nine dimensions across three triads: **Grounding Reality** (*Experience, Circumstance, Concern*), **Shaping the Boundary** (*Framing, Naming, Containing*), and **Navigating Social Tension** (*Blaming, Polarisation, Common Ground*).
-> - Problem formation is **provisional, never a rigid lock-down**: complex adaptive **BUMPS®** morph as you engage them, and continuous action-and-review loops revise the boundary as real feedback arrives.
+Yet two well-formed problems carrying identical severity can behave completely differently once you poke them. We unpack why next in **[4.4.5 Problem Complexity](./345-problem-complexity.md)**.

@@ -15,33 +15,30 @@ exit_tests:
 
 # <BumpsIcon name="holon" :size="28" /> 6.4.1 Local Government
 
-Towns, cities, and regional authorities sit closest to lived reality — housing, local roads, schools, eldercare, waste, public space, and local watersheds. Yet municipal teams are routinely caught between tight central budgets, noisy one-sided consultations dominated by the loudest attendees, and siloed departments that treat connected street-level breakdowns as separate ticket queues.
+Towns, cities, and regional authorities live closest to everyday reality: housing, local roads, schools, eldercare, bins, parks, and shared watersheds. Yet council teams stay squeezed between tight central budgets, loud town-hall hearings dominated by a tiny vocal minority, and siloed departments treating connected street-level breakdowns like separate ticket queues.
 
 ---
 
 ## Restoring Local Sensing and Reversible Civic Pilots
 
-Applying **BUMPS®** thinking at the municipal and regional level restores local adaptability without inflating bureaucracy. Matching each civic **Space** to its natural home scale — a street, neighbourhood, or shared river valley (Chapter 4.2.2) — preserves local practical know-how (*mētis*; **James C. Scott**, 1998) instead of imposing uniform blueprints from afar.
+Bringing **BUMPS®** thinking into municipal and regional government restores local adaptability without bloating staff rolls. Matching each civic **Space** to its natural home scale (a street, neighbourhood, or shared river valley, Chapter 4.2.2) protects local practical know-how (*mētis*; **James C. Scott**, 1998) instead of dropping uniform central blueprints from on high.
 
-Inside a place-based civic **BUMPSCAPE™**, residents, shopkeepers, frontline care workers, and council officers corroborate real **4D** strain transparently, separating widespread *Dysfunction* from well-organised single-issue lobbying. Rather than committing multi-year municipal capital to irreversible megaprojects, councils run small, time-bound **SPARRING** pilots with upfront falsification triggers and honest **TRADE-OFFS** (as walked end-to-end in Chapter 6.1.1) — delivering visible one-term improvements such as safer school crossings, cleaner high streets, lower waste bills, or faster home-care coordination.
+Inside a place-based civic **BUMPSCAPE™**, residents, shopkeepers, frontline care workers, and council officers corroborate real **4D** strain in the open, separating widespread *Dysfunction* from well-organised single-issue lobbying. Rather than sinking multi-year council funds into irreversible megaprojects, municipalities run small, time-bound **SPARRING** pilots with upfront falsification triggers and honest **TRADE-OFFS** (as walked end-to-end in Chapter 6.1.1). Residents see real one-term wins: safer school crossings, cleaner high streets, lower waste costs, and steadier home-care coordination.
 
 ---
 
 ## Illustrative Scenario: Breaking NIMBY Gridlock Fairly
 
-Local democracy also faces a genuine structural dilemma: **NIMBY deadlock**. Picture a fast-growing metropolitan region where working families and hospital staff face severe housing and commute *Dysfunction* (`4×`), while a wealthy suburban council blocks every medium-density housing and substation upgrade near its commuter rail station.
+Local democracy also runs straight into one stubborn clash: **NIMBY deadlock**. Picture a fast-growing metro region where working families and hospital nurses face severe housing and commute *Dysfunction* (`4×`), while a wealthy suburban council blocks every medium-density housing block and substation upgrade near its commuter rail stop.
 
-Under conventional politics, the clash turns bitter and binary — either local residents stall regional housing for a decade, or a distant national ministry forces construction through by decree, poisoning local trust.
+Under standard politics, the row turns binary and toxic. Either local residents stall regional housing for a decade, or a distant ministry rams construction through by decree and poisons local trust for a generation.
 
-Inside nested **BUMPONOMICS®** Spaces, the deadlock is broken openly on the **TRADE-OFFS** ledger. First, the regional **BUMPSCAPE™** establishes corroborated **4D** harm across the wider labour and transit shed, confirming that the suburban block imposes real spillover costs on neighbouring towns. Second, **DEBASE** surfaces the suburb's legitimate local concerns — overcrowded primary schools, strained drainage, and station parking spillover — separating genuine infrastructure strain from pure exclusion.
+Inside nested **BUMPONOMICS®** Spaces, that deadlock breaks in the open on the **TRADE-OFFS** ledger. To start, the regional **BUMPSCAPE™** establishes corroborated **4D** harm across the wider labour and transit shed, proving the suburban block dumps real spillover bills onto neighbouring towns. At the same time, **DEBASE** surfaces the suburb's real local worries (packed primary schools, stretched storm drains, station parking overflow), separating real infrastructure strain from pure exclusion.
 
-Because verified regional harm crosses the municipal boundary, the nested regional Space exercises a transparent override mandate — **paired upfront with binding local TRADE-OFFS value-sharing**. A dedicated slice of the new development's land-value uplift directly funds the suburb's upgraded storm drains, expanded primary school wing, and safe cycle link *before* the first new homes open.
+Because verified regional harm crosses the town line, the nested regional Space uses a transparent override mandate **paired upfront with binding local TRADE-OFFS value-sharing**. A ring-fenced slice of the new build's land-value uplift directly funds the suburb's upgraded storm drains, expanded primary school wing, and safe cycle link *before* the first new homes open.
 
-Regional housing moves forward, legitimate neighbourhood strain is funded honestly, and public trust survives intact across both new and existing residents. Equally important, building clear sunset clauses and measurable **OOSAWID** reviews into the local charter ensures that if traffic, school capacity, or drainage metrics still worsen after opening, the council and developer remain accountable to adjust rather than walking away once ribbon-cutting photos are taken.
+Regional housing moves ahead, legitimate neighbourhood strain gets funded honestly, and trust survives across old and new residents alike. Wiring clear sunset clauses and measurable **OOSAWID** checks into the local charter ensures that if traffic, school places, or drainage still worsen after opening, the council and developer stay on the hook to fix it instead of vanishing after the ribbon-cutting photos.
 
-When local pressures spill beyond municipal boundaries into national tax law, macro credit, housing finance, and cross-regional infrastructure, they meet **[6.4.2 National Government](./09-national-governments.md)**.
+Notice what shifted at the root. Neither side got flattened by a distant planner, and nobody got to export hidden strain over the town border for free. Putting the real **TRADE-OFFS** on one shared local map turned a decade-long ideological stalemate into a workable bargain that both incoming families and existing neighbours could actually live with and verify over time.
 
-> [!IMPORTANT] Key Points
-> - Place-based **BUMPSCAPES™** give local authorities corroborated civic sensing instead of noisy, unrepresentative public consultations, preserving local *mētis* (**Scott**, 1998).
-> - Small, reversible **SPARRING** pilots protect tight municipal budgets and deliver visible one-term improvements before scaling capital spend.
-> - Transparent regional overrides paired upfront with local **TRADE-OFFS** value-sharing break NIMBY deadlock fairly without erasing legitimate neighbourhood concerns.
+Once local pressures spill past municipal borders into national tax codes, macro credit, housing finance, welfare rules, and cross-regional infrastructure, they meet **[6.4.2 National Government](./09-national-governments.md)**.

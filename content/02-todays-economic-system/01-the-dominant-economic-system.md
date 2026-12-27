@@ -18,85 +18,61 @@ exit_tests:
 
 # 2.1 The Dominant Economic System
 
-Whether today's dominant economic system counts as a "success" depends entirely on **who is judging it — and by what yardstick.**
+Whether today's dominant economic system counts as a *"success"* depends entirely on **who is judging it, and what yardstick they hold.**
 
-Measured by its own standards — monetary output, industrial scale, global connectivity, and technical breakthroughs — it has produced extraordinary results. Across global statistical series (World Bank; Our World in Data), aggregate wealth, life expectancy, and consumer abundance have risen sharply, and many people, businesses, and investors thrive inside it.
+Judge it by its own numbers (monetary output, industrial scale, global reach, and technical invention) and the results are staggering. Across global statistical series (World Bank; Our World in Data), total wealth, life expectancy, and consumer abundance have surged, and millions of people, firms, and investors thrive inside it.
 
-Measured by other human and living yardsticks, the verdict looks starkly different. Countless indigenous tribes, land-based communities, and long-established ways of life have been displaced or trampled as industrial markets expanded. Even inside wealthy nations, rising living costs, housing shortages, insecure work, burnout, and ecological degradation sit side by side with record financial output.
+Judge it by wider human and living yardsticks, and the picture turns sharp. Indigenous communities and land-based ways of life have been displaced as industrial markets expanded. Even inside wealthy nations, unaffordable housing, insecure work, burnout, and ecological decay sit right beside record financial output.
 
-Neither extreme tells the full story:
+Neither extreme tells the truth. Claiming everything is broken ignores the real wealth, medicine, and capability this engine delivers every day. Claiming thriving stock markets prove nothing is wrong ignores how short-term prosperity borrows silently against ecological, social, and future stability.
 
-* Claiming that everything is broken ignores the genuine wealth, comfort, and technical capability the system delivers to a relative few every day.
-* Claiming that thriving markets mean there are no structural problems ignores how short-term prosperity often borrows silently against ecological, social, and future stability.
-
-The situation is not a simple story of villains and victims. It is a powerful, emergent operating system that succeeds brilliantly at specific goals while generating deep, unaddressed problems across its wider environment.
+This is not a cartoon of villains and victims. It is a powerful operating system that excels at specific measurable goals while piling up unaddressed breakdowns across its wider environment.
 
 ---
 
 ## How the Dominant Engine Operates
 
-At its core, any economic system is a **macro-scale way of organising** how people allocate finite time, energy, attention, and resources around problems — steered, explicitly or implicitly, towards a particular **direction or desired outcome**. Yet what an economic system *claims* to aim for ("broad prosperity", "full employment") often diverges sharply from what its rules, accounting boundaries, and incentives *actually* steer people to do in practice.
+At heart, any economic system is a **macro way of organising** how people spend finite time, energy, attention, and resources around problems, steered towards some outcome. Yet what a system *claims* to aim for ("broad prosperity", "full employment") often splits sharply from what its actual rules, accounting boundaries, and incentives reward in practice.
 
-The economic system coordinating modern civilisation emerged over centuries through trade, specialised work, invention, contracts, and market competition.
+Today's system evolved over centuries of trade, specialised work, invention, contracts, and competition. Its core engine is blunt and simple: **incentives, transaction volume, and capital accumulation**, tracking its main pulse through **Gross Domestic Product (GDP)**, the total monetary value of final goods and services produced inside a territory.
 
-This system runs on a straightforward engine: **incentives, transaction volume, and capital accumulation**, measuring its primary heartbeat through **Gross Domestic Product (GDP)** — the total monetary value of **final goods and services produced** within a territory.
-
-Millions of people, businesses, and institutions interact inside this system every day. No single person or government appears to control it from the centre; the outcomes we see behave like **emergent properties** arising from how its rules, power structures, and incentives interact.
+Millions of people, firms, and institutions interact inside it every hour. No single leader or cabinet pulls every lever from the centre. What we experience behaves like an **emergent property** of how its rules, power structures, and incentives collide.
 
 ### One Engine, Many Regional Variants
 
-In practice, countries do not run one identical economic model. Political economists distinguish distinct **varieties of capitalism** (**Peter A. Hall & David Soskice**, 2001; **Branko Milanović**, *Capitalism, Alone*, 2019):
+Countries do not run one identical model. Political economists distinguish four broad **varieties of capitalism** (**Peter A. Hall & David Soskice**, 2001; **Branko Milanović**, *Capitalism, Alone*, 2019):
 
 <figure class="editorial-figure">
   <img src="/images/varieties-of-capitalism-map.jpg" alt="Editorial world map titled Varieties of Capitalism Across the World showing four regional variants: Liberal Market, Coordinated and Social Market, State-Guided, and Emerging and Hybrid Mixed." loading="lazy" />
-  <figcaption>Different regions steer markets differently — yet almost every major variant still runs on the same underlying GDP and capital-accumulation engine.</figcaption>
+  <figcaption>Different regions steer markets differently, yet almost every major variant still runs on the same underlying GDP and capital-accumulation engine.</figcaption>
 </figure>
 
-* **Liberal Market Economies** (e.g. US, UK, Canada, Australia): shareholder-led markets, light regulation, and rapid capital mobility.
-* **Coordinated & Social Market Economies** (e.g. Germany, Nordics, Japan, South Korea): stronger labour voice, social safety nets, and stakeholder coordination.
-* **State-Guided / Political Capitalism** (e.g. China, Vietnam, Gulf states): state-directed industrial strategy operating alongside competitive markets.
-* **Emerging & Hybrid Mixed Economies** (across Latin America, Africa, and South Asia): blending formal markets, state enterprises, resource exports, and informal local trade.
+**Liberal Market Economies** (such as the US, UK, Canada, and Australia) lean on shareholder-led markets, lighter regulation, and fast capital mobility. **Coordinated and Social Market Economies** (such as Germany, the Nordics, Japan, and South Korea) pair markets with stronger labour voice, social safety nets, and stakeholder negotiation.
 
-These models differ sharply in *who holds the steering wheel* — private investors, social partners, or the state. Yet beneath those real differences, virtually all of them still run on the same core operating engine: continuous GDP expansion, transaction volume, and capital accumulation.
+**State-Guided / Political Capitalism** (such as China, Vietnam, and Gulf states) steers industrial strategy from the state alongside competitive markets. **Emerging and Hybrid Mixed Economies** across Latin America, Africa, and South Asia blend formal markets, state enterprises, resource exports, and informal local trade.
+
+These models differ hugely in *who holds the steering wheel*: private investors, social partners, or the state. Yet underneath those real political differences, almost all of them still run the exact same engine: continuous GDP expansion, transaction volume, and capital accumulation.
 
 ---
 
-## A SWOT Profile of Today's System
+## An Honest SWOT Profile of Today's System
 
-### Strengths *(Inside the System)*
-* **Global Scale & Mobilisation:** Mobilises people, materials, and capital to produce complex goods and services at worldwide scale.
-* **Incentivising Efficiency:** Rewards technical innovation, productive speed, and lower unit costs.
-* **Decentralised Coordination:** Coordinates billions of daily choices without requiring a central planner.
-* **Industrial & Medical Scale:** Across global series (World Bank; Maddison Project; UN), it has expanded industrial output, life expectancy, and consumer abundance for formal-market participants.
+Before trying to improve any live system, a good engineer maps what works alongside what fails.
 
-### Weaknesses *(Inside the System)*
-* **Always-On & Growth-Dependent:** Because debt, pensions, and valuations rely on continuous expansion, the engine behaves like a pyramid treadmill — demanding ever-higher energy, material throughput, and consumption just to sustain itself.
-* **Short-Term Horizons:** Competing for quarterly returns lets organisations post record profits today while exhausting staff or depleting finite resources needed a decade ahead.
-* **Nature Off the Ledger:** Because the rules count only priced transactions, clean water, fertile soil, stable air, and ecological variety sit off the balance sheet — treated as a free quarry and dumping ground.
-* **Compounding Inequality:** Capital and market incentives naturally concentrate returns in specific hubs and roles while pushing others towards breakdown without central malice.
+**Strengths (Inside the System):** The engine mobilises people, materials, and capital at global scale to build complex goods and infrastructure. It rewards technical speed and unit efficiency, coordinates billions of daily choices without a central planner, and across global series (World Bank; Maddison Project; UN) has expanded industrial output, life expectancy, and consumer abundance for formal-market participants.
 
-### Opportunities *(In the Surrounding Environment)*
-* **Real-Time Visibility:** Digital networks, low-cost sensors, and open data make real-world impacts visible across supply chains, communities, and ecosystems without relying on delayed national averages.
-* **Clean Energy & Analytical Scale:** Falling renewable costs and modern computing — including analytical AI under human control — offer practical tools to cut waste and coordinate complex transitions.
-* **Demand for Durable Value:** Growing numbers of households, businesses, investors, and public institutions are actively seeking ways to align financial viability with human and ecological health.
+**Weaknesses (Inside the System):** Because debt, pensions, and valuations depend on perpetual expansion, the engine runs like an always-on treadmill demanding ever-higher energy and material throughput just to stay upright. Quarterly competition pushes firms to book record margins today while exhausting staff or stripping finite resources needed a decade ahead. Nature sits off the ledger, treated as a free quarry and dumping ground, while capital returns concentrate in specific hubs without needing any central malice.
 
-### Threats *(Pressing on System Boundaries)*
-* **Growing Participant Alienation:** When an economic system fails to improve the lived wellbeing of ordinary people — or the living environment they depend on — widening alienation erodes civic trust and legitimacy.
-* **Biophysical Tipping Points:** Climate instability, biodiversity loss, and freshwater stress cross non-linear thresholds that do not wait for slow price adjustments.
-* **Demographic & Fiscal Compression:** Ageing populations and shrinking workforces strain pensions, healthcare, and growth-dependent debt models simultaneously.
-* **Automation Outpacing Institutions:** Rapid cognitive automation and geopolitical fragmentation risk widening inequality faster than legacy institutions can adapt.
+**Opportunities (In the Surrounding Environment):** Digital networks, low-cost sensors, and open data now make real-world impacts visible across supply chains, towns, and ecosystems without waiting for lagging national averages. Falling renewable energy costs and modern computing (including analytical AI under human control) offer real tools to cut waste, while growing numbers of households, businesses, and investors want financial viability aligned with human and ecological health.
+
+**Threats (Pressing on System Boundaries):** When an economy stops improving daily life for ordinary people or the living environment they depend on, widening alienation erodes civic trust. Meanwhile, biophysical tipping points (climate instability, biodiversity loss, freshwater stress), ageing demographics straining growth-dependent debt, and rapid cognitive automation outpacing legacy institutions are all closing in at once.
 
 ---
 
 ## Why the System Cannot Self-Correct on Its Own
 
-Notice the deeper flaw beneath those weaknesses: **the dominant economic system lacks an internal self-correction mechanism aligned with living reality.**
+Look at the fatal flaw underneath those weaknesses: **the dominant economic system has no internal self-correction loop tied to living reality.**
 
-When the engine damages human health or shrinks ecological carrying capacity, the financial headline often keeps flashing green — because repairing damage, treating burnout, and extracting scarcer resources all count as *more* GDP transactions.
+When the engine damages human health or strips ecological carrying capacity, the headline dashboard still flashes green. Repairing flood damage, treating stress-induced burnout, and digging deeper for scarcer resources all count as *more* GDP transactions.
 
-A system that rewards its own side effects cannot heal itself. Seeing why starts by laying out all five moving parts of the economic system in one picture — the focus of **[2.2 Parts of the Economic System](./02-parts-of-the-economic-system.md)**.
-
-> [!IMPORTANT] Key Points
-> - Today's GDP-driven economy excels at mobilising capital and scaling priced goods, without requiring central malice to produce harm.
-> - Because repair, burnout, and defensive spending all raise GDP, the headline measure keeps flashing green even as living systems degrade.
-> - Without an internal feedback loop tied to living reality, a volume-driven economy cannot self-correct.
+A system that rewards its own side effects cannot heal itself. To see exactly where the wiring breaks, we open the hood and map all five moving parts in **[2.2 Parts of the Economic System](./02-parts-of-the-economic-system.md)**.

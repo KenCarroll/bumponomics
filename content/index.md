@@ -1,7 +1,7 @@
 ---
 id: 3c889597-fdeb-4e10-ae8c-9c1d0f520b50
 title: "BUMPONOMICS® — An Economy That Works for Life"
-description: "A practical blueprint for building your own scalable progress engine — helping individuals, organisations, and nations shift beyond GDP growth towards sustainable progress."
+description: "A practical blueprint for building scalable progress engines — helping you, your business, or your nation turn real problems into lasting progress."
 order: 0
 status: active
 layout: home
@@ -9,7 +9,7 @@ layout: home
 hero:
   name: "BUMPONOMICS®"
   text: "An Economy That Works for Life."
-  tagline: "A practical blueprint for building your own scalable progress engine — helping individuals, organisations, and nations shift beyond GDP growth towards sustainable progress."
+  tagline: "A practical blueprint for building scalable progress engines — helping you, your business, or your nation turn real problems into lasting progress."
   actions:
     - theme: brand
       text: Read the Book →
@@ -22,7 +22,7 @@ hero:
   <div class="section-eyebrow">TOWARDS A VIABLE ECONOMY</div>
   <h2 class="section-heading">What makes us viable over the long run?</h2>
   <p class="section-lead">
-    Long-term viability depends on a union of success across every scale — everyday life (Micro), enterprises and institutions (Meso), and society and our living planet (Macro). Today's economic system has delivered remarkable abundance, yet its primary measure of progress leaves vital human, social, and ecological realities outside the frame, pulling those three layers apart. BUMPONOMICS offers a practical blueprint for a self-correcting progress engine that brings them back into alignment.
+    Long-term viability depends on a union of success across every scale — everyday life (Micro), enterprises and institutions (Meso), and society and our living planet (Macro). Today's economic system has delivered remarkable abundance, yet its primary measure of progress leaves vital human, social, and ecological realities outside the frame, pulling those three layers apart. BUMPONOMICS gives you a self-correcting progress engine to bring all three layers back into alignment — use it to drive real progress for yourself, your family, your business, your community, or your nation.
   </p>
 
 <div class="shift-table" role="region" aria-label="Comparison between Today's GDP Economy and BUMPONOMICS">
@@ -55,7 +55,7 @@ hero:
         <BumpsIcon name="problem" :size="20" badge />
         <span class="inversion-num">01</span>
       </div>
-      <h3>Problems as Stepping Stones</h3>
+      <h3>Problems as Enablers</h3>
       <p>Problems are the true engine of progress. Make meaningful problems visible, accessible, and actionable — rewarding real transformation so society moves into better problems rather than sustaining old ones.</p>
     </div>
     <div class="inversion-card">
@@ -63,16 +63,16 @@ hero:
         <BumpsIcon name="swarm" :size="20" badge />
         <span class="inversion-num">02</span>
       </div>
-      <h3>Fluid Swarms Over Static Businesses</h3>
+      <h3>Fluid Orgs Over Rigid Businesses</h3>
       <p>Dynamic problems cannot be met by rigid hierarchies alone. Organise like living swarms — converging around real problems as they emerge and dispersing cleanly once they are transformed.</p>
     </div>
     <div class="inversion-card">
       <div class="inversion-head">
-        <BumpsIcon name="give" :size="20" badge />
+        <BumpsIcon name="opportunity" :size="20" badge />
         <span class="inversion-num">03</span>
       </div>
-      <h3>Expand the Living Operating Space</h3>
-      <p>Human development depends on a rich, living environment. Direct economic effort towards regenerating and widening our shared living operating space rather than depleting it.</p>
+      <h3>Expand Opportunity Space</h3>
+      <p>Human development depends on a rich, living environment. Direct economic effort towards regenerating and widening our shared living opportunity space rather than depleting it.</p>
     </div>
   </div>
 
@@ -97,24 +97,24 @@ hero:
   <ol class="clarity-triad">
     <li class="clarity-step">
       <div class="clarity-step-head">
+        <BumpsIcon name="visible" :size="20" badge />
         <span class="clarity-step-badge">1</span>
-        <BumpsIcon name="attention" :size="20" badge />
       </div>
       <h3>Visible</h3>
       <p>Surface real problems early — across daily life, organisations, and the living environment — before quiet discomfort hardens into costly breakdown.</p>
     </li>
     <li class="clarity-step">
       <div class="clarity-step-head">
+        <BumpsIcon name="accessible" :size="20" badge />
         <span class="clarity-step-badge">2</span>
-        <BumpsIcon name="perspective" :size="20" badge />
       </div>
       <h3>Accessible</h3>
       <p>Bring problems out of closed rooms and silos so everyone affected can contribute lived perspective, test what is actually happening, and shape the shared landscape.</p>
     </li>
     <li class="clarity-step">
       <div class="clarity-step-head">
+        <BumpsIcon name="actionable" :size="20" badge />
         <span class="clarity-step-badge">3</span>
-        <BumpsIcon name="action" :size="20" badge />
       </div>
       <h3>Actionable</h3>
       <p>Turn shared understanding into concrete, testable actions and self-correcting loops that transform today's problems into better ones.</p>
@@ -143,7 +143,7 @@ hero:
   <div class="section-eyebrow">FROM THEORY TO REALITY</div>
   <h2 class="section-heading">Already Being Tested in the Real World</h2>
   <p class="section-lead">
-    This open online book sets out the economic theory and playbook behind BUMPONOMICS. To put those ideas under real pressure, the methodology is already running as a live Problem Transformation Network on <a class="reality-inline-link" href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">the BUMPS® Platform ↗</a>.
+    This open online book sets out the economic theory and playbook behind BUMPONOMICS. To put those ideas under real pressure, the methodology is already running as a live Problem Transformation Network on the <a class="reality-inline-link" href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">BUMPS® Platform ↗</a>.
   </p>
 </section>
 

@@ -10,7 +10,7 @@ title: "Capability: BUMPSKILLS™"
 > *"Through learning we re-create ourselves. Through learning we become able to do something we never were able to do."*
 > — **Peter M. Senge**, *The Fifth Discipline* (1990)
 
-Every recurring breakdown exposes a deeper choice: either pay outside consultants forever to patch visible symptoms, or build lasting human capability inside the people living with the situation. **BUMPSKILLS™** — developed alongside **[the BUMPS® Platform](https://www.bumps.app)** by **Bumpconductor B.V.** — translates the operating disciplines of **BUMPONOMICS®** into practical, demonstrated human capabilities usable offline, in working groups, or online.
+Every recurring breakdown exposes a deeper choice: either pay outside consultants forever to patch visible symptoms, or build lasting human capability inside the people living with the situation. **BUMPSKILLS™** — developed alongside the [BUMPS® Platform](https://www.bumps.app) by **Bumpconductor B.V.** — translates the operating disciplines of **BUMPONOMICS®** into practical, demonstrated human capabilities usable offline, in working groups, or online.
 
 ---
 

@@ -18,38 +18,38 @@ exit_tests:
 
 # <BumpsIcon name="give" :size="28" /> 5.2.1 GIVE Over GDP
 
-In 1934, standing before the U.S. Congress during the Great Depression, economist **Simon Kuznets** (*National Income, 1929–1932*) delivered the blueprint for modern national income accounting — and immediately warned: *"the welfare of a nation can scarcely be inferred from a measurement of national income."*
+In 1934, standing before the U.S. Congress during the Great Depression, economist **Simon Kuznets** (*National Income, 1929–1932*) delivered the blueprint for modern national income accounting. He issued a blunt warning on the spot: *"the welfare of a nation can scarcely be inferred from a measurement of national income."*
 
-That warning was quietly forgotten as GDP became civilisation's master measure. Because GDP counts every market transaction — whether it builds lasting resilience or repairs preventable damage — an economy can post rising GDP while health, trust, and nature thin out.
+Everyone ignored him. GDP became civilisation's master yardstick. Because GDP rings up every market transaction (whether it builds lasting health or cleans up preventable wreckage), an economy can post booming GDP while human health, civic trust, and nature rot underneath.
 
-Newer indices like the **Human Development Index** (**Haq & Sen**, 1990), the **Genuine Progress Indicator** (**Cobb, Halstead & Rowe**, 1995, building on **Daly & Cobb**, 1989), and **Doughnut Economics** (**Kate Raworth**, 2017) added vital social and ecological clarity, yet remained macro dashboards without a daily Micro/Meso feedback loop.
+Newer indices like the **Human Development Index** (**Haq & Sen**, 1990), the **Genuine Progress Indicator** (**Cobb, Halstead & Rowe**, 1995, building on **Daly & Cobb**, 1989), and **Doughnut Economics** (**Kate Raworth**, 2017) added vital social and ecological clarity. Yet they stayed macro dashboards without a daily Micro and Meso feedback loop.
 
 ---
 
 ## GIVE: Gross Increased Variety of Environment
 
-**BUMPONOMICS®** offers a viability check grounded in living systems: **GIVE** — **Gross Increased Variety of Environment**.
+**BUMPONOMICS®** puts forward a viability check rooted in living systems: **GIVE** (**Gross Increased Variety of Environment**).
 
-In any living system — a forest, a town, or a regional economy — long-term survival depends on **variety**: the range of healthy options, capabilities, and biological diversity available when shocks hit. As cybernetician **W. Ross Ashby** proved in his *Law of Requisite Variety* (1956), a system stays stable in a changing world only if its internal adaptive variety matches the disturbances it faces.
+In any living system (a forest, a town, a regional economy), survival depends on **variety**: the range of healthy options, capabilities, and biological diversity on hand when shocks hit. As cybernetician **W. Ross Ashby** proved in his *Law of Requisite Variety* (1956), a system stays upright in a shifting world only if its internal adaptive variety matches the disturbances thrown at it.
 
-**GIVE** is not a single score you can game by trading away nature for extra job skills. It works as a **two-part check**: staying strictly inside hard natural limits while growing **useful, living variety** rather than artificial clutter (Chapter 2.2.3):
+**GIVE** is not a single composite number you can game by trading away a river for extra job certificates. It works as a **two-part check**: staying strictly inside hard natural limits while growing **useful, living variety** instead of dead clutter (Chapter 2.2.3):
 
-* **Positive Progress (+GIVE):** A move improves individual and collective States-of-Beings *while expanding* future options, resilience, and living variety.
-* **Negative Progress (-GIVE):** A move captures a short-term local gain by narrowing future options or depleting the ecological and social base everyone depends on.
+* **Positive Progress (+GIVE):** A move lifts individual and collective States-of-Beings *while widening* future options, resilience, and living variety.
+* **Negative Progress (-GIVE):** A move pockets a short-term local gain by narrowing future options or draining the ecological and social base everyone depends on.
 
-Crucially, **GIVE applies at all three scales — Micro, Meso, and Macro**. At the **Micro** level, **+GIVE** expands a person's or household's opportunity space, giving them more room to manoeuvre when life shifts. At the **Meso** level, it widens an organisation's adaptive options instead of locking it into fragile single-product bets. At the **Macro** level, it keeps societies and ecosystems resilient, helping every layer steer clear of progress traps before they close in.
+Just as important, **GIVE runs at all three scales: Micro, Meso, and Macro.** At the **Micro** scale, **+GIVE** widens a person's or household's room to manoeuvre when life throws a curveball. At the **Meso** scale, it broadens an organisation's adaptive options instead of locking it into one fragile bet. At the **Macro** scale, it keeps societies and ecosystems resilient, spotting progress traps before they snap shut.
 
 ### Three Guardrails That Keep GIVE Honest
 
-1. **A Distributed Check — Never a Central Planner's Dashboard:** Individuals, firms, and communities steer by self-authored **Compasses**, while **GIVE** acts as a distributed check across local **TRADE-OFFS** ledgers.
-2. **Variety Inside Absolute Biophysical Caps:** Expanding living variety never means consuming ever more matter or energy. Because efficiency gains alone can trigger higher total use (**Jevons Paradox**, 1865), hard biophysical caps (including digital and AI energy footprints) act as non-negotiable boundaries.
-3. **Defending Against Metric Gaming (Goodhart's Law):** Economist **Charles Goodhart** (1975) — distilled by **Marilyn Strathern** (1997) — warned that *"when a measure becomes a target, it ceases to be a good measure."* Viability reviews therefore rely on physical boundary units (water quality, soil carbon, worker retention, biodiversity) corroborated across multiple perspectives.
+1. **A Distributed Check, Never a Central Planner's Dashboard:** People, firms, and communities steer by self-authored **Compasses**. **GIVE** works as a distributed check across local **TRADE-OFFS** ledgers.
+2. **Variety Inside Absolute Biophysical Caps:** Widening living variety never means chewing up more matter or energy. Because efficiency gains alone often spike total use (**Jevons Paradox**, 1865), hard biophysical caps (including digital and AI power footprints) stand as non-negotiable ceilings.
+3. **Defending Against Metric Gaming (Goodhart's Law):** Economist **Charles Goodhart** (1975), distilled by **Marilyn Strathern** (1997), warned that *"when a measure becomes a target, it ceases to be a good measure."* Viability reviews therefore track physical boundary units (water quality, soil carbon, staff retention, biodiversity) corroborated across multiple perspectives.
 
 ---
 
 ## Catching Progress Traps Before Lock-In
 
-A **Progress Trap** — popularised by historian **Ronald Wright** (*A Short History of Progress*, 2004) — happens when a short-term fix solves immediate pain while creating a deeper, harder-to-escape dependency later.
+A **Progress Trap**, named by historian **Ronald Wright** (*A Short History of Progress*, 2004), happens when a quick fix eases immediate pain while digging a deeper, harder-to-escape hole later.
 
 ```mermaid
 flowchart TD
@@ -59,16 +59,11 @@ flowchart TD
   D -.->|"Early Review"| R["+GIVE Course Correction<br/>Dissolve trap & restore variety"]
 ```
 
-History is full of progress traps: monoculture farming that boosts short-term yields while stripping topsoil; debt-fuelled housing booms that inflate paper wealth while locking younger generations out; or cost-cutting that lifts quarterly margins while hollowing out trust.
+History is littered with them. Monoculture farming lifts yields for a decade while stripping topsoil. Debt-fuelled housing booms inflate paper wealth while pricing out the next generation. Cost-cutting boosts quarterly margins while hollowing out trust.
 
-By pairing local **Compasses** with multi-party **TRADE-OFFS** and **+GIVE** reviews, a self-improving economy spots `-GIVE` contractions at *Discomfort* or *Disadvantage* — while society still holds the energy to change course. Next, **[5.2.2 Human Sovereignty in an AI Economy](./03-human-sovereignty-in-an-ai-economy.md)** examines how to protect human judgement inside an increasingly automated world.
+Pairing local **Compasses** with multi-party **TRADE-OFFS** and **+GIVE** reviews lets a self-improving economy catch `-GIVE` contractions at *Discomfort* or *Disadvantage*, while people still have the energy to turn the wheel. Next, **[5.2.2 Human Sovereignty in an AI Economy](./03-human-sovereignty-in-an-ai-economy.md)** looks at how to guard human judgement inside an automated world.
 
 <ShareableQuote
   label="GIVE (+GIVE / -GIVE)"
   quote="GIVE (Gross Increased Variety of Environment) applies across Micro, Meso, and Macro scales — measuring whether our actions expand living options and room to manoeuvre inside hard biophysical limits."
 />
-
-> [!IMPORTANT] Key Points
-> - **GIVE** (*Gross Increased Variety of Environment*) is a distributed viability check asking whether our actions widen or narrow future living options.
-> - Unlike GDP, **+GIVE** respects hard biophysical ceilings and catches progress traps early at *Discomfort* or *Disadvantage*.
-> - Real progress expands resilient living variety rather than trading it away for short-term transaction volume.

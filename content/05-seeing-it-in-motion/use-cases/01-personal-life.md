@@ -15,35 +15,34 @@ exit_tests:
 
 # <BumpsIcon name="participant" :size="28" /> 6.2.1 Personal Life
 
-Modern consumer economies constantly pull individual attention towards manufactured wants, status anxiety, and quick-fix subscriptions — while real personal strain quietly stacks across housing, cost of living, health, rest, and loneliness (Chapter 1.1).
+Modern consumer economies pull individual attention nonstop towards manufactured wants, status anxiety, and quick-fix subscriptions. Meanwhile, real personal strain piles up across housing, living costs, health, sleep, and loneliness (Chapter 1.1).
 
-Without a clear lens, people swing between two exhausting traps: treating every structural squeeze as a personal moral failing, or buying another product, course, or credit line to patch a visible symptom while the underlying pressure keeps compounding.
+Without a sharper lens, ordinary people bounce between two exhausting traps. Either they treat every structural squeeze like a personal moral failure, or they buy another product, app, or credit line to patch a visible symptom while the deeper pressure keeps tightening.
 
 ---
 
 ## How BUMPONOMICS® Shifts Everyday Decisions
 
-At the personal scale, **BUMPS®** thinking operates directly in plain everyday judgement — zero software required. First, **the 4Ds** separate ordinary daily *Discomfort* from compounding *Disadvantage*, *Dysfunction*, or *Demise*, protecting finite mental bandwidth (**Mullainathan & Shafir**, 2013) for what genuinely threatens your living **State-of-Being**.
+At the personal scale, **BUMPS®** thinking runs in plain everyday judgement. Zero software required.
 
-Second, authoring a personal **Compass** clarifies your own *Direction*, *Anti-Direction*, and *Non-Negotiable Boundaries* (sleep, health, solvency, dignity) so marketing urgency and other people's timelines stop hijacking your week. Third, lightweight **SPARRING** and honest **TRADE-OFFS** weigh all five finite inputs (*Time, Resources, Attention, Direction, Energy*) instead of price tags alone — favouring small, reversible tests and stopping cleanly once gains turn negligible.
+To start, **the 4Ds** separate ordinary daily *Discomfort* from compounding *Disadvantage*, *Dysfunction*, or *Demise*. That protects finite mental bandwidth (**Mullainathan & Shafir**, 2013) for what actually threatens your living **State-of-Being**.
+
+Next, a personal **Compass** nails down your own *Direction*, *Anti-Direction*, and *Non-Negotiable Boundaries* (sleep, health, solvency, dignity) so marketing noise and other people's urgency stop hijacking your week. Finally, lightweight **SPARRING** and honest **TRADE-OFFS** weigh all five finite inputs (*Time, Resources, Attention, Direction, Energy*) instead of price tags alone, favouring small reversible tests and stopping once extra effort yields negligible gains.
 
 ---
 
 ## Illustrative Scenario: Breaking a Commute-and-Debt Treadmill
 
-Consider a thirty-five-year-old warehouse supervisor living on the outer edge of a major city. Rent is slightly lower there than closer to work, yet the ninety-minute each-way commute consumes fifteen hours a week. Exhausted by Friday, she relies on convenience takeaways, impulse online orders, and a financed car loan that quietly eats every modest pay rise.
+Picture a thirty-five-year-old warehouse supervisor living on the outer fringe of a large city. Headline rent sits slightly lower than closer to work, yet the ninety-minute each-way commute swallows fifteen hours every week. Wiped out by Friday, she leans on convenience takeaways, late-night online orders, and a financed car loan that eats every modest pay rise.
 
-Viewed through a narrow price-tag lens, moving closer to work looks *"too expensive"* because headline rent is higher. Viewed through a **BUMPS®** lens, the full picture flips immediately. Qualifying the strain with **the 4Ds** reveals that the real *Dysfunction* is not weak willpower — it is chronic sleep and bandwidth depletion caused by the commute-car-convenience loop.
+Through a narrow price-tag lens, moving closer to work looks *"too expensive"* because monthly rent is higher. Through a **BUMPS®** lens, the whole picture flips. Qualifying the strain with **the 4Ds** shows that the real *Dysfunction* is not weak willpower. It is chronic sleep and bandwidth depletion driven by the commute-car-convenience loop.
 
-Laying the decision across all five **TRADE-OFFS** inputs (*Time, Resources, Attention, Direction, Energy*) exposes the hidden bill: fuel, insurance, depreciation, and exhaustion spending cost almost as much cash as the rent gap, while draining fifteen irreplaceable hours of life and health every week.
+Putting the choice across all five **TRADE-OFFS** inputs (*Time, Resources, Attention, Direction, Energy*) exposes the hidden bill. Fuel, insurance, depreciation, and exhaustion spending burn almost as much cash as the rent gap, while draining fifteen irreplaceable hours of life and health every single week.
 
-Instead of signing a risky multi-year lease blindly, she runs a reversible **SPARRING** move — testing a six-month modest flat-share near a direct bus line, selling the financed car, and setting a clear solvency boundary. Within one season, cash savings hold steady, sleep and energy rebound, and she stops optimising further once life stabilises at *negligible gains*.
+Instead of locking into a risky multi-year lease blind, she runs a reversible **SPARRING** probe. She tries a six-month modest flat-share near a direct bus route, sells the financed car, and sets a hard solvency boundary. Within one season, cash savings hold steady, sleep and stamina come back, and she stops tinkering once life settles at *negligible gains*.
 
-Notice the honest limit too: not every individual holds enough financial margin to relocate or exit a harsh housing market alone. Where personal **LUMPS** hit structural walls — such as regional housing scarcity or unaffordable childcare — individual clarity does not pretend willpower fixes macro dysfunction; instead, it reveals cleanly where personal action ends and collective **Meso** or **Macro** action begins.
+Notice how different that feels from self-help slogans. Nobody lectured her about waking up at five in the morning or cutting out coffee. Looking straight at the real **4D** strain and full **TRADE-OFFS** simply exposed a broken everyday loop she could change in one reversible step.
 
-Personal choices rarely stay purely individual — most immediately intersect with partners, children, and ageing parents in **[6.2.2 Family](./02-family.md)**.
+There is an honest boundary here too. Not every individual holds enough financial margin to move house or escape a harsh rental market on their own. When personal **LUMPS** slam into structural walls like regional housing scarcity or unaffordable childcare, individual clarity never pretends willpower fixes macro dysfunction. Instead, it marks the exact line where personal action ends and collective **Meso** or **Macro** action begins.
 
-> [!IMPORTANT] Key Points
-> - Personal **BUMPS®** thinking protects finite energy and cognitive bandwidth (**Mullainathan & Shafir**, 2013) by separating real **4D** strain from manufactured noise.
-> - Weighing all five **TRADE-OFFS** inputs (*Time, Resources, Attention, Direction, Energy*) exposes hidden costs that headline price tags conceal.
-> - Where individual margin runs out, honest problem framing distinguishes personal **LUMPS** from structural **BUMPS®** that require collective action.
+Personal choices rarely stay solo for long. Most collide straight into partners, children, and ageing parents, which we look at next in **[6.2.2 Family](./02-family.md)**.

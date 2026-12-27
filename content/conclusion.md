@@ -64,7 +64,7 @@ An economic theory is only as useful as what it changes — and what it survives
 </div>
 
 ### Challenge, Critique & Collaborate
-The **BUMPONOMICS®** method is free for anyone to practise independently without software or fees; the manuscript text itself is published under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) to protect authorial integrity against unapproved commercial repackaging. Here is an open invitation to readers, practitioners, students, and economists: **apply Proof-of-Problem to economics itself** — test every assumption in this book against reality, share and corroborate real breakdowns in today's economic systems on **[the BUMPS® Platform](https://www.bumps.app)**, and send your sharpest critique or seminar questions via the **[Contact](/connect)** page.
+The **BUMPONOMICS®** method is free for anyone to practise independently without software or fees; the manuscript text itself is published under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) to protect authorial integrity against unapproved commercial repackaging. Here is an open invitation to readers, practitioners, students, and economists: **apply Proof-of-Problem to economics itself** — test every assumption in this book against reality, share and corroborate real breakdowns in today's economic systems on the [BUMPS® Platform](https://www.bumps.app), and send your sharpest critique or seminar questions via the **[Contact](/connect)** page.
 
 ---
 

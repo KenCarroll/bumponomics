@@ -23,23 +23,22 @@ exit_tests:
 
 # <BumpsIcon name="social" :size="28" /> 3.2.1.1 Studying the Human
 
-> *"The proper study of mankind is man."*
-> — **Alexander Pope**, *An Essay on Man*, Epistle II (1733)
+Chapter 3.2.1 put living human beings at the centre of our **Situational Analysis**: people across Micro, Meso, and Macro life who feel, remember, worry, cooperate, resist, and build meaning together.
 
-Chapter 3.2.1 placed living human beings at the centre of our **Situational Analysis**: people across Micro, Meso, and Macro life who feel, remember, worry, cooperate, resist, and build meaning together.
+That raises an obvious question: **how have humans actually studied themselves?**
 
-Before choosing our common strategic means, one question deserves a direct look: **how have humans actually studied themselves?** Long before modern laboratories, philosophy asked what a good life and a fair society mean — and over the past century and a half, psychology, sociology, anthropology, and human ecology branched out to study mind, society, and culture empirically. Together they reveal far more than textbook economics ever captured, yet they also split into separate silos.
+Long before modern laboratories, philosophy asked what a good life and a fair society look like. Over the past century and a half, psychology, sociology, anthropology, and human ecology branched out to study mind, society, and culture up close. Together they reveal far more than textbook economics ever bothered to capture, yet they also split into separate rooms that rarely talk to one another.
 
 <figure class="editorial-figure">
   <img src="/images/studying-the-human.jpg" alt="Editorial book-plate diagram titled Studying the Human: Four Complementary Lenses showing four nested layers expanding from Philosophy (Ethics, Purpose and Lived Experience — Aristotle, Husserl) through Micro Psychology (Mind, Attention and Behaviour — Wundt, 1879) and Meso Sociology (Institutions, Norms and Power — Durkheim, 1895) to Macro Anthropology and Human Ecology (Culture, Lineage and Nested Environments — Boas, Hawley, Bronfenbrenner), with the takeaway that separate silos still need one shared real-world anchor." loading="lazy" />
-  <figcaption><strong>Four Complementary Lenses:</strong> philosophy, psychology, sociology, and anthropology and human ecology each illuminate a vital scale of human life — yet fragmented silos still need one shared real-world anchor.</figcaption>
+  <figcaption><strong>Four Complementary Lenses:</strong> philosophy, psychology, sociology, and anthropology and human ecology each illuminate a vital scale of human life, yet fragmented silos still need one shared real-world anchor.</figcaption>
 </figure>
 
 ---
 
 ## Four Lenses on the Human
 
-From **Aristotle's** *Nicomachean Ethics* on human flourishing (*eudaimonia*) to **Wilhelm Wundt's** first experimental psychology laboratory in Leipzig in 1879, human self-study has expanded across four complementary lenses — moving from ethics and lived experience, to individual minds, to social institutions, and finally to whole cultures inside living ecosystems:
+From **Aristotle's** *Nicomachean Ethics* on human flourishing (*eudaimonia*) to **Wilhelm Wundt's** first experimental psychology lab in Leipzig in 1879, human self-study grew across four distinct lenses. They widen out from ethics and lived experience, to individual minds, to social institutions, and finally to whole cultures inside living ecosystems:
 
 | Discipline | Core Lens | What It Resists Reducing Humans To | Key Anchor |
 | :--- | :--- | :--- | :--- |
@@ -48,31 +47,26 @@ From **Aristotle's** *Nicomachean Ethics* on human flourishing (*eudaimonia*) to
 | **Sociology** | Institutions, class, power, media, and group norms steering human action. | Isolated individuals detached from the society around them. | **Émile Durkheim** (1895) |
 | **Anthropology and Human Ecology** | Whole-human holism across culture, language, biology, history, and nested social and physical environments. | Ahistorical actors severed from community, culture, and nature. | **Franz Boas**; **Amos Hawley** (1950); **Urie Bronfenbrenner** (1979) |
 
-Notice how cleanly these lenses mirror everyday reality. **Philosophy** holds the foundational question of *what ought to be* and lived subjective meaning, while **psychology** examines the **Micro** world of mind and behaviour. **Sociology** maps the **Meso** world of organisations, norms, and institutional power. **Anthropology** (**Franz Boas**) and **human ecology** (**Amos H. Hawley**, 1950; **Urie Bronfenbrenner**, 1979) zoom out to the **Macro** picture of human populations adapting across nested cultural and ecological environments.
+Notice how naturally those four lenses map onto everyday life. **Philosophy** holds the foundational question of *what ought to be* and lived subjective meaning, while **psychology** zooms into the **Micro** world of mind and behaviour. **Sociology** maps the **Meso** world of organisations, norms, and institutional power. **Anthropology** (**Franz Boas**) and **human ecology** (**Amos H. Hawley**, 1950; **Urie Bronfenbrenner**, 1979) step back to the **Macro** picture of human populations adapting inside nested cultural and ecological environments.
 
 ---
 
-## The Quiet Split Between Lab and Life
+## The Split Between Lab and Life
 
-As these fields matured, they ran into the exact same split between reductionism and holism that confronts systems thinking (Chapter 3.2.6.1). Controlled laboratory experiments uncovered genuine truths about memory, habit, stress, and cognitive bias. Yet isolating individuals inside a lab strips away the culture, history, and social ties that shape how people actually live.
+As those fields matured, they ran headlong into the same split between reductionism and holism that confronts systems thinking (Chapter 3.2.6.1). Controlled lab experiments uncovered real truths about memory, habit, stress, and cognitive bias. Yet isolating individuals inside a lab strips away the culture, history, and family ties that shape how people actually live.
 
-In 2010, anthropologists and psychologists **Joseph Henrich, Steven Heine, and Ara Norenzayan** (*Behavioral and Brain Sciences*) exposed how deep that blind spot ran. Mainstream behavioural science had routinely drawn universal claims about *"human nature"* from **WEIRD** samples — **W**estern, **E**ducated, **I**ndustrialised, **R**ich, and **D**emocratic university students. Across perception, fairness, and cooperation, those samples turned out to be statistical outliers rather than humanity's baseline.
+In 2010, anthropologists and psychologists **Joseph Henrich, Steven Heine, and Ara Norenzayan** (*Behavioral and Brain Sciences*) exposed how deep that blind spot ran. Mainstream behavioural science had spent decades drawing universal claims about *"human nature"* from **WEIRD** samples: **W**estern, **E**ducated, **I**ndustrialised, **R**ich, and **D**emocratic university students. Across perception, fairness, and cooperation, those samples turned out to be statistical outliers rather than humanity's baseline.
 
-**Edmund Husserl** (*The Crisis of European Sciences*, 1936) had warned of a similar trap decades earlier: when science treats human beings purely as abstract objects, it loses touch with the lived *lifeworld* where real meaning and motivation begin.
+**Edmund Husserl** (*The Crisis of European Sciences*, 1936) had warned of a similar trap decades earlier. When science treats human beings purely as abstract objects, it loses touch with the lived *lifeworld* where real meaning and motivation begin.
 
-Mainstream economics mostly walked past this entire conversation. Even though economics itself began as a branch of moral philosophy (**Adam Smith**, *The Theory of Moral Sentiments*, 1759), modern textbooks largely stripped out ethics, phenomenology, sociology, anthropology, and human ecology — borrowing mainly selective cognitive biases and nudges through behavioural economics (Chapter 2.3.1) while keeping a flattened model of human agency intact.
+Mainstream economics largely walked past this entire body of knowledge. Even though economics started life as a branch of moral philosophy (**Adam Smith**, *The Theory of Moral Sentiments*, 1759), modern textbooks stripped out ethics, phenomenology, sociology, anthropology, and human ecology. They mostly borrowed selective cognitive biases and nudges through behavioural economics (Chapter 2.3.1), leaving a flattened model of human agency right where it stood.
 
 ---
 
 ## Why Human Sciences Still Need a Shared Anchor
 
-Each of these disciplines sees something vital and irreplaceable about human life. None of them is wrong, and none of them needs to be replaced.
+None of these four disciplines is wrong. None of them needs to be replaced.
 
-Yet in practice, universities, clinics, ministries, and corporations still keep them locked in separate rooms. Philosophers debate ethics in seminar rooms, psychologists study burnout in individuals, sociologists trace institutional pressure, and anthropologists document cultural shifts — rarely sharing one common ground where their insight turns into coordinated action.
+Yet in practice, universities, clinics, ministries, and corporations still keep them locked in separate buildings. Philosophers debate ethics in seminar rooms, psychologists treat burnout one patient at a time, sociologists trace institutional pressure, and anthropologists document cultural shifts. Rarely do they share one common ground where their insights turn into coordinated action.
 
-Studying ourselves with honesty also surfaces one unmistakable human reality before we choose a shared anchor: **living people collide, get triggered, and escalate.** Understanding how everyday disagreements spiral — and how conflict can be transformed constructively — brings us to **[3.2.1.2 Human Conflict](./230-human-conflict.md)**.
-
-> [!IMPORTANT] Key Points
-> - Humanity has studied itself across four complementary lenses: **Philosophy** (ethics, purpose, and lived experience), **Psychology** (mind and behaviour), **Sociology** (institutions and norms), and **Anthropology and Human Ecology** (holistic culture, history, and nested ecosystems).
-> - Although economics began inside moral philosophy (**Adam Smith**, 1759), isolating individuals from values, culture, and context created deep blind spots — exposed by **Husserl** (1936) and **Henrich, Heine, and Norenzayan's** (2010) **WEIRD** sampling audit.
-> - Fragmented human studies lead directly into how people collide and escalate (**Chapter 3.2.1.2**) before moving through the rest of Situational Analysis (**3.2.2**–**3.2.6**).
+Studying ourselves honestly also forces one unavoidable reality into the open before we go any further: **living people collide, get triggered, and escalate.** How everyday disagreements spiral, and how conflict can be transformed constructively, takes us straight to **[3.2.1.2 Human Conflict](./230-human-conflict.md)**.

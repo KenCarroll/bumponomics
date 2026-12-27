@@ -19,12 +19,9 @@ exit_tests:
 
 # <BumpsIcon name="energy" :size="28" /> 4.3.2 Energy and Bandwidth
 
-> *"Where there is no question of a problem to be solved or a difficulty to be surmounted, the course of suggestions flows on at random."*
-> — **John Dewey**, *How We Think* (1910)
+Sustaining any living **State-of-Being** (Chapter 4.3.1) inside a physical place runs on two unforgiving limits: **thermodynamic energy** and **finite cognitive bandwidth**.
 
-Sustaining any living **State-of-Being** (Chapter 4.3.1) inside a physical place obeys two unforgiving constraints: **thermodynamic energy** and **finite cognitive bandwidth**.
-
-Ignoring either constraint produces economies that burn out people, exhaust ecosystems, and drown decision-makers in noise.
+Ignore either one, and you build economies that burn out people, strip ecosystems bare, and drown decision-makers in noise.
 
 ---
 
@@ -35,11 +32,11 @@ Ignoring either constraint produces economies that burn out people, exhaust ecos
   <figcaption><strong>Energy — Biological Flow and Human Extension:</strong> every living organism must acquire and dissipate energy (<strong>Schrödinger</strong>, 1944; <strong>Prigogine</strong>, 1977), while humans uniquely harness external energy to extend far beyond biological limits.</figcaption>
 </figure>
 
-Physics sets the floor for every living participant. To stay alive and hold internal order against entropy, every organism must continuously **acquire** usable energy from its environment *and* **dissipate** waste energy back into it (**Erwin Schrödinger**, *What Is Life?*, 1944; **Ilya Prigogine**, 1977).
+Physics sets the floor for every living being. To stay alive and hold internal order against entropy, every organism must continuously **acquire** usable energy from its environment *and* **dissipate** waste energy back into it (**Erwin Schrödinger**, *What Is Life?*, 1944; **Ilya Prigogine**, 1977).
 
-What makes human participants unique in evolutionary history is our ability to **extend ourselves by harnessing external energy**. Through fire, draught animals, waterwheels, fossil fuels, electricity, and machines, humans routinely outperform their own natural biological limits — flying across continents, travelling far faster than our bodies can run, lifting loads no human muscle could move, and computing at global scale.
+What sets humans apart in evolutionary history is our ability to **extend ourselves by harnessing external energy**. Through fire, draught animals, waterwheels, fossil fuels, electricity, and machines, we routinely blow past our own biological limits. We fly across oceans, lift loads no human muscle could budge, and compute at global scale.
 
-That immense energy amplification is a double-edged lever. It can remove real physical hardship and expand living capability, or — when disconnected from ecological feedback — it can accelerate environmental depletion far faster than living systems can regenerate.
+That massive energy amplification cuts both ways. It can strip away back-breaking drudgery and widen living capability. Or, cut loose from ecological feedback, it can drain natural systems far faster than life can regenerate.
 
 ---
 
@@ -47,24 +44,19 @@ That immense energy amplification is a double-edged lever. It can remove real ph
 
 <figure class="editorial-figure">
   <img src="/images/finite-bandwidth-selective-focus.jpg" alt="Editorial illustration titled Finite Bandwidth & Selective Focus showing a human figure projecting a narrow indigo lantern beam illuminating three clear items (What We Can Hold) while dozens of competing demands fade into grey background (Competing Noise Crowded Out)." loading="lazy" />
-  <figcaption><strong>Finite Bandwidth and Selective Focus:</strong> because human working memory and attention are strictly bounded, every act of focusing on one real priority necessarily crowds out competing noise.</figcaption>
+  <figcaption><strong>Finite Bandwidth and Selective Focus:</strong> because human working memory and attention are strictly bounded, focusing on one real priority automatically crowds out competing noise.</figcaption>
 </figure>
 
-While humans have multiplied external physical energy by orders of magnitude, our **biological clock time and mental bandwidth** have barely changed at all.
+While humans multiplied external physical energy by orders of magnitude, our **biological clock time and mental bandwidth** barely budged.
 
-Because cognitive bandwidth is narrow, survival and good judgement both depend on **selective focus** — choosing what actually deserves attention while filtering out noise. Decades of empirical psychology show how real minds actually manage that limit:
+Because cognitive bandwidth is narrow, survival and sound judgement both depend on **selective focus**: choosing what actually merits attention while filtering out noise (**John Dewey**, *How We Think*, 1910). Decades of psychology show how real minds cope with that cap:
 
-* **Inattentional Blindness (The Invisible Gorilla):** Psychologists **Daniel Simons and Christopher Chabris** (1999) asked viewers to count basketball passes in a short video. Focused tightly on counting, roughly half of viewers completely missed a person in a full gorilla suit walking through the centre of the screen — showing how narrow focus can hide massive realities sitting in plain sight.
-* **Cognitive Shortcuts to Save Energy:** **Daniel Kahneman** (*Thinking, Fast and Slow*, 2011) and **Amos Tversky** (1974) showed that deliberate analysis demands heavy mental effort. To conserve energy, human minds rely on fast **heuristics** and cognitive biases — efficient in routine life, yet prone to systematic blind spots inside complex economies.
-* **Bounded Working Memory and Scarcity:** Every person holds only a handful of items in working memory at once (**George A. Miller**, 1956), and behavioural economists **Sendhil Mullainathan and Eldar Shafir** (*Scarcity*, 2013) proved that chronic stress, poverty, or operational overload directly taxes that bandwidth — leaving those carrying the heaviest breakdowns with the least spare attention.
+* **Inattentional Blindness (The Invisible Gorilla):** Psychologists **Daniel Simons and Christopher Chabris** (1999) asked viewers to count basketball passes in a short clip. Locked onto counting, roughly half of viewers completely missed a person in a full gorilla suit walking straight across the screen. Narrow focus hides huge realities standing right in front of us.
+* **Cognitive Shortcuts to Save Energy:** **Daniel Kahneman** (*Thinking, Fast and Slow*, 2011) and **Amos Tversky** (1974) showed that slow, deliberate reasoning burns heavy mental fuel. To save energy, human minds rely on fast **heuristics** and cognitive biases. They work well in routine life, yet create sharp blind spots inside complex economies.
+* **Bounded Working Memory and Scarcity:** Every human holds only a few items in working memory at once (**George A. Miller**, 1956). Behavioural economists **Sendhil Mullainathan and Eldar Shafir** (*Scarcity*, 2013) proved that chronic stress, poverty, or operational overload directly taxes that bandwidth, leaving people carrying the heaviest breakdowns with the least spare attention.
 
-Modern economies make this constraint far harder by flooding daily life with **noise** — constant notifications, marketing clutter, outrage feeds, and vanity dashboards. Borrowing from **Claude Shannon's** information theory (1948) and **Signal Detection Theory** (**David M. Green and John A. Swets**, 1966), the challenge for both people and institutions is raising the **signal-to-noise ratio**: cutting through manufactured noise so critical, high-stakes problems stand out clearly before they escalate.
+Modern economies make this worse by flooding daily life with **noise**: relentless notifications, marketing clutter, outrage feeds, and vanity dashboards. Borrowing from **Claude Shannon's** information theory (1948) and **Signal Detection Theory** (**David M. Green and John A. Swets**, 1966), the real design task for people and institutions is raising the **signal-to-noise ratio**, cutting through manufactured clutter so high-stakes problems stand out before they blow up.
 
-An economy built for real living participants respects both limits: it accounts honestly for external energy throughput *and* protects finite human attention rather than treating human beings like tireless machines.
+An economy built for real living people respects both limits. It accounts honestly for external energy throughput *and* protects finite human attention instead of treating people like tireless machines.
 
-Operating on finite energy and limited bandwidth inside a shifting environment forces every living participant to interpret what is happening around them from their own vantage point. That brings us to **[4.3.3 Sensemaking](./05-perspectives-and-debase.md)**.
-
-> [!IMPORTANT] Key Points
-> - Every living organism must continuously acquire and dissipate energy to stay alive (**Schrödinger**, 1944; **Prigogine**, 1977).
-> - Humans uniquely harness external energy to outperform natural biological limits — amplifying both constructive capability and ecological risk.
-> - Unlike external energy, human clock time and cognitive bandwidth (**Mullainathan & Shafir**, 2013) remain strictly finite and require rest and protection.
+Running on finite energy and tight bandwidth inside a shifting world forces every living participant to read what is happening from their own vantage point. That leads straight into **[4.3.3 Sensemaking](./05-perspectives-and-debase.md)**.

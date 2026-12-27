@@ -23,38 +23,37 @@ exit_tests:
 
 # <BumpsIcon name="social" :size="28" /> 3.2.1.2 Human Conflict
 
-> *"As conflict—difference—is here in the world, as we cannot avoid it, we should, I think, use it. Instead of condemning it, we should set it to work for us."*
-> — **Mary Parker Follett**, *"Constructive Conflict"* (1925)
+Studying how humans think, feel, and organise (Chapter 3.2.1.1) exposes one truth no honest economic strategy can dodge: **people disagree, collide, and escalate.**
 
-Studying the human across philosophy, psychology, sociology, and anthropology (Chapter 3.2.1.1) exposes a reality no serious economic strategy can gloss over: **human beings disagree, collide, and escalate.** Living people are not cool mathematical calculators. We carry nervous systems, lived histories, loyalties, and personal **triggers** that can ignite a kitchen table, a workplace meeting, or a public square in seconds.
+Living humans are not cool calculators sitting in a quiet lab. We carry nervous systems, scars, loyalties, and personal **triggers** that can set off a kitchen table, a workplace meeting, or a public square in seconds.
 
-Any viable strategy has to work with how human conflict actually unfolds — neither pretending disagreement will vanish under good intentions nor letting every clash spiral into mutual destruction.
+Any viable strategy has to work with how human conflict actually unfolds. Pretending disagreement will vanish under good intentions is naive. Letting every clash spiral into mutual destruction is fatal.
 
 <figure class="editorial-figure">
   <img src="/images/human-conflict-transformation.jpg" alt="Editorial book-plate diagram titled Human Conflict: Escalation vs. Transformation, contrasting Left Panel 1. Destructive Escalation Spiral (Tractable Issue through Trigger and Depleted Bandwidth into an Issue-to-Identity Spiral between Side A and Side B and Intractable Conflict with Hyper-Polarisation and Mutual Escalation) against Right Panel 2. Constructive Conflict Transformation (Shared Reality through Protect Bandwidth and Step Off Fixed Views into Side A and Side B converging on a shared horizon, separating dignity from conditions with Forgiving Reciprocity, and Massively Parallel Action via Independent Communities and Common Ground)." loading="lazy" />
-  <figcaption><strong>Escalation vs. Transformation:</strong> depleted mental bandwidth and unexamined triggers pull tractable disagreements into intractable identity spirals — whereas protecting bandwidth, stepping off fixed views, and massively parallel action redirect conflict back towards shared reality.</figcaption>
+  <figcaption><strong>Escalation vs. Transformation:</strong> depleted mental bandwidth and unexamined triggers pull tractable disagreements into intractable identity spirals. Protecting bandwidth, stepping off fixed views, and massively parallel action pull conflict back towards shared reality.</figcaption>
 </figure>
 
 ---
 
 ## From Everyday Triggers to Intractable Escalation
 
-Most people recognise moments when a sharp tone, a perceived slight, or a reminder of past unfairness hits a raw nerve before calm reasoning has time to catch up. Neuroscientist **Joseph LeDoux** (summarised in *The Emotional Brain*, 1996) mapped how sensory threat signals travel a fast *"low road"* straight to the amygdala milliseconds ahead of conscious evaluation — a reaction **Daniel Goleman** (1995) popularised as the *"amygdala hijack"*.
+Everyone knows the moment when a sharp tone, a perceived slight, or a flash of past unfairness hits a raw nerve before calm thought can catch up. Neuroscientist **Joseph LeDoux** (*The Emotional Brain*, 1996) mapped how threat signals race along a fast *"low road"* straight to the amygdala milliseconds ahead of conscious evaluation, a reflex **Daniel Goleman** (1995) popularised as the *"amygdala hijack"*.
 
-When mental bandwidth (Chapter 1.1) is already drained by fatigue, financial strain, or chronic insecurity, those triggers fire faster and curiosity shuts down. People rarely choose to escalate in the abstract; they react from depleted reserves.
+When mental bandwidth (Chapter 1.1) is already drained by fatigue, financial strain, or chronic insecurity, those triggers fire faster and curiosity shuts down. People rarely choose to escalate in cold blood. They react from empty tanks.
 
-At larger scales, peacebuilding researchers **Guy and Heidi Burgess** (*Beyond Intractability*, 2003–present) draw a crucial line between two very different kinds of clash:
+At larger scales, peacebuilding researchers **Guy and Heidi Burgess** (*Beyond Intractability*, 2003–present) draw a sharp line between two very different kinds of clash:
 
-* **Tractable Disputes:** Bounded disagreements over schedules, prices, budgets, or clear rules where standard negotiation, mediation, or compromise can reach a workable settlement.
+* **Tractable Disputes:** Bounded disagreements over schedules, prices, budgets, or clear rules where ordinary negotiation, mediation, or compromise can settle the matter.
 * **Intractable Conflicts:** Deep-rooted, self-perpetuating cycles that resist ordinary compromise and harden over months, years, or generations.
 
-Intractable conflicts are rarely just hurt feelings: they frequently sit atop real material scarcity, distributional unfairness, or misaligned institutional rules. What locks them in is the **issue-to-identity spiral**. Through repeated defensive reactions, a dispute quietly shifts from *what happened* to an existential battle over dignity, fairness, and group survival — often inflamed by bad-faith actors and outrage-driven media pulling whole communities into mutual escalation.
+Intractable conflicts are rarely just hurt feelings. They usually sit on top of real material scarcity, distributional unfairness, or broken institutional rules. What locks them in is the **issue-to-identity spiral**. Through repeated defensive punches, a disagreement slides from *what happened* into an existential fight over dignity, fairness, and group survival, often fanned by bad-faith actors and outrage-driven media pulling whole communities into mutual escalation.
 
 ---
 
 ## Conflict Transformation Across Scales
 
-Because deep differences rarely disappear permanently, peacebuilder **John Paul Lederach** (*The Little Book of Conflict Transformation*, 2003) argued that societies must move beyond one-off *"conflict resolution"*. Rather than trying to stamp out disagreement, **conflict transformation** reshapes destructive escalation into constructive, ongoing navigation — echoing **Mary Parker Follett's** (1925) insight that human difference is raw energy that can either tear relationships apart or drive genuine learning.
+Because deep human differences rarely disappear for good, peacebuilder **John Paul Lederach** (*The Little Book of Conflict Transformation*, 2003) argued that societies have to move past one-off *"conflict resolution"*. Rather than trying to stamp out disagreement, **conflict transformation** channels destructive escalation into constructive, ongoing navigation. It echoes **Mary Parker Follett's** (*"Constructive Conflict"*, 1925) insight that difference is raw energy: it can tear relationships apart, or it can drive real learning.
 
 | Scale | Destructive Escalation Pattern | Constructive Transformation Posture |
 | :--- | :--- | :--- |
@@ -66,11 +65,8 @@ Because deep differences rarely disappear permanently, peacebuilder **John Paul 
 
 ## From Conflict Transformation to a Shared Anchor
 
-One of the sharpest practical lessons from **Guy and Heidi Burgess** is that intractable societal conflicts are never healed by one heroic leader or a single top-down decree. They shift through **massively parallel** constructive action — thousands of ordinary people, teams, and institutions stepping out of escalation spirals and building practical common ground across every layer at once.
+One of the sharpest practical lessons from **Guy and Heidi Burgess** is that intractable societal conflicts are never healed by one heroic leader or a single top-down decree. They shift through **massively parallel** constructive action: thousands of ordinary people, teams, and institutions stepping out of escalation spirals and building practical common ground across every layer at once.
 
-Notice what peacebuilders discovered the hard way: **deep human conflicts cannot be "solved" once and for all — they have to be transformed continuously around shared, verifiable reality.** With **Who (`3.2.1`)** now grounded in real human nature and conflict, our Situational Analysis turns to what moves people to seek a better horizon: **[3.2.2 Why — The Desire for Change](./322-why-situational.md)**.
+Peacebuilders learned the hard way what economists still miss: **deep human conflicts cannot be "solved" once and for all. They have to be transformed continuously around shared, verifiable reality.**
 
-> [!IMPORTANT] Key Points
-> - Human beings carry real nervous systems and emotional **triggers** (**LeDoux**, 1996; **Goleman**, 1995) that fire faster whenever mental bandwidth is depleted.
-> - **Guy and Heidi Burgess** (*Beyond Intractability*, 2003–present) show how ordinary **tractable disputes** — often resting on real material or institutional stakes — escalate through *issue-to-identity* spirals into **intractable conflicts**.
-> - Following **John Paul Lederach** (2003) and **Mary Parker Follett** (1925), moving from one-off *"conflict resolution"* to ongoing **conflict transformation** and **massively parallel** action completes diagnostic **Who** and opens **Chapter 3.2.2 Why**.
+With **Who (`3.2.1`)** now grounded in real human nature and conflict, our Situational Analysis turns to what actually moves people to seek a better horizon: **[3.2.2 Why — The Desire for Change](./322-why-situational.md)**.

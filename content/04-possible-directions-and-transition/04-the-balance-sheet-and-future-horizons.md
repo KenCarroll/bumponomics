@@ -42,7 +42,7 @@ Existing tools solve only half the puzzle. Perpetual stock markets fund upfront 
   <figcaption>A <strong>Marketplace of Problems</strong> as a living topographic terrain: peak height reflects 4D severity, peak breadth reflects collective demand, and temporary human swarms converge where real transformation matters most.</figcaption>
 </figure>
 
-Inside the **Marketplace of Problems** (Pot 3), **Outcome Payers** (councils, insurers, coalitions) promise payouts for verified **Dissolution** or **Evolution**, while **Risk Investors & Problem Transformers** commit upfront skill on open landscapes (such as **[the BUMPS® Platform](https://www.bumps.app)**).
+Inside the **Marketplace of Problems** (Pot 3), **Outcome Payers** (councils, insurers, coalitions) promise payouts for verified **Dissolution** or **Evolution**, while **Risk Investors & Problem Transformers** commit upfront skill on open landscapes (such as the [BUMPS® Platform](https://www.bumps.app)).
 
 Four guardrails keep that marketplace honest:
 1. **Reward early action** to defeat the **Cobra Effect** (**Horst Siebert**, 2001), where actors worsen problems to earn larger payouts.

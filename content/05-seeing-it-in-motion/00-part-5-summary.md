@@ -20,10 +20,10 @@ exit_tests:
 
 An economic theory only earns its keep when ordinary people, teams, enterprises, and communities can pick it up on a Monday morning and use it to change a real situation.
 
-Because **BUMPONOMICS®** is designed as a **pragmatic playbook for real change** — and has already been translated into a working Problem Transformation Network (social network) on **[the BUMPS® Platform](https://www.bumps.app)** — Part VI moves from architecture to seeing the whole framework in motion across scales.
+Because **BUMPONOMICS®** is designed as a **pragmatic playbook for real change** — and has already been translated into a working Problem Transformation Network (social network) on the [BUMPS® Platform](https://www.bumps.app) — Part VI moves from architecture to seeing the whole framework in motion across scales.
 
 > [!NOTE] Illustrative Scenarios vs. Live Real-World Cases
-> To stay strictly honest and avoid inventing retrospective case statistics, this Part uses **transparently illustrative everyday scenarios** to show how every mechanism connects in practice. Live, corroborated real-world use-cases will be captured openly inside **[the BUMPS Platform](https://www.bumps.app)** as communities and organisations put the network to work.
+> To stay strictly honest and avoid inventing retrospective case statistics, this Part uses **transparently illustrative everyday scenarios** to show how every mechanism connects in practice. Live, corroborated real-world use-cases will be captured openly inside the [BUMPS Platform](https://www.bumps.app) as communities and organisations put the network to work.
 
 ---
 
@@ -32,8 +32,8 @@ Because **BUMPONOMICS®** is designed as a **pragmatic playbook for real change*
 Mirroring **Part I — Common Ground**, Part VI applies the **BUMPONOMICS®** progress engine directly across **Micro**, **Meso**, and **Macro** life — closing with the cross-scale bridges that connect them:
 
 ### 6.1 Seeing It in Motion
-* **[6.1.1 An End-to-End Example](./01-a-worked-example-end-to-end.md):** Walking one everyday town-centre problem all the way through *Situation → 4Ds & Proof-of-Problem → WHO'S R-ARSED → SPARRING → TRADE-OFFS → Swarm → +GIVE* — offline and on **[the BUMPS Platform](https://www.bumps.app)**.
-* **[6.1.2 Adoption Across Scales](./02-adoption-across-scales.md):** How adoption unfolds across Micro, Meso, and Macro — and when informal visibility is enough versus moving to **[the BUMPS Platform](https://www.bumps.app)**.
+* **[6.1.1 An End-to-End Example](./01-a-worked-example-end-to-end.md):** Walking one everyday town-centre problem all the way through *Situation → 4Ds & Proof-of-Problem → WHO'S R-ARSED → SPARRING → TRADE-OFFS → Swarm → +GIVE* — offline and on the [BUMPS Platform](https://www.bumps.app).
+* **[6.1.2 Adoption Across Scales](./02-adoption-across-scales.md):** How adoption unfolds across Micro, Meso, and Macro — and when informal visibility is enough versus moving to the [BUMPS Platform](https://www.bumps.app).
 
 ### 6.2 Micro Applications *(Individuals and Households)*
 * **[6.2.1 Personal Life](./use-cases/01-personal-life.md)** · **[6.2.2 Family](./use-cases/02-family.md)** · **[6.2.3 Career Progression](./use-cases/03-career-progression.md)**

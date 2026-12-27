@@ -19,69 +19,61 @@ exit_tests:
 
 # <BumpsIcon name="environment" :size="28" /> 4.2.3 The Technosphere
 
-> *"Today's solutions and systems are tomorrow's liabilities."*
-> — **The author**
+When people hear the word **Places**, they often picture untouched nature: open hills, rivers, and living forests. Yet the physical places and logical **Spaces** we actually live inside today are nowhere near untouched.
 
-When people think of **Places**, they often picture an untouched natural **Geosphere** — land, water, climate, and living ecosystems. Yet the physical places and logical **Spaces** we actually inhabit today are no longer raw nature.
-
-They are saturated and heavily altered by centuries of our own **solutions, manufactured products, physical infrastructure, waste streams, and digital or bureaucratic layers.**
+They are packed dense with centuries of our own **solutions, manufactured goods, concrete, cables, waste streams, and digital or bureaucratic layers.**
 
 ---
 
 ## Artificial Complexity Across Places and Spaces
 
-Earth-system geologist **Peter Haff** (2013) named this vast, interconnected layer of human-made artefacts, energy grids, transport networks, and institutions the **technosphere**. In 2020, researchers at the Weizmann Institute (**Elhacham et al.**, *Nature*, 2020) estimated that total anthropogenic mass — concrete, asphalt, metals, bricks, and plastics — now exceeds the dry weight of all living biomass on Earth.
+Earth-system geologist **Peter Haff** (2013) named this vast, tangled layer of human-made artefacts, energy grids, transport networks, and institutions the **technosphere**. In 2020, researchers at the Weizmann Institute (**Elhacham et al.**, *Nature*, 2020) calculated that total anthropogenic mass (concrete, asphalt, metals, bricks, and plastics) now outweighs all living biomass on Earth.
 
 <figure class="editorial-figure">
   <img src="/images/technosphere-vs-biosphere.jpg" alt="Editorial balance-scale illustration contrasting the heavier Technosphere pan (Non-biological mass and clutter: buildings, roads, shipping containers, servers, cables, plastic, and paperwork) against the lighter Biosphere pan (Living, self-adapting variety: trees, river, soil roots, and birds)." loading="lazy" />
-  <figcaption><strong>Technosphere vs. Biosphere:</strong> anthropogenic mass now exceeds all living biomass on Earth (<strong>Elhacham et al.</strong>, <em>Nature</em>, 2020) — increasing raw non-biological clutter while crowding out living variety.</figcaption>
+  <figcaption><strong>Technosphere vs. Biosphere:</strong> anthropogenic mass now exceeds all living biomass on Earth (<strong>Elhacham et al.</strong>, <em>Nature</em>, 2020), piling up non-biological clutter while crowding out living variety.</figcaption>
 </figure>
 
-The exact same piling-up happens inside our logical **Spaces**. Organisations, cities, and households operate inside dense stacks of legacy software, overlapping regulations, proprietary devices, and maintenance contracts left behind by decades of standalone solutions (Chapter 2.2.4).
+The exact same piling-up happens inside our logical **Spaces**. Companies, cities, and households wade through thick stacks of legacy software, overlapping regulations, proprietary gadgets, and service contracts left behind by decades of standalone solutions (Chapter 2.2.4).
 
-The result is a **massive increase in environmental complexity**. Unlike the biodegradable dams, nests, or mounds built by other species (Chapter 2.2.4), human-made solutions persist and accumulate — every new rule, device, or infrastructure layer interacts with the layers already there, making daily navigation harder, raising upkeep costs, and multiplying hidden failure points.
+Unlike the biodegradable dams, nests, or mounds built by other species, human-made solutions stick around and pile up. Every new rule, device, or infrastructure layer collides with the layers already sitting underneath, driving up upkeep bills and multiplying hidden failure points.
 
 ---
 
 ## Non-Biological Variety vs. Living Variety
 
-At first glance, that explosion of manufactured products, materials, and digital tools looks like an increase in **environmental variety**. And in a narrow, purely numerical sense, it is — there are far more distinct objects, chemicals, apps, and rules in circulation today than at any point in human history.
+At first glance, that explosion of products, materials, and apps looks like rising **environmental variety**. In a narrow counting sense, it is. There are far more distinct objects, chemicals, apps, and rules in circulation today than at any point in human history.
 
-Yet there is a decisive difference between two kinds of variety:
+Yet two completely different kinds of variety are being mixed together:
 
-* **Non-Biological Proliferation:** Plastics, concrete enclosures, disposable gadgets, and rigid software hold zero biological agency. They cannot self-heal, self-adapt, or co-evolve with their surroundings; left unattended, they degrade into waste, pollution, or brittle technical debt.
-* **Living Variety:** Diverse ecosystems, healthy soils, resilient watersheds, and thriving human communities regenerate themselves, absorb shocks, and co-evolve creatively with changing conditions.
+* **Non-Biological Proliferation:** Plastics, concrete blocks, disposable electronics, and rigid software hold zero biological agency. They cannot self-heal, adapt, or co-evolve with their surroundings. Left unattended, they rot into waste, pollution, or brittle technical debt.
+* **Living Variety:** Diverse ecosystems, living soils, resilient watersheds, and healthy human communities regenerate themselves, absorb shocks, and co-evolve creatively as conditions shift.
 
-Piling up non-biological clutter while eroding living ecosystems is not genuine richness. It narrows the living options available to future participants even while the sheer volume of manufactured objects explodes.
+Piling up dead clutter while stripping away living ecosystems is not real richness. It shrinks the living options left for future participants even as the heap of manufactured objects keeps rising.
 
 ---
 
 ## Today's Solutions Are Tomorrow's Liabilities
 
-Every static fix carries a hidden shelf life. As **Peter Senge** (*The Fifth Discipline*, 1990) observed, *"today's problems come from yesterday's 'solutions.'"* Because thermodynamics never pauses and underlying conditions keep shifting (leaving stacked layers of legacy solutions examined in Chapter 4.6.3), yesterday's solutions and engineered systems quickly turn into **tomorrow's liabilities** — demanding ongoing **Time, Energy, and Resources** just to stay upright and relevant (**Joseph Tainter**, *The Collapse of Complex Societies*, 1988).
+Every static fix carries an expiry date. As **Peter Senge** (*The Fifth Discipline*, 1990) noted, *"today's problems come from yesterday's 'solutions.'"* Because thermodynamics never sleeps and conditions never stop moving (leaving stacked strata of old solutions we map in Chapter 4.6.3), yesterday's solutions and engineered systems turn into **tomorrow's liabilities**. They burn continuous **Time, Energy, and Resources** just to stay upright (**Joseph Tainter**, *The Collapse of Complex Societies*, 1988).
 
-Despite looking like progress, rigid accumulated structures act like balls and chains. They impose an illusion of certainty and predictability onto an inherently uncertain world (**Nassim Nicholas Taleb**, *Antifragile*, 2012). Like wild plants pushing up through concrete, living reality constantly presses against artificial structures that block adaptation — until the brittle foundation cracks and everything built upon it collapses like a stack of bricks.
+Rigid accumulated structures look like progress, yet they act like balls and chains. They force an illusion of certainty onto an uncertain world (**Nassim Nicholas Taleb**, *Antifragile*, 2012). Like wild plants cracking open a concrete car park, living reality pushes relentlessly against artificial walls that block adaptation until the brittle stack gives way.
 
-This reveals a deeper distinction: **"systems" are human constructs** (**Peter Checkland**, 1981). Living nature operates as **living adaptive networks** (**Fritjof Capra**, 1996; explored in depth in Chapter 4.7.1) — dynamic patterns that look temporarily stable yet continuously grow and re-form far from equilibrium (**Ilya Prigogine & Isabelle Stengers**, 1984).
+That exposes a deep truth: **"systems" are human constructs** (**Peter Checkland**, 1981). Nature runs as **living adaptive networks** (**Fritjof Capra**, 1996; examined in Chapter 4.7.1): dynamic patterns that look stable for a moment while constantly growing and reforming far from equilibrium (**Ilya Prigogine & Isabelle Stengers**, 1984).
 
-Because living networks adapt through encounters with their environment and errors (**Karl Popper**, 1999), **networks thinking** and **problems thinking** point to a sharper strategy: **evolve rather than solve** (**James P. Carse**, 1986). Rigid standalone solutions trap actors into defending sunk costs, whereas evolving living networks adapt together — an essential precondition for shared, durable progress (Chapter 4.3.5).
+Because living networks learn through contact with reality and error (**Karl Popper**, 1999), **networks thinking** and **problems thinking** point to a sharper posture: **evolve rather than solve** (**James P. Carse**, 1986). Rigid standalone solutions trap people into defending sunk costs. Evolving living networks adapt together, which is the precondition for shared, durable progress (Chapter 4.3.5).
 
 ---
 
 ## The Pre-Filtered Interface and Belonging to Earth
 
-Wrapping daily life inside an ever-thicker **Technosphere** creates a subtler risk: **we are replacing our direct interface with nature with a technology-mediated one.** Every screen, dashboard, and automated buffer pre-filters raw signals from the living world into a programmed interface — narrowing humanity's oldest, richest learning channel.
+Wrapping daily life inside an ever-thicker **Technosphere** carries a quieter danger: **we are trading our direct interface with nature for a technology-mediated one.** Every screen, dashboard, and automated buffer pre-filters raw signals from the living world into a programmed feed, narrowing humanity's oldest learning channel.
 
-When that artificial shell severs our felt belonging to the living world (echoing **E.O. Wilson's** *Biophilia*, 1984, and **John Bellamy Foster's** *metabolic rift*, 1999), societies grow psychologically willing to trash their host environment — or fantasise that humanity has "outgrown" Earth and can simply leave it behind. Yet even off-world survival would first require mastering closed-loop, regenerative **biosphere collaboration** right here.
+When that artificial shell severs our felt belonging to Earth (echoing **E.O. Wilson's** *Biophilia*, 1984, and **John Bellamy Foster's** *metabolic rift*, 1999), societies grow psychologically willing to trash their host environment, or daydream about leaving Earth behind. Yet even surviving off-world would first demand mastering closed-loop, regenerative **biosphere collaboration** right here.
 
-With **Factor 1 — Places** (`Situations`, `Local to Global`, and `The Technosphere`) in place, **[4.3 Participants](./33-participants.md)** opens **Factor 2 — Participants**: the living organisms and organisations who experience, steer, and contest these places and Spaces.
+With **Factor 1 — Places** (`Situations`, `Local to Global`, and `The Technosphere`) in place, **[4.3 Participants](./33-participants.md)** opens **Factor 2 — Participants**: the living organisms and organisations who experience, steer, and contest these places.
 
 <ShareableQuote
   label="The Technosphere"
   quote="Today's solutions and systems are tomorrow's liabilities — shifting from rigid systems to evolving living networks is a precondition for durable shared progress."
 />
-
-> [!IMPORTANT] Key Points
-> - Today's physical **Geosphere** and logical **Spaces** are saturated by the **technosphere** (**Haff**, 2013) — human-made solutions, products, and infrastructure whose mass now exceeds all living biomass (**Elhacham et al.**, 2020).
-> - **Today's solutions are tomorrow's liabilities** (**Senge**, 1990; **Tainter**, 1988): rigid artificial systems drain ongoing energy and collapse like a stack of bricks when living networks push back.
-> - Because life operates as evolving living networks rather than fixed human-built systems, **networks thinking** and **problems thinking** favour a strategy to **evolve rather than solve**.

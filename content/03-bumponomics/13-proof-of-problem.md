@@ -19,51 +19,44 @@ exit_tests:
 
 # <BumpsIcon name="boundary" :size="28" /> 4.4.3 Proof-of-Problem
 
-Even with the **4Ds** in hand, opening a shared problem ledger hits an immediate gaming problem: **severity inflation.** Well-funded special interests, loud executives, and media outrage cycles routinely inflate minor preferences into "emergencies" to capture budgets — while quiet, overworked frontline staff and vulnerable communities lack the time or megaphone to be heard.
+Even with the **4Ds** in hand, opening a shared problem ledger runs straight into an old human game: **severity inflation.** Well-funded lobbies, loud executives, and outrage-driven media routinely inflate minor preferences into "emergencies" to grab budgets. Meanwhile, overworked frontline staff and stretched families lack the time or megaphone to be heard.
 
 > [!NOTE] <BumpsIcon name="perspective" :size="16" /> From the Field — Executive Disconnects & Failed PMOs
-> Across large European delivery transformations, repeated organisational realignments and heavyweight programme-management offices (PMOs) failed for one plain reason: **executives and workfloors were looking at completely different realities.** Without corroborated frontline **Proof-of-Problem**, governance layers tracked green status reports while real operational *Dysfunction* compounded underneath.
+> Across large European delivery transformations, repeated organisational realignments and heavyweight programme-management offices (PMOs) failed for one blunt reason: **executives and workfloors were looking at completely different realities.** Without corroborated frontline **Proof-of-Problem**, governance layers celebrated green status reports while real operational *Dysfunction* piled up underneath.
 
-Mapping **WHO'S R-ARSED** around problem qualification exposes the trap:
-* **Suffering:** Households, frontline workers, and ecosystems whose early warnings go unheard until breakdown becomes undeniable.
-* **Orchestrating & Hindering:** Institutions and managers drowning in unverified issues, forced to fight today's loudest fires rather than address root causes early.
-* **Weaponising:** Special interests and media dynamics that amplify minor grievances into manufactured outrage while keeping deeper systemic breakdowns off the agenda.
+Mapping **WHO'S R-ARSED** around problem qualification exposes the trap. Those **Suffering** (households, frontline workers, ecosystems) see early warnings ignored until breakdown turns undeniable. Those **Orchestrating & Hindering** (managers and institutions) drown in unverified claims, fighting today's loudest fires instead of fixing root causes early. And those **Weaponising** (special interests and outrage channels) blow minor grievances into manufactured drama while keeping deeper breakdowns off the table.
 
 ---
 
 ## Multi-Party Proof-of-Problem
 
-Before mobilising scarce people, time, or capital, a reported issue undergoes **Proof-of-Problem** — testing three plain questions:
-1. **Is it observable in reality**, rather than speculation or ideological rhetoric?
-2. **Is it meaningful**, carrying genuine 4D impact on living participants, shared systems, or the environment?
+Before spending scarce people, time, or money, a reported issue goes through **Proof-of-Problem**, testing three plain questions:
+
+1. **Is it observable in reality**, not speculation or ideological rhetoric?
+2. **Is it meaningful**, carrying real 4D impact on living participants, shared systems, or the environment?
 3. **Is it worth transforming now**, given finite human time, energy, and resources?
 
 ### Multi-Party Corroboration
 
-To stop unilateral self-scoring and lobbying capture, **Proof-of-Problem** enforces two structural rules:
-* **Multi-Party Corroboration:** Severity is corroborated by observable evidence across multiple affected participants — never declared unilaterally by one faction. It also distinguishes honest uncertainty from suspected bad-faith manipulation or manufactured doubt.
-* **Asymmetric Friction With Source Protection:** Mental bandwidth is scarcest among those *Suffering* most (**Mullainathan & Shafir**, 2013), so initial reporting stays effortless — including anonymous perspectives to protect whistleblowers and vulnerable sources from retaliation. Because organised lobbies can fund grassroots fronts (**Mancur Olson**, 1965), collective escalation still requires public funding-source disclosure and random independent verification.
+To block unilateral self-scoring and lobbying capture, **Proof-of-Problem** runs on two hard rules.
 
-Crucially, **BUMPS®** begins with participant interaction around a **Problematic Situation** (**Proof-of-Situation**, qualified by the **4Ds**) — a living, morphing combination of interacting problems — rather than locking down one rigid problem definition or ideological cause upfront. Opposing groups who corroborate the lived **4D** breakdown test rival explanations in motion through iterative action and review (Chapter 4.5.1).
+First, **Multi-Party Corroboration**: severity must be backed by observable evidence across multiple affected participants, never declared unilaterally by one faction. That separates honest uncertainty from bad-faith spin or manufactured doubt.
 
-Two practical guardrails keep corroboration from either stifling discovery or being gamed:
-* **Freedom for Latent Probes:** Multi-party corroboration gates *collective and public resource mobilisation* — never stopping private or small-bet entrepreneurial probes exploring latent, unarticulated needs.
-* **Anti-Capture Competition and Liability:** Organisational separation alone failed credit-rating agencies in 2008. Credible verification requires competing **Result Verifiers**, rotating peer audits, financial liability for bad-faith attestation, and frictionless exit for participants.
+Second, **Asymmetric Friction With Source Protection**: mental bandwidth is scarcest among those *Suffering* most (**Mullainathan & Shafir**, 2013), so initial reporting stays dead simple, including anonymous perspectives to shield whistleblowers and vulnerable people from retaliation. Because well-funded lobbies can bankroll fake grassroots campaigns (**Mancur Olson**, 1965), collective escalation still requires public funding-source disclosure and random independent verification.
 
-Consider how those rules work against a concrete capture attempt: a regional software vendor funds an industry coalition to declare an *"urgent digital compliance emergency"* (`4× Dysfunction`) in hopes of winning a locked-in municipal contract.
+Just as important, **BUMPS®** starts from participant interaction around a **Problematic Situation** (**Proof-of-Situation**, weighted by the **4Ds**): a living, shifting cluster of interacting problems, rather than locking down one rigid problem label or ideological cause upfront. Opposing sides who both corroborate the lived **4D** breakdown can test rival explanations in motion through action and review (Chapter 4.5.1).
 
-Under **Proof-of-Problem**, funding-source disclosure immediately surfaces the vendor's financial stake, while random independent verification checks whether frontline staff actually corroborate the breakdown. When nurses and clerks report that the real bottleneck is incompatible shift handovers rather than missing software, the vendor's inflated claim stalls before public money is wasted.
+Two guardrails stop corroboration from either choking discovery or being captured. **Freedom for Latent Probes** ensures multi-party corroboration gates *collective and public resource mobilisation*, never stopping small private entrepreneurial bets exploring unarticulated needs. And **Anti-Capture Competition and Liability** remembers why credit-rating agencies failed in 2008: credible verification demands competing **Result Verifiers**, rotating peer audits, financial liability for bad-faith sign-offs, and easy exit for participants.
 
-Honest institutional design also concedes a real trade-off: verification itself costs finite time and attention, and vulnerable whistleblowers face real retaliation risks. That is why **asymmetric friction** protects anonymous early signals while scaling audit rigour strictly in proportion to the collective budget or authority being requested.
+Watch how those rules block a real capture play. A regional software vendor bankrolls an industry coalition to declare an *"urgent digital compliance emergency"* (`4× Dysfunction`), hoping to lock in a municipal contract.
 
-Once a breakdown is corroborated, the way participants **form, name, and bound** it determines whether people unite around shared evidence or fracture into blame. That brings us to **[4.4.4 Forming Problems](./344-forming-problems.md)**.
+Under **Proof-of-Problem**, funding-source disclosure exposes the vendor's stake immediately, while random independent verification asks frontline staff whether they corroborate the breakdown. When nurses and clerks report that the real bottleneck is clashing shift handovers rather than missing software, the vendor's inflated claim dies before public money gets burned.
+
+Honest design also owns the trade-off: verification costs finite time and attention, and whistleblowers carry real risk. That is why **asymmetric friction** protects anonymous early signals while scaling audit rigour strictly in line with the collective budget or authority requested.
+
+Once a breakdown is corroborated, how participants **form, name, and bound** it decides whether people rally around shared evidence or split into blame. We examine that next in **[4.4.4 Forming Problems](./344-forming-problems.md)**.
 
 <ShareableQuote
   label="Proof-of-Problem"
   quote="Proof-of-Problem requires corroborated, multi-perspective evidence of real 4D harm before committing scarce collective energy — effortless for those suffering most, stricter for well-funded claimants."
 />
-
-> [!IMPORTANT] Key Points
-> - **Proof-of-Problem** requires observable reality and multi-party corroboration, stopping unilateral lobbying and severity inflation.
-> - **Asymmetric friction** keeps reporting effortless for those suffering most while pairing escalation with funding-source disclosure and random independent audits.
-> - Starting from **Proof-of-Situation** (corroborating lived **4D** breakdowns inside a morphing problematic situation, with anonymous reporting available to protect whistleblowers) unlocks practical iterative action without forcing ideological agreement or locking down a rigid definition upfront.

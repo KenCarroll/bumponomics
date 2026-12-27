@@ -20,10 +20,9 @@ exit_tests:
 
 # <BumpsIcon name="time" :size="28" /> 3.3.4 When — Uncertainty and Consequences
 
-> *"Scenarios deal with two worlds: the world of facts and the world of perceptions. They explore for facts but they aim at perceptions inside the heads of decision makers."*
-> — **Pierre Wack**, *"Scenarios: Shooting the Rapids"*, *Harvard Business Review* (1985)
+With **Who** (`3.3.1`), **Why** (`3.3.2`), and **Where** (`3.3.3`) clear, **Strategic Synthesis** turns to **When**: reading shifting horizons honestly and facing real consequences across scale and time.
 
-Having clarified **Who** moves (`3.3.1`), **Why** we move (`3.3.2`), and **Where** we head (`3.3.3`), **Strategic Synthesis** turns next to **When** — reading shifting horizons honestly and facing real consequences across scale and time. Between **Now** and any distant **Future**, technologies break open, demographics shift, climate shocks arrive, and people's own priorities evolve.
+Between **Now** and any distant **Future**, technologies break open, demographics turn, climate shocks hit, and people's own priorities change. Anyone who has tried to plan a family's future across Brexit, rising living costs, and a shifting job market knows how fast a neat five-year spreadsheet turns into fiction.
 
 That is why our strategy map in Chapter 3.1 never draws a straight ruler line.
 
@@ -31,35 +30,30 @@ That is why our strategy map in Chapter 3.1 never draws a straight ruler line.
 
 ## Reading Shifting Horizons Instead of Freezing One Forecast
 
-Conventional planning extrapolates yesterday's spreadsheet into a single straight-line prediction. When an unexpected shock lands, that single-line forecast shatters.
+Conventional planning takes yesterday's trend line and stretches it forward into one rigid prediction. The moment an unexpected shock lands, that forecast shatters.
 
-At Royal Dutch/Shell in the 1970s and 1980s, strategist **Pierre Wack** (*Harvard Business Review*, 1985) showed a steadier way: instead of betting everything on one forecast, stress-test big strategic choices against a handful of **plausible, internally consistent scenarios** of how driving forces could unfold.
+At Royal Dutch/Shell in the 1970s and 1980s, strategist **Pierre Wack** (*"Scenarios: Shooting the Rapids"*, *Harvard Business Review*, 1985) proved there is a steadier craft. Instead of betting everything on one forecast, stress-test major choices against a handful of **plausible, internally consistent scenarios** of how real forces could unfold.
 
-Paired with **Bill Sharpe's** **Three Horizons** model (*Three Horizons: The Patterning of Hope*, 2013), this reveals three overlapping patterns unfolding at the exact same time:
+Pair Wack's discipline with **Bill Sharpe's** **Three Horizons** model (*Three Horizons: The Patterning of Hope*, 2013), and you see three overlapping worlds running at the exact same time:
 
-* **Horizon 1 *(Today's Dominant Pattern)*:** Familiar institutions, business models, and habits keeping daily life running today — yet gradually losing fit as surrounding conditions change.
-* **Horizon 2 *(Turbulent Transition)*:** New tools, shocks, and experiments competing in the middle ground — some captured to prop up old habits, others opening a workable bridge forward.
+* **Horizon 1 *(Today's Dominant Pattern)*:** Familiar institutions, business models, and habits keeping daily life upright today, even as they steadily lose fit with changing conditions.
+* **Horizon 2 *(Turbulent Transition)*:** New tools, shocks, and experiments battling in the middle ground. Some get captured to prop up old habits; others open a real bridge forward.
 * **Horizon 3 *(Emerging Viable Futures)*:** Early pockets of healthier ways of living and working already visible as weak signals today.
 
-Seeing all three horizons at once keeps strategy realistic. You cannot switch off Horizon 1 overnight without harming people who rely on it today, yet pouring all finite energy into defending Horizon 1 guarantees breakdown tomorrow.
+Holding all three horizons in view keeps you grounded. You cannot switch off Horizon 1 overnight without hurting millions of people who rely on it today. Yet pouring every ounce of finite energy into defending Horizon 1 guarantees a harder crash tomorrow.
 
 ---
 
 ## Facing Real Costs Across Scales and Time
 
-Every serious strategic choice spends strictly finite **time, resources, attention, and energy**. Claiming a society or organisation can pursue every desirable goal at once is not strategy — it is a wish-list that hides who pays the bill.
+Every serious move burns strictly finite **time, resources, attention, and energy**. Pretending a society or business can chase every desirable goal at once is not strategy. It is a wish-list that hides who gets stuck with the bill.
 
-Three structural cost collisions show up repeatedly whenever strategy scales beyond a single person:
+Three cost collisions show up over and over once strategy scales past a single person:
 
-* **Cross-Scale Collisions *(Micro vs. Meso vs. Macro)*:** A national policy or industry shift can improve an aggregate macro number while inflicting severe hardship on specific towns, workers, or households. When those localised costs are brushed aside as statistical averages, public trust breaks and backlash stalls the transition.
-* **Intergenerational Costs *(Now vs. Future)*:** Deferring infrastructure maintenance, piling up structural debt, or degrading soil and water buys short-term comfort today by exporting steeper repair bills onto future decades. Economist **Nicholas Stern** (*The Economics of Climate Change*, 2006) showed how steep financial discount rates quietly erase distant harm from today's spreadsheets.
-* **Unseen Opportunity Costs:** Committing scarce capital and talent to one visible flagship project automatically starves quieter, more urgent needs elsewhere. Nineteenth-century economist **Frédéric Bastiat** (*That Which Is Seen, and That Which Is Not Seen*, 1850) warned that decision-makers routinely celebrate visible wins while ignoring the unseen costs paid out of sight.
+* **Cross-Scale Collisions *(Micro vs. Meso vs. Macro)*:** A national policy or industry shift can lift an aggregate macro figure while hitting specific towns, workers, or households hard. Brush those local costs aside as statistical averages, and public trust snaps.
+* **Intergenerational Costs *(Now vs. Future)*:** Putting off infrastructure repair, stacking up structural debt, or stripping soil and water buys comfort today by exporting steeper repair bills onto our children. Economist **Nicholas Stern** (*The Economics of Climate Change*, 2006) showed how steep financial discount rates erase distant harm from today's spreadsheets.
+* **Unseen Opportunity Costs:** Pouring scarce capital and talent into one loud flagship project starves quieter, urgent needs elsewhere. Nineteenth-century economist **Frédéric Bastiat** (*That Which Is Seen, and That Which Is Not Seen*, 1850) warned that leaders love celebrating visible wins while ignoring the unseen bills paid out of sight.
 
-Honest strategy puts these competing costs on the table *before* irreversible bets are signed — and favours smaller, reversible steps wherever uncertainty runs high.
+Honest strategy puts those competing costs on the table *before* irreversible bets get signed. Where uncertainty runs high, smaller reversible moves beat grand permanent gambles every time.
 
-That brings us directly to the decisive **What** of Part III: **what shared, real-world anchor can bring all of our Situational Analysis lenses (`3.2`) and these strategic choices into motion together?** That opens **[3.3.5 What — Problem-Solving Problem Solving](./24-problem-solving-problem-solving.md)**.
-
-> [!IMPORTANT] Key Points
-> - **Navigate Horizons, Not Single Forecasts:** Scenario thinking (**Wack**, 1985) and **Three Horizons** (**Sharpe**, 2013) keep today's essentials running (**H1**) while opening bridges (**H2**) towards healthier emerging patterns (**H3**).
-> - **Account for Real Costs Upfront:** Honest strategy faces cross-scale collisions, intergenerational bills (**Stern**, 2006), and unseen opportunity costs (**Bastiat**, 1850) before locking in irreversible bets.
-> - **Reversible Steps Under Uncertainty:** When timelines and second-order effects remain uncertain, smaller reversible moves keep independent cohorts (`3.3.1`) coherent before anchoring on shared problems in **Chapter 3.3.5**.
+That leads straight to the decisive **What** of Part III: **what shared, real-world anchor can bring all of our Situational Analysis lenses (`3.2`) and these strategic choices into motion together?** That opens **[3.3.5 What — Problem-Solving Problem Solving](./24-problem-solving-problem-solving.md)**.

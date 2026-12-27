@@ -24,17 +24,17 @@ exit_tests:
 > *"Institutions are the rules of the game in a society or, more formally, are the humanly devised constraints that shape human interaction."*
 > — **Douglass C. North**, *Institutions, Institutional Change and Economic Performance* (1990)
 
-No single person can grow all their own food, build a hospital, run a power grid, or stabilise a watershed alone. In **2.2.2 Participants**, we saw living people navigating finite time and energy; to tackle anything larger than individual reach, people **organise**.
+No single person can grow all their own food, run a hospital, maintain a power grid, or protect a river valley alone. In **2.2.2 Participants**, we saw living people working inside finite time and energy. To tackle anything bigger than individual reach, humans **organise**.
 
-Economist **Ronald Coase** (*"The Nature of the Firm"*, 1937) showed that organisations exist because coordinating every single task from scratch on the open market carries steep transaction costs — searching for partners, negotiating contracts, and enforcing quality one trade at a time.
+Economist **Ronald Coase** (*"The Nature of the Firm"*, 1937) explained why: coordinating every task from scratch on the open market carries steep transaction costs, from searching for partners to negotiating contracts and policing quality one trade at a time.
 
-Bringing recurring work inside a firm, cooperative, or public agency lowers those coordination costs dramatically. Yet **Douglass C. North** (1990) demonstrated the flip side: once institutional rules and incentives lock in, they shape what every organisation inside the system can afford to do — rewarding behaviour that matches the written rules even when it erodes wider resilience (**Elinor Ostrom**, 1990).
+Bringing recurring work inside a firm, cooperative, or public agency cuts those coordination costs dramatically. Yet **Douglass C. North** (1990) showed the flip side. Once institutional rules lock in, they dictate what every organisation inside the game can afford to do, rewarding behaviour that fits the written rules even when it erodes wider resilience (**Elinor Ostrom**, 1990).
 
 ---
 
 ## How We Organise Across Micro, Meso, and Macro
 
-Look across modern society, and human organising layers naturally into three distinct scales — each governed by a very different yardstick:
+Across modern society, human organising layers naturally into three scales, each steered by a very different yardstick:
 
 | Scale | How People Organise | Dominant Yardstick Today | Structural Blind Spot |
 | :--- | :--- | :--- | :--- |
@@ -46,18 +46,12 @@ Look across modern society, and human organising layers naturally into three dis
 
 ## Why Rational Organisations Keep Colliding
 
-Notice what that table exposes: **the collision inside today's economy is rarely caused by cartoon villains.** It happens because rational, well-meaning organisations at Micro, Meso, and Macro scales are wired to optimise **incompatible yardsticks**.
+Look closely at what that table exposes: **the collisions inside today's economy rarely come from cartoon villains.** They happen because rational, hardworking organisations across Micro, Meso, and Macro scales are wired to optimise **incompatible yardsticks**.
 
-Consider a textile or food manufacturer that voluntarily pays to treat its own wastewater and guarantees predictable full-time schedules for its staff. Unless regional rules hold every competitor to the same floor, a rival that dumps untreated runoff into the river and relies on precarious zero-hours shifts can undercut its price immediately. Inside today's rules of the game (**North**, 1990), responsible stewardship is often penalised while cost-shifting is rewarded with market share.
+Picture a textile or food manufacturer that voluntarily pays to treat its own wastewater and guarantees predictable full-time shifts for its staff. Unless regional rules hold every competitor to that same floor, a rival dumping untreated runoff into the river and running precarious zero-hours shifts undercuts its price immediately. Inside today's rules of the game (**North**, 1990), responsible stewardship gets penalised while cost-shifting wins market share.
 
-* **Enterprises and Entrepreneurs** aim to serve customers and survive competition, yet lose ground whenever rivals cut prices by offloading pollution or workplace stress onto communities.
-* **Financial and Capital Allocators** direct savings towards the highest paper yield and liquidity, even when those returns detach from physical infrastructure or living ecosystems.
-* **Civic and Public Institutions** try to steward shared infrastructure and legal fairness, yet struggle to keep pace when global capital and technology move faster than local budgets and statutes.
-* **Nation-States** compete for tax bases, capital inflows, and strategic advantage, repeatedly deferring long-term ecological or demographic repairs past the next election.
+You see that same tug-of-war everywhere you look. **Enterprises and entrepreneurs** want to serve customers and survive, yet lose ground when rivals cut corners. **Financial allocators** steer savings towards the highest paper yield and liquidity, even when returns detach from real infrastructure or living nature.
 
-Once organisations take shape inside today's rules, how do they actually turn raw planetary resources and human effort into market output? By converting almost every human need and breakdown into marketable **products, services, and standalone solutions**. That brings us to **[2.2.4 Solutions](./05-products-services-and-solution-buffers.md)**.
+**Civic and public bodies** try to steward shared services and legal fairness while global capital and technology move faster than local budgets. And **nation-states** compete for tax bases and strategic advantage, repeatedly pushing long-term ecological or demographic repairs past the next election.
 
-> [!IMPORTANT] Key Points
-> - People form **Organisations** to pool effort, lower coordination costs (**Coase**, 1937), and establish durable rules (**North**, 1990; **Ostrom**, 1990) across **Micro, Meso, and Macro** life.
-> - Today's organisations collide not mainly from bad intent, but because Micro households, Meso firms and capital pools, and Macro states optimise **incompatible yardsticks**.
-> - Under today's rules, most organisations channel their energy into producing standalone marketable **Solutions** — examined next in **Chapter 2.2.4**.
+Once organisations take shape inside today's rules, how do they turn raw resources and human effort into market output? By packaging almost every human need and breakdown into marketable **products, services, and standalone solutions**. We examine that machine next in **[2.2.4 Solutions](./05-products-services-and-solution-buffers.md)**.

@@ -15,33 +15,30 @@ exit_tests:
 
 # <BumpsIcon name="space" :size="28" /> 6.3.4 Industries and Sectors
 
-Individual companies rarely control the shared terrain they operate inside. Fragile global supply chains, incompatible technical standards, soaring insurance risk, skills shortages, and race-to-the-bottom pricing traps punish every honest firm in a sector simultaneously — yet no single competitor can repair those rules alone without handing rivals a short-term cost advantage.
+Individual firms rarely control the ground they stand on. Fragile global supply chains, clashing technical standards, climbing insurance bills, skills shortages, and race-to-the-bottom pricing traps punish every honest company in a sector at once. Yet no lone competitor can fix those rules without handing rivals an immediate cost advantage.
 
 ---
 
 ## Coopetition Inside Privacy-Preserving Sector Spaces
 
-At the industry and value-chain scale, **BUMPS®** thinking creates structured terrain for **coopetition** — competing fiercely on product craft and customer service while collaborating cleanly on shared systemic breakdowns.
+At the industry and value-chain scale, **BUMPS®** thinking builds structured ground for **coopetition**: competing hard on product craft and customer service while collaborating on shared systemic breakdowns.
 
-Rivals, tier-two suppliers, institutional buyers, insurers, and standards bodies convene inside a privacy-preserving logical **Space** to corroborate common *Dysfunction* — such as incompatible hardware interfaces, shared safety baselines, or single-point component fragility — without ever exposing proprietary pricing, customer lists, or trade secrets. Strict competition-law boundaries remain non-negotiable: sector Spaces prohibit price-fixing, market division, or supplier cartels, focusing exclusively on verifiable technical, safety, and resilience floors.
+Rivals, tier-two suppliers, institutional buyers, insurers, and standards bodies meet inside a privacy-preserving logical **Space** to corroborate common *Dysfunction* (incompatible hardware interfaces, shared safety baselines, single-point component fragility) without ever exposing pricing, customer lists, or trade secrets. Strict competition-law boundaries stay non-negotiable. Sector Spaces bar price-fixing, market division, and supplier cartels, sticking strictly to verifiable technical, safety, and resilience floors.
 
-Once broken procurement rules are exposed on a shared sector **BUMPSCAPE™**, buyers, insurers, and honest suppliers can form **shared-floor coalitions** — writing open quality, interoperability, and durability **Boundaries** directly into tenders so corner-cutters lose their hidden margin advantage. Simultaneously, mapping **supply-chain TRADE-OFFS** surfaces upstream water stress, labour strain, or concentrated raw-material bottlenecks long before a sudden regional shock halts every factory line at once.
+Once broken procurement rules sit exposed on a shared sector **BUMPSCAPE™**, buyers, insurers, and honest suppliers form **shared-floor coalitions**. They write open quality, interoperability, and durability **Boundaries** straight into tenders so corner-cutters lose their hidden margin edge. At the same time, mapping **supply-chain TRADE-OFFS** flags upstream water stress, labour strain, or single-source bottlenecks long before a regional shock halts every factory line overnight.
 
 ---
 
 ## Illustrative Scenario: Breaking a Multi-Vendor Standards Deadlock
 
-Consider a regional broadband and telecoms equipment ecosystem where six competing hardware vendors each ship slightly incompatible home-router firmware and diagnostic protocols. Every network operator spends millions maintaining custom integration patches (*Bumpstrata™*), installers face repeat truck rolls (*Failure Demand*), and smaller rural providers cannot afford multi-vendor testing.
+Picture a regional broadband and telecoms equipment ecosystem where six rival hardware makers ship slightly incompatible home-router firmware and diagnostic protocols. Every network operator burns millions maintaining custom integration patches (*Bumpstrata™*). Installers run repeat truck rolls (*Failure Demand*), and smaller rural providers cannot afford multi-vendor testing.
 
-Left to bilateral competition, no single vendor dares open its diagnostic interface first for fear of losing lock-in margin. Inside a neutral, competition-compliant sector **Space**, operators, installers, and equipment makers corroborate the shared **4D** *Dysfunction* — quantifying the collective engineering hours and consumer outage costs wasted across the entire value chain.
+Left to bilateral rivalry, no single vendor dares open its diagnostic interface first for fear of losing lock-in margin. Inside a neutral, competition-compliant sector **Space**, operators, installers, and hardware makers corroborate the shared **4D** *Dysfunction*, adding up the collective engineering hours and outage bills wasted across the whole value chain.
 
-Applying **WHO'S R-ARSED** exposes that proprietary diagnostic lock-in is *Revolving* avoidable truck rolls across every participant. Using bounded **SPARRING** working groups, the coalition tests one open, interoperable diagnostic baseline across two pilot networks with clear falsification metrics on fault-resolution time. Once verified, operators adopt the shared floor in procurement tenders — preserving fierce competition on hardware performance, reliability, and price while dissolving a wasteful industry-wide bottleneck.
+Applying **WHO'S R-ARSED** shows that proprietary diagnostic lock-in is *Revolving* avoidable truck rolls across every player. Using bounded **SPARRING** working groups, the coalition tests one open diagnostic baseline across two pilot networks with clear falsification numbers on fault-resolution time. Once proven, operators write that shared floor into procurement tenders. Fierce competition on hardware performance, reliability, and price stays intact while a wasteful sector bottleneck dissolves.
 
-A tough institutional tension always sits beside industry coopetition: dominant incumbents who profit from proprietary lock-in rarely join shared-floor coalitions voluntarily. That is why institutional buyers, insurers, regulators, and municipal procurers hold decisive leverage across every mature sector. Once major purchasers embed corroborated interoperability, repairability, and durability **Boundaries** directly into tender rules, even reluctant incumbents must adapt to stay eligible rather than blocking industry-wide progress indefinitely.
+I saw that exact dynamic play out across European broadband forums for years. Engineers from rival companies could agree in ten minutes on what broke in customers' homes and why support lines lit up every weekend, yet commercial turf wars froze progress until major operators tied shared diagnostics directly to procurement baselines. Once the shared floor was written into contracts, cooperation moved fast.
 
-Before stepping up to the Macro layer, **[6.3.5 Planning and Project Management](../07-planning-and-project-management.md)** shows how **SPARRING** operates upstream and around corporate budgets, roadmaps, Waterfall, Agile, and digital project trackers across every sector.
+One hard tension always sits beside industry coopetition: dominant incumbents profiting from proprietary lock-in almost never join shared-floor coalitions out of charity. That is why institutional buyers, insurers, regulators, and municipal procurers hold the real lever across mature sectors. Once major buyers bake corroborated interoperability, repairability, and durability **Boundaries** straight into tender rules, even reluctant incumbents have to adapt to stay in the game.
 
-> [!IMPORTANT] Key Points
-> - Privacy-preserving sector **Spaces** let competing firms coopete around interoperable standards, supply resilience, and shared safety baselines under strict antitrust guardrails.
-> - Shared-floor coalitions and outcome-based procurement dissolve race-to-the-bottom traps that no single enterprise can escape alone.
-> - Making supply-chain **TRADE-OFFS** visible exposes single-point ecological and operational dependencies before external shocks halt production.
+Before stepping up to the Macro layer, **[6.3.5 Planning and Project Management](../07-planning-and-project-management.md)** shows how **SPARRING** works upstream and around annual budgets, executive roadmaps, Waterfall schedules, Agile sprints, compliance milestones, and digital project trackers across every industrial sector.

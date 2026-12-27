@@ -31,7 +31,7 @@ Every foundational assumption laid out in the **[Introduction](/introduction#our
 
 * **Test the logic** against historical cases, edge-case incentives, and competing schools of economic thought.
 * **Test the practice** in real households, teams, enterprises, or public institutions — and document honestly where the lens helps and where it stalls.
-* **Report what breaks** by corroborating breakdowns in economic theory on **[the BUMPS® Platform](https://www.bumps.app)** or sending direct critique via the **[Contact](/connect)** page.
+* **Report what breaks** by corroborating breakdowns in economic theory on the [BUMPS® Platform](https://www.bumps.app) or sending direct critique via the **[Contact](/connect)** page.
 
 An economy that cannot update itself when reality pushes back eventually collapses. A theory that welcomes falsification stays alive.
 

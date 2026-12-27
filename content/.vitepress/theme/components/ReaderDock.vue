@@ -35,7 +35,11 @@ const currentIndex = computed(() => {
   return bookPages.value.findIndex((p) => normalise(p.link) === cur)
 })
 
-const prevPage = computed(() => (currentIndex.value > 0 ? bookPages.value[currentIndex.value - 1] : null))
+const prevPage = computed(() => {
+  if (currentIndex.value > 0) return bookPages.value[currentIndex.value - 1]
+  if (currentIndex.value === 0) return { text: 'Home', link: '/' }
+  return null
+})
 const nextPage = computed(() =>
   currentIndex.value >= 0 && currentIndex.value < bookPages.value.length - 1
     ? bookPages.value[currentIndex.value + 1]

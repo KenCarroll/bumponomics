@@ -21,39 +21,34 @@ exit_tests:
 > *"The ultimate goal of economic science is to improve the living conditions of people in their everyday lives."*
 > — **Paul A. Samuelson & William D. Nordhaus**, *Economics* (Ch. 1)
 
-Start with everyday life — whether someone is raising children, studying, caring for ageing parents, retired, living with illness or disability, looking for work, or earning a wage. Across every stage of life, real problems show up long before anyone opens a newspaper or reads an economic forecast.
+Start where life actually happens. Whether you are raising young children, studying, caring for ageing parents, retired, living with illness or disability, hunting for work, or earning a wage, real economic problems show up at home long before anyone opens a newspaper or reads a quarterly forecast.
 
 <figure class="editorial-figure">
   <img src="/images/micro-household-landscape.jpg" alt="Editorial illustration titled Everyday Life & Home showing interconnected mountain ridges labelled Housing, Cost of Living, Childcare, Eldercare, Health, Employment, Career, and Loneliness." loading="lazy" />
-  <figcaption>Everyday life and home: housing, cost of living, childcare, eldercare, health, employment, career, and loneliness rarely arrive one at a time — they form a connected landscape of stacked demands.</figcaption>
+  <figcaption>Everyday life and home: housing, cost of living, childcare, eldercare, health, employment, career, and loneliness rarely arrive one at a time. They form a connected landscape of stacked demands.</figcaption>
 </figure>
 
 ---
 
 ## Finite Human Bandwidth
 
-Human beings do not operate with unlimited time, money, sleep, or emotional reserve. Economist **Sendhil Mullainathan** and psychologist **Eldar Shafir** (*Scarcity*, 2013) demonstrated that when people are continuously stretched by money, time, or insecurity, that scarcity directly consumes mental bandwidth — leaving less cognitive room for planning, rest, and clear judgement.
+Human beings do not run on infinite time, money, sleep, or emotional reserve. Economist **Sendhil Mullainathan** and psychologist **Eldar Shafir** (*Scarcity*, 2013) proved something every stretched parent already knows in their bones: when money, time, or security runs tight, scarcity eats directly into your mental bandwidth. There is simply less cognitive room left for long-term planning, rest, or calm judgement.
 
-In daily life, those pressures rarely arrive one at a time. They stack:
+In real life, those pressures never politely queue up one at a time. They stack on top of each other.
 
-* **Essentials & Stability:** Housing, energy, groceries, transport, and healthcare absorbing a growing share of household income, making long-term security harder to build.
-* **Care & Dependence:** Raising young children, supporting family members with illness or disability, and navigating eldercare — vital human work that takes immense time and emotional energy yet often sits outside paid support.
-* **Health, Rest & Belonging:** Chronic stress, disrupted sleep, isolation, and declining physical or mental well-being — strains that quietly erode quality of life long before they appear as a medical emergency.
+First come **essentials and stability**: housing, energy, groceries, transport, and healthcare eating a heavier share of household income every year, pushing real security further out of reach. Right beside them sits **care and dependence**: raising children, supporting relatives with illness or disability, and managing eldercare.
+
+That work demands huge time and emotional stamina, yet almost none of it counts inside paid economic support. Underneath both sit **health, rest, and belonging**: chronic stress, broken sleep, loneliness, and declining physical or mental wellbeing that wear people down long before they end up in a clinic.
 
 > [!NOTE] <BumpsIcon name="perspective" :size="16" /> From the Field — When Both Private Margin and Public Budgets Fail the Vulnerable
-> First-hand experience navigating eldercare and dementia exposes how *both* profit-driven providers and budget-defending public bureaucracies break down when incentives detach from lived human reality. Paid home-care visits that arrive late, miss appointments, or neglect and abuse mentally vulnerable residents still register as billed output; for-profit care homes squeeze staffing margins; overstretched hospitals discharge unfit patients into unsafe homes; complaint channels stall without independent accountability; and stretched local authorities quietly steer decisions to protect municipal budgets rather than the elderly person's well-being. When neither private billing nor public cost-containment is anchored to verified human outcomes, the most vulnerable absorb the damage.
+> First-hand experience navigating eldercare and dementia exposes how *both* profit-driven providers and budget-defending public bureaucracies break down when incentives detach from lived human reality. Paid home-care visits that arrive late, miss appointments, or neglect and abuse mentally vulnerable residents still register as billed output; for-profit care homes squeeze staffing margins; overstretched hospitals discharge unfit patients into unsafe homes; complaint channels stall without independent accountability; and stretched local authorities steer decisions to protect municipal budgets rather than the elderly person's well-being. When neither private billing nor public cost-containment is anchored to verified human outcomes, the most vulnerable absorb the damage.
 
 ---
 
 ## When Personal Strain Meets Larger Systems
 
-What stands out at the personal layer is how little of this strain is purely individual. Fixed monthly commitments — rent or mortgage payments, energy bills, childcare fees, and commuting costs — leave millions of working households with almost no financial or temporal margin. A single unexpected shock, such as a broken boiler, a delayed benefit payment, or a parent's sudden hospital admission, cascades rapidly through sleep, work reliability, and family relationships.
+What hits you hardest at the household layer is how little of this strain is purely personal. Fixed monthly bills for rent, mortgages, heating, childcare, and commuting leave millions of working families with zero shock-absorption margin. One broken boiler, one delayed benefit payment, or one sudden hospital admission sends ripples straight through sleep, work reliability, and family life.
 
-A household can be diligent, thrifty, and caring — yet still feel squeezed by housing markets, fragmented health services, opaque contracts, and unreliable transport. When essential services optimise their own internal targets, the unpaid coordination burden lands quietly on the kitchen table: chasing referrals by phone during lunch breaks, deciphering utility tariffs, or filling gaps left by understaffed clinics.
+A household can be diligent, thrifty, and deeply caring and still feel cornered by housing markets, fragmented health services, opaque contracts, and unreliable transport. When big institutions optimise their own internal targets, the unpaid coordination burden lands straight on the kitchen table: chasing medical referrals during lunch breaks, decoding utility tariffs, or filling gaps left by understaffed clinics.
 
-People rarely suffer because they forgot to work harder. More often, personal and household life absorbs the downstream fallout of how organisations and wider societies are structured. Looking next at **[1.2 Organisations (Meso)](./02-organisational-and-business-problems.md)** reveals that the people running institutions face a remarkably parallel set of recurring breakdowns.
-
-> [!IMPORTANT] Key Points
-> - Everyday personal and household problems — essentials, caregiving, health, rest, and finite mental bandwidth — affect everyone regardless of employment status.
-> - Persistent scarcity of time, money, or security directly consumes human cognitive bandwidth (**Mullainathan & Shafir**, 2013).
-> - Much of the strain felt at home is not individual failure, but downstream pressure transmitted from wider organisational and societal systems.
+People rarely struggle because they forgot to work harder. More often, personal and household life absorbs the downstream fallout of how organisations and wider societies are wired. Step one layer up into **[1.2 Organisations (Meso)](./02-organisational-and-business-problems.md)**, and you find the exact same recurring pressures playing out inside workplaces.

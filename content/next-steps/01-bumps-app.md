@@ -9,7 +9,7 @@ title: "Online: The BUMPS® Platform (bumps.app)"
 
 When a problem stays inside one household or a small team, a shared conversation or a sketch on paper is often enough. Once a breakdown spans departments, supply chains, neighbourhoods, or entire sectors, however, human memory and scattered documents quickly hit their limits.
 
-**[The BUMPS® Platform](https://www.bumps.app)** — built by **Bumpconductor B.V.** — is one optional digital environment designed specifically as a **Problem Transformation Network**: a live online space that connects people with real problems rather than drowning them in vanity metrics or social-media noise.
+The [BUMPS® Platform](https://www.bumps.app) — built by **Bumpconductor B.V.** — is one optional digital environment designed specifically as a **Problem Transformation Network**: a live online space that connects people with real problems rather than drowning them in vanity metrics or social-media noise.
 
 ---
 
@@ -25,7 +25,7 @@ Participants link those currents to concrete **Parts** (rules, tools, contracts,
 
 ## One Optional Expression Without Lock-In
 
-A core guardrail of **BUMPONOMICS®** is that no single company or software tool should ever hold a monopoly over problem transformation. **[The BUMPS® Platform](https://www.bumps.app)** is never mandatory, supports portable open exports, and applies **BUMPONOMICS®** recursively to its own governance. It also powers the public-interest **[Open Public Problems Initiative](./06-flagship-projects.md#the-open-public-problems-initiative)** — making the world's shared public problems visible, accessible, and actionable at scale.
+A core guardrail of **BUMPONOMICS®** is that no single company or software tool should ever hold a monopoly over problem transformation. The [BUMPS® Platform](https://www.bumps.app) is never mandatory, supports portable open exports, and applies **BUMPONOMICS®** recursively to its own governance. It also powers the public-interest **[Open Public Problems Initiative](./06-flagship-projects.md#the-open-public-problems-initiative)** — making the world's shared public problems visible, accessible, and actionable at scale.
 
 <div class="next-cta">
 <a class="next-btn next-btn-primary" href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">Explore bumps.app ↗</a>

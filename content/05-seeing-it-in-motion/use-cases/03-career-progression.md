@@ -1,7 +1,6 @@
 ---
 layout: doc
 title: "6.2.3 Career Progression"
-status: active
 objective: "Reframe career navigation from static credential ladders to reading organisational BUMPSCAPES™, weighing full TRADE-OFFS, and positioning behind a deep AI Problem Moat."
 introduces: []
 out_of_scope:
@@ -16,38 +15,37 @@ exit_tests:
 
 # <BumpsIcon name="compass" :size="28" /> 6.2.3 Career Progression
 
-Conventional career advice treats work as a fixed ladder of job titles, credentials, and rigid five-year plans. In fast-shifting economies shaped by automation and organisational churn, static ladders snap without warning — leaving capable people trapped in obsolete roles or chasing promotions that quietly drain their **States-of-Beings**.
+Standard career advice treats working life like a fixed ladder of job titles, diplomas, and neat five-year plans. In fast-shifting economies hit by automation and restructures, static ladders snap overnight. Capable people get stranded in obsolete roles or chase promotions that hollow out their **States-of-Beings**.
 
 ---
 
 ## How BUMPONOMICS® Shifts Career Navigation
 
-Seeing work through a **BUMPS®** lens turns career progression from credential-chasing into live problem navigation. Every job exists because a real problem needs transforming (the **4D Consequence Test**, Chapter 4.3.4). Learning to read an organisation's live **BUMPSCAPE™** — spotting which corroborated breakdowns are genuinely escalating rather than which buzzwords dominate corporate slide decks — shows where lasting value and influence actually sit.
+Seeing work through a **BUMPS®** lens turns career navigation from credential-collecting into reading live problems. Every job exists because a real problem needs transforming (the **4D Consequence Test**, Chapter 4.3.4). Learning to read an organisation's live **BUMPSCAPE™** (spotting which corroborated breakdowns are actually escalating, rather than which buzzwords fill executive decks) shows you where real value and influence sit.
 
-Navigating by a personal **Compass** (*Direction, Anti-Direction, Non-Negotiable Boundaries*) keeps you adaptable when industries shift without drifting into reactive firefighting or sunk-cost inertia. Equally important, evaluating any role or promotion through full **TRADE-OFFS** weighs a higher salary (*Resources*) honestly against commute hours (*Time*), mental focus (*Attention*), autonomy (*Direction*), burnout risk (*Energy*), and family health (*States-of-Beings*) before signing a contract.
+Steering by a personal **Compass** (*Direction, Anti-Direction, Non-Negotiable Boundaries*) keeps you agile when sectors shift without drifting into reactive firefighting or sunk-cost pride. Just as important, checking any job offer or promotion through full **TRADE-OFFS** weighs a bigger salary (*Resources*) against commute hours (*Time*), mental focus (*Attention*), autonomy (*Direction*), burnout risk (*Energy*), and family health (*States-of-Beings*) before you sign.
 
 ---
 
 ## Career Durability in a Post-AI World: The AI Problem Moat
 
-Today's dominant AI is more accurately **Statistical Intelligence (SI)** — pattern engines trained on historical records rather than living participants sensing new reality (Chapter 4.7.2). That distinction gives every worker a sharp, practical durability test:
+Today's dominant AI is **Statistical Intelligence (SI)**: pattern engines trained on past records, not living beings sensing new reality (Chapter 4.7.2). That gives every worker a blunt durability test:
 
-* **Exposed Work (Shallow AI Moat):** Roles built around predictable, repeatable, process-bound tasks inside known historical patterns — work that does *not* require **DEBASE**, live **SPARRING**, or **WHO'S R-ARSED** judgement.
-* **Durable Work (Deep AI Moat — Unreachable by AI):** Roles anchored in problems with a **deep AI Problem Moat** (Chapter 4.6.1) — messy, embodied, relational, or novel **4D** breakdowns demanding **DEBASE** across conflicting perspectives, adaptive **SPARRING** under surprise, and **WHO'S R-ARSED** judgement over power, ethics, and multi-party **TRADE-OFFS** (Chapter 5.2.2).
+* **Exposed Work (Shallow AI Moat):** Roles built on predictable, repeatable, process-bound tasks inside known historical patterns, work that never demands **DEBASE**, live **SPARRING**, or **WHO'S R-ARSED** judgement.
+* **Durable Work (Deep AI Moat):** Roles anchored in problems with a **deep AI Problem Moat** (Chapter 4.6.1): messy, embodied, relational, or novel **4D** breakdowns requiring **DEBASE** across clashing views, live **SPARRING** under surprise, and **WHO'S R-ARSED** judgement over power, ethics, and multi-party **TRADE-OFFS** (Chapter 5.2.2).
 
 ---
 
 ## Illustrative Contrast: Shallow Moat vs. Deep Problem Moat
 
-Compare two mid-career compliance analysts working in the same regional insurance firm. The first spends forty hours a week formatting standard regulatory checklists from past policy templates — high-volume, repeatable pattern matching sitting behind a shallow AI moat. When the firm deploys automated drafting tools, half that workload compresses inside twelve months, leaving his role vulnerable to headcount cuts.
+Compare two mid-career compliance analysts inside the exact same regional insurer.
 
-The second analyst reads the firm's live **BUMPSCAPE™** differently. She notices a recurring *Dysfunction* nobody wants to touch: small-business flood claims routinely stall for months because municipal drainage engineers, local adjusters, and underwriting teams disagree over causation and blame one another. She uses AI tools for fast archive sorting while positioning her own craft behind a **deep AI Problem Moat** — running **DEBASE** across conflicting stakeholders, mediating multi-party **TRADE-OFFS**, and testing faster joint claim inspections through reversible **SPARRING** loops.
+The first spends forty hours a week formatting standard regulatory checklists from past policy templates. It is high-volume, repeatable pattern matching sitting behind a shallow AI moat. When the firm rolls out automated drafting tools, half that workload evaporates inside a year, leaving his role wide open to headcount cuts.
 
-When industry restructuring hits, her work becomes *more* valuable, not less — while her personal **Compass** boundary protects her from letting that responsibility turn into sixty-hour weeks.
+The second analyst reads the firm's live **BUMPSCAPE™** differently. She spots a stubborn *Dysfunction* nobody wants to touch: small-business flood claims stall for months because council drainage engineers, local adjusters, and underwriting teams clash over causation and trade blame. She uses AI tools for fast archive sorting while building her own craft behind a **deep AI Problem Moat**: running **DEBASE** across warring stakeholders, weighing multi-party **TRADE-OFFS**, and testing faster joint claim inspections through reversible **SPARRING** loops.
 
-Stepping up from individual careers into collaborative groups opens the Meso layer, starting with **[6.3.1 Teams](./04-teams.md)**.
+When restructuring arrives, her work grows *more* essential, not less. Meanwhile, her personal **Compass** boundary keeps that responsibility from swallowing her evenings in sixty-hour weeks.
 
-> [!IMPORTANT] Key Points
-> - Lasting career value tracks real, corroborated **4D** problems — not static job descriptions or inflated titles.
-> - A personal **Compass** paired with full **TRADE-OFFS** prevents trading long-term health and dignity for short-term pay rises.
-> - In a post-AI economy, durable careers sit behind a **deep AI Problem Moat** — anchored in novel, relational problems **AI cannot reach**, requiring **DEBASE**, **SPARRING**, and **WHO'S R-ARSED** judgement beyond **Statistical Intelligence (SI)**.
+That contrast also exposes the real limit of chasing certificates alone. Credentials open early doors, yet once you are inside the building, what keeps a career resilient is seeing which **4D** breakdowns actually hurt customers and colleagues, stepping off your own narrow job title, and building real human capability where automated shortcuts cannot reach. That is how you stay indispensable when the org chart shifts.
+
+Stepping up from individual careers into working groups opens the Meso layer, starting with **[6.3.1 Teams](./04-teams.md)**.

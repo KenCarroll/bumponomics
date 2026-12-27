@@ -15,33 +15,32 @@ exit_tests:
 
 # <BumpsIcon name="social" :size="28" /> 6.2.2 Family
 
-A household is a living multi-generational economy — balancing housing, bills, childcare, eldercare, school schedules, and emotional rest across people at completely different stages of life (Chapter 4.3.1). Conventional national accounts ignore almost all unpaid domestic care, yet every household knows that care work, coordination, and emotional steadiness hold daily life upright.
+A household is a living multi-generational economy. Under one roof, it balances housing, bills, childcare, eldercare, school runs, and rest across people at completely different stages of life (Chapter 4.3.1). National accounts leave out almost all unpaid family care, yet every household knows that unpaid care, scheduling, and emotional steadiness are what keep daily life standing.
 
-Conflict inside families rarely comes from bad intent. It erupts when unpaid care, invisible mental load, and differing lived perspectives go unnamed until exhaustion turns small misunderstandings into chronic resentment.
+Family rows rarely start from bad intent. They ignite when unpaid care, hidden mental load, and clashing lived perspectives stay unspoken until sheer exhaustion turns small rubs into deep resentment.
 
 ---
 
 ## How BUMPONOMICS® Shifts Household Coordination
 
-Bringing **BUMPS®** thinking to the kitchen table replaces silent frustration with shared visibility. First, **DEBASE** lets partners, teenagers, and ageing parents step off their own base (**DE**) to understand how another family member actually experiences the exact same week — including the familiar flashpoint where one person genuinely says *"I see no problem."*
+Bringing **BUMPS®** thinking to the kitchen table replaces silent scorekeeping with shared sight.
 
-Second, putting **TRADE-OFFS** explicitly on the table counts *Time*, *Attention*, *Energy*, and *Fairness* alongside household money so unpaid caregiving and administrative drag are recognised honestly rather than silently absorbed by one person. Third, reversible household **SPARRING** treats recurring bottlenecks — care rosters, commuting, screen habits, or budget squeezes — as shared situations to test in small increments rather than rigid rules that shatter under stress.
+Using **DEBASE**, partners, teenagers, and ageing parents step off their own base (**DE**) to see how someone else in the house actually experiences the exact same week, including that classic flashpoint where one person honestly says *"I see no problem."*
+
+Putting **TRADE-OFFS** on the table counts *Time*, *Attention*, *Energy*, and *Fairness* right beside household cash so unpaid caregiving and admin drag get seen instead of silently dumped on one person. And reversible household **SPARRING** treats recurring pinch points (care rotas, commutes, screen habits, budget squeezes) as shared situations to test in small steps rather than rigid rules that snap under pressure.
 
 ---
 
 ## Illustrative Walkthrough: Unpaid Care and the Sandwich-Generation Squeeze
 
-Picture a dual-income household with two school-age children and an ageing parent nearby whose mobility is declining. Every evening ends in sharp arguments over exhaustion, missed errands, and money. One partner quietly absorbs the unpaid medical calls, pharmacy runs, and school scheduling on top of paid work, while the other — focused on overtime to cover rising bills — genuinely says *"I didn't realise it was that bad."*
+Picture a dual-income household raising two school-age kids while an ageing parent nearby loses mobility. Every evening ends in sharp arguments over exhaustion, missed errands, and money. One partner carries the unpaid doctor calls, pharmacy trips, and school logistics on top of paid shifts. The other, working overtime to cover rising bills, honestly says: *"I didn't realise it was that bad."*
 
-Instead of arguing over who works harder, both adults use **DEBASE** to map the household's actual weekly **LUMPS**: paid shifts, commuting, school runs, eldercare calls, meals, and sleep. Putting those concrete hours side by side immediately exposes why both feel cornered — paid overtime was lifting household cash slightly while pushing unpaid caregiving past breaking point.
+Instead of fighting over who works harder, both adults use **DEBASE** to lay out the household's real weekly **LUMPS**: paid hours, commuting, school runs, eldercare calls, meals, and sleep. Seeing those real hours side by side exposes why both feel trapped. Extra overtime was adding a thin slice of cash while pushing unpaid caregiving past breaking point.
 
-Qualifying the strain with **the 4Ds** separates ordinary domestic *Discomfort* (untidy rooms) from genuine *Dysfunction* (chronic sleep loss and caregiver burnout). Weighing *Time, Energy, Attention,* and *Fairness* alongside cash in one explicit **TRADE-OFFS** ledger, the family tests a reversible two-week **SPARRING** adjustment. They trade one evening of paid overtime for two fixed weekly care shifts, pool a neighbourly school-run swap, and drop a low-value weekend obligation, with an agreed review date.
+Qualifying the strain with **the 4Ds** separates ordinary domestic *Discomfort* (cluttered rooms) from real *Dysfunction* (chronic sleep loss and carer burnout). Weighing *Time, Energy, Attention,* and *Fairness* alongside cash in one shared **TRADE-OFFS** ledger, the family runs a reversible two-week **SPARRING** trial. They swap one evening of paid overtime for two fixed care shifts, share a school-run rota with a neighbour, and drop one draining weekend obligation, setting a clear review date.
 
-Within two weeks, silent resentment eases and sleep stabilises. Yet the ledger also surfaces an honest boundary. When an ageing parent's dementia or medical needs cross beyond what a working household can carry safely, no kitchen-table adjustment can replace reliable local care services. Naming that limit clearly stops the family from blaming itself for a wider **Meso** and **Macro** care gap.
+Within two weeks, silent resentment drops and sleep recovers. Both partners can also see the real **OOSAWID** result in plain sight instead of arguing over intentions. Because the move was small and reversible, nobody had to feel trapped by a permanent decree if school terms, work shifts, or health needs changed again the following month.
 
-Alongside home life, most adults spend a large share of their finite energy navigating work and livelihood — explored next in **[6.2.3 Career Progression](./03-career-progression.md)**.
+Yet the ledger also exposes a hard boundary. Once an ageing parent's dementia or medical needs grow past what a working family can carry safely, no kitchen-table tweak can replace dependable local care services. Naming that wall honestly stops the family from blaming itself for a wider **Meso** and **Macro** care breakdown.
 
-> [!IMPORTANT] Key Points
-> - Families span multiple lifecycles and perspectives; **DEBASE** turns invisible care strain into shared understanding without forcing identical viewpoints.
-> - Counting *Time, Attention, Energy,* and *Fairness* alongside money stops unpaid caregiving from quietly breaking one household member.
-> - Honest **TRADE-OFFS** also expose where domestic **LUMPS** end and wider community or public-care **BUMPS®** begin.
+Right beside home life, most adults spend a huge share of their finite energy navigating work and livelihood. We look at that next in **[6.2.3 Career Progression](./03-career-progression.md)**.
