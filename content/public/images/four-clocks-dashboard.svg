@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Four Clocks Colliding in One Generation — Strategic Timing Dashboard</title>
+  <desc id="desc">An editorial instrument dashboard showing four colliding structural clocks — Demographics, Ecological Limits, Institutional Trust, and General-Purpose AI — alongside a bottom speed-mismatch bar contrasting fast ecological and AI clocks (months to years) against slow institutional clocks (20 to 50 years) and the narrowing action window.</desc>
+
+  <defs>
+    <style>
+      .bg { fill: #FAF8F4; }
+      .panel { fill: #FFFFFF; stroke: #D6D3CD; stroke-width: 1.25; }
+      .eyebrow { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.6px; fill: #2A4B9B; text-transform: uppercase; }
+      .h1 { font-family: Georgia, "Times New Roman", serif; font-size: 22px; font-weight: 700; fill: #182230; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12.5px; fill: #526071; }
+      .card-title { font-family: Georgia, "Times New Roman", serif; font-size: 15px; font-weight: 700; fill: #182230; }
+      .badge-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 10.5px; font-weight: 700; letter-spacing: 0.4px; }
+      .card-body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 11.5px; fill: #475569; }
+      .card-note { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 10.5px; font-style: italic; fill: #64748B; }
+      .dial-track { fill: none; stroke: #E5E7EB; stroke-width: 10; stroke-linecap: round; }
+      .dial-safe { fill: none; stroke: #0F766E; stroke-width: 10; stroke-linecap: round; opacity: 0.25; }
+      .dial-warn { fill: none; stroke: #D97706; stroke-width: 10; stroke-linecap: round; opacity: 0.85; }
+      .dial-hot { fill: none; stroke: #C2410C; stroke-width: 10; stroke-linecap: round; }
+      .needle { stroke: #182230; stroke-width: 2.6; stroke-linecap: round; }
+      .hub { fill: #182230; }
+      .hub-inner { fill: #FAF8F4; }
+      .bar-label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 11.5px; font-weight: 700; fill: #182230; }
+      .bar-sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 11px; fill: #475569; }
+      .window-pill { fill: #EFF6FF; stroke: #2A4B9B; stroke-width: 1.5; }
+      .window-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 11px; font-weight: 700; fill: #1E3A8A; }
+    </style>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0.75" y="0.75" width="958.5" height="518.5" rx="14" class="bg" stroke="#D6D3CD" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="36" y="38" class="eyebrow">STRATEGIC TIMING DASHBOARD · CHAPTER 3.2.4</text>
+  <text x="36" y="64" class="h1">Four Clocks Colliding in One Generation</text>
+  <text x="36" y="84" class="sub">Not one isolated crisis — four independent structural clocks entering high-strain zones inside the exact same decade.</text>
+
+  <!-- Card 1: Demographics -->
+  <g transform="translate(36, 106)">
+    <rect width="208" height="248" rx="12" class="panel"/>
+    <rect x="14" y="14" width="96" height="20" rx="10" fill="#FEF3C7"/>
+    <text x="62" y="28" text-anchor="middle" class="badge-text" fill="#92400E">DECADE CLOCK</text>
+
+    <!-- Gauge 1 (semi-circle: cx=104, cy=124, r=58) -->
+    <path d="M 46 124 A 58 58 0 0 1 162 124" class="dial-track"/>
+    <path d="M 46 124 A 58 58 0 0 1 92 67" class="dial-safe"/>
+    <path d="M 92 67 A 58 58 0 0 1 144 82" class="dial-warn"/>
+    <!-- Needle pointing ~72% (angle ~40 deg from right, i.e. 130 deg from left) -->
+    <line x1="104" y1="124" x2="136" y2="82" class="needle"/>
+    <circle cx="104" cy="124" r="6" class="hub"/>
+    <circle cx="104" cy="124" r="2.2" class="hub-inner"/>
+    <text x="104" y="146" text-anchor="middle" class="badge-text" fill="#92400E">HIGH FISCAL STRAIN</text>
+
+    <text x="104" y="174" text-anchor="middle" class="card-title">1. Demographics</text>
+    <text x="104" y="196" text-anchor="middle" class="card-body">Shrinking working-age cohorts</text>
+    <text x="104" y="212" text-anchor="middle" class="card-body">carrying heavier pension &amp; care bills</text>
+    <text x="104" y="233" text-anchor="middle" class="card-note">UN World Population Prospects</text>
+  </g>
+
+  <!-- Card 2: Ecological Limits -->
+  <g transform="translate(262, 106)">
+    <rect width="208" height="248" rx="12" class="panel"/>
+    <rect x="14" y="14" width="92" height="20" rx="10" fill="#FFEDD5"/>
+    <text x="60" y="28" text-anchor="middle" class="badge-text" fill="#9A3412">YEARS CLOCK</text>
+
+    <!-- Gauge 2 -->
+    <path d="M 46 124 A 58 58 0 0 1 162 124" class="dial-track"/>
+    <path d="M 46 124 A 58 58 0 0 1 88 68" class="dial-safe"/>
+    <path d="M 88 68 A 58 58 0 0 1 134 74" class="dial-warn"/>
+    <path d="M 134 74 A 58 58 0 0 1 156 100" class="dial-hot"/>
+    <!-- Needle pointing ~84% -->
+    <line x1="104" y1="124" x2="147" y2="94" class="needle"/>
+    <circle cx="104" cy="124" r="6" class="hub"/>
+    <circle cx="104" cy="124" r="2.2" class="hub-inner"/>
+    <text x="104" y="146" text-anchor="middle" class="badge-text" fill="#C2410C">THRESHOLD ZONE</text>
+
+    <text x="104" y="174" text-anchor="middle" class="card-title">2. Ecological Limits</text>
+    <text x="104" y="196" text-anchor="middle" class="card-body">Floods, water stress &amp; soil loss</text>
+    <text x="104" y="212" text-anchor="middle" class="card-body">hitting food &amp; insurance bills now</text>
+    <text x="104" y="233" text-anchor="middle" class="card-note">Off charts, onto monthly bills</text>
+  </g>
+
+  <!-- Card 3: Institutional Trust -->
+  <g transform="translate(488, 106)">
+    <rect width="208" height="248" rx="12" class="panel"/>
+    <rect x="14" y="14" width="104" height="20" rx="10" fill="#FEF3C7"/>
+    <text x="66" y="28" text-anchor="middle" class="badge-text" fill="#92400E">EROSION CLOCK</text>
+
+    <!-- Gauge 3 -->
+    <path d="M 46 124 A 58 58 0 0 1 162 124" class="dial-track"/>
+    <path d="M 46 124 A 58 58 0 0 1 90 67" class="dial-safe"/>
+    <path d="M 90 67 A 58 58 0 0 1 148 86" class="dial-warn"/>
+    <!-- Needle pointing ~77% -->
+    <line x1="104" y1="124" x2="141" y2="87" class="needle"/>
+    <circle cx="104" cy="124" r="6" class="hub"/>
+    <circle cx="104" cy="124" r="2.2" class="hub-inner"/>
+    <text x="104" y="146" text-anchor="middle" class="badge-text" fill="#92400E">THIN MARGIN</text>
+
+    <text x="104" y="174" text-anchor="middle" class="card-title">3. Institutional Trust</text>
+    <text x="104" y="196" text-anchor="middle" class="card-body">Scepticism of ministries &amp; boards</text>
+    <text x="104" y="212" text-anchor="middle" class="card-body">leaves less room for grand bargains</text>
+    <text x="104" y="233" text-anchor="middle" class="card-note">Polarisation &amp; fatigue</text>
+  </g>
+
+  <!-- Card 4: General-Purpose AI -->
+  <g transform="translate(714, 106)">
+    <rect width="210" height="248" rx="12" class="panel"/>
+    <rect x="14" y="14" width="160" height="20" rx="10" fill="#FEE2E2"/>
+    <text x="94" y="28" text-anchor="middle" class="badge-text" fill="#991B1B">MONTHS–YEARS CLOCK</text>
+
+    <!-- Gauge 4 -->
+    <path d="M 47 124 A 58 58 0 0 1 163 124" class="dial-track"/>
+    <path d="M 47 124 A 58 58 0 0 1 88 68" class="dial-safe"/>
+    <path d="M 88 68 A 58 58 0 0 1 130 72" class="dial-warn"/>
+    <path d="M 130 72 A 58 58 0 0 1 161 114" class="dial-hot"/>
+    <!-- Needle pointing ~93% (near redline) -->
+    <line x1="105" y1="124" x2="154" y2="108" class="needle"/>
+    <circle cx="105" cy="124" r="6" class="hub"/>
+    <circle cx="105" cy="124" r="2.2" class="hub-inner"/>
+    <text x="105" y="146" text-anchor="middle" class="badge-text" fill="#991B1B">ACCELERATING</text>
+
+    <text x="105" y="174" text-anchor="middle" class="card-title">4. General-Purpose AI</text>
+    <text x="105" y="196" text-anchor="middle" class="card-body">Rewriting knowledge work &amp; law</text>
+    <text x="105" y="212" text-anchor="middle" class="card-body">far faster than schools can absorb</text>
+    <text x="105" y="233" text-anchor="middle" class="card-note">Compressing 50-year waves into years</text>
+  </g>
+
+  <!-- Bottom Panel: The Speed Mismatch & Action Window -->
+  <g transform="translate(36, 372)">
+    <rect width="888" height="122" rx="12" class="panel"/>
+    <text x="22" y="26" class="eyebrow">THE DECISIVE VARIABLE · RELATIVE SPEED (CARLOTA PEREZ, 2002)</text>
+
+    <!-- Fast Clocks Bar -->
+    <text x="22" y="54" class="bar-label">AI &amp; Ecological Feedbacks</text>
+    <rect x="220" y="42" width="470" height="16" rx="8" fill="#FEE2E2"/>
+    <rect x="220" y="42" width="440" height="16" rx="8" fill="#C2410C"/>
+    <text x="702" y="54" class="bar-label" fill="#991B1B">Months → Years</text>
+
+    <!-- Slow Institutional Clocks Bar -->
+    <text x="22" y="84" class="bar-label">Laws, Schools &amp; Accounting</text>
+    <rect x="220" y="72" width="470" height="16" rx="8" fill="#E2E8F0"/>
+    <rect x="220" y="72" width="150" height="16" rx="8" fill="#2A4B9B"/>
+    <text x="702" y="84" class="bar-label" fill="#2A4B9B">20–50 Years</text>
+
+    <!-- Window Callout Footer -->
+    <line x1="22" y1="98" x2="866" y2="98" stroke="#E5E7EB" stroke-width="1"/>
+    <text x="22" y="114" class="bar-sub"><tspan font-weight="700" fill="#991B1B">When Not (Too Early):</tspan> Reckless overnight abolition</text>
+    <rect x="318" y="101" width="248" height="17" rx="8.5" class="window-pill"/>
+    <text x="442" y="113" text-anchor="middle" class="window-text">DECISIVE WINDOW: ACT &amp; ADAPT NOW</text>
+    <text x="866" y="114" text-anchor="end" class="bar-sub"><tspan font-weight="700" fill="#991B1B">When Not (Too Late):</tspan> Forced crisis management</text>
+  </g>
+</svg>

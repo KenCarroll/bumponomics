@@ -34,10 +34,10 @@ Part III bridges **Analysis** and **Action** in three symmetrical stages: defini
 | **[3.1 What Is Strategy?](./31-what-strategy-actually-is.md)** | Strategy's origins (**Clausewitz**, **Chandler**, **Rumelt**, **Porter**, **Mintzberg**), the winding path, and the **5Ws and How** (*In* and *Out*). |
 | **[3.2 Situational Analysis](./31b-taking-stock.md)** | Master diagnostic **5W+H** overview of today's reality across six aligned lenses: |
 | **[3.2.1 Who — Living Participants](./321-who-situational.md)** | Living actors across Micro, Meso, and Macro — hosting **[3.2.1.1 Studying the Human](./229-studying-the-human.md)** and **[3.2.1.2 Human Conflict](./230-human-conflict.md)**. |
-| **[3.2.2 Why — The Desire for Change](./322-why-situational.md)** | Why change requires both lived personal, professional, and social strain and the ability to imagine a better place to aim for. |
+| **[3.2.2 Why — The Need for Change](./322-why-situational.md)** | Why change requires both lived personal, professional, and social strain and the ability to imagine a better place to aim for. |
 | **[3.2.3 Where — Our Starting Terrain](./323-where-situational.md)** | **Where From:** tightly coupled legacy infrastructure, walled institutions, and explicit **Where Not** limits. |
 | **[3.2.4 When — Converging Shifts](./324-when-situational.md)** | **Why Now:** converging demographic, ecological, institutional, and AI shifts. |
-| **[3.2.5 What — Five Finite Reserves](./325-what-situational.md)** | Five strictly finite reserves: time, cognitive bandwidth, physical materials, net energy, and social trust. |
+| **[3.2.5 What — Five Finite Resources](./325-what-situational.md)** | Five strictly finite resources: time, cognitive bandwidth, physical materials, net energy, and living ecosystems. |
 | **[3.2.6 How — Steering Complexity](./326-how-situational.md)** | Complexity and steering — hosting **[3.2.6.1 Systems Thinking](./225-systems-thinking.md)**, **[3.2.6.2 Networks Thinking](./227-networks-thinking.md)**, and **[3.2.6.3 Cybernetics](./228-cybernetics.md)**. |
 | **[3.3 Strategic Synthesis](./330-strategic-synthesis.md)** | Master transformative **5W+H** matrix turning our diagnosis into six deliberate strategic choices: |
 | **[3.3.1 Who — Independent Cohorts](./331-who-synthesis.md)** | Independent cohorts coordinating via *minimum specification* (**Chapman**, **Reynolds**, **Carse**) without central command. |

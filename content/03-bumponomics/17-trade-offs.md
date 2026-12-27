@@ -21,7 +21,7 @@ exit_tests:
 > *"The trouble with money is I just don't get it."*
 > — **The author** *(double meaning intended)*
 
-Putting **SPARRING** in motion forces a hard accounting choice. Every move in life or business has a cost, and money is only **one** of the currencies you spend.
+Putting **SPARRING** in motion forces a hard accounting choice. Chapter 3.2.5 audited the five strictly finite resources sitting beneath the money (time, attention, physical materials, net energy, and living ecosystems). Every move in life or business draws on those resources, and money is only **one** of the currencies you spend.
 
 Market prices are fast and useful for trading physical goods, and **BUMPONOMICS®** leaves them right where they work. The trouble starts when we ask **one monetary figure** to measure things prices cannot see: human health, mental bandwidth, fairness, trust, and living ecosystems. Leave those bills off the books, and a choice looks profitable on paper while draining people and ruining the environment underneath.
 

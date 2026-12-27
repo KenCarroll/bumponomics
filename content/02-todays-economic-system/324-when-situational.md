@@ -31,6 +31,11 @@ So the fourth diagnostic question asks **When**: *what makes this specific momen
 
 History has weathered huge disruptions before, from steam engines to electricity and computing (Chapter 2.3.2). What makes **Now** unmistakable is not one isolated crisis. It is four deep structural shifts colliding inside the exact same decade.
 
+<figure class="editorial-figure">
+  <img src="/images/four-clocks-dashboard.svg" alt="Strategic Timing Dashboard titled Four Clocks Colliding in One Generation showing four instrument gauges — 1. Demographics (Decade Clock, High Fiscal Strain), 2. Ecological Limits (Years Clock, Threshold Zone), 3. Institutional Trust (Erosion Clock, Thin Margin), and 4. General-Purpose AI (Months–Years Clock, Accelerating) — above a Relative Speed comparison bar contrasting fast AI and ecological clocks (Months to Years) against slow legal, school, and accounting clocks (20–50 Years, Carlota Perez, 2002) and highlighting the Decisive Window to act and adapt now." loading="lazy" />
+  <figcaption><strong>Four Clocks Colliding in One Generation:</strong> ecological feedbacks and AI are moving on months-to-years clocks while legacy laws, schools, and accounting still move on 20-to-50-year clocks.</figcaption>
+</figure>
+
 Demographics are rewriting public finance from the ground up. Across Europe, East Asia, and North America, shrinking working-age populations carry heavier pension, healthcare, and eldercare burdens (**UN World Population Prospects**), tightening national tax bases at the exact moment other regions navigate rapid urban youth growth.
 
 At the same time, ecological limits have stepped off century-end charts and straight onto monthly bills. Extreme weather, water stress, soil depletion, and biodiversity loss (Chapter 1.3) now show up directly in withdrawn property insurance, volatile food prices, and municipal flood costs.
@@ -57,4 +62,4 @@ Reading those colliding clocks sets two clear **When Not** boundaries.
 
 We rule out reckless overnight abolition that pulls the plug on essential legacy systems before working replacements can carry ordinary households. And we rule out indefinite delay, waiting around for mythical universal consensus while ecological, fiscal, or social tipping points close voluntary options and force chaotic crisis management.
 
-Seeing *when* the window stands open brings us straight to the next practical question: what strictly finite reserves do we actually have on the table to work with? We take that honest inventory next in **[3.2.5 What — Five Finite Reserves](./325-what-situational.md)**.
+Seeing *when* the window stands open brings us straight to the next practical question: what strictly finite resources do we actually have on the table to work with? We take that honest inventory next in **[3.2.5 What — Five Finite Resources](./325-what-situational.md)**.

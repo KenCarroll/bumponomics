@@ -69,4 +69,4 @@ One of the sharpest practical lessons from **Guy and Heidi Burgess** is that int
 
 Peacebuilders learned the hard way what economists still miss: **deep human conflicts cannot be "solved" once and for all. They have to be transformed continuously around shared, verifiable reality.**
 
-With **Who (`3.2.1`)** now grounded in real human nature and conflict, our Situational Analysis turns to what actually moves people to seek a better horizon: **[3.2.2 Why — The Desire for Change](./322-why-situational.md)**.
+With **Who (`3.2.1`)** now grounded in real human nature and conflict, our Situational Analysis turns to what actually moves people to seek a better horizon: **[3.2.2 Why — The Need for Change](./322-why-situational.md)**.

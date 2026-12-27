@@ -20,7 +20,7 @@ exit_tests:
 > *"Analysis yields knowledge; synthesis yields understanding."*
 > — **Russell L. Ackoff**, *Redesigning the Future* (1974)
 
-In **Section 3.2 Situational Analysis**, we used Chapter 3.1's **5Ws and How** diagnostically — examining living humans and conflict (`3.2.1`), our four root drivers (`3.2.2`), our inherited terrain (`3.2.3`), our converging timing window (`3.2.4`), our five finite reserves (`3.2.5`), and our complexity lenses (`3.2.6`).
+In **Section 3.2 Situational Analysis**, we used Chapter 3.1's **5Ws and How** diagnostically — examining living humans and conflict (`3.2.1`), our need for change (`3.2.2`), our inherited terrain (`3.2.3`), our converging timing window (`3.2.4`), our five finite resources (`3.2.5`), and our complexity lenses (`3.2.6`).
 
 **Section 3.3 Strategic Synthesis** takes that exact same **5W+H** discipline and flips it forward — transforming our honest diagnosis of *what is* into deliberate strategic choices about **how we move next**.
 

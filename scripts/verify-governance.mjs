@@ -479,6 +479,20 @@ function checkFile(filePath) {
           totalWarnings++;
         }
       }
+
+      // QA-2026-12-27-013: Scannability Gate — 4+ consecutive bold-lead-in paragraphs with 0 tables and 0 figures
+      const hasFigureOrDiagram = /<figure\b|```mermaid/i.test(body);
+      const boldLeadParas = (proseWithoutTitle.match(/^\*\*[^*\n]{2,45}\*\*\s+[a-z]/gm) || []).length;
+      if (boldLeadParas >= 4 && tableCount === 0 && !hasFigureOrDiagram) {
+        if (isDraftPage) {
+          console.error(`❌ [SCANNABILITY WALL] ${relPath}: ${boldLeadParas} bold-lead-in prose paragraphs with 0 tables/figures (QA-2026-12-27-013). Add a crisp summary table or visual so readers can scan at a glance.`);
+          totalErrors++;
+          flags.push(`ScanWall:${boldLeadParas}❌`);
+        } else {
+          flags.push(`ScanWall:${boldLeadParas}⚠️`);
+          totalWarnings++;
+        }
+      }
     }
 
     if (maxParaWords > 80) {

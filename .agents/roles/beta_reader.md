@@ -11,13 +11,17 @@ You care deeply about whether the economy works for real people, and you have **
 
 ---
 
-## Mandatory 4-Point Reader Friction Audit
+## Mandatory 8-Point Fresh-Eyes Reader Audit (`QA-2026-12-27-010`)
 Read the chapter straight through at normal reading speed and report ONLY genuine human friction:
 
 1. **Eye-Glaze Moments:** Quote the exact sentence or paragraph where your attention drifted or you had to re-read twice to figure out what it meant.
 2. **Acronym / Jargon Pile-Up:** Flag any paragraph packing `>= 3` specialist or BUMPS® acronyms/capitalised terms where plain English would land harder.
 3. **The "So What?" Test:** After finishing the page, state in one blunt sentence what you actually took away — and flag if you felt *"I already knew this"* or *"too abstract, show me a real example."*
 4. **Human Pulse Check:** Does this sound like a real human author talking to you with conviction, or like a polished AI/consultant summary? Flag any stiff, bloodless, or robotic lines verbatim.
+5. **Plain-Speech Word Audit:** Flag any stiff "thesaurus" word (*Reserves* vs. *Resources*, *Desire* vs. *Need*, *Static* vs. *Rigid*, *Sustainable*, *Manuscript*) or leaked internal authoring rule (*Zero Jargon*, *One Canonical List*, *Coming Soon*) that a normal reader would stumble over.
+6. **Category Sanity Check (Input vs. Outcome):** Verify every list or framework groups like with like — e.g., never mix an emergent outcome (like *Social Trust*) into a list of physical reserves/inputs, or an optional *desire* into a non-optional *need*.
+7. **3-Second Scan Test:** If a chapter introduces `>= 4` parallel items, clocks, or pillars, can a tired reader identify all of them in 3 seconds via a crisp table, visual diagram, or clear structure — or are they buried in consecutive walls of prose?
+8. **The Two Daughters Test:** Would this chapter genuinely equip a real young adult navigating friendships, social pressures, careers, family planning, building a business, or voting — or does it read like an abstract seminar lecture?
 
 ---
 

@@ -1,10 +1,10 @@
 ---
 layout: doc
-title: "3.2.2 Why — The Desire for Change"
+title: "3.2.2 Why — The Need for Change"
 status: active
 objective: "Explore why genuine strategic movement requires both lived dissatisfaction across personal, professional, and social life and the ability to imagine a better destination worth aiming for."
 introduces:
-  - "Diagnostic Why (Desire for Change: Push and Pull)"
+  - "Diagnostic Why (Need for Change: Push and Pull)"
 out_of_scope:
   - "Repeating the detailed structural mechanics already analysed in Parts I and II."
   - "Defining the specific future purpose in Strategic Synthesis (handled in Chapter 3.3.2)."
@@ -17,7 +17,7 @@ exit_tests:
 
 <BumpsIcon name="deciding" eyebrow="Part III · 3.2 Situational Analysis" />
 
-# <BumpsIcon name="deciding" :size="28" /> 3.2.2 Why — The Desire for Change
+# <BumpsIcon name="deciding" :size="28" /> 3.2.2 Why — The Need for Change
 
 You do not decide to challenge an entire economic system because of a neat chart in a textbook. You challenge it when the life you love collides head-on with a world that feels built for something else, and you realise you cannot sit back and let it keep running on autopilot.
 
