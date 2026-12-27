@@ -43,6 +43,8 @@ Instead of locking into a risky multi-year lease blind, she runs a reversible **
 
 Notice how different that feels from self-help slogans. Nobody lectured her about waking up at five in the morning or cutting out coffee. Looking straight at the real **4D** strain and full **TRADE-OFFS** simply exposed a broken everyday loop she could change in one reversible step.
 
+The exact same lens works just as sharply at twenty as at thirty-five. A university student or first-job starter swamped by social-media status pressure, friend-group drama, and early-career anxiety can test what actually threatens their **State-of-Being** (sleep, real friendships, financial footing) versus manufactured comparison noise — setting clear *Anti-Direction* lines before burnout or debt sets in.
+
 There is an honest boundary here too. Not every individual holds enough financial margin to move house or escape a harsh rental market on their own. When personal **LUMPS** slam into structural walls like regional housing scarcity or unaffordable childcare, individual clarity never pretends willpower fixes macro dysfunction. Instead, it marks the exact line where personal action ends and collective **Meso** or **Macro** action begins.
 
 Personal choices rarely stay solo for long. Most collide straight into partners, children, and ageing parents, which we look at next in **[5.2 Family](./02-family.md)**.

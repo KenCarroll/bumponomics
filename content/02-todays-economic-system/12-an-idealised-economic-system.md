@@ -63,7 +63,13 @@ As systems thinker **Donella Meadows** (*Thinking in Systems*, 2008) showed, a s
 
 As **Craig Reynolds's** *Boids* simulation (Chapter 3.3.1) showed, a flock needs no central conductor: simple local rules produce global **cohesion, coherence, and adaptability**. In human societies, where people hold competing interests and real conflicts, simple principles act as shared constitutional guardrails for negotiating differences rather than mechanical flocking.
 
-A **Viable Economic Model** works the same way. Instead of imposing a giant central rulebook, it rewires our shared reality through **nine simple, hard-to-argue-against principles** grouped in three triads (**Scales & Environment [1–3]**, **Problems as Engine [4–6]**, and **Results & Self-Correction [7–9]**), each set out with a plain **Statement**, **Rationale**, and **Implication**:
+A **Viable Economic Model** works the same way. Instead of imposing a giant central rulebook, it rewires our shared reality through **nine simple, hard-to-argue-against principles** grouped in three triads, each set out with a plain **Statement**, **Rationale**, and **Implication**:
+
+| Triad | Principles | Core Rule |
+| :--- | :--- | :--- |
+| **Scales & Environment** | **1.** Every Scale · **2.** Operating Environment · **3.** Human Needs First | Keep one fractal logic across Micro, Meso, and Macro while leaving people and nature healthier. |
+| **Problems as Engine** | **4.** Real Problems · **5.** Solutions Last · **6.** Fluid Organisations | Organise around verified problems, dissolve broken rules before adding fixes, and adapt or wind down cleanly. |
+| **Results & Self-Correction** | **7.** Real Results · **8.** Open Feedback · **9.** Continuous Adaptation | Measure real improvement over busywork, keep feedback open, and update every rule when reality pushes back. |
 
 ### 1. Work Across Every Scale
 **Statement:** Operate with **fractal, recursive** governance and viability principles across personal life (**Micro**), organisations (**Meso**), and society and the planet (**Macro**), backed at Macro scale by counter-cyclical stabilisers so lower scales stay resilient even when demand shifts.
