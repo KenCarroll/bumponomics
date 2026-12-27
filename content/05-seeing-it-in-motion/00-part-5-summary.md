@@ -1,14 +1,14 @@
 ---
 layout: doc
 title: "Part V — Practical Applications"
-objective: "Orient readers to Part V as a flat, direct playbook applying BUMPONOMICS® across ten everyday application areas and three worked examples."
+objective: "Orient readers to Part V as a flat, direct playbook applying BUMPONOMICS® across eleven everyday application areas, with a clear pointer to Appendix D for full worked examples."
 introduces: []
 out_of_scope:
   - "Inventing retrospective real-world case statistics before live corroborated cases are recorded on the BUMPS Platform"
   - "Re-defining core Part IV mechanics or integration rules (covered in Part IV)"
 exit_tests:
   - "States explicitly that Part V uses transparently illustrative everyday scenarios rather than fabricated real-world statistics"
-  - "Maps all ten direct application chapters (5.1 Personal Life through 5.10 International Relations) plus the three Worked Examples (5.11.1 through 5.11.3) with direct links"
+  - "Maps all eleven direct application chapters (5.1 Personal Life through 5.11 Directing AI Agents) and points readers to Appendix D for full worked examples"
 ---
 
 <BumpsIcon name="playbook" eyebrow="Part V · Practical Applications" />
@@ -20,16 +20,16 @@ exit_tests:
 
 An economic theory only earns its keep when ordinary people, teams, enterprises, and communities can pick it up on a Monday morning and use it to change a real situation.
 
-Because **BUMPONOMICS®** is designed as a **neutral, pragmatic playbook for real change** — already translated into a working Problem Transformation Network on the [BUMPS® Platform](https://www.bumps.app) — **Part V** skips extra wrapper layers and jumps straight into ten everyday application areas, followed by three end-to-end worked examples.
+Because **BUMPONOMICS®** is designed as a **neutral, pragmatic playbook for real change** — already translated into a working Problem Transformation Network on the [BUMPS® Platform](https://www.bumps.app) — **Part V** skips extra wrapper layers and jumps straight into eleven everyday application areas.
 
 > [!NOTE] Illustrative Scenarios vs. Live Real-World Cases
 > To stay strictly honest and avoid inventing retrospective case statistics, this Part uses **transparently illustrative everyday scenarios** to show how every mechanism connects in practice. Live, corroborated real-world use-cases will be captured openly inside the [BUMPS Platform](https://www.bumps.app) as communities and organisations put the network to work.
 
 ---
 
-## Ten Everyday Application Areas
+## Eleven Everyday Application Areas
 
-Jump straight to the scale that matters most to you today:
+Jump straight to the scale or domain that matters most to you today:
 
 * **[5.1 Personal Life](./use-cases/01-personal-life.md):** Navigating daily strain, health, finances, and personal trade-offs without burning out.
 * **[5.2 Family](./use-cases/02-family.md):** Holding honest shared perspectives across generations, parenting, caregiving, and household decisions.
@@ -41,11 +41,7 @@ Jump straight to the scale that matters most to you today:
 * **[5.8 Local Government](./use-cases/08-local-government.md):** Connecting residents, services, and budgets around live neighbourhood reality.
 * **[5.9 National Governments](./use-cases/09-national-governments.md):** Aligning public spending, stewardship, and cross-department feedback loops.
 * **[5.10 International Relations](./use-cases/10-international-relations.md):** Applying **Mutually Assured Progress** to cross-border trade, climate, and security breakdowns.
+* **[5.11 Directing AI Agents](./use-cases/11-directing-ai-agents.md):** Using Compasses, Proof-of-Problem, DEBASE, SPARRING, and OOSAWID to steer autonomous AI tools under human sovereignty.
 
----
-
-## 5.11 Worked Examples
-
-* **[5.11.1 An End-to-End Example](./01-a-worked-example-end-to-end.md):** Walking one everyday town-centre problem all the way through *Situation → 4Ds & Proof-of-Problem → WHO'S R-ARSED → SPARRING → TRADE-OFFS → Swarm → +GIVE*.
-* **[5.11.2 Planning and Project Management](./07-planning-and-project-management.md):** Placing **SPARRING** upstream and around budgets, roadmaps, Waterfall, Agile, and digital project trackers.
-* **[5.11.3 Transforming a Health System](./05-transforming-a-health-system.md):** An illustrative application grounded in lived family caregiving across GPs, social services, hospitals, and emergency services.
+> [!NOTE] Looking for Step-by-Step Worked Blueprints?
+> Three longer deep-dive walk-throughs sit in **Appendix D — Worked Examples**: **[Appendix D.1 — An End-to-End Example](./01-a-worked-example-end-to-end.md)**, **[Appendix D.2 — Planning and Project Management](./07-planning-and-project-management.md)**, and **[Appendix D.3 — Transforming a Health System](./05-transforming-a-health-system.md)**.

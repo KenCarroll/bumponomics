@@ -224,15 +224,7 @@ function buildBookSidebar(contentRoot) {
         d('05-seeing-it-in-motion/use-cases/08-local-government'),
         d('05-seeing-it-in-motion/use-cases/09-national-governments'),
         d('05-seeing-it-in-motion/use-cases/10-international-relations'),
-        {
-          text: '5.11 Worked Examples',
-          collapsed: false,
-          items: [
-            d('05-seeing-it-in-motion/01-a-worked-example-end-to-end'),
-            d('05-seeing-it-in-motion/07-planning-and-project-management'),
-            d('05-seeing-it-in-motion/05-transforming-a-health-system')
-          ]
-        }
+        d('05-seeing-it-in-motion/use-cases/11-directing-ai-agents')
       ]
     },
     {
@@ -263,7 +255,16 @@ function buildBookSidebar(contentRoot) {
       items: [
         d('next-steps/04-falsification'),
         d('next-steps/05-future-research'),
-        d('next-steps/06-flagship-projects')
+        d('next-steps/06-flagship-projects'),
+        {
+          text: 'Appendix D — Worked Examples',
+          collapsed: false,
+          items: [
+            d('05-seeing-it-in-motion/01-a-worked-example-end-to-end'),
+            d('05-seeing-it-in-motion/07-planning-and-project-management'),
+            d('05-seeing-it-in-motion/05-transforming-a-health-system')
+          ]
+        }
       ]
     }
   ]

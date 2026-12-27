@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "5.11.2 Planning and Project Management"
+title: "Appendix D.2 — Planning and Project Management"
 status: active
 objective: "Position SPARRING upstream and around budgets, roadmaps, Waterfall, Agile, and digital trackers so delivery execution stays anchored to corroborated problems and real-world OOSAWID results."
 introduces: []
@@ -13,9 +13,9 @@ exit_tests:
   - "Explains how psychological safety (Edmondson; Papadonikolaki & Morgan) prevents defensive compliance in digital project tools while preserving formal accountability"
 ---
 
-<BumpsIcon name="playbook" eyebrow="Part V · Worked Examples" />
+<BumpsIcon name="playbook" eyebrow="Appendix D · Worked Examples" />
 
-# <BumpsIcon name="playbook" :size="28" /> 5.11.2 Planning and Project Management
+# <BumpsIcon name="playbook" :size="28" /> Appendix D.2 — Planning and Project Management
 
 Most organisations live inside planning cycles, budgets, roadmaps, and project trackers. Yet everyone who has spent time in working life has watched a project finish on time and on budget while the real-world breakdown it was meant to fix barely budges. As **Dwight D. Eisenhower** put it in 1957, plans are worthless, yet planning is everything.
 

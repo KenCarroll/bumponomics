@@ -133,15 +133,11 @@ title: "Table of Contents"
 ---
 
 ### <BumpsIcon name="playbook" :size="20" /> [Part V — Practical Applications](./05-seeing-it-in-motion/00-part-5-summary.md)
-*Ten direct everyday application areas plus three worked examples.*
+*Eleven direct everyday application areas.*
 
 * **[5.1 Personal Life](./05-seeing-it-in-motion/use-cases/01-personal-life.md)** · **[5.2 Family](./05-seeing-it-in-motion/use-cases/02-family.md)** · **[5.3 Career Progression](./05-seeing-it-in-motion/use-cases/03-career-progression.md)**
 * **[5.4 Teams](./05-seeing-it-in-motion/use-cases/04-teams.md)** · **[5.5 Small Businesses](./05-seeing-it-in-motion/use-cases/05-small-business.md)** · **[5.6 Large Businesses](./05-seeing-it-in-motion/use-cases/06-corporations.md)** · **[5.7 Industries and Sectors](./05-seeing-it-in-motion/use-cases/07-industries-and-sectors.md)**
-* **[5.8 Local Government](./05-seeing-it-in-motion/use-cases/08-local-government.md)** · **[5.9 National Governments](./05-seeing-it-in-motion/use-cases/09-national-governments.md)** · **[5.10 International Relations](./05-seeing-it-in-motion/use-cases/10-international-relations.md)**
-* **5.11 Worked Examples:**
-  * **[5.11.1 An End-to-End Example](./05-seeing-it-in-motion/01-a-worked-example-end-to-end.md):** Walking an illustrative problem end-to-end — from raw Situation and 4Ds to SPARRING, TRADE-OFFS, Swarms, and +GIVE.
-  * **[5.11.2 Planning and Project Management](./05-seeing-it-in-motion/07-planning-and-project-management.md):** Placing **SPARRING** upstream and around budgets, roadmaps, Waterfall, Agile, and digital project trackers.
-  * **[5.11.3 Transforming a Health System](./05-seeing-it-in-motion/05-transforming-a-health-system.md):** An illustrative application grounded in lived family caregiving across GPs, social services, hospitals, and emergency services.
+* **[5.8 Local Government](./05-seeing-it-in-motion/use-cases/08-local-government.md)** · **[5.9 National Governments](./05-seeing-it-in-motion/use-cases/09-national-governments.md)** · **[5.10 International Relations](./05-seeing-it-in-motion/use-cases/10-international-relations.md)** · **[5.11 Directing AI Agents](./05-seeing-it-in-motion/use-cases/11-directing-ai-agents.md)**
 
 ---
 
@@ -162,6 +158,10 @@ title: "Table of Contents"
 * **[Appendix A — Falsifying BUMPONOMICS®](./next-steps/04-falsification.md):** Turning **Karl Popper's** falsifiability standard and **Proof-of-Problem** directly onto **BUMPONOMICS®** and **BUMPS®** thinking itself.
 * **[Appendix B — Future Research](./next-steps/05-future-research.md):** Exploring mathematical patterns in problem landscapes, whether the next problem is uncovered or created, and the **Bumpivores** cultural frontier (children's animation & identity beyond *"entrepreneur"*).
 * **[Appendix C — Flagship Projects](./next-steps/06-flagship-projects.md):** Two public-interest initiatives on the [BUMPS® Platform](https://www.bumps.app) — the **Open Public Problems Initiative** (making the world's public problems visible, accessible, and actionable at scale) and the AI-assisted **Historical Bumpstrata Dig** (excavating the historical problem layers beneath modern civilisation).
+* **Appendix D — Worked Examples:**
+  * **[Appendix D.1 — An End-to-End Example](./05-seeing-it-in-motion/01-a-worked-example-end-to-end.md):** Walking an illustrative problem end-to-end — from raw Situation and 4Ds to SPARRING, TRADE-OFFS, Swarms, and +GIVE.
+  * **[Appendix D.2 — Planning and Project Management](./05-seeing-it-in-motion/07-planning-and-project-management.md):** Placing **SPARRING** upstream and around budgets, roadmaps, Waterfall, Agile, and digital project trackers.
+  * **[Appendix D.3 — Transforming a Health System](./05-seeing-it-in-motion/05-transforming-a-health-system.md):** An illustrative application grounded in lived family caregiving across GPs, social services, hospitals, and emergency services.
 
 ---
 

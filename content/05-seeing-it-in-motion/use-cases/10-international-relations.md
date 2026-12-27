@@ -46,4 +46,4 @@ Instead of a twenty-year treaty, the three nations launch a reversible twelve-mo
 
 None of that erases geopolitical rivalry. It simply stops shared physical survival from being held hostage to grand ideological agreement that never arrives.
 
-To see how **BUMPONOMICS®** works inside one of society's most human, fragmented public institutions, **[5.11.3 Transforming a Health System](../05-transforming-a-health-system.md)** walks through care across GPs, hospitals, social services, emergency services, and unpaid family carers.
+Next, **[5.11 Directing AI Agents](./11-directing-ai-agents.md)** brings the exact same **Compass**, **Proof-of-Problem**, **DEBASE**, and **SPARRING** discipline down to a daily modern arena: steering autonomous AI tools without handing over human judgement.

@@ -94,10 +94,14 @@ This companion reference distils the core economic arguments of **BUMPONOMICS®*
 ---
 
 ## Part V — Practical Applications
-- **Direct Application Areas (`5.1`–`5.10`):** **[5.1 Personal Life](/05-seeing-it-in-motion/use-cases/01-personal-life)** · **[5.2 Family](/05-seeing-it-in-motion/use-cases/02-family)** · **[5.3 Career Progression](/05-seeing-it-in-motion/use-cases/03-career-progression)** · **[5.4 Teams](/05-seeing-it-in-motion/use-cases/04-teams)** · **[5.5 Small Businesses](/05-seeing-it-in-motion/use-cases/05-small-business)** · **[5.6 Large Businesses](/05-seeing-it-in-motion/use-cases/06-corporations)** · **[5.7 Industries and Sectors](/05-seeing-it-in-motion/use-cases/07-industries-and-sectors)** · **[5.8 Local Government](/05-seeing-it-in-motion/use-cases/08-local-government)** · **[5.9 National Governments](/05-seeing-it-in-motion/use-cases/09-national-governments)** · **[5.10 International Relations](/05-seeing-it-in-motion/use-cases/10-international-relations)**.
-- **[5.11.1 An End-to-End Example](/05-seeing-it-in-motion/01-a-worked-example-end-to-end):** Every mechanism connects in a single 6-week loop — from corroborated 4D harm and falsifiable action to verified **+GIVE** review and clean Swarm dissolution.
-- **[5.11.2 Planning and Project Management](/05-seeing-it-in-motion/07-planning-and-project-management):** Places **SPARRING** upstream and around budgets, Waterfall, Agile, and digital project tools (**Flyvbjerg**, 2023; **Papadonikolaki & Morgan**, 2026).
-- **[5.11.3 Transforming a Health System](/05-seeing-it-in-motion/05-transforming-a-health-system):** Connects GPs, hospitals, social services, emergency services, and unpaid family carers around shared **4D** sensing and **States-of-Beings+**.
+- **Direct Application Areas (`5.1`–`5.11`):** **[5.1 Personal Life](/05-seeing-it-in-motion/use-cases/01-personal-life)** · **[5.2 Family](/05-seeing-it-in-motion/use-cases/02-family)** · **[5.3 Career Progression](/05-seeing-it-in-motion/use-cases/03-career-progression)** · **[5.4 Teams](/05-seeing-it-in-motion/use-cases/04-teams)** · **[5.5 Small Businesses](/05-seeing-it-in-motion/use-cases/05-small-business)** · **[5.6 Large Businesses](/05-seeing-it-in-motion/use-cases/06-corporations)** · **[5.7 Industries and Sectors](/05-seeing-it-in-motion/use-cases/07-industries-and-sectors)** · **[5.8 Local Government](/05-seeing-it-in-motion/use-cases/08-local-government)** · **[5.9 National Governments](/05-seeing-it-in-motion/use-cases/09-national-governments)** · **[5.10 International Relations](/05-seeing-it-in-motion/use-cases/10-international-relations)** · **[5.11 Directing AI Agents](/05-seeing-it-in-motion/use-cases/11-directing-ai-agents)**.
+
+---
+
+## Appendix D — Worked Examples
+- **[Appendix D.1 — An End-to-End Example](/05-seeing-it-in-motion/01-a-worked-example-end-to-end):** Every mechanism connects in a single 6-week loop — from corroborated 4D harm and falsifiable action to verified **+GIVE** review and clean Swarm dissolution.
+- **[Appendix D.2 — Planning and Project Management](/05-seeing-it-in-motion/07-planning-and-project-management):** Places **SPARRING** upstream and around budgets, Waterfall, Agile, and digital project tools (**Flyvbjerg**, 2023; **Papadonikolaki & Morgan**, 2026).
+- **[Appendix D.3 — Transforming a Health System](/05-seeing-it-in-motion/05-transforming-a-health-system):** Connects GPs, hospitals, social services, emergency services, and unpaid family carers around shared **4D** sensing and **States-of-Beings+**.
 
 ---
 

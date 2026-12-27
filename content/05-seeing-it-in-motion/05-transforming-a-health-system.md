@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "5.11.3 Transforming a Health System"
+title: "Appendix D.3 — Transforming a Health System"
 status: active
 objective: "Illustrate theoretically how BUMPONOMICS® addresses split-boundary health and social-care fragmentation across GPs, hospitals, social services, emergency services, and unpaid family carers."
 introduces: []
@@ -13,9 +13,9 @@ exit_tests:
   - "Explicitly upholds three clinical boundaries: patient consent and safeguarding, preserving statutory safety guardrails, and keeping protocolised clinical authority in acute emergencies"
 ---
 
-<BumpsIcon name="stateOfBeing" eyebrow="Part V · Worked Examples" />
+<BumpsIcon name="stateOfBeing" eyebrow="Appendix D · Worked Examples" />
 
-# <BumpsIcon name="stateOfBeing" :size="28" /> 5.11.3 Transforming a Health System
+# <BumpsIcon name="stateOfBeing" :size="28" /> Appendix D.3 — Transforming a Health System
 
 Few institutions touch living **States-of-Beings** more closely than healthcare, and few expose the cost of siloed, solution-driven systems more painfully. Modern health and social-care systems are packed with deeply committed doctors, nurses, paramedics, and social workers. Yet patients and families still hit broken handovers, repeated assessments, delayed discharges, and preventable emergencies. As **Stafford Beer** put it (*What Is Cybernetics?*, 2002), the purpose of a system is what it does.
 
