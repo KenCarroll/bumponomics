@@ -76,22 +76,43 @@ function buildBookSidebar(contentRoot) {
         d('02-todays-economic-system/31-what-strategy-actually-is'),
         {
           text: '3.2 Situational Analysis',
+          link: '/02-todays-economic-system/31b-taking-stock',
           collapsed: false,
           items: [
-            d('02-todays-economic-system/31b-taking-stock'),
-            d('02-todays-economic-system/225-systems-thinking'),
-            d('02-todays-economic-system/227-networks-thinking'),
-            d('02-todays-economic-system/228-cybernetics'),
-            d('02-todays-economic-system/229-studying-the-human'),
-            d('02-todays-economic-system/230-human-conflict')
+            {
+              text: '3.2.1 Who — Living Participants',
+              link: '/02-todays-economic-system/321-who-situational',
+              collapsed: false,
+              items: [
+                d('02-todays-economic-system/229-studying-the-human'),
+                d('02-todays-economic-system/230-human-conflict')
+              ]
+            },
+            d('02-todays-economic-system/322-why-situational'),
+            d('02-todays-economic-system/323-where-situational'),
+            d('02-todays-economic-system/324-when-situational'),
+            d('02-todays-economic-system/325-what-situational'),
+            {
+              text: '3.2.6 How — Steering Complexity',
+              link: '/02-todays-economic-system/326-how-situational',
+              collapsed: false,
+              items: [
+                d('02-todays-economic-system/225-systems-thinking'),
+                d('02-todays-economic-system/227-networks-thinking'),
+                d('02-todays-economic-system/228-cybernetics')
+              ]
+            }
           ]
         },
         {
           text: '3.3 Strategic Synthesis',
+          link: '/02-todays-economic-system/330-strategic-synthesis',
           collapsed: false,
           items: [
-            d('02-todays-economic-system/31c-navigating-uncertainty-and-real-costs'),
+            d('02-todays-economic-system/331-who-synthesis'),
+            d('02-todays-economic-system/332-why-synthesis'),
             d('02-todays-economic-system/32-many-directions-common-means'),
+            d('02-todays-economic-system/31c-navigating-uncertainty-and-real-costs'),
             d('02-todays-economic-system/24-problem-solving-problem-solving'),
             d('02-todays-economic-system/12-an-idealised-economic-system')
           ]

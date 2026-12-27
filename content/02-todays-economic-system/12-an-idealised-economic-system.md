@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "3.3.4 A Viable Economic Model"
+title: "3.3.6 How — A Viable Economic Model"
 status: active
 objective: "Translate the strategic conclusion into a Viable Economic Model (VEM) governed by fractal rules, macro stabilisers, and nine scale-free guiding principles."
 introduces:
@@ -16,9 +16,9 @@ exit_tests:
   - "Specifies all nine guiding principles with Statement, Rationale, and Implication, culminating in Popper's (1934) falsifiability requirement."
 ---
 
-<BumpsIcon name="direction" eyebrow="Part III · 3.3 Strategic Synthesis" />
+<BumpsIcon name="skill" eyebrow="Part III · 3.3 Strategic Synthesis" />
 
-# <BumpsIcon name="direction" :size="28" /> 3.3.4 A Viable Economic Model
+# <BumpsIcon name="skill" :size="28" /> 3.3.6 How — A Viable Economic Model
 
 > *"You never change things by fighting the existing reality. To change something, build a new model that makes the existing model obsolete."*
 > — **Attributed to R. Buckminster Fuller**

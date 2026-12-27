@@ -50,6 +50,12 @@ Two practical guardrails keep corroboration from either stifling discovery or be
 * **Freedom for Latent Probes:** Multi-party corroboration gates *collective and public resource mobilisation* — never stopping private or small-bet entrepreneurial probes exploring latent, unarticulated needs.
 * **Anti-Capture Competition and Liability:** Organisational separation alone failed credit-rating agencies in 2008. Credible verification requires competing **Result Verifiers**, rotating peer audits, financial liability for bad-faith attestation, and frictionless exit for participants.
 
+Consider how those rules work against a concrete capture attempt: a regional software vendor funds an industry coalition to declare an *"urgent digital compliance emergency"* (`4× Dysfunction`) in hopes of winning a locked-in municipal contract.
+
+Under **Proof-of-Problem**, funding-source disclosure immediately surfaces the vendor's financial stake, while random independent verification checks whether frontline staff actually corroborate the breakdown. When nurses and clerks report that the real bottleneck is incompatible shift handovers rather than missing software, the vendor's inflated claim stalls before public money is wasted.
+
+Honest institutional design also concedes a real trade-off: verification itself costs finite time and attention, and vulnerable whistleblowers face real retaliation risks. That is why **asymmetric friction** protects anonymous early signals while scaling audit rigour strictly in proportion to the collective budget or authority being requested.
+
 Once a breakdown is corroborated, the way participants **form, name, and bound** it determines whether people unite around shared evidence or fracture into blame. That brings us to **[4.4.4 Forming Problems](./344-forming-problems.md)**.
 
 <ShareableQuote

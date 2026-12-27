@@ -35,10 +35,14 @@ Think of it like **MPEG motion video** rendered as **vertical 3D planes over tim
   <figcaption><strong>Bumpstrata™:</strong> vertical layers of time showing how yesterday's leftover solutions deform today's problem landscape.</figcaption>
 </figure>
 
+Consider a typical mid-sized European town gridlocked every morning at 8:30 a.m. Looking only at today's snapshot, planners debate adding another bypass lane.
+
+Slicing vertically through **Bumpstrata™** tells a sharper story: 1960s zoning separated homes from shops to escape factory smoke (*Past Layer 1*); 1980s parking laws and out-of-town retail parks answered rising car ownership (*Past Layer 2*); today, parents drive children two kilometres to school because fast ring-road junctions made cycling unsafe (*Today's Landscape*). Each past fix solved an earlier problem — yet their buried stack now locks the town into daily congestion.
+
 Making **Bumpstrata™** visible changes how organisations and societies deal with legacy baggage — directly answering why **today's solutions become tomorrow's liabilities** (Chapter 4.2.3). When stacked fixes drain finite energy against thermodynamics and shifting reality, brittle foundations eventually collapse like a stack of bricks; exposing those strata lets living networks **evolve** rather than pile new static solutions onto failing layers:
-1. **Revealing obsolete solutions:** When the original problem behind a rule, department, or policy has long since vanished, its stratum makes that obsolescence unmistakable.
+1. **Revealing obsolete solutions:** When the original problem behind a rule, department, or policy has long since vanished — like separating quiet offices from housing decades after heavy factories closed — its stratum makes that obsolescence unmistakable.
 2. **Preventing repeated dead ends:** Teams stop re-launching the exact same failed "reform" every five years once the prior stratum shows what happened last time.
-3. **Human-scrutinised history:** Inside **[the BUMPS® Platform](https://www.bumps.app)**, paired with quarantined AI historical analysis, communities and researchers can generate **hypothesised causal SPARRING loops across human historical journeys** — always subject to living human and empirical scrutiny.
+3. **Human-scrutinised history:** Pairing historical **Bumpstrata™** with quarantined AI pattern analysis lets communities and researchers trace **hypothesised causal SPARRING loops across historical journeys** — always subject to living human and empirical scrutiny rather than automated dogma.
 
 With Places, Participants, Problems, the adaptive engine, and the visual domain all in place, **[4.7.1 Large Living Networks](./337-large-living-networks.md)** shows how living swarms scale across cities, supply chains, and ecosystems — before **[4.8 Decision Making](./37-decision-making.md)** orders the entire framework into action.
 

@@ -57,19 +57,26 @@ title: "Table of Contents"
 
 * **[3.1 What Is Strategy?](./02-todays-economic-system/31-what-strategy-actually-is.md):** Demystifying strategy as a universal Micro/Meso/Macro synthesis discipline (*Who, Why, Where, When, What, How*) and charting a winding path through shifting terrain.
 
-**3.2 Situational Analysis**
-* **[3.2.1 Where We Stand](./02-todays-economic-system/31b-taking-stock.md):** Synthesising the diagnosis from Parts I and II across *Who, Why, Where, When, What, How*, and drawing explicit **Out of Bounds** and **Anti-Direction** boundaries.
-* **[3.2.2 Systems Thinking](./02-todays-economic-system/225-systems-thinking.md):** How domain sciences, systems engineering, and systems thinking built much of today's technosphere — and where focusing on *"the system"* hits its limit.
-* **[3.2.3 Networks Thinking](./02-todays-economic-system/227-networks-thinking.md):** How network science, complexity science (**Holland**, **Kauffman**, **Mitchell**), and polycentric governance (**Ostrom**, **Castells**) steer open adaptive networks — and why pure networks thinking still needs real-world problems as its anchor.
-* **[3.2.4 Cybernetics](./02-todays-economic-system/228-cybernetics.md):** The science of steering and viability (*kybernetes*) through circular feedback (**Wiener**), Requisite Variety (**Ashby**), second-order awareness (**von Foerster**), and recursive viability (**Beer**).
-* **[3.2.5 Studying the Human](./02-todays-economic-system/229-studying-the-human.md):** How humans have studied themselves across **Philosophy** (**Aristotle**, **Husserl**), **Psychology** (**Wundt**), **Sociology** (**Durkheim**), and **Anthropology and Human Ecology** (**Boas**, **Hawley**, **Bronfenbrenner**) — and why fragmented human studies still need a shared anchor.
-* **[3.2.6 Human Conflict](./02-todays-economic-system/230-human-conflict.md):** Emotional triggers (**LeDoux**, **Goleman**), tractable vs. intractable escalation spirals (**Burgess & Burgess**), and massively parallel **conflict transformation** (**Lederach**, **Follett**).
+**[3.2 Situational Analysis](./02-todays-economic-system/31b-taking-stock.md)**
+* **[3.2.1 Who — Living Participants](./02-todays-economic-system/321-who-situational.md):** Living participants across Micro, Meso, and Macro — and ruling out unaccountable top-down steering.
+  * **[3.2.1.1 Studying the Human](./02-todays-economic-system/229-studying-the-human.md):** How humans have studied themselves across **Philosophy** (**Aristotle**, **Husserl**), **Psychology** (**Wundt**), **Sociology** (**Durkheim**), and **Anthropology and Human Ecology** (**Boas**, **Hawley**, **Bronfenbrenner**).
+  * **[3.2.1.2 Human Conflict](./02-todays-economic-system/230-human-conflict.md):** Emotional triggers (**LeDoux**, **Goleman**), tractable vs. intractable escalation spirals (**Burgess & Burgess**), and massively parallel **conflict transformation** (**Lederach**, **Follett**).
+* **[3.2.2 Why — The Desire for Change](./02-todays-economic-system/322-why-situational.md):** Why movement requires both lived personal, professional, and social strain and the ability to imagine a better place to aim for.
+* **[3.2.3 Where — Our Starting Terrain](./02-todays-economic-system/323-where-situational.md):** **Where From** — tightly coupled legacy terrain, walled institutions, and explicit **Where Not** limits.
+* **[3.2.4 When — Converging Shifts](./02-todays-economic-system/324-when-situational.md):** **Why Now** — converging demographic, ecological, institutional, and AI shifts.
+* **[3.2.5 What — Five Finite Reserves](./02-todays-economic-system/325-what-situational.md):** Five strictly finite reserves — time, cognitive bandwidth, physical materials, net energy, and social trust.
+* **[3.2.6 How — Steering Complexity](./02-todays-economic-system/326-how-situational.md):** How today's steering falls short — introducing three complexity disciplines.
+  * **[3.2.6.1 Systems Thinking](./02-todays-economic-system/225-systems-thinking.md):** How domain sciences, systems engineering, and systems thinking built much of today's technosphere — and where focusing on *"the system"* hits its limit.
+  * **[3.2.6.2 Networks Thinking](./02-todays-economic-system/227-networks-thinking.md):** How network science, complexity science (**Holland**, **Kauffman**, **Mitchell**), and polycentric governance (**Ostrom**, **Castells**) steer open adaptive networks.
+  * **[3.2.6.3 Cybernetics](./02-todays-economic-system/228-cybernetics.md):** The science of steering and viability (*kybernetes*) through circular feedback (**Wiener**), Requisite Variety (**Ashby**), second-order awareness (**von Foerster**), and recursive viability (**Beer**).
 
-**3.3 Strategic Synthesis**
-* **[3.3.1 Uncertainty and Consequences](./02-todays-economic-system/31c-navigating-uncertainty-and-real-costs.md):** Moving across shifting horizons (**Wack**, **Sharpe**), facing cross-scale, intergenerational (**Stern**), and unseen opportunity costs (**Bastiat**), and coordinating independent cohorts without central command.
-* **[3.3.2 Many Directions, Common Means](./02-todays-economic-system/32-many-directions-common-means.md):** Weighing four real-world strategic directions, why diversity expands opportunity (**Ashby**), and assembling a common set of underlying ingredients.
-* **[3.3.3 Problem-Solving Problem Solving](./02-todays-economic-system/24-problem-solving-problem-solving.md):** Noticing the obvious pattern hidden in plain sight (*problems are everywhere*) and choosing to build and operationalise a reusable progress engine across Micro, Meso, and Macro.
-* **[3.3.4 A Viable Economic Model](./02-todays-economic-system/12-an-idealised-economic-system.md):** Defining a **Viable Economic Model (VEM)** and nine fractal, scale-free guiding principles so people and organisations can build their own progress engines — bridging directly into Part IV.
+**[3.3 Strategic Synthesis](./02-todays-economic-system/330-strategic-synthesis.md)**
+* **[3.3.1 Who — Independent Cohorts](./02-todays-economic-system/331-who-synthesis.md):** Independent cohorts across Micro, Meso, and Macro coordinating via *minimum specification* (**Chapman**, **Reynolds**, **Carse**) without central command.
+* **[3.3.2 Why — Living Vitality](./02-todays-economic-system/332-why-synthesis.md):** Resetting economic purpose (**Beer**) to align human ingenuity with living vitality rather than volume blindness.
+* **[3.3.3 Where — Many Directions, Common Means](./02-todays-economic-system/32-many-directions-common-means.md):** Weighing four real-world strategic directions, why diversity expands opportunity (**Ashby**), and assembling shared common means.
+* **[3.3.4 When — Uncertainty and Consequences](./02-todays-economic-system/31c-navigating-uncertainty-and-real-costs.md):** Moving across shifting horizons (**Wack**, **Sharpe**) while facing cross-scale, intergenerational (**Stern**), and unseen opportunity costs (**Bastiat**).
+* **[3.3.5 What — Problem-Solving Problem Solving](./02-todays-economic-system/24-problem-solving-problem-solving.md):** Noticing the obvious pattern hidden in plain sight (*problems are everywhere*) and embedding problem-transformation as a reusable progress engine.
+* **[3.3.6 How — A Viable Economic Model](./02-todays-economic-system/12-an-idealised-economic-system.md):** Defining a **Viable Economic Model (VEM)** and nine fractal, scale-free guiding principles — bridging directly into Part IV.
 
 ---
 

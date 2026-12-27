@@ -29,7 +29,7 @@ Real-world breakdowns rarely obey a single discipline. A struggling regional hea
 
 ## Why One Method Never Sees the Whole Problem
 
-Across four decades of Action Research, systems scholar **Michael C. Jackson** (*Critical Systems Thinking and the Management of Complexity*, 2019; *Critical Systems Thinking: A Practitioner's Guide*, 2024; and his 2025 Action Research synthesis) demonstrated why single-method camps routinely fail on complex problems. Drawing on philosopher **Stephen C. Pepper's** *World Hypotheses* (1942), Jackson showed that each major systems tradition rests on a distinct, useful partial truth.
+Across four decades of Action Research, systems scholar **Michael C. Jackson** (*Critical Systems Thinking*, 2019; 2024; 2025) demonstrated why single-method camps routinely fail on complex problems. Drawing on philosopher **Stephen C. Pepper's** *World Hypotheses* (1942), Jackson showed that each major systems tradition rests on a distinct, useful partial truth.
 
 Trying to stretch one methodology to solve every kind of breakdown causes what Jackson calls **"cognitive loss"**. Forcing human values and political conflict into rigid engineering specifications breaks social trust. Conversely, stretching an organisational cybernetic model into an open-ended philosophical dialogue dilutes its diagnostic sharpness.
 

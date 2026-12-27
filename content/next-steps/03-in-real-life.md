@@ -7,35 +7,29 @@ title: "In Real Life (IRL): Everyday BUMPS® Thinking"
 
 # <BumpsIcon name="participant" :size="28" /> In Real Life (IRL): Everyday BUMPS® Thinking
 
-You do not need software, a workshop, or a formal programme to use **BUMPONOMICS®**. At its heart, **BUMPS®** thinking is a portable mental lens — a clearer way of seeing reality in real time, whether around a kitchen table, inside a tense leadership meeting, or walking through your own neighbourhood.
+You do not need software, a workshop, or a formal programme to use **BUMPONOMICS®**. At its heart, **BUMPS®** thinking is a portable mental lens — a calmer, sharper way of reading reality in real time, whether around a kitchen table, inside a tense management meeting, or walking through your own neighbourhood.
 
-Once the core concepts become familiar, they operate quietly in the background of everyday judgement.
-
----
-
-## Seeing Mental Problem Landscapes
-
-In daily life, most breakdowns stay invisible because people react to isolated frustrations one by one. **BUMPS®** thinking shifts that vantage point: you begin to **visualise a mental problem landscape** right in front of you.
-
-* <BumpsIcon name="bumpscape" :size="16" /> **Mental BUMPSCAPES™:** In any strained household, team, or community, picture the recurring breakdowns as connected ridges rather than separate annoyances — asking which peak is quietly feeding the others, and which layers of yesterday's leftover fixes (**Bumpstrata™**) are sitting underneath.
-* <BumpsIcon name="fourds" :size="16" /> **Spotting the 4Ds Early:** Notice the difference between ordinary background *Discomfort* and compounding *Disadvantage*, *Dysfunction*, or *Demise* — before a quiet strain erupts into burnout, breakdown, or collapse.
-* <BumpsIcon name="boundary" :size="16" /> **Separating Symptom from Space:** Pause to see whether a problem truly belongs to one individual or is spilling across a wider boundary — a broken team handoff, a skewed incentive, or an external rule.
+Once the core distinctions become second nature, they change how you listen and decide in ordinary moments — without ever naming a single acronym out loud.
 
 ---
 
-## Practising DEBASE, SPARRING, and TRADE-OFFS Live
+## Three Everyday Moments Where the Lens Changes the Room
 
-Mental clarity matters most in the middle of live human conversations where perspectives collide and finite energy is on the line:
+**At the Kitchen Table (DEBASE Over Blame):** A partner snaps over an unpaid bill or a missed errand at the end of a twelve-hour shift. The default reflex is defensive escalation — trading counter-accusations until both sides dig into fixed positions. Mentally stepping off your own base (**DEBASE**) shifts the first question from *"who is at fault?"* to *"what is draining our bandwidth right now?"* Separating ordinary *Discomfort* from real *Dysfunction* turns a personal clash into a shared look at the week's hidden **TRADE-OFFS** (*Time, Energy, Attention,* and *Fairness*).
 
-* <BumpsIcon name="perspective" :size="16" /> **Practising DEBASE in Conversation:** When someone across the table disagrees sharply — or says *"I see no problem"* — mentally step off your own base (**DE**) and look at their **Behaviours, Attitudes, Senses, Experiences, and Expectations**. Understanding their vantage point dissolves defensiveness without requiring artificial agreement.
-* <BumpsIcon name="sparring" :size="16" /> **Everyday SPARRING:** Treat sticky real-life situations as dynamic, shifting terrain rather than problems demanding one grand master plan. Make a small, reversible move, watch what actually changes in reality, reflect honestly without blame, and stop once extra effort reaches *negligible gains*.
-* <BumpsIcon name="tradeoffs" :size="16" /> **Honest Mental TRADE-OFFS:** Whenever a choice looks "cheap" or "fast" in money alone, run a quick mental check across all five finite inputs (*Time, Resources, Attention, Direction, Energy*) and ask who really carries the bill across *Self, Others, Shared Systems,* and *Living Ecosystems*.
+**Inside a Tense Leadership Meeting (Proof-of-Problem Over Solutionism):** A senior colleague pitches an expensive new software rollout to *"fix declining customer retention."* Rather than arguing politics, you quietly test **Proof-of-Problem** in plain English: *what observable frontline evidence shows why customers are actually leaving, what older rules (**Bumpstrata™**) are getting in the way, and what small reversible test could check our assumption in three weeks before signing a three-year contract?* That single calm question routinely saves organisations months of wasted rework.
 
-Over time, practising **BUMPS®** thinking in real life turns problem transformation from a rare crisis reaction into a calm, steady habit — freeing finite human energy from avoidable man-made friction so more of life can be spent on what genuinely matters.
+**In a Neighbourhood or Civic Clash (Separating Space and Incentives):** Two local factions argue fiercely over parking, school-run congestion, or a proposed housing block. Instead of picking a tribal side, viewing the street as a mental **BUMPSCAPE™** clarifies who is genuinely *Suffering* real **4D** harm, which upstream rule is *Revolving* the strain, and what shared boundary or local value-sharing move could let both sides protect their core dignity without winning at the other's expense.
+
+---
+
+## Freeing Energy for What Matters
+
+Over time, practising **BUMPS®** thinking in real life turns problem transformation from a rare crisis reaction into a steady habit. By catching **4D** strain early, declining uncorroborated busywork, and stopping cleanly at *negligible gains*, you reclaim finite human time and mental bandwidth for craft, family, community, and rest.
 
 Next, no economic theory deserves blind faith — **[Falsifying BUMPONOMICS®](./04-falsification.md)** turns the book's own falsifiability standard directly onto **BUMPONOMICS®** and **BUMPS®** thinking itself.
 
 > [!IMPORTANT] Key Points
-> - **BUMPS®** thinking requires zero software: it works immediately in real life as a portable mental lens.
-> - Mentally visualising connected **BUMPSCAPES™** and **Bumpstrata™** reveals root patterns beneath isolated daily frustrations.
-> - Practising **DEBASE**, lightweight **SPARRING**, and honest **TRADE-OFFS** in live conversations protects finite bandwidth and improves real-world judgement across every scale.
+> - **BUMPS®** thinking requires zero software and zero spoken jargon: it operates directly in live household, workplace, and civic judgement.
+> - Using **DEBASE**, **Proof-of-Problem**, and honest **TRADE-OFFS** in ordinary conversations dissolves defensive blame and halts premature solutionism before budgets or trust are burned.
+> - Catching real **4D** strain early and stopping cleanly at *negligible gains* frees finite energy for what genuinely matters in life.

@@ -42,13 +42,17 @@ Each **Space** provides a clean *separation of concerns* and acts as a living **
 
 ### <BumpsIcon name="situation" :size="17" /> 2. Situations over Time
 Inside any Space, a **Situation** is the concrete reality unfolding right now — never frozen in place, and continuously pushed and pulled by two external forces:
-* <BumpsIcon name="trend" :size="16" /> **Trends:** Broader demographic, technological, economic, and ecological currents moving at different speeds and time horizons, acting as tailwinds for some actors and headwinds for others.
+* <BumpsIcon name="trend" :size="16" /> **Trends:** Slow- or fast-moving demographic, technological, economic, and ecological currents that act as tailwinds for some actors while raising headwinds for others.
 * **Events:** Sudden shocks, policy changes, weather extremes, or operational breakdowns that abruptly deform the landscape.
 
 Problems do not fall out of the sky; they emerge out of real **Situations** when interacting forces open a gap against what living participants need.
 
 ### <BumpsIcon name="part" :size="17" /> 3. Parts
 Inside every Situation sit real **Parts** — human-made tools, rules, buildings, software, contracts, supply chains, or living ecological elements — interacting through internal and external **Dynamics**. Just as removing a part from a human-made system immediately reveals what problem that part was answering (Chapter 2.2.1), identifying the concrete Parts inside a Situation stops debate from drifting into vague abstractions.
+
+Consider a mid-sized coastal port town struggling with rising business closures and street flooding. If each department only views its own silo, the transport office blames lorry queues while the council blames tight budgets.
+
+Drawing one shared **Space** around the port corridor immediately separates the living **Situation** into observable forces: long-term **Trends** (heavier container tonnage and higher storm surges), sudden **Events** (an autumn tide breaching an old quay wall), and concrete **Parts** (a single-lane access bridge, 1970s drainage culverts, port lease clauses, and local insurers pulling coverage). Suddenly, every stakeholder is looking at the same physical reality rather than trading abstractions.
 
 ### Analysis and Synthesis: Two Sides of the Same Coin
 Systems thinker **Russell L. Ackoff** observed that modern institutions overwhelmingly default to **reductionism and analysis** — taking problems apart into isolated pieces to see *how* each piece works, while losing sight of the larger whole (**synthesis and holism**) that explains *why* the breakdown keeps recurring. **BUMPS®** thinking deliberately pairs both sides of the coin: examining concrete **Parts** through analysis while holding the surrounding **Space**, **Situation**, and wider problem landscape in view through synthesis.

@@ -50,13 +50,17 @@ Every participant — whether an individual, a household, a business, a communit
   <figcaption><strong>The Self-Authored Compass:</strong> Direction and Anti-Direction are rarely neat 180° opposites — clear Non-Negotiable Boundaries and Out-of-Bounds guardrails keep participants steering honestly without rigid five-year plans.</figcaption>
 </figure>
 
+Notice why **Direction** and **Anti-Direction** rarely sit 180° apart. A regional logistics business may point its Direction towards reliable next-day delivery, set its Anti-Direction against driver burnout and rising accident rates, and draw a Non-Negotiable Boundary at fleet solvency. Moving away from burnout does not automatically specify a single business model — it leaves a wide navigable channel for smart routing, shift redesign, or depot investment.
+
 Inside voluntary organisations where people hold real exit rights, Compasses scale cleanly from *Direction → Mission → Sub-Domains → Projects*. Tax-funded public bodies carry no easy exit, so public missions require strict budget caps and sunset triggers to prevent bureaucratic mission creep. Under unequal power, Compasses also pair with **collective voice** — worker groups, unions, cooperatives, and protected reporting channels.
 
-### Framework Neutrality: BUMPS® Does Not Tell You Where to Point
+### Framework Neutrality and Colliding Compasses
 
 Compasses establish a defining property of **BUMPONOMICS®**: **the framework itself is neutral.**
 
-Just like double-entry accounting or cartography, BUMPS® does not dictate where anyone's Compass points. A traditional business can point its Compass towards sharpening commercial performance inside today's market system; a cooperative, city council, or watershed coalition can point its Compass towards long-term ecological regeneration. Part IV lays out the neutral operating framework; **[Part V](../04-possible-directions-and-transition/00-part-4-summary.md)** separates that neutral machinery from the author's own direction of travel.
+Just like double-entry accounting or cartography, BUMPS® does not dictate where anyone's Compass points. A commercial manufacturer can point its Compass towards durable engineering and healthy margins inside today's market system; a municipal watershed coalition can point its Compass towards flood resilience and river restoration. Part IV lays out the neutral operating framework; **[Part V](../04-possible-directions-and-transition/00-part-4-summary.md)** separates that neutral machinery from the author's own direction of travel.
+
+A sharp critic will immediately ask: *what happens when two self-authored, neutral Compasses collide head-on over the exact same river, labour pool, or neighbourhood budget?* Framework neutrality never pretends collisions vanish. Instead, making each party's Direction, Anti-Direction, and Non-Negotiable Boundaries explicit strips away hidden agendas — allowing shared Spaces (`4.2`), multi-party evidence (`4.4`), and open cost-and-consequence accounting (`4.5.2`) to negotiate the collision openly rather than burying it behind closed-door lobbying.
 
 Once a Compass sets clear direction inside honest boundaries, the next question is **how real progress actually happens across complex living systems**. That brings us to **[4.1.2 A Theory of Progress](./01-conditions-for-progress.md)**.
 

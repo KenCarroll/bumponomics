@@ -7,40 +7,39 @@ title: "Capability: BUMPSKILLS™"
 
 # <BumpsIcon name="evolve" :size="28" /> Capability: BUMPSKILLS™
 
-> *"Give a man a fish, and you feed him for a day. Teach a man to fish, and you feed him for a lifetime."*
-> — **Traditional proverb**
+> *"Through learning we re-create ourselves. Through learning we become able to do something we never were able to do."*
+> — **Peter M. Senge**, *The Fifth Discipline* (1990)
 
-Every recurring breakdown exposes a deeper choice: either pay outsiders forever to patch the symptoms, or build lasting human capability inside the people living with the situation.
-
-**BUMPSKILLS™** — developed alongside **[the BUMPS® Platform](https://www.bumps.app)** by **Bumpconductor B.V.** — packages the core habits of **BUMPONOMICS®** into structured, reusable problem-transforming skills usable offline, in live groups, or online.
+Every recurring breakdown exposes a deeper choice: either pay outside consultants forever to patch visible symptoms, or build lasting human capability inside the people living with the situation. **BUMPSKILLS™** — developed alongside **[the BUMPS® Platform](https://www.bumps.app)** by **Bumpconductor B.V.** — translates the operating disciplines of **BUMPONOMICS®** into practical, demonstrated human capabilities usable offline, in working groups, or online.
 
 ---
 
-## Building Human Capability Instead of Dependency
+## Building Autonomy Instead of Consultant Dependency
 
-Traditional training and corporate consulting often leave teams more dependent on external frameworks than when they started. **BUMPSKILLS™** is designed around the opposite test — **Peter Senge's** *Shifting the Burden* guardrail (1990) — ensuring every skill strengthens local autonomy, judgement, and self-correction:
+Conventional corporate training routinely leaves teams dependent on certified facilitators and proprietary slide decks. **BUMPSKILLS™** applies **Peter Senge's** *Shifting the Burden* guardrail (1990) directly to itself: a capability only counts when participants can run it independently on a Tuesday afternoon without an external coach in the room.
 
-* <BumpsIcon name="perspective" :size="16" /> **Perspective and Sensemaking Skills:** Practising **DEBASE** to step off fixed assumptions, hear *"I see no problem"* as an economic signal, and map divergent stakes without forcing artificial consensus.
-* <BumpsIcon name="problem" :size="16" /> **Problem Qualification Skills:** Separating real organic breakdowns from euphemisms and vanity projects using `5W+H`, the **4Ds**, and multi-party **Proof-of-Problem**.
-* <BumpsIcon name="sparring" :size="16" /> **Adaptive SPARRING Skills:** Running lightweight, falsifiable moves, reading real-world results honestly (**OOSAWID**), weighing multi-party **TRADE-OFFS**, and stopping cleanly at *negligible gains*.
-* <BumpsIcon name="collaborate" :size="16" /> **Organising and Strategy Skills:** Authoring clear **Compasses**, reading relational power (**WHO'S R-ARSED**), and coordinating fluid **Swarms** across Micro, Meso, and Macro scales.
+Rather than memorising abstract definitions, capability builds progressively across three practical layers:
+
+* **Foundational Sensemaking and Qualification:** Protecting finite cognitive bandwidth, intercepting emotional triggers early, running **DEBASE** across disagreeing parties (including hearing *"I see no problem"* as signal), distinguishing **4D** strain from background noise, and testing **Proof-of-Problem** before committing scarce time or money.
+* **Operational SPARRING and Honest TRADE-OFFS:** Drawing workable **Spaces**, reading **Bumpstrata™** legacy drag, running short falsifiable **SPARRING** loops with upfront disproof signals, auditing **OOSAWID** results honestly, and stopping cleanly at *negligible gains* instead of polishing dead projects.
+* **Cross-Scale Organising and Strategy:** Authoring clear **Compasses**, mapping relational power (**WHO'S R-ARSED**), coordinating temporary **Swarms** across departmental or municipal boundaries, steering **HI over AI** boundaries, and stress-testing long-horizon scenarios before irreversible bets are signed.
 
 ---
 
-## Learning Through Live Situations
+## Demonstrated Inside Live Situations
 
-Real capability rarely grows from passive slide decks or abstract case studies detached from daily work. **BUMPSKILLS™** anchors learning directly inside the real situations participants already face — whether in a family business, a public hospital, a municipal council, a university seminar, or a local community group.
+Real capability rarely sticks from passive lectures or fictional textbook cases. **BUMPSKILLS™** anchors practice inside the live situations participants already inhabit — a family business wrestling with repeat rework, a clinical team fixing patient handoffs, a local council resolving housing or drainage tension, or a university seminar auditing real economic breakdowns. Progression is demonstrated by observable **OOSAWID** improvements on real problems rather than multiple-choice exams.
 
 <div class="next-cta">
 <a class="next-btn next-btn-alt" href="https://www.bumpconductor.com" target="_blank" rel="noopener noreferrer">Explore BUMPSKILLS™ ↗</a>
 </div>
 
-Yet neither an online platform nor formal training is required to begin. Next, **[In Real Life (IRL)](./03-in-real-life.md)** shows how **BUMPS®** thinking works directly inside everyday thought, conversation, and lived experience.
+Yet neither an online platform nor formal capability tracks are required to begin. Next, **[In Real Life (IRL)](./03-in-real-life.md)** shows how **BUMPS®** thinking works directly inside everyday thought and live human conversation.
 
 > [!IMPORTANT] Key Points
-> - **BUMPSKILLS™** turns the **BUMPONOMICS®** operating system into practical, reusable human capabilities across sensemaking, problem qualification, **SPARRING**, and strategy.
-> - Every skill is anchored in real situations and designed to strengthen local autonomy rather than create permanent consultant dependency.
-> - Skills grow iteratively through lived cycles — usable offline, in teams, or paired with **[bumps.app](https://www.bumps.app)**.
+> - **BUMPSKILLS™** turns **BUMPONOMICS®** into demonstrated human capabilities across sensemaking, problem qualification, adaptive **SPARRING**, and cross-scale strategy.
+> - Every capability is tested against **Senge's** autonomy guardrail — strengthening independent local judgement rather than creating consultant dependency.
+> - Practice stays anchored in live household, enterprise, civic, or academic situations, usable offline or paired with **[bumps.app](https://www.bumps.app)**.
 
 <style scoped>
 .next-cta { display: flex; flex-wrap: wrap; gap: 12px; margin: 1.25rem 0 1.5rem; }

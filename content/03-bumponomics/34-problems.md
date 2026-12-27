@@ -62,5 +62,4 @@ Working directly with problems — independently of how we later visualise them 
 * <BumpsIcon name="problem" :size="16" /> **[4.4.5 Problem Complexity](./345-problem-complexity.md):** *The problem of treating tangled systems like simple fixes* — changing Place and Participants first, real-time Participatory Problem Interaction (over offline Modelling), and the three axes of complexity (`N`, `K`, and Perspective Divergence).
 * <BumpsIcon name="bumpscape" :size="16" /> **[4.4.6 Problem Dynamics](./346-problem-dynamics.md):** *The problem of unseen lock-in and sudden collapse* — coherence via **TRADE-OFFS**, magnetic attraction and repulsion, basins of attraction, negative and positive tipping points, and critical slowing down.
 
-> [!NOTE] Real-World Mini-Case — Placeholder (Problems)
-> **To be added:** One concrete business or public-sector case showing how **4Ds** qualification and multi-party **Proof-of-Problem** halted a vanity project — or surfaced an overlooked *Dysfunction* before it crossed into *Demise* — paired with an optional real **[bumps.app](https://www.bumps.app)** Problem screenshot.
+That begins by defining what a problem actually is in **[4.4.1 What's a Problem?](./10-what-a-problem-actually-is.md)**.

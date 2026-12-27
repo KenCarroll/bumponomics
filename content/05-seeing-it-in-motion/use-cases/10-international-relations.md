@@ -16,27 +16,37 @@ exit_tests:
 
 # <BumpsIcon name="environment" :size="28" /> 6.4.3 International Relations
 
-Between sovereign nations, there is no global central planner — only competing national interests, historical grievances, unequal power, and shared physical realities (climate stability, trade corridors, oceans, pandemics, financial contagion, and frontier AI risk) that respect no border.
-
-Traditional diplomacy often stalls in zero-sum ideological posturing or non-binding grand treaties that collapse the moment domestic politics shift.
+Between sovereign nations, there is no global central planner — only competing national interests, historical grievances, unequal power, and shared physical realities (climate stability, trade corridors, oceans, pandemics, financial contagion, and frontier AI risk) that respect no border. Traditional diplomacy routinely stalls between zero-sum ideological posturing and non-binding grand treaties that collapse whenever domestic politics shift.
 
 ---
 
-## How BUMPONOMICS® Shifts Cross-Border Coordination
+## Pragmatic Cross-Border Coordination Without Ideological Uniformity
 
-Even among strategic rivals, **BUMPS®** thinking offers a pragmatic, non-ideological mechanism for practical cooperation:
+Even among strategic rivals, **BUMPS®** thinking offers a practical, non-ideological mechanism for cross-border coordination. Philosopher **William James** (*"The Moral Equivalent of War"*, 1910) warned that war endures partly because it mobilises unity when no larger constructive struggle commands human energy.
 
-* <BumpsIcon name="problem" :size="16" /> **Superordinate Shared Problems (and the Antidote to War):** Philosopher **William James** (*"The Moral Equivalent of War"*, 1910) warned that war persists partly because it mobilises collective unity when no larger constructive struggle commands human energy. Drawing on **Muzafer Sherif's** research on superordinate goals (1961), anchoring diplomacy in corroborated **4D** cross-border breakdowns (supply-route security, fishery collapse, pandemic early warning, or AI safety) gives rival states shared survival work without demanding ideological alignment.
-* <BumpsIcon name="bumpscape" :size="16" /> **Modelling the 17 UN SDGs as a BUMPSCAPE™:** Today, the **United Nations Sustainable Development Goals** (UN General Assembly, 2015) are shown as 17 separate coloured tiles — inviting governments and firms to cherry-pick favourite tiles while hiding cross-goal collisions (such as SDG 8 growth straining SDG 13–15 ecosystems). Modelling the SDGs as one interconnected **BUMPSCAPE™** exposes real cross-goal **TRADE-OFFS**, **WHO'S R-ARSED** blockers, and decades of **Bumpstrata™** aid history at once.
-* <BumpsIcon name="perspective" :size="16" /> **DEBASE Without Artificial Consensus:** Explicitly separating *understanding* another state's historical experiences, security anxieties, and domestic constraints from *agreeing* with its worldview — reducing dangerous miscalculation.
-* <BumpsIcon name="sparring" :size="16" /> **Incremental, Verifiable SPARRING Agreements:** Replacing fragile all-or-nothing treaties with smaller, verifiable, multi-party commitments backed by transparent **TRADE-OFFS**, **The MAP Principle** (Chapter 4.3.5), and clear reciprocity (**Robert Axelrod**, 1984).
-* <BumpsIcon name="boundary" :size="16" /> **Neutralising Free-Rider States (Reciprocal Trade Clubs):** Any nation raising ecological or labour floors risks being undercut by defector states dumping unpriced harm into cheaper exports. Drawing on **William Nordhaus's** *Climate Clubs* (2015), **+GIVE**-aligned coalitions pair open cooperation with transparent **border TRADE-OFFS adjustments** — keeping fair market access open to partners who honour shared floors while removing the free-rider advantage of externalised **4D** harm.
+Building on **Muzafer Sherif's** research on superordinate goals (1961), anchoring diplomacy in corroborated **4D** cross-border breakdowns — fishery collapse, pandemic early warning, maritime shipping safety, or frontier AI testing — gives rival states shared survival work without demanding ideological alignment.
 
-> [!NOTE] Real-World Case — Placeholder (International Relations)
-> **To be added:** One concrete cross-border commons or multilateral treaty case illustrating how shared-problem framing and verifiable incremental moves unlocked cooperation where ideological negotiations stalled.
+That lens immediately sharpens how nations handle the **United Nations Sustainable Development Goals** (UN General Assembly, 2015). Today, the 17 SDGs appear as separate coloured tiles — inviting governments and firms to cherry-pick favourites while hiding cross-goal collisions (such as rapid industrial expansion under SDG 8 straining climate and biodiversity under SDGs 13–15). Modelling all 17 SDGs as one interconnected **BUMPSCAPE™** exposes cross-goal **TRADE-OFFS**, **WHO'S R-ARSED** blockers, and decades of **Bumpstrata™** history on a single map.
+
+Three operating disciplines turn that shared map into durable agreements:
+
+* **DEBASE Without Artificial Consensus:** Separating *understanding* another state's historical anxieties, resource vulnerabilities, and domestic constraints from *agreeing* with its ideology — lowering the risk of miscalculation.
+* **Verifiable Incremental SPARRING:** Replacing fragile all-or-nothing treaties with smaller, independently verifiable commitments backed by **The MAP Principle** (Chapter 4.3.5) and forgiving reciprocity (**Robert Axelrod**, 1984).
+* **Reciprocal Trade Clubs:** Because any nation raising ecological or labour floors risks being undercut by defector states dumping unpriced harm into cheaper exports, **+GIVE**-aligned coalitions draw on **William Nordhaus's** *Climate Clubs* (2015) — pairing open market access with transparent **border TRADE-OFFS adjustments** so free-riding loses its economic edge.
+
+---
+
+## Illustrative Scenario: Shared Fishery and River-Basin Stabilisation
+
+Consider three rival coastal nations sharing a rapidly depleting marine fishery where over-harvesting has crossed from *Disadvantage* into *Dysfunction* (`4×`), threatening coastal livelihoods in all three countries. Decades of grand diplomatic summits failed because every nation feared unilateral restraint would simply hand its catch to rival fleets.
+
+Reframing the basin as one shared **BUMPSCAPE™** shifts the negotiation out of ideological blame. Independent maritime telemetry corroborates stock decline across all three zones (**Proof-of-Situation**), while **DEBASE** surfaces each government's domestic political red line (coastal unemployment during election years).
+
+Instead of a twenty-year treaty, the three states launch a reversible twelve-month **SPARRING** pilot: satellite-verified seasonal no-take zones paired with a reciprocal port-access club that denies landing rights to unverified vessels. Because compliance is observable in near real time and cheating triggers immediate, proportionate port penalties (**Axelrod**, 1984; **Nordhaus**, 2015), biomass begins recovering without requiring any two capitals to agree on politics.
 
 To see how **BUMPONOMICS®** works inside one of society's most human, fragmented public institutions, **[6.4.4 Transforming a Health System](../05-transforming-a-health-system.md)** walks through care across GPs, hospitals, social services, emergency services, and unpaid family carers.
 
 > [!IMPORTANT] Key Points
-> - **BUMPS®** thinking enables pragmatic cross-border coordination around concrete, corroborated shared problems without requiring ideological agreement.
-> - Combining **DEBASE**, transparent **TRADE-OFFS**, and verifiable incremental **SPARRING** moves reduces zero-sum deadlock between competing states.
+> - **BUMPS®** thinking unlocks cross-border coordination around corroborated superordinate **4D** problems (**James**, 1910; **Sherif**, 1961) without requiring ideological uniformity.
+> - Modelling the **17 UN SDGs** as one interconnected **BUMPSCAPE™** exposes cross-goal **TRADE-OFFS** that separate coloured tiles conceal.
+> - Pairing **DEBASE**, verifiable incremental **SPARRING** (**Axelrod**, 1984), and reciprocal border **TRADE-OFFS** clubs (**Nordhaus**, 2015) neutralises free-rider defection.

@@ -77,4 +77,4 @@ Yet no system ever exists in a vacuum — every element inside a bounded system 
 > [!IMPORTANT] Key Points
 > - Standalone products and solutions layer over time into nested **holons** (**Koestler**, 1967) and independently managed **Systems-of-Systems** (**Maier**, 1998), helping tame our environment and reduce uncertainty.
 > - Layered systems make **emergence** (**Anderson**, 1972), **feedback loops** (**Meadows**, 2008), and **tight coupling** (**Perrow**, 1984) visible — yet inanimate systems have no biological agency to evolve on their own, while AI now adds unfamiliar emergent behaviours without living stakes.
-> - Next, **Chapter 2.2.5** examines how **domain sciences**, **systems engineering**, and **systems thinking** built much of our technosphere — and where starting with *"the system"* hits its limit.
+> - Next, **Chapter 2.2.6** examines the **Networks** underneath — showing why no bounded system sits in a vacuum, and how biological, technical, and human webs transmit shocks across boundaries.

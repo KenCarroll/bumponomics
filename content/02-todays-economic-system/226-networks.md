@@ -9,7 +9,7 @@ introduces:
   - "strength of weak ties (Granovetter)"
   - "scale-free hubs and cascading failure (Barabási)"
 out_of_scope:
-  - "History of network science, complexity science, and networks thinking methodologies (Chapter 3.2.3)"
+  - "History of network science, complexity science, and networks thinking methodologies (Chapter 3.2.6.2)"
   - "Evolutionary growth limits and overshoot curves (Chapter 2.2.7)"
   - "Specific emergent market pathologies (Chapter 2.2.8)"
   - "Part IV framework vocabulary or formal living-network architecture (Chapter 4.7.1)"

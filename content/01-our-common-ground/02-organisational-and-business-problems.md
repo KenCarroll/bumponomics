@@ -18,38 +18,44 @@ exit_tests:
 
 # 1.2 Organisations (Meso)
 
-Step one layer up from personal life into the organisations that produce goods, deliver services, and run public infrastructure — family businesses, growing enterprises, multinational corporations, hospitals, schools, charities, and municipal councils.
+From the outside, almost every organisation looks orderly. It has a logo, a budget, an organogram, and a neat list of job titles. Step inside on a busy Tuesday morning, whether in a family business, a multinational corporation, a hospital, a school, or a town council, and you find a very different world.
 
-From the outside, an organisation looks like a tidy structure of departments, budgets, and job titles. Inside, almost every leader and frontline worker recognises a very different daily reality.
+Most leaders and frontline staff spend half their week fighting the same recurring fires. Costs rise, margins tighten, and winning or keeping customers takes harder work every quarter. Cut costs too fast to protect this year's budget, and quality slips or a reliable supplier walks away twelve months later.
+
+At the exact same time, the ground outside keeps shifting. Supply chains snap unexpectedly, compliance paperwork multiplies, and new software and AI tools rewrite workflows faster than existing systems were built to absorb.
+
+Inside the building, the strain lands directly on people. Good staff are hard to find and harder to keep. When separate departments chase separate targets, handoffs break down, rework piles up, and chronic workplace stress (formally recognised as burnout by the World Health Organization in ICD-11, 2019) pushes experienced people out the door.
 
 <figure class="editorial-figure">
   <img src="/images/meso-organisation-landscape.jpg" alt="Editorial illustration titled Organisations & Businesses showing interconnected mountain ridges labelled Cash Flow & Costs, Regulation & Compliance, Supply Chain, Customer Churn, Tech & AI Disruption, Hiring & Retention, Delays & Rework, and Burnout." loading="lazy" />
-  <figcaption>Organisations and businesses: every enterprise, public body, and charity navigates an interconnected terrain of cash flow, customers, supply chains, compliance, tech shifts, hiring, rework, and burnout.</figcaption>
+  <figcaption>Organisations and businesses: every enterprise, public body, and charity navigates an interconnected landscape of cash flow, customers, supply chains, compliance, tech shifts, hiring, rework, and burnout.</figcaption>
 </figure>
 
 ---
 
-## The Pressures Every Organisation Recognises
+## Why the Same Fires Keep Coming Back
 
-Whether an organisation chases profit or manages a public budget, leaders and frontline teams face the same interlocking pressures every week:
+None of these pressures are new. Almost every competent manager knows they exist. So why do they keep returning year after year?
 
-* **Cash Flow, Rising Costs, and Customer Churn:** Higher input costs, tighter margins, and tougher competition squeeze every budget. Winning and keeping customers takes more effort, while short-term cost cuts often erode quality or supplier reliability a year later.
-* **Supply Chains, Compliance, and Tech Disruption:** Fragile supply chains, growing regulatory demands, and rapid software and AI shifts keep moving the goalposts — forcing organisations to adapt faster than their systems were built to handle.
-* **Hiring, Delays, and Burnout:** Finding and keeping skilled people is a constant battle. When departments optimise separate targets, handoffs fail, rework piles up, and chronic workplace stress — formally recognised by the World Health Organization (ICD-11, 2019) — drains experienced staff out the door.
+Part of the answer sits buried in old fixes. Every time an organisation hits a crisis, it bolts on a new reporting form, a software tool, or an approval committee. The crisis passes. The bolted-on layer stays forever, eating payroll and attention long after anyone remembers why it was created.
+
+Organisational researcher **John Seddon** (*Freedom from Command and Control*, 2003) gave a sharp name to what happens next: **failure demand**. When targets are designed around internal efficiency rather than real outcomes, organisations flood themselves with repeat phone calls, error-chasing, and rework caused purely by failing to get things right for the customer or citizen the first time.
+
+Making matters worse is **sensory distance**. The nurse on the ward, the engineer on the line, and the clerk answering support calls see breakdowns weeks or months before anyone else. By the time those signals travel up four layers of management, leadership dashboards show smoothed averages. Everything looks green until churn, defects, or budget overruns suddenly spike.
+
+In too many workplaces, speaking plainly about a deep structural flaw also carries real career risk. People learn fast. They soften real problems into polite *"challenges"*, keep their heads down in meetings, and patch visible symptoms just enough to survive the next reporting cycle.
 
 ---
 
-## Why Those Pressures Keep Returning
+## How Organisational Strain Spills Back Into Home Life
 
-Beneath those daily fires sits a quieter structural problem. Processes, software tools, and reporting layers added to fix an earlier crisis stay bolted on permanently, eating payroll and attention long after the original issue passed.
+What happens inside businesses and public bodies never stays inside their walls. When a retailer switches to last-minute algorithmic shift scheduling, or a utility replaces local support staff with rigid automated phone trees, the internal spreadsheet records a tidy payroll saving.
 
-Compounding that drag is **sensory distance**: people closest to customers, patients, suppliers, and operations see breakdowns first, while leadership dashboards show smoothed averages until churn, defects, or budget crises suddenly spike.
+The real cost did not vanish. It simply moved onto the kitchen table, landing as disrupted childcare for workers and lost evenings for customers.
 
-In many enterprises, naming a deep structural problem openly carries career risk. People learn to soften problems into polite *"challenges"*, stay quiet in meetings, or patch visible symptoms just enough to survive the next reporting cycle.
-
-Those organisational pressures do not exist in a vacuum either. Just as households absorb fallout from businesses and public bodies, organisations themselves operate inside much larger societal and planetary currents — explored next in **[1.3 One Planet (Macro)](./03-societal-and-planetary-problems.md)**.
+Organisations themselves sit inside an even larger container. Just as households absorb fallout from employers and public services, every business and institution operates inside sweeping societal and planetary currents. We zoom out to that widest scale next in **[1.3 One Planet (Macro)](./03-societal-and-planetary-problems.md)**.
 
 > [!IMPORTANT] Key Points
-> - Businesses, public services, and charities all navigate the same interlocking operational terrain: cash flow and rising costs, customer churn, supply chains, compliance, tech disruption, hiring, rework, and burnout.
-> - Yesterday's quick fixes often harden into permanent drag, while sensory distance between leadership dashboards and frontline reality hides costly breakdowns until they erupt.
-> - Organisational problems are tightly coupled to both the households inside them (Micro) and the wider societal and ecological environment around them (Macro).
+> - Businesses, public services, and charities face the same interlocking pressures: cash flow and churn, supply chains and tech disruption, hiring, rework, and burnout (WHO ICD-11, 2019).
+> - Yesterday's bolted-on fixes harden into permanent drag and **failure demand** (**Seddon**, 2003), while **sensory distance** and career risk hide frontline breakdowns from leadership.
+> - Organisational shortcuts rarely eliminate costs; they shift them straight back onto households (Micro) and wider society (Macro).

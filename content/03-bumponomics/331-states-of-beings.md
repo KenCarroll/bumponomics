@@ -31,6 +31,10 @@ Stepping from Places to Participants brings our next design choice. Conventional
   <figcaption><strong>States-of-Beings Across a Lifecycle:</strong> living beings move through shifting phases of dependence, capability, ageing, and renewal — never the flat, unchanging "worker / consumer" assumed by narrow economic models.</figcaption>
 </figure>
 
+Notice why this matters economically. Textbook models treat a person as a static, self-sufficient adult earning and spending across an unchanging line — erasing infancy, illness, disability, unpaid caregiving, and frail old age from the core ledger.
+
+Echoing **Amartya Sen** (1999) and **Martha Nussbaum's** (*Creating Capabilities*, 2011) *Capabilities Approach*, **States-of-Beings** track real living capability across every phase of life rather than abstract utility or GDP per capita. Organisations, too, hold observable States-of-Beings — solvency, trust, staff morale, and operational resilience — yet only as derivative vehicles serving the living people and ecosystems inside and around them.
+
 ---
 
 ## Biological Needs and Finite Lifecycles

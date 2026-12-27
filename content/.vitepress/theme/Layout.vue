@@ -246,8 +246,23 @@ function hasActiveChild(items) {
                        <li v-if="item.link">
                          <a :href="item.link" :class="{ 'is-active': isActive(item.link) }" @click="toggleDrawer" class="drawer-overview-link">Overview</a>
                        </li>
-                       <li v-for="subitem in item.items" :key="subitem.link">
-                         <a :href="subitem.link" :class="{ 'is-active': isActive(subitem.link) }" @click="toggleDrawer">{{ subitem.text }}</a>
+                       <li v-for="subitem in item.items" :key="subitem.text || subitem.link">
+                         <template v-if="subitem.items && subitem.items.length">
+                           <details class="nested-details" :open="hasActiveChild(subitem.items) || isActive(subitem.link)">
+                             <summary class="nested-summary" :class="{ 'has-active-child': hasActiveChild(subitem.items) }">
+                               <span class="nested-title">{{ subitem.text }}</span>
+                             </summary>
+                             <ul class="nested-ul">
+                               <li v-if="subitem.link">
+                                 <a :href="subitem.link" :class="{ 'is-active': isActive(subitem.link) }" @click="toggleDrawer" class="drawer-overview-link">Overview</a>
+                               </li>
+                               <li v-for="leaf in subitem.items" :key="leaf.link">
+                                 <a :href="leaf.link" :class="{ 'is-active': isActive(leaf.link) }" @click="toggleDrawer">{{ leaf.text }}</a>
+                               </li>
+                             </ul>
+                           </details>
+                         </template>
+                         <a v-else :href="subitem.link" :class="{ 'is-active': isActive(subitem.link) }" @click="toggleDrawer">{{ subitem.text }}</a>
                        </li>
                      </ul>
                    </details>
@@ -776,7 +791,7 @@ details[open] > .drawer-main-summary::before {
   transition: transform 0.2s;
   color: var(--vp-c-text-3);
 }
-details[open] .nested-summary::before {
+details[open] > .nested-summary::before {
   transform: rotate(90deg);
 }
 .nested-ul {

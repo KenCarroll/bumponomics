@@ -20,33 +20,35 @@ Once an enterprise scales across thousands of employees, business units, and geo
 
 ---
 
-## How BUMPONOMICS® Shifts Enterprise Performance
+## Closing Sensory Distance and Draining Artificial Problem Moats
 
-At corporate scale, **BUMPS®** thinking restores live sensing and cuts structural drag without imposing another rigid reorganisation:
+At corporate scale, **BUMPS®** thinking restores live sensing without imposing another disruptive top-down reorganisation. Mapping the enterprise as a living **BUMPSCAPE™** paired with a **Bumpstrata™** audit exposes where yesterday's bolted-on software, compliance committees, and legacy reporting layers drain payroll while hiding real **4D** *Dysfunction*.
 
-* <BumpsIcon name="bumpscape" :size="16" /> **Enterprise BUMPSCAPES™ and Bumpstrata™ Audits:** Mapping the corporation as a living constellation of corroborated problems — exposing where yesterday's bolted-on software, compliance committees, and legacy reporting layers drain payroll while hiding real **4D** *Dysfunction*.
-* <BumpsIcon name="power" :size="16" /> **Reading Internal Power (WHO'S R-ARSED) and Opening Problem Moats:** Inside corporate hierarchies, power often resides with whoever controls access to problems by role and job title — discouraging affected employees from contributing even when they hold vital insight. While preserving legitimate legal, safety, IP, and fiduciary sign-offs, draining artificial **Problem Moats** (Chapter 4.6.1) lets an enterprise run an **internal Marketplace of Problems** (Chapter 5.2.3) anchored to corroborated **4D** baselines — stopping teams from cherry-picking easy wins while letting people organise fluidly around real breakdowns.
-* <BumpsIcon name="collaborate" :size="16" /> **Bounded Problem Swarms:** Letting cross-functional swarms converge around verified enterprise bottlenecks under a clear executive **Compass**, run falsifiable **SPARRING** pilots with honest multi-party **TRADE-OFFS**, and disperse cleanly at *negligible gains*.
+Inside traditional hierarchies, informal power often sits with whoever controls access to problems by role and job title — discouraging affected employees from contributing even when they hold vital local insight.
+
+While preserving legitimate legal, safety, IP, and fiduciary sign-offs, draining artificial **Problem Moats** (Chapter 4.6.1) lets an enterprise run an **internal Marketplace of Problems** (Chapter 5.2.3) anchored to corroborated **4D** baselines. Cross-functional **Swarms** converge around verified bottlenecks under a clear executive **Compass**, run falsifiable **SPARRING** pilots with honest multi-party **TRADE-OFFS**, and disperse cleanly at *negligible gains*.
+
+Consider a 4,000-person European logistics and manufacturing group suffering rising customer churn despite three consecutive ERP upgrades. A **Bumpstrata™** audit slices across five years of legacy fixes and uncovers the hidden culprit: four overlapping approval rules bolted on after a 2019 billing error.
+
+Those obsolete rules now force frontline account managers to spend twelve hours a week re-keying identical order amendments across two systems. Naming that **Failure Demand** (**John Seddon**, 2003) on one shared enterprise **BUMPSCAPE™** lets finance, IT, and operations retire three obsolete rules inside six weeks — recovering thousands of productive hours without buying a single new software licence.
 
 ---
 
-## Resilience, Agility, and Corporate Ways of Working
+## Continuous Transformation, Resilience, and Meaningful Work
 
-Organising around live problems rather than static org charts changes three core enterprise capabilities simultaneously:
+Organising around live problems rather than static org charts reshapes core corporate capability across four dimensions:
 
-* **Resilience by Nature:** **BUMPS®**-based organisations are resilient by design — not through thick disaster binders, but because their resilience tracks their live capacity to transform whatever problems impact their **States-of-Beings**. That capability rests directly on absorbing environmental variety (**W. Ross Ashby's** *Law of Requisite Variety*, 1956) and scaling fluidly with external partners as shocks evolve.
-* **Maximum Agility:** Because problem-bound organisations are not trapped defending legacy departments or sunk-cost products, they retain the maximum agility possible — staying structurally open to manoeuvring across **Micro, Meso, and Macro** scales, both internally and externally, as conditions and **States-of-Beings** shift.
-* **Corporate Ways of Working:** Inside enterprise operations, **DEBASE** and **SPARRING** translate naturally into practical corporate ways of working — replacing slide-deck theatre and endless reorganisations with corroborated **4D** intake, transparent **TRADE-OFFS**, small falsifiable experiments, and clean handoffs at *negligible gains*.
-* **Continuous Transformation Over Big-Bang Programmes:** Conventional corporate *"Transformation Programmes"* are expensive, stressful, disruptive, and notorious for missing intended outcomes (**John P. Kotter**, *Leading Change*, 1996). A **BUMPS®**-based enterprise makes one initial shift into a problem-transforming organisation and then operates in **Continuous Transformation** — priming every role to adapt openly as conditions shift, so everyone knows the game and there is no hiding behind frozen job descriptions.
-* **Beyond Lean (*Kaizen* and Failure Demand):** **Lean** thinking (**Taiichi Ohno**, 1978; Eng. trans. 1988) and **John Seddon's** Lean Systems work (*Freedom from Command and Control*, 2003) proved the power of frontline visibility and exposing **Failure Demand** — workload generated solely by failing to solve a customer's or citizen's problem the first time. **BUMPONOMICS®** carries that discipline beyond internal efficiency, exposing **Failure Demand** as the empirical footprint of **Revolve** loops and **Bumpstrata™** waste across wider **BUMPSCAPES™**.
-* **Meaningful, Consequential Work Over "Bullshit Jobs":** Inside a **BUMPS®**-based enterprise, both the organisation and every role inside it connect transparently to transforming **UnTransformed Meaningful Problems** (the **4D Consequence Test**, Chapter 4.3.4). Without real problems, enterprises accumulate what **David Graeber** (*Bullshit Jobs*, 2018) diagnosed as pointless administrative busywork; with shared visibility, work becomes genuinely consequential and nobody has to waste energy justifying their role through status theatre.
+First, **resilience becomes structural rather than bureaucratic.** **BUMPS®**-based enterprises do not rely on thick disaster binders; their resilience tracks their live capacity to absorb environmental variety (**W. Ross Ashby's** *Law of Requisite Variety*, 1956) and reconfigure rapidly across **Micro, Meso, and Macro** scales as conditions shift.
 
-> [!NOTE] Real-World Case — Placeholder (Corporations)
-> **To be added:** One concrete large-enterprise case study (with optional **[bumps.app](https://www.bumps.app)** screenshots) showing how closing boardroom-to-frontline sensory distance dissolved a costly multi-department bottleneck.
+Second, **Continuous Transformation replaces traumatic big-bang restructures.** Conventional corporate *"Transformation Programmes"* are expensive, stressful, and notorious for missing intended outcomes (**John P. Kotter**, *Leading Change*, 1996). A problem-transforming enterprise makes one foundational shift and then adapts continuously — so every role stays aligned with live breakdowns rather than hiding behind frozen job descriptions.
+
+Third, **Lean extends across external boundaries.** Building on **Taiichi Ohno** (1978; Eng. trans. 1988) and **John Seddon** (2003), **BUMPONOMICS®** treats **Failure Demand** as the empirical footprint of **Revolve** loops and **Bumpstrata™** waste — carrying frontline visibility beyond internal efficiency into external customer, supplier, and ecological **TRADE-OFFS**.
+
+Fourth, **meaningful work crowds out administrative busywork.** Anchoring every role to corroborated **UnTransformed Meaningful Problems** (the **4D Consequence Test**, Chapter 4.3.4) strips away what anthropologist **David Graeber** (*Bullshit Jobs*, 2018) diagnosed as pointless internal status theatre — freeing talented staff to work on breakdowns that actually matter.
 
 Many of a corporation's hardest breakdowns, however, sit outside its own walls — spanning entire value chains in **[6.3.4 Industries and Sectors](./07-industries-and-sectors.md)**.
 
 > [!IMPORTANT] Key Points
-> - Corporations suffer from sensory distance and accumulated **Bumpstrata™**; corroborated **BUMPSCAPES™** expose real frontline *Dysfunction* before churn or crises spike.
+> - Corporations suffer from sensory distance and accumulated **Bumpstrata™**; corroborated **BUMPSCAPES™** expose frontline **Failure Demand** (**Seddon**, 2003) before churn or crises spike.
 > - Draining artificial role-based **Problem Moats** — while keeping legitimate legal and fiduciary boundaries intact — unlocks an **internal Marketplace of Problems** and temporary **Swarms**.
-> - Problem-based enterprises replace traumatic big-bang restructures with **Continuous Transformation**, achieving **resilience by nature** (**Ashby**, 1956), **Micro/Meso/Macro agility**, and **Lean**-style frontline adaptation extended across external **TRADE-OFFS**.
+> - Problem-based enterprises replace traumatic big-bang restructures (**Kotter**, 1996) with **Continuous Transformation**, structural resilience (**Ashby**, 1956), and consequential work (**Graeber**, 2018).

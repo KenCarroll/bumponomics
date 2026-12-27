@@ -13,17 +13,13 @@ When a problem stays inside one household or a small team, a shared conversation
 
 ---
 
-## Detecting Trends, Patterns, Situations, and Problems
+## How a Problem Transformation Network Differs From Conventional Tools
 
-In noisy modern economies, early warning signs are usually scattered across emails, support tickets, town-hall notes, and private frustrations. **[bumps.app](https://www.bumps.app)** turns those scattered signals into a living sensing-and-action environment:
+Most digital platforms organise people around one of three dead ends: social media feeds optimised for engagement and outrage, whiteboards that capture workshops nobody revisits a month later, or project-ticket trackers that assume someone upstream has already verified what the real problem is.
 
-* <BumpsIcon name="trend" :size="16" /> **Detecting Emerging Trends and Patterns:** As participants share observations, documents, and lived friction across a Space, quarantined analytical AI helps cluster recurring themes and surface hidden cross-boundary patterns — raising the **signal-to-noise ratio** before isolated irritants harden into systemic crises.
-* <BumpsIcon name="situation" :size="16" /> **Mapping Living Situations and Parts:** Rather than isolating symptoms, participants link **Trends**, sudden **Events**, and concrete **Parts** (rules, tools, contracts, infrastructure, or ecosystems) inside bounded **Spaces** so everyone can see the wider context.
-* <BumpsIcon name="fourds" :size="16" /> **Qualifying Real Problems (4Ds and Proof-of-Problem):** Multi-party corroboration across the **4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*) separates genuine escalating breakdowns from unilateral lobbying or manufactured urgency.
-* <BumpsIcon name="sparring" :size="16" /> **Visual BUMPSCAPES™, SPARRING, and Bumpstrata™ Memory:** Connected problems render as place- or domain-scoped **BUMPSCAPES™** where temporary **Swarms** run falsifiable **SPARRING** cycles, weigh multi-party **TRADE-OFFS**, and preserve **Bumpstrata™** history so lessons outlive staff turnover — while keeping all boundary judgements and attestations strictly human.
+**[bumps.app](https://www.bumps.app)** flips that architecture by making the **corroborated problem** — not a task list or a popularity feed — the durable unit of memory. As participants share observations, documents, and lived strain inside a bounded **Space**, quarantined analytical AI helps cluster recurring **Trends** and patterns across departments or neighbourhoods, raising the **signal-to-noise ratio** before isolated irritants harden into systemic crises.
 
-> [!NOTE] Live App Visuals — Ready for `bumps.app` Screenshots
-> Real screenshots from **[the BUMPS® Platform](https://www.bumps.app)** — showing Spaces, Trend and Pattern detection, living Situations, corroborated Problems, and interactive **BUMPSCAPES™** — will be embedded directly in this chapter as authentic visual walkthroughs.
+Participants link those currents to concrete **Parts** (rules, tools, contracts, infrastructure, or ecosystems) and qualify severity through multi-party **Proof-of-Problem** across the **4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*). Connected breakdowns render as interactive **BUMPSCAPES™** where temporary **Swarms** run falsifiable **SPARRING** cycles, log multi-party **TRADE-OFFS**, and retain **Bumpstrata™** memory across staff turnover — while keeping all boundary judgements, values, and final attestations strictly human.
 
 ---
 

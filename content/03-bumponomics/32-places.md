@@ -51,5 +51,4 @@ Trying to transform real problems inside complex places immediately triggers thr
 * <BumpsIcon name="holon" :size="16" /> **[4.2.2 Local to Global](./03-holons-and-nested-scales.md):** *The problem of acting at the wrong size* — matching the Space to the problem, using the same plain rules at every zoom level, and passing signals up instead of blueprints down.
 * <BumpsIcon name="environment" :size="16" /> **[4.2.3 The Technosphere](./04-the-technosphere.md):** *The problem of non-biological clutter crowding out living variety* — answered by distinguishing artificial proliferation from living, self-adapting variety across our Geosphere and Spaces.
 
-> [!NOTE] Real-World Mini-Case — Placeholder (Places)
-> **To be added:** One concrete place-based case study (e.g., a town, watershed, or regional supply corridor) showing how drawing the right **Space** and acting at the right scale dissolved a recurring cross-boundary breakdown — paired with an optional real **[bumps.app](https://www.bumps.app)** Space screenshot.
+We begin on the ground inside a real place with **[4.2.1 Situations](./02-spaces-situations-and-parts.md)**.

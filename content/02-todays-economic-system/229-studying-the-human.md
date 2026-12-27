@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "3.2.5 Studying the Human"
+title: "3.2.1.1 Studying the Human"
 status: active
 objective: "Map how philosophy, psychology, sociology, anthropology, and human ecology study human behaviour across Micro, Meso, and Macro scales, and show why fragmented human sciences still need a shared real-world anchor."
 introduces:
@@ -9,24 +9,24 @@ introduces:
   - "human ecology and nested contexts (Hawley, Bronfenbrenner)"
   - "WEIRD sampling bias (Henrich, Heine, and Norenzayan)"
 out_of_scope:
-  - "Human conflict, emotional triggers, and conflict transformation (Chapter 3.2.6)"
-  - "Problem-transformation as the decisive strategic anchor (Chapter 3.3.3)"
-  - "Nine fractal guiding principles of a Viable Economic Model (Chapter 3.3.4)"
+  - "Human conflict, emotional triggers, and conflict transformation (Chapter 3.2.1.2)"
+  - "Problem-transformation as the decisive strategic anchor (Chapter 3.3.5)"
+  - "Nine fractal guiding principles of a Viable Economic Model (Chapter 3.3.6)"
   - "Part IV framework vocabulary or formal participant mechanics"
 exit_tests:
   - "Contrasts philosophy (including phenomenology), psychology, sociology, and anthropology and human ecology across their core lens and what each resists reducing humans to"
   - "Cites Aristotle, Smith (1759), Wundt (1879), Husserl (1936), Durkheim (1895), Boas, Hawley (1950), Bronfenbrenner (1979), and Henrich, Heine, and Norenzayan (2010)"
-  - "Explains why fragmented human studies lead next into human conflict (Chapter 3.2.6) and our strategic choices in Section 3.3"
+  - "Explains why fragmented human studies lead next into human conflict (Chapter 3.2.1.2) and our strategic choices in Section 3.3"
 ---
 
-<BumpsIcon name="direction" eyebrow="Part III · 3.2 Situational Analysis" />
+<BumpsIcon name="social" eyebrow="Part III · 3.2.1 Who" />
 
-# <BumpsIcon name="direction" :size="28" /> 3.2.5 Studying the Human
+# <BumpsIcon name="social" :size="28" /> 3.2.1.1 Studying the Human
 
 > *"The proper study of mankind is man."*
 > — **Alexander Pope**, *An Essay on Man*, Epistle II (1733)
 
-Chapters 3.2.2 to 3.2.4 examined **How** humanity has studied whole systems, open networks, and feedback steering. Now we turn to the **Who** at the centre of every economy: human beings — people who feel, remember, worry, cooperate, resist, and build meaning together.
+Chapter 3.2.1 placed living human beings at the centre of our **Situational Analysis**: people across Micro, Meso, and Macro life who feel, remember, worry, cooperate, resist, and build meaning together.
 
 Before choosing our common strategic means, one question deserves a direct look: **how have humans actually studied themselves?** Long before modern laboratories, philosophy asked what a good life and a fair society mean — and over the past century and a half, psychology, sociology, anthropology, and human ecology branched out to study mind, society, and culture empirically. Together they reveal far more than textbook economics ever captured, yet they also split into separate silos.
 
@@ -54,7 +54,7 @@ Notice how cleanly these lenses mirror everyday reality. **Philosophy** holds th
 
 ## The Quiet Split Between Lab and Life
 
-As these fields matured, they ran into the exact same split between reductionism and holism that confronted systems thinking (Chapter 3.2.2). Controlled laboratory experiments uncovered genuine truths about memory, habit, stress, and cognitive bias. Yet isolating individuals inside a lab strips away the culture, history, and social ties that shape how people actually live.
+As these fields matured, they ran into the exact same split between reductionism and holism that confronts systems thinking (Chapter 3.2.6.1). Controlled laboratory experiments uncovered genuine truths about memory, habit, stress, and cognitive bias. Yet isolating individuals inside a lab strips away the culture, history, and social ties that shape how people actually live.
 
 In 2010, anthropologists and psychologists **Joseph Henrich, Steven Heine, and Ara Norenzayan** (*Behavioral and Brain Sciences*) exposed how deep that blind spot ran. Mainstream behavioural science had routinely drawn universal claims about *"human nature"* from **WEIRD** samples — **W**estern, **E**ducated, **I**ndustrialised, **R**ich, and **D**emocratic university students. Across perception, fairness, and cooperation, those samples turned out to be statistical outliers rather than humanity's baseline.
 
@@ -70,9 +70,9 @@ Each of these disciplines sees something vital and irreplaceable about human lif
 
 Yet in practice, universities, clinics, ministries, and corporations still keep them locked in separate rooms. Philosophers debate ethics in seminar rooms, psychologists study burnout in individuals, sociologists trace institutional pressure, and anthropologists document cultural shifts — rarely sharing one common ground where their insight turns into coordinated action.
 
-Studying ourselves with honesty also surfaces one unmistakable human reality before we choose a shared anchor: **living people collide, get triggered, and escalate.** Understanding how everyday disagreements spiral — and how conflict can be transformed constructively — brings us to **[3.2.6 Human Conflict](./230-human-conflict.md)**.
+Studying ourselves with honesty also surfaces one unmistakable human reality before we choose a shared anchor: **living people collide, get triggered, and escalate.** Understanding how everyday disagreements spiral — and how conflict can be transformed constructively — brings us to **[3.2.1.2 Human Conflict](./230-human-conflict.md)**.
 
 > [!IMPORTANT] Key Points
 > - Humanity has studied itself across four complementary lenses: **Philosophy** (ethics, purpose, and lived experience), **Psychology** (mind and behaviour), **Sociology** (institutions and norms), and **Anthropology and Human Ecology** (holistic culture, history, and nested ecosystems).
 > - Although economics began inside moral philosophy (**Adam Smith**, 1759), isolating individuals from values, culture, and context created deep blind spots — exposed by **Husserl** (1936) and **Henrich, Heine, and Norenzayan's** (2010) **WEIRD** sampling audit.
-> - Fragmented human studies lead directly into how people collide and escalate (**Chapter 3.2.6**) before moving into Strategic Synthesis (**Section 3.3**).
+> - Fragmented human studies lead directly into how people collide and escalate (**Chapter 3.2.1.2**) before moving through the rest of Situational Analysis (**3.2.2**–**3.2.6**).

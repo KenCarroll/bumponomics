@@ -1,29 +1,29 @@
 ---
 layout: doc
-title: "3.3.1 Uncertainty and Consequences"
+title: "3.3.4 When — Uncertainty and Consequences"
 status: active
-objective: "Establish three plain-English disciplines for moving through shifting terrain: reading multiple horizons, accounting for real costs, and coordinating independent cohorts."
+objective: "Establish plain-English disciplines for navigating timing, shifting horizons, and real costs across scales and generations without freezing into single-line forecasts."
 introduces:
   - "Three Horizons Navigation"
   - "Cross-Scale and Intergenerational Cost Collisions"
-  - "Minimum Specification Coordination"
 out_of_scope:
-  - "Comparing competing strategic directions for society (handled in Chapter 3.3.2)."
+  - "Comparing competing strategic directions for society (handled in Chapter 3.3.3)."
+  - "Coordinating independent cohorts via minimum specification (handled in Chapter 3.3.1)."
   - "Introducing Part IV framework vocabulary or quantitative pricing formulas."
 exit_tests:
   - "Pairs Wack's (1985) scenario thinking with Sharpe's (2013) Three Horizons (H1, H2, H3) to explain why single-line forecasts fail."
   - "Distinguishes cross-scale collisions, intergenerational costs (Stern, 2006), and unseen opportunity costs (Bastiat, 1850)."
-  - "Explains how independent cohorts coordinate without central micromanagement through Chapman's (2002) minimum specification and Reynolds's (1987) local rules."
+  - "Shows how reversible, horizon-aware moves keep independent cohorts coherent before anchoring on shared problems in Chapter 3.3.5."
 ---
 
-<BumpsIcon name="direction" eyebrow="Part III · 3.3 Strategic Synthesis" />
+<BumpsIcon name="time" eyebrow="Part III · 3.3 Strategic Synthesis" />
 
-# <BumpsIcon name="direction" :size="28" /> 3.3.1 Uncertainty and Consequences
+# <BumpsIcon name="time" :size="28" /> 3.3.4 When — Uncertainty and Consequences
 
 > *"Scenarios deal with two worlds: the world of facts and the world of perceptions. They explore for facts but they aim at perceptions inside the heads of decision makers."*
 > — **Pierre Wack**, *"Scenarios: Shooting the Rapids"*, *Harvard Business Review* (1985)
 
-Moving from **Situational Analysis (`3.2`)** into **Strategic Synthesis (`3.3`)** means transforming our diagnostic **5Ws and How** into live choices — starting with **When** (reading shifting horizons), **What** (facing real costs honestly), and **How** (coordinating independent people without central command). Between **Now** and any distant **Future**, technologies break open, demographics shift, climate shocks arrive, and people's own priorities evolve.
+Having clarified **Who** moves (`3.3.1`), **Why** we move (`3.3.2`), and **Where** we head (`3.3.3`), **Strategic Synthesis** turns next to **When** — reading shifting horizons honestly and facing real consequences across scale and time. Between **Now** and any distant **Future**, technologies break open, demographics shift, climate shocks arrive, and people's own priorities evolve.
 
 That is why our strategy map in Chapter 3.1 never draws a straight ruler line.
 
@@ -57,21 +57,9 @@ Three structural cost collisions show up repeatedly whenever strategy scales bey
 
 Honest strategy puts these competing costs on the table *before* irreversible bets are signed — and favours smaller, reversible steps wherever uncertainty runs high.
 
----
-
-## Coordinating Independent Cohorts Without Central Control
-
-Finally, how do thousands — or millions — of independent households, businesses, and local communities make big strategic manoeuvres together without a central commander dictating every step?
-
-Rigid top-down blueprints fail because no centre can see local reality clearly (**James C. Scott**, *Seeing Like a State*, 1998). Yet pure chaos without shared alignment wastes energy in endless collisions.
-
-Systems thinker **Jake Chapman** (*System Failure*, 2002) described the workable middle ground as a **minimum specification**: agree on a clear general heading, explicit red lines, and honest end-user feedback — without micromanaging *how* each local group gets there.
-
-Just as **Craig Reynolds's** *Boids* simulation (1987) showed birds flying in coherent flocks through simple local rules, and **James P. Carse** (*Finite and Infinite Games*, 1986) showed how long-term players keep the game alive for everyone, independent cohorts stay coherent through clear boundaries, honest feedback, and mutual accountability.
-
-That brings us directly to the central strategic question of Part III: **if millions of independent actors hold different values, climates, and priorities, should we even try to push everyone towards one single destination?** That opens **[3.3.2 Many Directions, Common Means](./32-many-directions-common-means.md)**.
+That brings us directly to the decisive **What** of Part III: **what shared, real-world anchor can bring all of our Situational Analysis lenses (`3.2`) and these strategic choices into motion together?** That opens **[3.3.5 What — Problem-Solving Problem Solving](./24-problem-solving-problem-solving.md)**.
 
 > [!IMPORTANT] Key Points
 > - **Navigate Horizons, Not Single Forecasts:** Scenario thinking (**Wack**, 1985) and **Three Horizons** (**Sharpe**, 2013) keep today's essentials running (**H1**) while opening bridges (**H2**) towards healthier emerging patterns (**H3**).
 > - **Account for Real Costs Upfront:** Honest strategy faces cross-scale collisions, intergenerational bills (**Stern**, 2006), and unseen opportunity costs (**Bastiat**, 1850) before locking in irreversible bets.
-> - **Coherent Coordination Without Micromanagement:** Independent cohorts scale large manoeuvres through a *minimum specification* (**Chapman**, 2002) — shared direction, clear red lines, and real-world feedback rather than rigid central plans.
+> - **Reversible Steps Under Uncertainty:** When timelines and second-order effects remain uncertain, smaller reversible moves keep independent cohorts (`3.3.1`) coherent before anchoring on shared problems in **Chapter 3.3.5**.

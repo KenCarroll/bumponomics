@@ -32,7 +32,7 @@ A bearing chosen honestly in year one can quietly turn obsolete — or dangerous
 
 Traditional planning treats the future as a single straight line extrapolated from yesterday's spreadsheets. When a sudden shock arrives, that single-line forecast shatters.
 
-Chapter 3.3.1 introduced **Pierre Wack's** scenario discipline (*Harvard Business Review*, 1985) and **Bill Sharpe's** **Three Horizons** (*H1, H2, H3*, 2013) in plain English. Inside **BUMPONOMICS®**, we wire those three overlapping waves directly onto our living framework:
+Chapter 3.3.4 introduced **Pierre Wack's** scenario discipline (*Harvard Business Review*, 1985) and **Bill Sharpe's** **Three Horizons** (*H1, H2, H3*, 2013) in plain English. Inside **BUMPONOMICS®**, we wire those three overlapping waves directly onto our living framework:
 * **Horizon 1 (H1 — Today's Dominant Pattern):** Current institutions and business models delivering familiar stability today, yet gradually losing fit as surrounding conditions shift.
 * **Horizon 2 (H2 — Turbulent Transition):** Emerging innovations, shocks, and experiments competing in the middle ground — some captured to prop up H1, others opening a bridge to H3.
 * **Horizon 3 (H3 — Emerging Viable Futures):** Pockets of the future already visible as weak signals today, pointing towards healthier long-term patterns (**States-of-Beings+** and **+GIVE**).

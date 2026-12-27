@@ -23,29 +23,29 @@ Yet small enterprises routinely bleed margin by copying large-corporation playbo
 
 ## How BUMPONOMICS® Shifts Small-Business Survival
 
-Because **BUMPONOMICS®** is a neutral **Strategy** engine (Chapter 5.1), a small business can use it immediately to sharpen commercial resilience:
+Because **BUMPONOMICS®** is a neutral **Strategy** engine (Chapter 5.1), a small business can use it immediately to sharpen commercial resilience. Grounding every offer in verified **4D** customer breakdowns rather than guessed demand concentrates scarce cash and founder time where buyers feel genuine urgency.
 
-* <BumpsIcon name="fourds" :size="16" /> **Separating Real Customer Pain From Nice-to-Haves:** Grounding offers in verified **4D** customer breakdowns rather than guessing demand — concentrating scarce cash and founder time where buyers feel genuine urgency.
-* <BumpsIcon name="sparring" :size="16" /> **Fast Internal SPARRING for Immediate Cash Flow:** Exposing recurring scheduling, defect, or supplier bottlenecks directly with frontline staff — recovering margin internally without squeezing wages or cutting corners.
-* <BumpsIcon name="tradeoffs" :size="16" /> **Honest TRADE-OFFS Without Burnout:** Checking every growth bet across *Time*, *Cash (Resources)*, *Founder Attention*, *Direction*, and *Staff Energy* so a short-term contract never silently wrecks team morale or service quality.
-* <BumpsIcon name="bumpscape" :size="16" /> **Disciplined Entrepreneurial Pivots:** Reframing a startup *"pivot"* from blind product-tweaking into deliberate navigation across a live **BUMPSCAPE™** — discovering the truly mission-critical **4D** problem through **SPARRING**, shifting **Place** or **Participants**, or *Absolving* weak hunches before burning scarce cash.
+Inside the business, fast internal **SPARRING** surfaces recurring scheduling, defect, or supplier bottlenecks directly with frontline staff — recovering margin without squeezing wages or cutting safety corners. Checking every growth bet across full **TRADE-OFFS** (*Time, Cash, Founder Attention, Direction, Staff Energy*) prevents a short-term contract from silently wrecking team morale or quality.
+
+When a market shifts, reframing a startup *"pivot"* from blind product-tweaking into deliberate navigation across a live **BUMPSCAPE™** lets founders shift **Place** or **Participants** — or *Absolve* weak hunches — before burning scarce reserves.
 
 ---
 
-## Illustrative Walkthrough: Transforming a Struggling Business
+## Illustrative Walkthrough: Transforming a Struggling Service Firm
 
-Picture a twenty-person regional service firm watching cash reserves shrink over two quarters. Sales are flat, a rival is undercutting prices, and the founder is tempted to borrow money for a costly rebrand and new software suite.
+Picture a twenty-person regional heating and electrical service firm watching cash reserves shrink over two consecutive quarters. Sales are flat, a cheaper rival is undercutting quotes by twelve percent, and the founder is tempted to borrow money for an expensive agency rebrand and a new enterprise CRM suite.
 
-1. **See and Sense (Solvency Floor First):** Instead of buying new "solutions" (**solutionism**), the founder and frontline crew map where cash, time, and customer trust are actually leaking — spotting high repeat-visit rework and three unprofitable legacy contracts draining staff energy.
-2. **Qualify and Form (4Ds and Proof-of-Problem):** Talking directly with customers (**DEBASE**) reveals buyers are not leaving over logo design; they face costly scheduling delays (*Disadvantage → Dysfunction*) that the cheap rival also fails to fix.
-3. **SPARRING and TRADE-OFFS:** Respecting cash-flow solvency as a hard `Self` floor, the firm cancels the rebrand, runs short weekly **SPARRING** loops with technicians to eliminate the top two rework causes, and pilots a guaranteed on-time service tier priced honestly around the customer's real **4D** pain.
-4. **Observable Shift:** Internal margin recovers within one quarter, customer retention rebounds without a race-to-the-bottom price war, and the business shifts from defending a tired offer to transforming a corroborated live problem.
+Instead of reaching for another off-the-shelf *"solution"* (**solutionism**), the founder sits down with technicians and dispatchers to map where cash, hours, and customer trust are actually leaking. Frontline records expose two immediate drains: repeat-visit rework caused by mismatched van parts stock, and three legacy fixed-price maintenance contracts that quietly lose money every month.
 
-> [!NOTE] Real-World Case — Placeholder (Small Business)
-> **To be added:** One grounded SME case study showing how corroborated **Proof-of-Problem** and lightweight **SPARRING** recovered operating margin and sharpened market positioning inside a single quarter.
+Calling lost and active customers directly (**DEBASE**) delivers an unexpected surprise. Buyers are not leaving over logo design or website polish; small commercial landlords face costly tenant disruption from missed arrival windows (*Disadvantage → Dysfunction*) — a breakdown the cheaper rival fails to fix either.
+
+Respecting cash-flow solvency as a hard `Self` floor, the firm cancels the rebrand and runs short weekly **SPARRING** loops with technicians to fix van-stock checklists and dispatch buffers. Once repeat-visit rework drops, the firm renegotiates the three loss-making contracts and pilots a guaranteed two-hour arrival tier priced honestly around the landlord's verified **4D** pain.
+
+Within one quarter, operating margin recovers without entering a race-to-the-bottom price war, and staff overtime falls back to sustainable levels. Just as honestly, if a sector-wide cost shock — such as surging energy tariffs or unfair public procurement rules — hits every small supplier at once, the firm recognises the boundary between internal **LUMPS** and shared industry **BUMPS®** requiring coalition action.
 
 As organisations grow past Dunbar's human-scale threshold (~150 people), a completely new layer of structural drag appears — examined next in **[6.3.3 Corporations](./06-corporations.md)**.
 
 > [!IMPORTANT] Key Points
 > - Small businesses gain immediate commercial leverage by focusing scarce cash strictly on corroborated **4D** customer and operational problems.
-> - Lightweight **SPARRING**, disciplined problem-level pivots, and honest **TRADE-OFFS** recover margin internally without burning out founders or staff.
+> - Respecting cash-flow solvency as a hard `Self` boundary stops founders from borrowing for uncorroborated solutionism during a squeeze.
+> - Lightweight **SPARRING**, problem-level pivots, and honest **TRADE-OFFS** recover margin internally without burning out founders or staff.

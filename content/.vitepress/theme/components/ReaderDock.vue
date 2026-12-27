@@ -12,23 +12,17 @@ const { theme, page } = useData()
 const route = useRoute()
 const router = useRouter()
 
-// Build ordered flat reading list from Introduction -> sidebar Parts, Conclusion & Next Steps
+// Build ordered flat reading list recursively from Introduction -> sidebar Parts, Conclusion & Next Steps
 const bookPages = computed(() => {
   const pages = [{ text: 'Introduction', link: '/introduction' }]
-  const sidebar = theme.value.sidebar || []
-  for (const group of sidebar) {
-    if (group.link) pages.push({ text: group.text, link: group.link })
-    if (group.items && group.items.length) {
-      for (const item of group.items) {
-        if (item.link) pages.push({ text: item.text, link: item.link })
-        if (item.items && item.items.length) {
-          for (const sub of item.items) {
-            if (sub.link) pages.push({ text: sub.text, link: sub.link })
-          }
-        }
-      }
+  const walk = (nodes) => {
+    if (!Array.isArray(nodes)) return
+    for (const node of nodes) {
+      if (node.link) pages.push({ text: node.text, link: node.link })
+      if (node.items && node.items.length) walk(node.items)
     }
   }
+  walk(theme.value.sidebar || [])
   return pages
 })
 

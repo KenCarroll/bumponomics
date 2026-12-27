@@ -15,7 +15,13 @@ exit_tests:
 
 Branch **5.1** (**5.1.1 Possible Directions**, **5.1.2 Scenario Planning**, **5.1.3 Policy Principles**, **5.1.4 Working with Existing Systems**, and **5.1.5 Strategic Trade-Offs**) established that **BUMPS®** and **BUMPONOMICS®** form a **neutral Strategy engine**. Different households, enterprises, communities, and nations can point it towards very different goals.
 
-Rather than smuggling personal values in under the disguise of "neutral science", this branch declares **the author's own chosen direction of travel** — and its **Macro-level TRADE-OFFS** — openly. It shows what happens when finite societal energy and capital are pointed towards expanding living viability, protecting human sovereignty, and navigating macroeconomic transition honestly.
+Rather than smuggling personal values in under the disguise of "neutral science", this branch declares **the author's own chosen Compass** — and its **Macro-level TRADE-OFFS** — openly:
+
+* **Direction:** Pointing finite human ingenuity, capital, and public stewardship towards expanding **+GIVE** (*Gross Increased Variety of Environment*) and measurable living **States-of-Beings+** across Micro, Meso, and Macro life.
+* **Anti-Direction:** Moving away from volume-blind GDP chasing, concentrated algorithmic control over human judgement, and short-term solvency bought by exporting ecological or social breakdown onto future generations.
+* **Non-Negotiable Boundaries:** Keeping **Human Intelligence (HI) over AI** on values and final attestations, protecting ecological life-support floors, and defending open dissent and exit rights so no cohort can capture the framework for itself.
+
+Declaring these choices upfront invites readers to agree, disagree, or point the exact same **BUMPS®** machinery towards a different Compass of their own.
 
 ---
 

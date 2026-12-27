@@ -56,7 +56,7 @@ There is an endless supply of meaningful problems ahead; we can only see as far 
 
 ## Where to Go Next
 
-An economic theory is only as useful as what it changes — and what it survives — in practice. Continue into **[Next Steps](/next-steps/index)** for five dedicated paths forward: **[bumps.app](/next-steps/01-bumps-app)**, **[BUMPSKILLS™](/next-steps/02-bumpskills)**, **[In Real Life (IRL)](/next-steps/03-in-real-life)**, **[Falsifying BUMPONOMICS®](/next-steps/04-falsification)**, and **[Future Research: Patterns in Problems](/next-steps/05-future-research)**.
+An economic theory is only as useful as what it changes — and what it survives — in practice. Continue into **[Next Steps](/next-steps/index)** for six dedicated paths forward: **[bumps.app](/next-steps/01-bumps-app)**, **[BUMPSKILLS™](/next-steps/02-bumpskills)**, **[In Real Life (IRL)](/next-steps/03-in-real-life)**, **[Falsifying BUMPONOMICS®](/next-steps/04-falsification)**, **[Future Research: Patterns in Problems](/next-steps/05-future-research)**, and **[Flagship Projects](/next-steps/06-flagship-projects)**.
 
 <div class="conclusion-cta">
 <a class="conclusion-btn conclusion-btn-primary" href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">Explore bumps.app ↗</a>

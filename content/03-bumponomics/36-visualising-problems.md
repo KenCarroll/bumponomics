@@ -30,5 +30,4 @@ Translating the framework into visual form unfolds cleanly across three progress
 * <BumpsIcon name="bumpscape" :size="16" /> **[4.6.2 Problem Landscapes](./14-bumpscapes.md):** *Connected problems across space* — solved in **BUMPONOMICS®** through **BUMPSCAPES™**, composing corroborated, 4D-weighted problems into dynamic landscapes layered by physical places, logical Spaces, organisations, or shared issues.
 * <BumpsIcon name="bumpstrata" :size="16" /> **[4.6.3 Problem Strata](./15-bumpstrata.md):** *Stacked problems across time and cycles* — solved in **BUMPONOMICS®** through **Bumpstrata™**, slicing vertically through layers of time, **SPARRING** cycles, and leftover "solutions" buried beneath today's stuck situations.
 
-> [!NOTE] Real-World Visual Walkthrough — Placeholder (Visualising Problems)
-> **To be added:** Real annotated **[bumps.app](https://www.bumps.app)** screenshots showing a live **Visual Bump**, a place- or domain-scoped **BUMPSCAPE™**, and its underlying **Bumpstrata™** history — paired with a short account of how visualising the terrain changed a real group's decisions.
+That visual journey begins with one problem in **[4.6.1 The Visual Bump](./11-visualising-problems.md)**.

@@ -89,9 +89,6 @@ Picture a **30-person contractor** underbid by 15% by a corner-cutting rival. In
 
 *Explore all nine cross-scale landscapes in **[Illustrative Landscapes Across Scales](/scenarios)**, or continue to **[6.1.2 Adoption Across Scales](./02-adoption-across-scales.md)** to see how this spreads across Micro, Meso, and Macro life.*
 
-> [!NOTE] Real-World End-to-End Case & Live `bumps.app` Walkthrough — Placeholder
-> **To be added:** One verified real-world case study (business, public-sector, or household) accompanied by annotated **[bumps.app](https://www.bumps.app)** screenshots tracing the full arc from Situation and 4Ds corroboration through **SPARRING**, **TRADE-OFFS**, and verified **+GIVE** review.
-
 > [!IMPORTANT] Key Points
 > - Every mechanism in BUMPONOMICS connects in a single 6-week loop — from corroborated 4D harm to verified **+GIVE** review.
 > - Pre-agreed falsification triggers stop failed moves early without blame, protecting trust and scarce capital.

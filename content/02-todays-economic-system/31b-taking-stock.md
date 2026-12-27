@@ -1,59 +1,48 @@
 ---
 layout: doc
-title: "3.2.1 Where We Stand"
+title: "3.2 Situational Analysis"
 status: active
-objective: "Synthesise the Parts I–II diagnosis into six plain diagnostic questions (In and Out) before examining wider thinking lenses and strategy."
+objective: "Synthesise the Parts I–II diagnosis into six plain diagnostic questions (In and Out) and map the six Situational Analysis subchapters (3.2.1 to 3.2.6)."
 introduces:
   - "Four-Point Economic Diagnosis"
   - "Six Plain Diagnostic Questions"
   - "Hard Situational Limits"
 out_of_scope:
-  - "Forecasting multiple future horizons or modelling cross-scale and intergenerational costs (handled in Chapter 3.3.1)."
+  - "Transforming the six diagnostic answers into deliberate strategic choices (handled in Section 3.3)."
   - "Prescribing a single uniform national destination or introducing Part IV framework vocabulary."
 exit_tests:
   - "Distils Parts I and II into four root realities: colliding scales, volume blindness, stacked legacy complexity, and stalled policy patching."
-  - "Answers six plain diagnostic questions (Who, Why, Where, When, What, How) for today's economic situation."
+  - "Answers six plain diagnostic questions (Who, Why, Where, When, What, How) for today's economic situation and links each to Chapters 3.2.1 to 3.2.6."
   - "Draws explicit In and Out boundaries separating what we rule out from what remains open to honest experimentation."
 ---
 
 <BumpsIcon name="direction" eyebrow="Part III · 3.2 Situational Analysis" />
 
-# <BumpsIcon name="direction" :size="28" /> 3.2.1 Where We Stand
+# <BumpsIcon name="direction" :size="28" /> 3.2 Situational Analysis
 
 > *"If we could first know where we are, and whither we are tending, we could then better judge what to do, and how to do it."*
 > — **Abraham Lincoln**, *"House Divided" Speech* (16 June 1858)
 
-Applying Chapter 3.1's discipline directly to Parts I and II opens our **Situational Analysis**: pausing to take stock of what the evidence actually proved, answering the six plain questions (*Who, Why, Where, When, What, How*), and drawing our **Out of Bounds** and **Anti-Direction** limits explicitly.
+Applying Chapter 3.1's discipline directly to Parts I and II opens our **Situational Analysis**: pausing to take stock of what the evidence actually proved, answering all six plain questions (*Who, Why, Where, When, What, How*), and drawing our **Out of Bounds** and **Anti-Direction** limits explicitly before making any strategic choices.
 
 ---
 
-## The Diagnosis From Parts I and II
+## Six Plain Diagnostic Questions
 
-Stepping back from the detail of Parts I and II, four stubborn realities stand out across personal, organisational, and planetary life:
-
-* **Three Scales Pulling Against Each Other:** Everyday life (**Micro**), enterprises and institutions (**Meso**), and society and the living planet (**Macro**) currently run on incompatible yardsticks. A move that looks rational on a corporate quarterly sheet routinely exhausts workers, strains households, and erodes natural systems.
-* **Volume Blindness:** Today's dominant economic engine counts total sales and transaction volume while staying blind to human vitality, ecological depletion, and delayed breakdowns. It cannot self-correct because it rewards repair and churn as growth.
-* **Stacked Legacy Complexity:** Decades of standalone products, regulations, and patchwork fixes have layered into tightly coupled systems-of-systems (**Charles Perrow**, 1984) where local interventions trigger unpredictable side effects elsewhere.
-* **Why Patching Keeps Stalling:** Across seventeen economic schools (`2.3.1`), five technological waves (`2.3.2`), and eight post-war national turnarounds (**Roger Bootle & James Vitali**, 2024, `2.3.3`), one lesson repeats: **there is no single silver bullet**, and technical policy patches repeatedly stall on political deadlock whenever short-term costs land on visible groups while long-term benefits remain abstract.
-
----
-
-## Answering Six Plain Diagnostic Questions
-
-Putting Chapter 3.1's **5Ws and How** — and their explicit opposites — directly to that diagnosis shows both **What Is In** and **What Is Out** for today's economic situation:
+Putting Chapter 3.1's **5Ws and How** — and their explicit opposites — directly to Parts I and II maps both **What Is In** and **What Is Out** for today's economic situation, setting up six aligned subchapters (`3.2.1`–`3.2.6`):
 
 | Question | What Is In | What Is Out |
 | :---: | :--- | :--- |
-| <span class="q-cell-stack"><BumpsIcon name="social" :size="20" /><strong>Who</strong></span> | Everyone living inside the system — individuals and families (**Micro**), enterprises and public bodies (**Meso**), and communities, governments, and ecosystems (**Macro**). | No unaccountable elite, central committee, or automated machine steering for everyone else — and no forcing eight billion people into one mould. |
-| <span class="q-cell-stack"><BumpsIcon name="deciding" :size="20" /><strong>Why</strong></span> | Escalating discomfort, burnout, institutional gridlock, and ecological overshoot — paired with the real opportunity to align ingenuity with living vitality. | Chasing vanity projects, status theatre, or endless material volume that hollows out health, communities, or planetary life support. |
-| <span class="q-cell-stack"><BumpsIcon name="direction" :size="20" /><strong>Where</strong></span> | **Where From:** a volume-blind, tightly coupled legacy system. **Where To:** an economy improving human wellbeing, organisational health, and nature together. | **Where Not:** imposing one uniform ideology or national destination, or buying short-term comfort by exporting collapse onto future generations. |
-| <span class="q-cell-stack"><BumpsIcon name="time" :size="20" /><strong>When</strong></span> | **Now** — because demographic shifts, ecological limits, institutional strain, and rapid AI automation are converging simultaneously. | Pretending markets or institutions can be switched off overnight, or delaying action until irreversible tipping points close the window. |
-| <span class="q-cell-stack"><BumpsIcon name="what" :size="20" /><strong>What</strong></span> | Strictly finite human time, cognitive bandwidth, physical resources, energy, and social trust. | Treating human attention, unpaid care, or planetary ecosystems as infinite, free, or disposable. |
-| <span class="q-cell-stack"><BumpsIcon name="skill" :size="20" /><strong>How</strong></span> | Reversible, real-world learning that respects living nature — steering cooperation, competition, and firm boundaries without losing people or ecosystems. | Waiting for a mythical central planner or relying on single-issue patches that stall in political deadlock. |
+| <span class="q-cell-stack"><BumpsIcon name="social" :size="20" /><strong>Who</strong></span> | **[3.2.1 Who — Living Participants](./321-who-situational.md):** Everyone living inside the system across households (**Micro**), organisations (**Meso**), and societies (**Macro**) — deepened through **[Studying the Human](./229-studying-the-human.md)** and **[Human Conflict](./230-human-conflict.md)**. | No unaccountable elite, central committee, or automated machine steering for everyone else — and no forcing eight billion people into one mould. |
+| <span class="q-cell-stack"><BumpsIcon name="deciding" :size="20" /><strong>Why</strong></span> | **[3.2.2 Why — The Desire for Change](./322-why-situational.md):** Lived personal, professional, and social strain paired with imagining a better destination worth aiming for. | Chasing vanity projects, status theatre, or endless material volume that hollows out health, communities, or planetary life support. |
+| <span class="q-cell-stack"><BumpsIcon name="direction" :size="20" /><strong>Where</strong></span> | **[3.2.3 Where — Our Starting Terrain](./323-where-situational.md):** **Where From** — a volume-blind, tightly coupled legacy system with walled institutional boundaries and uneven local ground. | **Where Not** — imposing one uniform ideology or national destination, assuming a blank slate, or exporting collapse onto future generations. |
+| <span class="q-cell-stack"><BumpsIcon name="time" :size="20" /><strong>When</strong></span> | **[3.2.4 When — Converging Shifts](./324-when-situational.md):** **Now** — because demographic shifts, ecological limits, institutional fatigue, and rapid AI automation are converging simultaneously. | Pretending markets or institutions can be switched off overnight, or delaying action until irreversible tipping points close the window. |
+| <span class="q-cell-stack"><BumpsIcon name="what" :size="20" /><strong>What</strong></span> | **[3.2.5 What — Five Finite Reserves](./325-what-situational.md):** Five strictly finite reserves — human time, cognitive bandwidth, physical materials, net energy, and social trust. | Treating human attention, unpaid care, or planetary ecosystems as infinite, free, or disposable. |
+| <span class="q-cell-stack"><BumpsIcon name="skill" :size="20" /><strong>How</strong></span> | **[3.2.6 How — Steering Complexity](./326-how-situational.md):** Honest real-world learning — deepened through **[Systems Thinking](./225-systems-thinking.md)**, **[Networks Thinking](./227-networks-thinking.md)**, and **[Cybernetics](./228-cybernetics.md)**. | Waiting for a mythical central planner or relying on single-issue patches that stall in political deadlock. |
 
-Everything inside that **Navigable Channel** remains open to honest inquiry. Before transforming this diagnostic 5W+H into **Strategic Synthesis (`3.3`)**, one further piece of **Situational Analysis** matters: deepening our understanding of **How** humanity has studied complex systems (`3.2.2`–`3.2.4`) and **Who** living humans actually are (`3.2.5`–`3.2.6`). That opens **[3.2.2 Systems Thinking](./225-systems-thinking.md)**.
+Everything inside that **Navigable Channel** remains open to honest inquiry. Over the six subchapters that follow (`3.2.1` to `3.2.6`), we walk through each diagnostic question in order — before transforming every single answer into deliberate strategic choices in **Section 3.3 Strategic Synthesis**. That starts with **[3.2.1 Who — Living Participants](./321-who-situational.md)**.
 
 > [!IMPORTANT] Key Points
-> - **Honest Diagnosis:** Parts I and II show four root realities — colliding Micro/Meso/Macro yardsticks, volume blindness, stacked legacy complexity, and political deadlock around single-issue patches.
-> - **Diagnostic 5W+H (In & Out):** Applying *Who, Why, Where From/To/Not, When, What,* and *How* separates what is open for experimentation from what we rule out (top-down uniformity, overnight abolition, eroding vitality).
-> - **Deepening the Analysis:** Next, Chapters `3.2.2`–`3.2.6` examine **How** humanity understands complex systems and **Who** living people actually are before transforming this diagnosis in **Section 3.3**.
+> - **Diagnostic 5W+H (In & Out):** Applying *Who, Why, Where, When, What,* and *How* to Parts I–II separates what is open for honest experimentation from what we rule out.
+> - **Six Aligned Subchapters:** Chapters `3.2.1` to `3.2.6` unpack each diagnostic question cleanly — nesting deep dives on human study and conflict under **Who (`3.2.1`)**, and systems, networks, and cybernetics under **How (`3.2.6`)**.
+> - **Setting Up Synthesis:** Every diagnostic row here pairs one-for-one with its strategic transformation in **Section 3.3**.

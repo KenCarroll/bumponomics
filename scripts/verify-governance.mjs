@@ -74,8 +74,8 @@ const BLACKLISTED_PATTERNS = [
     reason: 'Taxonomy slip: "Revolve" is an R-ARSED strategic response, not a WHO\'S actor role (and "Revolver" carries a firearm connotation). Use "Revolve actor" or "Revolve incumbent".'
   },
   {
-    pattern: /\b(we|they|strategy|bumponomics®?|limits?|deliberately|and)\s+refus(e|es|ed|ing)\b|\brefus(e|es|ing)\s+(to\s+)?(cross|head|spend|impose|dictate|tolerate|chase|keep\s+funding|others|rigid|escalation)\b/i,
-    reason: 'Rigid/defiant "refuse" framing prohibited in strategic boundary prose (QA-2026-12-27-001). Use calm, intentional boundary language ("rule out", "leave out", "set aside", "will not cross", "avoid").'
+    pattern: /\b(we|they|strategy|economics|bumponomics®?|limits?|deliberately|and)\s+refus(e|es|ed|ing)\b|\brefus(e|es|ing)\s+(to\s+)?(cross|head|spend|impose|dictate|tolerate|chase|keep\s+funding|ask|others|rigid|escalation)\b/i,
+    reason: 'Rigid/defiant "refuse" framing prohibited in strategic boundary prose (QA-2026-12-27-001 & QA-2026-12-27-005). Use calm, intentional boundary language ("rule out", "leave out", "set aside", "will not cross", "avoid").'
   },
   {
     pattern: /\[!TIP\]\s*In Practice/i,
@@ -350,20 +350,130 @@ function checkFile(filePath) {
       totalWarnings++;
     }
 
-    // QA-2026-12-20-003: Key Points parity gate for substantial leaf narrative chapters (>= 500 words)
+    // Section intro / hub pages excluded from standalone narrative depth/voice gates
     const SECTION_INTRO_PAGES = new Set([
+      'content/02-todays-economic-system/02-parts-of-the-economic-system.md',
+      'content/02-todays-economic-system/23-lessons-from-economics-and-history.md',
+      'content/02-todays-economic-system/30-part-3-summary.md',
+      'content/02-todays-economic-system/31b-taking-stock.md',
+      'content/02-todays-economic-system/330-strategic-synthesis.md',
       'content/03-bumponomics/32-places.md',
       'content/03-bumponomics/33-participants.md',
       'content/03-bumponomics/34-problems.md',
       'content/03-bumponomics/35-putting-them-in-motion.md',
-      'content/03-bumponomics/36-visualising-problems.md'
+      'content/03-bumponomics/36-visualising-problems.md',
+      'content/04-possible-directions-and-transition/42-the-authors-compass.md',
+      'content/05-seeing-it-in-motion/03-common-use-cases.md'
     ]);
-    if (plainWords >= 500 && !SECTION_INTRO_PAGES.has(relPath)) {
-      const kpMatch = content.match(/>\s*\[!IMPORTANT\]\s*Key Points[\s\S]*?(?=\n(?!>)|$)/i);
-      const kpBullets = kpMatch ? (kpMatch[0].match(/^>\s*[-*]\s+/gm) || []).length : 0;
-      if (!kpMatch || kpBullets < 2) {
-        flags.push(`KeyPoints:${kpBullets}⚠️`);
-        totalWarnings++;
+    // Note: Key Points callouts are intentionally OPTIONAL on narrative chapters so chapters
+    // can close on a resonant human line rather than a stamped 3-bullet slide-deck template.
+
+    // QA-2026-12-27-002: Human Developmental Editor Depth Floor & Bullet-Padding Gate
+    const isDraftPage = /^status:\s*draft\b/im.test(content);
+    if (!SECTION_INTRO_PAGES.has(relPath)) {
+      const listOrTableLines = bodyLines.filter((l) => /^\s*([-*]|\d+\.)\s+/.test(l) || /^\s*\|.+\|\s*$/.test(l));
+      const listOrTableWords = listOrTableLines
+        .join(' ')
+        .replace(/<[^>]+>/g, ' ')
+        .replace(/[#>*_`|\[\]()]/g, ' ')
+        .trim()
+        .split(/\s+/)
+        .filter(Boolean).length;
+      const listPct = Math.round((listOrTableWords / Math.max(plainWords, 1)) * 100);
+
+      if (plainWords < 550) {
+        if (isDraftPage) {
+          console.error(`❌ [THIN CHAPTER STUB] ${relPath}: only ${plainWords} words (minimum 550w for standalone non-summary chapters — QA-2026-12-27-002).`);
+          totalErrors++;
+          flags.push(`Thin:${plainWords}w❌`);
+        } else {
+          flags.push(`Thin:${plainWords}w⚠️`);
+          totalWarnings++;
+        }
+      }
+
+      if (listPct > 55) {
+        if (isDraftPage) {
+          console.error(`❌ [BULLET-HEAVY OUTLINE] ${relPath}: ${listPct}% of words are in lists/tables (max 55% for prose-first chapters — QA-2026-12-27-002).`);
+          totalErrors++;
+          flags.push(`ListPct:${listPct}%❌`);
+        } else {
+          flags.push(`ListPct:${listPct}%⚠️`);
+          totalWarnings++;
+        }
+      }
+    }
+
+    // QA-2026-12-27-003: Live Placeholder Detector for Active Chapters
+    if (/>\s*\[!NOTE\][^\n]*Placeholder|\*\*To be added:\*\*/i.test(body)) {
+      flags.push('Placeholder⚠️');
+      totalWarnings++;
+    }
+
+    // QA-2026-12-27-006: Anti-AI / Anti-Consultant-Cushioning Voice Gate
+    if (!SECTION_INTRO_PAGES.has(relPath)) {
+      const proseWithoutTitle = bodyLines.filter((l) => !/^#\s+/.test(l)).join('\n');
+      const emDashCount = (proseWithoutTitle.match(/ — /g) || []).length;
+      const crutchCount = (proseWithoutTitle.match(/\b(quietly|cleanly|genuinely|crucially|terrain)\b|That brings us to\b/gi) || []).length;
+      const ordinalChainCount = (proseWithoutTitle.match(/^(First|Second|Third|Fourth),/gm) || []).length;
+
+      if (emDashCount > 4) {
+        if (isDraftPage) {
+          console.error(`❌ [AI EM-DASH SPAM] ${relPath}: ${emDashCount} spaced em-dashes (max 4 per chapter — QA-2026-12-27-006). Use full stops, commas, or colons.`);
+          totalErrors++;
+          flags.push(`EmDash:${emDashCount}❌`);
+        } else {
+          flags.push(`EmDash:${emDashCount}⚠️`);
+          totalWarnings++;
+        }
+      }
+
+      if (crutchCount > 3) {
+        if (isDraftPage) {
+          console.error(`❌ [CONSULTANT/AI CUSHIONING] ${relPath}: ${crutchCount} LLM/consultant crutch words (quietly/cleanly/genuinely/crucially/terrain/"That brings us to", max 3 — QA-2026-12-27-006).`);
+          totalErrors++;
+          flags.push(`Crutch:${crutchCount}❌`);
+        } else {
+          flags.push(`Crutch:${crutchCount}⚠️`);
+          totalWarnings++;
+        }
+      }
+
+      if (ordinalChainCount >= 3) {
+        if (isDraftPage) {
+          console.error(`❌ [AI ORDINAL CHAIN] ${relPath}: ${ordinalChainCount} mechanical "First,/Second,/Third," paragraph openers (max 2 — QA-2026-12-27-006).`);
+          totalErrors++;
+          flags.push(`OrdChain:${ordinalChainCount}❌`);
+        } else {
+          flags.push(`OrdChain:${ordinalChainCount}⚠️`);
+          totalWarnings++;
+        }
+      }
+
+      // QA-2026-12-27-007: Sentence-Rhythm & Bold-Bullet Spam Gate
+      const boldBulletCount = (proseWithoutTitle.match(/^\s*[-*]\s+(?:<[^>]+>\s*)?\*\*[^*]+\*\*/gm) || []).length;
+      const shortPunchySents = proseSentences.filter((s) => s.split(/\s+/).length <= 9).length;
+
+      if (boldBulletCount > 5) {
+        if (isDraftPage) {
+          console.error(`❌ [BOLD-BULLET SPAM] ${relPath}: ${boldBulletCount} bold-lead-in bullets (max 5 — QA-2026-12-27-007). Write connected book prose.`);
+          totalErrors++;
+          flags.push(`BoldBul:${boldBulletCount}❌`);
+        } else {
+          flags.push(`BoldBul:${boldBulletCount}⚠️`);
+          totalWarnings++;
+        }
+      }
+
+      if (plainWords >= 550 && shortPunchySents === 0) {
+        if (isDraftPage) {
+          console.error(`❌ [FLAT SENTENCE RHYTHM] ${relPath}: 0 short punchy sentences (<= 9 words — QA-2026-12-27-007). Mix short hits with fuller sentences.`);
+          totalErrors++;
+          flags.push('FlatRhythm❌');
+        } else {
+          flags.push('FlatRhythm⚠️');
+          totalWarnings++;
+        }
       }
     }
 

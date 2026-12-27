@@ -29,7 +29,7 @@ Inside organisations, this blindness is structural. Management scholars **Elizab
 
 ## A Plain-English Escalation Scale
 
-Earlier models — from classical utility maximisation (**Jevons**, 1871) and **Abraham Maslow's** *Hierarchy of Needs* (1943) to **Kahneman and Tversky's** *Prospect Theory* (1979) — showed that felt strain and loss move people into action far more reliably than abstract gains, yet none gave households, businesses, and institutions a shared, cross-scale ladder for severity.
+Earlier models — from classical utility maximisation (**Jevons**, 1871) to **Abraham Maslow's** *Hierarchy of Needs* (1943) — recognised that urgent human needs drive economic choices, yet none gave households, businesses, and institutions a shared, cross-scale ladder for severity.
 
 **BUMPONOMICS®** provides a practical rule of thumb called **the 4Ds**:
 
@@ -47,7 +47,11 @@ Earlier models — from classical utility maximisation (**Jevons**, 1871) and **
 
 The **1× → 2× → 4× → 8×** progression is not an empirical claim that human urgency literally doubles at each step. It is an **illustrative prioritisation convention** showing how a system can weight non-linear escalation so early discomfort is noticed without crowding out structural disadvantage, systemic dysfunction, or imminent collapse.
 
-**Homeostatic Prioritisation (Context Sets Priority):** In living systems, priority is never a static ranking (*"Is economy, health, security, or ecology permanently number one?"*). Like biological **homeostasis** (**Jake Chapman**), whichever governing variable approaches a hard threshold immediately takes priority until it returns inside safe bounds. **The 4Ds** give households, firms, and governments that same dynamic compass — reprioritising effortlessly as real conditions shift.
+Watch that ladder unfold in a real municipal water network. Minor pressure drops and occasional valve leaks begin as **Discomfort (1×)** — cheap to repair if spotted early. Left deferred across budget cycles, rising burst rates force small local food and laundry businesses into recurring downtime (**Disadvantage, 2×**).
+
+Within a few winters, emergency crews spend more time patching mains than maintaining the grid (**Dysfunction, 4×**), until a major trunk collapse contaminates supply and closes schools and clinics (**Demise, 8×**) at ten times the original repair cost.
+
+**Homeostatic Prioritisation (Context Sets Priority):** In living systems, priority is never a static ranking (*"Is economy, health, security, or ecology permanently number one?"*). Like biological **homeostasis** (**Walter B. Cannon**, *The Wisdom of the Body*, 1932; **Jake Chapman**, *System Failure*, 2002), whichever governing variable approaches a hard threshold immediately takes priority until it returns inside safe bounds. **The 4Ds** give households, firms, and governments that same dynamic compass — reprioritising effortlessly as real conditions shift.
 
 Keeping **the 4Ds** strictly a strain scale is deliberate. Real **BUMPS®** problems are **mission-critical, not optional** — ignoring them carries living consequence. Adding a positive fifth D such as *Delight* would blur non-optional harm with manufactured demand; positive joy, curiosity, craft, and flourishing belong instead to **States-of-Beings+**, **Compasses**, and **+GIVE**.
 

@@ -129,6 +129,10 @@ function isPartOrSectionSummary(relPath) {
   return (
     /^00-part-\d+-summary$/.test(base) ||
     base === '30-part-3-summary' ||
+    base === '31b-taking-stock' ||
+    base === '321-who-situational' ||
+    base === '326-how-situational' ||
+    base === '330-strategic-synthesis' ||
     base === '02-parts-of-the-economic-system' ||
     base === '23-lessons-from-economics-and-history' ||
     base === '32-places' ||
@@ -216,7 +220,8 @@ for (let idx = 0; idx < chapters.length; idx++) {
 const NUMBER_WORDS = {
   one: 1, two: 2, three: 3, four: 4, five: 5, six: 6,
   seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12,
-  thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16, seventeen: 17, eighteen: 18
+  thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16, seventeen: 17, eighteen: 18,
+  nineteen: 19, twenty: 20, 'twenty-one': 21, 'twenty-two': 22
 };
 const ROMAN_TO_PART = { I: 1, II: 2, III: 3, IV: 4, V: 5, VI: 6 };
 
@@ -228,10 +233,10 @@ for (const ch of chapterData) {
   if (!m) continue;
   const num = m[1];
   validChapterNums.add(num);
-  // Register 2-level section prefixes (e.g. "4.1.1" -> "4.1") as valid references
+  // Register ancestor section prefixes (e.g. "3.2.1.1" -> "3.2", "3.2.1") as valid references
   const parts = num.split('.');
-  if (parts.length === 3) {
-    validChapterNums.add(`${parts[0]}.${parts[1]}`);
+  for (let k = 2; k < parts.length; k++) {
+    validChapterNums.add(parts.slice(0, k).join('.'));
   }
   const partNum = Number(parts[0]);
   if (!partChapters.has(partNum)) partChapters.set(partNum, []);
@@ -269,7 +274,7 @@ for (const ch of chapterData) {
     const liveLast = liveList[liveList.length - 1];
 
     for (const text of contractTexts) {
-      const countRe = new RegExp(`\\ball\\s+(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|\\d+)\\s+Part\\s+${roman}\\s+chapters\\b`, 'i');
+      const countRe = new RegExp(`\\ball\\s+(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|twenty-one|twenty-two|\\d+)\\s+Part\\s+${roman}\\s+chapters\\b`, 'i');
       const cm = text.match(countRe);
       if (cm) {
         const rawNum = cm[1].toLowerCase();
@@ -302,6 +307,42 @@ for (const [termKey, regex] of Object.entries(STRICT_DAG_TERMS)) {
     if (regex.test(ch.body)) {
       console.error(`❌ [PREMATURE CONCEPT LEAK] ${ch.relLabel} uses "${owner.original}" before it is introduced in ${owner.relPath}.`);
       totalErrors++;
+    }
+  }
+}
+
+// Check 5: Cross-Chapter Duplicated Prose Detector (QA-2026-12-27-004)
+// Flags exact or near-verbatim prose copy-paste (>= 14 consecutive words) across distinct non-summary chapters
+const SHINGLE_LEN = 14;
+const seenShingles = new Map(); // 14-word normalized shingle -> { relLabel }
+const reportedPairs = new Set();
+for (const ch of chapterData) {
+  if (isPartOrSectionSummary(ch.rel)) continue;
+  const cleanProse = ch.body
+    .split('\n')
+    .filter((l) => !/^\s*(>|#|\||<|---)/.test(l))
+    .join(' ')
+    .replace(/[*_`]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9\s]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  const words = cleanProse ? cleanProse.split(' ') : [];
+  for (let i = 0; i <= words.length - SHINGLE_LEN; i++) {
+    const shingle = words.slice(i, i + SHINGLE_LEN).join(' ');
+    if (seenShingles.has(shingle)) {
+      const prev = seenShingles.get(shingle);
+      if (prev.relLabel !== ch.relLabel) {
+        const pairKey = `${prev.relLabel}=>${ch.relLabel}`;
+        if (!reportedPairs.has(pairKey)) {
+          reportedPairs.add(pairKey);
+          console.error(`❌ [CROSS-CHAPTER DUPLICATE] ${ch.relLabel} shares a ${SHINGLE_LEN}+ word passage with ${prev.relLabel}:\n   "...${shingle}..."`);
+          totalErrors++;
+        }
+      }
+    } else {
+      seenShingles.set(shingle, { relLabel: ch.relLabel });
     }
   }
 }

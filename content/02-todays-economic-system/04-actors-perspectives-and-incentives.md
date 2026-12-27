@@ -44,6 +44,10 @@ Rather than inconvenient noise to average away, comparing how different particip
 2. **Where perspectives diverge**, hidden asymmetries appear — exposing where one group's short-term gain is quietly landing as unpriced strain on someone else.
 3. **Where someone surfaces something unseen**, an early blind spot is caught long before lagging spreadsheets or crises register it.
 
+Consider a routine real-world case: a regional hospital shortens average inpatient stays to meet an annual bed-turnover target. From the hospital finance desk (**Meso**), discharge metrics improve and unit costs fall.
+
+From the patient's working family (**Micro**), however, an elderly parent arrives home still frail, forcing a daughter to take unpaid leave to manage medications and night-time falls. Within weeks, an avoidable complication sends the patient straight back into emergency care — raising the wider public health bill (**Macro**). Every participant saw the exact same event, yet only comparing all three vantage points exposes the hidden cost-shift.
+
 <figure class="editorial-figure">
   <img src="/images/participants-colliding-perspectives.svg" alt="Editorial book-plate diagram titled Participants and Perspectives showing Micro (Individuals and Homes), Meso (Organisations and Capital), and Macro (States and Biosphere) viewing the same real-world condition and surfacing three diagnostic signals: Alignment, Divergence, and Early Blind-Spot Warnings." loading="lazy" />
   <figcaption><strong>Participants and Perspectives:</strong> comparing how Micro, Meso, and Macro vantage points experience the exact same condition turns disagreement into actionable economic signal.</figcaption>

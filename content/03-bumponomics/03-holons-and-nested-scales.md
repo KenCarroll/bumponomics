@@ -30,7 +30,7 @@ Think of a river town flooding after heavy rain because of upstream land clearan
 Like zooming in and out on a map — from street to town, town to river valley, river valley to country, and country to planet — real Places sit inside larger Places. **BUMPONOMICS®** connects those layers using four plain rules:
 
 1. **Match the Size of the Space to the Problem:** Keep action as close as possible to the people living with the consequences. A problem only moves up to a wider Space when it genuinely spills across a local boundary — like upstream flooding crossing council lines into a shared river valley.
-2. **Same Rules at Every Zoom Level:** Answering Principle 1 (Chapter 3.3.4), the exact same way of naming situations, weighing real stakes, and checking results works at a kitchen table (Micro), inside a business or town (Meso), and across a region or nation (Macro) — ending the clash between everyday life, corporate targets, and national policy.
+2. **Same Rules at Every Zoom Level:** Answering Principle 1 (Chapter 3.3.6), the exact same way of naming situations, weighing real stakes, and checking results works at a kitchen table (Micro), inside a business or town (Meso), and across a region or nation (Macro) — ending the clash between everyday life, corporate targets, and national policy.
 3. **Pass Signals Up, Not Blueprints Down:** Local Spaces keep real freedom to adapt *inside* shared legal and planetary limits. When local strain outgrows what a local Space can handle, the signal rolls upwards cleanly instead of waiting for distant planners to notice.
 4. **Match Timescales to Scale:** As **Herbert A. Simon** (*The Architecture of Complexity*, 1962) observed, upper layers in nested systems must operate slower and on longer horizons than lower layers. Boards, ministries, and regional Spaces exist to hold a stable **Compass** and boundary floor so local teams can adapt rapidly — when upper layers whip-saw direction faster than lower layers can respond, systemic chaos ensues.
 
@@ -42,6 +42,10 @@ flowchart LR
 
 When Places connect cleanly like this, local communities stop waiting for distant authorities to fix everyday breakdowns, and wider institutions stop micromanaging local life — focusing instead on the cross-boundary limits no single local actor can hold alone.
 
+Notice the hard political-economy tension this confronts. Upstream councils or factories often hold a strong short-term incentive to *suppress* spillover signals — approving profitable land clearance or blocking local housing while pushing floodwater or commuter congestion onto neighbouring towns.
+
+That is why **subsidiarity** (**Elinor Ostrom's** nested enterprises, 1990) never means unchecked local veto power: whenever verified spillover crosses a Space boundary, affected downstream participants hold standing inside the shared higher-scale Space (such as the river-valley authority) to surface the hidden bill openly.
+
 ---
 
 ## Consumable Scale: LUMPS, BUMPS®, and HUMPS
@@ -51,6 +55,8 @@ Matching the Space to the problem also explains *why* human beings organise at d
 * **LUMPS *(Little UnTransformed Meaningful Problematic Situations — Micro)*:** Consumable everyday problems small enough for an **individual or household** to handle directly inside their own finite energy and bandwidth.
 * **BUMPS® *(Big UnTransformed Meaningful Problematic Situations — Meso)*:** Problems **bigger than one person can handle alone** — compelling people to **organise** into teams, businesses, communities, and Swarms.
 * **HUMPS *(Huge UnTransformed Meaningful Problematic Situations — Macro, or Hyper-BUMPS)*:** Sweeping societal and planetary breakdowns that require **organisations of organisations** — and must be decomposed into workable **BUMPS®** and consumable **LUMPS** so everyday people are not paralysed by scale.
+
+Return to that flooding river valley. National climate volatility is a **HUMP** — far too vast for any single resident to move. Decomposed cleanly, it becomes regional watershed drainage and upstream land-use agreements (**BUMPS®** managed by councils, farmers, and engineers) paired with practical household flood-proofing and local street-watch coordination (**LUMPS**).
 
 <ShareableQuote
   label="Consumable Scale"

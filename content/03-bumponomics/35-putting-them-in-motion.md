@@ -63,5 +63,4 @@ Turning understanding into real-world change triggers two tough operational trap
 * <BumpsIcon name="sparring" :size="16" /> **[4.5.1 The SPARRING Engine](./16-the-sparring-engine.md):** *The problem of endless planning, solutionism, and sunk-cost polishing* — answered by observed human adaptive cycles that test falsifiable moves and stop cleanly at *negligible gains*.
 * <BumpsIcon name="tradeoffs" :size="16" /> **[4.5.2 TRADE-OFFS](./17-trade-offs.md):** *The problem of hidden bills shifted onto others and nature* — answered by honest multi-party accounting pairing five finite inputs (**TRADE**) against four living outcomes (**OFFS**).
 
-> [!NOTE] Real-World Mini-Case — Placeholder (Putting Them in Motion)
-> **To be added:** One concrete business, public-sector, or community **SPARRING** & **TRADE-OFFS** story showing a falsifiable move, an honest early stop at *negligible gains*, and hidden costs surfaced across *Self, Others, Shared Systems,* and *Living Ecosystems* — paired with an optional real **[bumps.app](https://www.bumps.app)** SPARRING/TRADE-OFFS screenshot.
+We put the model in motion first with **[4.5.1 The SPARRING Engine](./16-the-sparring-engine.md)**.

@@ -49,9 +49,9 @@ Forming a problem cleanly — especially a wicked one — means paying deliberat
 
 ## Why Clean Problem Formation Matters
 
-When a problem is named with blame (*"lazy staff"* or *"selfish residents"*), people defend their identity instead of inspecting reality. When it is named around a hidden solution (*"we need a new software platform"*), cheaper ways to **Dissolve** or **Evolve** the breakdown vanish from view.
+Compare two ways of forming the exact same breakdown inside a busy outpatient clinic. Formed poorly, management declares *"lazy receptionists are causing appointment backlogs"* (Blaming) and buys an expensive booking app (solution-smuggling). Receptionists grow defensive, clinicians ignore the new tool, and missed appointments keep rising.
 
-When a problem is formed cleanly — grounded in shared experience, bounded provisionally, named without bias, and held on common ground — even people who disagree on politics or ideology can inspect the same reality and begin testing real moves.
+Formed cleanly across the three triads, the clinic grounds shared **Experience** and **Circumstance** (phone lines jammed between 8:00 and 9:00 a.m. by repeat test-result calls), **Contains** the boundary to morning triage rather than blaming staff, and **Names** the breakdown plainly: *"patients cannot tell whether their test results are ready without calling reception."* Held on **Common Ground**, clinicians, receptionists, and patients immediately see cheaper moves — such as automated result-ready notices — that dissolve the backlog without a single blame meeting.
 
 Crucially, forming a problem never means **locking it down**. Because real **BUMPS®** (*Big UnTransformed Meaningful Problematic Situations™*) are complex adaptive constellations of interacting **4D** problems, they shift and morph the moment you engage them. Clean formation simply gives participants a live starting point — which iterative action and review (Chapter 4.5.1) then tests, learns from, and reshapes in motion.
 

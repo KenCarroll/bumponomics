@@ -43,11 +43,11 @@ Traditional economics treats aggregate growth — above all, GDP expansion — a
 | **Value** | Neutral on its own | Requires genuine improvement |
 | **Physical limit** | Eventually hits biophysical ceilings | Can involve reducing, stopping, or reversing expansion |
 
-Everyday reality makes the split unmistakable. A company can grow revenue while degrading the watershed it depends on. A city can expand in population while becoming less liveable. A cancer grows — yet nobody mistakes that growth for progress.
+Everyday reality makes the split unmistakable. When **Simon Kuznets** first presented national income accounts to the US Congress in 1934, he explicitly cautioned lawmakers not to confuse raw income volume with national wellbeing. Yet modern policy still treats expanding GDP as an automatic proxy for human flourishing.
 
-Conversely, real progress happens every day without material expansion. An organisation cuts layers of pointless bureaucracy and becomes sharper. An economy lowers raw energy and resource throughput while improving health, housing, and daily dignity.
+Consider two concrete contrasts. A regional economy can record rising GDP from soaring traffic congestion, flood-damage repairs, and stress-related medical billing — **Growth Without Progress**. Conversely, a city that retrofits damp social housing lowers household energy bills and cuts winter hospital admissions, shrinking raw utility and emergency turnover while dramatically improving human health — **Progress Without Growth**.
 
-Growth can be positive, negative, or neutral depending on *what* is growing and its consequences. Progress always asks whether living **States-of-Beings** and their operating environment actually improved.
+Growth can be positive, negative, or neutral depending on *what* is growing and its consequences. Progress always asks whether living **States-of-Beings** and their operating environment actually improved. Placing Progress first also steps cleanly past the sterile ideological trench war between *"growth at all costs"* and *"degrowth everywhere"*: clean water, medical knowledge, and ecological restoration ought to grow, while wasteful churn and toxic extraction ought to shrink.
 
 ---
 
@@ -63,7 +63,7 @@ Putting progress rather than growth at the centre of an economic system does not
 
 ## Progress Through Doing Less and Ending Cleanly
 
-This distinction opens a vital question that growth-first economics refuses to ask: **can a project, a rule, an organisation, or an economy make genuine progress by getting smaller, doing less, or ceasing to exist?**
+This distinction opens a vital question that growth-first economics rarely asks: **can a project, a rule, an organisation, or an economy make genuine progress by getting smaller, doing less, or ceasing to exist?**
 
 **Yes.** Just as living organisms move through finite lifecycles of birth, growth, maturity, renewal, and death (**4.3.1 States-of-Beings**), and healthy problem **Swarms** form, adapt, and dissolve once a breakdown is resolved (**4.3.4 Ways of Organising**), lasting progress never demands endless expansion.
 

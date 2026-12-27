@@ -47,7 +47,9 @@ In daily life, those pressures rarely arrive one at a time. They stack:
 
 ## When Personal Strain Meets Larger Systems
 
-What stands out at the personal layer is how little of this strain is purely individual. A household can be diligent, thrifty, and caring — yet still feel squeezed by housing markets, fragmented health services, opaque contracts, and unreliable transport.
+What stands out at the personal layer is how little of this strain is purely individual. Fixed monthly commitments — rent or mortgage payments, energy bills, childcare fees, and commuting costs — leave millions of working households with almost no financial or temporal margin. A single unexpected shock, such as a broken boiler, a delayed benefit payment, or a parent's sudden hospital admission, cascades rapidly through sleep, work reliability, and family relationships.
+
+A household can be diligent, thrifty, and caring — yet still feel squeezed by housing markets, fragmented health services, opaque contracts, and unreliable transport. When essential services optimise their own internal targets, the unpaid coordination burden lands quietly on the kitchen table: chasing referrals by phone during lunch breaks, deciphering utility tariffs, or filling gaps left by understaffed clinics.
 
 People rarely suffer because they forgot to work harder. More often, personal and household life absorbs the downstream fallout of how organisations and wider societies are structured. Looking next at **[1.2 Organisations (Meso)](./02-organisational-and-business-problems.md)** reveals that the people running institutions face a remarkably parallel set of recurring breakdowns.
 
