@@ -66,6 +66,9 @@ An economic theory is only as useful as what it changes — and what it survives
 ### Challenge, Critique & Collaborate
 The **BUMPONOMICS®** method is free for anyone to practise independently without software or fees; this book is published under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) to protect authorial integrity against unapproved commercial repackaging. Here is an open invitation to readers, practitioners, students, and economists: **apply Proof-of-Problem to economics itself** — test every assumption in this book against reality, share and corroborate real breakdowns in today's economic systems on the [BUMPS® Platform](https://www.bumps.app), and send your sharpest critique or seminar questions via the **[Contact](/connect)** page.
 
+### The Real Test
+For me, the real test of everything in these pages is simple: whether **BUMPONOMICS®** equips my two daughters with the thinking and skills to navigate whatever comes their way — whether that is a falling-out with friends, shifting social pressures, building a career, family planning and parenting, starting a business, or deciding how to vote in an election. Whatever the situation, if **BUMPONOMICS®** and **BUMPS®** help them progress, then writing this book was worth every bit of effort.
+
 ---
 
 *No problems, no progress.* The work of building an economy that works for life begins with the real problems right in front of us.

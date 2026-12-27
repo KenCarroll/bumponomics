@@ -43,6 +43,7 @@ Notice the unmistakable rhythm in Ken's own words:
    - Max **5** bold-lead-in bullets (`* **Label:** ...`) per chapter — write connected book prose.
    - At least **1** short punchy sentence (`≤ 9w`) in every standalone chapter.
 5. **Break the Cookie-Cutter Chapter Template:** Not every chapter needs an epigraph at the top, a horizontal rule every 150 words, or a 3-bullet `Key Points` box at the bottom. Open with a live scene, a blunt question, or a real human stake; close on a resonant line that pulls the reader into the next page.
+6. **The Two Daughters Test (Ultimate Human Benchmark):** Before shipping any chapter, revision, or **BUMPSKILLS™** requirement, ask: *does this genuinely equip a real young adult — like Ken's two daughters — to navigate whatever comes their way (friendships, social pressures, careers, parenting, building a business, or voting in elections), or does it read like an abstract seminar lecture?* If it fails that test, rewrite it until it works in real life.
 
 ---
 
