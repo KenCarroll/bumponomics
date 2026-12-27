@@ -228,7 +228,7 @@ function buildBookSidebar(contentRoot) {
       ]
     },
     {
-      text: 'Conclusion',
+      text: 'Conclusion — Game Over?',
       link: '/conclusion',
       collapsed: false,
       items: [

@@ -1,16 +1,24 @@
 ---
 layout: doc
-title: "Conclusion"
+title: "Conclusion — Game Over?"
 ---
 
-# Conclusion
+# Conclusion — Game Over?
 
 > *"The man who has no more problems to solve, is out of the game."*
 > — **Elbert Hubbard** (1856–1915)
 
-We began with a practical, demanding question: **how do we steer economics towards long-term viability so that it works for living systems and endures for our lifetimes?**
+**Are we looking at Game Over?**
 
-Across five parts, this book traced a self-correcting path from shared lived reality to daily practice:
+Look squarely at the forces converging at once: a growth-dependent economic pyramid scheme colliding with ageing populations, rapid AI automation, climate instability, and tightening energy and material limits. Keep playing by today's rules, and every scale gets squeezed harder.
+
+In the climax of the 1983 film ***WarGames*** (directed by **John Badham**), the military supercomputer runs every possible escalation scenario and reaches the only logical verdict: *"A strange game. The only winning move is not to play. How about a nice game of chess?"*
+
+Today's growth-only economic game is just as unwinnable on a finite planet. The answer is not to play a broken game harder. **It is to play a different game.**
+
+**BUMPONOMICS®** is that different game. Endless physical extraction is impossible, yet **continuous, open-ended progress** is not. Played well as an infinite game (**James P. Carse**, 1986), transforming real problems into lasting capability and wider living options (**+GIVE**) inside biophysical limits, humanity never runs out of meaningful progress.
+
+Across five parts, this book traced how to make that shift from shared lived reality to daily practice:
 
 * **Part I** established our common ground, looking squarely at lived personal (Micro), organisational (Meso), and societal/planetary (Macro) problems.
 * **Part II** traced how today's economic system cuts across all three layers: its boundaries, colliding incentives, evolutionary limits, and what seventeen schools of thought, five revolutions, and eight national turnarounds have already tried.
