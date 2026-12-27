@@ -34,7 +34,7 @@ Strip away the financial layer and look at physical and human reality. Every hou
 | **2** | <BumpsIcon name="attention" :size="16" /> **Cognitive Bandwidth & Attention** | Bounded focus & working memory (**Mullainathan & Shafir**, 2013). | Chronic money stress, fatigue, outrage feeds. |
 | **3** | <BumpsIcon name="resources" :size="16" /> **Physical Materials & Capital** | Finite ores, land, tools, and infrastructure (**Georgescu-Roegen**, 1971). | Disposable churn, planned obsolescence, unrecycled waste. |
 | **4** | <BumpsIcon name="energy" :size="16" /> **Net Energy (EROI)** | Usable surplus left after extraction (**Hall**, 2017). | Falling net yields & heavy grid-rebuild costs. |
-| **5** | <BumpsIcon name="environment" :size="16" /> **Living Ecosystems** | Biological regeneration clocks (**Daly**, 1996). | Topsoil loss, drained aquifers, biodiversity collapse. |
+| **5** | <BumpsIcon name="environment" :size="16" /> **Living Ecosystems & Planetary Boundaries** | Nine Earth-system ceilings (**Rockström et al.**, 2009; **Raworth**, 2017). | Climate change, freshwater loss, nutrient runoff, biodiversity collapse. |
 
 Look at how easily each ceiling gets crossed while money ledgers still look healthy.
 
@@ -42,7 +42,7 @@ Look at how easily each ceiling gets crossed while money ledgers still look heal
 
 **Physical materials** and **net energy** set the hard industrial floor. Every manufactured tool, cable, or building draws down finite physical stocks and obeys the laws of entropy (**Nicholas Georgescu-Roegen**, *The Entropy Law and the Economic Process*, 1971). Systems ecologist **Charles A. S. Hall** (*Energy Return on Investment*, 2017) showed that gross energy numbers mislead us: what actually powers civilisation is *net energy*, the surplus left after paying the physical cost of mining, refining, and building power grids.
 
-**Living ecosystems** sit underneath all four. Fertile topsoil, clean watersheds, stable climate cycles, and biodiversity regenerate on slow biological clocks, or not at all once pushed past collapse (Chapter 1.3). No factory can manufacture a living river basin once it dies.
+**Living ecosystems and planetary boundaries** sit underneath all four. **Johan Rockström and the Stockholm Resilience Centre** (2009; updated **Richardson et al.**, 2023) mapped nine hard Earth-system ceilings — climate stability, freshwater cycles, land use, biodiversity, nutrient loading, oceans, air, ozone, and chemical pollution — the exact ecological ceiling **Kate Raworth** (*Doughnut Economics*, 2017) placed around human prosperity (Chapter 1.3). No factory can manufacture a living river basin or a stable climate once it tips.
 
 ---
 
