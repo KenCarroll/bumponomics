@@ -9,6 +9,16 @@ title: "Version History & Change Log"
 
 ---
 
+## Living Edition v1.1 — 27 December 2026
+
+**5-Part Edition Restructure, Directing AI Agents & Full Editorial Polish**
+
+* **Streamlined 5-Part Book Architecture:** Consolidated Parts V and VI into a flat **[Part V — Practical Applications](/05-seeing-it-in-motion/00-part-5-summary)** (`5.1 Personal Life` through `5.11 Directing AI Agents`), moved cross-scale integration chapters into **Part IV (`4.9 Integration and Compatibility`)**, placed **The Author's Compass** under **[Conclusion](/conclusion)**, reordered **[Next Steps](/next-steps/index)** (*Everyday Life → BUMPSKILLS™ → BUMPS® App*), and organised **Appendices A–D** (including Worked Examples `D.1`–`D.3`).
+* **Part III Strategic Clarity & Visuals:** Reframed `3.2.6` as *How — Rudderless Steering*, placed *Systems Thinking*, *Networks Thinking*, and *Cybernetics* under `3.3.6 How — Problem-Solving Problem Solving`, added the **Four Clocks Colliding** visual dashboard (`3.2.4`), and grounded `3.2.2` (*The Need for Change*) and `Conclusion` in personal real-life clarity.
+* **End-to-End Editorial & Mechanical Quality Ratchet:** Completed a 4-track end-to-end editorial, economic, accessibility, and trademark audit across all 105 pages, enforcing voice rhythm, citation discipline, anchor integrity, and WCAG AA contrast.
+
+---
+
 ## Living Edition v1.0.1 — 16 December 2026
 
 **BUMPS-Berg Anatomy, System of Bumps, MPEG Bumpstrata™ & Multi-Participant Inquiry**
@@ -43,4 +53,4 @@ title: "Version History & Change Log"
 
 ### Coming Next (v1.1 Horizon)
 * Additional first-hand Meso case studies (including further anonymised organisational transformations).
-* Live annotated screenshots, corroborated real-world cases, and historical **Bumpstrata™** traces from the [BUMPS Platform](https://www.bumps.app) upon platform launch.
+* Live annotated screenshots, corroborated real-world cases, and historical **Bumpstrata™** traces from the [BUMPS® Platform](https://www.bumps.app) upon platform launch.

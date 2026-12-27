@@ -53,7 +53,7 @@ Look at where money sits: **inside Resources**. Vital and fast, never the whole 
 Earlier tools, from **Cost–Benefit Analysis** (**Dupuit**, 1844) to the **Balanced Scorecard** (**Kaplan & Norton**, 1992) and **Triple Bottom Line / ESG** (**Elkington**, 1994), tried to widen financial accounts. Yet they either forced living realities back into artificial dollar guesses or decayed into voluntary checklists detached from real problems.
 
 > [!NOTE] <BumpsIcon name="perspective" :size="16" /> From the Field: Metric Theatre Without Proof-of-Problem
-> Inside a major pan-European telecom operator, a finance-led delivery team was tasked with improving programme performance across European operations. Without real problem-focus or organisation-design grounding, the team poured huge time and energy into bolting on popular management tools (**Balanced Scorecards, KPIs, and OKRs**) to fix *assumed* problems they had never actually verified on the ground.
+> Inside a major pan-European telecom operator, a finance-led delivery team was tasked with improving programme performance across European operations. Without real problem-focus or organisation-design grounding, the team poured huge time and energy into bolting on popular management tools (**Balanced Scorecards, KPIs, and OKRs**) to fix *assumed* problems they had never actually verified on the ground. Months later, the dashboards glowed green while the real delivery bottlenecks underneath kept widening.
 
 ---
 
@@ -82,7 +82,9 @@ flowchart LR
 
 Drawing on **Werner Ulrich's** *Boundary Critique* (1983), checking all four boundaries shuts down invisible dumping grounds. It exposes immediately when a local win only works by pushing unpriced harm onto neighbours or nature.
 
-When two outcomes clash head-on (such as urgent housing versus fragile habitat), hard ecological limits, *Demise* risks, and **cash-flow solvency** inside `Self` (*Resources*) act as non-negotiable viability floors. **TRADE-OFFS** never collapses all nine pillars into one fake shadow price. Open market pricing clears fungible `Resources` inside the safe corridor, while non-fungible clashes get settled through explicit local Compass priority rankings and fair reciprocity (**Kahneman, Knetsch & Thaler**, 1986; **Axelrod**, 1984).
+When two outcomes clash head-on (such as urgent housing versus fragile habitat), hard ecological limits, *Demise* risks, and **cash-flow solvency** inside `Self` (*Resources*) act as non-negotiable viability floors. **TRADE-OFFS** never collapses all nine pillars into one fake shadow price. Open market pricing clears fungible `Resources` inside the safe corridor.
+
+Inside that corridor, explicit local Compass priorities and fair reciprocity (**Kahneman, Knetsch & Thaler**, 1986; **Axelrod**, 1984) settle small-group choices. Across large, anonymous markets with asymmetric power, however, those hard **OFFS** viability floors cannot rest on goodwill: they are held by binding law, liability, ecological caps, and polycentric enforcement.
 
 Multi-party **TRADE-OFFS** also carries real coordination costs (**Ronald Coase**, 1937). Use it for structural rule-setting and major spillovers, never to replace fast everyday market clearing.
 

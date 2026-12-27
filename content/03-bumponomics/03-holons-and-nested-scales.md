@@ -52,9 +52,9 @@ Matching the Space to the problem also explains *why* human beings organise at d
 
 * **LUMPS *(Little UnTransformed Meaningful Problematic Situations — Micro)*:** Consumable everyday problems small enough for an **individual or household** to handle inside their own finite energy and bandwidth.
 * **BUMPS® *(Big UnTransformed Meaningful Problematic Situations™ — Meso)*:** Problems **bigger than one person can handle alone**, compelling people to **organise** into teams, businesses, communities, and Swarms.
-* **HUMPS *(Huge UnTransformed Meaningful Problematic Situations — Macro, or Hyper-BUMPS)*:** Sweeping societal and planetary breakdowns requiring **organisations of organisations**. They must be broken down into workable **BUMPS®** and consumable **LUMPS** so ordinary people are not paralysed by scale.
+* **HUMPS *(Huge UnTransformed Meaningful Problematic Situations — Macro)*:** Sweeping societal and planetary breakdowns requiring **organisations of organisations**. They must be broken down into workable **BUMPS®** problems and consumable **LUMPS** so ordinary people are not paralysed by scale.
 
-Go back to that flooding river valley. National climate volatility is a **HUMP**, far too vast for any single resident to shift. Broken down honestly, it becomes regional watershed drainage and upstream land-use agreements (**BUMPS®** handled by councils, farmers, and engineers) paired with practical household flood-proofing and street-watch coordination (**LUMPS**).
+Go back to that flooding river valley. National climate volatility is a **HUMP**, far too vast for any single resident to shift. Broken down honestly, it becomes regional watershed drainage and upstream land-use agreements (**BUMPS®** problems handled by councils, farmers, and engineers) paired with practical household flood-proofing and street-watch coordination (**LUMPS**).
 
 <ShareableQuote
   label="Consumable Scale"

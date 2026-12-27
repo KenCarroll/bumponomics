@@ -29,9 +29,9 @@ Everything in **BUMPONOMICS®** — usable in a household, a boardroom, a counci
 
 ## 4. Visualise & Steer *(Landscapes, Compasses & +GIVE)*
 * **Give Problems Shared Form (`4.6.1`–`4.6.3`):** Turn invisible strain into a shared **Visual Bump** (mapping non-uniform **Problem Moats** blocking access), compose connected strains into a living **BUMPSCAPE™**, and slice vertically through **Bumpstrata™** to expose yesterday's leftover fixes.
-* **Steer by Self-Authored Compasses & MAP (`4.1.1`, `4.3.5`, `5.1`):** Define *Direction*, *Anti-Direction*, and *Non-Negotiable Boundaries* — using **The MAP Principle** (*Mutually Assured Progress*) to align rivals around shared future horizons and rallying temporary **Swarms** that dissolve cleanly once problems transform.
-* **Verify +GIVE & Human Sovereignty (`4.7.1`–`4.7.2`, `5.6.1`–`5.6.2`):** Measure real progress by expanding living variety (**+GIVE**) inside hard biophysical ceilings, keeping **Large Living Networks** and living humans strictly sovereign over **Statistical Intelligence (SI)**.
+* **Steer by Self-Authored Compasses & MAP (`4.1.1`, `4.3.4`, `4.3.5`):** Define *Direction*, *Anti-Direction*, and *Non-Negotiable Boundaries* — using **The MAP Principle** (*Mutually Assured Progress*) to align rivals around shared future horizons and rallying temporary **Swarms** that dissolve cleanly once problems transform.
+* **Verify +GIVE & Human Sovereignty (`4.7.1`–`4.7.2`, [Conclusion — The Author's Compass](/04-possible-directions-and-transition/42-the-authors-compass)):** Measure real progress by expanding living variety (**+GIVE**) inside hard biophysical ceilings, keeping **Large Living Networks** and living humans strictly sovereign over **Statistical Intelligence (SI)**.
 
 ---
 
-*Go deeper:* **[Introduction & 60-Second TL;DR](/introduction)** · **[The Nine Rules](/conclusion#the-nine-rules-of-bumponomics)** · **[Principles & Heuristics](/principles)** · **[Key Points at a Glance](/key-takeaways)** · **[Common Use-Cases](/05-seeing-it-in-motion/03-common-use-cases)** · **[bumps.app ↗](https://www.bumps.app)**
+*Go deeper:* **[Introduction & 60-Second TL;DR](/introduction)** · **[The Nine Rules](/conclusion#the-nine-rules-of-bumponomics)** · **[Hard Constraints of Reality](/principles)** · **[Key Points at a Glance](/key-takeaways)** · **[Part V — Practical Applications](/05-seeing-it-in-motion/00-part-5-summary)** · **[bumps.app ↗](https://www.bumps.app)**

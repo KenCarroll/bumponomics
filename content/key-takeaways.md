@@ -5,7 +5,7 @@ title: "Key Points — The Book at a Glance"
 
 # Key Points — *BUMPONOMICS®* at a Glance
 
-This companion reference distils the core economic arguments of **BUMPONOMICS®** (*Living Edition v1.0*) across all six Parts — designed for rapid review, teaching, critique, and executive briefings.
+This companion reference distils the core economic arguments of **BUMPONOMICS®** (*Living Edition*) across all five Parts — designed for rapid review, teaching, critique, and executive briefings.
 
 > [!TIP] Short on time? Read by layer:
 > Jump straight into **[Micro (Individuals & Families)](/for-individuals)**, **[Meso (Businesses & Teams)](/for-business-leaders)**, **[Macro (Policy & Society)](/for-policymakers)** — or grab **[The Nine Rules of BUMPONOMICS®](/conclusion#the-nine-rules-of-bumponomics)** in 60 seconds.
@@ -98,18 +98,23 @@ This companion reference distils the core economic arguments of **BUMPONOMICS®*
 
 ---
 
-## Appendix D — Worked Examples
-- **[Appendix D.1 — An End-to-End Example](/05-seeing-it-in-motion/01-a-worked-example-end-to-end):** Every mechanism connects in a single 6-week loop — from corroborated 4D harm and falsifiable action to verified **+GIVE** review and clean Swarm dissolution.
-- **[Appendix D.2 — Planning and Project Management](/05-seeing-it-in-motion/07-planning-and-project-management):** Places **SPARRING** upstream and around budgets, Waterfall, Agile, and digital project tools (**Flyvbjerg**, 2023; **Papadonikolaki & Morgan**, 2026).
-- **[Appendix D.3 — Transforming a Health System](/05-seeing-it-in-motion/05-transforming-a-health-system):** Connects GPs, hospitals, social services, emergency services, and unpaid family carers around shared **4D** sensing and **States-of-Beings+**.
+## Conclusion — The Author's Compass
+- **[Conclusion & The Nine Rules](/conclusion):** Brings all five parts together into **The Nine Rules of BUMPONOMICS®**, **The Real Test**, and how the author uses **BUMPS®** to navigate.
+- **[The Author's Compass](/04-possible-directions-and-transition/42-the-authors-compass):** Transparently separates the neutral progress engine from the author's own strategic heading.
+- **[GIVE Over GDP](/04-possible-directions-and-transition/02-give-over-gdp-and-progress-traps):** **GIVE** (*Gross Increased Variety of Environment*) is a distributed viability check that respects biophysical ceilings and catches progress traps early.
+- **[Human Sovereignty in an AI Economy](/04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy):** **Human Intelligence (HI) over Statistical Intelligence (SI)** — steering human focus onto the vast upper strata of problems AI cannot reach, backed by Human-Only Sanctuaries, quarantined AI drafts, and human-only attestations.
+- **[Future Horizons](/04-possible-directions-and-transition/04-the-balance-sheet-and-future-horizons):** **Three distinct funding pots** protect long-term pensions and infrastructure via Stewardship Bonds and Outcome Funds while isolating **Marketplace of Problems** risk — backed by a 4-year Political Shield.
+- **[Societal Implications](/04-possible-directions-and-transition/05-societal-implications-pestel):** Across PESTEL dimensions, shifts politics towards continuous civic telemetry and voting-by-contributing (**Landemore**, 2020), re-orients education around **General Problem Transformers**, moves capital to Stewardship Bonds and Problem Marketplaces, integrates humanity with nature, and grounds law in what works.
 
 ---
 
-## Conclusion — The Author's Compass
-- **[GIVE Over GDP](/04-possible-directions-and-transition/02-give-over-gdp-and-progress-traps):** **GIVE** (*Gross Increased Variety of Environment*) is a distributed viability check that respects biophysical ceilings and catches progress traps early.
-- **[Human Sovereignty in an AI Economy](/04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy):** **Human Intelligence (HI) over Statistical Intelligence (SI)** — steering human focus onto the vast upper strata of problems AI cannot reach, backed by Human-Only Sanctuaries, quarantined AI drafts, and human-only attestations.
-- **[Future Horizons](/04-possible-directions-and-transition/04-the-balance-sheet-and-future-horizons):** **Three distinct funding pots** protect 2045 pensions and long-term infrastructure via Stewardship Bonds and Outcome Funds while isolating **Marketplace of Problems** risk — backed by a 4-year Political Shield.
-- **[Societal Implications](/04-possible-directions-and-transition/05-societal-implications-pestel):** Across PESTEL dimensions, shifts politics towards continuous civic telemetry and voting-by-contributing (**Landemore**, 2020), re-orients education around **General Problem Transformers**, moves capital to Stewardship Bonds and Problem Marketplaces, integrates humanity with nature, and grounds law in what works.
+## Appendices A–D
+- **[Appendix A — Falsifying BUMPONOMICS®](/next-steps/04-falsification):** Declares upfront five observable failures that would prove **BUMPONOMICS®** wrong (**Popper**, 1959).
+- **[Appendix B — Future Research](/next-steps/05-future-research):** Explores mathematical patterns across problem landscapes, uncovered vs. created problems (**Kauffman**, 2000), and the **Bumpivores** cultural frontier.
+- **[Appendix C — Flagship Projects](/next-steps/06-flagship-projects):** Outlines the **Open Public Problems Initiative** and the AI-assisted **Historical Bumpstrata™ Dig** under strict **HI over AI** governance.
+- **[Appendix D.1 — An End-to-End Example](/05-seeing-it-in-motion/01-a-worked-example-end-to-end):** Every mechanism connects in a single 6-week loop — from corroborated 4D harm and falsifiable action to verified **+GIVE** review and clean Swarm dissolution.
+- **[Appendix D.2 — Planning and Project Management](/05-seeing-it-in-motion/07-planning-and-project-management):** Places **SPARRING** upstream and around budgets, Waterfall, Agile, and digital project tools (**Flyvbjerg**, 2023; **Papadonikolaki & Morgan**, 2026).
+- **[Appendix D.3 — Transforming a Health System](/05-seeing-it-in-motion/05-transforming-a-health-system):** Connects GPs, hospitals, social services, emergency services, and unpaid family carers around shared **4D** sensing and **States-of-Beings+**.
 
 ---
 

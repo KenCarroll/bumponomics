@@ -35,7 +35,7 @@ Before bolting on a new permanent agency, ministries test whether a chronic brea
 
 Picture a national health and housing system trapped in a classic **Wrong-Pocket Problem**. Across older urban and rural districts, damp, poorly insulated homes trigger thousands of avoidable winter respiratory hospital admissions every year. Local housing councils bear the upfront retrofit cost on stretched municipal budgets, while the national health ministry pays the far steeper emergency hospital bills — raising headline GDP through crisis care while driving **-GIVE**.
 
-Rather than announcing a sweeping, top-down national insulation decree that stalls in contractor bottlenecks, ministries break the **HUMP** into regional **BUMPS®** and local **LUMPS**. Corroborated regional **BUMPSCAPES™** overlay municipal damp-housing records directly onto winter emergency-ward admission postcodes, making the broken budgetary boundary undeniable.
+Rather than announcing a sweeping, top-down national insulation decree that stalls in contractor bottlenecks, ministries break the **HUMP** into regional **BUMPS®** problems and local **LUMPS**. Corroborated regional **BUMPSCAPES™** overlay municipal damp-housing records directly onto winter emergency-ward admission postcodes, making the broken budgetary boundary undeniable.
 
 Applying **WHO'S R-ARSED** symmetrically to government itself exposes why the deadlock persisted for decades: siloed treasury accounting rules *Hinder* prevention because one ministry cannot credit savings earned inside another, while emergency clinical staffing agencies *Revolve* around predictable winter surges.
 

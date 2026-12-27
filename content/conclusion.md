@@ -15,7 +15,7 @@ Across five parts, this book traced a self-correcting path from shared lived rea
 * **Part I** established our common ground, looking squarely at lived personal (Micro), organisational (Meso), and societal/planetary (Macro) problems.
 * **Part II** traced how today's economic system cuts across all three layers: its boundaries, colliding incentives, evolutionary limits, and what seventeen schools of thought, five revolutions, and eight national turnarounds have already tried.
 * **Part III — Choosing a Strategy** paused to synthesise what Parts I and II revealed: framing Strategy as choosing what we will and will not do, distilling nine fractal guiding principles for a **Viable Economic Model**, and grounding *"problem-solving problem solving"* in Systems Thinking, Networks Thinking, and Cybernetics.
-* **Part IV** built **BUMPONOMICS®** from the ground up: from a Theory of Progress, **Places**, **Participants** (States-of-Beings, Energy and Bandwidth, DEBASE, Compasses, Swarms, Game Theory, and **The MAP Principle**), and **Problems** (4Ds, Proof-of-Problem, Complexity, Dynamics) through **SPARRING**, **TRADE-OFFS**, **Visualising Problems** (Visual Bump, Problem Moats, **BUMPSCAPES™**, **Bumpstrata™**), **Living and Artificial Intelligence** (Large Living Networks and bridging AI), the **Decision-Making Ladder of Consequences**, and **Integration and Compatibility** (`4.9`).
+* **Part IV** built **BUMPONOMICS®** from the ground up: setting a **Compass** and a Theory of Progress, mapping **Places**, **Participants**, and **Problems**, putting them in motion through **SPARRING** and **TRADE-OFFS**, visualising shared landscapes (**BUMPSCAPES™** and **Bumpstrata™**), keeping living intelligence sovereign over AI, ordering choices along the **Decision-Making Ladder of Consequences**, and plugging cleanly into existing tools and economies (`4.9`).
 * **Part V — Practical Applications** put the framework directly to work across eleven everyday arenas (`5.1 Personal Life` through `5.11 Directing AI Agents`), backed by three step-by-step worked examples in **Appendix D**.
 
 ---
@@ -36,7 +36,7 @@ For everyday practice across a household, an enterprise, a worker group, or a ci
 
 ### <BumpsIcon name="give" :size="19" /> III. Rewards, Viability, and Sovereignty
 7. **Reward Transforming Problems into Enablers, Not Maintaining Them:** Make qualified problems visible, accessible, and actionable in open marketplaces that reward evolving or dissolving problems into lasting enablers rather than sustaining symptoms or bolting on permanent solution scaffolding left behind to maintain forever.
-8. **Steer by Distributed Compasses and MAP Towards +GIVE:** Pair self-authored Compasses, **The MAP Principle** (*Mutually Assured Progress* over **MA(4)D**), dynamic Swarms, and auditable polycentric governance with **+GIVE** (*Gross Increased Variety of Environment*) checked against hard biophysical boundaries.
+8. **Steer by Distributed Compasses Towards +GIVE:** Pair self-authored Compasses, **Mutually Assured Progress**, adaptive Swarms, and auditable polycentric governance with **+GIVE** (*Gross Increased Variety of Environment*) checked against hard biophysical boundaries.
 9. **Protect Living Human Sovereignty:** Use AI for analytical scale while keeping living humans strictly sovereign: Human-Only Sanctuaries, quarantined AI drafts, privacy-preserving collective sensing, and human-only attestations on consequential reviews.
 
 ---

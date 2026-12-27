@@ -54,7 +54,7 @@ We do not "manage" problems like shameful mistakes. We **spar** with them, espec
 
 Pause for a second and look back at the book in your hands.
 
-Every chapter you read so far in Part IV (from Conditions for Progress, Situations, Local to Global, and the Technosphere to **States-of-Beings**, **DEBASE**, **Compasses**, **Swarms**, **WHO'S R-ARSED**, the **4Ds**, **Proof-of-Problem**, and **Forming Problems**) ran a **micro SPARRING session**: opening inside a real situation, surfacing the problem, introducing a response, and checking the result.
+Every chapter you read so far in Part IV (from Compasses and Places to Participants and Problems) ran a **micro SPARRING session**: opening inside a real situation, surfacing the problem, introducing a response, and checking the result.
 
 Zoom out one level further, and **this whole book is itself one Macro SPARRING session**. Part I set out our shared **Situation**, Part II examined today's economic system as the existing **Action** and its **Results**, Part III ran our **Review** and strategic choice, Part IV builds **BUMPONOMICS®** as a new **Action**, and Part V, Conclusion, and the Appendix put the loop into live **Iteration** across scales.
 
@@ -78,7 +78,7 @@ Five practical rules keep **SPARRING** from drifting into busywork or blind opti
 | **Chaotic** | Immediate stabilising action (*act–sense–respond*). | Stabilise *Demise* first; run formal corroboration once bleeding stops. |
 
 4. **Low-Bandwidth Defaults and Deliberation Costs:** Stress shrinks working memory (Chapter 4.3.2), and deliberation itself carries a real opportunity cost. Everyday Micro **SPARRING** stays light with automatic sunset triggers. Full **DEBASE** and multi-party cost accounting (Chapter 4.5.2) stay reserved for high-externality or structural rule-setting choices, never routine shopping.
-5. **Borrowing Moves From the Biosphere and Toolkits:** Instead of inventing every *Action* or *Evolve* move from scratch, participants can treat Earth's 4.2-billion-year **Biosphere** as a tested library (**Biomimicry**) alongside structured reframing toolkits like **TRIZ** and **SCAMPER** (*Substitute, Combine, Adapt, Modify, Put to another use, Eliminate, Reverse*).
+5. **Borrowing Moves From Nature and Proven Toolkits:** Instead of inventing every move from scratch, participants can treat Earth's 4.2-billion-year **Biosphere** as a tested design library (**Biomimicry**) alongside structured reframing toolkits (Chapter 4.9.3) that break routine habits.
 
 Every move inside a SPARRING loop spends finite energy and shifts real bills across people and nature. **[4.5.2 TRADE-OFFS](./17-trade-offs.md)** sets out the multi-party ledger that puts those real costs on the table before anyone acts.
 

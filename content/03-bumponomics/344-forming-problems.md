@@ -35,7 +35,7 @@ Forming a problem well, especially a messy one, means paying deliberate attentio
 ### Shaping the Boundary (Dimensions 4–6)
 4. **Framing:** How you view the problem from where you stand, noticing what your angle lights up and what it leaves in shadow.
 5. **Naming:** How you put the problem into plain words. Loaded labels smuggle in hidden bias or pet solutions; plain naming keeps reality open to inspection.
-6. **Containing:** How you bound the problem so it stays workable without pretending wider forces do not exist, breaking vast Macro **HUMPS** into workable **BUMPS®** and consumable **LUMPS** (Chapter 4.2.2). Drawing that line is a working guess at a **Markov blanket** (Chapter 2.2.1). Grouping linked problems into a shared **Space** is a nested **Separation of Concerns** (**Edsger Dijkstra**, 1974) judgement built for finite human minds.
+6. **Containing:** How you bound the problem so it stays workable without pretending wider forces do not exist, breaking vast Macro **HUMPS** into workable **BUMPS®** problems and consumable **LUMPS** (Chapter 4.2.2). Drawing that line is a working guess at a **Markov blanket** (Chapter 2.2.1). Grouping linked problems into a shared **Space** is a nested **Separation of Concerns** (**Edsger Dijkstra**, 1974) judgement built for finite human minds.
 
 ### Navigating Social Tension (Dimensions 7–9)
 7. **Blaming:** The reflex to pin systemic breakdowns onto easy scapegoats instead of inspecting the rules and incentives keeping the problem alive.
@@ -50,6 +50,6 @@ Compare two ways of forming the exact same breakdown inside a busy outpatient cl
 
 Formed well across the three triads, the clinic grounds shared **Experience** and **Circumstance** (phone lines jammed between 8:00 and 9:00 a.m. by repeat test-result calls), **Contains** the boundary to morning triage instead of blaming staff, and **Names** the breakdown plainly: *"patients cannot tell whether their test results are ready without ringing reception."* Standing on **Common Ground**, clinicians, receptionists, and patients spot cheaper moves immediately, such as automated result-ready texts, dissolving the backlog without one blame meeting.
 
-Forming a problem never means **locking it in concrete**. Real **BUMPS®** (*Big UnTransformed Meaningful Problematic Situations™*) are complex adaptive clusters of interacting **4D** problems. They shift the moment you touch them. Honest formation simply hands everyone a live starting line, which iterative action and review (Chapter 4.5.1) test and reshape in motion.
+Forming a problem never means **locking it in concrete**. Real **BUMPS®** problems (*Big UnTransformed Meaningful Problematic Situations™*) are complex adaptive clusters of interacting **4D** problems. They shift the moment you touch them. Honest formation simply hands everyone a live starting line, which iterative action and review (Chapter 4.5.1) test and reshape in motion.
 
 Yet two well-formed problems carrying identical severity can behave completely differently once you poke them. We unpack why next in **[4.4.5 Problem Complexity](./345-problem-complexity.md)**.

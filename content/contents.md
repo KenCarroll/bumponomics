@@ -19,8 +19,8 @@ title: "Table of Contents"
 
 * <BumpsIcon name="compass" :size="17" /> **[Introduction](./introduction.md):** Why *BUMPONOMICS®* exists, the 60-second TL;DR, the core thesis (aligning Micro, Meso, and Macro States-of-Beings), and how this book is structured.
 * <BumpsIcon name="playbook" :size="17" /> **[The BUMPONOMICS® Playbook on One Page](./playbook.md):** A printable, single-page quick-reference card covering *See → Qualify & Form → Put in Motion → Visualise & Steer*.
-* <BumpsIcon name="rules" :size="17" /> **[Principles & Heuristics](./principles.md):** The six immovable real-world principles and six practical operating heuristics of *BUMPONOMICS®* on one bookmarkable page.
-* <BumpsIcon name="give" :size="17" /> **[Key Points — The Book at a Glance](./key-takeaways.md):** A single scannable reference distilling every chapter's core arguments across Parts I–VI.
+* <BumpsIcon name="rules" :size="17" /> **[Hard Constraints of Reality](./principles.md):** The six immovable real-world constraints that govern *BUMPONOMICS®* on one bookmarkable page.
+* <BumpsIcon name="give" :size="17" /> **[Key Points — The Book at a Glance](./key-takeaways.md):** A single scannable reference distilling every chapter's core arguments across Parts I–V.
 * <BumpsIcon name="perspective" :size="17" /> **[Intellectual Foundations & Related Fields](./foundations.md):** How *BUMPONOMICS®* connects to Systems Thinking, Complexity Science, Cybernetics, TRIZ, Game Theory, Collective Intelligence, Circular & Doughnut Economics, and Stakeholder Capitalism.
 * <BumpsIcon name="playbook" :size="17" /> **[Illustrative Landscapes Across Scales](./scenarios.md):** Nine transparently illustrative scenarios across Micro (Personal), Meso (Professional), and Macro (Social) scales showing how every Action creates the next emergent Problem.
 * <BumpsIcon name="bumpscape" :size="17" /> **[Illustrations — Visual Navigation](./illustrations.md):** Browse and navigate the book visually through every chapter illustration, archival plate, and diagram in reading order.
@@ -157,7 +157,7 @@ title: "Table of Contents"
 ### <BumpsIcon name="review" :size="20" /> Appendix
 * **[Appendix A — Falsifying BUMPONOMICS®](./next-steps/04-falsification.md):** Turning **Karl Popper's** falsifiability standard and **Proof-of-Problem** directly onto **BUMPONOMICS®** and **BUMPS®** thinking itself.
 * **[Appendix B — Future Research](./next-steps/05-future-research.md):** Exploring mathematical patterns in problem landscapes, whether the next problem is uncovered or created, and the **Bumpivores** cultural frontier (children's animation & identity beyond *"entrepreneur"*).
-* **[Appendix C — Flagship Projects](./next-steps/06-flagship-projects.md):** Two public-interest initiatives on the [BUMPS® Platform](https://www.bumps.app) — the **Open Public Problems Initiative** (making the world's public problems visible, accessible, and actionable at scale) and the AI-assisted **Historical Bumpstrata Dig** (excavating the historical problem layers beneath modern civilisation).
+* **[Appendix C — Flagship Projects](./next-steps/06-flagship-projects.md):** Two public-interest initiatives on the [BUMPS® Platform](https://www.bumps.app) — the **Open Public Problems Initiative** (making the world's public problems visible, accessible, and actionable at scale) and the AI-assisted **Historical Bumpstrata™ Dig** (excavating the historical problem layers beneath modern civilisation).
 * **Appendix D — Worked Examples:**
   * **[Appendix D.1 — An End-to-End Example](./05-seeing-it-in-motion/01-a-worked-example-end-to-end.md):** Walking an illustrative problem end-to-end — from raw Situation and 4Ds to SPARRING, TRADE-OFFS, Swarms, and +GIVE.
   * **[Appendix D.2 — Planning and Project Management](./05-seeing-it-in-motion/07-planning-and-project-management.md):** Placing **SPARRING** upstream and around budgets, roadmaps, Waterfall, Agile, and digital project trackers.
@@ -170,7 +170,7 @@ title: "Table of Contents"
 * **[Illustrations](./illustrations.md):** Every visual plate across Parts I–V in reading order — searchable, filterable by Part, with zoom, direct image links, and download.
 * **[The Playbook on One Page](./playbook.md):** The entire **BUMPONOMICS®** method distilled into one actionable reference sheet.
 * **[Key Points — The Book at a Glance](./key-takeaways.md):** Chapter-by-chapter takeaways across all five parts.
-* **[Principles & Constraints](./principles.md):** Core operating guardrails and heuristics.
+* **[Hard Constraints of Reality](./principles.md):** The six immovable real-world constraints governing the framework.
 * **[Illustrative Scenarios](./scenarios.md):** Stress-testing **BUMPONOMICS®** against tough real-world scenarios.
 * **[Intellectual Foundations](./foundations.md):** Nine foundational disciplines and thinkers behind the framework.
 * **Reader Guides:** [For Individuals (Micro)](./for-individuals.md) · [For Business Leaders (Meso)](./for-business-leaders.md) · [For Policymakers (Macro)](./for-policymakers.md)

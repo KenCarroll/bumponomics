@@ -37,6 +37,6 @@ Every extracted capability requirement must use an atomic, unique ID (`BSK-001`,
 ---
 
 ## 4. Operating Cadence & Downstream Handoff Gate
-1. **Baseline Full-Book Audit:** Extract across all 6 Parts (`Parts I–VI`) + `Conclusion & Next Steps` into `docs/bumpskills-requirements.md`, deduplicating overlapping skills while citing every supporting chapter.
+1. **Baseline Full-Book Audit:** Extract across all 5 Parts (`Parts I–V`) + `Conclusion`, `Next Steps`, and `Appendix A–D` into `docs/bumpskills-requirements.md`, deduplicating overlapping skills while citing every supporting chapter.
 2. **Incremental Chapter Sync:** Whenever any new chapter is promoted from `status: draft` → `status: active` (or an existing chapter undergoes a major rewrite), run an incremental pass to add new `BSK-NNN` items or update `Source Chapter(s)` and `Last Synced` metadata in `docs/bumpskills-requirements.md`.
 3. **Rule 35 Black-Box Handoff:** When handing requirements over to a downstream **BUMPSKILLS™** curriculum or `bumps.app` repository, export only capabilities, personas, mastery signals, and failure modes — never prescribe internal file paths or schemas in foreign repositories.

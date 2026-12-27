@@ -43,6 +43,6 @@ Holding cash-flow solvency as a hard *Self* floor, the firm scraps the rebrand a
 
 Inside one quarter, operating margin rebounds without joining a race-to-the-bottom price war, and staff overtime drops back to sane levels. Better still, the founder keeps the business solvent without taking on fresh debt for a glossy rebrand nobody asked for. Seeing real customer **4D** strain beat guessing every single time, and technicians gained real voice in fixing the daily snags they lived with.
 
-Just as honestly, when a sector-wide shock hits every small supplier at once (like surging energy tariffs or rigged public tenders), the firm sees the exact boundary between internal **LUMPS** and shared industry **BUMPS®** needing coalition action.
+Just as honestly, when a sector-wide shock hits every small supplier at once (like surging energy tariffs or rigged public tenders), the firm sees the exact boundary between internal **LUMPS** and shared industry **BUMPS®** problems needing coalition action.
 
 Once an organisation grows past Dunbar's human-scale cap (~150 people), a completely different layer of drag kicks in. We step into that world next in **[5.6 Large Businesses](./06-corporations.md)**.

@@ -586,17 +586,38 @@ for (const file of filesToInspect) {
   checkFile(file);
 }
 
-// Check 5: Internal Link Integrity & Chapter-Number Parity Audit (QA-2026-12-18-006 + QA-2026-12-27-015)
+// Check 5: Internal Link Integrity, Anchor-Slug Parity & Chapter-Number Parity Audit (QA-2026-12-18-006 + QA-2026-12-27-015 + QA-2026-12-27-017)
 const mdFiles = filesToInspect.filter((f) => f.endsWith('.md'));
 const chapterNumByPath = new Map();
 const validChapterNums = new Set();
+const headingSlugsByPath = new Map();
+
+function slugifyHeading(raw) {
+  return raw
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/[*_`®™©]/g, '')
+    .replace(/&amp;/g, ' ')
+    .toLowerCase()
+    .replace(/[^a-z0-9\s-]/g, ' ')
+    .trim()
+    .replace(/[\s-]+/g, '-');
+}
+
 for (const f of mdFiles) {
   const txt = fs.readFileSync(f, 'utf8');
+  const abs = path.resolve(f);
   const tm = txt.match(/^title:\s*"(\d+(?:\.\d+)+)\s+/m);
   if (tm) {
-    chapterNumByPath.set(path.resolve(f), tm[1]);
+    chapterNumByPath.set(abs, tm[1]);
     validChapterNums.add(tm[1]);
   }
+  const slugs = new Set();
+  for (const line of txt.split('\n')) {
+    const hm = line.match(/^#{1,6}\s+(.+)$/);
+    if (hm) slugs.add(slugifyHeading(hm[1]));
+  }
+  headingSlugsByPath.set(abs, slugs);
 }
 for (const f of mdFiles) {
   const relPath = path.relative(rootDir, f);
@@ -608,7 +629,8 @@ for (const f of mdFiles) {
     const label = lm[1].replace(/\*\*/g, '').trim();
     const href = lm[2].trim();
     if (!href || /^(https?:|mailto:|#)/.test(href)) continue;
-    const cleanHref = href.split('#')[0].replace(/\.html$/, '').replace(/\.md$/, '');
+    const [rawPath, rawFragment] = href.split('#');
+    const cleanHref = rawPath.replace(/\.html$/, '').replace(/\.md$/, '');
     if (!cleanHref) continue;
     const target = cleanHref.startsWith('/')
       ? (cleanHref === '/' ? path.join(contentDir, 'index.md') : path.join(contentDir, cleanHref.slice(1) + '.md'))
@@ -618,6 +640,15 @@ for (const f of mdFiles) {
       console.error(`   Link "[${label}](${href})" does not resolve to an existing file.\n`);
       totalErrors++;
       continue;
+    }
+    // QA-2026-12-27-017: Verify #fragment anchor matches a real heading slug in the target file
+    if (rawFragment && !isChangelog) {
+      const targetSlugs = headingSlugsByPath.get(path.resolve(target));
+      if (targetSlugs && !targetSlugs.has(rawFragment.toLowerCase())) {
+        console.error(`❌ [BROKEN ANCHOR LINK] ${relPath}`);
+        console.error(`   Link "[${label}](${href})" references missing heading anchor "#${rawFragment}" in "${path.relative(rootDir, target)}" (QA-2026-12-27-017).\n`);
+        totalErrors++;
+      }
     }
     if (!isChangelog) {
       const labelNumM = label.match(/^(?:Chapter\s+|Ch\.\s+)?(\d+(?:\.\d+)+)\b/);

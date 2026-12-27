@@ -8,6 +8,10 @@
   --bumps-type-lead: 1.0625rem;  /* 17px */
   --bumps-type-h3: 1.125rem;     /* 18px */
   --bumps-type-h2: clamp(1.55rem, 2.8vw, 2.05rem);
+  /* WCAG AA contrast parity (>= 4.5:1 on light backgrounds) */
+  --vp-button-brand-bg: #3b55b5;
+  --vp-button-brand-hover-bg: #30479e;
+  --vp-c-text-3: #595962;
 }
 
 html,

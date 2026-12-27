@@ -6,7 +6,6 @@ import DynamicTOC from './components/DynamicTOC.vue'
 import BumpsVideo from './components/BumpsVideo.vue'
 import BumpsAudio from './components/BumpsAudio.vue'
 import SCurveDiagram from './components/SCurveDiagram.vue'
-import TripleDiamondDiagram from './components/TripleDiamondDiagram.vue'
 import ProofOfProblem from './components/ProofOfProblem.vue'
 import SystemContextDiagram from './components/SystemContextDiagram.vue'
 import OvershootCollapseDiagram from './components/OvershootCollapseDiagram.vue'
@@ -29,7 +28,6 @@ export default {
     app.component('BumpsVideo', BumpsVideo)
     app.component('BumpsAudio', BumpsAudio)
     app.component('SCurveDiagram', SCurveDiagram)
-    app.component('TripleDiamondDiagram', TripleDiamondDiagram)
     app.component('ProofOfProblem', ProofOfProblem)
     app.component('SystemContextDiagram', SystemContextDiagram)
     app.component('OvershootCollapseDiagram', OvershootCollapseDiagram)

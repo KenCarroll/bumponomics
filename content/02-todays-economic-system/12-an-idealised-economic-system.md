@@ -38,7 +38,7 @@ For most of human history, indigenous, tribal, kinship, and village societies li
 
 So what created today's split into **Micro**, **Meso**, and **Macro** economics? Scale and interdependence. Eight billion people depend on long-distance trade, complex medical and energy infrastructure, specialised supply chains, and shared planetary commons (climate, oceans, watersheds, disease control) that no single household or village can govern alone.
 
-Yet conventional economics carries a deep crack down the middle: **Microeconomics and Macroeconomics do not obey the same rules.** Like classical physics breaking down when crossing into quantum mechanics, sensible choices at the household or firm level routinely collide with macro debt, GDP, and planetary rules.
+Yet conventional economics still cracks between scales: mainstream macro models routinely collapse diverse households and living limits into a single averaged *"representative agent"* (**Alan Kirman**, 1992), so sensible choices at the household or firm level keep colliding with macro debt, GDP, and planetary rules.
 
 That gives our design a clear foundation: **its core governance and viability principles must be fractal and recursive** (**Benoit Mandelbrot**, 1975; **Stafford Beer**, 1972). Sensing problems, honest accounting, and self-correction should hold consistently across Micro, Meso, and Macro. At the same time, those scale-free rules still pair with **scale-specific macro stabilisers** (such as sovereign counter-cyclical buffers) so simultaneous local belt-tightening never triggers a macroeconomic *Paradox of Thrift* (**John Maynard Keynes**, 1936).
 
@@ -63,7 +63,7 @@ As systems thinker **Donella Meadows** (*Thinking in Systems*, 2008) showed, a s
 
 As **Craig Reynolds's** *Boids* simulation (Chapter 3.3.1) showed, a flock needs no central conductor: simple local rules produce global **cohesion, coherence, and adaptability**. In human societies, where people hold competing interests and real conflicts, simple principles act as shared constitutional guardrails for negotiating differences rather than mechanical flocking.
 
-A **Viable Economic Model** works the same way. Instead of imposing a giant central rulebook, it rewires our shared reality through **nine simple, hard-to-argue-against principles** grouped in three triads (**Scales & Environment [1–3]**, **Problems as Engine [4–6]**, and **Results & Self-Correction [7–9]**), each set out with a clear **Statement**, **Rationale**, and **Implication** (the standard architecture principles pattern, **The Open Group / TOGAF**):
+A **Viable Economic Model** works the same way. Instead of imposing a giant central rulebook, it rewires our shared reality through **nine simple, hard-to-argue-against principles** grouped in three triads (**Scales & Environment [1–3]**, **Problems as Engine [4–6]**, and **Results & Self-Correction [7–9]**), each set out with a plain **Statement**, **Rationale**, and **Implication**:
 
 ### 1. Work Across Every Scale
 **Statement:** Operate with **fractal, recursive** governance and viability principles across personal life (**Micro**), organisations (**Meso**), and society and the planet (**Macro**), backed at Macro scale by counter-cyclical stabilisers so lower scales stay resilient even when demand shifts.

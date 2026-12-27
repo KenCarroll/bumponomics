@@ -37,7 +37,7 @@ Those obsolete rules now force account managers to spend twelve hours a week re-
 
 Organising around live problems instead of frozen org charts reshapes corporate muscle across four fronts.
 
-**Resilience becomes structural, not theatrical.** **BUMPS®**-based enterprises do not lean on dusty crisis binders. Their resilience tracks their live capacity to absorb shifting variety (**W. Ross Ashby's** *Law of Requisite Variety*, 1956) and reconfigure fast across **Micro, Meso, and Macro** layers when conditions turn.
+**Resilience becomes structural, not theatrical.** Enterprises practising **BUMPS®** thinking do not lean on dusty crisis binders. Their resilience tracks their live capacity to absorb shifting variety (**W. Ross Ashby's** *Law of Requisite Variety*, 1956) and reconfigure fast across **Micro, Meso, and Macro** layers when conditions turn.
 
 **Continuous Transformation replaces big-bang restructures.** Conventional corporate *"Transformation Programmes"* burn cash, wreck morale, and miss their targets (**John P. Kotter**, *Leading Change*, 1996). A problem-transforming enterprise makes one foundational shift and adapts continuously, keeping roles aligned with live breakdowns instead of frozen job descriptions.
 

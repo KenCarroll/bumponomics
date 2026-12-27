@@ -16,7 +16,7 @@ hero:
       link: /introduction
 ---
 
-<div class="landing-sections">
+<main class="landing-sections">
 
 <section class="shift-section">
   <div class="section-eyebrow">TOWARDS A VIABLE ECONOMY</div>
@@ -64,7 +64,7 @@ hero:
         <span class="inversion-num">02</span>
       </div>
       <h3>Fluid Orgs Over Rigid Businesses</h3>
-      <p>Dynamic problems cannot be met by rigid hierarchies alone. Organise like living swarms — converging around real problems as they emerge and dispersing cleanly once they are transformed.</p>
+      <p>Dynamic problems cannot be met by rigid hierarchies alone. Organise like living swarms — converging around real problems as they emerge and dispersing or reforming around the next live problem once they are transformed.</p>
     </div>
     <div class="inversion-card">
       <div class="inversion-head">
@@ -152,7 +152,7 @@ hero:
   <p class="home-enter-sub">or <a href="/contents">browse the Table of Contents</a></p>
 </div>
 
-</div>
+</main>
 
 <style>
 :root {
@@ -189,9 +189,20 @@ hero:
 
 .home-top-bumpscape img {
   display: block;
-  width: 100%;
+  width: auto;
+  max-width: 100%;
+  max-height: clamp(230px, 38vh, 360px);
   height: auto;
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
   border-radius: 4px;
+}
+
+@media (max-width: 639px) {
+  .home-top-bumpscape img {
+    width: 100%;
+    max-height: none;
+  }
 }
 
 .dark .home-top-bumpscape img {

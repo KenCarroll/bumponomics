@@ -6,7 +6,7 @@ status: active
 
 <BumpsIcon name="bumpscape" eyebrow="Appendix" />
 
-# <BumpsIcon name="bumpscape" :size="28" /> Appendix C — Flagship Projects: Open Public Problems and Historical Bumpstrata
+# <BumpsIcon name="bumpscape" :size="28" /> Appendix C — Flagship Projects: Open Public Problems and Historical Bumpstrata™
 
 Beyond everyday adoption inside households, teams, and enterprises, the [BUMPS® Platform](https://www.bumps.app) enables two ambitious public-interest projects. Together, they test what happens when problem transformation moves from isolated local fixes to open, civilisation-scale memory and coordination.
 
@@ -16,7 +16,7 @@ Beyond everyday adoption inside households, teams, and enterprises, the [BUMPS®
 
 Most of the world's shared public problems, from water scarcity, housing shortages, and crumbling local infrastructure to healthcare bottlenecks and ecological overshoot, remain scattered across government PDFs, paywalled studies, NGO reports, and fleeting social-media outrage. Citizens rarely see how those breakdowns connect, who benefits from keeping them unresolved, or where practical action is already working.
 
-The **Open Public Problems Initiative** aims to make the world's public problems **visible, accessible, and actionable at scale** through the **[BUMPS® Platform](https://www.bumps.app)** network:
+The **Open Public Problems Initiative** aims to make the world's public problems **visible, accessible, and actionable at scale** through the [BUMPS® Platform](https://www.bumps.app) network:
 
 * <BumpsIcon name="bumpscape" :size="16" /> **Visible Shared Landscape:** Organising local, regional, and planetary public breakdowns into open **BUMPSCAPES™** so citizens, researchers, businesses, and public servants can see the same interconnected landscape instead of arguing over isolated symptoms.
 * <BumpsIcon name="fourds" :size="16" /> **Accessible Without Gatekeepers:** Allowing affected people anywhere to corroborate real **4D** strain across independent perspectives (resisting unilateral lobbying or brigading), contribute local **Proof-of-Problem**, and view **WHO'S R-ARSED**, funding transparency, and **TRADE-OFFS** in plain language without partisan filtering or institutional paywalls.
@@ -44,7 +44,7 @@ Large public knowledge projects risk capture, bias, or institutional drift unles
 
 * **Human Sovereignty Over Automation:** Quarantined analytical AI assists with clustering and archival excavation; living humans retain strict sovereignty over **Proof-of-Problem**, value judgements, and final attestations.
 * **Open Public Commons Without Lock-In:** Public problem landscapes and excavated **Bumpstrata™** records are governed through polycentric stewardship for open inspection and portable reuse, never locked behind a single private sponsor or monopoly.
-* **Recursive Self-Correction:** Both the **Open Public Problems Initiative** and the **Historical Bumpstrata Dig** remain open to public critique, falsification, and **SPARRING** review inside the [BUMPS® Platform](https://www.bumps.app) itself.
+* **Recursive Self-Correction:** Both the **Open Public Problems Initiative** and the **Historical Bumpstrata™ Dig** remain open to public critique, falsification, and **SPARRING** review inside the [BUMPS® Platform](https://www.bumps.app) itself.
 
 Interested in contributing research, historical scholarship, civic data, or pilot communities to either initiative? Connect via the [BUMPS® Platform](https://www.bumps.app) or the **[Contact](/connect)** page, or continue into **[Appendix D.1 — An End-to-End Example](../05-seeing-it-in-motion/01-a-worked-example-end-to-end.md)**.
 

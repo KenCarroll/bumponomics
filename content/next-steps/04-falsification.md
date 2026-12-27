@@ -27,7 +27,7 @@ Rather than defending **BUMPONOMICS®** with slogans or moving goalposts, five c
 
 ## An Open Challenge to Critics and Practitioners
 
-Every foundational assumption laid out in the **[Introduction](/introduction#our-foundational-assumptions-open-to-test)** remains open to empirical test. Economists, business leaders, scientists, students, and everyday readers are actively invited to try to break these ideas:
+Every starting premise laid out in the **[Introduction](/introduction#three-starting-premises-open-to-test)** remains open to empirical test. Economists, business leaders, scientists, students, and everyday readers are actively invited to try to break these ideas:
 
 * **Test the logic** against historical cases, edge-case incentives, and competing schools of economic thought.
 * **Test the practice** in real households, teams, enterprises, or public institutions, and document honestly where the lens helps and where it stalls.

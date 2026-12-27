@@ -60,7 +60,7 @@ Once a problem spans towns, supply chains, watersheds, or industry standards, no
 
 Anyone can use the **BUMPONOMICS®** lens and method independently (in a household, business, worker group, or town) with zero software lock-in or fees. This book itself is published under **CC BY-NC-ND 4.0** solely to protect the text from commercial repackaging without permission.
 
-**Bumpconductor B.V.** builds the [BUMPS Platform](https://www.bumps.app) alongside **BUMPSKILLS™** as one optional platform built to *connect people with problems*. Self-audit pledges alone never stop platform capture, so the platform is never mandatory and backs itself up with portable open exports and frictionless user exit.
+**Bumpconductor B.V.** builds the [BUMPS® Platform](https://www.bumps.app) alongside **BUMPSKILLS™** as one optional platform built to *connect people with problems*. Self-audit pledges alone never stop platform capture, so the platform is never mandatory and backs itself up with portable open exports and frictionless user exit.
 
 | Scale & Coordination Load | Independent Use | The [BUMPS® Platform](https://www.bumps.app) *(Optional)* |
 | :--- | :--- | :--- |

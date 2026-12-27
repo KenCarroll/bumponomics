@@ -151,6 +151,8 @@ function hasActiveChild(items) {
           <img
             src="/images/homepage-bumpscape.jpg"
             alt="Editorial pen-and-ink and royal-blue watercolour illustration showing personal and business hills (Education, Health, Family, Employment, Business) above a broad Solutionism base, scaling into Macro mountain peaks (Clean Water, Polarisation, Demographics, Energy Security, Wars, Climate Change, AI, Food Security, Inequality) beneath a colossal Human Relationship with Nature massif opening into The Horizon of Possibility, with people walking along a royal-blue dashed pathway towards a sunlit green valley."
+            width="1344"
+            height="756"
             loading="eager"
             fetchpriority="high"
           />
