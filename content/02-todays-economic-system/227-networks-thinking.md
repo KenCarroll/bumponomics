@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "3.2.6.2 Networks Thinking"
+title: "3.3.6.2 Networks Thinking"
 status: active
 objective: "Trace how network science, complexity science, and networked governance teach us to steer open, adaptive networks rather than command bounded boxes — while showing why pure networks thinking still needs real-world problems as its anchor."
 introduces:
@@ -9,7 +9,7 @@ introduces:
   - "self-organisation and phase transitions"
   - "polycentric networked governance (Ostrom)"
 out_of_scope:
-  - "Cybernetics and feedback steering mechanics (Chapter 3.2.6.3)"
+  - "Cybernetics and feedback steering mechanics (Chapter 3.3.6.3)"
   - "Problem-transformation as the decisive strategic lens (Chapter 3.3.5)"
   - "Viable Economic Model design brief (Chapter 3.3.6)"
   - "Part IV framework vocabulary or formal living-network architecture (Chapter 4.7.1)"
@@ -19,11 +19,11 @@ exit_tests:
   - "Explains why pure networks thinking still stalls as abstract graph mapping unless anchored to concrete, lived problems"
 ---
 
-<BumpsIcon name="skill" eyebrow="Part III · 3.2.6 How" />
+<BumpsIcon name="skill" eyebrow="Part III · 3.3.6 How" />
 
-# <BumpsIcon name="skill" :size="28" /> 3.2.6.2 Networks Thinking
+# <BumpsIcon name="skill" :size="28" /> 3.3.6.2 Networks Thinking
 
-Chapter 3.2.6.1 traced how **systems thinking** taught modern institutions to spot feedback loops and delays inside bounded boxes. Chapter 2.2.6 exposed the deeper reality underneath: **no box sits in a vacuum.** Every household, firm, ecosystem, and economy lives inside open, nested networks.
+Chapter 3.3.6.1 traced how **systems thinking** taught modern institutions to spot feedback loops and delays inside bounded boxes. Chapter 2.2.6 exposed the deeper reality underneath: **no box sits in a vacuum.** Every household, firm, ecosystem, and economy lives inside open, nested networks.
 
 Over the past century, and accelerating fast since the 1990s, a distinct body of science grew up to deal with that connected world: **networks thinking** and **complexity science**.
 
@@ -43,7 +43,7 @@ Instead of designing a machine from one master blueprint, networks thinking draw
 
 Putting the two lenses side by side shows why well-intentioned institutional reforms misfire whenever they treat an open network like a closed machine:
 
-| Dimension | Systems Thinking *(Chapter 3.2.6.1)* | Networks Thinking *(Complexity & Network Science)* |
+| Dimension | Systems Thinking *(Chapter 3.3.6.1)* | Networks Thinking *(Complexity & Network Science)* |
 | :--- | :--- | :--- |
 | **Starting Unit** | A bounded "system" with defined inputs, processes, and outputs. | Open nodes, relationships, flows, and permeable boundaries. |
 | **Primary Question** | *"How do we redesign or optimise this system?"* | *"How do patterns, shocks, and adaptations spread across connections?"* |
@@ -61,4 +61,4 @@ Yet pure networks thinking hits a hard limit of its own: **a network map has no 
 
 Without anchoring directly to the **real, lived problems** pushing people and ecosystems to adapt, network science can easily remain an elegant academic graph exercise. Even more urgently, mapping how an interconnected world behaves still leaves one practical question open: **how do you actually steer and stay viable inside it?**
 
-For that, we turn to complexity science's historical partner: **[3.2.6.3 Cybernetics](./228-cybernetics.md)**.
+For that, we turn to complexity science's historical partner: **[3.3.6.3 Cybernetics](./228-cybernetics.md)**.

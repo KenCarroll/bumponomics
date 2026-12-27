@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "3.2.6.3 Cybernetics"
+title: "3.3.6.3 Cybernetics"
 status: active
 objective: "Introduce cybernetics — the science of steering and viability through feedback — as the practical counterpart to complexity science, while showing why steering still requires concrete lived problems as its anchor."
 introduces:
@@ -19,9 +19,9 @@ exit_tests:
   - "Explains why cybernetic steering still needs real, lived problems to know what outcomes actually matter"
 ---
 
-<BumpsIcon name="skill" eyebrow="Part III · 3.2.6 How" />
+<BumpsIcon name="skill" eyebrow="Part III · 3.3.6 How" />
 
-# <BumpsIcon name="skill" :size="28" /> 3.2.6.3 Cybernetics
+# <BumpsIcon name="skill" :size="28" /> 3.3.6.3 Cybernetics
 
 Say the word **cybernetics** in a normal room and people picture cyborgs, robots, or cold control rooms. Its real root is far older and far more human. It comes from the Ancient Greek ***kybernetes***: **"the steersman"** holding the helm of a boat in shifting wind and water.
 
@@ -35,7 +35,7 @@ Born in the 1940s at the crossroads of mathematics, biology, and engineering (pi
 
 Keeping the two lenses separate clarifies two very different questions any household, business, or nation has to answer:
 
-| Dimension | Complexity Science *(Chapter 3.2.6.2)* | Cybernetics *(The Steersman's Science)* |
+| Dimension | Complexity Science *(Chapter 3.3.6.2)* | Cybernetics *(The Steersman's Science)* |
 | :--- | :--- | :--- |
 | **Core Question** | *"How do open, connected networks self-organise and produce new patterns?"* | *"How does a living system sense reality, adjust course, and stay viable?"* |
 | **Primary Mechanism** | Local interactions, network topology, emergence, and tipping points. | **Feedback loops:** sensing real outcomes and continuously adjusting behaviour. |
@@ -61,4 +61,4 @@ Cybernetics hands us the exact operating rules for staying upright in rough weat
 
 Yet a steersman still faces one question that feedback mechanics alone cannot answer: **which real-world signals deserve our finite attention first, and what makes a course correction actually worth making?**
 
-Without concrete human and ecological reality anchoring the helm, even the sharpest feedback loop simply optimises narrow proxies faster. With all six questions of **Situational Analysis (`3.2.1`–`3.2.6`)** now on the table, we are ready to turn diagnosis into deliberate strategic choices in **[3.3 Strategic Synthesis](./330-strategic-synthesis.md)**.
+Without concrete human and ecological reality anchoring the helm, even the sharpest feedback loop simply optimises narrow proxies faster. Together, **Systems Thinking (`3.3.6.1`)**, **Networks Thinking (`3.3.6.2`)**, and **Cybernetics (`3.3.6.3`)** equip our **Viable Economic Model** with the steering craft it needs. We now turn that whole Part III strategy into a working operating framework in **[Part IV](../03-bumponomics/00-part-3-summary.md)**.

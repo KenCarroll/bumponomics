@@ -92,16 +92,7 @@ function buildBookSidebar(contentRoot) {
             d('02-todays-economic-system/323-where-situational'),
             d('02-todays-economic-system/324-when-situational'),
             d('02-todays-economic-system/325-what-situational'),
-            {
-              text: '3.2.6 How — Steering Complexity',
-              link: '/02-todays-economic-system/326-how-situational',
-              collapsed: false,
-              items: [
-                d('02-todays-economic-system/225-systems-thinking'),
-                d('02-todays-economic-system/227-networks-thinking'),
-                d('02-todays-economic-system/228-cybernetics')
-              ]
-            }
+            d('02-todays-economic-system/326-how-situational')
           ]
         },
         {
@@ -114,7 +105,16 @@ function buildBookSidebar(contentRoot) {
             d('02-todays-economic-system/32-many-directions-common-means'),
             d('02-todays-economic-system/31c-navigating-uncertainty-and-real-costs'),
             d('02-todays-economic-system/24-problem-solving-problem-solving'),
-            d('02-todays-economic-system/12-an-idealised-economic-system')
+            {
+              text: '3.3.6 How — A Viable Economic Model',
+              link: '/02-todays-economic-system/12-an-idealised-economic-system',
+              collapsed: false,
+              items: [
+                d('02-todays-economic-system/225-systems-thinking'),
+                d('02-todays-economic-system/227-networks-thinking'),
+                d('02-todays-economic-system/228-cybernetics')
+              ]
+            }
           ]
         }
       ]

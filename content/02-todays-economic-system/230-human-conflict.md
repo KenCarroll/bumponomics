@@ -59,7 +59,7 @@ Because deep human differences rarely disappear for good, peacebuilder **John Pa
 | :--- | :--- | :--- |
 | **Micro** *(Personal Triggers)* | Fast amygdala threat loops (**LeDoux**, 1996) overwhelm depleted bandwidth, turning minor rubs into defensive reflex. | Environments that protect mental bandwidth, slow the pace, and help people step off fixed assumptions. |
 | **Meso** *(Teams & Communities)* | Issue-to-identity spirals turn workable operational differences into tribal blame and zero-sum turf wars. | Institutional habits that separate human dignity from shared material conditions, backed by forgiving reciprocity and clear rules. |
-| **Macro** *(Societal Polarisation)* | Material grievances, hyper-polarisation, and bad-faith outrage outpace any single top-down mediator, court, or grand treaty. | **Massively parallel** constructive action (**Burgess & Burgess**) across independent communities and polycentric networks (Chapter 3.2.6.2). |
+| **Macro** *(Societal Polarisation)* | Material grievances, hyper-polarisation, and bad-faith outrage outpace any single top-down mediator, court, or grand treaty. | **Massively parallel** constructive action (**Burgess & Burgess**) across independent communities and polycentric networks (Chapter 3.3.6.2). |
 
 ---
 

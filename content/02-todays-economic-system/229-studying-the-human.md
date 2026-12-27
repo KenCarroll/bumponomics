@@ -53,7 +53,7 @@ Notice how naturally those four lenses map onto everyday life. **Philosophy** ho
 
 ## The Split Between Lab and Life
 
-As those fields matured, they ran headlong into the same split between reductionism and holism that confronts systems thinking (Chapter 3.2.6.1). Controlled lab experiments uncovered real truths about memory, habit, stress, and cognitive bias. Yet isolating individuals inside a lab strips away the culture, history, and family ties that shape how people actually live.
+As those fields matured, they ran headlong into the same split between reductionism and holism that confronts systems thinking (Chapter 3.3.6.1). Controlled lab experiments uncovered real truths about memory, habit, stress, and cognitive bias. Yet isolating individuals inside a lab strips away the culture, history, and family ties that shape how people actually live.
 
 In 2010, anthropologists and psychologists **Joseph Henrich, Steven Heine, and Ara Norenzayan** (*Behavioral and Brain Sciences*) exposed how deep that blind spot ran. Mainstream behavioural science had spent decades drawing universal claims about *"human nature"* from **WEIRD** samples: **W**estern, **E**ducated, **I**ndustrialised, **R**ich, and **D**emocratic university students. Across perception, fairness, and cooperation, those samples turned out to be statistical outliers rather than humanity's baseline.
 

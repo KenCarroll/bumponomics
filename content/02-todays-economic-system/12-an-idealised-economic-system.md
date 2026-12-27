@@ -118,4 +118,6 @@ Any **Viable Economic Model** that hopes to beat today's without repeating its b
 
 Part I grounded us across personal (Micro), organisational (Meso), and societal (Macro) life. Part II dissected today's economic system across seventeen schools of thought, five major revolutions, and eight historical turnarounds. Part III synthesised that diagnosis into a clear strategy and distilled these **nine guiding principles**.
 
+To put those principles into practice without falling back into top-down blueprints, we draw on three foundational steering disciplines — **[3.3.6.1 Systems Thinking](./225-systems-thinking.md)**, **[3.3.6.2 Networks Thinking](./227-networks-thinking.md)**, and **[3.3.6.3 Cybernetics](./228-cybernetics.md)** — starting with **[3.3.6.1 Systems Thinking](./225-systems-thinking.md)**.
+
 **[Part IV](../03-bumponomics/00-part-3-summary.md)** now uses those nine principles as the direct blueprint to build a concrete, viable economic framework from the ground up.

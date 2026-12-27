@@ -20,7 +20,7 @@ exit_tests:
 > *"Analysis yields knowledge; synthesis yields understanding."*
 > — **Russell L. Ackoff**, *Redesigning the Future* (1974)
 
-In **Section 3.2 Situational Analysis**, we used Chapter 3.1's **5Ws and How** diagnostically — examining living humans and conflict (`3.2.1`), our need for change (`3.2.2`), our inherited terrain (`3.2.3`), our converging timing window (`3.2.4`), our five finite resources (`3.2.5`), and our complexity lenses (`3.2.6`).
+In **Section 3.2 Situational Analysis**, we used Chapter 3.1's **5Ws and How** diagnostically — examining living humans and conflict (`3.2.1`), our need for change (`3.2.2`), our inherited terrain (`3.2.3`), our converging timing window (`3.2.4`), our five finite resources (`3.2.5`), and our rudderless current steering (`3.2.6`).
 
 **Section 3.3 Strategic Synthesis** takes that exact same **5W+H** discipline and flips it forward — transforming our honest diagnosis of *what is* into deliberate strategic choices about **how we move next**.
 
@@ -37,7 +37,7 @@ Each row below mirrors the diagnostic table in **Section 3.2**, turning what we 
 | <span class="q-cell-stack"><BumpsIcon name="direction" :size="20" /><strong>Where</strong></span> | **[3.3.3 Where — Many Directions, Common Means](./32-many-directions-common-means.md):** Protecting diverse directions while building shared common means underneath. | Ruling out one uniform global destination or brittle institutional monocultures. |
 | <span class="q-cell-stack"><BumpsIcon name="time" :size="20" /><strong>When</strong></span> | **[3.3.4 When — Uncertainty and Consequences](./31c-navigating-uncertainty-and-real-costs.md):** Navigating Three Horizons (*H1, H2, H3*) with reversible steps and upfront real-cost accounting. | Ruling out single-line forecasts, overnight abolition, or postponing action past irreversible thresholds. |
 | <span class="q-cell-stack"><BumpsIcon name="what" :size="20" /><strong>What</strong></span> | **[3.3.5 What — Problem-Solving Problem Solving](./24-problem-solving-problem-solving.md):** Anchoring on real, lived problems and embedding problem-transformation as a reusable progress engine. | Setting aside disconnected solutions, symptom-patching, or operating models untethered from lived reality. |
-| <span class="q-cell-stack"><BumpsIcon name="skill" :size="20" /><strong>How</strong></span> | **[3.3.6 How — A Viable Economic Model](./12-an-idealised-economic-system.md):** Rewiring the same reality through nine fractal, falsifiable guiding principles across every scale. | Leaving out rigid central rulebooks, unfalsifiable dogma, or methods that exhaust people and ecosystems. |
+| <span class="q-cell-stack"><BumpsIcon name="skill" :size="20" /><strong>How</strong></span> | **[3.3.6 How — A Viable Economic Model](./12-an-idealised-economic-system.md):** Nine fractal, falsifiable guiding principles — deepened through **[Systems Thinking](./225-systems-thinking.md)**, **[Networks Thinking](./227-networks-thinking.md)**, and **[Cybernetics](./228-cybernetics.md)**. | Leaving out rigid central rulebooks, unfalsifiable dogma, or methods that exhaust people and ecosystems. |
 
 Together, these six strategic choices complete **Part III** and hand an explicit design brief directly to **Part IV**. That synthesis begins with **[3.3.1 Who — Independent Cohorts](./331-who-synthesis.md)**.
 

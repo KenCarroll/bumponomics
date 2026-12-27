@@ -7,7 +7,7 @@ introduces:
   - "Diagnostic Where From (Inherited Terrain)"
 out_of_scope:
   - "Comparing competing future strategic directions (handled in Chapter 3.3.3)."
-  - "Detailed systems, networks, or cybernetics theory (handled in Chapters 3.2.6.1 to 3.2.6.3)."
+  - "Detailed systems, networks, or cybernetics theory (handled in Chapters 3.3.6.1 to 3.3.6.3)."
   - "Introducing Part IV framework vocabulary."
 exit_tests:
   - "Explains why every real economic transition starts inside path-dependent infrastructure, institutional lock-in (Arthur, 1989; North, 1990), and deeply uneven regional realities."

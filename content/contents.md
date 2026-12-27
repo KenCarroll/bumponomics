@@ -65,10 +65,7 @@ title: "Table of Contents"
 * **[3.2.3 Where — Our Starting Terrain](./02-todays-economic-system/323-where-situational.md):** **Where From** — tightly coupled legacy terrain, walled institutions, and explicit **Where Not** limits.
 * **[3.2.4 When — Converging Shifts](./02-todays-economic-system/324-when-situational.md):** **Why Now** — converging demographic, ecological, institutional, and AI shifts.
 * **[3.2.5 What — Five Finite Resources](./02-todays-economic-system/325-what-situational.md):** Five strictly finite resources — time, cognitive bandwidth, physical materials, net energy, and living ecosystems.
-* **[3.2.6 How — Steering Complexity](./02-todays-economic-system/326-how-situational.md):** How today's steering falls short — introducing three complexity disciplines.
-  * **[3.2.6.1 Systems Thinking](./02-todays-economic-system/225-systems-thinking.md):** How domain sciences, systems engineering, and systems thinking built much of today's technosphere — and where focusing on *"the system"* hits its limit.
-  * **[3.2.6.2 Networks Thinking](./02-todays-economic-system/227-networks-thinking.md):** How network science, complexity science (**Holland**, **Kauffman**, **Mitchell**), and polycentric governance (**Ostrom**, **Castells**) steer open adaptive networks.
-  * **[3.2.6.3 Cybernetics](./02-todays-economic-system/228-cybernetics.md):** The science of steering and viability (*kybernetes*) through circular feedback (**Wiener**), Requisite Variety (**Ashby**), second-order awareness (**von Foerster**), and recursive viability (**Beer**).
+* **[3.2.6 How — Rudderless Steering](./02-todays-economic-system/326-how-situational.md):** Why today's economy runs rudderless beyond GDP growth — with science outside the economic helm, extraction-bent exploration, and siloed KPIs.
 
 **[3.3 Strategic Synthesis](./02-todays-economic-system/330-strategic-synthesis.md)**
 * **[3.3.1 Who — Independent Cohorts](./02-todays-economic-system/331-who-synthesis.md):** Independent cohorts across Micro, Meso, and Macro coordinating via *minimum specification* (**Chapman**, **Reynolds**, **Carse**) without central command.
@@ -76,7 +73,10 @@ title: "Table of Contents"
 * **[3.3.3 Where — Many Directions, Common Means](./02-todays-economic-system/32-many-directions-common-means.md):** Weighing four real-world strategic directions, why diversity expands opportunity (**Ashby**), and assembling shared common means.
 * **[3.3.4 When — Uncertainty and Consequences](./02-todays-economic-system/31c-navigating-uncertainty-and-real-costs.md):** Moving across shifting horizons (**Wack**, **Sharpe**) while facing cross-scale, intergenerational (**Stern**), and unseen opportunity costs (**Bastiat**).
 * **[3.3.5 What — Problem-Solving Problem Solving](./02-todays-economic-system/24-problem-solving-problem-solving.md):** Noticing the obvious pattern hidden in plain sight (*problems are everywhere*) and embedding problem-transformation as a reusable progress engine.
-* **[3.3.6 How — A Viable Economic Model](./02-todays-economic-system/12-an-idealised-economic-system.md):** Defining a **Viable Economic Model (VEM)** and nine fractal, scale-free guiding principles — bridging directly into Part IV.
+* **[3.3.6 How — A Viable Economic Model](./02-todays-economic-system/12-an-idealised-economic-system.md):** Defining a **Viable Economic Model (VEM)** and nine fractal, scale-free guiding principles — backed by three steering disciplines:
+  * **[3.3.6.1 Systems Thinking](./02-todays-economic-system/225-systems-thinking.md):** How domain sciences, systems engineering, and systems thinking built much of today's technosphere — and where focusing on *"the system"* hits its limit.
+  * **[3.3.6.2 Networks Thinking](./02-todays-economic-system/227-networks-thinking.md):** How network science, complexity science (**Holland**, **Kauffman**, **Mitchell**), and polycentric governance (**Ostrom**, **Castells**) steer open adaptive networks.
+  * **[3.3.6.3 Cybernetics](./02-todays-economic-system/228-cybernetics.md):** The science of steering and viability (*kybernetes*) through circular feedback (**Wiener**), Requisite Variety (**Ashby**), second-order awareness (**von Foerster**), and recursive viability (**Beer**).
 
 ---
 

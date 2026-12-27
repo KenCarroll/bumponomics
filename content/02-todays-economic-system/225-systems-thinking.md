@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "3.2.6.1 Systems Thinking"
+title: "3.3.6.1 Systems Thinking"
 status: active
 objective: "Trace how domain sciences, systems engineering, and systems thinking built the modern technosphere while showing why starting with 'the system' traps action inside institutional walls."
 introduces:
@@ -9,8 +9,8 @@ introduces:
   - "reductionist versus holistic thinking"
   - "problems thinking"
 out_of_scope:
-  - "Network topology, complexity science, and networks thinking (Chapter 3.2.6.2)"
-  - "Cybernetics and feedback steering mechanics (Chapter 3.2.6.3)"
+  - "Network topology, complexity science, and networks thinking (Chapter 3.3.6.2)"
+  - "Cybernetics and feedback steering mechanics (Chapter 3.3.6.3)"
   - "Problem-transformation as the decisive lens (Chapter 3.3.5)"
   - "Viable Economic Model design principles (Chapter 3.3.6)"
   - "Part IV framework vocabulary"
@@ -20,11 +20,11 @@ exit_tests:
   - "Explains why framing breakdowns around existing institutional walls points towards tool-agnostic problems thinking"
 ---
 
-<BumpsIcon name="skill" eyebrow="Part III · 3.2.6 How" />
+<BumpsIcon name="skill" eyebrow="Part III · 3.3.6 How" />
 
-# <BumpsIcon name="skill" :size="28" /> 3.2.6.1 Systems Thinking
+# <BumpsIcon name="skill" :size="28" /> 3.3.6.1 Systems Thinking
 
-Chapter 3.2.6 asked our diagnostic **How** question: **how did humanity learn to design, build, and understand today's Systems-of-Systems?**
+Chapter 3.3.6 laid out the nine guiding principles of a **Viable Economic Model**. Now we examine the three scientific steering disciplines that help us put those principles into motion — starting with **how humanity learned to design, build, and understand complex Systems-of-Systems**.
 
 I spent thirty years inside that world, building telecoms labs and pan-European broadband networks. The answer sits across three distinct traditions: **domain sciences**, **systems engineering**, and **systems thinking**. Together they built much of today's physical and digital **technosphere** (**Peter Haff**, 2013). Yet each carries a stubborn blind spot that explains why our smartest institutions still stall on cross-boundary breakdowns.
 
@@ -74,4 +74,4 @@ Breaking out of that deadlock means shifting the primary anchor from **systems t
 
 **Problems thinking** is completely **tool- and methodology-agnostic**. Instead of replacing specialist disciplines, it hosts them around the same live problem. Practitioners can deploy Systems Engineering, System Dynamics, Soft Systems Methodology, or Critical Systems Heuristics (including specialist AI-assisted analysis) wherever each tool actually fits.
 
-Yet even the sharpest systems map still draws a box around *"the system"* as if it sat in a vacuum. Every piece inside stays wired to outside relationships across its wider environment (Chapter 2.2.6). That leads directly into our second lens: **[3.2.6.2 Networks Thinking](./227-networks-thinking.md)**.
+Yet even the sharpest systems map still draws a box around *"the system"* as if it sat in a vacuum. Every piece inside stays wired to outside relationships across its wider environment (Chapter 2.2.6). That leads directly into our second steering discipline: **[3.3.6.2 Networks Thinking](./227-networks-thinking.md)**.

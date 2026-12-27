@@ -60,4 +60,4 @@ Yet ecological economist **Herman Daly** (*Beyond Growth*, 1996) drew the hard l
 
 Auditing those five resources makes our **What Not** boundary impossible to dodge. We stop treating human time, cognitive attention, finite materials, net energy, or living ecosystems as infinite, free, or disposable inputs. Any scheme that inflates a short-term financial profit by draining one of these five resources is not creating wealth. It is eating its own seed corn.
 
-With *Who, Why, Where, When,* and *What* laid bare, one final diagnostic question remains: how have humans actually tried to steer complex systems so far, and where did our best tools hit their walls? We examine that next in **[3.2.6 How — Steering Complexity](./326-how-situational.md)**.
+With *Who, Why, Where, When,* and *What* laid bare, one final diagnostic question remains: how does humanity actually steer its economic life today, and why does it feel so rudderless beyond GDP growth? We examine that next in **[3.2.6 How — Rudderless Steering](./326-how-situational.md)**.
