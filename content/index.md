@@ -234,7 +234,8 @@ hero:
 
 .VPHero .main {
   margin: 0 auto;
-  max-width: 780px;
+  max-width: var(--bumps-home-max);
+  width: 100%;
 }
 
 .VPHero .name,
@@ -245,9 +246,11 @@ hero:
 }
 
 .VPHero .name {
-  font-size: clamp(2.1rem, 4.6vw, 3.35rem) !important;
-  line-height: 1.08 !important;
-  font-weight: 700 !important;
+  font-size: clamp(2.35rem, 6.4vw, 4.6rem) !important;
+  line-height: 1.04 !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.02em !important;
+  max-width: none !important;
 }
 
 .VPHero .text {
