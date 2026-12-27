@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "3.3.6 How — A Viable Economic Model"
+title: "3.3.5 What — A Viable Economic Model"
 status: active
 objective: "Translate the strategic conclusion into a Viable Economic Model (VEM) governed by fractal rules, macro stabilisers, and nine scale-free guiding principles."
 introduces:
@@ -16,9 +16,9 @@ exit_tests:
   - "Specifies all nine guiding principles with Statement, Rationale, and Implication, culminating in Popper's (1934) falsifiability requirement."
 ---
 
-<BumpsIcon name="skill" eyebrow="Part III · 3.3 Strategic Synthesis" />
+<BumpsIcon name="what" eyebrow="Part III · 3.3 Strategic Synthesis" />
 
-# <BumpsIcon name="skill" :size="28" /> 3.3.6 How — A Viable Economic Model
+# <BumpsIcon name="what" :size="28" /> 3.3.5 What — A Viable Economic Model
 
 Apply **Russell L. Ackoff's** idealised design method (Chapter 2.3.3) to today's economy, keeping his two hard constraints (**technologically feasible** and **operationally viable** today) and his one requirement (**capable of rapid, effective learning**), and the question flips.
 
@@ -118,6 +118,6 @@ Any **Viable Economic Model** that hopes to beat today's without repeating its b
 
 Part I grounded us across personal (Micro), organisational (Meso), and societal (Macro) life. Part II dissected today's economic system across seventeen schools of thought, five major revolutions, and eight historical turnarounds. Part III synthesised that diagnosis into a clear strategy and distilled these **nine guiding principles**.
 
-To put those principles into practice without falling back into top-down blueprints, we draw on three foundational steering disciplines — **[3.3.6.1 Systems Thinking](./225-systems-thinking.md)**, **[3.3.6.2 Networks Thinking](./227-networks-thinking.md)**, and **[3.3.6.3 Cybernetics](./228-cybernetics.md)** — starting with **[3.3.6.1 Systems Thinking](./225-systems-thinking.md)**.
+With *What* we are building defined through these **nine guiding principles**, one strategic question remains: **How** do we actually build, operate, and steer a progress engine like this in the real world? That opens **[3.3.6 How — Problem-Solving Problem Solving](./24-problem-solving-problem-solving.md)**.
 
 **[Part IV](../03-bumponomics/00-part-3-summary.md)** now uses those nine principles as the direct blueprint to build a concrete, viable economic framework from the ground up.

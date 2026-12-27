@@ -6,7 +6,7 @@ objective: "Audit the five strictly finite human, physical, energetic, and ecolo
 introduces:
   - "Diagnostic Five Finite Resources"
 out_of_scope:
-  - "Choosing the universal problem substrate as our strategic What (handled in Chapter 3.3.5)."
+  - "Defining a Viable Economic Model as our strategic What (handled in Chapter 3.3.5)."
   - "Detailed accounting or valuation models (handled in Part IV)."
 exit_tests:
   - "Audits five strictly finite resources (human time, cognitive bandwidth, physical materials and capital, net energy / EROI, and living ecosystems) with verifiable economic anchors."

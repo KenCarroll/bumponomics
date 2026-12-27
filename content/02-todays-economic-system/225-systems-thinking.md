@@ -11,8 +11,8 @@ introduces:
 out_of_scope:
   - "Network topology, complexity science, and networks thinking (Chapter 3.3.6.2)"
   - "Cybernetics and feedback steering mechanics (Chapter 3.3.6.3)"
-  - "Problem-transformation as the decisive lens (Chapter 3.3.5)"
-  - "Viable Economic Model design principles (Chapter 3.3.6)"
+  - "Problem-transformation as the decisive strategic How (Chapter 3.3.6)"
+  - "Viable Economic Model design principles (Chapter 3.3.5)"
   - "Part IV framework vocabulary"
 exit_tests:
   - "Compares domain sciences, systems engineering, and systems thinking across strengths, achievements, and blind spots"
@@ -24,7 +24,7 @@ exit_tests:
 
 # <BumpsIcon name="skill" :size="28" /> 3.3.6.1 Systems Thinking
 
-Chapter 3.3.6 laid out the nine guiding principles of a **Viable Economic Model**. Now we examine the three scientific steering disciplines that help us put those principles into motion — starting with **how humanity learned to design, build, and understand complex Systems-of-Systems**.
+Chapter 3.3.6 laid out our strategic **How**: embedding **problem-transformation** as a reusable progress engine. Now we examine the three scientific steering disciplines that help us put that engine into motion — starting with **how humanity learned to design, build, and understand complex Systems-of-Systems**.
 
 I spent thirty years inside that world, building telecoms labs and pan-European broadband networks. The answer sits across three distinct traditions: **domain sciences**, **systems engineering**, and **systems thinking**. Together they built much of today's physical and digital **technosphere** (**Peter Haff**, 2013). Yet each carries a stubborn blind spot that explains why our smartest institutions still stall on cross-boundary breakdowns.
 

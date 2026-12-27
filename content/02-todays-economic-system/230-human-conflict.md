@@ -10,8 +10,8 @@ introduces:
   - "Massively Parallel Constructive Action"
 out_of_scope:
   - "Competing strategic directions, uncertainty, and real costs (Chapters 3.3.3 to 3.3.4)"
-  - "Problem-transformation as the universal economic engine (Chapter 3.3.5)"
-  - "Nine fractal guiding principles of a Viable Economic Model (Chapter 3.3.6)"
+  - "Nine fractal guiding principles of a Viable Economic Model (Chapter 3.3.5)"
+  - "Problem-transformation as the universal economic engine (Chapter 3.3.6)"
   - "Part IV framework vocabulary or formal participant mechanics"
 exit_tests:
   - "Explains personal emotional triggers via LeDoux (1996) and Goleman (1995) alongside finite mental bandwidth"

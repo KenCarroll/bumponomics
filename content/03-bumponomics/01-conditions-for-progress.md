@@ -18,7 +18,7 @@ exit_tests:
 
 # <BumpsIcon name="direction" :size="28" /> 4.1.2 A Theory of Progress
 
-Part III closed with **nine scale-free guiding principles** (Chapter 3.3.6), ending on a hard requirement: any serious economic system must stand on a **viable, falsifiable theory of change**. With a **Compass** set in **[4.1.1 Setting a Compass](./06-compasses.md)**, we now need to pin down *how* purposeful action actually moves a complex living system.
+Part III closed with **nine scale-free guiding principles** (Chapter 3.3.5), ending on a hard requirement: any serious economic system must stand on a **viable, falsifiable theory of change**. With a **Compass** set in **[4.1.1 Setting a Compass](./06-compasses.md)**, we now need to pin down *how* purposeful action actually moves a complex living system.
 
 *"Change"* by itself is cheap. Economies, workplaces, and ecosystems change every single day, often for the worse. What people actually need is a **Theory of Progress**: *change with direction and purpose*.
 

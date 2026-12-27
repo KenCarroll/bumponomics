@@ -13,7 +13,7 @@ out_of_scope:
 exit_tests:
   - "Pairs Wack's (1985) scenario thinking with Sharpe's (2013) Three Horizons (H1, H2, H3) to explain why single-line forecasts fail."
   - "Distinguishes cross-scale collisions, intergenerational costs (Stern, 2006), and unseen opportunity costs (Bastiat, 1850)."
-  - "Shows how reversible, horizon-aware moves keep independent cohorts coherent before anchoring on shared problems in Chapter 3.3.5."
+  - "Shows how reversible, horizon-aware moves keep independent cohorts coherent before defining a Viable Economic Model in Chapter 3.3.5."
 ---
 
 <BumpsIcon name="time" eyebrow="Part III · 3.3 Strategic Synthesis" />
@@ -56,4 +56,4 @@ Three cost collisions show up over and over once strategy scales past a single p
 
 Honest strategy puts those competing costs on the table *before* irreversible bets get signed. Where uncertainty runs high, smaller reversible moves beat grand permanent gambles every time.
 
-That leads straight to the decisive **What** of Part III: **what shared, real-world anchor can bring all of our Situational Analysis lenses (`3.2`) and these strategic choices into motion together?** That opens **[3.3.5 What — Problem-Solving Problem Solving](./24-problem-solving-problem-solving.md)**.
+That leads straight to the decisive **What** of Part III: **what kind of economic model can steward our five finite resources and bring all of these strategic choices together?** That opens **[3.3.5 What — A Viable Economic Model](./12-an-idealised-economic-system.md)**.

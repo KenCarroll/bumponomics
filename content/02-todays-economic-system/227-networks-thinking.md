@@ -10,8 +10,8 @@ introduces:
   - "polycentric networked governance (Ostrom)"
 out_of_scope:
   - "Cybernetics and feedback steering mechanics (Chapter 3.3.6.3)"
-  - "Problem-transformation as the decisive strategic lens (Chapter 3.3.5)"
-  - "Viable Economic Model design brief (Chapter 3.3.6)"
+  - "Problem-transformation as the decisive strategic lens (Chapter 3.3.6)"
+  - "Viable Economic Model design brief (Chapter 3.3.5)"
   - "Part IV framework vocabulary or formal living-network architecture (Chapter 4.7.1)"
 exit_tests:
   - "Traces how network science (Barabási & Albert), complexity science (Holland), and networked governance (Castells, Ostrom) reshaped how we work with open networks"

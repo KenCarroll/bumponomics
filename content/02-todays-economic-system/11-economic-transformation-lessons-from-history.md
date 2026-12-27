@@ -71,4 +71,4 @@ Honouring Ackoff's **two constraints and one requirement** keeps the design prac
 2. **Operationally viable (Constraint 2):** Able to survive and function in today's real world under current laws and human behaviour.
 3. **Capable of rapid learning and adaptation (Requirement):** Built to watch its own outcomes and be continuously redesigned by its participants as conditions shift.
 
-Before drafting that formal design brief, **[Part III — Choosing a Strategy](./30-part-3-summary.md)** clarifies strategy (`3.1`), completes our **Situational Analysis (`3.2`)**, and works through **Strategic Synthesis (`3.3`)**, leading directly into **[3.3.6 How — A Viable Economic Model](./12-an-idealised-economic-system.md)** and Part IV.
+Before drafting that formal design brief, **[Part III — Choosing a Strategy](./30-part-3-summary.md)** clarifies strategy (`3.1`), completes our **Situational Analysis (`3.2`)**, and works through **Strategic Synthesis (`3.3`)**, leading directly into **[3.3.5 What — A Viable Economic Model](./12-an-idealised-economic-system.md)** and Part IV.

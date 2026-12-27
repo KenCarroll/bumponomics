@@ -10,8 +10,8 @@ introduces:
   - "Viable System Model recursion (Beer)"
 out_of_scope:
   - "How humans study themselves and navigate conflict (Chapters 3.2.1.1 to 3.2.1.2)"
-  - "Problem-transformation as the universal anchor (Chapter 3.3.5)"
-  - "Nine fractal guiding principles of a Viable Economic Model (Chapter 3.3.6)"
+  - "Problem-transformation as the universal anchor (Chapter 3.3.6)"
+  - "Nine fractal guiding principles of a Viable Economic Model (Chapter 3.3.5)"
   - "Part IV framework vocabulary or technical control-theory equations"
 exit_tests:
   - "Explains cybernetics from Greek kybernetes ('steersman') and contrasts it cleanly with complexity science (steering inside the terrain vs. mapping the terrain)"

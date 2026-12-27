@@ -1,14 +1,15 @@
 ---
 layout: doc
-title: "3.3.5 What — Problem-Solving Problem Solving"
+title: "3.3.6 How — Problem-Solving Problem Solving"
 status: active
-objective: "Identify lived problems as the universal substrate for shared means and argue for embedding problem-transformation as an operational progress engine."
+objective: "Establish problem-transformation as our strategic How — embedding a reusable progress engine backed by Systems Thinking, Networks Thinking, and Cybernetics."
 introduces:
   - "Problem-Solving Problem Solving"
   - "Embedded Problem-Transformation"
   - "Reusable Progress Engine"
 out_of_scope:
-  - "Formalising the nine guiding principles of the design brief (handled in Chapter 3.3.6)."
+  - "Formalising the nine guiding principles of the Viable Economic Model (handled in Chapter 3.3.5)."
+  - "Detailed Systems Thinking, Networks Thinking, and Cybernetics deep dives (handled in Chapters 3.3.6.1 to 3.3.6.3)."
   - "Introducing Part IV framework vocabulary or software tool specifications."
 exit_tests:
   - "Contrasts conventional one-off problem-solving with embedded problem-transformation across Micro, Meso, and Macro life."
@@ -16,13 +17,13 @@ exit_tests:
   - "Establishes the dual requirement of developing a progress engine and operationalising it in real-world conditions."
 ---
 
-<BumpsIcon name="what" eyebrow="Part III · 3.3 Strategic Synthesis" />
+<BumpsIcon name="skill" eyebrow="Part III · 3.3 Strategic Synthesis" />
 
-# <BumpsIcon name="what" :size="28" /> 3.3.5 What — Problem-Solving Problem Solving
+# <BumpsIcon name="skill" :size="28" /> 3.3.6 How — Problem-Solving Problem Solving
 
-Our **Situational Analysis** (`3.2.1`–`3.2.6`) laid out our starting **5Ws and How**. Our **Strategic Synthesis** (`3.3.1`–`3.3.4`) turned **Who**, **Why**, **Where**, and **When** into a clear posture: equip independent cohorts with common means across shifting horizons.
+Our **Situational Analysis** (`3.2.1`–`3.2.6`) laid out our starting **5Ws and How**. Our **Strategic Synthesis** (`3.3.1`–`3.3.5`) answered **Who**, **Why**, **Where**, **When**, and **What** — landing on a nine-principle **Viable Economic Model**.
 
-Turning now to the decisive **What**, three plain choices sit on the table:
+Turning now to the decisive **How**, three plain choices sit on the table:
 
 1. **Accept the status quo:** Leave today's rules alone and hope technology or market corrections somehow outrun the strain.
 2. **Keep patching symptoms:** Bolt another round of taxes, subsidies, or reporting rules onto a foundation whose incentives still pull personal life, organisations, and nature apart.
@@ -72,4 +73,4 @@ From day one, that meant holding two halves together at the exact same time:
 
 I only came across **Russell L. Ackoff's** *idealised design* method (Chapter 2.3.3) much later in the journey. When I read his rules (technologically feasible, operationally viable, and capable of rapid learning), they gave a rigorous name to the exact product-and-operations instinct already driving this work.
 
-With that anchor locked in, **[3.3.6 How — A Viable Economic Model](./12-an-idealised-economic-system.md)** turns this approach into a nine-principle design brief.
+To put this problem-transformation engine into motion without falling back into rigid blueprints, we draw on three foundational steering disciplines — **[3.3.6.1 Systems Thinking](./225-systems-thinking.md)**, **[3.3.6.2 Networks Thinking](./227-networks-thinking.md)**, and **[3.3.6.3 Cybernetics](./228-cybernetics.md)** — starting with **[3.3.6.1 Systems Thinking](./225-systems-thinking.md)**.

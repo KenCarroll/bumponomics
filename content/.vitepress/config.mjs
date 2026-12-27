@@ -104,10 +104,10 @@ function buildBookSidebar(contentRoot) {
             d('02-todays-economic-system/332-why-synthesis'),
             d('02-todays-economic-system/32-many-directions-common-means'),
             d('02-todays-economic-system/31c-navigating-uncertainty-and-real-costs'),
-            d('02-todays-economic-system/24-problem-solving-problem-solving'),
+            d('02-todays-economic-system/12-an-idealised-economic-system'),
             {
-              text: '3.3.6 How — A Viable Economic Model',
-              link: '/02-todays-economic-system/12-an-idealised-economic-system',
+              text: '3.3.6 How — Problem-Solving Problem Solving',
+              link: '/02-todays-economic-system/24-problem-solving-problem-solving',
               collapsed: false,
               items: [
                 d('02-todays-economic-system/225-systems-thinking'),

@@ -10,8 +10,8 @@ introduces:
   - "WEIRD sampling bias (Henrich, Heine, and Norenzayan)"
 out_of_scope:
   - "Human conflict, emotional triggers, and conflict transformation (Chapter 3.2.1.2)"
-  - "Problem-transformation as the decisive strategic anchor (Chapter 3.3.5)"
-  - "Nine fractal guiding principles of a Viable Economic Model (Chapter 3.3.6)"
+  - "Nine fractal guiding principles of a Viable Economic Model (Chapter 3.3.5)"
+  - "Problem-transformation as the decisive strategic How (Chapter 3.3.6)"
   - "Part IV framework vocabulary or formal participant mechanics"
 exit_tests:
   - "Contrasts philosophy (including phenomenology), psychology, sociology, and anthropology and human ecology across their core lens and what each resists reducing humans to"
