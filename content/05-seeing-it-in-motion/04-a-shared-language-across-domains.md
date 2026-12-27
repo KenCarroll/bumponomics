@@ -1,22 +1,22 @@
 ---
 layout: doc
-title: "6.5.1 A Shared Language Across Domains"
+title: "5.5.1 A Shared Language Across Domains"
 status: active
 objective: "Establish BUMPS® as a domain-independent trading-zone grammar that enables incompatible specialist disciplines to coordinate around shared problems and match structural twins across sectors."
 introduces:
   - "trading-zone grammar"
 out_of_scope:
   - "Replacing or flattening deep specialist vocabularies in medicine, law, engineering, or ecology"
-  - "Hosting specific systems methodologies or injectable AI skills covered in Chapter 6.5.2"
+  - "Hosting specific systems methodologies or injectable AI skills covered in Chapter 5.5.2"
 exit_tests:
   - "Explains why everyday English lacks dedicated problem-transformation syntax and grounds BUMPS® as a trading-zone grammar (Galison, 1997) and boundary object (Star & Griesemer, 1989)"
   - "Maps five shared BUMPS® grammar elements across incompatible disciplines while explicitly preserving specialist domain depth"
   - "Connects Altshuller's TRIZ (1946) to modern semantic matching inside a Marketplace of Problems so structurally identical 4D problems share reusable Solutions across sectors"
 ---
 
-<BumpsIcon name="perspective" eyebrow="Part VI · Cross-Scale Enablers" />
+<BumpsIcon name="perspective" eyebrow="Part V · Cross-Scale Enablers" />
 
-# <BumpsIcon name="perspective" :size="28" /> 6.5.1 A Shared Language Across Domains
+# <BumpsIcon name="perspective" :size="28" /> 5.5.1 A Shared Language Across Domains
 
 Serious modern breakdowns almost never stay inside one department or degree. Urban housing cuts across law, finance, planning, construction, energy, and public health. Chronic illness cuts across food supply chains, workplaces, housing, medicine, and transport. Put specialists from all six rooms around one table, and they routinely talk straight past each other because every profession speaks its own deep dialect. As **Ludwig Wittgenstein** wrote (*Tractatus Logico-Philosophicus*, 1922, §5.6), the limits of our language set the limits of our world.
 
@@ -62,4 +62,4 @@ Soviet inventor **Genrich Altshuller** (from 1946) created **TRIZ** (*Theory of 
 
 Inside a live **Marketplace of Problems** (Chapter 5.2.3), modern **semantic matching** (with AI acting as a fast pattern assistant inside a **Large Living Network**, Chapter 4.7.2) extends Altshuller's breakthrough beyond mechanical patents into living human, civic, and ecological domains. Once problems share one **BUMPS®** grammar, structural twins across hospitals, councils, and supply chains match up fast so proven **Solutions** travel across sectors instead of being reinvented from scratch.
 
-Alongside a shared language, real teams also lean on specialist analytical tools. **[6.5.2 Blending Methods and Tools](./06-tool-agnostic-multimethodology.md)** shows how **BUMPS®** hosts established systems methodologies (and injectable AI skills on the [BUMPS® Platform](https://www.bumps.app)) around the exact same corroborated problem.
+Alongside a shared language, real teams also lean on specialist analytical tools. **[5.5.2 Blending Methods and Tools](./06-tool-agnostic-multimethodology.md)** shows how **BUMPS®** hosts established systems methodologies (and injectable AI skills on the [BUMPS® Platform](https://www.bumps.app)) around the exact same corroborated problem.

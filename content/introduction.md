@@ -66,7 +66,6 @@ Rather than asserting a theory from the top down, this book builds step by step 
 2. **Part II — Economic Systems:** How today's economic system actually works, why its layers collide, and what seventeen schools of thought, five revolutions, and eight national turnarounds have already tried.
 3. **Part III — Choosing a Strategy *(Situational Analysis & Synthesis)*:** Demystifying Strategy (`3.1`), completing our **Situational Analysis (`3.2`)** across systems, networks, cybernetics, human study, and human conflict, and moving through **Strategic Synthesis (`3.3`)** into a **Viable Economic Model** built on nine scale-free principles.
 4. **Part IV — BUMPONOMICS® *(The Progress Engine)*:** Building the neutral operating framework step by step — from setting a Compass and separating progress from growth to navigating places, people, problems, adaptive action, visual maps, AI, and decision order.
-5. **Part V — Theory Into Practice *(Strategy and Direction)*:** Deciding what to do with the engine across Micro, Meso, and Macro — testing scenarios, plugging into existing economies, weighing strategic trade-offs, and transparently laying out my own direction.
-6. **Part VI — Applications *(Practice Across Scales)*:** Walking a worked example end-to-end, tracing adoption across scales, and applying the framework to everyday Micro, Meso, Macro, and cross-scale situations.
+5. **Part V — Practical Applications *(Practice Across Scales and Direction)*:** Walking a worked example end-to-end, applying the engine across Micro, Meso, and Macro life, plugging into existing economies, and transparently laying out my own direction.
 
 Ready to begin? Start with **[Part I — Common Ground](/01-our-common-ground/00-part-1-summary)**.

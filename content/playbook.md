@@ -30,7 +30,7 @@ Everything in **BUMPONOMICS®** — usable in a household, a boardroom, a counci
 ## 4. Visualise & Steer *(Landscapes, Compasses & +GIVE)*
 * **Give Problems Shared Form (`4.6.1`–`4.6.3`):** Turn invisible strain into a shared **Visual Bump** (mapping non-uniform **Problem Moats** blocking access), compose connected strains into a living **BUMPSCAPE™**, and slice vertically through **Bumpstrata™** to expose yesterday's leftover fixes.
 * **Steer by Self-Authored Compasses & MAP (`4.1.1`, `4.3.5`, `5.1`):** Define *Direction*, *Anti-Direction*, and *Non-Negotiable Boundaries* — using **The MAP Principle** (*Mutually Assured Progress*) to align rivals around shared future horizons and rallying temporary **Swarms** that dissolve cleanly once problems transform.
-* **Verify +GIVE & Human Sovereignty (`4.7.1`–`4.7.2`, `5.2.1`–`5.2.2`):** Measure real progress by expanding living variety (**+GIVE**) inside hard biophysical ceilings, keeping **Large Living Networks** and living humans strictly sovereign over **Statistical Intelligence (SI)**.
+* **Verify +GIVE & Human Sovereignty (`4.7.1`–`4.7.2`, `5.6.1`–`5.6.2`):** Measure real progress by expanding living variety (**+GIVE**) inside hard biophysical ceilings, keeping **Large Living Networks** and living humans strictly sovereign over **Statistical Intelligence (SI)**.
 
 ---
 

@@ -9,7 +9,7 @@ out_of_scope:
   - "Introducing Part IV framework vocabulary or formal model mechanics."
 exit_tests:
   - "Contrasts Parts I–II analysis with Part III's three-part bridge from What Is Strategy (3.1) through Situational Analysis (3.2) to Strategic Synthesis (3.3) without Part IV framework vocabulary."
-  - "Maps all twenty Part III chapters (3.1 to 3.3.6) mirroring Who, Why, Where, When, What, and How across Situational Analysis and Strategic Synthesis."
+  - "Maps all twenty Part III chapters (3.1 to 3.3.6.3) mirroring Who, Why, Where, When, What, and How across Situational Analysis and Strategic Synthesis."
 ---
 
 <BumpsIcon name="direction" eyebrow="Part III · Choosing a Strategy" />

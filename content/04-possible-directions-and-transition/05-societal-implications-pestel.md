@@ -1,12 +1,12 @@
 ---
 layout: doc
-title: "5.2.4 Societal Implications"
+title: "5.6.4 Societal Implications"
 objective: "Map the systemic societal implications of a viability-aligned economy across all six PESTEL dimensions — Political, Economic, Social, Technological, Environmental, and Legal."
 introduces:
   - "General Problem Transformers"
   - "Adaptive Problem-Grounded Law"
 out_of_scope:
-  - "Detailed financial design of the Three Funding Pots and Marketplace of Problems (covered in 5.2.3)."
+  - "Detailed financial design of the Three Funding Pots and Marketplace of Problems (covered in 5.6.3)."
   - "End-to-end Micro, Meso, and Macro worked applications (covered in Part VI)."
 exit_tests:
   - "Covers all six PESTEL dimensions (Political, Economic, Social, Technological, Environmental, Legal) grounded in Aguilar's framework."
@@ -16,7 +16,7 @@ exit_tests:
 
 <BumpsIcon name="give" eyebrow="Part V · Societal Implications" />
 
-# 5.2.4 Societal Implications
+# 5.6.4 Societal Implications
 
 A real economic shift never stays neatly trapped inside spreadsheets or central banks. If **BUMPONOMICS®** takes hold at scale, its shockwaves reshape how power works, what we bother building, how laws adapt, and how we live inside nature.
 
@@ -47,7 +47,7 @@ Once people see that **problems act like social magnets**, pulling in and pushin
 ### <BumpsIcon name="economic" :size="18" /> Economic: Beyond Perpetual Growth
 The economic shift reaches the foundations. Today's **pension funds, savings, and institutional investments** are bolted onto speculative perpetual corporate equity and endless throughput growth.
 
-As **BUMPONOMICS** matures, extractive perpetual corporations give way to **problem-bound organisations**: temporary swarms that close at negligible gains alongside durable charters enduring only while their persistent problem class remains live. Capital markets do not crash; they migrate into the three-pot structure (Chapter 5.2.3): **Stewardship Revenue Bonds** and utility charters securing retiree solvency, diversified **Outcome Funds**, and a **Marketplace of Problems** paying for verified dissolution.
+As **BUMPONOMICS** matures, extractive perpetual corporations give way to **problem-bound organisations**: temporary swarms that close at negligible gains alongside durable charters enduring only while their persistent problem class remains live. Capital markets do not crash; they migrate into the three-pot structure (Chapter 5.6.3): **Stewardship Revenue Bonds** and utility charters securing retiree solvency, diversified **Outcome Funds**, and a **Marketplace of Problems** paying for verified dissolution.
 
 ### <BumpsIcon name="technological" :size="18" /> Technological: Radical Selectivity in What We Produce
 Strip away manufactured demand and speculative churn, and you hit one sharp personal test: ***if no one paid you to chase contrived output, where would you actually invest your TRADE-OFFS (Time, Resources, Attention, Direction, Energy)?***
@@ -70,4 +70,4 @@ Modern legal codes pile up thick layers of static statutes built mostly to guard
 
 In a problem-transforming economy, **law adapts around real emerging problems and hard evidence of what actually works**. Rules become lighter, testable, and faster to retire: giving temporary organisations clear legal standing and clean handoffs, enforcing hard ecological and fairness floors, and sunsetting old laws once the problems behind them dissolve.
 
-Now comes the real-world test. In **[Part VI — Applications](../05-seeing-it-in-motion/00-part-5-summary.md)**, we step down from macro horizons into daily life, walking an end-to-end worked example and tracing how adoption unfolds across Micro, Meso, and Macro scales.
+With **Part V — Practical Applications** complete across everyday Micro, Meso, and Macro life, cross-scale deployment, and my own strategic Compass, **[Conclusion](../conclusion.md)** pulls all five parts together into **The Nine Rules of BUMPONOMICS®**.

@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "6.2.3 Career Progression"
+title: "5.2.3 Career Progression"
 objective: "Reframe career navigation from static credential ladders to reading organisational BUMPSCAPES™, weighing full TRADE-OFFS, and positioning behind a deep AI Problem Moat."
 introduces: []
 out_of_scope:
@@ -11,9 +11,9 @@ exit_tests:
   - "Contrasts exposed work behind a shallow AI moat with durable work behind a deep AI Problem Moat requiring DEBASE, live SPARRING, and WHO'S R-ARSED judgement beyond Statistical Intelligence"
 ---
 
-<BumpsIcon name="compass" eyebrow="Part VI · Micro Applications" />
+<BumpsIcon name="compass" eyebrow="Part V · Micro Applications" />
 
-# <BumpsIcon name="compass" :size="28" /> 6.2.3 Career Progression
+# <BumpsIcon name="compass" :size="28" /> 5.2.3 Career Progression
 
 Standard career advice treats working life like a fixed ladder of job titles, diplomas, and neat five-year plans. In fast-shifting economies hit by automation and restructures, static ladders snap overnight. Capable people get stranded in obsolete roles or chase promotions that hollow out their **States-of-Beings**.
 
@@ -32,7 +32,7 @@ Steering by a personal **Compass** (*Direction, Anti-Direction, Non-Negotiable B
 Today's dominant AI is **Statistical Intelligence (SI)**: pattern engines trained on past records, not living beings sensing new reality (Chapter 4.7.2). That gives every worker a blunt durability test:
 
 * **Exposed Work (Shallow AI Moat):** Roles built on predictable, repeatable, process-bound tasks inside known historical patterns, work that never demands **DEBASE**, live **SPARRING**, or **WHO'S R-ARSED** judgement.
-* **Durable Work (Deep AI Moat):** Roles anchored in problems with a **deep AI Problem Moat** (Chapter 4.6.1): messy, embodied, relational, or novel **4D** breakdowns requiring **DEBASE** across clashing views, live **SPARRING** under surprise, and **WHO'S R-ARSED** judgement over power, ethics, and multi-party **TRADE-OFFS** (Chapter 5.2.2).
+* **Durable Work (Deep AI Moat):** Roles anchored in problems with a **deep AI Problem Moat** (Chapter 4.5.1): messy, embodied, relational, or novel **4D** breakdowns requiring **DEBASE** across clashing views, live **SPARRING** under surprise, and **WHO'S R-ARSED** judgement over power, ethics, and multi-party **TRADE-OFFS** (Chapter 5.2.2).
 
 ---
 
@@ -48,4 +48,4 @@ When restructuring arrives, her work grows *more* essential, not less. Meanwhile
 
 That contrast also exposes the real limit of chasing certificates alone. Credentials open early doors, yet once you are inside the building, what keeps a career resilient is seeing which **4D** breakdowns actually hurt customers and colleagues, stepping off your own narrow job title, and building real human capability where automated shortcuts cannot reach. That is how you stay indispensable when the org chart shifts.
 
-Stepping up from individual careers into working groups opens the Meso layer, starting with **[6.3.1 Teams](./04-teams.md)**.
+Stepping up from individual careers into working groups opens the Meso layer, starting with **[5.3.1 Teams](./04-teams.md)**.

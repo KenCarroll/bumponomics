@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "6.3.4 Industries and Sectors"
+title: "5.3.4 Industries and Sectors"
 objective: "Show how competing firms use shared sector BUMPSCAPES™, shared-floor coalitions, and supply-chain TRADE-OFFS to coopete on systemic breakdowns without eroding market competition."
 introduces: []
 out_of_scope:
@@ -11,9 +11,9 @@ exit_tests:
   - "Shows how shared-floor coalitions, joint quality Boundaries, and supply-chain TRADE-OFFS dissolve race-to-the-bottom traps and surface upstream ecological or single-point dependencies"
 ---
 
-<BumpsIcon name="space" eyebrow="Part VI · Meso Applications" />
+<BumpsIcon name="space" eyebrow="Part V · Meso Applications" />
 
-# <BumpsIcon name="space" :size="28" /> 6.3.4 Industries and Sectors
+# <BumpsIcon name="space" :size="28" /> 5.3.4 Industries and Sectors
 
 Individual firms rarely control the ground they stand on. Fragile global supply chains, clashing technical standards, climbing insurance bills, skills shortages, and race-to-the-bottom pricing traps punish every honest company in a sector at once. Yet no lone competitor can fix those rules without handing rivals an immediate cost advantage.
 
@@ -41,4 +41,4 @@ I saw that exact dynamic play out across European broadband forums for years. En
 
 One hard tension always sits beside industry coopetition: dominant incumbents profiting from proprietary lock-in almost never join shared-floor coalitions out of charity. That is why institutional buyers, insurers, regulators, and municipal procurers hold the real lever across mature sectors. Once major buyers bake corroborated interoperability, repairability, and durability **Boundaries** straight into tender rules, even reluctant incumbents have to adapt to stay in the game.
 
-Before stepping up to the Macro layer, **[6.3.5 Planning and Project Management](../07-planning-and-project-management.md)** shows how **SPARRING** works upstream and around annual budgets, executive roadmaps, Waterfall schedules, Agile sprints, compliance milestones, and digital project trackers across every industrial sector.
+Before stepping up to the Macro layer, **[5.3.5 Planning and Project Management](../07-planning-and-project-management.md)** shows how **SPARRING** works upstream and around annual budgets, executive roadmaps, Waterfall schedules, Agile sprints, compliance milestones, and digital project trackers across every industrial sector.

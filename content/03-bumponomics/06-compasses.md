@@ -52,7 +52,7 @@ Inside voluntary organisations where people can walk away freely, Compasses scal
 
 Compasses establish a defining rule of **BUMPONOMICS®**: **the framework itself is neutral.**
 
-Like double-entry accounting or cartography, BUMPS® never dictates where anyone's Compass points. A commercial manufacturer can point its Compass at durable engineering and healthy margins inside today's market system. A municipal watershed coalition can point its Compass at flood resilience and river restoration. Part IV lays out the neutral machinery; **[Part V](../04-possible-directions-and-transition/00-part-4-summary.md)** separates that neutral framework from my own direction of travel.
+Like double-entry accounting or cartography, BUMPS® never dictates where anyone's Compass points. A commercial manufacturer can point its Compass at durable engineering and healthy margins inside today's market system. A municipal watershed coalition can point its Compass at flood resilience and river restoration. Part IV lays out the neutral machinery; **[Part V](../05-seeing-it-in-motion/00-part-5-summary.md)** separates that neutral framework from my own direction of travel.
 
 A sharp critic will immediately ask: *what happens when two self-authored, neutral Compasses collide head-on over the exact same river, labour pool, or town budget?* Neutrality never pretends collisions disappear. Putting each party's Direction, Anti-Direction, and Non-Negotiable Boundaries out in the open strips away hidden agendas, letting shared Spaces (`4.2`), multi-party evidence (`4.4`), and open consequence accounting (`4.5.2`) negotiate the collision openly instead of burying it behind closed-door lobbying.
 

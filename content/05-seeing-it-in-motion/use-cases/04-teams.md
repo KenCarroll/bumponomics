@@ -1,19 +1,19 @@
 ---
 layout: doc
-title: "6.3.1 Teams"
+title: "5.3.1 Teams"
 objective: "Show how operational teams use Proof-of-Problem intake, blame-free falsifiable SPARRING, and DEBASE across handoffs to eliminate rework and status-meeting drag."
 introduces: []
 out_of_scope:
-  - "Replacing specific agile or waterfall delivery tools covered in Chapter 6.3.5"
+  - "Replacing specific agile or waterfall delivery tools covered in Chapter 5.3.5"
   - "Enterprise-wide corporate restructuring or sector-level standards coalitions"
 exit_tests:
   - "Requires corroborated 4D Proof-of-Problem before committing team sprint capacity and upfront falsification criteria paired with psychological safety"
   - "Walks through an illustrative twelve-person team scenario where WHO'S R-ARSED exposes ad-hoc sales promises driving rework and a reversible three-week intake gate cuts drag"
 ---
 
-<BumpsIcon name="collaborate" eyebrow="Part VI · Meso Applications" />
+<BumpsIcon name="collaborate" eyebrow="Part V · Meso Applications" />
 
-# <BumpsIcon name="collaborate" :size="28" /> 6.3.1 Teams
+# <BumpsIcon name="collaborate" :size="28" /> 5.3.1 Teams
 
 Most operational teams are not short on talent or grit. They drown in status meetings, shifting priorities, unverified feature requests, and silent rework, burning finite stamina polishing outputs while the real upstream bottlenecks stay untouched.
 
@@ -25,7 +25,7 @@ Without an explicit problem filter, the loudest stakeholder or newest executive 
 
 Putting **BUMPS®** thinking to work inside a team turns vague alignment rituals into blame-free learning.
 
-Requiring corroborated **Proof-of-Problem** before committing sprint capacity filters out unverified opinions and vanity tasks so scarce attention stays on real **4D** strain. Falsifiable **SPARRING** names upfront what observable signal and deadline will prove a bet wrong (**Karl Popper**, 1959; **Amy Edmondson**, 1999), rewarding early stops and blocking *defensive compliance* in project trackers (**Papadonikolaki & Morgan**, 2026; see **[6.3.5 Planning and Project Management](../07-planning-and-project-management.md)**). And running **DEBASE** across engineering, operations, sales, and support exposes broken handoffs before defects bounce onto customers.
+Requiring corroborated **Proof-of-Problem** before committing sprint capacity filters out unverified opinions and vanity tasks so scarce attention stays on real **4D** strain. Falsifiable **SPARRING** names upfront what observable signal and deadline will prove a bet wrong (**Karl Popper**, 1959; **Amy Edmondson**, 1999), rewarding early stops and blocking *defensive compliance* in project trackers (**Papadonikolaki & Morgan**, 2026; see **[5.3.5 Planning and Project Management](../07-planning-and-project-management.md)**). And running **DEBASE** across engineering, operations, sales, and support exposes broken handoffs before defects bounce onto customers.
 
 ---
 
@@ -45,4 +45,4 @@ Look at why that worked where past process drives failed. Nobody forced a new me
 
 One blunt boundary still holds. No team-level intake gate survives if senior leaders override it every Friday afternoon for unverified pet requests. When executives keep bypassing **Proof-of-Problem**, the real breakdown sits one layer up in management incentives, making that upstream failure visible on the wider organisational **BUMPSCAPE™**.
 
-When a team owns the whole business (juggling payroll, customer promises, supplier bills, cash flow, and survival every single week), the operational stakes sharpen further in **[6.3.2 Small Business](./05-small-business.md)**.
+When a team owns the whole business (juggling payroll, customer promises, supplier bills, cash flow, and survival every single week), the operational stakes sharpen further in **[5.3.2 Small Business](./05-small-business.md)**.

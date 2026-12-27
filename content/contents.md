@@ -126,37 +126,30 @@ title: "Table of Contents"
 
 ---
 
-### <BumpsIcon name="give" :size="20" /> [Part V — Theory Into Practice](./04-possible-directions-and-transition/00-part-4-summary.md)
-* **[5.1.1 Possible Directions](./04-possible-directions-and-transition/01-possible-directions.md):** Grounding **BUMPONOMICS®** in classic strategy thinking as a neutral Strategy engine applicable to any goal, and comparing possible directions.
-* **[5.1.2 Scenario Planning](./04-possible-directions-and-transition/412-scenario-planning.md):** Stress-testing long-range Compass bearings across plausible futures (**Wack**, 1985), **Three Horizons** (**Sharpe**, 2013), and live **fitness-landscape radar**.
-* **[5.1.3 Policy Principles](./04-possible-directions-and-transition/413-generalised-policy-principles.md):** Eight scale-free **BUMPS®** policy principles — from shared-problem security and flocking rules to **Mutually Assured Progress** and real-time **Participatory Problem Interaction** (*swarm telemetry*).
-* **[5.1.4 Working with Existing Systems](./04-possible-directions-and-transition/414-integrating-with-existing-economic-systems.md):** Plugging **BUMPONOMICS®** onto existing monetary and capitalist systems (**Hall & Soskice**, 2001) across Liberal, Coordinated, State-Directed, and Emerging economies.
-* **[5.1.5 Strategic Trade-Offs](./04-possible-directions-and-transition/415-strategic-trade-offs.md):** Treating **Strategy as a Macro-level set of TRADE-OFFS** — confronting cross-scale collisions, intergenerational horizons (**Stern**, 2006), and unseen portfolio opportunity costs (**Bastiat**, 1850; **Porter**, 1996).
-* **[5.2 The Author's Compass](./04-possible-directions-and-transition/42-the-authors-compass.md):**
-  * **[5.2.1 GIVE Over GDP](./04-possible-directions-and-transition/02-give-over-gdp-and-progress-traps.md):** **GIVE** (*Gross Increased Variety of Environment*) as a distributed viability check respecting hard biophysical limits and catching progress traps early.
-  * **[5.2.2 Human Sovereignty in an AI Economy](./04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy.md):** Human-only sanctuaries, quarantined AI proposals, human-only attestations, and privacy-preserving collective sensing.
-  * **[5.2.3 Future Horizons](./04-possible-directions-and-transition/04-the-balance-sheet-and-future-horizons.md):** Open macroeconomic questions for transition (jobs, tax base, pensions, credit), three funding pots, and the 4-Year Political Shield.
-  * **[5.2.4 Societal Implications](./04-possible-directions-and-transition/05-societal-implications-pestel.md):** Mapping how a shift towards living viability reshapes Political, Economic, Social, Technological, Environmental, and Legal reality.
+### <BumpsIcon name="playbook" :size="20" /> [Part V — Practical Applications](./05-seeing-it-in-motion/00-part-5-summary.md)
+*Mirroring Part I across **Micro**, **Meso**, and **Macro** scales — followed by cross-scale deployment enablers and my own strategic Compass.*
 
----
-
-### <BumpsIcon name="playbook" :size="20" /> [Part VI — Applications](./05-seeing-it-in-motion/00-part-5-summary.md)
-*Mirroring Part I across **Micro**, **Meso**, and **Macro** scales — plus the cross-scale enablers connecting them.*
-
-* **6.1 Seeing It in Motion:**
-  * **[6.1.1 An End-to-End Example](./05-seeing-it-in-motion/01-a-worked-example-end-to-end.md):** Walking an illustrative problem end-to-end — from raw Situation and 4Ds to SPARRING, TRADE-OFFS, Swarms, and +GIVE.
-  * **[6.1.2 Adoption Across Scales](./05-seeing-it-in-motion/02-adoption-across-scales.md):** How BUMPONOMICS® takes hold across Micro, Meso, and Macro scales — independently or collaboratively on the [BUMPS® Platform](https://www.bumps.app).
-* **6.2 Micro Applications:** [6.2.1 Personal Life](./05-seeing-it-in-motion/use-cases/01-personal-life.md) · [6.2.2 Family](./05-seeing-it-in-motion/use-cases/02-family.md) · [6.2.3 Career Progression](./05-seeing-it-in-motion/use-cases/03-career-progression.md)
-* **6.3 Meso Applications:** [6.3.1 Teams](./05-seeing-it-in-motion/use-cases/04-teams.md) · [6.3.2 Small Business](./05-seeing-it-in-motion/use-cases/05-small-business.md) · [6.3.3 Corporations](./05-seeing-it-in-motion/use-cases/06-corporations.md) · [6.3.4 Industries and Sectors](./05-seeing-it-in-motion/use-cases/07-industries-and-sectors.md) · [6.3.5 Planning and Project Management](./05-seeing-it-in-motion/07-planning-and-project-management.md)
-* **6.4 Macro Applications:** [6.4.1 Local Government](./05-seeing-it-in-motion/use-cases/08-local-government.md) · [6.4.2 National Government](./05-seeing-it-in-motion/use-cases/09-national-governments.md) · [6.4.3 International Relations](./05-seeing-it-in-motion/use-cases/10-international-relations.md) · [6.4.4 Transforming a Health System](./05-seeing-it-in-motion/05-transforming-a-health-system.md)
-* **6.5 Cross-Scale Enablers:**
-  * **[6.5.1 A Shared Language Across Domains](./05-seeing-it-in-motion/04-a-shared-language-across-domains.md):** Using **BUMPS®** as a domain-independent trading-zone grammar (**Galison**, 1997) so specialists across incompatible disciplines coordinate around shared problems.
-  * **[6.5.2 Blending Methods and Tools](./05-seeing-it-in-motion/06-tool-agnostic-multimethodology.md):** Hosting specialist systems methodologies (**SE**, **SD**, **VSM**, **SSM**, **CSH**, **TRIZ**) and injectable AI skills inside **SPARRING** under **HI over AI** governance.
+* **5.1 Seeing It in Motion:**
+  * **[5.1.1 An End-to-End Example](./05-seeing-it-in-motion/01-a-worked-example-end-to-end.md):** Walking an illustrative problem end-to-end — from raw Situation and 4Ds to SPARRING, TRADE-OFFS, Swarms, and +GIVE.
+  * **[5.1.2 Adoption Across Scales](./05-seeing-it-in-motion/02-adoption-across-scales.md):** How BUMPONOMICS® takes hold across Micro, Meso, and Macro scales — independently or collaboratively on the [BUMPS® Platform](https://www.bumps.app).
+* **5.2 Micro Applications:** [5.2.1 Personal Life](./05-seeing-it-in-motion/use-cases/01-personal-life.md) · [5.2.2 Family](./05-seeing-it-in-motion/use-cases/02-family.md) · [5.2.3 Career Progression](./05-seeing-it-in-motion/use-cases/03-career-progression.md)
+* **5.3 Meso Applications:** [5.3.1 Teams](./05-seeing-it-in-motion/use-cases/04-teams.md) · [5.3.2 Small Business](./05-seeing-it-in-motion/use-cases/05-small-business.md) · [5.3.3 Corporations](./05-seeing-it-in-motion/use-cases/06-corporations.md) · [5.3.4 Industries and Sectors](./05-seeing-it-in-motion/use-cases/07-industries-and-sectors.md) · [5.3.5 Planning and Project Management](./05-seeing-it-in-motion/07-planning-and-project-management.md)
+* **5.4 Macro Applications:** [5.4.1 Local Government](./05-seeing-it-in-motion/use-cases/08-local-government.md) · [5.4.2 National Government](./05-seeing-it-in-motion/use-cases/09-national-governments.md) · [5.4.3 International Relations](./05-seeing-it-in-motion/use-cases/10-international-relations.md) · [5.4.4 Transforming a Health System](./05-seeing-it-in-motion/05-transforming-a-health-system.md)
+* **5.5 Cross-Scale Deployment:**
+  * **[5.5.1 A Shared Language Across Domains](./05-seeing-it-in-motion/04-a-shared-language-across-domains.md):** Using **BUMPS®** as a domain-independent trading-zone grammar (**Galison**, 1997) so specialists across incompatible disciplines coordinate around shared problems.
+  * **[5.5.2 Blending Methods and Tools](./05-seeing-it-in-motion/06-tool-agnostic-multimethodology.md):** Hosting specialist systems methodologies (**SE**, **SD**, **VSM**, **SSM**, **CSH**, **TRIZ**) and injectable AI skills inside **SPARRING** under **HI over AI** governance.
+  * **[5.5.3 Policy Principles](./04-possible-directions-and-transition/413-generalised-policy-principles.md):** Eight scale-free **BUMPS®** policy principles — from shared-problem security and flocking rules to **Mutually Assured Progress** and real-time **Participatory Problem Interaction** (*swarm telemetry*).
+  * **[5.5.4 Working with Existing Systems](./04-possible-directions-and-transition/414-integrating-with-existing-economic-systems.md):** Plugging **BUMPONOMICS®** onto existing monetary and capitalist systems (**Hall & Soskice**, 2001) across Liberal, Coordinated, State-Directed, and Emerging economies.
+* **[5.6 The Author's Compass](./04-possible-directions-and-transition/42-the-authors-compass.md):**
+  * **[5.6.1 GIVE Over GDP](./04-possible-directions-and-transition/02-give-over-gdp-and-progress-traps.md):** **GIVE** (*Gross Increased Variety of Environment*) as a distributed viability check respecting hard biophysical limits and catching progress traps early.
+  * **[5.6.2 Human Sovereignty in an AI Economy](./04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy.md):** Human-only sanctuaries, quarantined AI proposals, human-only attestations, and privacy-preserving collective sensing.
+  * **[5.6.3 Future Horizons](./04-possible-directions-and-transition/04-the-balance-sheet-and-future-horizons.md):** Open macroeconomic questions for transition (jobs, tax base, pensions, credit), three funding pots, and the 4-Year Political Shield.
+  * **[5.6.4 Societal Implications](./04-possible-directions-and-transition/05-societal-implications-pestel.md):** Mapping how a shift towards living viability reshapes Political, Economic, Social, Technological, Environmental, and Legal reality.
 
 ---
 
 ### <BumpsIcon name="rules" :size="20" /> [Conclusion](./conclusion.md)
-* Bringing the six parts together, **The Nine Rules of BUMPONOMICS®**, and **Shifting From Man-Made Barriers to Living Progress**.
+* Bringing all five parts together, **The Nine Rules of BUMPONOMICS®**, and **Shifting From Man-Made Barriers to Living Progress**.
 
 ### <BumpsIcon name="playbook" :size="20" /> [Next Steps](./next-steps/index.md)
 * **[Online: The BUMPS® Platform (`bumps.app`)](./next-steps/01-bumps-app.md):** Practising **BUMPONOMICS®** online at scale — living **BUMPSCAPES™**, corroborated **Proof-of-Problem**, **SPARRING**, **TRADE-OFFS**, and Human Sovereignty with quarantined AI.
@@ -170,9 +163,9 @@ title: "Table of Contents"
 
 ### <BumpsIcon name="review" :size="20" /> Reference & Guides
 * **[Glossary of Terms](./glossary.md):** Plain-English definitions of core **BUMPONOMICS®** and **BUMPS®** terms with direct chapter links.
-* **[Illustrations](./illustrations.md):** Every visual plate across Parts I–VI in reading order — searchable, filterable by Part, with zoom, direct image links, and download.
+* **[Illustrations](./illustrations.md):** Every visual plate across Parts I–V in reading order — searchable, filterable by Part, with zoom, direct image links, and download.
 * **[The Playbook on One Page](./playbook.md):** The entire **BUMPONOMICS®** method distilled into one actionable reference sheet.
-* **[Key Points — The Book at a Glance](./key-takeaways.md):** Chapter-by-chapter takeaways across all six parts.
+* **[Key Points — The Book at a Glance](./key-takeaways.md):** Chapter-by-chapter takeaways across all five parts.
 * **[Principles & Constraints](./principles.md):** Core operating guardrails and heuristics.
 * **[Illustrative Scenarios](./scenarios.md):** Stress-testing **BUMPONOMICS®** against tough real-world scenarios.
 * **[Intellectual Foundations](./foundations.md):** Nine foundational disciplines and thinkers behind the framework.

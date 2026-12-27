@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "6.3.2 Small Business"
+title: "5.3.2 Small Business"
 objective: "Demonstrate how small businesses recover operating margin and sharpen commercial survival using corroborated 4D customer pain, fast internal SPARRING, and problem-level pivots."
 introduces: []
 out_of_scope:
@@ -11,9 +11,9 @@ exit_tests:
   - "Walks through an illustrative twenty-person regional service firm cancelling a costly rebrand, eliminating repeat-visit rework via weekly SPARRING, and pricing around verified customer scheduling pain"
 ---
 
-<BumpsIcon name="problem" eyebrow="Part VI · Meso Applications" />
+<BumpsIcon name="problem" eyebrow="Part V · Meso Applications" />
 
-# <BumpsIcon name="problem" :size="28" /> 6.3.2 Small Business
+# <BumpsIcon name="problem" :size="28" /> 5.3.2 Small Business
 
 Small businesses live close to the bone. Cash flow, rising bills, customer churn, hiring, supplier delays, compliance, and founder burnout leave zero room for corporate theatre (Chapter 1.2). If the money runs out on Friday, nobody cares how polished your mission statement looks.
 
@@ -45,4 +45,4 @@ Inside one quarter, operating margin rebounds without joining a race-to-the-bott
 
 Just as honestly, when a sector-wide shock hits every small supplier at once (like surging energy tariffs or rigged public tenders), the firm sees the exact boundary between internal **LUMPS** and shared industry **BUMPS®** needing coalition action.
 
-Once an organisation grows past Dunbar's human-scale cap (~150 people), a completely different layer of drag kicks in. We step into that world next in **[6.3.3 Corporations](./06-corporations.md)**.
+Once an organisation grows past Dunbar's human-scale cap (~150 people), a completely different layer of drag kicks in. We step into that world next in **[5.3.3 Corporations](./06-corporations.md)**.

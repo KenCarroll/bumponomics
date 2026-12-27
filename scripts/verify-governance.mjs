@@ -596,7 +596,7 @@ for (const f of mdFiles) {
 
   // Check 6: Retired Prose Chapter-Number Guard (QA-2026-12-18-001)
   if (!isChangelog) {
-    const retiredChRe = /(?:`|\bChapters?\s+|\bCh\.\s+|\()(3\.(?:[4-9]|1[0-7])|4\.5\.3|5\.[3-5])(?=[`)\s,–—-])/g;
+    const retiredChRe = /(?:`|\bChapters?\s+|\bCh\.\s+|\()(3\.(?:[4-9]|1[0-7])|4\.5\.3|6\.[1-5])(?=[`)\s,–—-])/g;
     let rm;
     while ((rm = retiredChRe.exec(txt)) !== null) {
       console.error(`❌ [RETIRED CHAPTER REF] ${relPath}`);

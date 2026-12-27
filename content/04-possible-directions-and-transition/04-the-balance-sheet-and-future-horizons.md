@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "5.2.3 Future Horizons"
+title: "5.6.3 Future Horizons"
 objective: "Address the macroeconomic transition challenges of pensions, capital markets, worker security, public budgets, and credit creation through Three Funding Pots, the Marketplace of Problems, and a 4-Year Political Shield."
 introduces:
   - "Three Funding Pots"
@@ -9,15 +9,15 @@ introduces:
   - "4-Year Political Shield"
   - "Shared-Savings Funds"
 out_of_scope:
-  - "Broad Political, Social, Technological, Environmental, and Legal ripple effects across society (covered in 5.2.4)."
-  - "Reversible three-stage policy adoption across varieties of capitalism (covered in 5.1.4)."
+  - "Broad Political, Social, Technological, Environmental, and Legal ripple effects across society (covered in 5.6.4)."
+  - "Reversible three-stage policy adoption across varieties of capitalism (covered in 5.5.4)."
 exit_tests:
   - "Separates long-term retiree solvency from venture risk across Three Funding Pots (Core Stability, Transition Credit, and Problem-Solving Venture)."
   - "Lists four explicit guardrails keeping the Marketplace of Problems honest, including Cobra-Effect early-action rewards and Polanyi's social boundary."
   - "Addresses worker transition security, the 4-Year Political Shield (Shared-Savings Funds and Trial Budgets), and debt-deflation risks in central banking."
 ---
 
-# 5.2.3 Future Horizons
+# 5.6.3 Future Horizons
 
 Any honest economic framework tests its own weak spots. Shifting away from narrow transaction growth towards a self-correcting, viability-aligned economy is neither painless nor automatic. It is a **Macro-level set of TRADE-OFFS** that demands realistic answers on pensions, capital markets, public budgets, and political survival.
 
@@ -67,7 +67,7 @@ Slowing wasteful throughput raises three practical macroeconomic questions navig
 * **Genuine Strengths:** Aligns Micro, Meso, and Macro incentives; builds in falsifiable self-correction and early 4D sensing; keeps fast market price discovery inside living viability boundaries.
 * **Real Risks to Manage:** Incumbents profiting from revolving problems will resist; coordination overhead requires discipline around the *Negligible Gains* stopping rule; and early-moving regions face laggard competition unless backed by fair trade-club reciprocity.
 
-With those financial and political guardrails on the table, **[5.2.4 Societal Implications](./05-societal-implications-pestel.md)** traces how this direction reshapes Political, Economic, Social, Technological, Environmental, and Legal reality.
+With those financial and political guardrails on the table, **[5.6.4 Societal Implications](./05-societal-implications-pestel.md)** traces how this direction reshapes Political, Economic, Social, Technological, Environmental, and Legal reality.
 
 > [!IMPORTANT] Key Points
 > - **Three distinct funding pots** protect 20–40 year pensions and long-term infrastructure via Stewardship Bonds and Outcome Funds while isolating **Marketplace of Problems** risk.

@@ -1,7 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 
-// Exact reading order of the 6-Part Edition so plates appear in book sequence
+// Exact reading order of the 5-Part Edition so plates appear in book sequence
 const PART_GROUPS = [
   {
     id: 'part-1',
@@ -52,16 +52,16 @@ const PART_GROUPS = [
       '02-todays-economic-system/324-when-situational',
       '02-todays-economic-system/325-what-situational',
       '02-todays-economic-system/326-how-situational',
-      '02-todays-economic-system/225-systems-thinking',
-      '02-todays-economic-system/227-networks-thinking',
-      '02-todays-economic-system/228-cybernetics',
       '02-todays-economic-system/330-strategic-synthesis',
       '02-todays-economic-system/331-who-synthesis',
       '02-todays-economic-system/332-why-synthesis',
       '02-todays-economic-system/32-many-directions-common-means',
       '02-todays-economic-system/31c-navigating-uncertainty-and-real-costs',
+      '02-todays-economic-system/12-an-idealised-economic-system',
       '02-todays-economic-system/24-problem-solving-problem-solving',
-      '02-todays-economic-system/12-an-idealised-economic-system'
+      '02-todays-economic-system/225-systems-thinking',
+      '02-todays-economic-system/227-networks-thinking',
+      '02-todays-economic-system/228-cybernetics'
     ]
   },
   {
@@ -105,25 +105,7 @@ const PART_GROUPS = [
   {
     id: 'part-5',
     label: 'Part V',
-    name: 'Part V — Theory Into Practice',
-    files: [
-      '04-possible-directions-and-transition/00-part-4-summary',
-      '04-possible-directions-and-transition/01-possible-directions',
-      '04-possible-directions-and-transition/412-scenario-planning',
-      '04-possible-directions-and-transition/413-generalised-policy-principles',
-      '04-possible-directions-and-transition/414-integrating-with-existing-economic-systems',
-      '04-possible-directions-and-transition/415-strategic-trade-offs',
-      '04-possible-directions-and-transition/42-the-authors-compass',
-      '04-possible-directions-and-transition/02-give-over-gdp-and-progress-traps',
-      '04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy',
-      '04-possible-directions-and-transition/04-the-balance-sheet-and-future-horizons',
-      '04-possible-directions-and-transition/05-societal-implications-pestel'
-    ]
-  },
-  {
-    id: 'part-6',
-    label: 'Part VI',
-    name: 'Part VI — Applications',
+    name: 'Part V — Practical Applications',
     files: [
       '05-seeing-it-in-motion/00-part-5-summary',
       '05-seeing-it-in-motion/01-a-worked-example-end-to-end',
@@ -141,7 +123,14 @@ const PART_GROUPS = [
       '05-seeing-it-in-motion/use-cases/10-international-relations',
       '05-seeing-it-in-motion/05-transforming-a-health-system',
       '05-seeing-it-in-motion/04-a-shared-language-across-domains',
-      '05-seeing-it-in-motion/06-tool-agnostic-multimethodology'
+      '05-seeing-it-in-motion/06-tool-agnostic-multimethodology',
+      '04-possible-directions-and-transition/413-generalised-policy-principles',
+      '04-possible-directions-and-transition/414-integrating-with-existing-economic-systems',
+      '04-possible-directions-and-transition/42-the-authors-compass',
+      '04-possible-directions-and-transition/02-give-over-gdp-and-progress-traps',
+      '04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy',
+      '04-possible-directions-and-transition/04-the-balance-sheet-and-future-horizons',
+      '04-possible-directions-and-transition/05-societal-implications-pestel'
     ]
   }
 ]

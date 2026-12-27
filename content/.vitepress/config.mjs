@@ -199,35 +199,12 @@ function buildBookSidebar(contentRoot) {
       ]
     },
     {
-      text: 'Part V — Theory Into Practice',
-      link: '/04-possible-directions-and-transition/00-part-4-summary',
-      collapsed: false,
-      items: [
-        d('04-possible-directions-and-transition/01-possible-directions'),
-        d('04-possible-directions-and-transition/412-scenario-planning'),
-        d('04-possible-directions-and-transition/413-generalised-policy-principles'),
-        d('04-possible-directions-and-transition/414-integrating-with-existing-economic-systems'),
-        d('04-possible-directions-and-transition/415-strategic-trade-offs'),
-        {
-          text: "5.2 The Author's Compass",
-          link: '/04-possible-directions-and-transition/42-the-authors-compass',
-          collapsed: false,
-          items: [
-            d('04-possible-directions-and-transition/02-give-over-gdp-and-progress-traps'),
-            d('04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy'),
-            d('04-possible-directions-and-transition/04-the-balance-sheet-and-future-horizons'),
-            d('04-possible-directions-and-transition/05-societal-implications-pestel')
-          ]
-        }
-      ]
-    },
-    {
-      text: 'Part VI — Applications',
+      text: 'Part V — Practical Applications',
       link: '/05-seeing-it-in-motion/00-part-5-summary',
       collapsed: false,
       items: [
         {
-          text: '6.1 Seeing It in Motion',
+          text: '5.1 Seeing It in Motion',
           collapsed: false,
           items: [
             d('05-seeing-it-in-motion/01-a-worked-example-end-to-end'),
@@ -235,7 +212,7 @@ function buildBookSidebar(contentRoot) {
           ]
         },
         {
-          text: '6.2 Micro Applications',
+          text: '5.2 Micro Applications',
           collapsed: false,
           items: [
             d('05-seeing-it-in-motion/use-cases/01-personal-life'),
@@ -244,7 +221,7 @@ function buildBookSidebar(contentRoot) {
           ]
         },
         {
-          text: '6.3 Meso Applications',
+          text: '5.3 Meso Applications',
           collapsed: false,
           items: [
             d('05-seeing-it-in-motion/use-cases/04-teams'),
@@ -255,7 +232,7 @@ function buildBookSidebar(contentRoot) {
           ]
         },
         {
-          text: '6.4 Macro Applications',
+          text: '5.4 Macro Applications',
           collapsed: false,
           items: [
             d('05-seeing-it-in-motion/use-cases/08-local-government'),
@@ -265,11 +242,24 @@ function buildBookSidebar(contentRoot) {
           ]
         },
         {
-          text: '6.5 Cross-Scale Enablers',
+          text: '5.5 Cross-Scale Deployment',
           collapsed: false,
           items: [
             d('05-seeing-it-in-motion/04-a-shared-language-across-domains'),
-            d('05-seeing-it-in-motion/06-tool-agnostic-multimethodology')
+            d('05-seeing-it-in-motion/06-tool-agnostic-multimethodology'),
+            d('04-possible-directions-and-transition/413-generalised-policy-principles'),
+            d('04-possible-directions-and-transition/414-integrating-with-existing-economic-systems')
+          ]
+        },
+        {
+          text: "5.6 The Author's Compass",
+          link: '/04-possible-directions-and-transition/42-the-authors-compass',
+          collapsed: false,
+          items: [
+            d('04-possible-directions-and-transition/02-give-over-gdp-and-progress-traps'),
+            d('04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy'),
+            d('04-possible-directions-and-transition/04-the-balance-sheet-and-future-horizons'),
+            d('04-possible-directions-and-transition/05-societal-implications-pestel')
           ]
         }
       ]
@@ -376,8 +366,7 @@ export default withPwa(defineConfig({
       { text: 'Part II: Economic Systems', link: '/02-todays-economic-system/00-part-2-summary' },
       { text: 'Part III: Choosing a Strategy', link: '/02-todays-economic-system/30-part-3-summary' },
       { text: 'Part IV: BUMPONOMICS®', link: '/03-bumponomics/00-part-3-summary' },
-      { text: 'Part V: Theory Into Practice', link: '/04-possible-directions-and-transition/00-part-4-summary' },
-      { text: 'Part VI: Applications', link: '/05-seeing-it-in-motion/00-part-5-summary' },
+      { text: 'Part V: Practical Applications', link: '/05-seeing-it-in-motion/00-part-5-summary' },
       { text: 'Conclusion', link: '/conclusion' },
       { text: 'Playbook (1 Page)', link: '/playbook' },
       { text: 'Key Points', link: '/key-takeaways' },

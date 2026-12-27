@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "6.4.3 International Relations"
+title: "5.4.3 International Relations"
 status: active
 objective: "Apply superordinate shared problems, DEBASE without artificial consensus, verifiable incremental SPARRING, and reciprocal trade clubs to unlock pragmatic cross-border coordination among rival states."
 introduces: []
@@ -12,9 +12,9 @@ exit_tests:
   - "Separates understanding via DEBASE from ideological agreement and pairs incremental verifiable SPARRING (Axelrod, 1984) with reciprocal border TRADE-OFFS clubs (Nordhaus, 2015) to neutralise free-riding"
 ---
 
-<BumpsIcon name="environment" eyebrow="Part VI · Macro Applications" />
+<BumpsIcon name="environment" eyebrow="Part V · Macro Applications" />
 
-# <BumpsIcon name="environment" :size="28" /> 6.4.3 International Relations
+# <BumpsIcon name="environment" :size="28" /> 5.4.3 International Relations
 
 Between sovereign nations, there is no global boss. There are only competing national interests, old scars, uneven power, and shared physical realities (climate stability, trade lanes, oceans, pandemics, financial shocks, frontier AI risk) that ignore every border fence. Diplomacy routinely stalls between zero-sum posturing and grand non-binding treaties that crumble the moment domestic politics shift.
 
@@ -46,4 +46,4 @@ Instead of a twenty-year treaty, the three nations launch a reversible twelve-mo
 
 None of that erases geopolitical rivalry. It simply stops shared physical survival from being held hostage to grand ideological agreement that never arrives.
 
-To see how **BUMPONOMICS®** works inside one of society's most human, fragmented public institutions, **[6.4.4 Transforming a Health System](../05-transforming-a-health-system.md)** walks through care across GPs, hospitals, social services, emergency services, and unpaid family carers.
+To see how **BUMPONOMICS®** works inside one of society's most human, fragmented public institutions, **[5.4.4 Transforming a Health System](../05-transforming-a-health-system.md)** walks through care across GPs, hospitals, social services, emergency services, and unpaid family carers.

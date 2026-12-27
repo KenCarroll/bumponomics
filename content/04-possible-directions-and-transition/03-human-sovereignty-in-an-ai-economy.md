@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "5.2.2 Human Sovereignty in an AI Economy"
+title: "5.6.2 Human Sovereignty in an AI Economy"
 objective: "Establish four structural guardrails that keep Human Intelligence (HI) sovereign over Statistical Intelligence (SI) and define how BUMPS® bounds AI agents while focusing human effort on problems AI cannot reach."
 introduces:
   - "Human-Only Sanctuaries"
@@ -9,7 +9,7 @@ introduces:
   - "Knowledge Bumps"
 out_of_scope:
   - "Foundational Large Living Networks architecture and the asymmetric LLN-LLM bridge (covered in 4.7.1–4.7.2)."
-  - "Pension funding pots, public budgets, and central-bank transition mechanics (covered in 5.2.3)."
+  - "Pension funding pots, public budgets, and central-bank transition mechanics (covered in 5.6.3)."
 exit_tests:
   - "Specifies all four structural sovereignty guardrails: Human-Only Sanctuaries (100% Pure HI Mode), Quarantined AI Proposals, Human-Only Attestations, and Private Bot-Resistant Collective Sensing."
   - "Distinguishes bounded, archive-based LUMPS handled by Statistical Intelligence (SI) from the living, relational, and moral frontier reserved for Human Intelligence (HI)."
@@ -18,7 +18,7 @@ exit_tests:
 
 <BumpsIcon name="hiAiChat" eyebrow="Part V · Human Intelligence (HI) Over AI" />
 
-# <BumpsIcon name="hiAiChat" :size="28" /> 5.2.2 Human Sovereignty in an AI Economy
+# <BumpsIcon name="hiAiChat" :size="28" /> 5.6.2 Human Sovereignty in an AI Economy
 
 Every powerful technology amplifies the economic rules driving it. Plug artificial intelligence into a narrow system obsessed with short-term extraction, and machines extract faster than human institutions can blink. Job displacement, attention capture, and ecological overshoot all accelerate together.
 
@@ -77,7 +77,7 @@ Applying **BUMPS®** and **WHO'S R-ARSED** strategically also unlocks active cou
 2. **Create Deliberate "Knowledge Bumps" (Potholes):** Rather than dumping all fresh human knowledge into centralised training pools, keep sensitive know-how distributed across sovereign **Human-Only Sanctuaries**, starving automated scraping (*Hindering* capture) so key gaps can only be crossed by living **Human Intelligence (HI)**.
 3. **Dissolve Data Monopolies:** Use portable open data rights and human-only trust networks to *Evolve* capabilities statistical models cannot mimic.
 
-When human sovereignty is built into the structure instead of left to corporate pledges, automation stops threatening human agency and starts serving it. Next, **[5.2.3 Future Horizons](./04-the-balance-sheet-and-future-horizons.md)** takes on the hard financial, pension, and transition realities head-on.
+When human sovereignty is built into the structure instead of left to corporate pledges, automation stops threatening human agency and starts serving it. Next, **[5.6.3 Future Horizons](./04-the-balance-sheet-and-future-horizons.md)** takes on the hard financial, pension, and transition realities head-on.
 
 <ShareableQuote
   label="Human Sovereignty (HI over SI)"

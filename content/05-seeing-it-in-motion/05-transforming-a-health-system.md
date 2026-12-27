@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "6.4.4 Transforming a Health System"
+title: "5.4.4 Transforming a Health System"
 status: active
 objective: "Illustrate theoretically how BUMPONOMICS® addresses split-boundary health and social-care fragmentation across GPs, hospitals, social services, emergency services, and unpaid family carers."
 introduces: []
@@ -13,9 +13,9 @@ exit_tests:
   - "Explicitly upholds three clinical boundaries: patient consent and safeguarding, preserving statutory safety guardrails, and keeping protocolised clinical authority in acute emergencies"
 ---
 
-<BumpsIcon name="stateOfBeing" eyebrow="Part VI · Macro Applications" />
+<BumpsIcon name="stateOfBeing" eyebrow="Part V · Macro Applications" />
 
-# <BumpsIcon name="stateOfBeing" :size="28" /> 6.4.4 Transforming a Health System
+# <BumpsIcon name="stateOfBeing" :size="28" /> 5.4.4 Transforming a Health System
 
 Few institutions touch living **States-of-Beings** more closely than healthcare, and few expose the cost of siloed, solution-driven systems more painfully. Modern health and social-care systems are packed with deeply committed doctors, nurses, paramedics, and social workers. Yet patients and families still hit broken handovers, repeated assessments, delayed discharges, and preventable emergencies. As **Stafford Beer** put it (*What Is Cybernetics?*, 2002), the purpose of a system is what it does.
 
@@ -40,7 +40,7 @@ Seen through **BUMPONOMICS**, a struggling health system is rarely a story of un
 
 ## Applying BUMPONOMICS® Across the Care Landscape
 
-Instead of launching yet another top-down structural merger, **BUMPONOMICS** runs its **Decision-Making Ladder of Consequences** ([Chapter 4.8](../03-bumponomics/37-decision-making.md)) and shared cross-domain grammar ([Chapter 6.5.1](./04-a-shared-language-across-domains.md)) across four shifts:
+Instead of launching yet another top-down structural merger, **BUMPONOMICS** runs its **Decision-Making Ladder of Consequences** ([Chapter 4.8](../03-bumponomics/37-decision-making.md)) and shared cross-domain grammar ([Chapter 5.5.1](./04-a-shared-language-across-domains.md)) across four shifts:
 
 | BUMPONOMICS Lens | Theoretical Shift Across GPs, Hospitals, Social Services & Families | Observable Outcome (**OOSAWID**) |
 | :--- | :--- | :--- |
@@ -59,4 +59,4 @@ Under volume-driven targets, a hospital can score higher "activity" when the sam
 
 The Compass shifts straight to **States-of-Beings+**: protecting the dignity, independence, and health of patients alongside the finite stamina of unpaid family carers and frontline staff. Over time, that widens **+GIVE** across the wider community so fewer families ever carry care alone.
 
-Coordinating across Micro, Meso, and Macro institutions demands a shared syntax bridging incompatible specialist worlds. **[6.5.1 A Shared Language Across Domains](./04-a-shared-language-across-domains.md)** opens our final cross-scale enablers.
+Coordinating across Micro, Meso, and Macro institutions demands a shared syntax bridging incompatible specialist worlds. **[5.5.1 A Shared Language Across Domains](./04-a-shared-language-across-domains.md)** opens our final cross-scale enablers.

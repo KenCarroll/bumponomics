@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "6.3.3 Corporations"
+title: "5.3.3 Corporations"
 objective: "Explain how large enterprises close boardroom-to-frontline sensory distance through Bumpstrata™ audits, draining artificial Problem Moats, and Continuous Transformation."
 introduces: []
 out_of_scope:
@@ -11,9 +11,9 @@ exit_tests:
   - "Connects problem-based organising to resilience by nature (Ashby), Micro/Meso/Macro agility, Continuous Transformation over big-bang restructures (Kotter), Failure Demand (Seddon), and eliminating pointless busywork (Graeber)"
 ---
 
-<BumpsIcon name="bumpstrata" eyebrow="Part VI · Meso Applications" />
+<BumpsIcon name="bumpstrata" eyebrow="Part V · Meso Applications" />
 
-# <BumpsIcon name="bumpstrata" :size="28" /> 6.3.3 Corporations
+# <BumpsIcon name="bumpstrata" :size="28" /> 5.3.3 Corporations
 
 Once a company scales past a few hundred people across business units and borders, **sensory distance** takes over. Boardroom dashboards show smooth quarterly averages while frontline staff, customers, and suppliers wrestle every day with buried **Bumpstrata™**, siloed incentives, and costly metric theatre.
 
@@ -25,7 +25,7 @@ At corporate scale, **BUMPS®** thinking restores live sensing without triggerin
 
 Inside traditional hierarchies, informal power usually sits with whoever guards access to problems by job title. Affected staff get locked out even when they hold the exact local truth needed to fix the mess.
 
-Keeping legitimate legal, safety, IP, and fiduciary sign-offs firmly intact, draining artificial **Problem Moats** (Chapter 4.6.1) lets a large firm run an **internal Marketplace of Problems** (Chapter 5.2.3) anchored to corroborated **4D** baselines. Cross-functional **Swarms** form around verified bottlenecks under a clear executive **Compass**, run falsifiable **SPARRING** pilots with honest **TRADE-OFFS**, and dissolve at *negligible gains*.
+Keeping legitimate legal, safety, IP, and fiduciary sign-offs firmly intact, draining artificial **Problem Moats** (Chapter 4.5.1) lets a large firm run an **internal Marketplace of Problems** (Chapter 5.2.3) anchored to corroborated **4D** baselines. Cross-functional **Swarms** form around verified bottlenecks under a clear executive **Compass**, run falsifiable **SPARRING** pilots with honest **TRADE-OFFS**, and dissolve at *negligible gains*.
 
 Picture a 4,000-person European logistics and manufacturing group watching customer churn climb despite three back-to-back ERP upgrades. A **Bumpstrata™** audit slices across five years of legacy patches and catches the real culprit: four overlapping approval rules bolted on after a 2019 billing error.
 
@@ -45,4 +45,4 @@ Organising around live problems instead of frozen org charts reshapes corporate 
 
 **Meaningful work crowds out admin busywork.** Tying every role to corroborated **UnTransformed Meaningful Problems** (the **4D Consequence Test**, Chapter 4.3.4) strips out what anthropologist **David Graeber** (*Bullshit Jobs*, 2018) diagnosed as hollow internal status theatre. Good people get their weeks back for work that actually counts, and boards finally see real **OOSAWID** results from the floor instead of polished slide decks that hide operational decay.
 
-Yet many of a corporation's hardest operational and strategic breakdowns sit outside its own gates, running straight across whole value chains in **[6.3.4 Industries and Sectors](./07-industries-and-sectors.md)**.
+Yet many of a corporation's hardest operational and strategic breakdowns sit outside its own gates, running straight across whole value chains in **[5.3.4 Industries and Sectors](./07-industries-and-sectors.md)**.
