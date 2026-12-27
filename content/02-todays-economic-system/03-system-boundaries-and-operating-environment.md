@@ -9,7 +9,7 @@ introduces:
   - "accounting boundary blind spot and externalities (Pigou)"
 out_of_scope:
   - "Detailed breakdown of Micro, Meso, and Macro actor yardsticks (Chapter 2.2.2)"
-  - "Solution buffers and mass-market productisation (Chapter 2.2.3)"
+  - "Solution buffers and mass-market productisation (Chapter 2.2.4)"
   - "Part IV framework vocabulary"
 exit_tests:
   - "Defines a system via the removal test as a layered response to earlier problematic situations"

@@ -34,7 +34,7 @@ Bootle and Vitali deliberately picked eight wildly different cases across Europe
 | **Britain (1983–2007)** | Market turnaround (**Margaret Thatcher**) | Macro stabilisation, privatisation, labour-market and micro competition reforms, top-rate tax cut (83% to 40%). |
 | **West Germany (1945–1973)** | Social Market Miracle (**Ludwig Erhard**) | Post-war reconstruction, price liberalisation, institutionalised low inflation, strong domestic savings and exports. |
 | **France (1945–1973)** | *Les Trente Glorieuses* (**Jean Monnet**) | Indicative planning, technically skilled senior civil service, post-war rebuilding, and agricultural-to-industrial labour shift. |
-| **Ireland (1981–2020)** | "The Celtic Tiger" (collective leadership) | Fiscal turnaround, EU integration, education investment, and ultra-low corporate tax attracting multinational capital. |
+| **Ireland (1981–2020)** | "The Celtic Tiger" (collective leadership) | Fiscal turnaround, EU integration, education investment, and ultra-low corporate tax attracting multinational capital (punctuated by the 2008 banking crash and multinational IP distortion that forced Ireland to create Modified GNI*). |
 | **Poland (1990–2020)** | Post-communist leap (**Leszek Balcerowicz**) | Rapid stabilisation against hyperinflation, privatisation, local government creation, and EU convergence (220%+ real GDP/capita growth, 1990–2022). |
 | **South Korea (1963–2007)** | Interventionism + competition (**Park Chung-hee**) | Protected infant industries forced to compete fiercely in export markets, backed by high savings and investment. |
 | **Hong Kong (1962–1988)** | Free-market discipline (**John Cowperthwaite**) | Unfettered markets, low and simple taxes, tight fiscal surpluses, and a highly capable civil service. |
@@ -46,11 +46,13 @@ Bootle and Vitali deliberately picked eight wildly different cases across Europe
 
 Across all eight countries, Bootle and Vitali distil ten hard-won lessons about how economic turnarounds actually happen.
 
-Strategy consistently beat rigid master plans (Lesson 1). Hong Kong had no master plan, South Korea planned intensively, and Britain had no real-economy blueprint, yet every turnaround held a steady strategic heading for a decade or more. Every successful case also dropped the hunt for a single *"silver bullet"* (Lesson 2), combining reforms into a coordinated package.
+**Direction Without Dogma (Lessons 1–2):** Strategy consistently beat rigid master plans (Lesson 1). Hong Kong had no master plan, South Korea planned intensively, and Britain had no real-economy blueprint, yet every turnaround held a steady strategic heading for a decade or more. Every successful case also dropped the hunt for a single *"silver bullet"* (Lesson 2), combining reforms into a coordinated package.
 
-Macro stability mattered, yet never worked alone. Fiscal prudence (Lesson 3) and low inflation (Lesson 4) kept crises at bay, though South Korea still grew rapidly through early inflation. Real momentum came when simple, stable taxes (Lesson 5), high domestic savings and investment (Lesson 6), and open competition (Lesson 7) compounded together.
+**Macro Foundations (Lessons 3–7):** Macro stability mattered, yet never worked alone. Fiscal prudence (Lesson 3) and low inflation (Lesson 4) kept crises at bay, though South Korea still grew rapidly through early inflation. Real momentum came when simple, stable taxes (Lesson 5), high domestic savings and investment (Lesson 6), and open competition (Lesson 7) compounded together.
 
-Once basic stability held, the decisive work happened down in the micro weeds: clearing specific bottlenecks across housing, transport, energy, regulation, and public administration (Lesson 8). Even where a strong lead figure stood at the front, every turnaround depended on a capable cadre of ministers and a sharp civil service (Lesson 9). Above all, because every reform hurts short-term losers, governments needed visible early wins and fair broad gains to hold public consent across ten to twenty years (Lesson 10).
+**Micro Execution and Public Consent (Lessons 8–10):** Once basic stability held, the decisive work happened down in the micro weeds: clearing specific bottlenecks across housing, transport, energy, regulation, and public administration (Lesson 8).
+
+Even where a strong lead figure stood at the front, every turnaround depended on a capable cadre of ministers and a sharp civil service (Lesson 9). Above all, because every reform hurts short-term losers, governments needed visible early wins and fair broad gains to hold public consent across ten to twenty years (Lesson 10).
 
 ---
 

@@ -9,8 +9,8 @@ introduces:
   - "4-Year Political Shield"
   - "Shared-Savings Funds"
 out_of_scope:
-  - "Broad Political, Social, Technological, Environmental, and Legal ripple effects across society (covered in 5.6.4)."
-  - "Reversible three-stage policy adoption across varieties of capitalism (covered in 5.5.4)."
+  - "Broad Political, Social, Technological, Environmental, and Legal ripple effects across society (covered in Societal Implications)."
+  - "Reversible three-stage policy adoption across varieties of capitalism (covered in Chapter 4.9.5)."
 exit_tests:
   - "Separates long-term retiree solvency from venture risk across Three Funding Pots (Core Stability, Transition Credit, and Problem-Solving Venture)."
   - "Lists four explicit guardrails keeping the Marketplace of Problems honest, including Cobra-Effect early-action rewards and Polanyi's social boundary."
@@ -29,7 +29,7 @@ If organisations endure only while their problems remain live, tying society's s
 
 Existing tools solve only half the puzzle. Perpetual stock markets fund upfront infrastructure well yet lock firms into endless growth. Early Social Impact Bonds proved outcome funding works yet struggled with verification overhead. **Advance Market Commitments** (**Michael Kremer & Rachel Glennerster**, *Strong Medicine*, 2004) showed pre-committed payouts can unlock real delivery without permanent subsidies.
 
-**BUMPONOMICS®** separates short-term problem dissolution from long-term retiree solvency across **three distinct funding pots**:
+**BUMPONOMICS®** separates short-term problem dissolution from long-term retiree solvency across **three distinct funding pots** (the percentages below are illustrative starting ranges rather than fixed policy quotas):
 
 | Funding Pot | Role & Horizon | Investable Instrument |
 | :--- | :--- | :--- |
@@ -65,7 +65,7 @@ Slowing wasteful throughput raises three practical macroeconomic questions navig
 ## An Honest Balance Sheet of Transition
 
 * **Genuine Strengths:** Aligns Micro, Meso, and Macro incentives; builds in falsifiable self-correction and early 4D sensing; keeps fast market price discovery inside living viability boundaries.
-* **Real Risks to Manage:** Incumbents profiting from revolving problems will resist; coordination overhead requires discipline around the *Negligible Gains* stopping rule; and early-moving regions face laggard competition unless backed by fair trade-club reciprocity.
+* **Real Risks to Manage:** Incumbents profiting from revolving problems will resist; coordination overhead requires discipline around the *Negligible Gains* stopping rule; and early-moving open economies face capital-flight pressure and laggard competition unless backed by fair trade-club reciprocity and orderly cross-border capital rules.
 
 With those financial and political guardrails on the table, **[Societal Implications](./05-societal-implications-pestel.md)** traces how this direction reshapes Political, Economic, Social, Technological, Environmental, and Legal reality.
 

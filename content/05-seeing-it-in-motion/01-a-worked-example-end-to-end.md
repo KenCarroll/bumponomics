@@ -77,4 +77,4 @@ Picture a **30-person contractor** underbid 15% by a corner-cutting rival. Inste
 | **Meso**<br>*(Enterprise)* | **Failing Local Retailer:** Online rivals drain footfall and cash flow. | Pivot quiet shop hours into paid local community workshops. | Rising workshop demand triggers scheduling and local zoning clashes. |
 | **Macro**<br>*(Societal)* | **Regional Carbon Emissions:** Industrial emissions overshoot ecological caps. | Launch a regional cap-and-trade network with verified ceilings. | Cross-border carbon tariff disputes with high-emission trading partners. |
 
-*Explore all nine cross-scale landscapes in **[Illustrative Landscapes Across Scales](/scenarios)**, or continue to **[4.9.1 Adoption Across Scales](./02-adoption-across-scales.md)** to see how adoption spreads across Micro, Meso, and Macro life.*
+*Explore more cross-scale landscapes in **[Illustrative Landscapes Across Scales](/scenarios)**, or continue to **[Appendix D.2 — Planning and Project Management](./07-planning-and-project-management.md)**.*

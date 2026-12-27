@@ -12,7 +12,9 @@ exit_tests:
   - "Explicitly grounds anti-lock-in governance in portable open exports and frictionless user exit rather than self-audit pledges alone"
 ---
 
-# 4.9.1 Adoption Across Scales
+<BumpsIcon name="compass" eyebrow="Part IV · Integration and Compatibility" />
+
+# <BumpsIcon name="compass" :size="28" /> 4.9.1 Adoption Across Scales
 
 Real economic change does not wait for a global treaty. Better ideas alone rarely break entrenched network lock-in (**W. Brian Arthur**, *Increasing Returns and Path Dependence in the Economy*, 1994). Like **Dave Snowden & The Cynefin Company's** *Vector Theory of Change*, **BUMPONOMICS®** skips rigid end-state blueprints. It starts right where you stand: the moment a person, firm, or town stops funding a broken loop, tests small falsifiable moves, and lets proven results compound across scales.
 
@@ -60,7 +62,7 @@ Anyone can use the **BUMPONOMICS®** lens and method independently (in a househo
 
 **Bumpconductor B.V.** builds the [BUMPS Platform](https://www.bumps.app) alongside **BUMPSKILLS™** as one optional platform built to *connect people with problems*. Self-audit pledges alone never stop platform capture, so the platform is never mandatory and backs itself up with portable open exports and frictionless user exit.
 
-| Scale & Coordination Load | Independent Use | the [BUMPS Platform](https://www.bumps.app) *(Optional)* |
+| Scale & Coordination Load | Independent Use | The [BUMPS® Platform](https://www.bumps.app) *(Optional)* |
 | :--- | :--- | :--- |
 | **Micro (Individuals & Households)** | Natural lens for personal clarity, household choices, and everyday SPARRING. | Optional; handy when borrowing reusable Solutions shared by others facing the same Situation. |
 | **Meso (Teams, Businesses, Worker Groups)** | Clear framing for Compasses, problem constellations, and internal alignment. | Built for when multiple perspectives, evidence trails, multi-party TRADE-OFFS, and Reviews outgrow spreadsheets. |

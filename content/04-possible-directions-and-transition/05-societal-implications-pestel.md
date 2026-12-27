@@ -6,8 +6,8 @@ introduces:
   - "General Problem Transformers"
   - "Adaptive Problem-Grounded Law"
 out_of_scope:
-  - "Detailed financial design of the Three Funding Pots and Marketplace of Problems (covered in 5.6.3)."
-  - "End-to-end Micro, Meso, and Macro worked applications (covered in Part VI)."
+  - "Detailed financial design of the Three Funding Pots and Marketplace of Problems (covered in Future Horizons)."
+  - "End-to-end Micro, Meso, and Macro worked applications (covered in Part V and Appendix D)."
 exit_tests:
   - "Covers all six PESTEL dimensions (Political, Economic, Social, Technological, Environmental, Legal) grounded in Aguilar's framework."
   - "Explains how visible problems act as social magnets and shift education towards General Problem Transformers."
@@ -47,7 +47,7 @@ Once people see that **problems act like social magnets**, pulling in and pushin
 ### <BumpsIcon name="economic" :size="18" /> Economic: Beyond Perpetual Growth
 The economic shift reaches the foundations. Today's **pension funds, savings, and institutional investments** are bolted onto speculative perpetual corporate equity and endless throughput growth.
 
-As **BUMPONOMICS** matures, extractive perpetual corporations give way to **problem-bound organisations**: temporary swarms that close at negligible gains alongside durable charters enduring only while their persistent problem class remains live. Capital markets do not crash; they migrate into the three-pot structure (Chapter 5.6.3): **Stewardship Revenue Bonds** and utility charters securing retiree solvency, diversified **Outcome Funds**, and a **Marketplace of Problems** paying for verified dissolution.
+As **BUMPONOMICS** matures, extractive perpetual corporations give way to **problem-bound organisations**: temporary swarms that close at negligible gains alongside durable charters enduring only while their persistent problem class remains live. Capital markets do not crash; they migrate into the three-pot structure ([Future Horizons](./04-the-balance-sheet-and-future-horizons.md)): **Stewardship Revenue Bonds** and utility charters securing retiree solvency, diversified **Outcome Funds**, and a **Marketplace of Problems** paying for verified dissolution.
 
 ### <BumpsIcon name="technological" :size="18" /> Technological: Radical Selectivity in What We Produce
 Strip away manufactured demand and speculative churn, and you hit one sharp personal test: ***if no one paid you to chase contrived output, where would you actually invest your TRADE-OFFS (Time, Resources, Attention, Direction, Energy)?***

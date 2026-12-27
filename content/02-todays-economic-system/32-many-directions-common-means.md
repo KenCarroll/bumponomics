@@ -8,7 +8,7 @@ introduces:
   - "Common Means Strategy"
 out_of_scope:
   - "Selecting one uniform ideology or national destination for all societies."
-  - "Naming the universal substrate those common means operate on (handled in Chapter 3.3.5) or introducing Part IV framework vocabulary."
+  - "Naming problem-transformation as our strategic How (handled in Chapter 3.3.6) or introducing Part IV framework vocabulary."
 exit_tests:
   - "Evaluates the core aim, strength, and standalone blind spot of all four real-world strategic directions."
   - "Uses Ashby's (1956) Law of Requisite Variety to justify protecting diverse directions instead of imposing monocultures."
@@ -71,4 +71,4 @@ Weighing Parts I and II alongside our real options lands on one plain, pragmatic
 
 **Stop trying to force humanity onto one uniform destination. Build the common means that let diverse people, organisations, and societies steer towards their own directions and handle inevitable collisions without spiralling into mutual ruin.**
 
-That brings up a hard timing and cost question before we name our operational anchor: **how do diverse cohorts navigate shifting horizons and face real costs across scale and time?** That opens **[3.3.4 When — Uncertainty and Consequences](./31c-navigating-uncertainty-and-real-costs.md)**.
+One hard timing and cost question still stands before we specify our Viable Economic Model: **how do diverse cohorts navigate shifting horizons and face real costs across scale and time?** That opens **[3.3.4 When — Uncertainty and Consequences](./31c-navigating-uncertainty-and-real-costs.md)**.

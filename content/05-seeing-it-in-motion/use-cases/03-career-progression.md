@@ -32,7 +32,7 @@ Steering by a personal **Compass** (*Direction, Anti-Direction, Non-Negotiable B
 Today's dominant AI is **Statistical Intelligence (SI)**: pattern engines trained on past records, not living beings sensing new reality (Chapter 4.7.2). That gives every worker a blunt durability test:
 
 * **Exposed Work (Shallow AI Moat):** Roles built on predictable, repeatable, process-bound tasks inside known historical patterns, work that never demands **DEBASE**, live **SPARRING**, or **WHO'S R-ARSED** judgement.
-* **Durable Work (Deep AI Moat):** Roles anchored in problems with a **deep AI Problem Moat** (Chapter 4.5.1): messy, embodied, relational, or novel **4D** breakdowns requiring **DEBASE** across clashing views, live **SPARRING** under surprise, and **WHO'S R-ARSED** judgement over power, ethics, and multi-party **TRADE-OFFS** (Human Sovereignty in an AI Economy (Conclusion)).
+* **Durable Work (Deep AI Moat):** Roles anchored in problems with a **deep AI Problem Moat** (Chapter 4.5.1): messy, embodied, relational, or novel **4D** breakdowns requiring **DEBASE** across clashing views, live **SPARRING** under surprise, and **WHO'S R-ARSED** judgement over power, ethics, and multi-party **TRADE-OFFS** (**[Human Sovereignty in an AI Economy](../../04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy.md)**).
 
 ---
 

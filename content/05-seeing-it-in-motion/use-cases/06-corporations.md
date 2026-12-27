@@ -25,7 +25,7 @@ At corporate scale, **BUMPS®** thinking restores live sensing without triggerin
 
 Inside traditional hierarchies, informal power usually sits with whoever guards access to problems by job title. Affected staff get locked out even when they hold the exact local truth needed to fix the mess.
 
-Keeping legitimate legal, safety, IP, and fiduciary sign-offs firmly intact, draining artificial **Problem Moats** (Chapter 4.5.1) lets a large firm run an **internal Marketplace of Problems** (Chapter 5.2.3) anchored to corroborated **4D** baselines. Cross-functional **Swarms** form around verified bottlenecks under a clear executive **Compass**, run falsifiable **SPARRING** pilots with honest **TRADE-OFFS**, and dissolve at *negligible gains*.
+Keeping legitimate legal, safety, IP, and fiduciary sign-offs firmly intact, draining artificial **Problem Moats** (Chapter 4.6.1) lets a large firm run an **internal Marketplace of Problems** (**[Future Horizons](../../04-possible-directions-and-transition/04-the-balance-sheet-and-future-horizons.md)**) anchored to corroborated **4D** baselines. Cross-functional **Swarms** form around verified bottlenecks under a clear executive **Compass**, run falsifiable **SPARRING** pilots with honest **TRADE-OFFS**, and dissolve at *negligible gains*.
 
 Picture a 4,000-person European logistics and manufacturing group watching customer churn climb despite three back-to-back ERP upgrades. A **Bumpstrata™** audit slices across five years of legacy patches and catches the real culprit: four overlapping approval rules bolted on after a 2019 billing error.
 

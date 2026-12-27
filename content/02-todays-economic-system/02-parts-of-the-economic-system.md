@@ -36,7 +36,8 @@ Follow the loop around once:
 3. **Problems:** As people live, interact, and pursue goals inside a finite environment, gaps and breakdowns inevitably arise.
 4. **Organisations:** Because few complex problems can be handled alone, people form organisations — businesses, public services, cooperatives, charities, and institutions — to coordinate effort and resources.
 5. **Solutions (Products & Services):** Today's economic system channels those organisations primarily into producing marketable products, services, and standalone solutions.
-6. **The Feedback Loop:** Every product manufactured, service delivered, and structure built **modifies the Planet** — reshaping the operating environment for people and creating the next wave of problems.
+
+**Closing the Feedback Loop:** Every product manufactured, service delivered, and structure built **modifies the Planet**, reshaping the operating environment for people and creating the next wave of problems.
 
 ---
 

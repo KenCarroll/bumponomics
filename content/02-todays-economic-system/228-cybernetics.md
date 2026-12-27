@@ -61,4 +61,6 @@ Cybernetics hands us the exact operating rules for staying upright in rough weat
 
 Yet a steersman still faces one question that feedback mechanics alone cannot answer: **which real-world signals deserve our finite attention first, and what makes a course correction actually worth making?**
 
-Without concrete human and ecological reality anchoring the helm, even the sharpest feedback loop simply optimises narrow proxies faster. Together, **Systems Thinking (`3.3.6.1`)**, **Networks Thinking (`3.3.6.2`)**, and **Cybernetics (`3.3.6.3`)** equip our **Viable Economic Model** with the steering craft it needs. We now turn that whole Part III strategy into a working operating framework in **[Part IV](../03-bumponomics/00-part-3-summary.md)**.
+Without concrete human and ecological reality anchoring the helm, even the sharpest feedback loop simply optimises narrow proxies faster.
+
+Part I grounded us across personal (Micro), organisational (Meso), and societal (Macro) life. Part II dissected today's economic system across seventeen schools of thought, five major revolutions, and eight historical turnarounds. Part III turned that diagnosis into a clear strategy, nine scale-free guiding principles (`3.3.5`), and three steering sciences — **Systems Thinking (`3.3.6.1`)**, **Networks Thinking (`3.3.6.2`)**, and **Cybernetics (`3.3.6.3`)**. We now turn that whole blueprint into a working operating framework in **[Part IV](../03-bumponomics/00-part-3-summary.md)**.

@@ -9,7 +9,7 @@ introduces:
   - "Knowledge Bumps"
 out_of_scope:
   - "Foundational Large Living Networks architecture and the asymmetric LLN-LLM bridge (covered in 4.7.1–4.7.2)."
-  - "Pension funding pots, public budgets, and central-bank transition mechanics (covered in 5.6.3)."
+  - "Pension funding pots, public budgets, and central-bank transition mechanics (covered in Future Horizons)."
 exit_tests:
   - "Specifies all four structural sovereignty guardrails: Human-Only Sanctuaries (100% Pure HI Mode), Quarantined AI Proposals, Human-Only Attestations, and Private Bot-Resistant Collective Sensing."
   - "Distinguishes bounded, archive-based LUMPS handled by Statistical Intelligence (SI) from the living, relational, and moral frontier reserved for Human Intelligence (HI)."
@@ -54,11 +54,11 @@ flowchart LR
 
 ### BUMPS® as a Sharp Interface for AI Agents
 
-Beyond guarding sovereignty, the **BUMPS®** toolkit makes a remarkably crisp operating interface for autonomous AI agents. When AI pushes the cost of cranking out code, decks, and features towards zero, the danger of high-speed useless churn explodes.
+Beyond guarding sovereignty, the **BUMPS®** toolkit makes a remarkably crisp operating interface for autonomous AI agents (explored operationally in **[Chapter 5.11 — Directing AI Agents](../05-seeing-it-in-motion/use-cases/11-directing-ai-agents.md)**). When AI pushes the cost of cranking out code, decks, and features towards zero, the danger of high-speed useless churn explodes.
 
-Three rules keep agents grounded. **Bounding Scope (`HUMPS → BUMPS® → LUMPS`)** chops sprawling messes into atomic, verifiable **LUMPS** so structural size (`N`) and coupling (`K`) stay inside what an agent can handle without hallucinating.
+Three rules keep agents grounded. **Bounding Scope** (*HUMPS → BUMPS® → LUMPS*) chops sprawling messes into atomic, verifiable **LUMPS** so structural size (*N*) and coupling (*K*) stay inside what an agent can handle without hallucinating.
 
-**The Mission-Critical Filter (`4Ds` and `Proof-of-Situation`)** anchors every agent task in a corroborated, non-optional **4D** situation so agents stop shipping solutions to invented busywork. And **Controlled Execution (`SPARRING` and `Compass`)** sets clear guardrails (*Direction, Anti-Direction, Boundaries*) while forcing falsifiable micro-actions, real **OOSAWID** checks, and a hard stop at *negligible gains*.
+**The Mission-Critical Filter** (**4Ds** and **Proof-of-Situation**) anchors every agent task in a corroborated, non-optional **4D** situation so agents stop shipping solutions to invented busywork. And **Controlled Execution** (**SPARRING** and **Compass**) sets clear guardrails (*Direction, Anti-Direction, Boundaries*) while forcing falsifiable micro-actions, real **OOSAWID** checks, and a hard stop at *negligible gains*.
 
 ### Focusing Human Effort Where AI Cannot Reach
 

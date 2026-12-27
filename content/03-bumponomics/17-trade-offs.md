@@ -86,7 +86,7 @@ When two outcomes clash head-on (such as urgent housing versus fragile habitat),
 
 Multi-party **TRADE-OFFS** also carries real coordination costs (**Ronald Coase**, 1937). Use it for structural rule-setting and major spillovers, never to replace fast everyday market clearing.
 
-With both the **SPARRING** loop and honest **TRADE-OFFS** accounting standing on their own, **[4.6 Visualising Problems](./36-visualising-problems.md)** turns the entire model visual, before **[Part V — Practical Applications](../05-seeing-it-in-motion/00-part-5-summary.md)** shows how different actors steer it strategically.
+With both the **SPARRING** loop and honest **TRADE-OFFS** accounting standing on their own, **[4.6 Visualising Problems](./36-visualising-problems.md)** translates those connected bumps, landscapes, and time layers into visual maps everyone can see together.
 
 <ShareableQuote
   label="TRADE-OFFS"

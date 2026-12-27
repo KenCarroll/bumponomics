@@ -50,7 +50,7 @@ Layered **Systems-of-Systems** put three foundational systems laws right in fron
 
 1. **Emergence:** When parts connect, brand-new properties appear that no single part holds on its own. As physicist **Philip W. Anderson** put it, *"more is different"* (1972). Traffic jams, housing bubbles, thriving high streets, and financial crashes are all **emergent properties** of how independent actors interact, not plots scripted by one mastermind.
 2. **Feedback Loops:** Every action sends signals back through the stack (**Donella Meadows**, *Thinking in Systems*, 2008). **Balancing loops** stabilise a system (like a thermostat or a fair price signal); **reinforcing loops** amplify whatever is already running, compounding wealth, debt, hype, or ecological loss until something slams into a ceiling.
-3. **Tight Coupling & Path Dependence:** Once layers lock onto one another (**W. Brian Arthur**, 1994; **Charles Perrow**, *Normal Accidents*, 1984), small local failures stop staying local and ripple unpredictably across the whole stack.
+3. **Tight Coupling & Path Dependence:** Once layers lock onto one another (**Charles Perrow**, *Normal Accidents*, 1984; see [Intellectual Foundations](/foundations)), small local failures stop staying local and ripple unpredictably across the whole stack.
 
 ---
 

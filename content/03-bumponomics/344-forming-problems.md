@@ -19,7 +19,7 @@ exit_tests:
 
 Even after a breakdown clears **The 4Ds** (Chapter 4.4.2) and **Proof-of-Problem** (Chapter 4.4.3), how people **form** and put words to it decides whether anything useful happens next.
 
-Psychologists **Amos Tversky** and **Daniel Kahneman** (*Science*, 1981) proved that simply changing how the exact same reality gets framed flips how people judge risk and act. **Horst Rittel and Melvin Webber's** (1973) first law of **wicked problems** goes further: *"there is no definitive formulation of a wicked problem."* As **Dorothea Brande** noted, stating a problem well gets you halfway there. State it badly, and the room collapses into blame.
+Psychologists **Amos Tversky** and **Daniel Kahneman** (*Science*, 1981) proved that simply changing how the exact same reality gets framed flips how people judge risk and act. **Horst Rittel and Melvin Webber's** (1973) first law of **wicked problems** goes further: *"there is no definitive formulation of a wicked problem."* As inventor **Charles F. Kettering** noted, stating a problem well gets you halfway there. State it badly, and the room collapses into blame.
 
 ---
 

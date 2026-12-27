@@ -8,7 +8,7 @@ introduces:
   - "Progress Without Growth"
   - "Progress Through Growth"
 out_of_scope:
-  - "Prescribing specific national GDP replacement policies or macroeconomic transition plans, covered in Parts V and VI."
+  - "Prescribing specific national GDP replacement policies or macroeconomic transition plans, covered in Part V and Conclusion (GIVE Over GDP)."
   - "Detailed lifecycle mechanics of organisms and Swarms, covered in Chapters 4.3.1 and 4.3.4."
 exit_tests:
   - "Contrasts growth as getting bigger against progress as improving living States-of-Beings and their operating environment."

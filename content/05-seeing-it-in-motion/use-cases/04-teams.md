@@ -45,4 +45,4 @@ Look at why that worked where past process drives failed. Nobody forced a new me
 
 One blunt boundary still holds. No team-level intake gate survives if senior leaders override it every Friday afternoon for unverified pet requests. When executives keep bypassing **Proof-of-Problem**, the real breakdown sits one layer up in management incentives, making that upstream failure visible on the wider organisational **BUMPSCAPE™**.
 
-When a team owns the whole business (juggling payroll, customer promises, supplier bills, cash flow, and survival every single week), the operational stakes sharpen further in **[5.5 Small Business](./05-small-business.md)**.
+When a team owns the whole business (juggling payroll, customer promises, supplier bills, cash flow, and survival every single week), the operational stakes sharpen further in **[5.5 Small Businesses](./05-small-business.md)**.

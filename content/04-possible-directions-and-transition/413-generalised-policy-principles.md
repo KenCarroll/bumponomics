@@ -9,8 +9,8 @@ introduces:
   - "Participatory Problem Modelling"
   - "Acute Emergency Mode"
 out_of_scope:
-  - "Integrating BUMPONOMICS® into specific capitalist varieties or monetary systems (covered in 5.5.4)."
-  - "The author's own strategic Compass and macroeconomic transition funding pots (covered in 5.6)."
+  - "Integrating BUMPONOMICS® into specific capitalist varieties or monetary systems (covered in 4.9.5)."
+  - "The author's own strategic Compass and macroeconomic transition funding pots (covered in The Author's Compass, Conclusion)."
 exit_tests:
   - "Presents all eight scale-free policy principles across three clear pillars: infinite-game foundations, coordination without lock-in, and swarm telemetry."
   - "Distinguishes real-time Participatory Problem Interaction as the preferred sensing tier from offline Participatory Problem Modelling as an initial fallback."

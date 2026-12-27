@@ -519,6 +519,38 @@ function checkFile(filePath) {
       status: flags.length ? flags.join(' ') : 'OK'
     });
   }
+
+  // Check 4b: Endmatter Voice & Heading Parity Gate (QA-2026-12-27-016)
+  const isEndmatterPage =
+    relPath === 'content/conclusion.md' ||
+    (/^content\/next-steps\/.+\.md$/.test(relPath) && !relPath.endsWith('/index.md'));
+
+  if (isEndmatterPage) {
+    let endBody = content.replace(/^---[\s\S]*?---\n?/, '');
+    endBody = endBody.replace(/```[\s\S]*?```/g, '').replace(/<style[\s\S]*?<\/style>/gi, '');
+    const endLines = endBody.split('\n');
+    const rawEndLines = content.split('\n');
+
+    rawEndLines.forEach((l, idx) => {
+      if ((/^title:\s/.test(l) || /^#{1,3}\s/.test(l)) && /&/.test(l)) {
+        console.error(`❌ [COMPOUND HEADING — ENDMATTER] ${relPath}:${idx + 1}: "&" is banned in titles and headings (QA-2026-12-27-016) (${l.trim()})`);
+        totalErrors++;
+      }
+    });
+
+    const endProseWithoutTitle = endLines.filter((l) => !/^#\s+/.test(l)).join('\n');
+    const endEmDashCount = (endProseWithoutTitle.match(/ — /g) || []).length;
+    const endCrutchCount = (endProseWithoutTitle.match(/\b(quietly|cleanly|genuinely|crucially|terrain)\b|That brings us to\b/gi) || []).length;
+
+    if (endEmDashCount > 4) {
+      console.error(`❌ [AI EM-DASH SPAM — ENDMATTER] ${relPath}: ${endEmDashCount} spaced em-dashes (hard max 4 — QA-2026-12-27-016). Use full stops, commas, or colons.`);
+      totalErrors++;
+    }
+    if (endCrutchCount > 3) {
+      console.error(`❌ [CONSULTANT/AI CUSHIONING — ENDMATTER] ${relPath}: ${endCrutchCount} LLM/consultant crutch words (hard max 3 — QA-2026-12-27-016).`);
+      totalErrors++;
+    }
+  }
 }
 
 console.log('🛡️  Running BUMPOnomics AI Governance Verification...\n');
@@ -554,13 +586,17 @@ for (const file of filesToInspect) {
   checkFile(file);
 }
 
-// Check 5: Internal Link Integrity & Chapter-Number Parity Audit (QA-2026-12-18-006)
+// Check 5: Internal Link Integrity & Chapter-Number Parity Audit (QA-2026-12-18-006 + QA-2026-12-27-015)
 const mdFiles = filesToInspect.filter((f) => f.endsWith('.md'));
 const chapterNumByPath = new Map();
+const validChapterNums = new Set();
 for (const f of mdFiles) {
   const txt = fs.readFileSync(f, 'utf8');
   const tm = txt.match(/^title:\s*"(\d+(?:\.\d+)+)\s+/m);
-  if (tm) chapterNumByPath.set(path.resolve(f), tm[1]);
+  if (tm) {
+    chapterNumByPath.set(path.resolve(f), tm[1]);
+    validChapterNums.add(tm[1]);
+  }
 }
 for (const f of mdFiles) {
   const relPath = path.relative(rootDir, f);
@@ -594,13 +630,33 @@ for (const f of mdFiles) {
     }
   }
 
-  // Check 6: Retired Prose Chapter-Number Guard (QA-2026-12-18-001)
+  // Check 6: Retired & Non-Existent Prose Chapter-Number Validator (QA-2026-12-18-001 + QA-2026-12-27-015)
   if (!isChangelog) {
     const retiredChRe = /(?:`|\bChapters?\s+|\bCh\.\s+|\()(3\.(?:[4-9]|1[0-7])|4\.5\.3|6\.[1-5])(?=[`)\s,–—-])/g;
     let rm;
     while ((rm = retiredChRe.exec(txt)) !== null) {
       console.error(`❌ [RETIRED CHAPTER REF] ${relPath}`);
       console.error(`   Cites retired chapter number "${rm[1]}". Update to current Part IV/V numbering.\n`);
+      totalErrors++;
+    }
+
+    // QA-2026-12-27-015: Validate every plain-text "Chapter X.Y[.Z]" / "Ch. X.Y" / "covered in X.Y" ref against live titles
+    const strippedForChScan = txt.replace(/```[\s\S]*?```/g, '').replace(/\]\([^)]+\)/g, ']');
+    const proseChRe = /\b(?:Chapters?|Ch\.|covered in)\s+(\d+(?:\.\d+)+)\b/g;
+    let pcm;
+    while ((pcm = proseChRe.exec(strippedForChScan)) !== null) {
+      const num = pcm[1];
+      if (!validChapterNums.has(num)) {
+        console.error(`❌ [STALE PROSE CHAPTER REF] ${relPath}`);
+        console.error(`   Plain-text reference cites "Chapter ${num}" which does not match any live chapter title (QA-2026-12-27-015).\n`);
+        totalErrors++;
+      }
+    }
+
+    // Also guard against stale "Part VI" references in the 5-Part Edition
+    if (/\bPart VI\b/.test(strippedForChScan)) {
+      console.error(`❌ [STALE PART VI REF] ${relPath}`);
+      console.error('   Cites retired "Part VI" — the book is now a 5-Part Edition (QA-2026-12-27-015).\n');
       totalErrors++;
     }
   }

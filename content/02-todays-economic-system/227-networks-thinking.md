@@ -33,7 +33,7 @@ Over the past century, and accelerating fast since the 1990s, a distinct body of
 
 Instead of designing a machine from one master blueprint, networks thinking draws on three converging traditions:
 
-* **Graph Theory and Network Science:** From eighteenth-century bridge puzzles to modern empirical network science (**Albert-László Barabási and Réka Albert**, *Science*, 1999), researchers uncovered universal laws governing clustering, bridges, percolation thresholds, and cascading failure across biological, social, and technical webs.
+* **Graph Theory and Network Science:** From eighteenth-century bridge puzzles to modern empirical network science (**Albert-László Barabási and Réka Albert**, *Science*, 1999), researchers uncovered universal laws governing clustering, bridges, tipping points where local shocks jump across the whole web, and cascading failure across biological, social, and technical networks.
 * **Complexity Science and Complex Adaptive Systems:** Researchers around the Santa Fe Institute, led by **John H. Holland** (*Hidden Order*, 1995), showed how millions of autonomous agents following simple local rules generate **self-organisation**, adaptation, and sudden **phase transitions** without any central controller.
 * **Networked Society and Polycentric Governance:** **Manuel Castells** (*The Rise of the Network Society*, 1996) mapped how digital networks reorganised global power and production, while Nobel laureate **Elinor Ostrom** (*Governing the Commons*, 1990) proved that overlapping, polycentric community networks govern shared resources far more reliably than rigid central ministries (see [Intellectual Foundations](/foundations) for the broader network-science literature).
 

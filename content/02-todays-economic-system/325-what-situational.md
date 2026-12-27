@@ -33,7 +33,7 @@ Strip away the financial layer and look at physical and human reality. Every hou
 | **1** | <BumpsIcon name="time" :size="16" /> **Human Time** | 24 hours a day, rich or poor. | Broken commutes, red tape, avoidable rework. |
 | **2** | <BumpsIcon name="attention" :size="16" /> **Cognitive Bandwidth & Attention** | Bounded focus & working memory. | Chronic money stress, fatigue, outrage feeds. |
 | **3** | <BumpsIcon name="resources" :size="16" /> **Physical Materials & Capital** | Finite ores, land, tools, and infrastructure. | Disposable churn, planned obsolescence, unrecycled waste. |
-| **4** | <BumpsIcon name="energy" :size="16" /> **Net Energy (EROI)** | Usable surplus left after extraction. | Falling net yields & heavy grid-rebuild costs. |
+| **4** | <BumpsIcon name="energy" :size="16" /> **Net Energy (EROI)** | Usable surplus left after extraction. | Falling fossil net yields, mineral bottlenecks, and heavy grid-rebuild costs. |
 | **5** | <BumpsIcon name="environment" :size="16" /> **Living Ecosystems & Planetary Boundaries** | Nine Earth-system ceilings. | Climate change, freshwater loss, nutrient runoff, biodiversity collapse. |
 
 Look at how easily each ceiling gets crossed while money ledgers still look healthy.

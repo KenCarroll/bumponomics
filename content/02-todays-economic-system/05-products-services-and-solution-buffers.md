@@ -80,6 +80,6 @@ Modern business and politics worship **"innovation"** as an automatic virtue. Ye
 | May or may not address a real problem | Critical to survival, health, and wellbeing |
 | Must manufacture demand when no need exists | Rarely obvious; demands honest observation |
 | Optional *(unless problem-driven)* | Not optional; ignoring it brings real decline |
-| Subjective value *(untethered from need)* | Objective value measured by real consequences |
+| Subjective value *(untethered from need)* | Grounded value tested against lived, observable consequences |
 
 Over decades, those standalone products, services, and solution buffers do not sit apart. They stack and interlock into deeply coupled **Systems-of-Systems**. We trace how those stacks behave next in **[2.2.5 Systems](./06-systems-of-systems.md)**.

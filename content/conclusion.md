@@ -8,44 +8,44 @@ title: "Conclusion"
 > *"The man who has no more problems to solve, is out of the game."*
 > — **Elbert Hubbard** (1856–1915)
 
-We began with a practical, demanding question: **how do we steer economics towards long-term viability so that it works for living systems — and endures for our lifetimes?**
+We began with a practical, demanding question: **how do we steer economics towards long-term viability so that it works for living systems and endures for our lifetimes?**
 
 Across five parts, this book traced a self-correcting path from shared lived reality to daily practice:
 
-* **Part I** established our common ground — looking squarely at lived personal (Micro), organisational (Meso), and societal/planetary (Macro) problems and what a problem actually is.
-* **Part II** traced how today's economic system cuts across all three layers — its boundaries, colliding incentives, evolutionary limits, and what seventeen schools of thought, five revolutions, and eight national turnarounds have already tried.
-* **Part III — Choosing a Strategy** paused to synthesise what Parts I and II revealed — framing Strategy as choosing what we will and will not do, distilling nine fractal, scale-free guiding principles for a **Viable Economic Model**, and grounding *"problem-solving problem solving"* in Systems Thinking, Networks Thinking, and Cybernetics.
-* **Part IV** built **BUMPONOMICS®** from the ground up — from a Theory of Progress, **Places**, **Participants** (`States-of-Beings`, `Energy and Bandwidth`, `DEBASE`, `Compasses`, `Swarms`, `Game Theory` and **The MAP Principle**), and **Problems** (`4Ds`, `Proof-of-Problem`, `Complexity`, `Dynamics`) through **SPARRING**, **TRADE-OFFS**, **Visualising Problems** (`Visual Bump` & `Problem Moats`, `BUMPSCAPES™`, `Bumpstrata™`), **Living and Artificial Intelligence** (`Large Living Networks` & `Bridging AI and LLNs`), and the **Decision-Making Ladder of Consequences**.
-* **Part V — Practical Applications** put the whole framework in motion across scales — from an end-to-end worked example, **Adoption Across Scales**, and Micro, Meso, and Macro use-cases through **Cross-Scale Deployment** (`A Shared Language Across Domains`, `Blending Methods and Tools`, `Policy Principles`, `Working with Existing Systems`) and transparently laying out my own Compass across **GIVE over GDP**, **Human Sovereignty in an AI Economy**, **Future Horizons**, and **Societal Implications**.
+* **Part I** established our common ground, looking squarely at lived personal (Micro), organisational (Meso), and societal/planetary (Macro) problems.
+* **Part II** traced how today's economic system cuts across all three layers: its boundaries, colliding incentives, evolutionary limits, and what seventeen schools of thought, five revolutions, and eight national turnarounds have already tried.
+* **Part III — Choosing a Strategy** paused to synthesise what Parts I and II revealed: framing Strategy as choosing what we will and will not do, distilling nine fractal guiding principles for a **Viable Economic Model**, and grounding *"problem-solving problem solving"* in Systems Thinking, Networks Thinking, and Cybernetics.
+* **Part IV** built **BUMPONOMICS®** from the ground up: from a Theory of Progress, **Places**, **Participants** (States-of-Beings, Energy and Bandwidth, DEBASE, Compasses, Swarms, Game Theory, and **The MAP Principle**), and **Problems** (4Ds, Proof-of-Problem, Complexity, Dynamics) through **SPARRING**, **TRADE-OFFS**, **Visualising Problems** (Visual Bump, Problem Moats, **BUMPSCAPES™**, **Bumpstrata™**), **Living and Artificial Intelligence** (Large Living Networks and bridging AI), the **Decision-Making Ladder of Consequences**, and **Integration and Compatibility** (`4.9`).
+* **Part V — Practical Applications** put the framework directly to work across eleven everyday arenas (`5.1 Personal Life` through `5.11 Directing AI Agents`), backed by three step-by-step worked examples in **Appendix D**.
 
 ---
 
 ## The Nine Rules of BUMPONOMICS®
 
-For everyday practice — whether in a household, an enterprise, a worker group, or a city — the entire framework distils into **nine working rules** grouped in three triads *(or see **[The Playbook on One Page](/playbook)**, **[Principles & Heuristics](/principles)**, and **[Key Points — The Book at a Glance](/key-takeaways)**)*:
+For everyday practice across a household, an enterprise, a worker group, or a city, the entire framework distils into **nine working rules** grouped in three triads *(or see **[The Playbook on One Page](/playbook)**, **[Principles](/principles)**, and **[Key Points — The Book at a Glance](/key-takeaways)**)*:
 
-### <BumpsIcon name="problem" :size="19" /> I. Reality & Emergence
-1. **Align with States-of-Beings & the Operating Environment:** Every economic rule must serve individual, collective, and environmental viability across Micro, Meso, and Macro layers — never blind transaction volume alone.
-2. **Organic Emergence Only — Never Manufacture Demand:** Real problems must emerge organically from lived reality; never engineer artificial problems or unnecessary demand just to chase growth.
-3. **Corroborate Before You Commit (4Ds & Proof-of-Problem):** Separate escalating harm (*Discomfort → Disadvantage → Dysfunction → Demise*) from everyday noise through observable, multi-party evidence — never unilateral lobbying.
+### <BumpsIcon name="problem" :size="19" /> I. Reality and Emergence
+1. **Align with States-of-Beings and the Operating Environment:** Every economic rule must serve individual, collective, and environmental viability across Micro, Meso, and Macro layers, never blind transaction volume alone.
+2. **Organic Emergence Only:** Real problems must emerge organically from lived reality; never engineer artificial problems or unnecessary demand just to chase growth.
+3. **Corroborate Before You Commit (4Ds and Proof-of-Problem):** Separate escalating harm (*Discomfort → Disadvantage → Dysfunction → Demise*) from everyday noise through observable, multi-party evidence rather than unilateral lobbying.
 
-### <BumpsIcon name="sparring" :size="19" /> II. Action & Self-Correction
+### <BumpsIcon name="sparring" :size="19" /> II. Action and Self-Correction
 4. **Treat Solutions as the Action of Last Resort:** Before building a new product, law, or programme, test whether the problem can be **Dissolved** by fixing a broken rule, **Absolved**, or **Evolved** away.
-5. **Run Falsifiable Loops & Stop at Negligible Gains (SPARRING):** State upfront what observable signal and deadline would prove a move wrong, reward honest early stops, and stop cleanly once extra effort outweighs real gain — never while an affected party remains at *Dysfunction* or *Demise*.
+5. **Run Falsifiable Loops and Stop at Negligible Gains (SPARRING):** State upfront what observable signal and deadline would prove a move wrong, reward honest early stops, and stop once extra effort outweighs real gain, never while an affected party remains at *Dysfunction* or *Demise*.
 6. **Account Honestly Across All Four Boundaries (TRADE-OFFS):** Keep money inside *Resources*, weigh *Time, Resources, Attention, Direction, and Energy* against *Operating Environment, Future, Fairness, and States-of-Beings*, and expose costs shifted onto *Self, Others, Shared Systems,* or *Living Ecosystems*.
 
-### <BumpsIcon name="give" :size="19" /> III. Rewards, Viability & Sovereignty
-7. **Reward Transforming Problems into Enablers, Not Maintaining Them:** Make qualified problems visible, accessible, and actionable in open marketplaces that reward evolving or dissolving problems into lasting enablers — rather than sustaining symptoms or bolting on permanent solution scaffolding left behind to maintain forever.
+### <BumpsIcon name="give" :size="19" /> III. Rewards, Viability, and Sovereignty
+7. **Reward Transforming Problems into Enablers, Not Maintaining Them:** Make qualified problems visible, accessible, and actionable in open marketplaces that reward evolving or dissolving problems into lasting enablers rather than sustaining symptoms or bolting on permanent solution scaffolding left behind to maintain forever.
 8. **Steer by Distributed Compasses and MAP Towards +GIVE:** Pair self-authored Compasses, **The MAP Principle** (*Mutually Assured Progress* over **MA(4)D**), dynamic Swarms, and auditable polycentric governance with **+GIVE** (*Gross Increased Variety of Environment*) checked against hard biophysical boundaries.
-9. **Protect Living Human Sovereignty:** Use AI for analytical scale while keeping living humans strictly sovereign — Human-Only Sanctuaries, quarantined AI drafts, privacy-preserving collective sensing, and human-only attestations on consequential reviews.
+9. **Protect Living Human Sovereignty:** Use AI for analytical scale while keeping living humans strictly sovereign: Human-Only Sanctuaries, quarantined AI drafts, privacy-preserving collective sensing, and human-only attestations on consequential reviews.
 
 ---
 
 ## Shifting From Man-Made Barriers to Living Progress
 
-Today, humanity spends most of its finite energy climbing over a growing **mountain range of man-made problems** — self-inflicted friction, broken rules, manufactured outrage, and yesterday's leftover "solutions" that drain wellness rather than nourish growth. By dissolving those man-made barriers, we free ourselves for **nature's own problems** — the genuine, nourishing questions presented to our minds, bodies, and communities by the living world and the universe itself.
+Today, humanity spends most of its finite energy climbing over a growing **mountain range of man-made problems**: self-inflicted bottlenecks, broken rules, manufactured outrage, and yesterday's leftover "solutions" that drain wellness rather than nourish growth. By dissolving those man-made barriers, we free ourselves for **nature's own problems**: the real, nourishing questions presented to our minds, bodies, and communities by the living world and the universe itself.
 
-There is an endless supply of meaningful problems ahead; we can only see as far as our current horizon, and every obstacle we transform widens our view to richer problems beyond it — guided by four plain priorities:
+There is an endless supply of meaningful problems ahead; we can only see as far as our current horizon, and every obstacle we transform widens our view to richer problems beyond it, guided by four plain priorities:
 * **Being free to grow** *over* being confined to making a living
 * **Addressing real human and ecological needs** *over* chasing manufactured demand
 * **Advancing our species and living environment** *over* accumulating isolated private wealth
@@ -55,18 +55,18 @@ There is an endless supply of meaningful problems ahead; we can only see as far 
 
 ## Where to Go Next
 
-An economic theory is only as useful as what it changes — and what it survives — in practice. Continue into **[Next Steps](/next-steps/index)** for six dedicated paths forward: **[bumps.app](/next-steps/01-bumps-app)**, **[BUMPSKILLS™](/next-steps/02-bumpskills)**, **[In Real Life (IRL)](/next-steps/03-in-real-life)**, **[Falsifying BUMPONOMICS®](/next-steps/04-falsification)**, **[Future Research: Patterns in Problems](/next-steps/05-future-research)**, and **[Flagship Projects](/next-steps/06-flagship-projects)**.
+An economic theory is only as useful as what it changes, and what it survives, in practice. Continue into **[The Author's Compass](/04-possible-directions-and-transition/42-the-authors-compass)** to see how I personally use **BUMPS®** to navigate across **GIVE Over GDP**, **Human Sovereignty in an AI Economy**, **Future Horizons**, and **Societal Implications**, or jump straight into **[Next Steps](/next-steps/index)** (**[Start in Everyday Life](/next-steps/03-in-real-life)**, **[Get BUMPSKILLS™ (Free)](/next-steps/02-bumpskills)**, **[Use the BUMPS® App (Online)](/next-steps/01-bumps-app)**) and **Appendices A–D**.
 
 <div class="conclusion-cta">
 <a class="conclusion-btn conclusion-btn-primary" href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">Explore bumps.app ↗</a>
 <a class="conclusion-btn conclusion-btn-alt" href="https://www.bumpconductor.com" target="_blank" rel="noopener noreferrer">Explore BUMPSKILLS™ ↗</a>
 </div>
 
-### Challenge, Critique & Collaborate
-The **BUMPONOMICS®** method is free for anyone to practise independently without software or fees; this book is published under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) to protect authorial integrity against unapproved commercial repackaging. Here is an open invitation to readers, practitioners, students, and economists: **apply Proof-of-Problem to economics itself** — test every assumption in this book against reality, share and corroborate real breakdowns in today's economic systems on the [BUMPS® Platform](https://www.bumps.app), and send your sharpest critique or seminar questions via the **[Contact](/connect)** page.
+### Challenge, Critique, and Collaborate
+The **BUMPONOMICS®** method is free for anyone to practise independently without software or fees; this book is published under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) to protect authorial integrity against unapproved commercial repackaging. Here is an open invitation to readers, practitioners, students, and economists: **apply Proof-of-Problem to economics itself.** Test every assumption in this book against reality, share and corroborate real breakdowns in today's economic systems on the [BUMPS® Platform](https://www.bumps.app), and send your sharpest critique or seminar questions via the **[Contact](/connect)** page.
 
 ### The Real Test
-For me, the real test of everything in these pages is simple: whether **BUMPONOMICS®** equips my two daughters with the thinking and skills to navigate whatever comes their way — whether that is a falling-out with friends, shifting social pressures, building a career, family planning and parenting, starting a business, or deciding how to vote in an election. Whatever the situation, if **BUMPONOMICS®** and **BUMPS®** help them progress, then writing this book was worth every bit of effort.
+For me, the real test of everything in these pages is simple: whether **BUMPONOMICS®** equips my two daughters with the thinking and skills to navigate whatever comes their way, whether that is a falling-out with friends, shifting social pressures, building a career, family planning and parenting, starting a business, or deciding how to vote in an election. Whatever the situation, if **BUMPONOMICS®** and **BUMPS®** help them progress, then writing this book was worth every bit of effort.
 
 ---
 

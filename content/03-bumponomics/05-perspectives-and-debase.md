@@ -55,6 +55,8 @@ When two people look at the exact same situation and see opposite worlds, **DEBA
 
 Six plain guardrails keep **DEBASE** honest: *understanding is not agreement*; *empathy is not acceptance*; *perspectives are not realities*; *question your own assumptions*; *stay curious*; and *aim for enough mutual understanding to make better moves together, not unanimous consensus*.
 
+Picture a hospital ward manager cutting handover time to meet budget targets while nurses warn patient safety is slipping. Stepping off both bases exposes the hidden squeeze: the manager faces real penalties for overtime, while nurses absorb the risk of missed charts. Neither side has to agree on budgets to see the exact shared breakdown (an unsafe shift-handover gap) and test a better rota together.
+
 > [!NOTE] <BumpsIcon name="perspective" :size="16" /> From the Author: Stepping Out of Plato's Cave
 > Strange things can happen when you choose a new path. It takes you to new places; you become excited, you want to talk about what you have discovered, and you want others to feel equally excited. Then it happens: your enthusiasm is not received as warmly as you hoped, and people start avoiding the conversation.
 >

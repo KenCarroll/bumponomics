@@ -9,7 +9,7 @@ title: "Use the BUMPS® App (Online)"
 
 When a problem stays inside one household or a small team, a shared conversation or a sketch on paper is often enough. Once a breakdown spans departments, supply chains, neighbourhoods, or entire sectors, however, human memory and scattered documents quickly hit their limits.
 
-The [BUMPS® Platform](https://www.bumps.app) — built by **Bumpconductor B.V.** — is one optional digital environment designed specifically as a **Problem Transformation Network**: a live online space that connects people with real problems rather than drowning them in vanity metrics or social-media noise.
+The [BUMPS® Platform](https://www.bumps.app), built by **Bumpconductor B.V.**, is one optional digital environment designed specifically as a **Problem Transformation Network**: a live online space that connects people with real problems rather than drowning them in vanity metrics or social-media noise.
 
 ---
 
@@ -17,9 +17,9 @@ The [BUMPS® Platform](https://www.bumps.app) — built by **Bumpconductor B.V.*
 
 Most digital platforms organise people around one of three dead ends: social media feeds optimised for engagement and outrage, whiteboards that capture workshops nobody revisits a month later, or project-ticket trackers that assume someone upstream has already verified what the real problem is.
 
-**[bumps.app](https://www.bumps.app)** flips that architecture by making the **corroborated problem** — not a task list or a popularity feed — the durable unit of memory. As participants share observations, documents, and lived strain inside a bounded **Space**, quarantined analytical AI helps cluster recurring **Trends** and patterns across departments or neighbourhoods, raising the **signal-to-noise ratio** before isolated irritants harden into systemic crises.
+**[bumps.app](https://www.bumps.app)** flips that architecture by making the **corroborated problem** (not a task list or a popularity feed) the durable unit of memory. As participants share observations, documents, and lived strain inside a bounded **Space**, quarantined analytical AI helps cluster recurring **Trends** and patterns across departments or neighbourhoods, raising the **signal-to-noise ratio** before isolated irritants harden into systemic crises.
 
-Participants link those currents to concrete **Parts** (rules, tools, contracts, infrastructure, or ecosystems) and qualify severity through multi-party **Proof-of-Problem** across the **4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*). Connected breakdowns render as interactive **BUMPSCAPES™** where temporary **Swarms** run falsifiable **SPARRING** cycles, log multi-party **TRADE-OFFS**, and retain **Bumpstrata™** memory across staff turnover — while keeping all boundary judgements, values, and final attestations strictly human.
+Participants link those currents to concrete **Parts** (rules, tools, contracts, infrastructure, or ecosystems) and qualify severity through multi-party **Proof-of-Problem** across the **4Ds** (*Discomfort, Disadvantage, Dysfunction, Demise*). Connected breakdowns render as interactive **BUMPSCAPES™** where temporary **Swarms** run falsifiable **SPARRING** cycles, log multi-party **TRADE-OFFS**, and retain **Bumpstrata™** memory across staff turnover, while keeping all boundary judgements, values, and final attestations strictly human.
 
 ---
 
@@ -31,7 +31,7 @@ A core guardrail of **BUMPONOMICS®** is that no single company or software tool
 <a class="next-btn next-btn-primary" href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">Explore bumps.app ↗</a>
 </div>
 
-Software amplifies coordination, yet tools alone never build human judgement. Next, **[BUMPSKILLS™](./02-bumpskills.md)** explores how people and organisations develop the practical capabilities behind problem transformation.
+Software amplifies coordination, yet tools alone never build human judgement. Next, no economic theory deserves blind faith: **[Appendix A — Falsifying BUMPONOMICS®](./04-falsification.md)** turns the book's own falsifiability standard directly onto **BUMPONOMICS®** and **BUMPS®** thinking itself.
 
 > [!IMPORTANT] Key Points
 > - **[bumps.app](https://www.bumps.app)** is an optional online Problem Transformation Network built by **Bumpconductor B.V.** for detecting **Trends**, **Patterns**, living **Situations**, and corroborated **Problems** at scale.

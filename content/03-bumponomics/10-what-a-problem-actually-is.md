@@ -34,7 +34,7 @@ Human societies obey the exact same law:
 
 > **"Problems act as a societal magnetism — drawing us together to coordinate, collaborate, and cooperate, or pushing us apart to compete. Because these magnetic fields of tension compel us to act, they determine our progress."**
 
-Yet look around modern society. Try finding a bookshop section on **problem solving**. Ask what problem-solving tools schools teach. Ask a large company for its formal problem-solving capability, or ask colleagues *what real problems they are solving*. Most can reel off job titles and product lines, yet go completely blank on the actual problems. We live in a world driven by problems, yet stripped of a conscious problem-solving culture.
+Even inside a world driven by problems, ask colleagues *what real problems they are solving* and most can reel off job titles and product lines while going blank on the underlying breakdowns (Chapter 4.4).
 
 ---
 
@@ -72,7 +72,7 @@ Saying real problems drive economic value carries one hard boundary: **an econom
 
 In a GDP-driven system demanding endless volume, marketing routinely cooks up artificial insecurity and planned obsolescence: what **John Kenneth Galbraith** (*The Affluent Society*, 1958) called the **"Dependence Effect"**, where production invents the very wants it claims to satisfy.
 
-Conversely, wired as problem-striving creatures (**Maltz**, 1960; **Popper**, 1999), comfortable populations without visible shared problems often invent zero-sum status fights to fill the vacuum. Real problems **emerge organically** from living States-of-Beings and the operating environment, and require honest corroboration before society spends scarce energy.
+Conversely, wired as problem-striving creatures (**Karl Popper**, 1999), comfortable populations without visible shared problems often invent zero-sum status fights to fill the vacuum. Real problems **emerge organically** from living States-of-Beings and the operating environment, and require honest corroboration before society spends scarce energy.
 
 > [!NOTE] <BumpsIcon name="perspective" :size="16" /> From the Field — When the Problem Is Solved, You Stop
 > In an economics simulation with central banks, mines, railways, and house builders, one team ignored money entirely. They swapped roles freely by capability, built every house faster than anyone before, and immediately stopped to relax and play. When economists asked why they did not build restaurants next, they answered: *"We have our houses. If a new need arises, we will start up again."* Manufactured problems appear only when people must invent problems for others so they do not end up with one themselves.

@@ -10,7 +10,7 @@ out_of_scope:
   - "Introducing Part IV framework vocabulary or operational software mechanics."
 exit_tests:
   - "Transforms each of the six diagnostic questions (Who, Why, Where, When, What, How) from Section 3.2 into an explicit strategic choice with clear In and Out boundaries."
-  - "Maps all six synthesis chapters (3.3.1 to 3.3.6) cleanly towards the Viable Economic Model design brief and Part IV."
+  - "Maps all six synthesis chapters (3.3.1 to 3.3.6.3) cleanly from independent cohorts through the Viable Economic Model and three steering sciences into Part IV."
 ---
 
 <BumpsIcon name="direction" eyebrow="Part III · 3.3 Strategic Synthesis" />
@@ -44,4 +44,4 @@ Together, these six strategic choices complete **Part III** and hand an explicit
 > [!IMPORTANT] Key Points
 > - **From Diagnosis to Choice:** Section `3.3` mirrors Section `3.2` one-for-one, transforming *Who, Why, Where, When, What,* and *How* from observation into explicit strategic commitments.
 > - **Clear Boundaries Throughout:** Every choice pairs **What Is In** with **What Is Out**, keeping the navigable channel open for honest experimentation.
-> - **Six-Step Bridge to Part IV:** Chapters `3.3.1` to `3.3.6` build step by step from independent cohorts to a nine-principle **Viable Economic Model**.
+> - **Six-Step Bridge to Part IV:** Chapters `3.3.1` to `3.3.6.3` build step by step from independent cohorts through a nine-principle **Viable Economic Model** (`3.3.5`) into **Problem-Solving Problem Solving** and its three steering sciences (`3.3.6`–`3.3.6.3`).

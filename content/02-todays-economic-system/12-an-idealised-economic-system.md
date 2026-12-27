@@ -61,9 +61,9 @@ As systems thinker **Donella Meadows** (*Thinking in Systems*, 2008) showed, a s
 
 ## Nine Simple Principles to Steer Emergent Behaviour
 
-As **Craig Reynolds's** *Boids* simulation (Chapter 3.3.1) showed, a flock needs no central conductor. Three simple local rules (*stay close, match direction, avoid collisions*) produce global **cohesion, coherence, and adaptability**. In human societies, where people hold competing interests and real conflicts, simple principles act as shared constitutional guardrails for negotiating differences rather than mechanical flocking.
+As **Craig Reynolds's** *Boids* simulation (Chapter 3.3.1) showed, a flock needs no central conductor: simple local rules produce global **cohesion, coherence, and adaptability**. In human societies, where people hold competing interests and real conflicts, simple principles act as shared constitutional guardrails for negotiating differences rather than mechanical flocking.
 
-A **Viable Economic Model** works the same way. Instead of imposing a giant central rulebook, it rewires our shared reality through **nine simple, hard-to-argue-against principles**, each set out with a clear **Statement**, **Rationale**, and **Implication** (the standard architecture principles pattern, **The Open Group / TOGAF**).
+A **Viable Economic Model** works the same way. Instead of imposing a giant central rulebook, it rewires our shared reality through **nine simple, hard-to-argue-against principles** grouped in three triads (**Scales & Environment [1–3]**, **Problems as Engine [4–6]**, and **Results & Self-Correction [7–9]**), each set out with a clear **Statement**, **Rationale**, and **Implication** (the standard architecture principles pattern, **The Open Group / TOGAF**):
 
 ### 1. Work Across Every Scale
 **Statement:** Operate with **fractal, recursive** governance and viability principles across personal life (**Micro**), organisations (**Meso**), and society and the planet (**Macro**), backed at Macro scale by counter-cyclical stabilisers so lower scales stay resilient even when demand shifts.
@@ -93,7 +93,7 @@ A **Viable Economic Model** works the same way. Instead of imposing a giant cent
 ### 6. Organise Around Problems
 **Statement:** Form organisations around live problems, adapting how participants work together as conditions change.
 
-**Rationale:** Every business, team, and public body exists to address real human needs. Once an organisation outlives its problem, it drains finite time, talent, and capital. **Implication:** Participants shift freely between cooperating, coordinating, collaborating, and competing around active problems, and organisations reorganise around the new problems that emerge rather than clinging to outdated shells.
+**Rationale:** Every business, team, and public body exists to address real human needs. Once an organisation outlives its problem, it drains finite time, talent, and capital — whereas standing stewardship problems (hospitals, grids, water, flood defence) rightly sustain enduring institutions as long as they keep delivering. **Implication:** Participants shift freely between cooperating, coordinating, collaborating, and competing around active problems, and organisations reorganise around the new problems that emerge rather than clinging to outdated shells.
 
 ### 7. Produce Better Results
 **Statement:** Steer progress by real improvements in lived wellbeing across everyday, institutional, and ecological reality rather than raw transaction volume.
@@ -116,8 +116,4 @@ A **Viable Economic Model** works the same way. Instead of imposing a giant cent
 
 Any **Viable Economic Model** that hopes to beat today's without repeating its blind spots has to clear those nine principles. None of them requires science fiction, a central controller, or an imaginary society of saints. Every piece is technologically feasible with tools we already hold, operationally viable today, and built so people, organisations, and societies can run their own progress engines.
 
-Part I grounded us across personal (Micro), organisational (Meso), and societal (Macro) life. Part II dissected today's economic system across seventeen schools of thought, five major revolutions, and eight historical turnarounds. Part III synthesised that diagnosis into a clear strategy and distilled these **nine guiding principles**.
-
 With *What* we are building defined through these **nine guiding principles**, one strategic question remains: **How** do we actually build, operate, and steer a progress engine like this in the real world? That opens **[3.3.6 How — Problem-Solving Problem Solving](./24-problem-solving-problem-solving.md)**.
-
-**[Part IV](../03-bumponomics/00-part-3-summary.md)** now uses those nine principles as the direct blueprint to build a concrete, viable economic framework from the ground up.

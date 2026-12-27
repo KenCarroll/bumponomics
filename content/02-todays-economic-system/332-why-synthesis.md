@@ -48,7 +48,7 @@ A sceptical treasury official will push back right away: *GDP is crude, yes, yet
 
 That warning hits dead centre. Vague wellbeing slogans without hard, falsifiable ground truth are worse than GDP. They hand politicians easy spin while hiding real material scarcity. Every household still needs affordable food, warm shelter, and solvency; every society still needs real productive capacity to run hospitals and keep the lights on.
 
-That is exactly why aligning around living vitality can never stop at warm rhetoric. It demands **observable, multi-scale feedback** tracking whether concrete lived breakdowns are actually shrinking, and whether household solvency, institutional reliability, and ecological health are improving together instead of trading one off behind closed doors.
+That is exactly why aligning around living vitality can never stop at warm rhetoric. It demands **observable, multi-scale feedback** tracking whether concrete lived breakdowns are actually shrinking, and whether household solvency, institutional reliability, and ecological health are improving together instead of trading one off behind closed doors. Multi-scale feedback does not abolish hard short-run collisions between payrolls and ecological limits; it puts those competing priorities in the open so affected people can negotiate them honestly.
 
 ---
 

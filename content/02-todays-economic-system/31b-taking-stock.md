@@ -4,14 +4,12 @@ title: "3.2 Situational Analysis"
 status: active
 objective: "Synthesise the Parts I–II diagnosis into six plain diagnostic questions (In and Out) and map the six Situational Analysis subchapters (3.2.1 to 3.2.6)."
 introduces:
-  - "Four-Point Economic Diagnosis"
   - "Six Plain Diagnostic Questions"
   - "Hard Situational Limits"
 out_of_scope:
   - "Transforming the six diagnostic answers into deliberate strategic choices (handled in Section 3.3)."
   - "Prescribing a single uniform national destination or introducing Part IV framework vocabulary."
 exit_tests:
-  - "Distils Parts I and II into four root realities: colliding scales, volume blindness, stacked legacy complexity, and stalled policy patching."
   - "Answers six plain diagnostic questions (Who, Why, Where, When, What, How) for today's economic situation and links each to Chapters 3.2.1 to 3.2.6."
   - "Draws explicit In and Out boundaries separating what we rule out from what remains open to honest experimentation."
 ---
@@ -44,5 +42,5 @@ Everything inside that **Navigable Channel** remains open to honest inquiry. Ove
 
 > [!IMPORTANT] Key Points
 > - **Diagnostic 5W+H (In & Out):** Applying *Who, Why, Where, When, What,* and *How* to Parts I–II separates what is open for honest experimentation from what we rule out.
-> - **Six Aligned Subchapters:** Chapters `3.2.1` to `3.2.6` unpack each diagnostic question cleanly — nesting deep dives on human study and conflict under **Who (`3.2.1`)**, before turning to our steering disciplines in **Section 3.3**.
+> - **Six Aligned Subchapters:** Chapters `3.2.1` to `3.2.6` unpack each diagnostic question in turn — nesting deep dives on human study and conflict under **Who (`3.2.1`)**, before turning to our steering disciplines in **Section 3.3**.
 > - **Setting Up Synthesis:** Every diagnostic row here pairs one-for-one with its strategic transformation in **Section 3.3**.

@@ -56,7 +56,7 @@ Pause for a second and look back at the book in your hands.
 
 Every chapter you read so far in Part IV (from Conditions for Progress, Situations, Local to Global, and the Technosphere to **States-of-Beings**, **DEBASE**, **Compasses**, **Swarms**, **WHO'S R-ARSED**, the **4Ds**, **Proof-of-Problem**, and **Forming Problems**) ran a **micro SPARRING session**: opening inside a real situation, surfacing the problem, introducing a response, and checking the result.
 
-Zoom out one level further, and **this whole book is itself one Macro SPARRING session**. Part I set out our shared **Situation**, while Part II examined today's economic system as the existing **Action** and its **Results**. Part IV introduces **BUMPONOMICS®** as a new **Action**; Part V weighs its hypothesised **Results & Review** openly; and Part VI puts the loop into live **Iteration** across scales.
+Zoom out one level further, and **this whole book is itself one Macro SPARRING session**. Part I set out our shared **Situation**, Part II examined today's economic system as the existing **Action** and its **Results**, Part III ran our **Review** and strategic choice, Part IV builds **BUMPONOMICS®** as a new **Action**, and Part V, Conclusion, and the Appendix put the loop into live **Iteration** across scales.
 
 > [!NOTE] <BumpsIcon name="perspective" :size="16" /> From the Author — Tacking Like a Sailor
 > **BUMPS®** and **BUMPONOMICS®** work the exact same way. Set a **Compass** bearing. Use your **4Ds** to check the path. Because new bumps keep rising across a shifting landscape, you tack like a sailor, running **Micro SPARRING** moves that expand **+GIVE** and compound into the wider **Macro SPARRING** movement *(see **[About](/about)**)*.

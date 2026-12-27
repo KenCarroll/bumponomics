@@ -33,13 +33,13 @@ At this Macro scale, five interlocking breakdowns are reshaping the twenty-first
 
 ### 1. Ecological Carrying-Capacity Breach
 
-Living ecosystems obey hard physical and biological clocks: the real rates at which topsoil rebuilds, aquifers recharge, oceans buffer acidity, and forests recover (mapped in the *Planetary Boundaries* framework by **Johan Rockström et al.**, 2009, and updated by **Katherine Richardson et al.**, 2023, at the Stockholm Resilience Centre). When market prices count the cost of *extracting* a resource without counting the cost of *regenerating* its host system, consumption blows straight past biological limits.
+Living ecosystems obey hard physical and biological clocks: the real rates at which topsoil rebuilds, aquifers recharge, oceans buffer acidity, and forests recover (mapped in the *Planetary Boundaries* framework by **Katherine Richardson et al.**, 2023, at the Stockholm Resilience Centre). When market prices count the cost of *extracting* a resource without counting the cost of *regenerating* its host system, consumption blows straight past biological limits.
 
 Clean energy is advancing fast, yet rising material throughput, collapsing biodiversity, and extreme weather expose a blunt truth. A yardstick built only on market sales cannot tell when nature itself is being stripped bare.
 
 ### 2. Demographic Decline
 
-At home and at work, relentless competitive pressure is colliding with human biology. Workplace burnout (formally recognised by the World Health Organization in ICD-11, 2019, as chronic unmanaged occupational stress) now cuts across both frontline care and knowledge work.
+At home and at work, relentless competitive pressure is colliding with human biology. Chronic workplace burnout (Chapter 1.2) now cuts across both frontline care and knowledge work.
 
 Meanwhile, the cost of basic life foundations (housing, childcare, healthcare, and stable employment) has made starting a family far harder for young adults. According to the *United Nations World Population Prospects* (2024 revision), fertility rates across much of the developed and rapidly developing world have dropped below the replacement level of 2.1 births per woman.
 
@@ -47,7 +47,7 @@ When an economy's daily incentives make it exhausting to rest, care for loved on
 
 ### 3. Financialisation
 
-Over recent decades, returns on capital and financial assets have routinely outrun wage growth and real economic output (documented extensively by **Thomas Piketty**, *Capital in the Twenty-First Century*, 2014, through the $r > g$ dynamic, alongside **OECD** wealth analyses). Existing asset holders have seen steep wealth gains while younger households face higher walls around homeownership and productive capital.
+Over recent decades, returns on capital and financial assets have routinely outrun wage growth and real economic output (**Thomas Piketty**, *Capital in the Twenty-First Century*, 2014). Existing asset holders have seen steep wealth gains while younger households face higher walls around homeownership and productive capital.
 
 At the same time, the *International Monetary Fund (IMF) Global Debt Database* (2024) places combined public and private debt at record nominal levels, sitting around 235–237% of global GDP. Because servicing that debt demands ever-higher sales and tax receipts, the whole economy rides a growth treadmill. Even a sensible pause in spending threatens a credit freeze and financial panic.
 

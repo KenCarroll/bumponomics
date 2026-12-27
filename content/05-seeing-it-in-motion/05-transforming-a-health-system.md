@@ -8,7 +8,7 @@ out_of_scope:
   - "Overriding patient consent, medical confidentiality, statutory clinical-safety guardrails, or acute emergency protocols"
   - "Reporting audited clinical trial outcomes rather than a theoretical application grounded in lived family caregiving"
 exit_tests:
-  - "Diagnoses fragmented care as a split-boundary Revolve trap across GPs, hospitals, social services, and unpaid family carers, citing Chapman (2004) on NHS social-care spillovers"
+  - "Diagnoses fragmented care as a split-boundary Revolve trap across GPs, hospitals, social services, and unpaid family carers, citing Chapman (2002) on NHS social-care spillovers"
   - "Maps four practical shifts across shared BUMPSCAPE™ visibility, 4D early warnings, WHO'S R-ARSED / carer TRADE-OFFS, and bounded cross-agency SPARRING swarms judged by OOSAWID"
   - "Explicitly upholds three clinical boundaries: patient consent and safeguarding, preserving statutory safety guardrails, and keeping protocolised clinical authority in acute emergencies"
 ---
@@ -59,4 +59,4 @@ Under volume-driven targets, a hospital can score higher "activity" when the sam
 
 The Compass shifts straight to **States-of-Beings+**: protecting the dignity, independence, and health of patients alongside the finite stamina of unpaid family carers and frontline staff. Over time, that widens **+GIVE** across the wider community so fewer families ever carry care alone.
 
-With **Part V — Practical Applications** complete across ten direct arenas and three worked examples, **[Conclusion](../conclusion.md)** pulls all five parts together into **The Nine Rules of BUMPONOMICS®** and **The Author's Compass**.
+That closes **Appendix D — Worked Examples**. To put these ideas to work yourself — online, offline, or through critique — visit **[Next Steps](../next-steps/index.md)**, **[The Playbook on One Page](/playbook)**, or **[Contact](/connect)**.

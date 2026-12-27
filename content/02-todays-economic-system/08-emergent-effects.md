@@ -53,7 +53,7 @@ We saw the exact same incentive trap in **gatekeeper failures** before the 2008 
 
 ## Society and the Planet
 
-At the national and planetary scale, narrow accounting rules produce the sharpest distortions of all. Economist **Charles Goodhart** (1975) warned that once a measure becomes a target, it stops being a good measure. Because headline GDP counts almost any paid transaction as progress, an oil-spill cleanup, hours stuck in traffic, or rising bills for chronic illness all register as economic growth.
+At the national and planetary scale, narrow accounting rules produce the sharpest distortions of all. Economist **Charles Goodhart** (1975) warned that once a measure becomes a target, it stops being a good measure. Because headline GDP books almost any paid transaction as gross output while leaving destroyed capital, unpaid time, and eroded natural wealth off the ledger, an oil-spill cleanup, extra fuel burned in traffic jams, or rising bills for chronic illness all register as economic growth.
 
 When market prices leave out carbon emissions, topsoil loss, and toxic runoff, firms that pay to protect nature carry higher unit costs than rivals who dump those costs onto shared air and water. The market rewards shifting bills onto the biosphere and future generations.
 

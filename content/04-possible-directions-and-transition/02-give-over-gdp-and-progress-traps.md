@@ -6,8 +6,8 @@ introduces:
   - "GIVE Viability Guardrails"
   - "Progress Trap Interception"
 out_of_scope:
-  - "AI governance guardrails and Human-Only Sanctuaries (covered in 5.6.2)."
-  - "Capital markets, pensions, and transition funding pots (covered in 5.6.3)."
+  - "AI governance guardrails and Human-Only Sanctuaries (covered in Human Sovereignty in an AI Economy)."
+  - "Capital markets, pensions, and transition funding pots (covered in Future Horizons)."
 exit_tests:
   - "Contrasts GDP and macro-only dashboards (HDI, GPI, Doughnut Economics) with GIVE as a distributed Micro-Meso-Macro viability check grounded in Ashby's Law of Requisite Variety."
   - "Defines three guardrails keeping GIVE honest: distributed Compasses, absolute biophysical caps (against Jevons Paradox), and physical boundary units (against Goodhart's Law)."

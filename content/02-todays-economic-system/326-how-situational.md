@@ -7,7 +7,7 @@ introduces:
   - "Diagnostic How (Rudderless Steering)"
 out_of_scope:
   - "Systems Thinking, Networks Thinking, and Cybernetics as synthesis steering tools (handled in Chapters 3.3.6.1 to 3.3.6.3)."
-  - "Designing the Viable Economic Model (handled in Chapter 3.3.6)."
+  - "Designing the Viable Economic Model (handled in Chapter 3.3.5) and Problem-Solving Problem Solving (Chapter 3.3.6)."
 exit_tests:
   - "Diagnoses today's economy as rudderless beyond GDP growth, contrasting undirected scientific discovery and extraction-bent entrepreneurship against a unifying human compass."
   - "Confronts the defender's counter-argument that price signals and corporate KPIs already steer society, grounding the failure mode in Goodhart's Law (1975) and Ackoff (1999)."
@@ -31,7 +31,7 @@ Strip away the conference slogans, and today's global economy has no compelling,
 Look closely at what actually drives forward motion in the modern world. Instead of one coherent compass, we rely on three powerful engines pulling in different directions:
 
 * **Science Chasing Better Knowledge:** Scientific inquiry remains humanity's sharpest engine for understanding reality. Yet science is built to discover *what is true* and *what is possible*, not to steer economic priorities or decide what a society ought to value. Breakthroughs land inside an economic system that has no shared helm.
-* **Entrepreneurs Exploring for Extraction and Gain:** Bold founders and investors still take real risks to explore new frontiers and create "value." Yet under today's rules, that energy is overwhelmingly bent towards resource exploitation, market capture, and financial return rather than long-term human and ecological vitality.
+* **Entrepreneurs Exploring for Extraction and Gain:** Bold founders and investors still take real risks to explore new frontiers and create value. Yet under today's capital-market and shareholder-maximisation rules at scale, that energy is overwhelmingly bent towards resource exploitation, market capture, and financial return rather than long-term human and ecological vitality.
 * **Institutions Stuck Between Blind KPIs and Siloed Patches:** Governments and large corporations try to steer the resulting mess through top-down targets and departmental fixes. I watched that exact disconnect across pan-European programmes for years: the executive dashboard glows bright green while the actual delivery floor is on fire.
 
 British economist **Charles Goodhart** warned in 1975 (*Goodhart's Law*) why target-driven steering breaks down. The moment a numerical proxy becomes a high-stakes target, people optimise the number instead of reality. Hospitals hit wait-time quotas by keeping ambulances parked outside; product teams hit quarterly revenue targets by stripping durability out of what they sell.

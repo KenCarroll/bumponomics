@@ -38,7 +38,7 @@ Like healthy cells renewing through programmed turnover (*apoptosis*), organisat
 
 <figure class="editorial-figure">
   <img src="/images/vsm-vs-vem.jpg" alt="Editorial diagram titled From VSM to VEM: Where Viability Belongs comparing Stafford Beer's VSM (1972) on the left (The Organisation spending energy to stay viable inside a Changing Environment) with BUMPONOMICS VEM on the right (Viable Host Environment containing finite swarms that Form, Adapt, and Demise Cleanly)." loading="lazy" />
-  <figcaption><strong>From VSM to VEM:</strong> unlike organisation-centric viability, a <strong>Viable Economic / Environmental Model (VEM)</strong> keeps the living host environment viable while organisations form, adapt, and demise well as problems shift.</figcaption>
+  <figcaption><strong>From VSM to VEM:</strong> unlike organisation-centric viability, a <strong>Viable Economic and Environmental Model (VEM)</strong> keeps the living host environment viable while organisations form, adapt, and demise well as problems shift.</figcaption>
 </figure>
 
 Two worker-protection guardrails stop that flexibility from turning into gig-economy insecurity. First, **The 4D Consequence Test (Co-Determined)** audits delayed safety or upkeep harm before retiring a role, protecting people's transitions without handing incumbents permanent vetoes over obsolete roles (**Lindbeck & Snower**, 1988). Second, **Portable Worker Security** anchors income, sick pay, and pensions in portable cooperatives or social-security wrappers so workers stay safe when a Swarm closes.
@@ -73,7 +73,7 @@ To map relational power without cartoon "villains and victims", **BUMPONOMICS®*
 
 Decentralised swarming is not anarchy. It builds on repeated-game reciprocity and **Elinor Ostrom's** Nobel-winning work on *polycentric governance* (many overlapping, semi-independent decision centres rather than one boss or total chaos, 1990; see [Intellectual Foundations](/foundations)).
 
-As live problems shift, participants move deliberately across **Five Ways of Organising (WoO)**: <BumpsIcon name="cooperate" :size="15" /> **Cooperate** (shared goodwill), <BumpsIcon name="coordinate" :size="15" /> **Coordinate** (harmonise schedules and interfaces), <BumpsIcon name="collaborate" :size="15" /> **Collaborate** (joint creation around a shared problem), <BumpsIcon name="coopete" :size="15" /> **Coopete** (shared baseline rules alongside rival services), and <BumpsIcon name="compete" :size="15" /> **Compete** (fair rivalry inside clear limits).
+As live problems shift, participants move deliberately across **Five Ways of Organising**: <BumpsIcon name="cooperate" :size="15" /> **Cooperate** (shared goodwill), <BumpsIcon name="coordinate" :size="15" /> **Coordinate** (harmonise schedules and interfaces), <BumpsIcon name="collaborate" :size="15" /> **Collaborate** (joint creation around a shared problem), <BumpsIcon name="coopete" :size="15" /> **Coopete** (shared baseline rules alongside rival services), and <BumpsIcon name="compete" :size="15" /> **Compete** (fair rivalry inside clear limits).
 
 Three safeguards keep overlapping Spaces from stalling: **auditable blocking guardrails** (nested overrides with value-sharing against vetocracy), **graduated legal sanctions**, and **bounded trustees for voiceless parties** (as in Wales's Well-being of Future Generations Act), limited strictly to measurable biophysical thresholds and published trade-off bills.
 

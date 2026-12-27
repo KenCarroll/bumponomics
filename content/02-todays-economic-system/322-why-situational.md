@@ -25,7 +25,7 @@ For me, that truth hit hard. I was recovering from cancer surgery, raising two y
 
 I could no longer stomach the standard story businesses tell themselves: push more products, chase the quarter, and treat what happens to the actual human beings on the other end as somebody else's concern.
 
-Look at what our children are being asked to grow up inside. Schools pile on relentless pressure to perform. Brands aim constant commercial marketing straight at young minds. Even the basics that ought to be a child's birthright, clean air, honest food, physical health, and room to breathe without social pressure, have become daily battles.
+Look at what our children are being asked to grow up inside. Schools pile on relentless pressure to perform. Brands aim constant commercial marketing straight at young minds. Even the basics that ought to be a child's birthright (clean air, honest food, physical health, and room to breathe without social pressure) have become daily battles.
 
 Work felt just as hollow. Too many of us spend the best hours of our short lives inside companies simply because we need the paycheque to survive, not because the work fires us up or leaves the world any better.
 
@@ -35,7 +35,7 @@ Then the big macro shocks crashed straight through the front door: Brexit, bitte
 
 ## When Pain Hits Hard — And Why Pain Alone Traps Us
 
-When pressure hits your home, your work, and your country all at once, you learn to recognise the warning ladder before anyone gives it a formal name. Things start as a nagging **discomfort** you try to shrug off. They harden into unfair **disadvantage**. They break open into daily **dysfunction**. And when a sudden disruption strikes, illness, a lost job, a political shock, they stare straight at **demise**.
+When pressure hits your home, your work, and your country all at once, you learn to recognise the warning ladder before anyone gives it a formal name. Things start as a nagging **discomfort** you try to shrug off. They harden into unfair **disadvantage**. They break open into daily **dysfunction**. And when a sudden disruption strikes (illness, a lost job, a political shock), they stare straight at **demise**.
 
 Yet here is the brutal catch: pain alone does not move people. Millions feel that exact squeeze every morning and still trudge straight back into the same routine.
 

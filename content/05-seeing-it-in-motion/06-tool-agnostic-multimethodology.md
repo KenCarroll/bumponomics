@@ -52,7 +52,7 @@ This mirrors **Jackson's EPIC** cycle (*Explore, Produce, Intervene, Check*) and
 | **Purposeful** | **Soft Systems Methodology** | Pairs with **DEBASE** when participants clash over what the problem even is, structuring workable accommodation. |
 | **Societal and Emancipatory** | **Critical Systems Heuristics (CSH)** | Pairs with **WHO'S R-ARSED** to expose hidden boundary judgements, excluded groups, and voiceless affected parties. |
 
-Look at how that works on **High-Street Deliveries** (Chapter 5.1.1) or **Transforming a Health System** (Chapter 5.4.4). A local **Swarm** can use **Critical Systems Heuristics** to surface missing voices (unpaid family carers or school parents), **Soft Systems** and **DEBASE** to bridge clashing institutional angles, and **System Dynamics** to spot policy delays.
+Look at how that works on **High-Street Deliveries** (Appendix D.1) or **Transforming a Health System** (Appendix D.3). A local **Swarm** can use **Critical Systems Heuristics** to surface missing voices (unpaid family carers or school parents), **Soft Systems** and **DEBASE** to bridge clashing institutional angles, and **System Dynamics** to spot policy delays.
 
 Meanwhile, the **Viable System Model** keeps a new local hub or care team viable, while **Systems Engineering** or **Lean Six Sigma (DMAIC)** (*Define, Measure, Analyse, Improve, Control*) strips waste out of steady workflows once **SPARRING** confirms the workflow deserves to stay rather than be dissolved or evolved. Every discipline keeps its own sharpness while serving the exact same verified **4D** breakdown.
 
@@ -64,7 +64,7 @@ Historically, real multimethodology carried a brutal price tag. Few small busine
 
 Because the [BUMPS® Platform](https://www.bumps.app) is **tool-agnostic**, it knocks that price wall flat. Anyone working on a live corroborated problem inside the platform can **inject specialist AI skills** (a **Viable System Model** diagnostic skill, a **System Dynamics** feedback-loop skill, a **Critical Systems Heuristics** boundary check, or a **TRIZ** contradiction skill) straight onto the problem landscape.
 
-Every injected skill obeys **Human Intelligence (HI) over AI** (Chapters 4.7.2 and 5.6.2). AI skills produce **quarantined analytical drafts**, never autonomous orders. Living participants still verify **Proof-of-Problem**, weigh **TRADE-OFFS**, pick which falsifiable **SPARRING** moves to run, and sign off real-world **Results**.
+Every injected skill obeys **Human Intelligence (HI) over AI** (Chapter 4.7.2 and Chapter 5.11). AI skills produce **quarantined analytical drafts**, never autonomous orders. Living participants still verify **Proof-of-Problem**, weigh **TRADE-OFFS**, pick which falsifiable **SPARRING** moves to run, and sign off real-world **Results**.
 
 Over time, wiring diverse human methods and injectable AI skills to real outcomes builds a living, recoverable evidence base, putting philosopher of science **Hasok Chang's** pragmatist ideal (2022) of *"building good ontologies that will support coherent activities"* into daily economic work.
 

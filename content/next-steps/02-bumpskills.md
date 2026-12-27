@@ -10,7 +10,7 @@ title: "Get BUMPSKILLS™ (Free)"
 > *"Through learning we re-create ourselves. Through learning we become able to do something we never were able to do."*
 > — **Peter M. Senge**, *The Fifth Discipline* (1990)
 
-Every recurring breakdown exposes a deeper choice: either pay outside consultants forever to patch visible symptoms, or build lasting human capability inside the people living with the situation. **BUMPSKILLS™** — developed alongside the [BUMPS® Platform](https://www.bumps.app) by **Bumpconductor B.V.** — translates the operating disciplines of **BUMPONOMICS®** into practical, demonstrated human capabilities usable offline, in working groups, or online.
+Every recurring breakdown exposes a deeper choice: either pay outside consultants forever to patch visible symptoms, or build lasting human capability inside the people living with the situation. **BUMPSKILLS™**, developed alongside the [BUMPS® Platform](https://www.bumps.app) by **Bumpconductor B.V.**, translates the operating disciplines of **BUMPONOMICS®** into practical, demonstrated human capabilities usable offline, in working groups, or online.
 
 ---
 
@@ -21,7 +21,7 @@ Conventional corporate training routinely leaves teams dependent on certified fa
 Rather than memorising abstract definitions, capability builds progressively across three practical layers:
 
 * **Foundational Sensemaking and Qualification:** Protecting finite cognitive bandwidth, intercepting emotional triggers early, running **DEBASE** across disagreeing parties (including hearing *"I see no problem"* as signal), distinguishing **4D** strain from background noise, and testing **Proof-of-Problem** before committing scarce time or money.
-* **Operational SPARRING and Honest TRADE-OFFS:** Drawing workable **Spaces**, reading **Bumpstrata™** legacy drag, running short falsifiable **SPARRING** loops with upfront disproof signals, auditing **OOSAWID** results honestly, and stopping cleanly at *negligible gains* instead of polishing dead projects.
+* **Operational SPARRING and Honest TRADE-OFFS:** Drawing workable **Spaces**, reading **Bumpstrata™** legacy drag, running short falsifiable **SPARRING** loops with upfront disproof signals, auditing **OOSAWID** results honestly, and stopping at *negligible gains* instead of polishing dead projects.
 * **Cross-Scale Organising and Strategy:** Authoring clear **Compasses**, mapping relational power (**WHO'S R-ARSED**), coordinating temporary **Swarms** across departmental or municipal boundaries, steering **HI over AI** boundaries, and stress-testing long-horizon scenarios before irreversible bets are signed.
 
 ---
@@ -34,7 +34,7 @@ Real capability rarely sticks from passive lectures or fictional textbook cases.
 <a class="next-btn next-btn-alt" href="https://www.bumpconductor.com" target="_blank" rel="noopener noreferrer">Explore BUMPSKILLS™ ↗</a>
 </div>
 
-Yet neither an online platform nor formal capability tracks are required to begin. Next, **[In Real Life (IRL)](./03-in-real-life.md)** shows how **BUMPS®** thinking works directly inside everyday thought and live human conversation.
+Yet neither an online platform nor formal capability tracks are required to begin. Next, **[Use the BUMPS® App (Online)](./01-bumps-app.md)** shows how to scale **BUMPS®** thinking collaboratively online once a problem outgrows informal conversations.
 
 > [!IMPORTANT] Key Points
 > - **BUMPSKILLS™** turns **BUMPONOMICS®** into demonstrated human capabilities across sensemaking, problem qualification, adaptive **SPARRING**, and cross-scale strategy.

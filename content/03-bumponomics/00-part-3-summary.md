@@ -1,15 +1,15 @@
 ---
 layout: doc
 title: "Part IV — BUMPONOMICS®"
-objective: "Introduce Part IV as the BUMPONOMICS® progress engine and map how its eight branches turn Part III's nine-principle design brief into a workable framework."
+objective: "Introduce Part IV as the BUMPONOMICS® progress engine and map how its nine branches turn Part III's nine-principle design brief into a workable, integrable framework."
 introduces: []
 out_of_scope:
-  - "Detailed mechanics of individual Part IV building blocks, which are defined in Chapters 4.1 through 4.8."
-  - "Author-specific strategic direction and transition choices, which belong to Part V."
+  - "Detailed mechanics of individual Part IV building blocks, which are defined in Sections 4.1 through 4.9."
+  - "Author-specific strategic direction and personal Compass choices, which belong to The Author's Compass (Conclusion)."
 exit_tests:
   - "Explains why Part IV moves from the scene-setting, diagnosis, and design brief of Parts I–III into the progress engine itself."
   - "Grounds the framework in the author's origin story and the physical, biological, and social variables of nature's 4.2-billion-year natural economic system."
-  - "Maps all eight branches of Part IV from Setting Course (4.1) through Decision Making (4.8)."
+  - "Maps all nine branches of Part IV from Setting Course (4.1) through Decision Making (4.8) and Integration and Compatibility (4.9)."
 ---
 
 <BumpsIcon name="sparring" eyebrow="Part IV · The Framework" />
@@ -46,7 +46,7 @@ The road was deeply bumpy, and the only way through was breaking one huge, messy
 
 ## How Part IV Unfolds
 
-Following **BUMPS®** thinking itself, Part IV begins by setting our **Compass** and course (`4.1`), then walks through each major design problem encountered along the way (`4.2–4.7`), before distilling every choice into the **Decision-Making Ladder of Consequences** (`4.8`):
+Following **BUMPS®** thinking itself, Part IV begins by setting our **Compass** and course (`4.1`), walks through each major design problem encountered along the way (`4.2–4.7`), distils every choice into the **Decision-Making Ladder of Consequences** (`4.8`), and closes by proving how the engine integrates cleanly with existing methods, policies, and economies (`4.9`):
 
 ### <BumpsIcon name="direction" :size="18" /> 4.1 Setting Course *(Compass before blueprint)*
 * **[4.1.1 Setting a Compass](./06-compasses.md):** Why stepping into uncharted territory starts with **Agency** and a self-authored **Compass** (*Direction, Anti-Direction, Non-Negotiable Boundaries*) rather than a five-year plan — and why **BUMPS®** stays a neutral framework.
@@ -88,3 +88,10 @@ Following **BUMPS®** thinking itself, Part IV begins by setting our **Compass**
 
 ### <BumpsIcon name="direction" :size="18" /> [4.8 Decision Making](./37-decision-making.md) *(Where the journey got us)*
 * Extending **Donella Meadows'** twelve leverage points into the six-rung **Decision-Making Ladder of Consequences**: **Compass → Place → Participants → Problems → Posture → Action**.
+
+### <BumpsIcon name="playbook" :size="18" /> 4.9 Integration and Compatibility *(Plugging into existing worlds)*
+* **[4.9.1 Adoption Across Scales](../05-seeing-it-in-motion/02-adoption-across-scales.md):** Starting independently across Micro, Meso, and Macro life and stepping up to the [BUMPS® Platform](https://www.bumps.app) only when scale demands it.
+* **[4.9.2 A Shared Language Across Domains](../05-seeing-it-in-motion/04-a-shared-language-across-domains.md):** A domain-independent border grammar so incompatible disciplines coordinate around shared problems.
+* **[4.9.3 Blending Methods and Tools](../05-seeing-it-in-motion/06-tool-agnostic-multimethodology.md):** Hosting established systems methodologies and injectable AI skills inside **SPARRING** under **HI over AI** governance.
+* **[4.9.4 Policy Principles](../04-possible-directions-and-transition/413-generalised-policy-principles.md):** Eight scale-free policy principles keeping organisations, communities, and nations adaptive under pressure.
+* **[4.9.5 Working with Existing Systems](../04-possible-directions-and-transition/414-integrating-with-existing-economic-systems.md):** Plugging **BUMPONOMICS®** onto existing monetary and capitalist systems through a reversible three-stage path.

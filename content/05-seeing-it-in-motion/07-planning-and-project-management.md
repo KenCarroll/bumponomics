@@ -62,4 +62,4 @@ Pairing falsifiable **SPARRING** with **psychological safety** (**Amy Edmondson*
 
 That echoes **Forgiving Reciprocity With Bounds** (Chapter 4.3.5). Inside a healthy company, flagging that a plan no longer fits reality falsifies a bad assumption early (see [Intellectual Foundations](/foundations)). When governance gates pair that honesty with real authority to pause or pivot, teams correct course early or stop at *negligible gains* instead of running months of sunk-cost theatre.
 
-Stepping out of company delivery into public geography and civic institutions opens the Macro layer, starting with **[5.8 Local Government](./use-cases/08-local-government.md)**.
+Next, **[Appendix D.3 — Transforming a Health System](./05-transforming-a-health-system.md)** applies **BUMPONOMICS®** to one of society's most complex, human public institutions.

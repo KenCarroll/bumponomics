@@ -39,7 +39,9 @@ Every day, real problems are what push people to act, give organisations their r
 
 Modern societies pour trillions into chasing individual crises one by one (housing shortages, overstretched health services, workplace burnout, public debt, ecological decline) while barely stopping to ask how we see, organise around, and transform problems in the first place.
 
-Choosing that third path meant stepping back from chasing one single issue. It meant focusing on **"problem-solving problem solving"**, moving past conventional *"problem-solving"* towards **embedding problem-transformation** as the common engine across every domain and direction.
+For me, choosing that third path meant stepping back from chasing one single issue. It meant focusing on **"problem-solving problem solving"**, moving past conventional *"problem-solving"* towards **embedding problem-transformation** as the common engine across every domain and direction.
+
+That does not reduce human life to fixing pain. Art, curiosity, play, and joyful creation thrive best when recurring, preventable breakdowns stop eating all our time and energy.
 
 ---
 

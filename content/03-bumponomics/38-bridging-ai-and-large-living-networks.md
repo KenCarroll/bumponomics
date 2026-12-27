@@ -70,7 +70,7 @@ An LLM can only recombine records of *past* human encounters with the world. It 
 
 Putting **LLMs inside LLNs**, never the reverse, turns digital intelligence from an extractive replacement into a living amplifier. Silicon models help humanity remember and sort what it has already learned. **Large Living Networks** sense what is happening *now* and what nobody has ever seen before.
 
-With **Places**, **Participants**, **Problems**, **SPARRING**, **Visualising Problems**, and the **Living–Artificial Intelligence Bridge** now in place, **[4.8 Decision Making](./37-decision-making.md)** closes Part IV by locking every piece into one ordered **Decision-Making Ladder of Consequences**.
+With **Places**, **Participants**, **Problems**, **SPARRING**, **Visualising Problems**, and the **Living–Artificial Intelligence Bridge** now in place, **[4.8 Decision Making](./37-decision-making.md)** synthesises the core engine into one ordered **Decision-Making Ladder of Consequences**, before Section `4.9` closes Part IV with integration and compatibility.
 
 <ShareableQuote
   label="HI over SI"

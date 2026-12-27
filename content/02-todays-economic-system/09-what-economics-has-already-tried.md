@@ -67,7 +67,7 @@ Below is a quick summary of seventeen major schools, followed by a brief breakdo
 * **Situation:** Expanding industrial economies with national supply chains, mass consumer markets, and complex pricing decisions.
 * **Problems:** Coordinating mass production, scarcity, and relative prices across millions of buyers and sellers at scale.
 * **Desired Outcomes:** Efficient allocation of scarce resources and maximum aggregate consumer welfare through self-clearing markets.
-* **Actions Promoted:** Marginal pricing, equilibrium modelling, and deregulated market competition (**Alfred Marshall**, 1890).
+* **Actions Promoted:** Marginal pricing, equilibrium modelling, and competitive market pricing (**Alfred Marshall**, 1890).
 * **Observed Outcomes:** Delivered powerful pricing tools and industrial scale, yet treated living ecosystems and human bandwidth as outside model parameters.
 
 ### Environmental Economics
@@ -89,7 +89,7 @@ Below is a quick summary of seventeen major schools, followed by a brief breakdo
 * **Problems:** Collapsing aggregate demand, prolonged mass unemployment, and destabilising private debt booms and busts.
 * **Desired Outcomes:** Full employment, stable macroeconomic growth, and protection against destructive financial booms and busts.
 * **Actions Promoted:** Counter-cyclical fiscal stimulus, central-bank stabilisation, and financial regulation (**Keynes**, 1936; **Hyman Minsky**, 1986).
-* **Observed Outcomes:** Cushioned recessions and built post-war stability, yet tended to institutionalise rising public debt and perpetual growth dependence.
+* **Observed Outcomes:** Cushioned recessions and built post-war stability, yet governments kept stimulus during downturns while rarely running the boom-time surpluses Keynes prescribed, institutionalising rising debt and perpetual growth dependence.
 
 ### Embedded Economics
 * **Situation:** Interwar Europe witnessing rapid market deregulation followed by acute social breakdown and political extremism.

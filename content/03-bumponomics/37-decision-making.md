@@ -6,15 +6,15 @@ objective: "Synthesise Part IV into the six-rung Decision-Making Ladder of Conse
 introduces:
   - "Decision-Making Ladder of Consequences"
 out_of_scope:
-  - "Strategic transition pathways and the author's directional compass, which open in Part V."
-  - "Real-world Micro, Meso, and Macro worked applications of the ladder, which belong to Part VI."
+  - "Strategic transition pathways and the author's directional compass, which belong to The Author's Compass (Conclusion)."
+  - "Real-world Micro, Meso, and Macro worked applications of the ladder, which belong to Part V and Appendix D."
 exit_tests:
   - "Extends Donella Meadows' twelve leverage points by stepping back from single-system walls onto the six-rung Ladder of Consequences: Compass, Place and Space, Participants, Problems, Posture, and Action."
   - "Maps every rung of the ladder back to its corresponding Part IV chapters and clarifies that it functions as a diagnostic hierarchy rather than a rigid waterfall."
   - "Explains how ordering decisions from foundation to tactic protects bounded rationality and directs stalled OOSAWID feedback back to deeper rungs."
 ---
 
-<BumpsIcon name="direction" eyebrow="Part IV · Capstone" />
+<BumpsIcon name="direction" eyebrow="Part IV · Decision Making" />
 
 # <BumpsIcon name="direction" :size="28" /> 4.8 Decision Making
 
