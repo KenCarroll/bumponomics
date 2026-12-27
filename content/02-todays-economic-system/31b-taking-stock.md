@@ -2,7 +2,7 @@
 layout: doc
 title: "3.2.1 Where We Stand"
 status: active
-objective: "Synthesise the Parts I–II diagnosis into six plain diagnostic questions and explicit hard limits we refuse before examining wider thinking lenses and strategy."
+objective: "Synthesise the Parts I–II diagnosis into six plain diagnostic questions (In and Out) before examining wider thinking lenses and strategy."
 introduces:
   - "Four-Point Economic Diagnosis"
   - "Six Plain Diagnostic Questions"
@@ -13,7 +13,7 @@ out_of_scope:
 exit_tests:
   - "Distils Parts I and II into four root realities: colliding scales, volume blindness, stacked legacy complexity, and stalled policy patching."
   - "Answers six plain diagnostic questions (Who, Why, Where, When, What, How) for today's economic situation."
-  - "Draws explicit hard limits separating what we refuse to impose from what remains open to honest experimentation."
+  - "Draws explicit In and Out boundaries separating what we rule out from what remains open to honest experimentation."
 ---
 
 <BumpsIcon name="direction" eyebrow="Part III · 3.2 Situational Analysis" />

@@ -39,7 +39,7 @@ Part III bridges **Analysis** and **Action** in three clean stages: clarifying *
 | **[3.2.4 Cybernetics](./228-cybernetics.md)** | The steersman's science (*kybernetes*) — feedback (**Wiener**), Requisite Variety (**Ashby**), observer awareness (**von Foerster**), and viability (**Beer**). |
 | **[3.2.5 Studying the Human](./229-studying-the-human.md)** | How humans study themselves across **Philosophy**, **Psychology**, **Sociology**, and **Anthropology and Human Ecology**. |
 | **[3.2.6 Human Conflict](./230-human-conflict.md)** | Emotional triggers (**LeDoux**, **Goleman**), intractable identity spirals (**Burgess & Burgess**), and **conflict transformation** (**Lederach**, **Follett**). |
-| **3.3 Strategic Synthesis** | *Choosing what we will do — and refuse — before building a new progress engine* |
+| **3.3 Strategic Synthesis** | *Choosing what we will pursue — and leave out — before building a new progress engine* |
 | **[3.3.1 Uncertainty and Consequences](./31c-navigating-uncertainty-and-real-costs.md)** | Shifting horizons (**Wack**, **Sharpe**), cross-scale, intergenerational (**Stern**), and opportunity costs (**Bastiat**), and independent cohorts. |
 | **[3.3.2 Many Directions, Common Means](./32-many-directions-common-means.md)** | Weighing four strategic directions, why diversity expands opportunity (**Ashby**), and choosing to assemble common means. |
 | **[3.3.3 Problem-Solving Problem Solving](./24-problem-solving-problem-solving.md)** | Noticing the elephant in the room (*problems are everywhere*) and embedding problem-transformation as a progress engine. |

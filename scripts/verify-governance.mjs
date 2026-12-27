@@ -74,6 +74,10 @@ const BLACKLISTED_PATTERNS = [
     reason: 'Taxonomy slip: "Revolve" is an R-ARSED strategic response, not a WHO\'S actor role (and "Revolver" carries a firearm connotation). Use "Revolve actor" or "Revolve incumbent".'
   },
   {
+    pattern: /\b(we|they|strategy|bumponomics®?|limits?|deliberately|and)\s+refus(e|es|ed|ing)\b|\brefus(e|es|ing)\s+(to\s+)?(cross|head|spend|impose|dictate|tolerate|chase|keep\s+funding|others|rigid|escalation)\b/i,
+    reason: 'Rigid/defiant "refuse" framing prohibited in strategic boundary prose (QA-2026-12-27-001). Use calm, intentional boundary language ("rule out", "leave out", "set aside", "will not cross", "avoid").'
+  },
+  {
     pattern: /\[!TIP\]\s*In Practice/i,
     reason: 'Self-help / productivity-coaching homework callout prohibited per AGENTS.md Section 2.'
   },

@@ -50,15 +50,15 @@ Strip away the consulting buzzwords, and centuries of strategic thought converge
 
 ## Six Plain Human Questions
 
-Strip away the boardroom language, and those four disciplines boil down to the classic **5Ws and How** (*Who, Why, Where, When, What, How*). Following **Porter's** rule that strategy is defined by what we refuse, every question carries an explicit opposite (*Who Not, Why Not, Where Not, When Not, What Not, How Not*) making clear what is **in** and what is **out**:
+Strip away the boardroom language, and those four disciplines boil down to the classic **5Ws and How** (*Who, Why, Where, When, What, How*). Following **Porter's** rule that strategy is defined by what we leave out, every question carries an explicit opposite (*Who Not, Why Not, Where Not, When Not, What Not, How Not*) making clear what is **in** and what is **out**:
 
 | Question | What Is In | What Is Out |
 | :---: | :--- | :--- |
 | <span class="q-cell-stack"><BumpsIcon name="social" :size="20" /><strong>Who</strong></span> | **Who** moves with us — across households (**Micro**), organisations (**Meso**), and society (**Macro**). | **Who Not** — who we do not force to conform, and who does not get unaccountable power to steer for everyone else. |
 | <span class="q-cell-stack"><BumpsIcon name="deciding" :size="20" /><strong>Why</strong></span> | **Why** we move — the real strain pushing us or meaningful opportunity pulling us forward. | **Why Not** — vanity projects, panic, or status theatre that do not justify spending finite energy. |
-| <span class="q-cell-stack"><BumpsIcon name="direction" :size="20" /><strong>Where</strong></span> | **Where From** (our honest starting ground) and **Where To** (our chosen direction of travel). | **Where Not** — what sits *Out of Bounds* and which *Anti-Direction* we refuse to head towards. |
+| <span class="q-cell-stack"><BumpsIcon name="direction" :size="20" /><strong>Where</strong></span> | **Where From** (our honest starting ground) and **Where To** (our chosen direction of travel). | **Where Not** — what sits *Out of Bounds* and which *Anti-Direction* we rule out. |
 | <span class="q-cell-stack"><BumpsIcon name="time" :size="20" /><strong>When</strong></span> | **When** we move — the real window, season, or shift where action actually lands. | **When Not** — moving prematurely before conditions are ready, or delaying past an irreversible threshold. |
-| <span class="q-cell-stack"><BumpsIcon name="what" :size="20" /><strong>What</strong></span> | **What** finite time, resources, attention, and energy we deliberately commit. | **What Not** — what we refuse to spend, sacrifice, or treat as infinite and free. |
+| <span class="q-cell-stack"><BumpsIcon name="what" :size="20" /><strong>What</strong></span> | **What** finite time, resources, attention, and energy we deliberately commit. | **What Not** — what we set aside, decline to spend, or never treat as infinite and free. |
 | <span class="q-cell-stack"><BumpsIcon name="skill" :size="20" /><strong>How</strong></span> | **How** we move — knowing when to cooperate, compete, or defend hard boundaries cleanly. | **How Not** — methods that exhaust our people, break trust, or destroy the environment we depend on. |
 
 What changes across scales is not the logic itself, but the **scale, the resources involved, and the challenge of breaking large manoeuvres into smaller actions** — actions that must be coordinated across cohorts of independent actors so their collective movement stays **coherent and cohesive** towards desired outcomes.

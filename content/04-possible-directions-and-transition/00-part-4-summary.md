@@ -25,7 +25,7 @@ Now the expedition enters a different phase: **deployment strategy — translati
 
 Between designing a framework and putting it to work sits a decisive interim step: **Strategy**. Looking honestly at **WHO'S R-ARSED** and weighing finite **TRADE-OFFS**, anyone who finishes a theory faces a real fork — simply **Absolve** and leave it on a shelf, or decide *not* to absolve and commit to turning it into real change.
 
-Because **Strategy is fundamentally a Macro-level set of TRADE-OFFS** — committing finite *Time, Resources, Attention, Direction, and Energy* towards chosen living outcomes while refusing others — Part V shows how the engine steers across Micro, Meso, and Macro regardless of where you point it (`5.1`), before transparently laying out **the author's own strategic Compass** (`5.2`).
+Because **Strategy is fundamentally a Macro-level set of TRADE-OFFS** — committing finite *Time, Resources, Attention, Direction, and Energy* towards chosen living outcomes while setting others aside — Part V shows how the engine steers across Micro, Meso, and Macro regardless of where you point it (`5.1`), before transparently laying out **the author's own strategic Compass** (`5.2`).
 
 ---
 

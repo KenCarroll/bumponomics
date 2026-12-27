@@ -51,7 +51,7 @@ In living ecosystems and cybernetics, diversity is not decorative; it is the eng
 * Failed moves stay local instead of bringing down the entire system.
 * Different communities preserve the freedom to choose what a good life looks like for themselves.
 
-A viable economic strategy therefore refuses to dictate one uniform destination from above. **Diversity of directions is a feature to protect, never a flaw to iron out.**
+A viable economic strategy therefore rules out dictating one uniform destination from above. **Diversity of directions is a feature to protect, never a flaw to iron out.**
 
 ---
 

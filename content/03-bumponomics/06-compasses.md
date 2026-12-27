@@ -43,7 +43,7 @@ Every participant — whether an individual, a household, a business, a communit
 
 * <BumpsIcon name="direction" :size="16" /> **Direction:** What they are trying to move towards.
 * <BumpsIcon name="disadvantage" :size="16" /> **Anti-Direction:** What broken patterns or outcomes they are actively trying to move away from or avoid.
-* <BumpsIcon name="boundary" :size="16" /> **Non-Negotiable Boundaries:** Hard safety, ethical, financial, or ecological guardrails they refuse to cross.
+* <BumpsIcon name="boundary" :size="16" /> **Non-Negotiable Boundaries:** Hard safety, ethical, financial, or ecological guardrails they will not cross.
 
 <figure class="editorial-figure">
   <img src="/images/bumps-compass.jpg" alt="Editorial book-plate diagram titled The Self-Authored Compass showing a central compass rose ringed by Non-Negotiable Boundaries, a royal-blue Direction wedge pointing upper-right, an off-axis terracotta Anti-Direction wedge pointing lower-right rather than 180 degrees opposite, and a slate-grey Out of Bounds sector on the upper-left." loading="lazy" />

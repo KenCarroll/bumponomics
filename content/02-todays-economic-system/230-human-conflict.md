@@ -66,7 +66,7 @@ Because deep differences rarely disappear permanently, peacebuilder **John Paul 
 
 ## From Conflict Transformation to a Shared Anchor
 
-One of the sharpest practical lessons from **Guy and Heidi Burgess** is that intractable societal conflicts are never healed by one heroic leader or a single top-down decree. They shift through **massively parallel** constructive action — thousands of ordinary people, teams, and institutions refusing escalation spirals and building practical common ground across every layer at once.
+One of the sharpest practical lessons from **Guy and Heidi Burgess** is that intractable societal conflicts are never healed by one heroic leader or a single top-down decree. They shift through **massively parallel** constructive action — thousands of ordinary people, teams, and institutions stepping out of escalation spirals and building practical common ground across every layer at once.
 
 Notice what peacebuilders discovered the hard way: **deep human conflicts cannot be "solved" once and for all — they have to be transformed continuously around shared, verifiable reality.** With our **Situational Analysis (`3.2`)** now complete — spanning where we stand, systems, networks, cybernetics, human study, and human conflict — we are ready to move cleanly into **Strategic Synthesis (`3.3`)**, starting with **[3.3.1 Uncertainty and Consequences](./31c-navigating-uncertainty-and-real-costs.md)**.
 

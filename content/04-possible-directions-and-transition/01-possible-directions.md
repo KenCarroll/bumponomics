@@ -22,7 +22,7 @@ Part III established **Strategy (`3.1`)**, **Situational Analysis (`3.2`)**, and
 
 Look back at Part IV through an operational lens: **BUMPONOMICS® and BUMPS® thinking form a neutral Strategy engine** — naming real **Situations** and **Problems** (*diagnosis*), authoring a **Compass** (*guiding policy and boundaries*), running **SPARRING** (*emergent coherent action*), and making **Macro-level TRADE-OFFS** explicit.
 
-In practice, **Strategy is a Macro-level set of TRADE-OFFS** (Chapter 4.5.2). Weighing **WHO'S R-ARSED** and choosing *not* to absolve commits finite **T**ime, **R**esources, **A**ttention, **D**irection, and **E**nergy to one path — while deliberately refusing others — and forces an honest accounting of how those choices reshape the **O**perating Environment, the **F**uture, **F**airness, and lived **S**tates-of-Beings.
+In practice, **Strategy is a Macro-level set of TRADE-OFFS** (Chapter 4.5.2). Weighing **WHO'S R-ARSED** and choosing *not* to absolve commits finite **T**ime, **R**esources, **A**ttention, **D**irection, and **E**nergy to one path — while deliberately setting others aside — and forces an honest accounting of how those choices reshape the **O**perating Environment, the **F**uture, **F**airness, and lived **S**tates-of-Beings.
 
 ---
 
