@@ -154,9 +154,9 @@ title: "Table of Contents"
   * **[Societal Implications](./04-possible-directions-and-transition/05-societal-implications-pestel.md):** Mapping how a shift towards living viability reshapes Political, Economic, Social, Technological, Environmental, and Legal reality.
 
 ### <BumpsIcon name="playbook" :size="20" /> [Next Steps](./next-steps/index.md)
-* **[Online: The BUMPS® Platform (`bumps.app`)](./next-steps/01-bumps-app.md):** Practising **BUMPONOMICS®** online at scale — living **BUMPSCAPES™**, corroborated **Proof-of-Problem**, **SPARRING**, **TRADE-OFFS**, and Human Sovereignty with quarantined AI.
-* **[Capability: BUMPSKILLS™](./next-steps/02-bumpskills.md):** Building lasting human problem-transforming skills across sensemaking, **DEBASE**, problem qualification, adaptive **SPARRING**, and strategy.
-* **[In Real Life (IRL): Everyday BUMPS® Thinking](./next-steps/03-in-real-life.md):** Applying **BUMPS®** thinking with zero software — mentally visualising problem landscapes and **Bumpstrata™**, and practising **DEBASE**, **SPARRING**, and **TRADE-OFFS** in live everyday life.
+* **[Start in Everyday Life](./next-steps/03-in-real-life.md):** Applying **BUMPS®** thinking with zero software — mentally visualising problem landscapes and **Bumpstrata™**, and practising **DEBASE**, **SPARRING**, and **TRADE-OFFS** in live everyday life.
+* **[Get BUMPSKILLS™ (Free)](./next-steps/02-bumpskills.md):** Building lasting human problem-transforming skills across sensemaking, **DEBASE**, problem qualification, adaptive **SPARRING**, and strategy.
+* **[Use the BUMPS® App (Online)](./next-steps/01-bumps-app.md):** Practising **BUMPONOMICS®** online at scale on `bumps.app` — living **BUMPSCAPES™**, corroborated **Proof-of-Problem**, **SPARRING**, **TRADE-OFFS**, and Human Sovereignty with quarantined AI.
 
 ### <BumpsIcon name="review" :size="20" /> Appendix
 * **[Appendix A — Falsifying BUMPONOMICS®](./next-steps/04-falsification.md):** Turning **Karl Popper's** falsifiability standard and **Proof-of-Problem** directly onto **BUMPONOMICS®** and **BUMPS®** thinking itself.

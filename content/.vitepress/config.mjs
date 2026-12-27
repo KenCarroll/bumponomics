@@ -252,9 +252,9 @@ function buildBookSidebar(contentRoot) {
       link: '/next-steps/index',
       collapsed: false,
       items: [
-        d('next-steps/01-bumps-app'),
+        d('next-steps/03-in-real-life'),
         d('next-steps/02-bumpskills'),
-        d('next-steps/03-in-real-life')
+        d('next-steps/01-bumps-app')
       ]
     },
     {

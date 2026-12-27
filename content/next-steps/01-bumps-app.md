@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "Online: The BUMPS® Platform (bumps.app)"
+title: "Use the BUMPS® App (Online)"
 ---
 
 <BumpsIcon name="bumpscape" eyebrow="Next Steps" />
 
-# <BumpsIcon name="bumpscape" :size="28" /> Online: The BUMPS® Platform (`bumps.app`)
+# <BumpsIcon name="bumpscape" :size="28" /> Use the BUMPS® App (Online)
 
 When a problem stays inside one household or a small team, a shared conversation or a sketch on paper is often enough. Once a breakdown spans departments, supply chains, neighbourhoods, or entire sectors, however, human memory and scattered documents quickly hit their limits.
 

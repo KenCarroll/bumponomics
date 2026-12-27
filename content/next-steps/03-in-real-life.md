@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "In Real Life (IRL): Everyday BUMPS® Thinking"
+title: "Start in Everyday Life"
 ---
 
 <BumpsIcon name="participant" eyebrow="Next Steps" />
 
-# <BumpsIcon name="participant" :size="28" /> In Real Life (IRL): Everyday BUMPS® Thinking
+# <BumpsIcon name="participant" :size="28" /> Start in Everyday Life
 
 You do not need software, a workshop, or a formal programme to use **BUMPONOMICS®**. At its heart, **BUMPS®** thinking is a portable mental lens — a calmer, sharper way of reading reality in real time, whether around a kitchen table, inside a tense management meeting, or walking through your own neighbourhood.
 

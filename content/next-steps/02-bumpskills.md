@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: "Capability: BUMPSKILLS™"
+title: "Get BUMPSKILLS™ (Free)"
 ---
 
 <BumpsIcon name="evolve" eyebrow="Next Steps" />
 
-# <BumpsIcon name="evolve" :size="28" /> Capability: BUMPSKILLS™
+# <BumpsIcon name="evolve" :size="28" /> Get BUMPSKILLS™ (Free)
 
 > *"Through learning we re-create ourselves. Through learning we become able to do something we never were able to do."*
 > — **Peter M. Senge**, *The Fifth Discipline* (1990)
