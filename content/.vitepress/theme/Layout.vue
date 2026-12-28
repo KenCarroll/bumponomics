@@ -161,25 +161,34 @@ function hasActiveChild(items) {
           </figcaption>
         </figure>
       </div>
-    </template>
-    <template #home-hero-actions-after>
-      <div v-if="theme.bookMeta" class="hero-edition-bar">
-        <span>{{ theme.bookMeta.edition }}</span>
-        <span class="hero-edition-dot" aria-hidden="true">·</span>
-        <span>Updated {{ theme.bookMeta.updated }}</span>
-        <a
-          href="/changelog"
-          class="hero-edition-info"
-          title="View version history and change log"
-          aria-label="View version history and change log"
-        >
-          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="10" />
-            <line x1="12" y1="16" x2="12" y2="12" />
-            <line x1="12" y1="8" x2="12.01" y2="8" />
-          </svg>
-        </a>
-        <HomeShareButton />
+      <div class="home-cover-action-band">
+        <div class="home-cover-action-inner">
+          <p class="home-cover-tagline">
+            A practical guide to evolving your own progress engine — for yourself, your business, or your nation.
+            <strong class="hero-punch">When you hit bumps, think BUMPONOMICS.</strong>
+          </p>
+          <div class="home-cover-cta-row">
+            <a href="/introduction" class="home-cover-cta-btn">Read the Book →</a>
+          </div>
+          <div v-if="theme.bookMeta" class="hero-edition-bar">
+            <span>{{ theme.bookMeta.edition }}</span>
+            <span class="hero-edition-dot" aria-hidden="true">·</span>
+            <span>Updated {{ theme.bookMeta.updated }}</span>
+            <a
+              href="/changelog"
+              class="hero-edition-info"
+              title="View version history and change log"
+              aria-label="View version history and change log"
+            >
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="12" y1="16" x2="12" y2="12" />
+                <line x1="12" y1="8" x2="12.01" y2="8" />
+              </svg>
+            </a>
+            <HomeShareButton />
+          </div>
+        </div>
       </div>
     </template>
     <template #layout-bottom>

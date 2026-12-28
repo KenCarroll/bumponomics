@@ -9,11 +9,6 @@ layout: home
 hero:
   name: 'BUMPONOMICS<sup class="hero-reg">®</sup>'
   text: "An Economy That Works for Life."
-  tagline: 'A practical guide to evolving your own progress engine — for yourself, your business, or your nation. <strong class="hero-punch">When you hit bumps, think BUMPONOMICS.</strong>'
-  actions:
-    - theme: brand
-      text: Read the Book →
-      link: /introduction
 ---
 
 <main class="landing-sections">
@@ -161,10 +156,10 @@ hero:
   --bumps-home-max: 1080px;
 }
 
-/* Royal Sapphire Editorial Hero Band (matching official book cover) */
+/* Royal Sapphire Editorial Top Band (exact book-cover header: Title + Rule + Subtitle) */
 .VPHero {
   margin-top: 0 !important;
-  padding: 28px 24px 24px !important;
+  padding: 26px 24px 22px !important;
   text-align: center;
   background: linear-gradient(180deg var(--bumps-in-oklab), var(--bumps-sapphire-top) 0%, var(--bumps-sapphire-bottom) 100%);
   border-bottom: 3px solid var(--bumps-gold-trim);
@@ -173,13 +168,13 @@ hero:
 
 @media (min-width: 640px) {
   .VPHero {
-    padding: 36px 48px 28px !important;
+    padding: 34px 48px 28px !important;
   }
 }
 
 @media (min-width: 960px) {
   .VPHero {
-    padding: 38px 64px 28px !important;
+    padding: 38px 64px 32px !important;
   }
 }
 
@@ -194,15 +189,14 @@ hero:
 }
 
 .VPHero .name,
-.VPHero .text,
-.VPHero .tagline {
+.VPHero .text {
   margin-left: auto;
   margin-right: auto;
 }
 
 .VPHero .name {
-  font-size: clamp(2.45rem, 9.6vw, 6.2rem) !important;
-  line-height: 0.98 !important;
+  font-size: clamp(1.95rem, 9.2vw, 6.8rem) !important;
+  line-height: 0.96 !important;
   font-weight: 900 !important;
   letter-spacing: -0.02em !important;
   max-width: none !important;
@@ -218,82 +212,55 @@ hero:
   position: relative;
   top: 0.28em;
   margin-left: 0.05em;
-  color: rgba(255, 255, 255, 0.85);
-  -webkit-text-fill-color: rgba(255, 255, 255, 0.85);
+  color: rgba(255, 255, 255, 0.82);
+  -webkit-text-fill-color: rgba(255, 255, 255, 0.82);
 }
 
 .VPHero .text {
-  font-size: clamp(1.32rem, 2.7vw, 2.05rem) !important;
+  position: relative;
+  font-size: clamp(1.3rem, 2.7vw, 2.15rem) !important;
   line-height: 1.18 !important;
   font-weight: 600 !important;
-  margin-top: 0.35rem !important;
+  margin-top: 1.15rem !important;
+  padding-top: 0.95rem !important;
   color: #eff5ff !important;
 }
 
-.VPHero .tagline {
-  font-size: clamp(0.98rem, 1.4vw, 1.08rem) !important;
-  line-height: 1.55 !important;
-  max-width: 720px !important;
-  padding-top: 0.65rem !important;
-  color: #d8e7ff !important;
-}
-
-.VPHero .tagline .hero-punch {
-  color: #ffffff;
-  font-weight: 700;
-}
-
-.VPHero .actions {
-  justify-content: center;
-  padding-top: 16px !important;
-}
-
-.VPHero .action .VPButton.brand {
-  padding: 0 28px !important;
-  line-height: 44px !important;
-  font-size: var(--bumps-type-base) !important;
-  font-weight: 700 !important;
-  background-color: #ffffff !important;
-  border-color: #ffffff !important;
-  color: #103c8a !important;
-  box-shadow: 0 6px 20px rgba(7, 25, 64, 0.28);
-}
-
-.VPHero .action .VPButton.brand:hover {
-  background-color: #f0f6ff !important;
-  border-color: #f0f6ff !important;
-  color: #0b2d6b !important;
-}
-
-.hero-edition-bar {
-  justify-content: center !important;
+.VPHero .text::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 72px;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.42);
 }
 
 /* Warm Ivory Full-Width BUMPSCAPE Showcase Stage */
 .home-top-bumpscape-band {
   width: 100%;
   background: var(--bumps-ivory);
-  border-bottom: 1px solid color-mix(in oklab, var(--bumps-sapphire-top) 14%, var(--vp-c-divider));
-  padding: 20px 24px 26px;
+  padding: 20px 24px 28px;
   box-sizing: border-box;
   isolation: isolate;
 }
 
 @media (min-width: 640px) {
   .home-top-bumpscape-band {
-    padding: 22px 48px 28px;
+    padding: 24px 48px 34px;
   }
 }
 
 @media (min-width: 960px) {
   .home-top-bumpscape-band {
-    padding: 22px 64px 30px;
+    padding: 26px 64px 36px;
   }
 }
 
 .home-top-bumpscape {
   width: 100%;
-  max-width: var(--bumps-home-max);
+  max-width: 960px;
   margin: 0 auto;
   padding: 0;
   border: none;
@@ -303,42 +270,33 @@ hero:
 
 .home-top-bumpscape img {
   display: block;
-  width: auto;
-  max-width: 100%;
-  max-height: clamp(230px, 37vh, 360px);
+  width: 100%;
+  max-width: 960px;
   height: auto;
   aspect-ratio: 16 / 9;
   margin: 0 auto;
   mix-blend-mode: multiply;
 }
 
-@media (max-width: 639px) {
-  .home-top-bumpscape img {
-    width: 100%;
-    max-height: none;
-  }
-}
-
 .dark .home-top-bumpscape-band {
   background: #141923;
-  border-bottom-color: var(--vp-c-divider);
 }
 
 .dark .home-top-bumpscape img {
   mix-blend-mode: normal;
   background: #f6f2e8;
-  padding: 6px;
-  border-radius: 12px;
+  padding: 8px;
+  border-radius: 14px;
   filter: brightness(0.95);
 }
 
 .home-top-bumpscape figcaption {
-  padding: 0.7rem 0.5rem 0;
+  padding: 0.85rem 0.5rem 0;
   font-family: var(--bumps-font-display);
   font-style: italic;
-  font-size: clamp(1.02rem, 1.65vw, 1.2rem);
+  font-size: clamp(1.05rem, 1.8vw, 1.32rem);
   font-weight: 500;
-  line-height: 1.45;
+  line-height: 1.42;
   color: #202736;
   text-align: center;
 }
@@ -347,8 +305,77 @@ hero:
   color: var(--vp-c-text-1);
 }
 
+/* Royal Sapphire Action Band (mirrors book cover bottom band) */
+.home-cover-action-band {
+  width: 100%;
+  background: linear-gradient(180deg var(--bumps-in-oklab), var(--bumps-sapphire-top) 0%, var(--bumps-sapphire-bottom) 100%);
+  border-top: 3px solid var(--bumps-gold-trim);
+  padding: 28px 24px 26px;
+  text-align: center;
+  color: #ffffff;
+  box-sizing: border-box;
+}
+
+@media (min-width: 640px) {
+  .home-cover-action-band {
+    padding: 32px 48px 30px;
+  }
+}
+
+.home-cover-action-inner {
+  max-width: 780px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.home-cover-tagline {
+  margin: 0;
+  font-size: clamp(0.98rem, 1.45vw, 1.1rem);
+  line-height: 1.58;
+  color: #d8e7ff;
+}
+
+.home-cover-tagline .hero-punch {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.home-cover-cta-row {
+  margin-top: 18px;
+}
+
+.home-cover-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 30px;
+  border-radius: 22px;
+  font-size: var(--bumps-type-base);
+  font-weight: 700;
+  text-decoration: none !important;
+  background: #ffffff;
+  color: #103c8a !important;
+  border: 1px solid #ffffff;
+  box-shadow: 0 6px 20px rgba(7, 25, 64, 0.28);
+  transition: background-color 0.2s, color 0.2s, transform 0.15s;
+}
+
+.home-cover-cta-btn:hover {
+  background: #f0f6ff;
+  color: #0b2d6b !important;
+  transform: translateY(-1px);
+}
+
+.hero-edition-bar {
+  justify-content: center !important;
+}
+
 @media (forced-colors: active) {
   .VPHero,
+  .home-cover-action-band,
   .home-bottom-cta {
     background: Canvas !important;
     color: CanvasText !important;
@@ -356,7 +383,7 @@ hero:
   }
   .VPHero .name,
   .VPHero .text,
-  .VPHero .tagline {
+  .home-cover-tagline {
     color: CanvasText !important;
     -webkit-text-fill-color: CanvasText !important;
   }
