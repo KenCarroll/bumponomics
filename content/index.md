@@ -241,40 +241,42 @@ hero:
 .home-top-bumpscape-band {
   width: 100%;
   background: var(--bumps-ivory);
-  padding: 20px 24px 28px;
+  padding: 6px 0 28px;
   box-sizing: border-box;
   isolation: isolate;
+  overflow: hidden;
 }
 
 @media (min-width: 640px) {
   .home-top-bumpscape-band {
-    padding: 24px 48px 34px;
+    padding: 8px 24px 32px;
   }
 }
 
 @media (min-width: 960px) {
   .home-top-bumpscape-band {
-    padding: 26px 64px 36px;
+    padding: 8px 32px 34px;
   }
 }
 
 .home-top-bumpscape {
   width: 100%;
-  max-width: 960px;
+  max-width: 1280px;
   margin: 0 auto;
   padding: 0;
   border: none;
   background: transparent;
   box-sizing: border-box;
+  overflow: hidden;
 }
 
 .home-top-bumpscape img {
   display: block;
-  width: 100%;
-  max-width: 960px;
+  width: 112%;
+  max-width: none;
   height: auto;
   aspect-ratio: 16 / 9;
-  margin: 0 auto;
+  margin: -2.5% 0 -2% -6%;
   mix-blend-mode: multiply;
 }
 
@@ -282,7 +284,14 @@ hero:
   background: #141923;
 }
 
+.dark .home-top-bumpscape {
+  max-width: 1180px;
+  padding: 16px 20px 0;
+}
+
 .dark .home-top-bumpscape img {
+  width: 100%;
+  margin: 0 auto;
   mix-blend-mode: normal;
   background: #f6f2e8;
   padding: 8px;
@@ -291,7 +300,7 @@ hero:
 }
 
 .home-top-bumpscape figcaption {
-  padding: 0.85rem 0.5rem 0;
+  padding: 0.75rem 20px 0;
   font-family: var(--bumps-font-display);
   font-style: italic;
   font-size: clamp(1.05rem, 1.8vw, 1.32rem);
@@ -892,10 +901,10 @@ hero:
 
 @media (max-width: 639px) {
   .home-top-bumpscape-band {
-    padding: 16px 20px 22px;
+    padding: 4px 0 22px;
   }
   .home-top-bumpscape figcaption {
-    font-size: 0.96rem;
+    font-size: 0.98rem;
   }
   .VPHero {
     padding: 24px 20px 22px !important;
