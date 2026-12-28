@@ -33,6 +33,22 @@ Those obsolete rules now force account managers to spend twelve hours a week re-
 
 ---
 
+## Organisational Telemetry and Viability Signals
+
+Financial accounts are a rear-view mirror: by the time profit drops, the operational rot has usually been compounding for years. Treating an organisation's live **BUMPSCAPE™** as **organisational telemetry** gives leaders real-time **sensemaking** and **signal detection** straight from the floor, customers, and supply chains.
+
+Instead of waiting for a quarterly surprise, boards and teams track live problem signals to steer towards genuine **+GIVE** success — and, just as critically, to spot when a unit or whole company is **no longer viable** in its current shape and must either **reform radically** or **dissolve cleanly** (Chapter 4.3.4):
+
+| Telemetry State | Live Signals Detected From the Organisation | Steering Decision |
+| :--- | :--- | :--- |
+| **Viable and Steering** | Core customer and operational **4D** problems are shrinking; **SPARRING** loops retire old fixes and widen real options (**+GIVE**). | **Double down:** protect frontline sensing and keep evolving with the live landscape. |
+| **Straining — Reform Needed** | **Failure Demand** rises faster than real output; **Bumpstrata™** upkeep and internal status theatre absorb growing share of time and budget. | **Reform:** drain artificial **Problem Moats**, cut legacy rules, and re-organise Swarms around corroborated live problems. |
+| **Non-Viable — Dissolve** | The organisation's core problem has moved on, **Revolve** loops feed off unresolved friction, and every intervention deepens **-GIVE** despite repeated reform. | **Dissolve cleanly:** wind down with **Portable Worker Security** and **4D Consequence** audits so talent and capital flow to live problems. |
+
+Reading those signals honestly ends one of the costliest habits in corporate life: burning years of human talent, capital, and morale to keep a zombie structure breathing long after its surrounding networks have moved on.
+
+---
+
 ## Continuous Transformation, Resilience, and Meaningful Work
 
 Organising around live problems instead of frozen org charts reshapes corporate muscle across four fronts.
