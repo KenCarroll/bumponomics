@@ -63,6 +63,21 @@ Mainstream economics largely walked past this entire body of knowledge. Even tho
 
 ---
 
+## Reading Distributions Rather Than Averages
+
+Real human populations never behave like one cloned *"average person."* Across any large group, capability, appetite for change, and lived stress spread along a **distribution** (often sketched as a bell curve, though shocks and wealth frequently skew into far heavier tails).
+
+At one end sit **settlers** who value stability and absorb sudden disruption hardest. At the other sit **explorers** eager to test new ground and build fresh capability. Designing policy, workplaces, or products solely for the statistical middle flattens both ends, missing acute vulnerability on one tail and breakthrough ingenuity on the other.
+
+The same discipline applies far beyond human psychology: **perspectives, problems, and physical parts all follow distributions, never single averages.** Early warnings and acute breakdowns almost always surface in the tails long before the headline mean moves.
+
+<figure class="editorial-figure">
+  <img src="/images/distributions-bell-curve.svg" alt="Editorial bell-curve diagram titled Reading Distributions, Not Averages showing three zones across a normal distribution: Left Tail (Settlers and Stability, Early Strain and Acute Risk), The Average Middle (Mean flattens real differences), and Right Tail (Explorers and Pioneers, New Capabilities and Edge Breakthroughs), anchored across four domains: People, Perspectives, Problems, and Parts." loading="lazy" />
+  <figcaption><strong>Reading Distributions, Not Averages:</strong> averages flatten living reality. Across people, perspectives, problems, and physical parts, early warning signals, acute strain, and breakthroughs almost always emerge in the tails first.</figcaption>
+</figure>
+
+---
+
 ## Why Human Sciences Still Need a Shared Anchor
 
 None of these four disciplines is wrong. None of them needs to be replaced.
