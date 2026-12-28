@@ -13,7 +13,7 @@ out_of_scope:
   - "Introducing Part IV framework vocabulary or software tool specifications."
 exit_tests:
   - "Contrasts conventional one-off problem-solving with embedded problem-transformation across Micro, Meso, and Macro life."
-  - "Explains why Learning Organisations, Agile and Lean, Data-Driven Optimisation, and Restructuring each stall without a live problem anchor."
+  - "Explains why Issue-Based Information Systems (IBIS, Kunz & Rittel, 1970), Learning Organisations, Agile and Lean, Data-Driven Optimisation, and Restructuring each stall without a living cross-scale problem anchor."
   - "Establishes the dual requirement of developing a progress engine and operationalising it in real-world conditions."
 ---
 
@@ -51,12 +51,15 @@ Over the past few decades, plenty of respected approaches have tried to give org
 
 | Commonly Touted Option | Core Idea | Where It Hits Its Limit |
 | :--- | :--- | :--- |
+| **Issue-Based Information Systems (IBIS)** *(Werner Kunz & Horst Rittel, 1970)* | Structure collaborative public planning around contentious *"wicked problems"* by mapping Issues, Positions, and Arguments. | Built for specialist planning rooms and debate mapping; lacked a plain cross-scale vocabulary, an open public problem register, and an ongoing economic feedback loop. |
 | **Learning Organisations** *(Peter Senge, 1990)* | Build shared vision, mental-model reflection, and continuous learning loops. | Without a live, verifiable problem anchor, learning drifts into workshops and theory while frontline breakdowns keep compounding. |
 | **Agile and Lean** *(Womack & Jones, 1996; Agile Manifesto, 2001)* | Work in short cycles, eliminate waste, and ship small increments rapidly. | Speeds up delivery of outputs, yet routinely ships faster *solutions* to unverified problems, and rarely scales well beyond single teams. |
 | **Data-Driven and AI-First** | Instrument operations with dashboards, metrics, and automated optimisation. | Optimises whatever proxy is easiest to count (**Goodhart's Law**, 1975) while staying blind to human vitality, power, and living context. |
 | **Restructuring and Policy Rewrites** | Redraw org charts, governance rules, or high-level strategy decks. | Shuffles boxes on paper without changing the daily unit of work people actually experience on the ground. |
 
-Look at the shared blind spot running through all four rows: **each tries to improve how we learn, ship, measure, or reorganise without anchoring directly to the real problems driving human action.**
+Look at the shared blind spot running through all five rows: **each tried to improve how we debate, learn, ship, measure, or reorganise without making real problems plain to name, easy to find and access, and directly actionable across every scale.**
+
+Even early pioneers like **Kunz and Rittel's IBIS** spotted that complex public issues need structured multi-party dialogue rather than top-down blueprints. Yet because those tools stayed confined to specialist planning rooms with no shared everyday language, no open visibility into *who is doing what and why*, and no self-correcting economic loop, the wider economy kept running blind.
 
 Even everyday *"problem-solving"* carries a trap. It treats a problem like a broken bolt you swap once and forget forever. In living reality, problems never vanish for good. Every real action transforms a harder, more damaging problem into a smaller, more manageable one.
 

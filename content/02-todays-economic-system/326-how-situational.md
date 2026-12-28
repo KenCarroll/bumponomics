@@ -2,7 +2,7 @@
 layout: doc
 title: "3.2.6 How — Rudderless Steering"
 status: active
-objective: "Diagnose how today's economy actually moves without a unifying compass beyond GDP growth — with science expanding knowledge outside the economic helm, entrepreneurs exploring mostly for extraction or financial gain, and institutions oscillating between blind KPIs and siloed patches."
+objective: "Diagnose how today's economy moves without a unifying compass beyond GDP growth — compounded by impoverished problem vocabulary and the lack of any public means to find, access, register, and collaborate on shared problems."
 introduces:
   - "Diagnostic How (Rudderless Steering)"
 out_of_scope:
@@ -10,8 +10,8 @@ out_of_scope:
   - "Designing the Viable Economic Model (handled in Chapter 3.3.5) and Problem-Solving Problem Solving (Chapter 3.3.6)."
 exit_tests:
   - "Diagnoses today's economy as rudderless beyond GDP growth, contrasting undirected scientific discovery and extraction-bent entrepreneurship against a unifying human compass."
+  - "Exposes how limited, siloed vocabulary across languages and the absence of public problem registers make everyday and civic breakdowns hard to find, access, and act on."
   - "Confronts the defender's counter-argument that price signals and corporate KPIs already steer society, grounding the failure mode in Goodhart's Law (1975) and Ackoff (1999)."
-  - "Draws explicit diagnostic How-Not limits and bridges directly into Section 3.3 Strategic Synthesis."
 ---
 
 <BumpsIcon name="skill" eyebrow="Part III · 3.2 Situational Analysis" />
@@ -37,6 +37,18 @@ Look closely at what actually drives forward motion in the modern world. Instead
 As **Goodhart's Law** (Chapter 2.2.8) showed, the moment a numerical proxy becomes a high-stakes target, people optimise the number instead of reality. Hospitals hit wait-time quotas by keeping ambulances parked outside; product teams hit quarterly revenue targets by stripping durability out of what they sell.
 
 Meanwhile, siloed patching slices reality along departmental walls. One ministry subsidises housing demand while local planners restrict supply. Because nobody watches the interactions *between* parts (**Russell L. Ackoff**, *Ackoff's Best*, 1999), fixing one room regularly breaks the next room over.
+
+---
+
+## Thin Language and Invisible Problems
+
+Two quieter blind spots make rudderless steering even harder to break.
+
+First, look at the **repeated, limited vocabulary** people reach for when trying to tackle real breakdowns. Across English and many other languages alike, everyday speech flattens wildly different realities into a handful of vague or softened words (*issues, challenges, headaches, pain points*), while professions lock them inside incompatible dialects (*symptoms* in medicine, *bugs* in software, *disputes* in law, *externalities* in economics). Without a clear shared vocabulary, people talk past one another or slide straight into blame.
+
+Second, **despite problems sitting everywhere, they are remarkably hard to find, access, and act on.** Modern countries maintain meticulous public registers for land titles, companies, patents, and taxes.
+
+Yet almost nowhere do citizens, businesses, or councils have a shared public means to register and collaborate on live problems with plain visibility into *who is doing what, where, when, why, and how* (combining **5W+H** clarity with root-cause questioning like **Sakichi Toyoda's** *Five Whys*). Affected people are left repeating the same isolated struggles in the dark.
 
 ---
 
