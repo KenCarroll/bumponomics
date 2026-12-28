@@ -76,7 +76,7 @@ hero:
     <div class="hiai-content">
       <div class="hiai-eyebrow">HUMAN INTELLIGENCE OVER AI</div>
       <h3>Large Living Networks Over Large Language Models</h3>
-      <p>AI brings unmatched analytical scale, yet standalone Large Language Models flatten diverse human voices into synthetic consensus. BUMPONOMICS puts <strong>Human Intelligence over AI</strong> — building <strong>Large Living Networks</strong> where living people preserve genuine dissent, provenance, and sovereignty over values and truth. <a href="/03-bumponomics/337-large-living-networks">Read Chapter 4.7.1 →</a> · <a href="/03-bumponomics/38-bridging-ai-and-large-living-networks">4.7.2 →</a> · <a href="/04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy">Human Sovereignty in an AI Economy →</a></p>
+      <p>AI — statistical intelligence — is a powerful disruptive tool. As it helps transform today's problems, it creates the conditions for bigger, higher-order problems to emerge and elevate humanity to new levels. <span translate="no" class="notranslate">BUMPONOMICS</span> puts <strong>Human Intelligence over AI</strong>, using <strong>Large Living Networks</strong> so living people keep sovereignty over values, dissent, and which problems matter next. <a href="/03-bumponomics/337-large-living-networks">Read Chapter 4.7.1 →</a> · <a href="/03-bumponomics/38-bridging-ai-and-large-living-networks">4.7.2 →</a> · <a href="/04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy">Human Sovereignty in an AI Economy →</a></p>
     </div>
   </div>
 </div>
