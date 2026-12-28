@@ -21,7 +21,9 @@ exit_tests:
 
 Picture an ordinary Saturday morning at home: **stripping old carpet off a pine staircase.**
 
-You do not write a forty-page strategy deck. You look at the **Situation**, spot the real **Problems** (ripping up carpet, scraping dried glue, fetching tools, keeping the stairs walkable), try an **Action**, check the **Result**, **Review** what worked, and **Iterate until Negligible Gains**. Once the steps are flat enough for new carpet, you stop. You do not waste Sunday afternoon scraping microscopic specks of glue.
+You do not write a forty-page strategy deck. You look at the **Situation**, spot the real **Problems** where actual outcomes fall short of what you expect (ripping up carpet, scraping dried glue, keeping the stairs walkable), try an **Action**, check the actual **Result** against what you expected, **Review** the remaining gap, and **Iterate until Negligible Gains**.
+
+Once the delta between expected and actual is negligible (the steps are flat enough for new carpet), you stop. You do not waste Sunday afternoon scraping microscopic specks of glue.
 
 Humans already know how to self-correct in real life. Inside big companies and governments, that natural loop breaks down. Policies keep draining budgets long after they fail because careers depend on defending yesterday's plan. **"We're all wrong… eventually."** Continuous review and honest self-correction will always beat chasing a flawless permanent plan.
 
@@ -39,11 +41,11 @@ We do not "manage" problems like shameful mistakes. We **spar** with them, espec
 </figure>
 
 1. <BumpsIcon name="situation" :size="17" /> **S (Situations):** Sense what is actually happening to individual, collective, and environmental **States-of-Beings** before jumping to fixes.
-2. <BumpsIcon name="problem" :size="17" /> **P (Problems):** Name real breakdowns plainly, weigh them across the **4Ds**, and verify **Proof-of-Problem**.
-3. <BumpsIcon name="action" :size="17" /> **A (Actions)** *(paired with <BumpsIcon name="solution" :size="15" /> Solutions)*: Commit to a time-bound move, using a reusable Solution blueprint only where one fits.
-4. <BumpsIcon name="result" :size="17" /> **R (Results):** Observe what actually changed in physical reality, extending **Stafford Beer's** **POSIWID** (2002) into **OOSAWID** (*Outcomes Of a System Are What It Does*).
-5. <BumpsIcon name="review" :size="17" /> **R (Review and Reflection):** Pause for honest reflection across affected perspectives, learning from real results without blame.
-6. <BumpsIcon name="ing" :size="17" /> **ING (Iterate until Negligible Gains):** Stop once extra effort stops producing meaningful gain, freeing energy for the next consequential problem.
+2. <BumpsIcon name="problem" :size="17" /> **P (Problems):** Name the real delta between **expected (predicted) outcomes and actual current outcomes**, weigh it across the **4Ds**, and verify **Proof-of-Problem**.
+3. <BumpsIcon name="action" :size="17" /> **A (Actions)** *(paired with <BumpsIcon name="solution" :size="15" /> Solutions)*: Commit to a time-bound move aimed at shrinking that delta, stating the expected outcome upfront and using a reusable Solution blueprint only where one fits.
+4. <BumpsIcon name="result" :size="17" /> **R (Results):** Observe what actually changed in physical reality against what you expected, extending **Stafford Beer's** **POSIWID** (2002) into **OOSAWID** (*Outcomes Of a System Are What It Does*).
+5. <BumpsIcon name="review" :size="17" /> **R (Review and Reflection):** Measure the remaining delta between expected and actual outcomes across affected perspectives, learning from real results without blame.
+6. <BumpsIcon name="ing" :size="17" /> **ING (Iterate until Negligible Gains):** Repeat until the delta between expected and actual outcomes is negligible ("good enough"), or extra effort stops producing meaningful gain, freeing energy for the next consequential problem.
 
 <figure class="editorial-figure">
   <img src="/images/sparring-engine-spiral.jpg" alt="Editorial diagram titled The SPARRING Adaptive Engine showing a clockwise loop of six pale-blue boxes: S Situations, P Problems, A Actions, R Results, R Review, and ING Iterate, with a curved exit arrow branching out to Stop at Negligible Gains." loading="lazy" />

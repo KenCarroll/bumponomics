@@ -24,7 +24,7 @@ Before taking any action, ground the live context across five plain questions in
 * **Who — Participants (`4.3`):** Check **States-of-Beings** and finite bandwidth, step off your own lens (**DEBASE**), and map relational power (**WHO'S R-ARSED**) before rallying a **Swarm**.
 * **Where — Places (`4.2`, `4.6`):** Bound the real physical place or logical **Space**, map the live **Situation**, and visualise connected strains on a **BUMPSCAPE™**.
 * **When — Timing and Layers (`4.4.6`, `4.6.3`):** Read urgency, tipping points (**Problem Dynamics**), and the stacked history of leftover fixes (**Bumpstrata™**).
-* **What — Real Problems and Parts (`4.2.1`, `4.4`):** Identify the concrete **Parts** involved, separate real **4D** strain (*Discomfort → Demise*) from noise, verify **Proof-of-Problem**, and read **Problem Complexity**.
+* **What — Real Problems and Parts (`4.2.1`, `4.4`):** Identify the concrete **Parts** involved, name the delta where **expected outcomes are not being met**, separate real **4D** strain (*Discomfort → Demise*) from noise, verify **Proof-of-Problem**, and read **Problem Complexity**.
 
 ---
 
@@ -35,11 +35,11 @@ Inside that live **BUMPS®** context, work through **SPARRING** as a continuous,
 | Step | What You Do | Tools That Plug In Here |
 | :--- | :--- | :--- |
 | **S — Situations** | Sense what is actually unfolding right now across your Space and surrounding networks. | **Spaces**, **BUMPSCAPES™**, **Bumpstrata™**, **DEBASE** |
-| **P — Problems** | Confirm which corroborated **4D** breakdowns actually need action right now. | **4Ds**, **Proof-of-Problem**, **Problem Complexity** (`4.4`) |
-| **A — Actions** | Weigh real costs and test a small, falsifiable move — treating standalone solutions as last resort. | **TRADE-OFFS**, **R-ARSED** (*Evolve, Dissolve, Solve*) (`4.5`) |
-| **R — Results** | Observe what actually changed in physical reality, not what the plan promised. | **OOSAWID** (*Outcomes Of a System Are What It Does*) (`4.5.1`) |
-| **R — Review** | Ask **"What does this GIVE?"** — check living variety (**+GIVE**) and keep humans sovereign over AI drafts. | **+GIVE**, **Large Living Networks**, **HI over SI** (`4.7`) |
-| **ING — Iterate** | Repeat until **Negligible Gains** (never stopping at *Dysfunction* or *Demise*), or step back down the ladder if progress stalls. | **Decision-Making Ladder** (*Compass → Action*) (`4.8`) |
+| **P — Problems** | Name the delta between **expected (predicted) outcomes and actual current outcomes**, and confirm real **4D** strain. | **4Ds**, **Proof-of-Problem**, **Problem Complexity** (`4.4`) |
+| **A — Actions** | Weigh real costs and test a small, falsifiable move to close that delta — treating standalone solutions as last resort. | **TRADE-OFFS**, **R-ARSED** (*Evolve, Dissolve, Solve*) (`4.5`) |
+| **R — Results** | Observe the actual physical outcome against what you expected, not what the plan promised. | **OOSAWID** (*Outcomes Of a System Are What It Does*) (`4.5.1`) |
+| **R — Review** | Measure the remaining delta, ask **"What does this GIVE?"**, and keep humans sovereign over AI drafts. | **+GIVE**, **Large Living Networks**, **HI over SI** (`4.7`) |
+| **ING — Iterate** | Repeat until the delta is negligible (**Negligible Gains** / *"good enough"*), or step back down the ladder if progress stalls. | **Decision-Making Ladder** (*Compass → Action*) (`4.8`) |
 
 ---
 
