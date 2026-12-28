@@ -7,7 +7,7 @@ status: active
 layout: home
 
 hero:
-  name: "BUMPONOMICS®"
+  name: 'BUMPONOMICS<sup class="hero-reg">®</sup>'
   text: "An Economy That Works for Life."
   tagline: "A practical guide to evolving your own progress engine — for yourself, your business, or your nation. Whatever you are facing, you need this."
   actions:
@@ -191,7 +191,7 @@ hero:
   display: block;
   width: auto;
   max-width: 100%;
-  max-height: clamp(230px, 38vh, 360px);
+  max-height: clamp(220px, 35vh, 330px);
   height: auto;
   aspect-ratio: 16 / 9;
   margin: 0 auto;
@@ -223,7 +223,7 @@ hero:
 
 .VPHero {
   margin-top: 0 !important;
-  padding-top: 20px !important;
+  padding-top: 14px !important;
   padding-bottom: 24px !important;
   text-align: center;
 }
@@ -246,11 +246,19 @@ hero:
 }
 
 .VPHero .name {
-  font-size: clamp(2.35rem, 8.2vw, 5.5rem) !important;
-  line-height: 1.02 !important;
-  font-weight: 800 !important;
+  font-size: clamp(2.5rem, 9.6vw, 6.8rem) !important;
+  line-height: 1.0 !important;
+  font-weight: 900 !important;
   letter-spacing: -0.02em !important;
   max-width: none !important;
+}
+
+.VPHero .name .hero-reg {
+  font-size: 0.22em;
+  font-weight: 600;
+  vertical-align: super;
+  margin-left: 0.04em;
+  opacity: 0.85;
 }
 
 .VPHero .text {
@@ -286,7 +294,7 @@ hero:
 }
 
 .VPHero .actions {
-  padding-top: 22px !important;
+  padding-top: 16px !important;
 }
 
 .VPHero .action .VPButton {
