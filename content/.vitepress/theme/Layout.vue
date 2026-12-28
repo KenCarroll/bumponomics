@@ -145,7 +145,7 @@ function hasActiveChild(items) {
     <template #nav-bar-content-after>
       <UserAuthButton @open-bookmarks="openRightDrawer('bookmarks')" />
     </template>
-    <template #home-hero-before>
+    <template #home-hero-after>
       <div class="home-top-bumpscape-band">
         <figure class="home-top-bumpscape">
           <img
@@ -453,11 +453,11 @@ function hasActiveChild(items) {
   margin-top: 14px;
   font-size: 12.5px;
   font-weight: 500;
-  color: var(--vp-c-text-3);
+  color: #d8e7ff;
 }
 
 .hero-edition-dot {
-  opacity: 0.6;
+  opacity: 0.7;
 }
 
 .hero-edition-info {
@@ -468,13 +468,13 @@ function hasActiveChild(items) {
   height: 24px;
   margin-left: 1px;
   border-radius: 50%;
-  color: var(--vp-c-text-3);
+  color: #e6f0ff;
   transition: color 0.15s, background-color 0.15s;
 }
 
 .hero-edition-info:hover {
-  color: var(--vp-c-brand-1);
-  background: var(--vp-c-brand-soft);
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.16);
 }
 
 .custom-hamburger {

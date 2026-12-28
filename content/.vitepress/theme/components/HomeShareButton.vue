@@ -133,9 +133,9 @@ onUnmounted(() => {
   min-height: 28px;
   padding: 0 11px;
   border-radius: 999px;
-  border: 1px solid var(--vp-c-divider);
-  background: var(--vp-c-bg-soft);
-  color: var(--vp-c-text-1);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
   font-size: 12.5px;
   font-weight: 600;
   cursor: pointer;
@@ -144,13 +144,13 @@ onUnmounted(() => {
 
 .home-share-btn:hover,
 .home-share-btn.is-open {
-  background: var(--vp-c-brand-soft);
-  border-color: color-mix(in srgb, var(--vp-c-brand-1) 40%, transparent);
-  color: var(--vp-c-brand-1);
+  background: rgba(255, 255, 255, 0.22);
+  border-color: rgba(255, 255, 255, 0.65);
+  color: #ffffff;
 }
 
 .home-share-btn:focus-visible {
-  outline: 2px solid var(--vp-c-brand-1);
+  outline: 2px solid #ffffff;
   outline-offset: 2px;
 }
 

@@ -8,10 +8,36 @@
   --bumps-type-lead: 1.0625rem;  /* 17px */
   --bumps-type-h3: 1.125rem;     /* 18px */
   --bumps-type-h2: clamp(1.55rem, 2.8vw, 2.05rem);
-  /* WCAG AA contrast parity (>= 4.5:1 on light backgrounds) */
-  --vp-button-brand-bg: #3b55b5;
-  --vp-button-brand-hover-bg: #30479e;
+  /* Royal Sapphire book-cover palette & WCAG AA contrast parity (>= 4.5:1) */
+  --bumps-sapphire-top: #1754b8;
+  --bumps-sapphire-bottom: #103c8a;
+  --bumps-gold-trim: #deb458;
+  --bumps-ivory: #faf7f0;
+  --bumps-in-oklab: ;
+  --vp-c-brand-1: #1754b8;
+  --vp-c-brand-2: #103c8a;
+  --vp-c-brand-3: #144aa3;
+  --vp-c-brand-soft: rgba(23, 84, 184, 0.1);
+  --vp-button-brand-bg: #1754b8;
+  --vp-button-brand-hover-bg: #103c8a;
   --vp-c-text-3: #595962;
+}
+
+@supports (background: linear-gradient(in oklab, white, black)) {
+  :root {
+    --bumps-in-oklab: in oklab;
+  }
+}
+
+.dark {
+  --bumps-sapphire-top: #134499;
+  --bumps-sapphire-bottom: #0b2961;
+  --vp-c-brand-1: #74adff;
+  --vp-c-brand-2: #9bc4ff;
+  --vp-c-brand-3: #1754b8;
+  --vp-c-brand-soft: rgba(116, 173, 255, 0.14);
+  --vp-button-brand-bg: #1754b8;
+  --vp-button-brand-hover-bg: #1f62cf;
 }
 
 html,

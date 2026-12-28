@@ -9,7 +9,7 @@ layout: home
 hero:
   name: 'BUMPONOMICS<sup class="hero-reg">®</sup>'
   text: "An Economy That Works for Life."
-  tagline: "A practical guide to evolving your own progress engine — for yourself, your business, or your nation. When you hit bumps, think BUMPONOMICS."
+  tagline: 'A practical guide to evolving your own progress engine — for yourself, your business, or your nation. <strong class="hero-punch">When you hit bumps, think BUMPONOMICS.</strong>'
   actions:
     - theme: brand
       text: Read the Book →
@@ -148,6 +148,8 @@ hero:
 </section>
 
 <div class="home-bottom-cta">
+  <p class="home-bottom-kicker">READY TO BEGIN?</p>
+  <p class="home-bottom-line">When you hit bumps, think BUMPONOMICS.</p>
   <a class="home-enter-btn" href="/introduction">Start Reading →</a>
   <p class="home-enter-sub">or <a href="/contents">browse the Table of Contents</a></p>
 </div>
@@ -159,73 +161,26 @@ hero:
   --bumps-home-max: 1080px;
 }
 
-.home-top-bumpscape-band {
-  width: 100%;
-  padding: calc(var(--vp-nav-height) + var(--vp-layout-top-height, 0px) + 16px) 24px 0;
-  box-sizing: border-box;
+/* Royal Sapphire Editorial Hero Band (matching official book cover) */
+.VPHero {
+  margin-top: 0 !important;
+  padding: 28px 24px 24px !important;
+  text-align: center;
+  background: linear-gradient(180deg var(--bumps-in-oklab), var(--bumps-sapphire-top) 0%, var(--bumps-sapphire-bottom) 100%);
+  border-bottom: 3px solid var(--bumps-gold-trim);
+  color: #ffffff;
 }
 
 @media (min-width: 640px) {
-  .home-top-bumpscape-band {
-    padding-inline: 48px;
+  .VPHero {
+    padding: 36px 48px 28px !important;
   }
 }
 
 @media (min-width: 960px) {
-  .home-top-bumpscape-band {
-    padding-inline: 64px;
+  .VPHero {
+    padding: 38px 64px 28px !important;
   }
-}
-
-.home-top-bumpscape {
-  width: 100%;
-  max-width: var(--bumps-home-max);
-  margin: 0 auto;
-  padding: 0;
-  border: none;
-  background: transparent;
-  box-sizing: border-box;
-}
-
-.home-top-bumpscape img {
-  display: block;
-  width: auto;
-  max-width: 100%;
-  max-height: clamp(220px, 35vh, 330px);
-  height: auto;
-  aspect-ratio: 16 / 9;
-  margin: 0 auto;
-  border-radius: 4px;
-}
-
-@media (max-width: 639px) {
-  .home-top-bumpscape img {
-    width: 100%;
-    max-height: none;
-  }
-}
-
-.dark .home-top-bumpscape img {
-  filter: brightness(0.94);
-  border-radius: 8px;
-}
-
-.home-top-bumpscape figcaption {
-  padding: 0.75rem 0.5rem 0;
-  font-family: var(--bumps-font-display);
-  font-style: italic;
-  font-size: clamp(1.02rem, 1.65vw, 1.2rem);
-  font-weight: 500;
-  line-height: 1.45;
-  color: var(--vp-c-text-1);
-  text-align: center;
-}
-
-.VPHero {
-  margin-top: 0 !important;
-  padding-top: 14px !important;
-  padding-bottom: 24px !important;
-  text-align: center;
 }
 
 .VPHero .container {
@@ -246,11 +201,14 @@ hero:
 }
 
 .VPHero .name {
-  font-size: clamp(2.55rem, 10.8vw, 7.6rem) !important;
-  line-height: 1.0 !important;
+  font-size: clamp(2.45rem, 9.6vw, 6.2rem) !important;
+  line-height: 0.98 !important;
   font-weight: 900 !important;
   letter-spacing: -0.02em !important;
   max-width: none !important;
+  color: #ffffff !important;
+  background: none !important;
+  -webkit-text-fill-color: #ffffff !important;
 }
 
 .VPHero .name .hero-reg {
@@ -260,49 +218,148 @@ hero:
   position: relative;
   top: 0.28em;
   margin-left: 0.05em;
-  opacity: 0.8;
+  color: rgba(255, 255, 255, 0.85);
+  -webkit-text-fill-color: rgba(255, 255, 255, 0.85);
 }
 
 .VPHero .text {
-  font-size: clamp(1.45rem, 3vw, 2.35rem) !important;
+  font-size: clamp(1.32rem, 2.7vw, 2.05rem) !important;
   line-height: 1.18 !important;
   font-weight: 600 !important;
-  margin-top: 0.25rem !important;
+  margin-top: 0.35rem !important;
+  color: #eff5ff !important;
 }
 
 .VPHero .tagline {
-  font-size: var(--bumps-type-lead) !important;
-  line-height: 1.6 !important;
-  max-width: 660px !important;
+  font-size: clamp(0.98rem, 1.4vw, 1.08rem) !important;
+  line-height: 1.55 !important;
+  max-width: 720px !important;
+  padding-top: 0.65rem !important;
+  color: #d8e7ff !important;
+}
+
+.VPHero .tagline .hero-punch {
+  color: #ffffff;
+  font-weight: 700;
 }
 
 .VPHero .actions {
   justify-content: center;
+  padding-top: 16px !important;
+}
+
+.VPHero .action .VPButton.brand {
+  padding: 0 28px !important;
+  line-height: 44px !important;
+  font-size: var(--bumps-type-base) !important;
+  font-weight: 700 !important;
+  background-color: #ffffff !important;
+  border-color: #ffffff !important;
+  color: #103c8a !important;
+  box-shadow: 0 6px 20px rgba(7, 25, 64, 0.28);
+}
+
+.VPHero .action .VPButton.brand:hover {
+  background-color: #f0f6ff !important;
+  border-color: #f0f6ff !important;
+  color: #0b2d6b !important;
 }
 
 .hero-edition-bar {
   justify-content: center !important;
 }
 
-.hero-inline-link {
-  color: var(--vp-c-brand-1);
+/* Warm Ivory Full-Width BUMPSCAPE Showcase Stage */
+.home-top-bumpscape-band {
+  width: 100%;
+  background: var(--bumps-ivory);
+  border-bottom: 1px solid color-mix(in oklab, var(--bumps-sapphire-top) 14%, var(--vp-c-divider));
+  padding: 20px 24px 26px;
+  box-sizing: border-box;
+  isolation: isolate;
+}
+
+@media (min-width: 640px) {
+  .home-top-bumpscape-band {
+    padding: 22px 48px 28px;
+  }
+}
+
+@media (min-width: 960px) {
+  .home-top-bumpscape-band {
+    padding: 22px 64px 30px;
+  }
+}
+
+.home-top-bumpscape {
+  width: 100%;
+  max-width: var(--bumps-home-max);
+  margin: 0 auto;
+  padding: 0;
+  border: none;
+  background: transparent;
+  box-sizing: border-box;
+}
+
+.home-top-bumpscape img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: clamp(230px, 37vh, 360px);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
+  mix-blend-mode: multiply;
+}
+
+@media (max-width: 639px) {
+  .home-top-bumpscape img {
+    width: 100%;
+    max-height: none;
+  }
+}
+
+.dark .home-top-bumpscape-band {
+  background: #141923;
+  border-bottom-color: var(--vp-c-divider);
+}
+
+.dark .home-top-bumpscape img {
+  mix-blend-mode: normal;
+  background: #f6f2e8;
+  padding: 6px;
+  border-radius: 12px;
+  filter: brightness(0.95);
+}
+
+.home-top-bumpscape figcaption {
+  padding: 0.7rem 0.5rem 0;
+  font-family: var(--bumps-font-display);
+  font-style: italic;
+  font-size: clamp(1.02rem, 1.65vw, 1.2rem);
   font-weight: 500;
-  text-decoration: none;
-  transition: color 0.2s;
+  line-height: 1.45;
+  color: #202736;
+  text-align: center;
 }
 
-.hero-inline-link:hover {
-  color: var(--vp-c-brand-2);
+.dark .home-top-bumpscape figcaption {
+  color: var(--vp-c-text-1);
 }
 
-.VPHero .actions {
-  padding-top: 16px !important;
-}
-
-.VPHero .action .VPButton {
-  padding: 0 24px !important;
-  line-height: 44px !important;
-  font-size: var(--bumps-type-base) !important;
+@media (forced-colors: active) {
+  .VPHero,
+  .home-bottom-cta {
+    background: Canvas !important;
+    color: CanvasText !important;
+    border-bottom: 2px solid CanvasText;
+  }
+  .VPHero .name,
+  .VPHero .text,
+  .VPHero .tagline {
+    color: CanvasText !important;
+    -webkit-text-fill-color: CanvasText !important;
+  }
 }
 
 .VPHome .vp-doc {
@@ -692,8 +749,30 @@ hero:
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: 0.75rem;
+  gap: 0.65rem;
   margin-block: 2.75rem 0.5rem;
+  padding: 2.25rem 1.75rem;
+  border-radius: 16px;
+  border-top: 4px solid var(--bumps-gold-trim);
+  background: linear-gradient(180deg var(--bumps-in-oklab), var(--bumps-sapphire-top) 0%, var(--bumps-sapphire-bottom) 100%);
+  color: #ffffff;
+}
+
+.home-bottom-kicker {
+  margin: 0 !important;
+  font-size: var(--bumps-type-xs);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #d8e7ff;
+}
+
+.home-bottom-line {
+  margin: 0 0 0.5rem !important;
+  font-family: var(--bumps-font-display);
+  font-size: clamp(1.3rem, 2.6vw, 1.75rem);
+  font-weight: 600;
+  line-height: 1.25;
+  color: #ffffff;
 }
 
 .home-enter-btn {
@@ -704,33 +783,35 @@ hero:
   padding: 0 32px;
   border-radius: 23px;
   font-size: var(--bumps-type-base);
-  font-weight: 600;
+  font-weight: 700;
   text-decoration: none !important;
-  background: var(--vp-button-brand-bg);
-  color: var(--vp-button-brand-text) !important;
-  border: 1px solid var(--vp-button-brand-border);
+  background: #ffffff;
+  color: #103c8a !important;
+  border: 1px solid #ffffff;
+  box-shadow: 0 6px 20px rgba(7, 25, 64, 0.25);
   transition: color 0.2s, background-color 0.2s, border-color 0.2s;
 }
 
 .home-enter-btn:hover {
-  background: var(--vp-button-brand-hover-bg);
-  color: var(--vp-button-brand-hover-text) !important;
+  background: #f0f6ff;
+  color: #0b2d6b !important;
 }
 
 .home-enter-sub {
-  margin: 0;
+  margin: 0.25rem 0 0 !important;
   font-size: var(--bumps-type-sm);
-  color: var(--vp-c-text-2);
+  color: #d8e7ff;
 }
 
 .home-enter-sub a {
-  color: var(--vp-c-brand-1);
-  font-weight: 500;
-  text-decoration: none;
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .home-enter-sub a:hover {
-  text-decoration: underline;
+  color: #f0f6ff;
 }
 
 @media (max-width: 639px) {
@@ -784,14 +865,16 @@ hero:
 
 @media (max-width: 639px) {
   .home-top-bumpscape-band {
-    padding-top: calc(var(--vp-nav-height) + var(--vp-layout-top-height, 0px) + 12px);
-    padding-inline: 24px;
+    padding: 16px 20px 22px;
   }
   .home-top-bumpscape figcaption {
     font-size: 0.96rem;
   }
   .VPHero {
-    padding-top: 14px !important;
+    padding: 24px 20px 22px !important;
+  }
+  .home-bottom-cta {
+    padding: 1.75rem 1.25rem;
   }
 }
 </style>
