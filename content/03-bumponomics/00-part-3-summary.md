@@ -46,7 +46,7 @@ The road was deeply bumpy, and the only way through was breaking one huge, messy
 
 ## How Part IV Maps to Part III's Strategy Framework
 
-Every branch of Part IV directly operationalises one of Part III's **5W+H** strategic choices (**Why, Who, Where, When, What, How**) — turning the design brief into a working progress engine:
+Every branch of Part IV directly operationalises one of Part III's **5W+H** strategic choices (**Why, Who, Where, When, What, How**) — so tackling any live collection of **BUMPS®** problems feels like a normal, grounded strategy conversation rather than a specialist ritual (see the 1-page **[Playbook](/playbook)** for the quick-reference map):
 
 | Part III (`5W+H`) | Strategic Choice (`3.3`) | Operationalised in Part IV (`BUMPONOMICS®`) |
 | :--- | :--- | :--- |

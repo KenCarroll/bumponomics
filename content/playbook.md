@@ -7,7 +7,16 @@ title: "The BUMPONOMICS® Playbook on One Page"
 
 # <BumpsIcon name="playbook" :size="28" /> The BUMPONOMICS® Playbook on One Page
 
-Everything in **BUMPONOMICS®** — usable in a household, a boardroom, a council chamber, or a cross-border coalition, with zero software required — distils into one continuous four-step cycle grounded in `Progress(±) = f(Places, Participants, Problems)` and ordered from highest to lowest consequence by the **[Decision-Making Ladder of Consequences](/03-bumponomics/37-decision-making)** (*Compass → Place → Participants → Problems → Posture → Action*).
+Everything in **BUMPONOMICS®** — usable in a household, a boardroom, a council chamber, or a cross-border coalition, with zero software required — works like a normal, grounded **strategy conversation**. Walk through any live collection of problems using the six everyday **5W+H** questions (**Why, Who, Where, When, What, How**), and each question maps straight onto the **BUMPS®** tool built to answer it, ordered from highest to lowest consequence by the **[Decision-Making Ladder of Consequences](/03-bumponomics/37-decision-making)** (*Compass → Place → Participants → Problems → Posture → Action*).
+
+| Strategy Question | Plain-English Prompt | BUMPS® Tool That Answers It |
+| :--- | :--- | :--- |
+| **Why?** | Why does this matter, and what direction are we steering towards? | **Compass** (*Direction, Anti-Direction, Boundaries*), **4Ds**, **+GIVE** |
+| **Who?** | Who is affected, who holds power, and how do we organise? | **States-of-Beings**, **DEBASE**, **WHO'S R-ARSED**, **Swarms** |
+| **Where?** | Where is this unfolding, and what is the real boundary? | **Spaces**, **Situations**, **Parts**, **BUMPSCAPES™** |
+| **When?** | How urgent is it, what layers piled up, and when do we stop? | **Problem Dynamics** (tipping points), **Bumpstrata™**, *Negligible Gains* |
+| **What?** | What are the corroborated problems versus noise, and what is the cost? | **Proof-of-Problem**, **Problem Complexity**, **TRADE-OFFS** |
+| **How?** | How do we test moves, audit real results, and adapt? | **SPARRING**, **OOSAWID**, **Decision-Making Ladder** |
 
 ---
 
