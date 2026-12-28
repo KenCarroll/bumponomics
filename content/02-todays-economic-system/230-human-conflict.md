@@ -36,6 +36,18 @@ Any viable strategy has to work with how human conflict actually unfolds. Preten
 
 ---
 
+## Competition, Contest, and Conflict
+
+Before labelling every clash a failure, strategy has to tell three very different real-world situations apart. Treating all three with the same playbook wastes energy and escalates friction that never needed to turn hostile.
+
+* **Competition:** Participants operate under shared rules where each side pushes the other to improve. Healthy competition sharpens craft, lowers waste, and leaves the wider field stronger.
+* **Contest:** Parties face off over bounded stakes with a clear finish line, such as a tender, an election, or a sports match. Someone wins the round, yet the rules and relationships survive to play again.
+* **Conflict:** The rules break down, stakes feel existential, and one side's gain demands the other's loss. Left unchecked, destructive conflict drains time, trust, and material wealth on all sides.
+
+Strategy responds differently to each form. You protect fair rules in competition, keep boundaries clear in a contest, and work to de-escalate and transform destructive conflict before it locks in.
+
+---
+
 ## From Everyday Triggers to Intractable Escalation
 
 Everyone knows the moment when a sharp tone, a perceived slight, or a flash of past unfairness hits a raw nerve before calm thought can catch up. Neuroscientist **Joseph LeDoux** (*The Emotional Brain*, 1996) mapped how threat signals race along a fast *"low road"* straight to the amygdala milliseconds ahead of conscious evaluation, a reflex **Daniel Goleman** (1995) popularised as the *"amygdala hijack"*.

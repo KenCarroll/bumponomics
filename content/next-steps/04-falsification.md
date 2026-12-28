@@ -7,9 +7,11 @@ title: "Appendix A — Falsifying BUMPONOMICS®"
 
 # <BumpsIcon name="review" :size="28" /> Appendix A — Falsifying BUMPONOMICS®
 
+**"We're all wrong… eventually."**
+
 Throughout this book, we have held economic theories, corporate programmes, and public policies to one strict standard drawn from philosopher of science **Karl Popper** (*The Logic of Scientific Discovery*, 1959): **any serious claim must state upfront what observable evidence would prove it wrong.**
 
-**BUMPONOMICS®** and **BUMPS®** thinking claim no exemption from that rule. If a framework calls itself a self-correcting economic theory, it must be willing to turn **Proof-of-Problem** and **SPARRING** directly onto itself.
+**BUMPONOMICS®** and **BUMPS®** thinking claim no exemption from that rule. Every model meets a boundary where reality outgrows it. If a framework calls itself a self-correcting economic theory, it must be willing to turn **Proof-of-Problem** and **SPARRING** directly onto itself.
 
 ---
 

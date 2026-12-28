@@ -39,6 +39,8 @@ Every day, real problems are what push people to act, give organisations their r
 
 Modern societies pour trillions into chasing individual crises one by one (housing shortages, overstretched health services, workplace burnout, public debt, ecological decline) while barely stopping to ask how we see, organise around, and transform problems in the first place.
 
+Notice a striking contrast. Militaries worldwide are among the few institutions that deliberately train ordinary people to handle unfolding real-world situations. They teach personnel to distinguish competition, contest, and conflict, and to adapt fast when plans break on contact through doctrines like **mission command** and strategist **John Boyd's** *OODA loop* (Observe, Orient, Decide, Act). Civilian economies, by contrast, spend trillions on specialist technical skills and almost nothing on shared, portable problem-solving craft.
+
 For me, choosing that third path meant stepping back from chasing one single issue. It meant focusing on **"problem-solving problem solving"**, moving past conventional *"problem-solving"* towards **embedding problem-transformation** as the common engine across every domain and direction.
 
 That does not reduce human life to fixing pain. Art, curiosity, play, and joyful creation thrive best when recurring, preventable breakdowns stop eating all our time and energy.

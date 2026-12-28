@@ -58,6 +58,8 @@ Three deliberate choices sit inside that line:
    * <BumpsIcon name="problem" :size="16" /> **Problems:** Real progress happens through how those participants transform the live problems in front of them, trading severe, irreversible breakdowns for **better, more manageable problems** (`Chapters 4.4.1–4.4.6`).
 3. **The interaction function `f(...)`:** Places, Participants, and Problems never sit frozen on a shelf. They interact continuously (`Chapters 4.5.1–4.5.2`) to widen living viability or compound harm, before **`Chapter 4.6`** turns the whole model visual.
 
+That sign turns **GIVE** (*Gross Increased Variety of Environment*) from an acronym into one plain test anyone can ask at a kitchen table or in a boardroom: **"What does this GIVE?"** Does a move expand real living options and variety (`+`), or narrow them (`-`)?
+
 Pull any one of those three legs out and the whole stool tips over.
 
 Drop **Places**, and national averages wipe out local constraints and lived reality. Drop **Participants**, and technocratic plans crush human agency and hide power dynamics. Drop **Problems**, and organisations keep churning out products, vanity metrics, and endless growth long after real needs moved on.

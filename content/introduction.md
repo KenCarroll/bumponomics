@@ -21,6 +21,8 @@ prev:
 
 This is economics built for real life, written for anyone who wants a practical edge in rapidly changing conditions. It is for **individuals, parents, leaders, business owners, politicians, and economists**, evolving in the open through honest critique and real-world testing.
 
+Let us get one thing straight early. This book is not here to lecture you about improving your awareness of "capital-T Reality". Every person already lives inside their own lived version of reality, with their own pressures, blind spots, and stakes. The goal here is simpler: to equip you with practical means to do better inside your own reality by extracting simple rules that hold up across many cases.
+
 The more people who adopt it, the stronger it becomes. Yet its philosophy is simple: **micro actions lead to macro movements.** It does not wait for mass adoption, new treaties, or permission from governments or markets before making a real difference. You can pick it up today and run your own scalable progress engine at whichever scale matters most to you, from your household to your organisation or wider community.
 
 Everything in these pages is open, testable, and built to work with zero software, or collaboratively at scale on the [BUMPS® Platform](https://www.bumps.app). As the book unfolds, you will meet a compact set of shared terms and visual maps introduced one at a time, only when a real obstacle demands them.

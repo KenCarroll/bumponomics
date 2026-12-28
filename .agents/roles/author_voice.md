@@ -24,6 +24,14 @@ That street-to-boardroom, lab-to-kitchen-table range is why *BUMPONOMICS®* soun
   > *"There is a wide spectrum of human agency, behaviours, and capabilities — from settlers who prefer not to be moved, to curious explorers driven to expand and grow. That variation creates the tensions, opportunities, and problems that drive action. Every macro change in the world is ultimately the sum of countless smaller actions, intentional and unintentional, compounding together. Which leaves one key question: Do we create the future, or do we discover it?"*
 * **The "Remove Money" Test:**
   > *"What would we do if money were not a factor in our decision-making — if the only way to get people to build something together was to convince them intrinsically to leave their partners, kids, and friends to do it? The Wright brothers built a plane, but how many people would build a jumbo jet without monetary incentives? Remove money and see what humans actually choose to build."*
+* **On Partial Truths (The Infinite-Resolution TV Metaphor):**
+  > Seeing reality as an infinite-resolution television screen where every person's perspective is a single pixel — accurate at its own point, yet never the whole picture on its own.
+* **On Solutions vs. Network Flows (The River Dam Metaphor):**
+  > Treating rigid, standalone solutions like dams dropped into a living river: they may solve one local problem for a moment while blocking the wider network flows downstream.
+* **The Everyday Viability Question (GIVE Over GDP):**
+  > *"What does this GIVE?"*
+* **On Fallibilism & Open Falsification:**
+  > *"We're all wrong… eventually."*
 
 Notice the unmistakable rhythm in Ken's own words:
 - Direct, conversational, unpretentious (*"But for sure, they often change us."*).

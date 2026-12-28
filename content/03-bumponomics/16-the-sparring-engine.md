@@ -23,7 +23,7 @@ Picture an ordinary Saturday morning at home: **stripping old carpet off a pine 
 
 You do not write a forty-page strategy deck. You look at the **Situation**, spot the real **Problems** (ripping up carpet, scraping dried glue, fetching tools, keeping the stairs walkable), try an **Action**, check the **Result**, **Review** what worked, and **Iterate until Negligible Gains**. Once the steps are flat enough for new carpet, you stop. You do not waste Sunday afternoon scraping microscopic specks of glue.
 
-Humans already know how to self-correct in real life. Inside big companies and governments, that natural loop breaks down. Policies keep draining budgets long after they fail because careers depend on defending yesterday's plan.
+Humans already know how to self-correct in real life. Inside big companies and governments, that natural loop breaks down. Policies keep draining budgets long after they fail because careers depend on defending yesterday's plan. **"We're all wrong… eventually."** Continuous review and honest self-correction will always beat chasing a flawless permanent plan.
 
 ---
 

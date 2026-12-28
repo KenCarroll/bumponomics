@@ -52,6 +52,14 @@ When analysts draw a box around *"the healthcare system"* or *"the banking syste
 
 ---
 
+## Why Connections Strengthen or Decay
+
+Network diagrams make links look permanent, like ink printed on paper. In living economies, every connection costs finite time, attention, and energy to maintain.
+
+Connections form and thicken only when participants repeatedly experience them as well worth the effort. A reliable supplier, a trusted colleague, or a thriving local market earns repeat investment because both sides feel the payoff. When a link turns one-sided, extractive, or neglected, people pull their energy back and the connection thins until it breaks.
+
+---
+
 ## Why Network Topology Decides Resilience or Collapse
 
 How nodes and relationships are wired together (a network's **topology**) often matters far more than the quality of the isolated parts inside it.

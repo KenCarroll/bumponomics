@@ -43,9 +43,12 @@ Even inside a world driven by problems, ask colleagues *what real problems they 
 Put ten people around the same situation and they will call it a *struggle, obstacle, dilemma, risk, crisis, challenge,* or *opportunity*, while an insulated observer says: ***"I see no problem."*** Corporate speak loves softening *problem* into *"challenge"*, blurring a vital line:
 
 * **A Challenge is optional:** chosen freely for growth; walking away breaks nothing essential.
-* **A Problem is not optional:** hit in reality, carrying real consequences for living **States-of-Beings** if ignored.
+* **A Task is pre-decided:** an instruction to execute, already stripped of diagnosis, perspective, and testing.
+* **A Problem is not optional:** a live **4D** gap hit in reality, carrying real consequences for living **States-of-Beings** if ignored.
 
-Climbing a mountain is a **challenge**. Getting caught in a whiteout with broken gear halfway up is a **problem**. Polite euphemisms cover up bad behaviour because real **problems demand honesty**. The plain test is simple: ***what happens if this is left unaddressed?*** If the answer is real harm or decline, call it a problem.
+Climbing a mountain is a **challenge**. Carrying a crate up a set trail is a **task**. Getting caught in a whiteout with broken gear halfway up is a **problem**.
+
+Handing people tasks detached from the underlying problem turns capable humans into blind cogs. Polite euphemisms do similar damage because real **problems demand honesty**. The plain test is simple: ***what happens if this is left unaddressed?*** If the answer is real harm or decline, call it a problem.
 
 ### Difficulties vs. Messes
 

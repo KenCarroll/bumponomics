@@ -36,7 +36,9 @@ For over three centuries, **domain sciences** (physics, chemistry, biology, medi
 
 Once modern projects required thousands of specialist components to work together without killing anyone, domain science alone ran out of road. Transcontinental phone networks at **Bell Labs** in the 1940s, aerospace programmes, and **NASA's** Apollo missions in the 1960s birthed **systems engineering**: defining interfaces, tolerances, testing protocols, and reliability budgets across whole technical stacks.
 
-Powered by domain sciences and systems engineering, humanity built an astonishing global **technosphere**: continental power grids, container shipping, satellite navigation, global finance, and cloud computing. When physical laws govern the parts and the specification is clear, systems engineering is unbeatable.
+Powered by domain sciences and systems engineering, humanity built an astonishing global **technosphere**: continental power grids, container shipping, satellite navigation, global finance, and cloud computing.
+
+At its core, a **system** is a bounded engine built to convert defined inputs into predictable outputs for a set purpose. That model is unbeatable for reliable machinery and engineered stacks where physical laws govern the parts. It turns rigid and brittle the moment the world shifts outside the box.
 
 ---
 

@@ -19,7 +19,7 @@ exit_tests:
 
 Hand a capable AI agent a vague wish and watch what happens. Within sixty seconds it will write two thousand words, refactor twelve files, invent three new abstractions, and announce with cheerful certainty that everything is solved.
 
-Most of the time, it just created a bigger mess faster.
+Most of the time, it just created a bigger mess faster. The trap is **task versus problem**: handing an AI agent a narrow task detached from the underlying **4D** problem is the fastest way to produce confident, high-speed waste. Grounding the agent in the real problem first keeps execution anchored to **+GIVE**.
 
 Modern AI agents are extraordinary pattern engines. They are also tireless yes-men with zero skin in the game. Because they have no living **State-of-Being** and pay none of the real bills when something breaks, they happily optimise for whatever looks plausible on screen. **BUMPS®** thinking turns that liability into leverage by giving you a calm, disciplined way to direct agents without losing the helm.
 

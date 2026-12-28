@@ -28,7 +28,7 @@ Newer indices like the **Human Development Index**, the **Genuine Progress Indic
 
 ## GIVE: Gross Increased Variety of Environment
 
-**BUMPONOMICS®** puts forward a viability check rooted in living systems: **GIVE** (**Gross Increased Variety of Environment**).
+**BUMPONOMICS®** puts forward a viability check rooted in living systems: **GIVE** (**Gross Increased Variety of Environment**). Instead of asking only *"Did GDP go up?"*, it hands households, enterprises, and policymakers a sharper everyday question: **"What does this GIVE?"**
 
 In any living system (a forest, a town, a regional economy), survival depends on **variety**: the range of healthy options, capabilities, and biological diversity on hand when shocks hit. As cybernetician **W. Ross Ashby** proved in his *Law of Requisite Variety* (1956), a system stays upright in a shifting world only if its internal adaptive variety matches the disturbances thrown at it.
 

@@ -53,6 +53,16 @@ Putting the two lenses side by side shows why well-intentioned institutional ref
 
 ---
 
+## Developing Living Networks in Practice
+
+Developing a healthy network looks nothing like engineering a rigid system from a master blueprint. Instead of commanding parts inside a box, practical network work centres on three ongoing tasks.
+
+You **reduce barriers to healthy growth**, clearing bottlenecks and gatekeeping so useful connections can form on their own. You **protect the network from extractive "viruses"**, spotting and isolating bad-faith gaming or capture before opportunistic actors drain shared trust. And you **reform stagnant networks**, rewiring entrenched hubs when an older web stops serving the people who depend on it.
+
+Even when those three tasks are done well, humility stays essential. The effect of any stimulus introduced into a network depends on the starting conditions of both the stimulus itself and the live network at that exact moment. Because no person, committee, or model ever sees the full live network in real time, outcomes always stay partial and never become fully predictable.
+
+---
+
 ## Where Networks Thinking Hits Its Limit
 
 **Networks thinking** is a massive leap past rigid, command-and-control planning. It explains why small local shifts can trigger rapid societal tipping points, why diversity and distributed paths beat fragile monocultures, and why **cultivating conditions** outperforms writing thicker rulebooks.

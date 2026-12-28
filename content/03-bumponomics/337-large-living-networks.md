@@ -69,9 +69,11 @@ Across the biosphere, from cellular webs to underground forest mycorrhizal netwo
 
 ## Keeping Living Networks Healthy Across Scales
 
+Developing living networks rather than rigid systems means lowering barriers to honest participation while letting stagnant networks reform. Because human time and energy are finite, connections strengthen only when repeatedly experienced as well worth the effort.
+
 Large networks can still rot into echo chambers, cartels, or surveillance traps unless three guardrails hold:
 
-* **Problem-Bound Membership:** Swarms gather around corroborated **4D** breakdowns and dissolve at *negligible gains*, stopping permanent insider cliques from hijacking the network.
+* **Problem-Bound Membership and Immune Defence:** Swarms gather around corroborated **4D** breakdowns and dissolve at *negligible gains*. **Proof-of-Problem** and **DEBASE** protect the network from manipulative "viruses" and insider cliques before they hijack shared attention.
 * **Forgiving Reciprocity With Clean Exit:** Grounded in repeated-game dynamics (Chapter 4.3.5), participants cooperate with forgiving tit-for-tat while keeping exit easy whenever a Space turns coercive.
 * **Human Sovereignty Over Automation:** AI tools can help cluster patterns or scan historical **Bumpstrata™**, yet living humans keep strict sovereignty over **Proof-of-Situation**, values, and final attestations, explored in **[Human Sovereignty in an AI Economy](../04-possible-directions-and-transition/03-human-sovereignty-in-an-ai-economy.md)**.
 

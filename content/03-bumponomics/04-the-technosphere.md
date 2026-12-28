@@ -57,7 +57,7 @@ Piling up dead clutter while stripping away living ecosystems is not real richne
 
 Every static fix carries an expiry date. Today's problems routinely grow out of yesterday's celebrated "solutions." Because thermodynamics never sleeps and conditions never stop moving (leaving stacked strata of old solutions we map in Chapter 4.6.3), yesterday's solutions and engineered systems turn into **tomorrow's liabilities**. They burn continuous **Time, Energy, and Resources** just to stay upright (**Joseph Tainter**, *The Collapse of Complex Societies*, 1988).
 
-Rigid accumulated structures look like progress, yet they act like balls and chains. They force an illusion of certainty onto an uncertain world (**Nassim Nicholas Taleb**, *Antifragile*, 2012). Like wild plants cracking open a concrete car park, living reality pushes relentlessly against artificial walls that block adaptation until the brittle stack gives way.
+Rigid accumulated structures look like progress, yet they act like dams in a river: obstructing the natural flows of living networks while pressure builds behind them. They force an illusion of certainty onto an uncertain world (**Nassim Nicholas Taleb**, *Antifragile*, 2012). Like wild plants cracking open a concrete car park, living reality pushes against artificial walls until the brittle stack gives way.
 
 That exposes a deep truth: **"systems" are human constructs.** Nature runs as **living adaptive networks** (examined in Chapter 4.7.1): dynamic patterns that look stable for a moment while constantly growing and reforming far from equilibrium.
 
