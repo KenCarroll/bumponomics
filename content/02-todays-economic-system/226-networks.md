@@ -52,6 +52,19 @@ When analysts draw a box around *"the healthcare system"* or *"the banking syste
 
 ---
 
+## Rigid Systems Inside Living Networks
+
+Human constructs such as businesses, institutions, and nations do not sit outside these living webs. Each is a smaller network fenced off inside rigid legal, financial, or organisational walls to impose artificial coherence on a slice of a far larger web.
+
+That artificial boundary buys short-term order, yet it constricts the vitality of the networks around it. As the encompassing biological, technological, and human networks keep evolving, their growing stresses and strains press continuously against those fixed walls. Rigid constructs that fail to adapt eventually crack, degrade, or break apart under the weight of the living web they tried to contain.
+
+<figure class="editorial-figure">
+  <img src="/images/systems-inside-networks.jpg" alt="Editorial pen-and-ink illustration showing layered organic Living Networks flowing around and straining against three thick-walled rigid boxes labelled Business, Institution, and Nation, each containing its own internal network of nodes and links, with boundary cracks labelled Stress and Strain." loading="lazy" />
+  <figcaption><strong>Rigid Systems Inside Living Networks:</strong> businesses, institutions, and nations are sub-networks boxed inside artificial walls. As the encompassing networks evolve, mounting stress and strain crack rigid constructs that cannot adapt.</figcaption>
+</figure>
+
+---
+
 ## Why Connections Strengthen or Decay
 
 Network diagrams make links look permanent, like ink printed on paper. In living economies, every connection costs finite time, attention, and energy to maintain.
