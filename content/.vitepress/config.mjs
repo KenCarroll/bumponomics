@@ -280,7 +280,7 @@ export default withPwa(defineConfig({
   lang: 'en-GB',
   cleanUrls: true,
   title: "BUMPONOMICS®",
-  description: "A practical guide to evolving your own progress engine — for yourself, your business, or your nation. Whatever you are facing, you need this.",
+  description: "A practical guide to evolving your own progress engine — for yourself, your business, or your nation. When you hit bumps, think BUMPONOMICS.",
   lastUpdated: true,
   head: [
     ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
@@ -298,13 +298,13 @@ export default withPwa(defineConfig({
     ['meta', { property: 'og:url', content: 'https://www.bumponomics.com/' }],
     ['meta', { property: 'og:site_name', content: 'BUMPONOMICS®' }],
     ['meta', { property: 'og:title', content: 'BUMPONOMICS® — An Economy That Works for Life' }],
-    ['meta', { property: 'og:description', content: 'A practical guide to evolving your own progress engine — for yourself, your business, or your nation. Whatever you are facing, you need this.' }],
+    ['meta', { property: 'og:description', content: 'A practical guide to evolving your own progress engine — for yourself, your business, or your nation. When you hit bumps, think BUMPONOMICS.' }],
     ['meta', { property: 'og:image', content: 'https://www.bumponomics.com/images/homepage-bumpscape.jpg' }],
     ['meta', { property: 'og:image:alt', content: 'BUMPONOMICS® — The Horizon of Possibility: a Living BUMPSCAPE™ connecting everyday personal and business problems to planetary tipping points' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
     ['meta', { name: 'twitter:image', content: 'https://www.bumponomics.com/images/homepage-bumpscape.jpg' }],
     ['meta', { name: 'twitter:title', content: 'BUMPONOMICS® — An Economy That Works for Life' }],
-    ['meta', { name: 'twitter:description', content: 'A practical guide to evolving your own progress engine — for yourself, your business, or your nation. Whatever you are facing, you need this.' }]
+    ['meta', { name: 'twitter:description', content: 'A practical guide to evolving your own progress engine — for yourself, your business, or your nation. When you hit bumps, think BUMPONOMICS.' }]
   ],
   markdown: {
     math: true,
@@ -371,7 +371,7 @@ export default withPwa(defineConfig({
     manifest: {
       name: 'BUMPONOMICS®',
       short_name: 'Bumponomics',
-      description: 'A practical guide to evolving your own progress engine — for yourself, your business, or your nation. Whatever you are facing, you need this.',
+      description: 'A practical guide to evolving your own progress engine — for yourself, your business, or your nation. When you hit bumps, think BUMPONOMICS.',
       theme_color: '#3451b2',
       background_color: '#ffffff',
       display: 'standalone',

@@ -1,7 +1,7 @@
 ---
 id: 3c889597-fdeb-4e10-ae8c-9c1d0f520b50
 title: "BUMPONOMICS® — An Economy That Works for Life"
-description: "A practical guide to evolving your own progress engine — for yourself, your business, or your nation. Whatever you are facing, you need this."
+description: "A practical guide to evolving your own progress engine — for yourself, your business, or your nation. When you hit bumps, think BUMPONOMICS."
 order: 0
 status: active
 layout: home
@@ -9,7 +9,7 @@ layout: home
 hero:
   name: 'BUMPONOMICS<sup class="hero-reg">®</sup>'
   text: "An Economy That Works for Life."
-  tagline: "A practical guide to evolving your own progress engine — for yourself, your business, or your nation. Whatever you are facing, you need this."
+  tagline: "A practical guide to evolving your own progress engine — for yourself, your business, or your nation. When you hit bumps, think BUMPONOMICS."
   actions:
     - theme: brand
       text: Read the Book →
