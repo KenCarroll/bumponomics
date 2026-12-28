@@ -138,7 +138,7 @@ function hasActiveChild(items) {
     </template>
     <template #nav-bar-title-after>
       <span class="navbar-brand-stack">
-        <span class="navbar-brand-main">BUMPONOMICS®</span>
+        <span class="navbar-brand-main" translate="no">BUMPONOMICS®</span>
         <span class="navbar-brand-sub">An Economy That Works for Life.</span>
       </span>
     </template>
@@ -165,7 +165,7 @@ function hasActiveChild(items) {
         <div class="home-cover-action-inner">
           <p class="home-cover-tagline">
             A practical guide to evolving your own progress engine — for yourself, your business, or your nation.
-            <strong class="hero-punch">When you hit bumps, think BUMPONOMICS.</strong>
+            <strong class="hero-punch">When you hit bumps, think <span translate="no" class="notranslate">BUMPONOMICS</span>.</strong>
           </p>
           <div class="home-cover-cta-row">
             <a href="/introduction" class="home-cover-cta-btn">Read the Book →</a>
@@ -215,7 +215,7 @@ function hasActiveChild(items) {
         <a href="/" class="drawer-brand" @click="toggleDrawer">
           <img src="/bumps-logo.svg" alt="" class="drawer-brand-logo" width="28" height="28" />
           <span class="drawer-brand-stack">
-            <span class="drawer-brand-main">BUMPONOMICS®</span>
+            <span class="drawer-brand-main" translate="no">BUMPONOMICS®</span>
             <span class="drawer-brand-sub">An Economy That Works for Life.</span>
           </span>
         </a>

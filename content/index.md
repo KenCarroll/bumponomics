@@ -7,7 +7,7 @@ status: active
 layout: home
 
 hero:
-  name: 'BUMPONOMICS<sup class="hero-reg">®</sup>'
+  name: '<span translate="no" class="notranslate">BUMPONOMICS<sup class="hero-reg">®</sup></span>'
   text: "An Economy That Works for Life."
 ---
 
@@ -144,7 +144,7 @@ hero:
 
 <div class="home-bottom-cta">
   <p class="home-bottom-kicker">READY TO BEGIN?</p>
-  <p class="home-bottom-line">When you hit bumps, think BUMPONOMICS.</p>
+  <p class="home-bottom-line">When you hit bumps, think <span translate="no" class="notranslate">BUMPONOMICS</span>.</p>
   <a class="home-enter-btn" href="/introduction">Start Reading →</a>
   <p class="home-enter-sub">or <a href="/contents">browse the Table of Contents</a></p>
 </div>

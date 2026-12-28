@@ -5,6 +5,7 @@ import path from 'path'
 import { fileURLToPath } from 'url'
 import { dirname } from 'path'
 import { bumpsRefAutoLinker } from './refAutoLinker.mjs'
+import { bumpsNoTranslate } from './plugins/bumpsNoTranslate.mjs'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = dirname(__filename)
@@ -319,6 +320,7 @@ export default withPwa(defineConfig({
         return defaultFence ? defaultFence(tokens, idx, options, env, self) : self.renderToken(tokens, idx, options)
       }
       bumpsRefAutoLinker(md, path.resolve(__dirname, '../'))
+      bumpsNoTranslate(md)
     }
   },
   themeConfig: {
@@ -344,8 +346,8 @@ export default withPwa(defineConfig({
       next: 'Next Concept'
     },
     footer: {
-      message: '<span class="bumps-footer-links"><a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer" title="Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License" class="bumps-cc-badge">CC BY-NC-ND 4.0</a><a href="/about">About</a><a href="https://www.bumpconductor.com" target="_blank" rel="noopener noreferrer">Bumpconductor B.V.</a><a href="https://www.bumps.app" target="_blank" rel="noopener noreferrer">BUMPS® Platform</a><a href="/connect">Contact</a><a href="https://www.bumps.app/terms" target="_blank" rel="noopener noreferrer">Terms</a><a href="https://www.bumps.app/privacy" target="_blank" rel="noopener noreferrer">Privacy</a></span>',
-      copyright: '© 2026 Bumpconductor B.V. All rights reserved. BUMPS® is a registered trade mark of Bumpconductor B.V. in the EU, UK, and Benelux. BUMPONOMICS® is a registered trade mark of Bumpconductor B.V. in the EU and UK. BUMPS Big Unsolved Meaningful Problems worth Solving™, Big UnTransformed Meaningful Problematic Situations™, BUMPSKILLS™, BUMPSCAPES™, and Bumpstrata™ are trade marks of Bumpconductor B.V. Created by Ken Carroll.'
+      message: '<span class="bumps-footer-links"><a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer" title="Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License" class="bumps-cc-badge" translate="no">CC BY-NC-ND 4.0</a><a href="/about">About</a><a href="https://www.bumpconductor.com" target="_blank" rel="noopener noreferrer" translate="no" class="notranslate">Bumpconductor B.V.</a><a href="https://www.bumps.app" target="_blank" rel="noopener noreferrer"><span translate="no" class="notranslate">BUMPS®</span> Platform</a><a href="/connect">Contact</a><a href="https://www.bumps.app/terms" target="_blank" rel="noopener noreferrer">Terms</a><a href="https://www.bumps.app/privacy" target="_blank" rel="noopener noreferrer">Privacy</a></span>',
+      copyright: '© 2026 <span translate="no" class="notranslate">Bumpconductor B.V.</span> All rights reserved. <span translate="no" class="notranslate">BUMPS®</span> is a registered trade mark of <span translate="no" class="notranslate">Bumpconductor B.V.</span> in the EU, UK, and Benelux. <span translate="no" class="notranslate">BUMPONOMICS®</span> is a registered trade mark of <span translate="no" class="notranslate">Bumpconductor B.V.</span> in the EU and UK. <span translate="no" class="notranslate">BUMPS</span> Big Unsolved Meaningful Problems worth Solving™, Big UnTransformed Meaningful Problematic Situations™, <span translate="no" class="notranslate">BUMPSKILLS™</span>, <span translate="no" class="notranslate">BUMPSCAPES™</span>, and <span translate="no" class="notranslate">Bumpstrata™</span> are trade marks of <span translate="no" class="notranslate">Bumpconductor B.V.</span> Created by <span translate="no" class="notranslate">Ken Carroll</span>.'
     },
     nav: [
       { text: 'Home', link: '/' },
