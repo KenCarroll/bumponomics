@@ -48,8 +48,8 @@ We do not "manage" problems like shameful mistakes. We **spar** with them, espec
 6. <BumpsIcon name="ing" :size="17" /> **ING (Iterate until Negligible Gains):** Repeat until the delta between expected and actual outcomes is negligible ("good enough"), or extra effort stops producing meaningful gain, freeing energy for the next consequential problem.
 
 <figure class="editorial-figure">
-  <img src="/images/sparring-engine-spiral.jpg" alt="Editorial diagram titled The SPARRING Adaptive Engine showing a clockwise loop of six pale-blue boxes: S Situations, P Problems, A Actions, R Results, R Review, and ING Iterate, with a curved exit arrow branching out to Stop at Negligible Gains." loading="lazy" />
-  <figcaption><strong>The SPARRING Adaptive Engine:</strong> continuous real-world adaptation, iterating until <em>Negligible Gains</em> releases finite human energy for the next consequential problem.</figcaption>
+  <img src="/images/sparring-engine-spiral.jpg" alt="Three-stage editorial illustration titled The SPARRING Engine: How SPARRING Transforms a Bump, showing a person at Actual Outcome (OOSAWID) working through a massive multi-dimensional Bump obstacle standing between them and Expected Outcome across Large Delta, Smaller Delta, and Negligible Delta ('Good Enough'), stopping at Negligible Gains to free energy for the next bump." loading="lazy" />
+  <figcaption><strong>How SPARRING Transforms a Bump:</strong> successive iterations work down the obstacle sitting between actual reality (<em>OOSAWID</em>) and expected outcomes, closing the delta until <em>Negligible Gains</em> frees finite human energy for the next consequential bump.</figcaption>
 </figure>
 
 ### You Have Already Been SPARRING
