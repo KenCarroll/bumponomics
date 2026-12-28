@@ -9,6 +9,11 @@ title: "The BUMPONOMICS® Playbook on One Page"
 
 Everything in **BUMPONOMICS®** — usable in a household, a business, a council, or a nation with zero software required — runs on one simple two-part flow: **`BUMPS®` sets the living context (the five W's)**, and **`SPARRING` is the self-correcting engine (the How)** you run inside it.
 
+<figure class="editorial-figure">
+  <img src="/images/bumponomics-playbook-map.jpg" alt="Four-layer panoramic hand-drawn editorial illustration of the BUMPONOMICS Framework in Action: Sky and Horizon with Anti-Direction and Boundaries, Compass, HI over SI Large Living Networks, and +GIVE Horizon; Living BUMPSCAPE with Scope, DEBASE 360-degree views and States-of-Beings, 4Ds ascending the mountain, Problem Complexity, WHO'S R-ARSED Swarms, and Proof-of-Problem and Parts; left-to-right SPARRING trail with R-ARSED, TRADE-OFFS, OOSAWID, +GIVE Test, and Decision-Making Ladder; and Bumpstrata and Problem Dynamics geological cutaway underneath." />
+  <figcaption>The BUMPONOMICS® Framework in Action: every core lens, participant dynamic, SPARRING step, and Bumpstrata™ time layer working together across one living BUMPSCAPE™.</figcaption>
+</figure>
+
 ---
 
 ## 1. Set the Living Context (`BUMPS®` — The Five W's)
