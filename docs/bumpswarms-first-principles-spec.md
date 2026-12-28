@@ -1,0 +1,71 @@
+# BUMPSWARMS™ — First-Principles Complexity & Agent-Based Simulation Specification
+
+> **Status:** Living Research Deliverable (Deliverable 2 — separated from Deliverable 1 book chapter `content/03-bumponomics/15b-bumpswarms.md`)  
+> **Owner:** Ken Carroll / Bumpconductor B.V.  
+> **Created:** 2026-12-28
+
+---
+
+## 0. Purpose & Deliverable Boundary
+
+This document captures the first-principles theoretical derivation and formal specification for **Deliverable 2: the BUMPSWARMS™ Agent-Based Research Model**.
+
+* **Deliverable 1 (Book — Live):** `4.6.4 Problem Swarms` (`content/03-bumponomics/15b-bumpswarms.md`) teaches the core insight to general readers — how organisations grow gradually as problems fragment into `BUMPS` and `LUMPS`, and where participants move once a bump loses its energy.
+* **Deliverable 2 (This Specification — Research Lab):** Derives **BUMPSWARMS™** from pure first principles (environment physics → living actors → emergent problems → coordination & fragmentation → `+GIVE` dynamics) before coding a genuine, unscripted agent-based simulation.
+
+---
+
+## 1. The Postage-Stamp Environment ($n \times n$ Pixels)
+
+Start with the simplest possible bounded world: a postage-stamp-sized grid of $n \times n$ pixels ($N = n^2$ discrete cells).
+
+Before any living actors exist, the complexity of this environment is defined by **four irreducible dimensions**:
+
+1. **Resolution / Parts ($N = n^2$):** The number of distinct cells (places/parts) in the environment.
+2. **States per Pixel ($S$):** The number of distinct states each pixel can hold (e.g., $S = 2$ for binary on/off, or richer states representing terrain, resources, temperature, or energy).
+   * Together, $N$ and $S$ define the raw **State Space / Ashby Variety**:
+     $$V = S^{n^2}$$
+   * Even a tiny $10 \times 10$ binary stamp has $2^{100} \approx 1.26 \times 10^{30}$ possible configurations.
+3. **Coupling / Interdependence ($K$):** How strongly changing one pixel alters neighbouring or distant pixels (analogous to **Stuart Kauffman's $NK$ fitness landscapes**).
+   * At $K = 0$, every pixel is an independent switch (high variety, *complicated* rather than *complex*).
+   * At $K > 0$, local changes trigger ripple effects, cascades, and emergent structure.
+4. **Dynamics Over Time ($T$):** Whether pixel states are frozen, evolve under autonomous physical rules, or react when interacted with.
+
+### Functional Complexity vs. Uniformity and Noise
+* **All-white (Uniformity):** Zero variety — static, predictable, lifeless.
+* **Random TV Static (Maximum Entropy):** Uncoupled noise — unnavigable chaos.
+* **Living / Functional Complexity:** Sits in the structured middle — **patterns that persist long enough to be sensed and acted upon, yet couple and shift enough to generate genuine surprise**.
+
+---
+
+## 2. Adding Living Actors ($A$)
+
+Introducing $A$ living actors onto the $n \times n$ stamp transforms the system from pure physics into **living economics**.
+
+### 2.1 Four Minimal Traits of a Living Actor
+Unlike a passive pixel, an actor is a bounded local agent with four irreducible traits:
+
+1. **Footprint & State-of-Being:** Occupies one or more pixels (*Place*) and requires specific local pixel states to maintain viability (health, energy, safety).
+2. **Limited Sensor Window (Partial View):** Can read only a small local patch of pixels around itself — never the full $n \times n$ stamp simultaneously (grounding **DEBASE** and partial truths).
+3. **Expectations & Needs (The Birth of Problems):** Without actors, the stamp contains only *states*, never *problems*. **A Problem (Bump) is born the instant an actor's expected or needed pixel state diverges from the actual pixel state (`Expected ≠ Actual`).**
+4. **Finite Energy / Action Budget (*TRADE-OFFS*):** On each tick, an actor can spend strictly finite energy either to:
+   * **Move** to another pixel (changing *Place* — e.g., leaving a hostile environment), or
+   * **Modify** a local pixel's state (taking an *Action* / **SPARRING** to close the delta between expected and actual).
+
+### 2.2 Three Qualitative Leaps in Complexity
+Adding actors does not merely add variables; it multiplies complexity in three distinct ways:
+
+1. **Perspective Divergence ($D$):** Two actors observing the exact same pixel can hold opposite stakes (one actor's viability is another's *Demise*). Total complexity is no longer just terrain $(N, S, K, T)$, but expands into **$(N, K, D)$** — directly grounding `4.4.5 Problem Complexity`.
+2. **Reflexive Feedback & Unintended Side Effects:** Actors read pixels → form expectations → alter pixels → which alters what *other* actors perceive → who react by altering *more* pixels. Fixing one actor's pixel can accidentally create a bump on another actor's pixel (externalities, competition, and game theory emerge automatically).
+3. **Coupled Thresholds (First-Principles Origin of Organisations):** When a pixel configuration is coupled to neighbours ($K > 0$) or requires more energy/capabilities to shift than any single actor possesses, **no solo actor can transform it alone**. Multiple actors must coordinate actions across adjacent pixels simultaneously — **the first-principles birth of an organisation (a BUMPSWARM)**.
+
+---
+
+## 3. Next Derivation Steps (In Progress)
+
+To complete the formal specification before implementing the next-generation postage-stamp simulator:
+
+* **Step (3):** Formalise **Bumps, 4D Escalation, and Multi-Dimensional Obstacle Mass** on the $n \times n$ grid.
+* **Step (4):** Formalise **SPARRING, Problem Fragmentation (`BUMPS` → `LUMPS`), and Multi-Bump `TRADE-OFFS`** (including when an actor moves vs. stays to fight a bump).
+* **Step (5):** Formalise **`+GIVE` (Gross Increased Variety of Environment)** as a measurable mathematical quantity on the $n \times n$ stamp (distinguishing structured navigable variety from dead uniformity and random noise).
+* **Step (6):** Implement the minimal, unscripted $n \times n$ postage-stamp simulator directly from Steps (1)–(5) and run controlled experiments.
