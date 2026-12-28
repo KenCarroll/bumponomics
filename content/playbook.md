@@ -7,28 +7,30 @@ title: "The BUMPONOMICS® Playbook on One Page"
 
 # <BumpsIcon name="playbook" :size="28" /> The BUMPONOMICS® Playbook on One Page
 
-Everything in **BUMPONOMICS®** — usable in a household, a business, a council, or a nation with zero software required — runs on one simple two-part flow: **`BUMPS®` sets the living context**, and **`SPARRING` is the self-correcting engine** you run inside it. Every other tool in the book plugs straight into those two parts.
+Everything in **BUMPONOMICS®** — usable in a household, a business, a council, or a nation with zero software required — runs on one simple two-part flow: **`BUMPS®` sets the living context (the five W's)**, and **`SPARRING` is the self-correcting engine (the How)** you run inside it.
 
 ---
 
-## 1. Set the Living Context (`BUMPS®`)
+## 1. Set the Living Context (`BUMPS®` — The Five W's)
 
-Before taking any action, ground the live context across three plain questions (`Progress(±) = f(Places, Participants, Problems)`):
+Before taking any action, ground the live context across five plain questions in canonical order:
 
-* **Why — Compass (`4.1`):** Set your *Direction*, *Anti-Direction*, and *Non-Negotiable Boundaries*.
-* **Where — Places (`4.2`, `4.6`):** Bound the real **Space**, **Situation**, and **Parts**, sketching connected strains on a **BUMPSCAPE™** and checking leftover **Bumpstrata™**.
+* **Why — Compass (`4.1`):** Set your *Direction*, *Anti-Direction*, and *Non-Negotiable Boundaries*, guided by **+GIVE** (*"What does this GIVE?"*).
 * **Who — Participants (`4.3`):** Check **States-of-Beings** and finite bandwidth, step off your own lens (**DEBASE**), and map relational power (**WHO'S R-ARSED**) before rallying a **Swarm**.
+* **Where — Places (`4.2`, `4.6`):** Bound the real physical place or logical **Space**, map the live **Situation**, and visualise connected strains on a **BUMPSCAPE™**.
+* **When — Timing and Layers (`4.4.6`, `4.6.3`):** Read urgency, tipping points (**Problem Dynamics**), and the stacked history of leftover fixes (**Bumpstrata™**).
+* **What — Real Problems and Parts (`4.2.1`, `4.4`):** Identify the concrete **Parts** involved, separate real **4D** strain (*Discomfort → Demise*) from noise, verify **Proof-of-Problem**, and read **Problem Complexity**.
 
 ---
 
-## 2. Run the Progress Loop (`SPARRING`)
+## 2. Put It in Motion (`SPARRING` — The How)
 
 Inside that live **BUMPS®** context, work through **SPARRING** as a continuous, falsifiable loop:
 
 | Step | What You Do | Tools That Plug In Here |
 | :--- | :--- | :--- |
 | **S — Situations** | Sense what is actually unfolding right now across your Space and surrounding networks. | **Spaces**, **BUMPSCAPES™**, **Bumpstrata™**, **DEBASE** |
-| **P — Problems** | Separate real **4D** strain (*Discomfort → Demise*) from noise and corroborate it across affected people. | **4Ds**, **Proof-of-Problem**, **Problem Complexity** (`4.4`) |
+| **P — Problems** | Confirm which corroborated **4D** breakdowns actually need action right now. | **4Ds**, **Proof-of-Problem**, **Problem Complexity** (`4.4`) |
 | **A — Actions** | Weigh real costs and test a small, falsifiable move — treating standalone solutions as last resort. | **TRADE-OFFS**, **R-ARSED** (*Evolve, Dissolve, Solve*) (`4.5`) |
 | **R — Results** | Observe what actually changed in physical reality, not what the plan promised. | **OOSAWID** (*Outcomes Of a System Are What It Does*) (`4.5.1`) |
 | **R — Review** | Ask **"What does this GIVE?"** — check living variety (**+GIVE**) and keep humans sovereign over AI drafts. | **+GIVE**, **Large Living Networks**, **HI over SI** (`4.7`) |
