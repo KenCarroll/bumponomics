@@ -185,7 +185,8 @@ function buildBookSidebar(contentRoot) {
           items: [
             d('03-bumponomics/11-visualising-problems'),
             d('03-bumponomics/14-bumpscapes'),
-            d('03-bumponomics/15-bumpstrata')
+            d('03-bumponomics/15-bumpstrata'),
+            d('03-bumponomics/15b-bumpswarms')
           ]
         },
         {

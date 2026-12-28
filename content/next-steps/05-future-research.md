@@ -19,6 +19,7 @@ Once thousands of corroborated **SPARRING** cycles and **Bumpstrata™** traces 
 * Do recurring economic and organisational breakdowns follow recognisable structural topologies or early-warning phase transitions before crossing from *Discomfort* into *Dysfunction* or *Demise*?
 * Because each new problem builds recursively on prior states and leftover fixes (**Bumpstrata™**), do cascading problem trees exhibit self-similar scaling, or recursive growth patterns analogous to the **Fibonacci sequence** (which is not itself a fractal, yet generates geometric structures with fractal-like self-similarity under tight packing constraints in nature)?
 * Which problem archetypes repeat across completely different industries, cities, and eras, and which boundary redesigns reliably dissolve them?
+* Can agent-based **BUMPSWARMS** simulations — built on simple local rules analogous to **Craig Reynolds's *Boids*** (1987) — accurately model how real organisations and systems of systems form around a core bump, fragment into supply-chain **LUMPS**, hit finite **TRADE-OFFS** limits, and either renew or collapse?
 
 ---
 

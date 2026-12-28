@@ -50,7 +50,7 @@ Putting **Bumpstrata™** in plain sight changes how organisations and societies
 2. **Preventing repeated dead ends:** Teams stop relaunching the exact same failed "reform" every five years once the prior stratum shows what happened last time.
 3. **Human-scrutinised history:** Pairing historical **Bumpstrata™** with quarantined AI pattern analysis lets communities and researchers trace **hypothesised causal SPARRING loops across historical journeys**, always subject to living human and empirical scrutiny rather than automated dogma.
 
-With Places, Participants, Problems, the adaptive engine, and the visual domain now in place, **[4.7.1 Large Living Networks](./337-large-living-networks.md)** shows how living swarms scale across cities, supply chains, and ecosystems, before **[4.8 Decision Making](./37-decision-making.md)** puts the entire framework into action.
+With single bumps, spatial landscapes, and historical time layers now visible, **[4.6.4 Problem Swarms](./15b-bumpswarms.md)** puts living people into motion across that terrain — showing how organisations grow, fragment, and renew as **BUMPSWARMS**.
 
 <ShareableQuote
   label="Bumpstrata™"

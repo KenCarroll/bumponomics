@@ -97,6 +97,7 @@ const PART_GROUPS = [
       '03-bumponomics/11-visualising-problems',
       '03-bumponomics/14-bumpscapes',
       '03-bumponomics/15-bumpstrata',
+      '03-bumponomics/15b-bumpswarms',
       '03-bumponomics/337-large-living-networks',
       '03-bumponomics/38-bridging-ai-and-large-living-networks',
       '03-bumponomics/37-decision-making',
