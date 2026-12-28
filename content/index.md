@@ -246,7 +246,7 @@ hero:
 }
 
 .VPHero .name {
-  font-size: clamp(2.5rem, 9.6vw, 6.8rem) !important;
+  font-size: clamp(2.55rem, 10.8vw, 7.6rem) !important;
   line-height: 1.0 !important;
   font-weight: 900 !important;
   letter-spacing: -0.02em !important;
@@ -254,11 +254,13 @@ hero:
 }
 
 .VPHero .name .hero-reg {
-  font-size: 0.22em;
+  font-size: 0.18em;
   font-weight: 600;
-  vertical-align: super;
-  margin-left: 0.04em;
-  opacity: 0.85;
+  vertical-align: top;
+  position: relative;
+  top: 0.28em;
+  margin-left: 0.05em;
+  opacity: 0.8;
 }
 
 .VPHero .text {
