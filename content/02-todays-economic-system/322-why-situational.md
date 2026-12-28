@@ -21,6 +21,8 @@ exit_tests:
 
 You do not decide to challenge an entire economic system because of a neat chart in a textbook. You challenge it when the life you love collides head-on with a world that feels built for something else, and you realise you cannot sit back and let it keep running on autopilot.
 
+Yet lived strain alone rarely moves anyone. It sparks real movement only when the push of daily pressure meets the pull of a credible better destination worth walking towards.
+
 For me, that truth hit hard. I was recovering from cancer surgery, raising two young daughters, and staring at an uncertain future. When you come through surgery like that and look at your children, every polite illusion burns away fast.
 
 I could no longer stomach the standard story businesses tell themselves: push more products, chase the quarter, and treat what happens to the actual human beings on the other end as somebody else's concern.

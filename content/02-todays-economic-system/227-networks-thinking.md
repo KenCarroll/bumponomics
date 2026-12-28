@@ -25,7 +25,7 @@ exit_tests:
 
 Chapter 3.3.6.1 traced how **systems thinking** taught modern institutions to spot feedback loops and delays inside bounded boxes. Chapter 2.2.6 exposed the deeper reality underneath: **no box sits in a vacuum.** Every household, firm, ecosystem, and economy lives inside open, nested networks.
 
-Over the past century, and accelerating fast since the 1990s, a distinct body of science grew up to deal with that connected world: **networks thinking** and **complexity science**.
+Over the past century, and accelerating fast since the 1990s, a distinct body of science grew up to deal with that connected world: **networks thinking** and **complexity science**. It teaches strategy to cultivate conditions inside open networks rather than command bounded boxes, yet a network graph still needs lived problems as its compass.
 
 ---
 

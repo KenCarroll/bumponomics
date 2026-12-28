@@ -61,12 +61,6 @@ Because deep human differences rarely disappear for good, peacebuilder **John Pa
 | **Meso** *(Teams & Communities)* | Issue-to-identity spirals turn workable operational differences into tribal blame and zero-sum turf wars. | Institutional habits that separate human dignity from shared material conditions, backed by forgiving reciprocity and clear rules. |
 | **Macro** *(Societal Polarisation)* | Material grievances, hyper-polarisation, and bad-faith outrage outpace any single top-down mediator, court, or grand treaty. | **Massively parallel** constructive action (**Burgess & Burgess**) across independent communities and polycentric networks (Chapter 3.3.6.2). |
 
----
-
-## From Conflict Transformation to a Shared Anchor
-
-One of the sharpest practical lessons from **Guy and Heidi Burgess** is that intractable societal conflicts are never healed by one heroic leader or a single top-down decree. They shift through **massively parallel** constructive action: thousands of ordinary people, teams, and institutions stepping out of escalation spirals and building practical common ground across every layer at once.
-
 Peacebuilders learned the hard way what economists still miss: **deep human conflicts cannot be "solved" once and for all. They have to be transformed continuously around shared, verifiable reality.**
 
 With **Why (`3.2.1`)** and **Who (`3.2.2`)** now grounded in real human nature and conflict, we look squarely at the exact ground beneath our feet today: **[3.2.3 Where — Our Starting Terrain](./323-where-situational.md)**.

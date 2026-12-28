@@ -67,9 +67,9 @@ A **Viable Economic Model** works the same way. Instead of imposing a giant cent
 
 | Triad | Principles | Core Rule |
 | :--- | :--- | :--- |
-| **Scales & Environment** | **1.** Every Scale · **2.** Operating Environment · **3.** Human Needs First | Keep one fractal logic across Micro, Meso, and Macro while leaving people and nature healthier. |
-| **Problems as Engine** | **4.** Real Problems · **5.** Solutions Last · **6.** Fluid Organisations | Organise around verified problems, dissolve broken rules before adding fixes, and adapt or wind down cleanly. |
-| **Results & Self-Correction** | **7.** Real Results · **8.** Open Feedback · **9.** Continuous Adaptation | Measure real improvement over busywork, keep feedback open, and update every rule when reality pushes back. |
+| **Scales and Vitality** | **1.** Work Across Every Scale · **2.** Improve the Operating Environment · **3.** Improve Participants | Keep one fractal logic across Micro, Meso, and Macro while leaving people and the operating environment healthier. |
+| **Problems as Engine** | **4.** Create Better Problems · **5.** Make Problems Visible · **6.** Organise Around Problems | Trade worse breakdowns for manageable ones, bring real problems into the open, and form organisations around live needs. |
+| **Results and Self-Correction** | **7.** Produce Better Results · **8.** Be Self-Improving · **9.** Stay Falsifiable | Steer by real wellbeing over raw volume, redesign rules as reality shifts, and state upfront what evidence would prove a move wrong. |
 
 ### 1. Work Across Every Scale
 **Statement:** Operate with **fractal, recursive** governance and viability principles across personal life (**Micro**), organisations (**Meso**), and society and the planet (**Macro**), backed at Macro scale by counter-cyclical stabilisers so lower scales stay resilient even when demand shifts.

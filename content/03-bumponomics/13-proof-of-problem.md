@@ -21,6 +21,8 @@ exit_tests:
 
 Even with the **4Ds** in hand, opening a shared problem ledger runs straight into an old human game: **severity inflation.** Well-funded lobbies, loud executives, and outrage-driven media routinely inflate minor preferences into "emergencies" to grab budgets. Meanwhile, overworked frontline staff and stretched families lack the time or megaphone to be heard.
 
+**BUMPONOMICS®** counters that capture through multi-party **Proof-of-Problem** backed by **asymmetric friction**: keeping initial reporting effortless and anonymous for time-poor sufferers while demanding corroborated evidence and funding disclosure before committing collective resources.
+
 > [!NOTE] <BumpsIcon name="perspective" :size="16" /> From the Field — Executive Disconnects & Failed PMOs
 > Across large European delivery transformations, repeated organisational realignments and heavyweight programme-management offices (PMOs) failed for one blunt reason: **executives and workfloors were looking at completely different realities.** Without corroborated frontline **Proof-of-Problem**, governance layers celebrated green status reports while real operational *Dysfunction* piled up underneath.
 

@@ -21,7 +21,7 @@ exit_tests:
 
 Turning next to **Where To** and **Where Not**, societies asking *"what is our strategy?"* always feel pulled towards one neat answer: pick one single destination, one ideology, or one headline target and tell everyone to march there.
 
-History and living biology both warn us off that cliff. **We will always have many different directions, and we should.**
+History and living biology both warn us off that cliff. **A viable strategy protects diverse directions at the surface while building shared common means underneath**, so different communities can pursue their own paths and handle inevitable collisions without spiralling into ruin.
 
 ---
 
@@ -63,12 +63,6 @@ Now look closely at what all four directions in that table actually need wheneve
 
 Of course, incumbents who profit from hidden bills or opacity rarely welcome honest sensing voluntarily. That is exactly why shared, verifiable evidence and open boundaries have to be built into the structure rather than left to polite goodwill.
 
----
-
-## The Strategic Conclusion
-
-Weighing Parts I and II alongside our real options lands on one plain, pragmatic conclusion:
-
-**Stop trying to force humanity onto one uniform destination. Build the common means that let diverse people, organisations, and societies steer towards their own directions and handle inevitable collisions without spiralling into mutual ruin.**
+Weighing Parts I and II alongside our real options lands on one pragmatic conclusion: **stop trying to force humanity onto one uniform destination, and build the common means that let diverse people, organisations, and societies steer their own paths without spiralling into mutual ruin.**
 
 One hard timing and cost question still stands before we specify our Viable Economic Model: **how do diverse cohorts navigate shifting horizons and face real costs across scale and time?** That opens **[3.3.4 When — Uncertainty and Consequences](./31c-navigating-uncertainty-and-real-costs.md)**.

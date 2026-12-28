@@ -29,6 +29,8 @@ When you step up to a sprawling, unresolved problem in rough ground, nobody hand
 
 In complex environments, people and organisations fall into three familiar traps. **Rigid five-year plans and fixed KPIs** break the moment conditions shift, yet organisations keep grinding through dead targets out of sunk-cost pride. **Purely reactive firefighting** burns through time, energy, and cash without moving towards anything coherent. And **imposed ideological frameworks** alienate real participants by dictating *what* they ought to want instead of helping them face reality honestly.
 
+A self-authored **Compass** (setting **Direction**, **Anti-Direction**, and **Non-Negotiable Boundaries**) gives living participants a clear heading inside a neutral framework without locking anyone into brittle blueprints.
+
 ---
 
 ## Self-Authored Compasses

@@ -25,6 +25,8 @@ A burst water main is urgent *Dysfunction*, yet the job is straightforward: shut
 
 What separates those two cases is **problem complexity**. In **BUMPONOMICS®**, a problem is a living bump inside a connected web of bumps, emerging whenever participants interact with each other, interact with their environment, or take an external hit (from a drought to a shockwave across global trade).
 
+**BUMPONOMICS®** handles that complexity in two steps: first checking whether changing **Place** or **Participants** dissolves unnecessary complexity upstream, then mapping structural size (`N`), relational coupling (`K`), and perspective divergence live when direct intervention is unavoidable.
+
 ---
 
 ## Changing Place and Participants Before Touching the Bump

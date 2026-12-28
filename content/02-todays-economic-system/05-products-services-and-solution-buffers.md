@@ -26,7 +26,7 @@ exit_tests:
 
 Once an economic system draws its accounting boundary inside a finite planet (Chapter 2.2.1) and organises living people into competing firms, institutions, and households (Chapters 2.2.2 and 2.2.3), how does it turn raw resources and human effort into market output?
 
-By converting almost every human need, relationship, and breakdown into **products, services, and standalone solutions.**
+By converting almost every human need, relationship, and breakdown into **products, services, and standalone solutions.** Yet stripping fixes out of their local context to sell them at mass scale breeds brittle dependency and rigid solution buffers. Worse, the second-order misfits those generic products generate rarely register as failure; they turn straight into recurring commercial demand for add-ons and replacements.
 
 ---
 

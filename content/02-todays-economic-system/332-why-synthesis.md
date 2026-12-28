@@ -24,7 +24,7 @@ Imagine money were no longer a factor in our decisions. Suppose the only way to 
 
 The Wright brothers built an aeroplane out of sheer human drive, yet how many people would build a jumbo jet without monetary incentives? Remove money and you immediately see the gap between what humans actually value and what today's economy keeps churning out on momentum alone.
 
-Chapter 3.2.1 explored our lived need for change. **Strategic Synthesis** turns that need into a deliberate choice of purpose: *what is an economy actually for, and what outcomes deserve our finite lives?*
+Chapter 3.2.1 explored our lived need for change. **Strategic Synthesis** turns that need into a deliberate choice of purpose: resetting what the economy serves from raw transaction volume to **living vitality**, so human ingenuity strengthens households, organisations, and ecosystems rather than burning through them.
 
 ---
 

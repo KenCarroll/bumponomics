@@ -21,7 +21,7 @@ exit_tests:
 > *"The ultimate goal of economic science is to improve the living conditions of people in their everyday lives."*
 > — **Paul A. Samuelson & William D. Nordhaus**, *Economics* (Ch. 1)
 
-Start where life actually happens. Whether you are raising young children, studying, caring for ageing parents, retired, living with illness or disability, hunting for work, or earning a wage, real economic problems show up at home long before anyone opens a newspaper or reads a quarterly forecast.
+Start where life actually happens. Whether you are raising young children, studying, caring for ageing parents, retired, living with illness or disability, hunting for work, or earning a wage, real economic problems show up at home long before anyone opens a newspaper or reads a quarterly forecast. **Those stacked household pressures drain finite mental bandwidth and reflect downstream spillover from wider economic systems rather than personal failure.**
 
 <figure class="editorial-figure">
   <img src="/images/micro-household-landscape.jpg" alt="Editorial illustration titled Everyday Life & Home showing interconnected mountain ridges labelled Housing, Cost of Living, Childcare, Eldercare, Health, Employment, Career, and Loneliness." loading="lazy" />

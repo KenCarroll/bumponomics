@@ -24,7 +24,7 @@ To map those outcomes without missing a corner, we walk through all six **PESTEL
 
 ---
 
-## Political and Social Shifts: Power in Plain Sight
+## Political and Economic Shifts
 
 ### <BumpsIcon name="political" :size="18" /> Political: From Periodic Party Voting to Continuous Civic Action
 Politics today hands citizens one blunt ballot every four or five years for a bundled party manifesto. Between elections, lobbying, public tenders, and unpriced spillovers mostly disappear behind closed doors.
@@ -33,21 +33,21 @@ When **BUMPS®** runs at Macro state scale with an open, actionable **Marketplac
 
 Instead of waiting years to trade one tribal bundle for another, citizens **"vote" continuously** by contributing perspectives, corroboration, and scrutiny in plain sight (**Hélène Landemore**, *Open Democracy*, 2020). Formal elections shift from routine partisan theatre towards **structural re-organisation** whenever underlying **BUMPSCAPES™** change fundamentally, while keeping constitutional checks and minority rights intact.
 
+### <BumpsIcon name="economic" :size="18" /> Economic: Beyond Perpetual Growth
+The economic shift reaches the foundations. Today's **pension funds, savings, and institutional investments** are bolted onto speculative perpetual corporate equity and endless throughput growth.
+
+As **BUMPONOMICS** matures, extractive perpetual corporations give way to **problem-bound organisations**: temporary swarms that close at negligible gains alongside durable charters enduring only while their persistent problem class remains live. Capital markets do not crash; they migrate into the three-pot structure ([Future Horizons](./04-the-balance-sheet-and-future-horizons.md)): **Stewardship Revenue Bonds** and utility charters securing retiree solvency, diversified **Outcome Funds**, and a **Marketplace of Problems** paying for verified dissolution.
+
+---
+
+## Social and Technological Shifts
+
 ### <BumpsIcon name="social" :size="18" /> Social: Problems as Visible Social Magnets
 Most people experience organisational and civic power as a rigged game whose real rules are never spoken out loud.
 
 Once people see that **problems act like social magnets**, pulling in and pushing away coalitions, energy, and money, the game changes. The real rules of coordination sit in plain sight. Power shifts away from static titles and gatekeepers towards people who actually transform consequential harm, tested openly through co-determined **4D Consequence** reviews rather than institutional inertia.
 
 **Education** shifts just as hard: away from stamping out standardised inputs for yesterday's GDP job slots, towards raising **General Problem Transformers** fluent in **Micro and Meso problems** as a universal baseline (**BUMPSKILLS™**). On top of that base, learners build deep **specialisation around target problem themes** inside an education system that tracks live **BUMPSCAPES™** instead of clinging to dead curricula.
-
----
-
-## Economic and Technological Shifts: What We Build
-
-### <BumpsIcon name="economic" :size="18" /> Economic: Beyond Perpetual Growth
-The economic shift reaches the foundations. Today's **pension funds, savings, and institutional investments** are bolted onto speculative perpetual corporate equity and endless throughput growth.
-
-As **BUMPONOMICS** matures, extractive perpetual corporations give way to **problem-bound organisations**: temporary swarms that close at negligible gains alongside durable charters enduring only while their persistent problem class remains live. Capital markets do not crash; they migrate into the three-pot structure ([Future Horizons](./04-the-balance-sheet-and-future-horizons.md)): **Stewardship Revenue Bonds** and utility charters securing retiree solvency, diversified **Outcome Funds**, and a **Marketplace of Problems** paying for verified dissolution.
 
 ### <BumpsIcon name="technological" :size="18" /> Technological: Radical Selectivity in What We Produce
 Strip away manufactured demand and speculative churn, and you hit one sharp personal test: ***if no one paid you to chase contrived output, where would you actually invest your TRADE-OFFS (Time, Resources, Attention, Direction, Energy)?***
@@ -58,7 +58,7 @@ What collapses is the mountain of disposable junk and manipulative software. Hum
 
 ---
 
-## Environmental and Legal Shifts: Living Reality
+## Environmental and Legal Shifts
 
 ### <BumpsIcon name="environment" :size="18" /> Environmental: Integration Over Control
 Industrial economics treated nature as a warehouse of raw parts and a free tip for waste, trying to **separate humanity from nature to control it**.

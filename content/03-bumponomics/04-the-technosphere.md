@@ -19,9 +19,9 @@ exit_tests:
 
 # <BumpsIcon name="environment" :size="28" /> 4.2.3 The Technosphere
 
-When people hear the word **Places**, they often picture untouched nature: open hills, rivers, and living forests. Yet the physical places and logical **Spaces** we actually live inside today are nowhere near untouched.
+When people hear the word **Places**, they often picture untouched nature: open hills, rivers, and living forests. Yet the physical places and logical **Spaces** we actually live inside today are packed dense with centuries of manufactured goods, concrete, cables, waste streams, and bureaucratic layers.
 
-They are packed dense with centuries of our own **solutions, manufactured goods, concrete, cables, waste streams, and digital or bureaucratic layers.**
+Human-made artefacts now outweigh all living biomass on Earth, crowding out self-adapting living variety. Unless we shift from static fixes to living networks that evolve rather than solve, yesterday's rigid solutions keep piling up into tomorrow's liabilities.
 
 ---
 

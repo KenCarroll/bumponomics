@@ -11,23 +11,19 @@ prev:
 ## TL;DR — The Book in 60 Seconds
 
 > [!IMPORTANT] Respecting Your Finite Time and Attention
-> * **The Situation:** Our world is a constantly shifting landscape — yet today's economic system still measures raw sales volume (GDP) while staying blind to human vitality, organisational burnout, and natural limits, pulling everyday life (Micro), enterprises (Meso), and society and the living planet (Macro) apart.
-> * **The Shift:** **BUMPONOMICS®** offers a practical blueprint for building your own scalable progress engine. Instead of hiding breakdowns or chasing blind GDP growth, affected people adapt in real time — surfacing real problems, testing small reversible moves, weighing honest costs, and stopping once extra effort stops paying off.
-> * **The Payoff:** Individuals, organisations, and nations shift beyond GDP growth towards lasting progress — organising around live problems, dissolving cleanly once they transform, and expanding real options inside natural limits. *(Short on time? Jump straight to **[The BUMPONOMICS® Playbook on One Page](/playbook)**.)*
+> * **The Situation:** Our world is a constantly shifting landscape, yet today's economic system still measures raw sales volume (GDP) while staying blind to human vitality, organisational burnout, and natural limits, pulling everyday life (Micro), enterprises (Meso), and society and the living planet (Macro) apart.
+> * **The Shift:** **BUMPONOMICS®** offers a practical blueprint for building your own scalable progress engine. Instead of hiding breakdowns or chasing blind GDP growth, affected people adapt in real time: surfacing real problems, testing small reversible moves, weighing honest costs, and stopping once extra effort stops paying off.
+> * **The Payoff:** Individuals, organisations, and nations shift beyond GDP growth towards lasting progress, organising around live problems, dissolving once they transform, and expanding real options inside natural limits. *(Short on time? Jump straight to **[The BUMPONOMICS® Playbook on One Page](/playbook)**.)*
 
 ---
 
 ## Economics That Works for Life
 
-This is economics built for real life — for anyone who wants a practical edge in rapidly changing conditions. It is written for **individuals, parents, leaders, business owners, politicians, and economists**, evolving in the open through honest critique and real-world testing.
+This is economics built for real life, written for anyone who wants a practical edge in rapidly changing conditions. It is for **individuals, parents, leaders, business owners, politicians, and economists**, evolving in the open through honest critique and real-world testing.
 
-The more people who adopt it, the stronger it becomes. Yet its philosophy is simple: **micro actions lead to macro movements.** It does not wait for mass adoption, new treaties, or permission from governments or markets before making a real difference. You can pick it up today and run your own scalable progress engine at whichever scale matters most to you:
+The more people who adopt it, the stronger it becomes. Yet its philosophy is simple: **micro actions lead to macro movements.** It does not wait for mass adoption, new treaties, or permission from governments or markets before making a real difference. You can pick it up today and run your own scalable progress engine at whichever scale matters most to you, from your household to your organisation or wider community.
 
-* **Micro:** In your own daily life, household, and career.
-* **Meso:** Inside your team, business, organisation, or industry.
-* **Macro:** Across your community, public institutions, and the wider economy.
-
-Everything in these pages is open, testable, and built to work with zero software — or collaboratively at scale on the [BUMPS® Platform](https://www.bumps.app). As the book unfolds, you will meet a compact set of shared terms and visual maps introduced one at a time, only when a real obstacle demands them.
+Everything in these pages is open, testable, and built to work with zero software, or collaboratively at scale on the [BUMPS® Platform](https://www.bumps.app). As the book unfolds, you will meet a compact set of shared terms and visual maps introduced one at a time, only when a real obstacle demands them.
 
 > *"We are each unique and valuable to our species. We advance by overcoming common obstacles that limit our progress. Often these can only be addressed together. As our horizon expands, we discover an endless supply of ever more complex problems."*
 > — **The BUMPS® Philosophy**
@@ -36,25 +32,23 @@ Everything in these pages is open, testable, and built to work with zero softwar
 
 ## The Core Premise
 
-Economics has become humanity's master operating system. It coordinates how billions of people work, trade, invest, build cities, and draw upon the living earth. Yet today's dominant system serves its own expansion — pulling sensible daily household choices (Micro), quarterly corporate survival (Meso), and national and ecological limits (Macro) into constant collision.
+Economics has become humanity's master operating system. It coordinates how billions of people work, trade, invest, build cities, and draw upon the living earth. Yet today's dominant system serves its own expansion, pulling everyday household choices (Micro), quarterly corporate survival (Meso), and national and ecological limits (Macro) into constant collision.
 
 **BUMPONOMICS®** begins from a simpler, more demanding premise:
 
 > **An economic system must be aligned with individual and collective living vitality — including the health of our shared operating environment.**
 
-Because conditions, technologies, and ecological limits never sit still, any viable economic system also has to be **self-correcting** — excelling at transforming problems across **(1) Itself** (redesigning its own rules before strain hardens into collapse), **(2) Those participating in it** (elevating human vitality and fairness), and **(3) Its operating environment** (regenerating and expanding the living world on which all economic activity depends).
+Because conditions, technologies, and ecological limits never sit still, any viable economic system also has to be **self-correcting**. It must excel at transforming problems across **(1) Itself** (redesigning its own rules before strain hardens into collapse), **(2) Those participating in it** (elevating human vitality and fairness), and **(3) Its operating environment** (regenerating and expanding the living world on which all economic activity depends).
 
----
-
-## Three Starting Premises (Open to Test)
+### Three Starting Premises (Open to Test)
 
 > **In economic life: no problems, no action. No problems, no organisation. No problems, no progress.**
 
-Every economic theory rests on starting assumptions — most leave them buried. **BUMPONOMICS®** puts three plain premises face-up so readers, practitioners, and economists can test or challenge them from page one *(see **[Falsifying BUMPONOMICS®](/next-steps/04-falsification)** for the full disproof criteria)*:
+Every economic theory rests on starting assumptions, and most leave them buried. **BUMPONOMICS®** puts three plain premises face-up so readers, practitioners, and economists can test or challenge them from page one *(see **[Falsifying BUMPONOMICS®](/next-steps/04-falsification)** for the full disproof criteria)*:
 
 1. **Problems drive Action:** Real problems are what pull living people off the fence and into motion. People naturally sense what hurts or blocks them, try adjustments, check what actually happened, and stop when extra effort stops paying off.
-2. **Problems drive Organisation:** That means both how humans organise together (teams, businesses, markets, laws, and institutions) and what we organise into being in response to problems — our products, tools, infrastructure, and systems. Real collaboration emerges when a bigger problem appears that no one can handle alone, pulling multiple participants together around mutually assured progress. Once the problem behind them shifts or dissolves, those forms of organisation must re-form and reswarm to adapt to changing conditions.
-3. **Problems drive Progress:** Living systems never reach a problem-free finish line. Real progress trades severe, damaging breakdowns for smaller, more manageable problems — widening real options for people and the living environment we depend on.
+2. **Problems drive Organisation:** That means both how humans organise together (teams, businesses, markets, laws, and institutions) and what we organise into being in response to problems: our products, tools, infrastructure, and systems. Real collaboration emerges when a bigger problem appears that no one can handle alone, pulling multiple participants together around mutually assured progress. Once the problem behind them shifts or dissolves, those forms of organisation must re-form and reswarm to adapt to changing conditions.
+3. **Problems drive Progress:** Living systems never reach a problem-free finish line. Real progress trades severe, damaging breakdowns for smaller, more manageable problems, widening real options for people and the living environment we depend on.
 
 ---
 

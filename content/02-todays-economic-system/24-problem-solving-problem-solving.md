@@ -27,7 +27,7 @@ Turning now to the decisive **How**, three plain choices sit on the table:
 
 1. **Accept the status quo:** Leave today's rules alone and hope technology or market corrections somehow outrun the strain.
 2. **Keep patching symptoms:** Bolt another round of taxes, subsidies, or reporting rules onto a foundation whose incentives still pull personal life, organisations, and nature apart.
-3. **Think of something different:** Step back from patching yesterday's rules and look at the whole picture with fresh eyes.
+3. **Embed problem-transformation:** Step back from patching yesterday's rules and build **"problem-solving problem solving"** as a reusable progress engine across everyday life, organisations, and society.
 
 ---
 

@@ -52,6 +52,10 @@ flowchart LR
   GATE --> ACT["Ratified Action → +GIVE"]
 ```
 
+---
+
+## Operating With and Beyond Statistical Intelligence
+
 ### BUMPS® as a Sharp Interface for AI Agents
 
 Beyond guarding sovereignty, the **BUMPS®** toolkit makes a remarkably crisp operating interface for autonomous AI agents (explored operationally in **[Chapter 5.11 — Directing AI Agents](../05-seeing-it-in-motion/use-cases/11-directing-ai-agents.md)**). When AI pushes the cost of cranking out code, decks, and features towards zero, the danger of high-speed useless churn explodes.

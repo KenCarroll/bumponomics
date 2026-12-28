@@ -20,7 +20,9 @@ exit_tests:
 
 From the outside, almost every organisation looks orderly. It has a logo, a budget, an organogram, and a neat list of job titles. Step inside on a busy Tuesday morning, whether in a family business, a multinational corporation, a hospital, a school, or a town council, and you find a very different world.
 
-Most leaders and frontline staff spend half their week fighting the same recurring fires. Costs rise, margins tighten, and winning or keeping customers takes harder work every quarter. Cut costs too fast to protect this year's budget, and quality slips or a reliable supplier walks away twelve months later.
+Most leaders and frontline staff spend half their week fighting the same recurring fires. **Those fires persist because yesterday's bolted-on fixes harden into failure demand, while sensory distance and career risk blind leadership to frontline breakdowns, pushing the real costs straight back onto homes.**
+
+Costs rise, margins tighten, and winning or keeping customers takes harder work every quarter. Cut costs too fast to protect this year's budget, and quality slips or a reliable supplier walks away twelve months later.
 
 At the exact same time, the ground outside keeps shifting. Supply chains snap unexpectedly, compliance paperwork multiplies, and new software and AI tools rewrite workflows faster than existing systems were built to absorb.
 

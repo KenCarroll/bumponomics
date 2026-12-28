@@ -21,7 +21,7 @@ exit_tests:
 
 # <BumpsIcon name="environment" :size="28" /> 2.2.1 The Operating Environment
 
-One blunt rule guides this whole book: **judge an economic system by what it actually produces in real life**, not by its textbook elegance, political promises, or good intentions.
+One blunt rule guides this whole book: **judge an economic system by what it actually produces in real life**, not by its textbook elegance, political promises, or good intentions. By that test, today's economy suffers from a structural blind spot: **power-shaped accounting boundaries separate financial ledgers from the finite living Operating Environment**, leaving human biology, care, civic trust, and ecosystems unpriced outside the books.
 
 ---
 

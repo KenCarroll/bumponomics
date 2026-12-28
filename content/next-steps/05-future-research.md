@@ -7,7 +7,7 @@ title: "Appendix B — Future Research"
 
 # <BumpsIcon name="future" :size="28" /> Appendix B — Future Research: Patterns in Problems
 
-Every serious framework leaves open questions at its frontier. As real-world **BUMPSCAPES™** and **Bumpstrata™** histories accumulate across households, enterprises, and regions, **BUMPONOMICS®** opens an intriguing line of future empirical research: **searching for mathematical and structural patterns in problems themselves.**
+Every serious framework leaves open questions at its frontier. As real-world **BUMPSCAPES™** and **Bumpstrata™** histories accumulate across households, enterprises, and regions, **BUMPONOMICS®** opens two linked horizons. The first is **empirical research into mathematical and structural patterns in problems themselves**. The second is **a cultural frontier reshaping how societies talk about and celebrate problem-transformers**.
 
 ---
 

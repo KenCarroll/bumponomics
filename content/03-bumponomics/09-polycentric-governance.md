@@ -24,6 +24,8 @@ Individual **Agency** (Chapter 4.1.1) and **Sensemaking** (Chapter 4.3.3) rarely
 
 Try coordinating beyond that scale, and societies keep bouncing between two ditches: **rigid central hierarchies** that cannot see dispersed local reality (**Friedrich Hayek**, 1945) and **fragmented markets** where isolated players strip shared commons bare.
 
+**BUMPONOMICS®** scales beyond Dunbar's ~150 by organising finite, problem-bound **Swarms**, mapping relational power via **WHO'S R-ARSED**, and coordinating polycentrically across **Five Ways of Organising**.
+
 ---
 
 ## Swarms as Emergent Relationships

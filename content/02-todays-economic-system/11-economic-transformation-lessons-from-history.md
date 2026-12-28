@@ -21,7 +21,7 @@ exit_tests:
 
 Chapters 2.3.1 and 2.3.2 laid down two huge historical lenses: seventeen schools of economic thought and five technological waves. Now add a third, intensely practical test: **what actually happens when real countries try to turn their own economies around?**
 
-In *Economic Transformation: Lessons From History* (**Roger Bootle & James Vitali**, Policy Exchange, 2024; foreword by **Leszek Balcerowicz**), the authors study eight post-war national turnarounds to see why some nations broke out of stagnation while others stayed trapped.
+In *Economic Transformation: Lessons From History* (**Roger Bootle & James Vitali**, Policy Exchange, 2024; foreword by **Leszek Balcerowicz**), the authors study eight post-war national turnarounds to see why some nations broke out of stagnation while others stayed trapped. **Their evidence shows that coherent long-term strategy beat ideological dogma across all eight cases, yet conventional reforms still hit two hard walls: political bottlenecks around short-term losers and the human limits of a GDP-per-capita yardstick.**
 
 ---
 
@@ -63,6 +63,10 @@ Bootle and Vitali's own evidence exposes two hard boundaries that standard natio
 The first is political, not technical. As the authors state bluntly: *"the main barriers to achieving substantial economic improvement are not really economic. The main barriers are political."* Several of their fastest turnarounds relied on post-war rubble, post-communist urgency, or decades of non-democratic rule, conditions modern democracies neither have nor want.
 
 The second limit is the yardstick itself. Even where turnarounds delivered huge jumps in GDP per capita, the study notes sharp human side effects, from Singapore's high inequality (Gini 0.54) and 1.1 birth rate to Europe's slowdown once post-war catch-up ended.
+
+---
+
+## From Patching to Idealised Design
 
 Put all three layers together (economic theories in `2.3.1`, technological revolutions in `2.3.2`, and national turnarounds in `2.3.3`) and you see why patching yesterday's machine keeps stalling.
 

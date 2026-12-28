@@ -22,7 +22,7 @@ exit_tests:
 
 Every macro shift in human history is the sum of countless smaller actions, intentional and unintentional, compounding together. Waiting for a single heroic leader, a visionary minister, or a global committee to save the day is a recipe for sitting still while the clock runs out.
 
-Section 3.2.2 showed **Who** actually inhabits today's economy: diverse living people across households (**Micro**), organisations (**Meso**), and societies (**Macro**) holding unequal power and partial sight. **Strategic Synthesis** turns that diagnosis into a practical decision: *who actually carries economic change forward, and how do millions of independent people move in the same direction without a central commander?*
+Section 3.2.2 showed **Who** actually inhabits today's economy: diverse living people across households (**Micro**), organisations (**Meso**), and societies (**Macro**) holding unequal power and partial sight. **Strategic Synthesis** turns that diagnosis into a practical third path. Instead of top-down command or scattered goodwill, economic change moves forward through **independent cohorts acting in parallel**, aligned by **minimum specification**.
 
 ---
 

@@ -63,6 +63,10 @@ Once congestion hits *Negligible Gains*, the temporary Swarm **dissolves**, hand
 
 **Offline vs. on the [BUMPS® Platform](https://www.bumps.app):** Six neighbours can run Week 1 on a whiteboard. Once thirty shops, drivers, parents, and council teams need shared corroboration, multi-party TRADE-OFFS, and reusable Solutions without burying dissenting voices, the [BUMPS® Platform](https://www.bumps.app) supplies the shared Problem Transformation Network.
 
+---
+
+## Scaling the Same Loop Beyond One High Street
+
 ### How Does This Help a Competitive SME Survive Next Quarter?
 Picture a **30-person contractor** underbid 15% by a corner-cutting rival. Instead of waiting for Parliament, the SME makes two **BUMPONOMICS®** moves inside one quarter:
 

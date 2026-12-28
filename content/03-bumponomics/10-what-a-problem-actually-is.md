@@ -38,7 +38,7 @@ Even inside a world driven by problems, ask colleagues *what real problems they 
 
 ---
 
-## Why People See Different Problems
+## Separating Real Problems From Challenges and Messes
 
 Put ten people around the same situation and they will call it a *struggle, obstacle, dilemma, risk, crisis, challenge,* or *opportunity*, while an insulated observer says: ***"I see no problem."*** Corporate speak loves softening *problem* into *"challenge"*, blurring a vital line:
 

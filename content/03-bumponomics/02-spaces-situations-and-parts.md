@@ -24,6 +24,8 @@ The first practical hurdle on any real expedition is drawing a sensible boundary
 
 When people try to make sense of a messy real-world breakdown, they usually fall into one of two ditches. Either they dump every personal, organisational, and global worry into one giant pile until everyone freezes. Or they rip a single symptom out of its living context and treat it like an isolated fault, missing the tools, rules, currents, and shocks that keep reproducing it.
 
+**BUMPS®** avoids both overwhelm and tunnel vision by separating three concrete elements inside any Place: observer-drawn **Spaces**, unfolding **Situations**, and tangible **Parts**. Keeping those three distinct lets participants inspect individual components without losing sight of the living whole.
+
 <figure class="editorial-figure">
   <img src="/images/living-situation.jpg" alt="Editorial pen-and-ink and indigo watercolour illustration titled A Living Situation showing a dashed Space boundary enclosing an organic Situation cloud containing connected Parts, with Participants interacting around its edges while external Trends and Events push on it." loading="lazy" />
   <figcaption><strong>A Living Situation:</strong> participants draw a workable Space around an unfolding Situation, where interacting Parts are continuously shaped by external Trends, sudden Events, and the people engaging with it.</figcaption>
@@ -55,7 +57,9 @@ Picture a mid-sized coastal port town watching shops close and streets flood. Le
 
 Draw one shared **Space** around the port corridor, and the living **Situation** snaps into focus: long-term **Trends** (heavier container tonnage and higher storm surges), sudden **Events** (an autumn tide breaching an old quay wall), and concrete **Parts** (a single-lane access bridge, 1970s drainage culverts, port lease clauses, and insurers pulling cover). Suddenly everyone is looking at the same physical reality instead of trading blame.
 
-### Analysis and Synthesis: Two Sides of One Coin
+---
+
+## Analysis and Synthesis: Two Sides of One Coin
 Systems thinker **Russell L. Ackoff** pointed out that modern institutions default almost exclusively to **reductionism and analysis**: taking things apart to see *how* a piece works, while losing sight of the larger whole (**synthesis and holism**) that explains *why* the breakdown keeps coming back. **BUMPS®** keeps both hands on the wheel: inspecting concrete **Parts** through analysis while holding the surrounding **Space**, **Situation**, and wider landscape in view through synthesis.
 
 No Space or Situation ever sits completely alone. Every home sits inside a town, every firm inside a sector, and every sector inside a watershed. **[4.2.2 Local to Global](./03-holons-and-nested-scales.md)** shows how Places connect across scales.

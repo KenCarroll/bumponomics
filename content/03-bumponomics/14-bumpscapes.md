@@ -18,9 +18,11 @@ exit_tests:
 
 # <BumpsIcon name="bumpscape" :size="28" /> 4.6.2 Problem Landscapes
 
-Modern institutions are almost blind to how problems actually connect across a real place or organisation. National statistics flatten local breakdowns into late averages. Smart-city and GIS dashboards stream technical sensor feeds while missing human perspectives and trade-offs. Siloed municipal and corporate plans stop dead at their own borders, blind to upstream supply chains, neighbouring towns, and shared watersheds.
+Modern institutions are almost blind to how problems actually connect across a real place, supply chain, or organisation.
 
-Mapping **WHO'S R-ARSED** explains why that blindness sticks around. Households, neighbourhoods, and ecosystems stay **Suffering** from cascading shocks nobody locally caused. Central bureaus and siloed ministries stay **Orchestrating & Hindering**, flattening place-specific reality into averages. And extractive operators keep **Weaponising** the jurisdictional cracks between local, national, and ecological boundaries.
+**BUMPONOMICS®** answers that blindness with **BUMPSCAPES™**: dynamic, privacy-preserving problem landscapes built from corroborated, 4D-weighted evidence that restore a shared coupling medium across silos while protecting local practical know-how.
+
+Mapping **WHO'S R-ARSED** explains why institutional blindness sticks around. Households, neighbourhoods, and ecosystems stay **Suffering** from cascading shocks nobody locally caused. Central bureaus and siloed ministries stay **Orchestrating & Hindering**, flattening place-specific reality into averages. And extractive operators keep **Weaponising** the jurisdictional cracks between local, national, and ecological boundaries.
 
 ---
 

@@ -42,8 +42,6 @@ Standard economics treats aggregate growth (above all, GDP expansion) as its def
 
 Everyday life makes that split obvious. When **Simon Kuznets** first presented national income accounts to the U.S. Congress in 1934, he explicitly warned lawmakers not to confuse raw income volume with national wellbeing. Nearly a century later, policy still treats rising GDP as automatic human flourishing.
 
-Look at two ordinary cases. A region records rising GDP from gridlocked traffic, flood-damage repairs, and stress-related hospital bills. That is **Growth Without Progress**. Now look at a city that insulates damp social housing. Household energy bills drop and winter hospital admissions fall, shrinking raw utility and emergency turnover while transforming human health. That is **Progress Without Growth**.
-
 Growth can be positive, negative, or neutral depending on *what* is growing and who pays for it. Progress always asks whether living **States-of-Beings** and their operating environment actually got better. Putting Progress first also walks straight past the sterile ideological trench war between *"growth at all costs"* and *"degrowth everywhere"*. Clean water, medical knowledge, and ecological restoration should grow. Wasteful churn and toxic extraction should shrink.
 
 ---
@@ -55,6 +53,8 @@ Putting progress at the centre does not turn growth into a cartoon villain. **BU
 1. **Growth Without Progress *(Negative)*:** Output, debt, or footprint expands while living **States-of-Beings** or ecosystems degrade, registering honestly as negative progress (`-`).
 2. **Progress Without Growth *(Positive)*:** People, organisations, or communities become healthier, tougher, and more capable without getting physically larger.
 3. **Progress Through Growth *(Positive)*:** Real expansion in knowledge, clean infrastructure, or ecological abundance strengthens living viability and widens **+GIVE** (*Gross Increased Variety of Environment*).
+
+Real economies show all three side by side. A region recording rising GDP from gridlocked traffic, flood-damage repairs, and stress-related hospital bills illustrates **Growth Without Progress**. A city insulating damp social housing sees utility and emergency turnover shrink while winter hospital admissions fall, illustrating **Progress Without Growth**. Expanding clean water networks, open medical knowledge, or restored coastal wetlands delivers **Progress Through Growth**.
 
 ---
 

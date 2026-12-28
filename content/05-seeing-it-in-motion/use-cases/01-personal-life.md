@@ -31,7 +31,7 @@ Next, a personal **Compass** nails down your own *Direction*, *Anti-Direction*, 
 
 ---
 
-## Illustrative Scenario: Breaking a Commute-and-Debt Treadmill
+## Two Personal Scenarios: Changing a Loop or Changing Place
 
 Picture a thirty-five-year-old warehouse supervisor living on the outer fringe of a large city. Headline rent sits slightly lower than closer to work, yet the ninety-minute each-way commute swallows fifteen hours every week. Wiped out by Friday, she leans on convenience takeaways, late-night online orders, and a financed car loan that eats every modest pay rise.
 
