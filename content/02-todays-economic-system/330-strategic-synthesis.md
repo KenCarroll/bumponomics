@@ -22,7 +22,7 @@ exit_tests:
 
 In **Section 3.2 Situational Analysis**, we used Chapter 3.1's **5Ws and How** diagnostically — examining our need for change (`3.2.1`), living humans and conflict (`3.2.2`), our inherited terrain (`3.2.3`), our converging timing window (`3.2.4`), our five finite resources (`3.2.5`), and our rudderless current steering (`3.2.6`).
 
-**Section 3.3 Strategic Synthesis** takes that exact same **5W+H** discipline and flips it forward — transforming our honest diagnosis of *what is* into deliberate strategic choices about **how we move next**.
+**Section 3.3 Strategic Synthesis** takes those exact same **six strategy questions** and flips them forward — transforming our honest diagnosis of *what is* into deliberate strategic choices about **how we move next**.
 
 ---
 

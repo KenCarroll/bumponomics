@@ -48,7 +48,7 @@ First, look at the **repeated, limited vocabulary** people reach for when trying
 
 Second, **despite problems sitting everywhere, they are remarkably hard to find, access, and act on.** Modern countries maintain meticulous public registers for land titles, companies, patents, and taxes.
 
-Yet almost nowhere do citizens, businesses, or councils have a shared public means to register and collaborate on live problems with plain visibility into *who is doing what, where, when, why, and how* (combining **5W+H** clarity with root-cause questioning like **Sakichi Toyoda's** *Five Whys*). Affected people are left repeating the same isolated struggles in the dark.
+Yet almost nowhere do citizens, businesses, or councils have a shared public means to register and collaborate on live problems with plain visibility into *why it matters, who is acting, where, when, what is at stake, and how* (combining the six plain questions with root-cause questioning like **Sakichi Toyoda's** *Five Whys*). Affected people are left repeating the same isolated struggles in the dark.
 
 ---
 

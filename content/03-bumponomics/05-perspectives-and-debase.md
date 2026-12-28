@@ -37,7 +37,7 @@ In **BUMPONOMICS®**, differing perspectives are not noise. They are vital econo
 
 Comparing how people react to the exact same situation gives you three clear readouts: **Same for me** (corroborated shared reality), **Different for me** (divergent stakes or hidden asymmetries where one party's comfort rests on another's strain), and **New for me** (an unseen blind spot caught before it blows up).
 
-Standing around a shared problem opens up the full **`5W+H`** inquiry that flat spreadsheets miss: ***Who** is forming or hit by it? **What** sits inside versus outside its boundary? **Where** does it sit across places and Spaces? **When** did it form? **Why** is it a gap against what participants need? And **How** did it form and how might it be transformed?*
+Standing around a shared problem opens up all **six plain questions** that flat spreadsheets miss: ***Why** is it a gap against what participants need? **Who** is forming or hit by it? **Where** does it sit across places and Spaces? **When** did it form? **What** sits inside versus outside its boundary? And **How** did it form and how might it be transformed?*
 
 ### Stepping Off Your Own Base: DEBASE
 

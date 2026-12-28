@@ -96,7 +96,7 @@ title: "Table of Contents"
 **[4.3 Participants](./03-bumponomics/33-participants.md)**
 * **[4.3.1 States-of-Beings](./03-bumponomics/331-states-of-beings.md):** Living vitality, Needs, finite lifecycles, and our 4.2-billion-year lineage (**LUCA**).
 * **[4.3.2 Energy and Bandwidth](./03-bumponomics/332-energy-and-bandwidth.md):** Acquiring and dissipating energy, human external energy extensions, and finite mental attention.
-* **[4.3.3 Sensemaking](./03-bumponomics/05-perspectives-and-debase.md):** Divergent lived perspectives (including *"I see no problem"*), `5W+H`, and **DEBASE**.
+* **[4.3.3 Sensemaking](./03-bumponomics/05-perspectives-and-debase.md):** Divergent lived perspectives (including *"I see no problem"*), the six plain questions, and **DEBASE**.
 * **[4.3.4 Ways of Organising](./03-bumponomics/09-polycentric-governance.md):** Dunbar's ~150, emergent **Swarms**, relational **Power** (WHO'S R-ARSED), Five Ways of Organising, and polycentric safeguards.
 * **[4.3.5 Game Theory](./03-bumponomics/336-game-theory.md):** Finite vs. infinite games (**Carse**, 1986), repeated games in humans and animals (**Axelrod**, 1984; **Maynard Smith & Price**, 1973), and **Forgiving Tit-for-Tat** (**Nowak & Sigmund**, 1992).
 

@@ -7,7 +7,7 @@ title: "The BUMPONOMICS® Playbook on One Page"
 
 # <BumpsIcon name="playbook" :size="28" /> The BUMPONOMICS® Playbook on One Page
 
-Everything in **BUMPONOMICS®** — usable in a household, a boardroom, a council chamber, or a cross-border coalition, with zero software required — works like a normal, grounded **strategy conversation**. Walk through any live collection of problems using the six everyday **5W+H** questions (**Why, Who, Where, When, What, How**), and each question maps straight onto the **BUMPS®** tool built to answer it, ordered from highest to lowest consequence by the **[Decision-Making Ladder of Consequences](/03-bumponomics/37-decision-making)** (*Compass → Place → Participants → Problems → Posture → Action*).
+Everything in **BUMPONOMICS®** — usable in a household, a boardroom, a council chamber, or a cross-border coalition, with zero software required — works like a normal, grounded **strategy conversation**. Walk through any live collection of problems using the **six plain strategy questions** (**Why, Who, Where, When, What, How**), and each question maps straight onto the **BUMPS®** tool built to answer it, ordered from highest to lowest consequence by the **[Decision-Making Ladder of Consequences](/03-bumponomics/37-decision-making)** (*Compass → Place → Participants → Problems → Posture → Action*).
 
 | Strategy Question | Plain-English Prompt | BUMPS® Tool That Answers It |
 | :--- | :--- | :--- |

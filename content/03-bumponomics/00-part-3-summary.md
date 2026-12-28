@@ -46,9 +46,9 @@ The road was deeply bumpy, and the only way through was breaking one huge, messy
 
 ## How Part IV Maps to Part III's Strategy Framework
 
-Every branch of Part IV directly operationalises one of Part III's **5W+H** strategic choices (**Why, Who, Where, When, What, How**) — so tackling any live collection of **BUMPS®** problems feels like a normal, grounded strategy conversation rather than a specialist ritual (see the 1-page **[Playbook](/playbook)** for the quick-reference map):
+Every branch of Part IV directly operationalises one of Part III's **six strategy questions** (**Why, Who, Where, When, What, How**) — so tackling any live collection of **BUMPS®** problems feels like a normal, grounded strategy conversation rather than a specialist ritual (see the 1-page **[Playbook](/playbook)** for the quick-reference map):
 
-| Part III (`5W+H`) | Strategic Choice (`3.3`) | Operationalised in Part IV (`BUMPONOMICS®`) |
+| Strategy Question | Strategic Choice (`3.3`) | Operationalised in Part IV (`BUMPONOMICS®`) |
 | :--- | :--- | :--- |
 | **Why** *(Purpose & Course)* | Living vitality (`3.3.1`) | **4.1 Setting Course** ([4.1.1](./06-compasses.md)–[4.1.3](./01b-progress-over-growth.md)) — Compass, Theory of Progress, Progress Over Growth |
 | **Who** *(Living Participants)* | Independent cohorts (`3.3.2`) | **[4.3 Participants](./33-participants.md)** (States-of-Beings, Bandwidth, DEBASE, Swarms, Game Theory) + **4.7 Living & AI** |

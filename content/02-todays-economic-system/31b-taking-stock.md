@@ -41,6 +41,6 @@ Putting Chapter 3.1's **5Ws and How** — and their explicit opposites — direc
 Everything inside that **Navigable Channel** remains open to honest inquiry. Over the six subchapters that follow (`3.2.1` to `3.2.6`), we walk through each diagnostic question in order — before transforming every single answer into deliberate strategic choices in **Section 3.3 Strategic Synthesis**. That starts with **[3.2.1 Why — The Need for Change](./322-why-situational.md)**.
 
 > [!IMPORTANT] Key Points
-> - **Diagnostic 5W+H (In & Out):** Applying *Why, Who, Where, When, What,* and *How* to Parts I–II separates what is open for honest experimentation from what we rule out.
+> - **Six Plain Diagnostic Questions (In & Out):** Applying *Why, Who, Where, When, What,* and *How* to Parts I–II separates what is open for honest experimentation from what we rule out.
 > - **Six Aligned Subchapters:** Chapters `3.2.1` to `3.2.6` unpack each diagnostic question in turn — opening with **Why (`3.2.1`)** and nesting deep dives on human study and conflict under **Who (`3.2.2`)**, before turning to our steering disciplines in **Section 3.3**.
 > - **Setting Up Synthesis:** Every diagnostic row here pairs one-for-one with its strategic transformation in **Section 3.3**.
