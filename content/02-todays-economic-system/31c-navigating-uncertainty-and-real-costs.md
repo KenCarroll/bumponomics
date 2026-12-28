@@ -8,7 +8,7 @@ introduces:
   - "Cross-Scale and Intergenerational Cost Collisions"
 out_of_scope:
   - "Comparing competing strategic directions for society (handled in Chapter 3.3.3)."
-  - "Coordinating independent cohorts via minimum specification (handled in Chapter 3.3.1)."
+  - "Coordinating independent cohorts via minimum specification (handled in Chapter 3.3.2)."
   - "Introducing Part IV framework vocabulary or quantitative pricing formulas."
 exit_tests:
   - "Pairs Wack's (1985) scenario thinking with Sharpe's (2013) Three Horizons (H1, H2, H3) to explain why single-line forecasts fail."
@@ -20,7 +20,7 @@ exit_tests:
 
 # <BumpsIcon name="time" :size="28" /> 3.3.4 When — Uncertainty and Consequences
 
-With **Who** (`3.3.1`), **Why** (`3.3.2`), and **Where** (`3.3.3`) clear, **Strategic Synthesis** turns to **When**: reading shifting horizons honestly and facing real consequences across scale and time.
+With **Why** (`3.3.1`), **Who** (`3.3.2`), and **Where** (`3.3.3`) clear, **Strategic Synthesis** turns to **When**: reading shifting horizons honestly and facing real consequences across scale and time.
 
 Between **Now** and any distant **Future**, technologies break open, demographics turn, climate shocks hit, and people's own priorities change. Anyone who has tried to plan a family's future across Brexit, rising living costs, and a shifting job market knows how fast a neat five-year spreadsheet turns into fiction.
 

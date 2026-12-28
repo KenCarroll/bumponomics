@@ -1,8 +1,8 @@
 ---
 layout: doc
-title: "3.3.2 Why — Living Vitality"
+title: "3.3.1 Why — Living Vitality"
 status: active
-objective: "Transform the diagnostic drivers from Section 3.2.2 into a concrete strategic purpose — aligning human ingenuity with living vitality across Micro, Meso, and Macro scales — while confronting hard measurement and scarcity tensions."
+objective: "Transform the diagnostic drivers from Section 3.2.1 into a concrete strategic purpose — aligning human ingenuity with living vitality across Micro, Meso, and Macro scales — while confronting hard measurement and scarcity tensions."
 introduces:
   - "Strategic Why (Living Vitality Alignment)"
 out_of_scope:
@@ -11,12 +11,12 @@ out_of_scope:
 exit_tests:
   - "Grounds the shift from volume-blind turnover to living vitality using Beer (1985) and Amartya Sen's Capability Approach (1999)."
   - "Confronts the hardest counter-argument: why GDP persists despite its flaws (measurability and comparability) and how living vitality avoids becoming vague, unmeasurable rhetoric."
-  - "States explicit Why-Not limits and bridges cleanly into Chapter 3.3.3 Where — Many Directions, Common Means."
+  - "States explicit Why-Not limits and bridges cleanly into Chapter 3.3.2 Who — Independent Cohorts."
 ---
 
 <BumpsIcon name="deciding" eyebrow="Part III · 3.3 Strategic Synthesis" />
 
-# <BumpsIcon name="deciding" :size="28" /> 3.3.2 Why — Living Vitality
+# <BumpsIcon name="deciding" :size="28" /> 3.3.1 Why — Living Vitality
 
 Try a blunt thought experiment I often come back to: **remove money for a moment.**
 
@@ -24,7 +24,7 @@ Imagine money were no longer a factor in our decisions. Suppose the only way to 
 
 The Wright brothers built an aeroplane out of sheer human drive, yet how many people would build a jumbo jet without monetary incentives? Remove money and you immediately see the gap between what humans actually value and what today's economy keeps churning out on momentum alone.
 
-Chapter 3.2.2 explored our lived desire for change. **Strategic Synthesis** turns that desire into a deliberate choice of purpose: *what is an economy actually for, and what outcomes deserve our finite lives?*
+Chapter 3.2.1 explored our lived need for change. **Strategic Synthesis** turns that need into a deliberate choice of purpose: *what is an economy actually for, and what outcomes deserve our finite lives?*
 
 ---
 
@@ -56,4 +56,4 @@ That is exactly why aligning around living vitality can never stop at warm rheto
 
 Choosing living vitality makes **Why Not** crystal clear. We leave behind raw throughput chased for its own sake, short-term financial wins bought by exhausting staff or stripping ecosystems, and prestige projects that burn finite time and trust without relieving real human strain.
 
-With **Who** carries change (`3.3.1`) and **Why** we move (`3.3.2`) clear, the next strategic question asks **Where**: weighing the competing societal directions people argue over today and choosing our common heading in **[3.3.3 Where — Many Directions, Common Means](./32-many-directions-common-means.md)**.
+Once **Why** we move (`3.3.1`) is clear, the next strategic question is **Who** carries that change forward without a central commander: **[3.3.2 Who — Independent Cohorts](./331-who-synthesis.md)**.

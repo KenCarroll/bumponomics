@@ -66,4 +66,4 @@ The catch is what price signals leave in the dark. A market price tells you what
 
 That diagnosis sets our **How Not** boundary plainly. We rule out waiting for a mythical central planner to engineer society from above. We leave aside GDP autopilot that mistakes volume for wellbeing. And we stop relying on isolated single-issue patches that ignore cross-boundary consequences.
 
-With all six diagnostic questions of **Situational Analysis (`3.2.1`–`3.2.6`)** now on the table — who we are, why we need change, where we stand, when the clocks collide, what finite resources constrain us, and how rudderless our current steering has become — we are ready to flip diagnosis into deliberate choice in **[3.3 Strategic Synthesis](./330-strategic-synthesis.md)**.
+With all six diagnostic questions of **Situational Analysis (`3.2.1`–`3.2.6`)** now on the table — why we need change, who we are, where we stand, when the clocks collide, what finite resources constrain us, and how rudderless our current steering has become — we are ready to flip diagnosis into deliberate choice in **[3.3 Strategic Synthesis](./330-strategic-synthesis.md)**.

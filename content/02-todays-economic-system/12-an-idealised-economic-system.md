@@ -61,7 +61,7 @@ As systems thinker **Donella Meadows** (*Thinking in Systems*, 2008) showed, a s
 
 ## Nine Simple Principles to Steer Emergent Behaviour
 
-As **Craig Reynolds's** *Boids* simulation (Chapter 3.3.1) showed, a flock needs no central conductor: simple local rules produce global **cohesion, coherence, and adaptability**. In human societies, where people hold competing interests and real conflicts, simple principles act as shared constitutional guardrails for negotiating differences rather than mechanical flocking.
+As **Craig Reynolds's** *Boids* simulation (Chapter 3.3.2) showed, a flock needs no central conductor: simple local rules produce global **cohesion, coherence, and adaptability**. In human societies, where people hold competing interests and real conflicts, simple principles act as shared constitutional guardrails for negotiating differences rather than mechanical flocking.
 
 A **Viable Economic Model** works the same way. Instead of imposing a giant central rulebook, it rewires our shared reality through **nine simple, hard-to-argue-against principles** grouped in three triads, each set out with a plain **Statement**, **Rationale**, and **Implication**:
 

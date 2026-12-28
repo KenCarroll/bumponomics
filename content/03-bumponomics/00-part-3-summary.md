@@ -44,7 +44,18 @@ The road was deeply bumpy, and the only way through was breaking one huge, messy
 
 ---
 
-## How Part IV Unfolds
+## How Part IV Maps to Part III's Strategy Framework
+
+Every branch of Part IV directly operationalises one of Part III's **5W+H** strategic choices (**Why, Who, Where, When, What, How**) — turning the design brief into a working progress engine:
+
+| Part III (`5W+H`) | Strategic Choice (`3.3`) | Operationalised in Part IV (`BUMPONOMICS®`) |
+| :--- | :--- | :--- |
+| **Why** *(Purpose & Course)* | Living vitality (`3.3.1`) | **4.1 Setting Course** ([4.1.1](./06-compasses.md)–[4.1.3](./01b-progress-over-growth.md)) — Compass, Theory of Progress, Progress Over Growth |
+| **Who** *(Living Participants)* | Independent cohorts (`3.3.2`) | **[4.3 Participants](./33-participants.md)** (States-of-Beings, Bandwidth, DEBASE, Swarms, Game Theory) + **4.7 Living & AI** |
+| **Where** *(Places & Scales)* | Starting terrain & common means (`3.3.3`) | **[4.2 Places](./32-places.md)** — Situations, Local to Global, The Technosphere |
+| **When** *(Timing & Dynamics)* | Uncertainty & consequences (`3.3.4`) | **[4.4.6 Problem Dynamics](./346-problem-dynamics.md)** (tipping points), **[4.6.3 Problem Strata](./15-bumpstrata.md)** (time layers), & **[4.5.1 SPARRING](./16-the-sparring-engine.md)** (*negligible gains* stop rule) |
+| **What** *(The Core Unit)* | Viable Economic Model (`3.3.5`) | **[4.4 Problems](./34-problems.md)** (4Ds, Proof-of-Problem, Forming, Complexity) + **[4.6 Visualising Problems](./36-visualising-problems.md)** (`BUMPSCAPES™`) |
+| **How** *(Execution & Integration)* | Problem-solving problem solving (`3.3.6`) | **[4.5 Putting Them in Motion](./35-putting-them-in-motion.md)** (`SPARRING` & `TRADE-OFFS`), **[4.8 Decision Making](./37-decision-making.md)**, & **4.9 Integration** |
 
 Following **BUMPS®** thinking itself, Part IV begins by setting our **Compass** and course (`4.1`), walks through each major design problem encountered along the way (`4.2–4.7`), distils every choice into the **Decision-Making Ladder of Consequences** (`4.8`), and closes by proving how the engine integrates cleanly with existing methods, policies, and economies (`4.9`):
 

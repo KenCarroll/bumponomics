@@ -79,8 +79,9 @@ function buildBookSidebar(contentRoot) {
           link: '/02-todays-economic-system/31b-taking-stock',
           collapsed: false,
           items: [
+            d('02-todays-economic-system/322-why-situational'),
             {
-              text: '3.2.1 Who — Living Participants',
+              text: '3.2.2 Who — Living Participants',
               link: '/02-todays-economic-system/321-who-situational',
               collapsed: false,
               items: [
@@ -88,7 +89,6 @@ function buildBookSidebar(contentRoot) {
                 d('02-todays-economic-system/230-human-conflict')
               ]
             },
-            d('02-todays-economic-system/322-why-situational'),
             d('02-todays-economic-system/323-where-situational'),
             d('02-todays-economic-system/324-when-situational'),
             d('02-todays-economic-system/325-what-situational'),
@@ -100,8 +100,8 @@ function buildBookSidebar(contentRoot) {
           link: '/02-todays-economic-system/330-strategic-synthesis',
           collapsed: false,
           items: [
-            d('02-todays-economic-system/331-who-synthesis'),
             d('02-todays-economic-system/332-why-synthesis'),
+            d('02-todays-economic-system/331-who-synthesis'),
             d('02-todays-economic-system/32-many-directions-common-means'),
             d('02-todays-economic-system/31c-navigating-uncertainty-and-real-costs'),
             d('02-todays-economic-system/12-an-idealised-economic-system'),

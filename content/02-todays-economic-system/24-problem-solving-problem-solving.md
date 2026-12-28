@@ -21,7 +21,7 @@ exit_tests:
 
 # <BumpsIcon name="skill" :size="28" /> 3.3.6 How — Problem-Solving Problem Solving
 
-Our **Situational Analysis** (`3.2.1`–`3.2.6`) laid out our starting **5Ws and How**. Our **Strategic Synthesis** (`3.3.1`–`3.3.5`) answered **Who**, **Why**, **Where**, **When**, and **What** — landing on a nine-principle **Viable Economic Model**.
+Our **Situational Analysis** (`3.2.1`–`3.2.6`) laid out our starting **5Ws and How**. Our **Strategic Synthesis** (`3.3.1`–`3.3.5`) answered **Why**, **Who**, **Where**, **When**, and **What** — landing on a nine-principle **Viable Economic Model**.
 
 Turning now to the decisive **How**, three plain choices sit on the table:
 

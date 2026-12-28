@@ -1,13 +1,13 @@
 ---
 layout: doc
-title: "3.2.2 Why — The Need for Change"
+title: "3.2.1 Why — The Need for Change"
 status: active
 objective: "Explore why genuine strategic movement requires both lived dissatisfaction across personal, professional, and social life and the ability to imagine a better destination worth aiming for."
 introduces:
   - "Diagnostic Why (Need for Change: Push and Pull)"
 out_of_scope:
   - "Repeating the detailed structural mechanics already analysed in Parts I and II."
-  - "Defining the specific future purpose in Strategic Synthesis (handled in Chapter 3.3.2)."
+  - "Defining the specific future purpose in Strategic Synthesis (handled in Chapter 3.3.1)."
   - "Introducing Part IV framework vocabulary or formal severity-scoring mechanics."
 exit_tests:
   - "Grounds the push for change in the author's lived cross-scale experience across personal, professional, and societal strain (priming discomfort, disadvantage, dysfunction, and demise)."
@@ -17,7 +17,7 @@ exit_tests:
 
 <BumpsIcon name="deciding" eyebrow="Part III · 3.2 Situational Analysis" />
 
-# <BumpsIcon name="deciding" :size="28" /> 3.2.2 Why — The Need for Change
+# <BumpsIcon name="deciding" :size="28" /> 3.2.1 Why — The Need for Change
 
 You do not decide to challenge an entire economic system because of a neat chart in a textbook. You challenge it when the life you love collides head-on with a world that feels built for something else, and you realise you cannot sit back and let it keep running on autopilot.
 
@@ -63,7 +63,7 @@ Having real conviction also makes **Why Not** unmistakable. I have zero interest
 
 We choose to move for one plain, urgent reason: because the lives of our families, the dignity of our work, and the health of the world our children inherit matter too much to leave on a broken track, and because a far better horizon is worth fighting to build.
 
-Once that desire for change is alive and honest, sentiment is not enough. We have to look squarely at the exact ground beneath our feet today, starting next in **[3.2.3 Where — Our Starting Terrain](./323-where-situational.md)**.
+Once that need for change is alive and honest, the next question is **Who** actually inhabits this economy — and who holds the levers — starting next in **[3.2.2 Who — Living Participants](./321-who-situational.md)**.
 
 > [!IMPORTANT] Key Points
 > - The real **Why** behind change is never abstract: it ignites when lived strain across home, work, and society meets the courage to imagine a better place worth aiming for (**Beckhard & Harris**, 1987).

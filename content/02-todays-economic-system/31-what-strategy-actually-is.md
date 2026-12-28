@@ -12,7 +12,7 @@ out_of_scope:
   - "Applying the six questions to Parts I and II economic evidence (handled in Section 3.2)."
   - "Introducing Part IV framework vocabulary or formal scoring mechanisms."
 exit_tests:
-  - "Defines strategy through all six plain questions (5W+H: Who, Why, Where From/To, When, What, How) paired with their explicit opposites (Who Not, Why Not, Where Not, When Not, What Not, How Not) across Micro, Meso, and Macro scales."
+  - "Defines strategy through all six plain questions (5W+H: Why, Who, Where From/To, When, What, How) paired with their explicit opposites (Why Not, Who Not, Where Not, When Not, What Not, How Not) across Micro, Meso, and Macro scales."
   - "Traces strategy from ancient statecraft (Sun Tzu, Clausewitz) and post-war corporate expansion (Chandler, 1962) through Rumelt (2011), Porter (1996), and Mintzberg (1994)."
   - "Illustrates why viable journeys tack along a winding path rather than follow a rigid straight-line plan."
 ---
@@ -51,12 +51,12 @@ Strip away that consulting fog, and centuries of strategic thought boil down to 
 
 ## Six Plain Human Questions
 
-Put those four lessons together and you land back on six questions any human being understands: the **5Ws and How** (*Who, Why, Where, When, What, How*). Following **Porter's** rule that strategy is defined by what we leave out, every question carries an explicit opposite (*Who Not, Why Not, Where Not, When Not, What Not, How Not*) so there is zero guesswork about what is **in** and what is **out**:
+Put those four lessons together and you land back on six questions any human being understands: the **5Ws and How** (*Why, Who, Where, When, What, How*). Following **Porter's** rule that strategy is defined by what we leave out, every question carries an explicit opposite (*Why Not, Who Not, Where Not, When Not, What Not, How Not*) so there is zero guesswork about what is **in** and what is **out**:
 
 | Question | What Is In | What Is Out |
 | :---: | :--- | :--- |
-| <span class="q-cell-stack"><BumpsIcon name="social" :size="20" /><strong>Who</strong></span> | **Who** moves with us across households (**Micro**), organisations (**Meso**), and society (**Macro**). | **Who Not:** who we do not force to conform, and who does not get unaccountable power to steer for everyone else. |
 | <span class="q-cell-stack"><BumpsIcon name="deciding" :size="20" /><strong>Why</strong></span> | **Why** we move: the real strain pushing us or meaningful opportunity pulling us forward. | **Why Not:** vanity projects, panic, or status theatre that do not justify spending finite energy. |
+| <span class="q-cell-stack"><BumpsIcon name="social" :size="20" /><strong>Who</strong></span> | **Who** moves with us across households (**Micro**), organisations (**Meso**), and society (**Macro**). | **Who Not:** who we do not force to conform, and who does not get unaccountable power to steer for everyone else. |
 | <span class="q-cell-stack"><BumpsIcon name="direction" :size="20" /><strong>Where</strong></span> | **Where From** (our honest starting ground) and **Where To** (our chosen direction of travel). | **Where Not:** what sits *Out of Bounds* and which *Anti-Direction* we rule out. |
 | <span class="q-cell-stack"><BumpsIcon name="time" :size="20" /><strong>When</strong></span> | **When** we move: the real window, season, or shift where action actually lands. | **When Not:** moving prematurely before conditions are ready, or delaying past an irreversible threshold. |
 | <span class="q-cell-stack"><BumpsIcon name="what" :size="20" /><strong>What</strong></span> | **What** finite time, resources, attention, and energy we deliberately commit. | **What Not:** what we set aside, decline to spend, or never treat as infinite and free. |

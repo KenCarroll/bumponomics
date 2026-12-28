@@ -1,23 +1,23 @@
 ---
 layout: doc
-title: "3.2.1 Who — Living Participants"
+title: "3.2.2 Who — Living Participants"
 status: active
 objective: "Establish who actually inhabits today's economic system across Micro, Meso, and Macro scales, confront the hidden power and agency tensions behind 'who steers', and introduce the two deep dives on studying humans and human conflict."
 introduces:
   - "Diagnostic Who Across Three Scales"
 out_of_scope:
-  - "Detailed comparison of philosophy, psychology, sociology, and anthropology (handled in Chapter 3.2.1.1)."
-  - "Emotional triggers, escalation spirals, and conflict transformation (handled in Chapter 3.2.1.2)."
-  - "Designing cohort coordination in Strategic Synthesis (handled in Chapter 3.3.1)."
+  - "Detailed comparison of philosophy, psychology, sociology, and anthropology (handled in Chapter 3.2.2.1)."
+  - "Emotional triggers, escalation spirals, and conflict transformation (handled in Chapter 3.2.2.2)."
+  - "Designing cohort coordination in Strategic Synthesis (handled in Chapter 3.3.2)."
 exit_tests:
   - "Contrasts the textbook 'representative agent' against real living actors across Micro, Meso, and Macro scales with distinct incentives and asymmetric power."
   - "Confronts the hardest counter-argument to decentralised agency (why people often crave decisive central authority in a crisis) while stating clear Who-Not boundaries."
-  - "Bridges cleanly into Chapter 3.2.1.1 Studying the Human and Chapter 3.2.1.2 Human Conflict."
+  - "Bridges cleanly into Chapter 3.2.2.1 Studying the Human and Chapter 3.2.2.2 Human Conflict."
 ---
 
 <BumpsIcon name="social" eyebrow="Part III · 3.2 Situational Analysis" />
 
-# <BumpsIcon name="social" :size="28" /> 3.2.1 Who — Living Participants
+# <BumpsIcon name="social" :size="28" /> 3.2.2 Who — Living Participants
 
 Open an economics textbook and you will meet a strange creature called the *"representative agent."* It has no ageing parents, no sleepless nights, no fierce loyalties, and no doubts. It simply earns, spends, and optimises along a smooth mathematical curve.
 
@@ -55,9 +55,9 @@ That sets our diagnostic **Who Not** boundary in plain terms. We rule out handin
 
 ## Looking Directly at the Human Being
 
-Before we diagnose *Why*, *Where*, *When*, *What*, and *How*, our Situational Analysis takes a direct look at living human beings themselves through two focused deep dives:
+Before we diagnose *Where*, *When*, *What*, and *How*, our Situational Analysis takes a direct look at living human beings themselves through two focused deep dives:
 
-* **[3.2.1.1 Studying the Human](./229-studying-the-human.md):** How philosophy, psychology, sociology, anthropology, and human ecology each capture a vital slice of human life, and why locking them in separate university silos leaves economics half-blind.
-* **[3.2.1.2 Human Conflict](./230-human-conflict.md):** Why living people carry raw emotional triggers, how everyday disputes spiral into bitter identity battles, and how conflict transformation turns clash back towards shared reality.
+* **[3.2.2.1 Studying the Human](./229-studying-the-human.md):** How philosophy, psychology, sociology, anthropology, and human ecology each capture a vital slice of human life, and why locking them in separate university silos leaves economics half-blind.
+* **[3.2.2.2 Human Conflict](./230-human-conflict.md):** Why living people carry raw emotional triggers, how everyday disputes spiral into bitter identity battles, and how conflict transformation turns clash back towards shared reality.
 
-We start by asking how humanity has studied itself in **[3.2.1.1 Studying the Human](./229-studying-the-human.md)**.
+We start by asking how humanity has studied itself in **[3.2.2.1 Studying the Human](./229-studying-the-human.md)**.

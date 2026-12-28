@@ -1,28 +1,28 @@
 ---
 layout: doc
-title: "3.3.1 Who — Independent Cohorts"
+title: "3.3.2 Who — Independent Cohorts"
 status: active
 objective: "Establish how independent cohorts across Micro, Meso, and Macro scales can coordinate large strategic manoeuvres coherently without central micromanagement, grounded in real-world polycentric examples and honest free-rider tensions."
 introduces:
   - "Minimum Specification Coordination"
   - "Independent Cohorts Strategy"
 out_of_scope:
-  - "Diagnosing human nature, psychology, or conflict escalation (handled in Section 3.2.1)."
+  - "Diagnosing human nature, psychology, or conflict escalation (handled in Section 3.2.2)."
   - "Navigating Three Horizons and real costs across time (handled in Chapter 3.3.4)."
   - "Introducing Part IV framework vocabulary or formal governance mechanics."
 exit_tests:
   - "Grounds coherent cohort coordination in Chapman's (2002) minimum specification, Reynolds's (1987) local rules, and Carse's (1986) infinite games with concrete real-world examples (IETF, Ostrom's commons)."
   - "Confronts the hardest counter-argument (free-riders, bad-faith defectors, and coordination failure without central enforcement)."
-  - "Draws a clear Who-Not boundary ruling out unaccountable central command or forced conformity, bridging into Chapter 3.3.2."
+  - "Draws a clear Who-Not boundary ruling out unaccountable central command or forced conformity, bridging into Chapter 3.3.3."
 ---
 
 <BumpsIcon name="social" eyebrow="Part III · 3.3 Strategic Synthesis" />
 
-# <BumpsIcon name="social" :size="28" /> 3.3.1 Who — Independent Cohorts
+# <BumpsIcon name="social" :size="28" /> 3.3.2 Who — Independent Cohorts
 
 Every macro shift in human history is the sum of countless smaller actions, intentional and unintentional, compounding together. Waiting for a single heroic leader, a visionary minister, or a global committee to save the day is a recipe for sitting still while the clock runs out.
 
-Section 3.2.1 showed **Who** actually inhabits today's economy: diverse living people across households (**Micro**), organisations (**Meso**), and societies (**Macro**) holding unequal power and partial sight. **Strategic Synthesis** turns that diagnosis into a practical decision: *who actually carries economic change forward, and how do millions of independent people move in the same direction without a central commander?*
+Section 3.2.2 showed **Who** actually inhabits today's economy: diverse living people across households (**Micro**), organisations (**Meso**), and societies (**Macro**) holding unequal power and partial sight. **Strategic Synthesis** turns that diagnosis into a practical decision: *who actually carries economic change forward, and how do millions of independent people move in the same direction without a central commander?*
 
 ---
 
@@ -54,4 +54,4 @@ That challenge is real, and it kills naive volunteerism on sight. Independent co
 
 Choosing independent cohorts sets an unmistakable **Who Not** boundary. We rule out handing permanent steering power to an ideological vanguard, an unaccountable elite, or an opaque central algorithm. And we leave aside trying to coerce diverse communities into one identical mould.
 
-Once we know *who* carries change forward, the next strategic choice is the heartbeat of the whole enterprise: *why* are we moving, and what purpose actually deserves our finite lives? We confront that next in **[3.3.2 Why — Living Vitality](./332-why-synthesis.md)**.
+With **Why** we move (`3.3.1`) and **Who** carries change (`3.3.2`) clear, the next strategic question asks **Where**: weighing the competing societal directions people argue over today and choosing our common heading in **[3.3.3 Where — Many Directions, Common Means](./32-many-directions-common-means.md)**.

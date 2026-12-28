@@ -9,7 +9,7 @@ introduces:
   - "second-order cybernetics (von Foerster)"
   - "Viable System Model recursion (Beer)"
 out_of_scope:
-  - "How humans study themselves and navigate conflict (Chapters 3.2.1.1 to 3.2.1.2)"
+  - "How humans study themselves and navigate conflict (Chapters 3.2.2.1 to 3.2.2.2)"
   - "Problem-transformation as the universal anchor (Chapter 3.3.6)"
   - "Nine fractal guiding principles of a Viable Economic Model (Chapter 3.3.5)"
   - "Part IV framework vocabulary or technical control-theory equations"

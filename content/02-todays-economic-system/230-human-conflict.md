@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "3.2.1.2 Human Conflict"
+title: "3.2.2.2 Human Conflict"
 status: active
 objective: "Explain how everyday emotional triggers escalate tractable disagreements into intractable identity conflicts across Micro, Meso, and Macro scales, and introduce constructive conflict transformation as a direct precursor to problem-transformation."
 introduces:
@@ -16,14 +16,14 @@ out_of_scope:
 exit_tests:
   - "Explains personal emotional triggers via LeDoux (1996) and Goleman (1995) alongside finite mental bandwidth"
   - "Distinguishes tractable disputes from intractable issue-to-identity escalation spirals citing Guy and Heidi Burgess (Beyond Intractability, 2003–present)"
-  - "Frames conflict transformation (Lederach, 2003) and massively parallel constructive action across Micro, Meso, and Macro scales, completing diagnostic Who and bridging into Chapter 3.2.2"
+  - "Frames conflict transformation (Lederach, 2003) and massively parallel constructive action across Micro, Meso, and Macro scales, completing diagnostic Who and bridging into Chapter 3.2.3"
 ---
 
-<BumpsIcon name="social" eyebrow="Part III · 3.2.1 Who" />
+<BumpsIcon name="social" eyebrow="Part III · 3.2.2 Who" />
 
-# <BumpsIcon name="social" :size="28" /> 3.2.1.2 Human Conflict
+# <BumpsIcon name="social" :size="28" /> 3.2.2.2 Human Conflict
 
-Studying how humans think, feel, and organise (Chapter 3.2.1.1) exposes one truth no honest economic strategy can dodge: **people disagree, collide, and escalate.**
+Studying how humans think, feel, and organise (Chapter 3.2.2.1) exposes one truth no honest economic strategy can dodge: **people disagree, collide, and escalate.**
 
 Living humans are not cool calculators sitting in a quiet lab. We carry nervous systems, scars, loyalties, and personal **triggers** that can set off a kitchen table, a workplace meeting, or a public square in seconds.
 
@@ -69,4 +69,4 @@ One of the sharpest practical lessons from **Guy and Heidi Burgess** is that int
 
 Peacebuilders learned the hard way what economists still miss: **deep human conflicts cannot be "solved" once and for all. They have to be transformed continuously around shared, verifiable reality.**
 
-With **Who (`3.2.1`)** now grounded in real human nature and conflict, our Situational Analysis turns to what actually moves people to seek a better horizon: **[3.2.2 Why — The Need for Change](./322-why-situational.md)**.
+With **Why (`3.2.1`)** and **Who (`3.2.2`)** now grounded in real human nature and conflict, we look squarely at the exact ground beneath our feet today: **[3.2.3 Where — Our Starting Terrain](./323-where-situational.md)**.

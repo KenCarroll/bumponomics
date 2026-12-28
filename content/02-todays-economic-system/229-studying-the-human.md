@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: "3.2.1.1 Studying the Human"
+title: "3.2.2.1 Studying the Human"
 status: active
 objective: "Map how philosophy, psychology, sociology, anthropology, and human ecology study human behaviour across Micro, Meso, and Macro scales, and show why fragmented human sciences still need a shared real-world anchor."
 introduces:
@@ -9,21 +9,21 @@ introduces:
   - "human ecology and nested contexts (Hawley, Bronfenbrenner)"
   - "WEIRD sampling bias (Henrich, Heine, and Norenzayan)"
 out_of_scope:
-  - "Human conflict, emotional triggers, and conflict transformation (Chapter 3.2.1.2)"
+  - "Human conflict, emotional triggers, and conflict transformation (Chapter 3.2.2.2)"
   - "Nine fractal guiding principles of a Viable Economic Model (Chapter 3.3.5)"
   - "Problem-transformation as the decisive strategic How (Chapter 3.3.6)"
   - "Part IV framework vocabulary or formal participant mechanics"
 exit_tests:
   - "Contrasts philosophy (including phenomenology), psychology, sociology, and anthropology and human ecology across their core lens and what each resists reducing humans to"
   - "Cites Aristotle, Smith (1759), Wundt (1879), Husserl, Durkheim (1895), Bronfenbrenner (1979), and Henrich, Heine, and Norenzayan (2010)"
-  - "Explains why fragmented human studies lead next into human conflict (Chapter 3.2.1.2) and our strategic choices in Section 3.3"
+  - "Explains why fragmented human studies lead next into human conflict (Chapter 3.2.2.2) and our strategic choices in Section 3.3"
 ---
 
-<BumpsIcon name="social" eyebrow="Part III · 3.2.1 Who" />
+<BumpsIcon name="social" eyebrow="Part III · 3.2.2 Who" />
 
-# <BumpsIcon name="social" :size="28" /> 3.2.1.1 Studying the Human
+# <BumpsIcon name="social" :size="28" /> 3.2.2.1 Studying the Human
 
-Chapter 3.2.1 put living human beings at the centre of our **Situational Analysis**: people across Micro, Meso, and Macro life who feel, remember, worry, cooperate, resist, and build meaning together.
+Chapter 3.2.2 put living human beings at the centre of our **Situational Analysis**: people across Micro, Meso, and Macro life who feel, remember, worry, cooperate, resist, and build meaning together.
 
 That raises an obvious question: **how have humans actually studied themselves?**
 
@@ -69,4 +69,4 @@ None of these four disciplines is wrong. None of them needs to be replaced.
 
 Yet in practice, universities, clinics, ministries, and corporations still keep them locked in separate buildings. Philosophers debate ethics in seminar rooms, psychologists treat burnout one patient at a time, sociologists trace institutional pressure, and anthropologists document cultural shifts. Rarely do they share one common ground where their insights turn into coordinated action.
 
-Studying ourselves honestly also forces one unavoidable reality into the open before we go any further: **living people collide, get triggered, and escalate.** How everyday disagreements spiral, and how conflict can be transformed constructively, takes us straight to **[3.2.1.2 Human Conflict](./230-human-conflict.md)**.
+Studying ourselves honestly also forces one unavoidable reality into the open before we go any further: **living people collide, get triggered, and escalate.** How everyday disagreements spiral, and how conflict can be transformed constructively, takes us straight to **[3.2.2.2 Human Conflict](./230-human-conflict.md)**.
