@@ -30,7 +30,7 @@ Try coordinating beyond that scale, and societies keep bouncing between two ditc
 
 ## Swarms as Emergent Relationships
 
-Most managers are trained to see an organisation as a static org chart: fixed boxes, permanent titles, and guarded turf. Once hierarchies harden around yesterday's problem, smart people spend entire careers defending silos long after the real need moved on.
+Most managers are trained to see an organisation as a static org chart: fixed boxes, permanent titles, and guarded turf. Traditional systems are one specialised **way of organising** resources and participants into a predictable network that reliably turns known inputs into known outputs. That works well for stable, repeatable production, yet once hierarchies harden around yesterday's problem, smart people spend entire careers defending silos long after the real need moved on.
 
 In **BUMPONOMICS®**, **Swarms** are not an org chart. They are an **emergent property of relationships between participants** gathering around live problem attractors, much like flocks of birds or schools of fish coordinating through local rules rather than a central boss. Seen this way, an organisation's true shape is its **constellation of live problems**: **people come and go, while the problems remain.**
 

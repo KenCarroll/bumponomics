@@ -38,7 +38,7 @@ Once modern projects required thousands of specialist components to work togethe
 
 Powered by domain sciences and systems engineering, humanity built an astonishing global **technosphere**: continental power grids, container shipping, satellite navigation, global finance, and cloud computing.
 
-At its core, a **system** is a bounded engine built to convert defined inputs into predictable outputs for a set purpose. That model is unbeatable for reliable machinery and engineered stacks where physical laws govern the parts. It turns rigid and brittle the moment the world shifts outside the box.
+At its core, a **system** is a deliberate **way of organising** resources and participants into a predictable network with a high degree of certainty of turning a known input into a known output. That bounded engine is unbeatable for reliable machinery and repeatable production where rules hold steady. It turns rigid and brittle the moment the outside world stops delivering known inputs.
 
 ---
 
