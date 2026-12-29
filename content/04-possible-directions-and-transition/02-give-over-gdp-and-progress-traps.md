@@ -32,6 +32,11 @@ Newer indices like the **Human Development Index**, the **Genuine Progress Indic
 
 In any living system (a forest, a town, a regional economy), survival depends on **variety**: the range of healthy options, capabilities, and biological diversity on hand when shocks hit. As cybernetician **W. Ross Ashby** proved in his *Law of Requisite Variety* (1956), a system stays upright in a shifting world only if its internal adaptive variety matches the disturbances thrown at it.
 
+<figure class="editorial-figure">
+  <img src="/images/give-expanding-opportunity-space.jpg" alt="Editorial book-plate illustration titled Expanding the Opportunity Space Beyond Economics contrasting a small grey Today's GDP Ledger box containing Priced Market Output Only with Unpriced and Outside the Frame sketches beside it, connected by a royal-indigo BUMPONOMICS +GIVE arrow to a wide circular living arena bounded by a sage-green Hard Biophysical Ceiling (Planetary Limits) ring with Healthy Markets at the centre radiating into Personal Vitality and Care, Science, Craft and Culture, Resilient Organisations and Civics, and Living Ecosystems." loading="lazy" />
+  <figcaption><strong>Expanding the Opportunity Space Beyond Economics:</strong> shifting from a narrow monetary ledger (GDP) to a wider living opportunity space (<strong>+GIVE</strong>) across personal vitality, craft and science, resilient organisations, and living ecosystems inside Earth's hard biophysical ceiling.</figcaption>
+</figure>
+
 **GIVE** is not a single composite number you can game by trading away a river for extra job certificates. It works as a **two-part check**: staying strictly inside hard natural limits while growing **useful, living variety** instead of dead clutter (Chapter 2.2.3):
 
 * **Positive Progress (+GIVE):** A move lifts individual and collective States-of-Beings *while widening* future options, resilience, and living variety.

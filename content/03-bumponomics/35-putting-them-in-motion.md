@@ -43,6 +43,10 @@ Inside **BUMPS®**, building a standalone **Solution** is one legitimate strateg
 
 Yet for actors aiming at lasting viability, treating standalone solutions as the **action of last resort** unlocks sharper moves first: **Evolving** a constraint into a natural enabler (just as lungs breathe air without ventilators, or a windmill turns wind itself into power rather than burning fuel in an engine), **Dissolving** the broken rule generating the strain, or **Absolving** minor noise without fuss.
 
+This is also how living agents evolve. Every time a participant transforms a problem instead of leaning on a permanent crutch, it updates its own mental models, skills, or biology to absorb that strain. Yesterday's breakdown becomes today's built-in capability, freeing energy to absorb bigger opportunities and higher-order problems.
+
+Because added internal complexity carries ongoing energy and maintenance costs, no single participant can absorb every strain alone. Viable agents stay selective, absorbing recurring, high-leverage strains into lasting abilities while dissolving or absolving minor noise. When a situation's complexity exceeds what one agent can carry, **organising** with others (cooperating, coordinating, collaborating, or swarming) pools **collective variety** to match it.
+
 ---
 
 ## <BumpsIcon name="review" :size="19" /> Single, Double, and Triple-Loop Learning
