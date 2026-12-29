@@ -61,11 +61,32 @@ Adding actors does not merely add variables; it multiplies complexity in three d
 
 ---
 
-## 3. Next Derivation Steps (In Progress)
+## 3. Dual-Layer Bumps & The Computed BUMPSCAPE™ Lens (Option C)
 
-To complete the formal specification before implementing the next-generation postage-stamp simulator:
+**Decision (2026-12-29):** Adopt the **Dual-Layer Model** separating objective physical reality from relational problem topography:
 
-* **Step (3):** Formalise **Bumps, 4D Escalation, and Multi-Dimensional Obstacle Mass** on the $n \times n$ grid.
-* **Step (4):** Formalise **SPARRING, Problem Fragmentation (`BUMPS` → `LUMPS`), and Multi-Bump `TRADE-OFFS`** (including when an actor moves vs. stays to fight a bump).
+### 3.1 Ground Layer — Objective $n \times n$ Pixel Reality
+* No hardcoded "bump objects" exist in the underlying physics.
+* Only the coupled $n \times n$ pixel grid ($N, S, K, T$) and living actors ($A$) exist as ground truth.
+* Each pixel $p_{i,j}$ carries its actual physical state $x_{i,j}(t)$, coupled to neighbours via coupling degree $K$.
+
+### 3.2 Computed Top Layer — The BUMPSCAPE™ Lens
+A **Bump** is computed live wherever one or more actors experience a mismatch between their expected/needed state and actual pixel reality:
+
+$$\Delta_{a}(p_{i,j}, t) = \big|E_{a}(p_{i,j}) - x_{i,j}(t)\big|$$
+
+From that mismatch field, every physical dimension of a **Bump** emerges automatically:
+* **Height (4D Severity):** Magnitude of the mismatch $\Delta$ scaled to living impact (*Discomfort → Disadvantage → Dysfunction → Demise*).
+* **Breadth / Footprint:** Spatial area of connected coupled pixels ($K > 0$) sharing the mismatch, weighted by **multi-party corroboration** (*Proof-of-Problem* — how many distinct actors experience $\Delta > 0$ on that cluster).
+* **Mass / Resistance:** Total energy required to shift the coupled pixel cluster to a stable new state without it snapping back via neighbour coupling $K$.
+* **Literal DEBASE Lens:** Switching the visual overlay from Actor $a_1$'s perspective to Actor $a_2$'s perspective — or to the corroborated collective view — **literally redraws the contour mountains over the exact same underlying pixels**, proving visually that pixels are objective reality while bumps are relational.
+
+---
+
+## 4. Next Derivation Steps (In Progress)
+
+To complete the formal specification before implementing the $n \times n$ postage-stamp simulator:
+
+* **Step (4):** Formalise **SPARRING, Problem Fragmentation (`BUMPS` → `LUMPS`), and Multi-Bump `TRADE-OFFS`** (including when an actor moves vs. stays to modify pixels, and how shifting coupled pixels spawns secondary mismatches).
 * **Step (5):** Formalise **`+GIVE` (Gross Increased Variety of Environment)** as a measurable mathematical quantity on the $n \times n$ stamp (distinguishing structured navigable variety from dead uniformity and random noise).
-* **Step (6):** Implement the minimal, unscripted $n \times n$ postage-stamp simulator directly from Steps (1)–(5) and run controlled experiments.
+* **Step (6):** Implement the minimal, unscripted $n \times n$ dual-layer postage-stamp simulator directly from Steps (1)–(5) and run controlled experiments.
