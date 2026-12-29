@@ -108,9 +108,27 @@ On each tick, an actor experiencing boundary stress $\Delta > 0$ allocates finit
 
 ---
 
-## 5. Next Derivation Steps (In Progress)
+## 5. Measuring `+GIVE` on the $n \times n$ Stamp (Option 5C)
 
-To complete the formal specification before implementing the $n \times n$ dual-layer postage-stamp simulator:
+**Decision (2026-12-29):** Define **GIVE** (*Gross Increased Variety of Environment*) as a composite metric combining living viability with structured environmental variety:
 
-* **Step (5):** Formalise **`+GIVE` (Gross Increased Variety of Environment)** as a measurable mathematical quantity on the $n \times n$ stamp (distinguishing structured navigable variety from dead uniformity and random noise).
-* **Step (6):** Implement the minimal, unscripted $n \times n$ dual-layer postage-stamp simulator directly from Steps (1)–(5) and run controlled experiments.
+$$\text{GIVE}(t) = \text{Viability}(t) \times \text{StructuredVariety}(t)$$
+
+Where:
+1. **Living Viability (`0 → 1`):** Fraction of living actors operating within safe 4D bounds (low prediction-error strain $\Delta$, positive energy reserve, zero collapse into *Demise*).
+2. **Structured Variety (`0 → 1`):** Spatial Shannon entropy of pixel states across the $n \times n$ grid weighted by local spatial coherence (edge-of-chaos complexity):
+   * **Dead uniformity** (all pixels identical) $\implies \text{StructuredVariety} = 0 \implies \text{GIVE} = 0$.
+   * **Random TV static** (maximum entropy, zero coherence) $\implies \text{StructuredVariety} \to 0 \implies \text{GIVE} \to 0$.
+   * **Destructive extraction / unmanaged collisions** $\implies \text{Viability} \to 0 \implies \text{GIVE} \to 0$.
+   * **Manufactured busywork** $\implies$ burns energy without expanding either term $\implies \Delta\text{GIVE} \le 0$.
+   * **Effective SPARRING & Nested Markov Blankets** $\implies$ shrinks 4D strain while sustaining rich, navigable pixel structure $\implies \mathbf{+\text{GIVE} > 0}$.
+
+---
+
+## 6. Implementation — Dual-Layer $n \times n$ Postage-Stamp Research Lab
+
+Implemented directly from Sections 1–5 (zero hardcoded phases, pure local physics) in the local research sandbox (`scratch/bumpswarms_stamp_lab.html`):
+* **Ground Layer:** Coupled $24 \times 24$ pixel field ($N = 576$, continuous state $x_{i,j} \in [0, 1]$, tunable neighbour coupling $K$, autonomous drift $T$).
+* **Actors & Markov Blankets:** Autonomous agents with finite energy (*TRADE-OFFS*), local sensory/active blanket radius, perspective divergence $D$ (two distinct expectation cohorts), Move-vs.-Spar rules, and emergent coupled higher-order blankets (swarms/holons).
+* **Literal DEBASE Lens Switcher:** Toggle live between *Ground Truth Pixels*, *Collective Corroborated BUMPSCAPE™*, *Cohort A Perspective*, and *Cohort B Perspective* — watching the computed bump topography redraw over the exact same underlying pixels.
+* **Live Composite `GIVE(t)` Telemetry:** Real-time `Viability`, `Structured Variety`, `Actor Collisions`, `Nested Blankets`, and `GIVE = Viability × Structured Variety` sparkline.
