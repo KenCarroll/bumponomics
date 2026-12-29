@@ -176,6 +176,7 @@ Looking across those seventeen observed outcomes makes the pattern clear without
 
 * **Every school solved a real piece of the puzzle** — price discovery (Smith, Hayek), demand stabilisation (Keynes), local commons governance (Ostrom), human capabilities (Sen), visible care (Waring, Folbre), and biophysical limits (Daly, Raworth).
 * **Yet each stalled at a boundary:** macro frameworks lacked a daily operational engine for households and businesses; micro and behavioural fixes left macro GDP and capital-market incentives untouched; and strong diagnostics repeatedly ran into entrenched actors who profited from keeping broken arrangements alive.
+* **Living reality was split into separate silos:** only four of the seventeen schools put living wellbeing at the centre: Development (human capability), Care (lifecycle dependence), Ecological (biophysical limits), and Doughnut (macro social floors and ecological ceilings). Meanwhile, the dominant baseline reduces living beings to flat utility and willingness to pay.
 
 ### Why One Narrow Lens Still Dominates
 

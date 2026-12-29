@@ -64,4 +64,10 @@ Rather than asserting a theory from the top down, this book builds step by step 
 4. **Part IV — BUMPONOMICS® *(The Progress Engine)*:** Building the neutral operating framework step by step, from setting a Compass and separating progress from growth to navigating places, people, problems, adaptive action, visual maps, AI, decision order, and cross-scale integration (`4.9`).
 5. **Part V — Practical Applications:** Eleven direct everyday application areas (`5.1 Personal Life` through `5.11 Directing AI Agents`), followed by **Conclusion** (including **The Author's Compass**), three **Next Steps**, and **Appendices A–D** (falsification, future research, flagship projects, and full worked examples).
 
-Ready to begin? Start with **[Part I — Common Ground](/01-our-common-ground/00-part-1-summary)**.
+### Choose Your Reading Depth
+
+You do not need to read all five parts in one sitting. Pick the depth that fits your time today:
+
+* **5-Minute Essentials:** Start with **[The BUMPONOMICS® Playbook on One Page](/playbook)** and **[Key Points — The Book at a Glance](/key-takeaways)**.
+* **Focused Role Path (~20 Minutes):** Jump straight into the curated guide for **[Individuals & Families](/for-individuals)**, **[Business Leaders & Teams](/for-business-leaders)**, or **[Policymakers & Society](/for-policymakers)**.
+* **Full Book (Parts I–V + Appendices):** Read the complete argument from **[Part I — Common Ground](/01-our-common-ground/00-part-1-summary)** through the Conclusion and Appendices.

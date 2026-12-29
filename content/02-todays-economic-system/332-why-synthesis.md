@@ -34,7 +34,9 @@ Management cybernetician **Stafford Beer** (*Diagnosing the System for Organizat
 
 Nobel laureate **Amartya Sen** (*Development as Freedom*, 1999) offered a far truer anchor. An economy earns its place not by piling up commodities, but by expanding real human capabilities: people's practical freedom to live healthy, dignified, purposeful lives inside thriving communities.
 
-Our strategic **Why** extends that living test across every scale at once, aligning human ingenuity with **living vitality**. At the **Micro** scale, that means protecting health, security, cognitive bandwidth, and real agency at home instead of trapping families on a stress-driven treadmill.
+As Chapter 2.3.1 showed, only four of seventeen economic schools placed living reality at the centre, and they kept it in separate silos. Development focused on human capability, Care on lifecycle dependence, Ecological on biophysical limits, and Doughnut on macro floors and ceilings. Strategic Synthesis fuses those separated slices under one shared purpose: **living vitality** across every scale at once.
+
+At the **Micro** scale, that means protecting health, security, cognitive bandwidth, and real agency at home instead of trapping families on a stress-driven treadmill.
 
 At the **Meso** scale, it means rewarding businesses, teams, and public bodies that relieve real human strain rather than profiting from recurring breakdown. At the **Macro** scale, it means strengthening social trust and leaving water, soil, climate stability, and living ecosystems healthier than we found them.
 

@@ -30,7 +30,7 @@ Stepping from Places to Participants forces our next design choice. Conventional
 
 Look at what narrow economics erases. Textbook models treat a human being as a flat, self-sufficient adult earning and spending along a straight line. Infancy, illness, disability, unpaid caregiving, and frail old age drop straight off the ledger.
 
-Echoing **Amartya Sen** (1999) and **Martha Nussbaum's** (*Creating Capabilities*, 2011) *Capabilities Approach*, **States-of-Beings** track real living capability across every stage of life instead of abstract utility or GDP per capita. Organisations also hold observable States-of-Beings (solvency, trust, staff morale, operational resilience), yet only as vehicles serving the living people and ecosystems around them.
+**States-of-Beings** unite what Chapter 2.3.1 found split across separate schools: **Amartya Sen** (1999) and **Martha Nussbaum's** (*Creating Capabilities*, 2011) human capabilities, Care Economics on lifecycle dependence, and Ecological Economics on biophysical limits. Rather than abstract utility or GDP per capita, they track living condition across every stage of life. Organisations hold observable States-of-Beings too (solvency, trust, morale, resilience), strictly as vehicles serving living people and ecosystems.
 
 ---
 
