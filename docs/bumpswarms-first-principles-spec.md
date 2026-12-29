@@ -132,3 +132,33 @@ Implemented directly from Sections 1–5 (zero hardcoded phases, pure local phys
 * **Actors & Markov Blankets:** Autonomous agents with finite energy (*TRADE-OFFS*), local sensory/active blanket radius, perspective divergence $D$ (two distinct expectation cohorts), Move-vs.-Spar rules, and emergent coupled higher-order blankets (swarms/holons).
 * **Literal DEBASE Lens Switcher:** Toggle live between *Ground Truth Pixels*, *Collective Corroborated BUMPSCAPE™*, *Cohort A Perspective*, and *Cohort B Perspective* — watching the computed bump topography redraw over the exact same underlying pixels.
 * **Live Composite `GIVE(t)` Telemetry:** Real-time `Viability`, `Structured Variety`, `Actor Collisions`, `Nested Blankets`, and `GIVE = Viability × Structured Variety` sparkline.
+
+---
+
+## 7. The Hardened 16-Rule Game of BUMPONOMICS® (Pre-Validation Draft)
+
+> **Status (Rule 43):** Hardened against initial institutional and philosophical objections (*free-riding, monopoly exit, crisis drag, local capture, and witch-hunt autoimmune failure*), awaiting unrigged phase-diagram falsification testing before any promotion to live book `/principles`.
+
+### I. The Board & The Players
+1. **Complex Environments:** Players operate inside complex, shifting environments.
+2. **Networks of Living & Non-Living Things:** Environments are networks of diverse living organisms and diverse non-living matter and structures.
+3. **Coupled States-of-Being (Actors & Environment):** Both living actors **and** the operating environment hold shifting **States-of-Being** across finite lifetimes; you cannot sustainably elevate actors by degrading the environment sustaining them.
+4. **Agency, Energy & Finite TRADE-OFFS:** Living actors have agency to improve their State-of-Being, spending strictly finite **energy and TRADE-OFFS** (time, attention, resources, skills).
+
+### II. Bumps, Vortexes & Toxic Behaviour
+5. **Collisions & Partial Views (`DEBASE`):** Interacting with the environment and other actors creates **bumps** (`Expected ≠ Actual`). No actor sees the whole board.
+6. **Positive vs. Negative Problems as Vortexes:** Problems act like **vortexes** that attract or repel actors. **Positive problems** widen the opportunity space, strengthen living networks, and expand `+GIVE`; **negative problems** drain vitality and threaten *4D* harm.
+7. **Requisite Variety Determines Success:** An actor's **variety** (capability to match the obstacle) determines success and State-of-Being.
+8. **Toxic Behaviour vs. Legitimate Dissent (`MAP + 4D Floor`):** Real networks always contain destructive agents or errors. Judge **repeated observable behaviour (`OOSAWID`)**, corroborated across independent parties (`DEBASE` + `Proof-of-Problem`), against **MAP** (*Mutually Assured Progress*) + the **4D Floor**: temporary *Discomfort* or *Disadvantage* to incumbents is permitted when expanding `+GIVE`, whereas persistent extraction pushing living actors or the environment into *Dysfunction* or *Demise* triggers immune isolation — with a transparent path back if behaviour changes (preventing autoimmune witch-hunts).
+
+### III. Polycentric Organising, Systems & Over-Systemisation
+9. **Polycentric Collectives Multiply Variety:** When a bump exceeds one actor's variety, actors organise into **polycentric collectives** (default topology — many overlapping, semi-independent centres backed by reciprocal standing and independent countervailing power). Acute *Demise* emergencies permit temporary unified command only with an enforceable sunset.
+10. **Divide & Conquer (Separation of Concerns):** When a bump exceeds even the collective in one go, actors split it into manageable parts (`BUMPS → LUMPS` / nested Markov blankets).
+11. **Systems Tame Recurring Variety — At a Cost:** Actors fix a patch of the living network into a predictable **System** (not an organism, zero agency, emergent State-of-Being only) to stop re-spending **TRADE-OFFS** on a recurring bump — reducing local variety and adding a **maintenance tax** in exchange for freeing actors to move to new positions.
+12. **The Over-Systemisation Limit:** Consuming too much of the living network with rigid systems reduces environmental **`GIVE`** and collapses actors' room to manoeuvre.
+
+### IV. Game Theory, Adaptation & Signed Progress
+13. **Situational Posture (Game Theory):** Competing, collaborating, cooperating, or exiting depends on the live situation — never fixed dogma.
+14. **SPARRING, Reality Feedback (`OOSAWID`) & Dissolution:** Test moves, judge by actual outcomes (**OOSAWID**), **stop at Negligible Gains**, and **dissolve** obsolete systems once their bump fades (using default renewal checks while protecting slow-burn critical infrastructure).
+15. **Signed Progress (`Progress ±`) & Perpetual Repetition:** Progress is always signed (`+` widening living options and vitality; `−` degrading them). Overcoming one bump frees energy to move to new positions where fresh bumps emerge.
+16. **The Infinite-Game Goal (`+GIVE`):** The game thrives not by hoarding points while draining the board, but by expanding net **`+GIVE`** across living actors and the shared environment.

@@ -83,4 +83,8 @@ Three further findings explain why modern interconnected economies behave in suc
 
 Mathematician **Duncan J. Watts** (*Small Worlds*, 1999) showed that a handful of cross-cutting shortcuts turns a vast clustered world into a tight web where breakthroughs (and contagion) cross continents in a few hops. And physicist **Albert-László Barabási** (*Linked*, 2002) proved that real-world networks rarely spread connections evenly; they concentrate into dominant **scale-free hubs** (major ports, clearing banks, digital platforms). Hubs multiply efficiency in calm weather, yet expose the whole economy to cascading collapse the moment a key hub snaps.
 
+That split points to a deeper structural choice: **monocentric** versus **polycentric networks**. A monocentric hub-and-spoke network funnels authority through one central bottleneck, making monopoly capture easy and single-point failure catastrophic. A **polycentric network** distributes capability across many overlapping, semi-independent centres (a pattern Nobel laureate **Elinor Ostrom**, 1990, documented across durable community institutions).
+
+Polycentric networks are not magic, however. Overlapping centres raise deliberation overhead when fast, unified action is needed in a sudden crisis, and without shared boundaries a local centre can still be captured by insiders or dump costs onto its neighbours.
+
 When tightly wired, hub-heavy networks are harnessed to an always-on expansion mandate, shocks travel faster than industrial-era institutions can absorb, colliding straight into hard physical and evolutionary ceilings. We examine those limits next in **[2.2.7 The Growth Engine](./07-growth-engine-and-evolutionary-limits.md)**.

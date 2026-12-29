@@ -79,6 +79,10 @@ As live problems shift, participants move deliberately across **Five Ways of Org
 
 Three safeguards keep overlapping Spaces from stalling: **auditable blocking guardrails** (nested overrides with value-sharing against vetocracy), **graduated legal sanctions**, and **bounded trustees for voiceless parties** (as in Wales's Well-being of Future Generations Act), limited strictly to measurable biophysical thresholds and published trade-off bills.
 
+Polycentric networks are the default posture, not dogma. During an acute *Demise* emergency (a grid collapse or flood), temporary unified command stops the bleeding, paired with a hard sunset returning autonomy once stability holds.
+
+One historical truth stays plain: written sunsets rarely enforce themselves. Emergency power returns to the network only when surrounding centres retain independent countervailing power (distributed resources, courts, open public corroboration, and viable exit).
+
 > [!NOTE] <BumpsIcon name="perspective" :size="16" /> From the Field — Organisational Plumbing & Industry Standards Swarms
 > At a major UK broadband and TV operator, disconnected hardware, embedded-software, ISP, TV, and cloud teams had no live telemetry on six million routers, even though satellite TV ran over home WiFi. Amid *WHO'S R-ARSED* data-weaponising and resource hoarding, "organisational plumbing" linked those silos onto an existing cloud pipeline so leaders could finally see reality.
 >

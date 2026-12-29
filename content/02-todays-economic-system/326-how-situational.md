@@ -38,6 +38,8 @@ As **Goodhart's Law** (Chapter 2.2.8) showed, the moment a numerical proxy becom
 
 Meanwhile, siloed patching slices reality along departmental walls. One ministry subsidises housing demand while local planners restrict supply. Because nobody watches the interactions *between* parts (**Russell L. Ackoff**, *Ackoff's Best*, 1999), fixing one room regularly breaks the next room over.
 
+Running underneath all three engines is a **monocentric steering bottleneck**. Trying to steer vast, shifting living networks from a single central ministry, corporate headquarters, or dominant platform hub strips away the local variety needed to sense real change early. By the time distress signals climb the pyramid, the underlying ground has already moved.
+
 ---
 
 ## Thin Language and Invisible Problems
