@@ -83,10 +83,34 @@ From that mismatch field, every physical dimension of a **Bump** emerges automat
 
 ---
 
-## 4. Next Derivation Steps (In Progress)
+## 4. Markov Blankets (Separation of Concerns), Collisions & Move-or-Spar Dynamics
 
-To complete the formal specification before implementing the $n \times n$ postage-stamp simulator:
+**Decision (2026-12-29):** Do **not** narrow the model to commercial "supply chains" (which are merely one special case). Model emergence from two universal first-principles mechanisms:
 
-* **Step (4):** Formalise **SPARRING, Problem Fragmentation (`BUMPS` → `LUMPS`), and Multi-Bump `TRADE-OFFS`** (including when an actor moves vs. stays to modify pixels, and how shifting coupled pixels spawns secondary mismatches).
+### 4.1 Separation of Concerns via Nested Markov Blankets
+Following **Judea Pearl** (1988) and **Karl Friston** (2013), every living actor — and every emergent organisation or swarm — exists as a bounded system separated from the rest of the $n \times n$ stamp by a **Markov blanket**:
+* **Internal states:** The actor's (or swarm's) State-of-Being, expectations, and finite energy.
+* **Sensory states (boundary in):** The partial window of surrounding pixels and neighbour signals it can read.
+* **Active states (boundary out):** The local moves or pixel modifications it can execute.
+
+Because finite energy and bandwidth prevent any single actor from absorbing the entire $n \times n$ environment, living systems scale through **separation of concerns** — forming nested Markov blankets (holons). Drawing, expanding, or coordinating blankets naturally spawns **interface bumps** along the boundaries between inside and outside, and between adjacent sub-blankets.
+
+### 4.2 Two Universal Sources of Bumps (Collisions & Stresses)
+Every bump on the stamp originates at a Markov blanket from two irreducible interactions:
+1. **Actor ↔ Environment Collisions:** Bumping into pixel states that diverge from expected/needed viability conditions, or coupled terrain ($K > 0$) pushing back when altered.
+2. **Actor ↔ Actor Collisions:** Overlapping footprints, conflicting expectations ($D$), or adjacent blankets exerting stress on each other's sensory/active boundaries — generating friction, competition, or the pressure to coordinate.
+
+### 4.3 Local Actor Response (Move vs. Spar vs. Shared Blanket)
+On each tick, an actor experiencing boundary stress $\Delta > 0$ allocates finite energy (**TRADE-OFFS**, split `1/k` if spanning multiple boundary stresses) across three local choices:
+1. **Move (Shift Place / Blanket):** Relocate to calmer pixels when local stress exceeds viable transformation cost.
+2. **Spar (Act Across the Blanket):** Modify local pixels to shrink $\Delta = |E_a - x|$ until **Negligible Gains** ($\Delta \le \epsilon$), while coupling $K > 0$ ripples stress to neighbouring cells.
+3. **Couple Into a Shared Blanket (Swarm / Holon):** When an environmental or multi-actor stress exceeds a single blanket's capacity, nearby actors couple their sensory and active boundaries into a **higher-order Markov blanket** (an organisation), internally subdividing concerns as it grows — and uncoupling once $\Delta \le \epsilon$.
+
+---
+
+## 5. Next Derivation Steps (In Progress)
+
+To complete the formal specification before implementing the $n \times n$ dual-layer postage-stamp simulator:
+
 * **Step (5):** Formalise **`+GIVE` (Gross Increased Variety of Environment)** as a measurable mathematical quantity on the $n \times n$ stamp (distinguishing structured navigable variety from dead uniformity and random noise).
 * **Step (6):** Implement the minimal, unscripted $n \times n$ dual-layer postage-stamp simulator directly from Steps (1)–(5) and run controlled experiments.
