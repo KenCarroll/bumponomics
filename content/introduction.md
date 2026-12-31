@@ -17,6 +17,20 @@ prev:
 
 ---
 
+## Why I Wrote This Book
+
+This book is not an attempt to make money or win favour. Many people write books, and I respect anyone who attempts it, though often they do it as a way to get work. I am not doing this for that.
+
+Honestly, I am not even completely sure why I am doing it. The best explanation I can offer is that I feel a bit like those early explorers. **BUMPS®** is my Everest. I can see it in the clouds, and it seems an impossible climb, yet despite the risks I feel I must attempt it — *because it is there*.
+
+You also have to have lived. I was there at the births of both my daughters; seeing a mother give birth to life is an amazing experience. I was also there with my mother, watching her decline in her last year of life. Watching someone so close to you die, slowly and in such an awful way, is equally moving, traumatic, and something I wish I had not experienced.
+
+I too have had my own near-death brush: a dance with cancer and a major high-risk operation, knowing there was a chance I might not wake to see my two young daughters, aged one and three at the time. I've lost other friends and family to suicide, drugs, drink, accidents, and misfortune. So I've lived a little. It's been interesting, disturbing, and difficult physically, mentally, and spiritually. A real mix of highs and lows, and lots of bumps.
+
+I might say I've been well tested. I'm 60 now. How long I have left I don't know, but for sure I'm in the latter years of the journey. I have two great daughters, an amazing gift thanks to my ex-partner. So what's it all been for, what's it about, and why even bother to write this book? To be honest, I'm still trying to work that out. If I ever come to an answer, I'll let you know.
+
+---
+
 ## Economics That Works for Life
 
 This is economics built for real life, written for anyone who wants a practical edge in rapidly changing conditions. It is for **individuals, parents, leaders, business owners, politicians, and economists**, evolving in the open through honest critique and real-world testing.

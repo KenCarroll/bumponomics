@@ -11,7 +11,7 @@ out_of_scope:
   - "Visualising SPARRING history across time layers, covered in Chapter 4.6.3."
 exit_tests:
   - "Defines all six steps of SPARRING (Situations, Problems, Actions, Results via OOSAWID, Review, Iterate until Negligible Gains) and reveals how the book itself models micro and macro SPARRING."
-  - "Establishes the five guardrails: separating Actions from reusable Solutions, falsifiability with psychological safety, Cynefin domain matching, low-bandwidth defaults, and biosphere or structured-toolkit inspiration."
+  - "Establishes the five guardrails: separating Actions from reusable Solutions, falsifiability with psychological safety, Cynefin domain matching, low-bandwidth defaults, and biosphere or structured-toolkit inspiration, plus watching explicit renegotiation over silent decay."
   - "Explains why stopping failing Actions or Swarms at negligible gains releases finite energy while keeping unresolved Dysfunction visible for fresher probes."
 ---
 
@@ -81,6 +81,8 @@ Five practical rules keep **SPARRING** from drifting into busywork or blind opti
 
 4. **Low-Bandwidth Defaults and Deliberation Costs:** Stress shrinks working memory (Chapter 4.3.2), and deliberation itself carries a real opportunity cost. Everyday Micro **SPARRING** stays light with automatic sunset triggers. Full **DEBASE** and multi-party cost accounting (Chapter 4.5.2) stay reserved for high-externality or structural rule-setting choices, never routine shopping.
 5. **Borrowing Moves From Nature and Proven Toolkits:** Instead of inventing every move from scratch, participants can treat Earth's 4.2-billion-year **Biosphere** as a tested design library (**Biomimicry**) alongside structured reframing toolkits (Chapter 4.9.3) that break routine habits.
+
+Even honest loops can rot if nobody watches **trust in the loop**. Counting "problems closed" invites easy-ticket gaming. The truer vital sign is whether deferred problems are **explicitly renegotiated** (re-scoped, paused, or dropped in the open) or left in **silent decay**. Once stale, unowned problems pile up unreviewed, participants stop trusting the shared map and retreat into private workarounds long before anyone calls a crisis.
 
 Every move inside a SPARRING loop spends finite energy and shifts real bills across people and nature. **[4.5.2 TRADE-OFFS](./17-trade-offs.md)** sets out the multi-party ledger that puts those real costs on the table before anyone acts.
 

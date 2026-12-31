@@ -10,7 +10,7 @@ out_of_scope:
   - "Positive flourishing, curiosity, and joy, which belong to States-of-Beings+, Compasses, and +GIVE rather than the strain scale."
 exit_tests:
   - "Defines all four escalating levels of the 4Ds (Discomfort, Disadvantage, Dysfunction, Demise) and clarifies that the 1x–2x–4x–8x progression is an illustrative non-linear convention."
-  - "Explains homeostatic prioritisation where whichever governing variable nears a hard threshold dynamically takes priority."
+  - "Explains homeostatic prioritisation and pre-agreed algedonic thresholds (Beer) where whichever governing variable nears a hard limit dynamically takes priority."
   - "Justifies keeping the 4Ds strictly a strain scale for mission-critical breakdowns without adding optional positive desires."
 ---
 
@@ -49,6 +49,8 @@ Watch that ladder play out in a town's water network. Minor pressure drops and s
 Within a few winters, emergency crews spend more time patching mains than maintaining the grid (**Dysfunction, 4×**). Then a trunk main collapses, contaminates supply, and shuts schools and clinics (**Demise, 8×**) at ten times the original repair bill.
 
 **Homeostatic Prioritisation (Context Sets Priority):** Living systems never rank priorities on a static plaque (*"Is economy, health, security, or ecology permanently number one?"*). Like biological **homeostasis** (**Walter B. Cannon**, *The Wisdom of the Body*, 1932; **Jake Chapman**, *System Failure*, 2002), whichever governing variable nears a hard limit takes top priority instantly until it returns inside safe bounds. **The 4Ds** give households, companies, and governments that same live instinct.
+
+Cybernetics gives that instinct a sharper design rule. Management cybernetician **Stafford Beer** (Chapter 3.3.6.3) called an urgent pain-or-pleasure bypass an **algedonic signal**: an alarm that skips routine meetings and forces immediate review the moment a threshold breaks. Agreeing those **4D** thresholds in advance is the whole point. It pulls the call out of the heat of the moment, when people are most tempted to rationalise away **Dysfunction**.
 
 Keeping **the 4Ds** strictly a strain scale is deliberate. Real **BUMPS®** problems are **mission-critical, not optional**. Ignore them and living reality pays the price. Bolting on a cheerful fifth D like *Delight* would blur non-optional harm with manufactured demand. Joy, curiosity, craft, and flourishing belong in **States-of-Beings+**, **Compasses**, and **+GIVE**.
 
