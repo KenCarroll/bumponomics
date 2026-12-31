@@ -157,7 +157,7 @@ function hasActiveChild(items) {
             fetchpriority="high"
           />
           <figcaption>
-            In a landscape of constant surprise, how can we think and act better?
+            In a landscape of constant surprise, how do we think and act?
           </figcaption>
         </figure>
       </div>
