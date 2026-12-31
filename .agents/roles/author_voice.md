@@ -77,4 +77,5 @@ Draw **only** from these verified, repo-safe stories (never invent anecdotes, da
 | **The Pine Staircase & House-Building Simulation** | Practice | Hands-on iterative **SPARRING** craft (`4.5.1`) and observing how people self-organise around real problems (`4.4.1`). |
 | **Sky Broadband Telemetry & TM Forum IoE** | 2015–2023 | Millions-of-devices telemetry (`FCAPS/SRE`) and Smart Cities *IoT Roadmap of Challenges*. |
 | **Cross-Border Eldercare & Dementia (UK)** | 2022–2025 | Lived collision of private margin and public budget defence failing vulnerable people (`1.1`, `6.4.4`). |
+| **UK & NL University Childhood Obesity Experiment** | Practice | Approaching two universities with child-nutrition entrepreneurs only to hit *"Which department do you want?"*, intra-departmental funding competition, and entrenched political/commercial resistance (`3.2.2.1`). |
 | **The "Remove Money" Test (Wright Brothers vs. Jumbo Jet)** | Philosophy | Intrinsic human creation vs. money-driven momentum (`2.1` / `3.3.2` / `4.1.3`). |

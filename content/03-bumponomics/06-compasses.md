@@ -20,6 +20,8 @@ exit_tests:
 
 Setting course in a shifting world starts with **Agency**, driven by **Purpose**. Living beings do not just bounce off stimuli like billiard balls. We carry care, meaning, and intentional aims that turn random motion into direction.
 
+Setting a real sense of direction is hard, yet it is the highest-leverage choice inside the agency you actually hold. You cannot pick every shock or misfortune that hits you, yet the path you choose largely defines the class of problems you will spend your life sparring with. Choose a bearing wisely, because every path brings its own ecosystem of bumps.
+
 When you step up to a sprawling, unresolved problem in rough ground, nobody hands you a finished blueprint. Running on finite energy and bandwidth, how do real people set a course without burning out or getting lost?
 
 <figure class="editorial-figure">

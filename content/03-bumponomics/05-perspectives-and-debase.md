@@ -52,10 +52,12 @@ When two people look at the exact same situation and see opposite worlds, **DEBA
 2. **E (Explore):** Do a **360-degree spin** around the situation, the bump, and the wider problem landscape to inspect the other participants' **BASE** factors from every side.
 3. **B (Behaviours):** Watch what the other person actually does, not just what they say.
 4. **A (Attitudes):** Notice what they think, believe, feel, and value.
-5. **S (Senses):** Recognise how they physically sense and process the world, including real sensory or cognitive differences.
+5. **S (Senses):** Recognise how they physically sense and process the world, from neurodiversity and sensory variation (such as synaesthesia, where sound and colour cross) to how their native language frames space, time, and agency.
 6. **E (Experiences & Expectations):** Learn where they have come from and what they expect next.
 
 Six plain guardrails keep **DEBASE** honest: *understanding is not agreement*; *empathy is not acceptance*; *perspectives are not realities*; *question your own assumptions*; *stay curious*; and *aim for enough mutual understanding to make better moves together, not unanimous consensus*.
+
+Across cultures, those perceptual differences run even deeper. One participant's language may map time left-to-right, another's right-to-left or vertically, and a concept routine in one culture may have no direct word in another. **DEBASE** treats that linguistic and sensory variety as essential context, stopping teams from mistaking a different way of perceiving the world for stubbornness or bad faith.
 
 Picture a hospital ward manager cutting handover time to meet budget targets while nurses warn patient safety is slipping. Stepping off both bases exposes the hidden squeeze: the manager faces real penalties for overtime, while nurses absorb the risk of missed charts. Neither side has to agree on budgets to see the exact shared breakdown (an unsafe shift-handover gap) and test a better rota together.
 

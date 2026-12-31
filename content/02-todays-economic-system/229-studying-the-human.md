@@ -84,4 +84,8 @@ None of these four disciplines is wrong. None of them needs to be replaced.
 
 Yet in practice, universities, clinics, ministries, and corporations still keep them locked in separate buildings. Philosophers debate ethics in seminar rooms, psychologists treat burnout one patient at a time, sociologists trace institutional pressure, and anthropologists document cultural shifts. Rarely do they share one common ground where their insights turn into coordinated action.
 
+I tested that divide myself once. Working with a group of passionate entrepreneurs exploring how to improve children's nutrition, cut sugar, and rethink the food chain around childhood obesity, I approached two universities, one in the UK and one in the Netherlands. Both asked the same first question: *"Which department do you want to talk to?"*
+
+I told them I did not know, because childhood obesity is a cross-disciplinary problem, and both struggled to help. When I finally spoke with a researcher, they explained that departments compete with each other for funding, and even researchers inside the same department compete for grants. Worse, their own work showed how deeply political the problem was, with entrenched money and power lined up against major change.
+
 Studying ourselves honestly also forces one unavoidable reality into the open before we go any further: **living people collide, get triggered, and escalate.** How everyday disagreements spiral, and how conflict can be transformed constructively, takes us straight to **[3.2.2.2 Human Conflict](./230-human-conflict.md)**.

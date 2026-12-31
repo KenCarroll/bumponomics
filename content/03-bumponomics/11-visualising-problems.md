@@ -47,6 +47,8 @@ Once a single problem stands visible in front of you, three deeper truths jump o
   <figcaption><strong>A System of Bumps:</strong> pushing down one bump with an isolated fix shifts energy through shared roots, raising a new bump in an overlapping system.</figcaption>
 </figure>
 
+Visual topology also lowers the wall across languages and cultures. Just as early cave art spoke through shared physical forms before written jargon existed, mounds, weight, underground roots, and moats tap embodied human experience (gravity, blockage, effort) that travels across borders better than abstract policy English. Visuals are never completely culture-free (reading direction and colour meanings still vary), so **Visual Bumps** serve as an adaptable visual anchor paired with locally grounded plain words for honest testing.
+
 ---
 
 ## Problem Moats

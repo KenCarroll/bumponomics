@@ -27,6 +27,8 @@ Chapter 3.3.6.1 traced how **systems thinking** taught modern institutions to sp
 
 Over the past century, and accelerating fast since the 1990s, a distinct body of science grew up to deal with that connected world: **networks thinking** and **complexity science**. It teaches strategy to cultivate conditions inside open networks rather than command bounded boxes, yet a network graph still needs lived problems as its compass.
 
+There is a practical reason twentieth-century thinkers defaulted to *"systems"* instead of *"networks."* Early biology and control engineering needed crisp box boundaries to write equations before modern computers could map millions of live connections, and post-war institutions loved a word that implied a box with an owner. Treating every system instead as a **provisionally bounded, coherent region inside a wider evolving network of networks** is far closer to living reality.
+
 ---
 
 ## Three Pillars of Networks Thinking
@@ -42,6 +44,11 @@ Instead of designing a machine from one master blueprint, networks thinking draw
 ## Systems Thinking vs. Networks Thinking
 
 Putting the two lenses side by side shows why well-intentioned institutional reforms misfire whenever they treat an open network like a closed machine:
+
+<figure class="editorial-figure">
+  <img src="/images/systems-vs-networks-thinking.jpg" alt="Editorial pen-and-ink book-plate diagram comparing Systems Thinking (Isolated Box) on the left — a thick-walled rigid box labelled The System with Input and Output arrows cutting off outer network tendrils — against Networks Thinking (Moving Region in Evolving Networks) on the right — a porous dashed royal-blue boundary enclosing a coherent Bounded System (Provisional) with live pathways flowing across its boundary into a wider Evolving Network of Networks." loading="lazy" />
+  <figcaption><strong>Systems Thinking vs. Networks Thinking:</strong> treating a system as a provisionally bounded, moving region inside a wider evolving network of networks keeps hidden connections and external feedback in plain sight.</figcaption>
+</figure>
 
 | Dimension | Systems Thinking *(Chapter 3.3.6.1)* | Networks Thinking *(Complexity & Network Science)* |
 | :--- | :--- | :--- |

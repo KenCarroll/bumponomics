@@ -52,4 +52,8 @@ Formed well across the three triads, the clinic grounds shared **Experience** an
 
 Forming a problem never means **locking it in concrete**. Real **BUMPS®** problems (*Big UnTransformed Meaningful Problematic Situations™*) are complex adaptive clusters of interacting **4D** problems. They shift the moment you touch them. Honest formation simply hands everyone a live starting line, which iterative action and review (Chapter 4.5.1) test and reshape in motion.
 
+There is a deeper biological limit underneath every boundary we draw. Biologist **Jakob von Uexküll** (1909) called each organism's perceived self-world its ***Umwelt***: a bacterium, a bat, a tree, and a human inhabit the exact same physical planet yet carve it into radically different forms based on their sensors, timescales, and energy budgets.
+
+Humans likewise can only form a problem, drawing a workable Markov blanket around its interacting variables, up to our own cognitive variety and bandwidth. Solo minds routinely draw boundaries too small and miss slow, multi-scale breakdowns. Linking diverse human vantage points inside a wider living network raises our collective variety, letting us form and recognise real problems no single person could hold in their head alone.
+
 Yet two well-formed problems carrying identical severity can behave completely differently once you poke them. We unpack why next in **[4.4.5 Problem Complexity](./345-problem-complexity.md)**.

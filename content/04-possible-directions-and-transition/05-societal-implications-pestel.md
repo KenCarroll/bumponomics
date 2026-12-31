@@ -47,7 +47,9 @@ Most people experience organisational and civic power as a rigged game whose rea
 
 Once people see that **problems act like social magnets**, pulling in and pushing away coalitions, energy, and money, the game changes. The real rules of coordination sit in plain sight. Power shifts away from static titles and gatekeepers towards people who actually transform consequential harm, tested openly through co-determined **4D Consequence** reviews rather than institutional inertia.
 
-**Education** shifts just as hard: away from stamping out standardised inputs for yesterday's GDP job slots, towards raising **General Problem Transformers** fluent in **Micro and Meso problems** as a universal baseline (**BUMPSKILLS™**). On top of that base, learners build deep **specialisation around target problem themes** inside an education system that tracks live **BUMPSCAPES™** instead of clinging to dead curricula.
+**Education** shifts just as hard. Today's schools lower the immediate effort of navigation by placing children onto **pre-set destination rails**: academic or vocational tracks, fixed subject menus, and credential ladders geared to yesterday's GDP job slots. That makes following easy while letting the navigation muscle atrophy.
+
+Stripping away structure altogether would not create freedom; family wealth, peer pressure, and algorithmic feeds would immediately fill the vacuum. Instead, education shifts from destination rails to **navigation scaffolding**: teaching foundational literacy, numeracy, and **BUMPSKILLS™** to raise **General Problem Transformers** fluent in Micro and Meso problems, who then build deep specialisation around live **BUMPSCAPES™** instead of clinging to dead curricula.
 
 ### <BumpsIcon name="technological" :size="18" /> Technological: Radical Selectivity in What We Produce
 Strip away manufactured demand and speculative churn, and you hit one sharp personal test: ***if no one paid you to chase contrived output, where would you actually invest your TRADE-OFFS (Time, Resources, Attention, Direction, Energy)?***
@@ -63,7 +65,7 @@ What collapses is the mountain of disposable junk and manipulative software. Hum
 ### <BumpsIcon name="environment" :size="18" /> Environmental: Integration Over Control
 Industrial economics treated nature as a warehouse of raw parts and a free tip for waste, trying to **separate humanity from nature to control it**.
 
-Under **BUMPONOMICS**, **TRADE-OFFS** and **+GIVE** flip that stance on its head. Capital and human effort shift towards **nurturing living ecosystems** instead of stripping them. Humanity steps out of its insulated shell of dead, non-adapting objects (Chapter 2.2.3) back into **living co-evolution with nature**, expanding biological variety as the bedrock of real prosperity.
+Under **BUMPONOMICS**, **TRADE-OFFS** and **+GIVE** flip that stance on its head. Capital and human effort shift towards **nurturing living ecosystems** instead of stripping them. Humanity steps out of its insulated shell of dead, non-adapting objects (Chapter 2.2.4) back into **living co-evolution with nature**, expanding biological variety as the bedrock of real prosperity.
 
 ### <BumpsIcon name="legal" :size="18" /> Legal: Adaptive Law Grounded in What Actually Works
 Modern legal codes pile up thick layers of static statutes built mostly to guard legacy property claims, perpetual corporate charters, and yesterday's political deals.

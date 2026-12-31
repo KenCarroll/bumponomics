@@ -27,6 +27,8 @@ Look at the real world instead. There is a wide spectrum of human agency, behavi
 
 That human variation is not a flaw to smooth away. It is the exact engine that creates the tensions, opportunities, and problems driving every economic move.
 
+That variation runs deeper than personality or job title. Human beings do not even perceive the physical world identically: some people experience **synaesthesia** (hearing colours or tasting sounds), while different languages and cultures map time, space, and cause in radically different ways (**Lera Boroditsky**, 2011). Treating eight billion differently wired, culturally rooted minds as one identical rational consumer is not a minor simplification; it breaks the map from page one.
+
 ---
 
 ## Who Sees the Breakdown, and Who Holds the Lever
