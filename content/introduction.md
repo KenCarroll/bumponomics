@@ -11,9 +11,9 @@ prev:
 ## TL;DR — The Book in 60 Seconds
 
 > [!IMPORTANT] Respecting Your Finite Time and Attention
-> * **The Situation:** Our world is a constantly shifting landscape, yet today's economic system still measures raw sales volume (GDP) while staying blind to human vitality, organisational burnout, and natural limits, pulling everyday life (Micro), enterprises (Meso), and society and the living planet (Macro) apart.
-> * **The Shift:** **BUMPONOMICS®** offers a practical blueprint for building your own scalable progress engine. Instead of hiding breakdowns or chasing blind GDP growth, affected people adapt in real time: surfacing real problems, testing small reversible moves, weighing honest costs, and stopping once extra effort stops paying off.
-> * **The Payoff:** Individuals, organisations, and nations shift beyond GDP growth towards lasting progress, organising around live problems, dissolving once they transform, and expanding real options inside natural limits. *(Short on time? Jump straight to **[The BUMPONOMICS® Playbook on One Page](/playbook)**.)*
+> * **The Situation:** Our world is a constantly shifting landscape, yet today's economic system still steers by narrow financial yardsticks (sales volume, quarterly targets, and raw output) while staying blind to human vitality, organisational burnout, and natural limits, pulling everyday life (Micro), enterprises (Meso), and society and the living planet (Macro) apart.
+> * **The Shift:** **BUMPONOMICS®** offers a practical blueprint for building your own scalable progress engine. Instead of chasing shallow metrics or hiding breakdowns, affected people challenge what they measure and adapt in real time: surfacing real problems, testing small reversible moves, weighing honest costs, and stopping once extra effort stops paying off.
+> * **The Payoff:** Individuals, organisations, and nations move beyond chasing output for its own sake towards lasting progress: organising around live problems, dissolving once they transform, and expanding real options inside natural limits. *(Short on time? Jump straight to **[The BUMPONOMICS® Playbook on One Page](/playbook)**.)*
 
 ---
 
