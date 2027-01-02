@@ -42,6 +42,8 @@ Drawing on evolutionary biologist **Sewall Wright's** *fitness landscapes* (1932
 
 More than a static map of separate issues, a **BUMPSCAPE™** puts **connections, relationships, energy flows, motivations, and relative movement** in plain sight. As one peak rises, drains attention, or dissolves, participants can watch how neighbouring problems shift in response, turning dynamic situations **visible, accessible, and actionable** for everyone involved.
 
+It also exposes **why** separate peaks move together, tracing **shared roots, shared ingredients, and overlapping participants** underneath. Every peak is an explicit **boundary call**: a visible, testable choice about **what we call a bump, where we draw its line, and why**. Zoom out and three local snags merge into one ridge; zoom in and one peak splits into workable bumps. Keeping those calls open stops hidden bias from deciding what counts or who gets left outside.
+
 A **BUMPSCAPE™** can be scoped around whatever participants need to see: a physical town or watershed, a logical **Space** (a firm, supply chain, or digital network), a shared domain, or a global frame like modelling the **17 UN Sustainable Development Goals (SDGs)** as one connected landscape rather than 17 isolated tiles (Chapter 5.10). Real problems never respect tidy administrative borders.
 
 When interacting parts spin up emergent traps (debt spirals, supply-chain bottlenecks, or tragedies of the commons, **Garrett Hardin**, 1968), seeing the wider topography exposes deceptive local peaks before communities or firms burn out climbing dead ends.
