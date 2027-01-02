@@ -44,6 +44,11 @@ More than a static map of separate issues, a **BUMPSCAPE™** puts **connections
 
 It also exposes **why** separate peaks move together, tracing **shared roots, shared ingredients, and overlapping participants** underneath. Every peak is an explicit **boundary call**: a visible, testable choice about **what we call a bump, where we draw its line, and why**. Zoom out and three local snags merge into one ridge; zoom in and one peak splits into workable bumps. Keeping those calls open stops hidden bias from deciding what counts or who gets left outside.
 
+<figure class="editorial-figure">
+  <img src="/images/how-bumps-entangle.jpg" alt="Editorial pen-and-ink topographic cutaway book-plate titled How Bumps Entangle: Why Separate Problems Move Together, showing Problem 1 and Problem 2 linked by 1. Common Roots (intertwined terracotta underground root systems), 2. Shared Ingredients (amber link joining variable-node networks inside cutaway pockets of both hills), and 3. Overlapping Participants (dashed royal-blue arcs connecting human figures standing across both slopes)." loading="lazy" />
+  <figcaption><strong>How Bumps Entangle:</strong> separate peaks move together because they share <strong>1. Common Roots</strong> beneath the surface, <strong>2. Shared Ingredients</strong> (parts and variables) inside, and <strong>3. Overlapping Participants</strong> standing across both slopes.</figcaption>
+</figure>
+
 A **BUMPSCAPE™** can be scoped around whatever participants need to see: a physical town or watershed, a logical **Space** (a firm, supply chain, or digital network), a shared domain, or a global frame like modelling the **17 UN Sustainable Development Goals (SDGs)** as one connected landscape rather than 17 isolated tiles (Chapter 5.10). Real problems never respect tidy administrative borders.
 
 When interacting parts spin up emergent traps (debt spirals, supply-chain bottlenecks, or tragedies of the commons, **Garrett Hardin**, 1968), seeing the wider topography exposes deceptive local peaks before communities or firms burn out climbing dead ends.
