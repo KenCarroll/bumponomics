@@ -40,6 +40,8 @@ Mapping **WHO'S R-ARSED** explains why institutional blindness sticks around. Ho
 
 Drawing on evolutionary biologist **Sewall Wright's** *fitness landscapes* (1932) and complexity scientist **Stuart Kauffman's** *adjacent possible* (2000), **BUMPONOMICS®** maps connected problems through **BUMPSCAPES™**: dynamic, privacy-preserving landscapes built from corroborated, 4D-weighted problems that show how linked strains interact and move over time.
 
+More than a static map of separate issues, a **BUMPSCAPE™** puts **connections, relationships, energy flows, motivations, and relative movement** in plain sight. As one peak rises, drains attention, or dissolves, participants can watch how neighbouring problems shift in response, turning dynamic situations **visible, accessible, and actionable** for everyone involved.
+
 A **BUMPSCAPE™** can be scoped around whatever participants need to see: a physical town or watershed, a logical **Space** (a firm, supply chain, or digital network), a shared domain, or a global frame like modelling the **17 UN Sustainable Development Goals (SDGs)** as one connected landscape rather than 17 isolated tiles (Chapter 5.10). Real problems never respect tidy administrative borders.
 
 When interacting parts spin up emergent traps (debt spirals, supply-chain bottlenecks, or tragedies of the commons, **Garrett Hardin**, 1968), seeing the wider topography exposes deceptive local peaks before communities or firms burn out climbing dead ends.
@@ -69,5 +71,5 @@ A **BUMPSCAPE™** shows how problems connect across *space* right now. **[4.6.3
 
 <ShareableQuote
   label="BUMPSCAPES™"
-  quote="BUMPSCAPES™ turn invisible economic and organisational breakdowns into shared topographic landscapes — making connected bumps, HUMPS, and trade-offs visible to everyone standing on the ground."
+  quote="BUMPSCAPES™ turn invisible economic and organisational breakdowns into shared topographic landscapes — making connections, relationships, energy flows, motivations, and relative movement visible, accessible, and actionable."
 />
