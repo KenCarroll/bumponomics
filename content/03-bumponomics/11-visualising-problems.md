@@ -62,7 +62,7 @@ Picture a **non-uniform**, segmented ring of moats around the bump's base. A moa
   <figcaption><strong>Problem Moats:</strong> access barriers around a <strong>Visual Bump</strong> are never uniform. Each participant faces a different moat width (effort, time, capital) and depth (risk, penalty).</figcaption>
 </figure>
 
-1. **The Sufferer's Moat:** Scarcity of time and bandwidth, stigma, or fear of retaliation stopping people from reporting **4D** harm, bridged by low-friction or anonymous perspectives.
+1. **The Sufferer's Moat:** Scarcity of time and bandwidth, stigma, or fear of retaliation stopping people from reporting **4Ds** harm, bridged by low-friction or anonymous perspectives.
 2. **The Solver's and Entrepreneur's Moat:** Regulatory capture, licensing monopolies, procurement walls, data silos, or upfront capital walls blocking capable swarms from transforming a visible problem.
 3. **The Incumbent's Drawbridge:** Actors profiting from a *Revolve* state enjoy easy access across their own segment while keeping moats wide and deep for challengers.
 
@@ -72,4 +72,4 @@ The same moat dynamic plays out across public life and corporations. In democrac
 
 Not every moat is bad: medical licensing rightly bars unqualified people from performing surgery, whereas capture moats protect stagnant rents. Sometimes the smartest **SPARRING** move is not attacking the peak of the bump at all. It is **bridging or draining one stakeholder's moat** so capable people can finally get across.
 
-Once a single problem stands visible as a **Visual Bump** alongside its **Problem Moats**, the next zoom level puts many corroborated, 4D-weighted bumps together into one living landscape. We step back to that map in **[4.6.2 Problem Landscapes](./14-bumpscapes.md)**.
+Once a single problem stands visible as a **Visual Bump** alongside its **Problem Moats**, the next zoom level puts many corroborated, 4Ds-weighted bumps together into one living landscape. We step back to that map in **[4.6.2 Problem Landscapes](./14-bumpscapes.md)**.

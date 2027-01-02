@@ -27,7 +27,7 @@ The fifth major bump on the expedition is a **separate concern**: translating th
 Translating the framework into visual form unfolds cleanly across four progressive zooms:
 
 * <BumpsIcon name="problem" :size="16" /> **[4.6.1 The Visual Bump](./11-visualising-problems.md):** *One problem* — turning the invisible *"elephant in the room"* into a tangible shared abstraction (**BUMPS®**).
-* <BumpsIcon name="bumpscape" :size="16" /> **[4.6.2 Problem Landscapes](./14-bumpscapes.md):** *Connected problems across space* — solved in **BUMPONOMICS®** through **BUMPSCAPES™**, composing corroborated, 4D-weighted problems into dynamic landscapes layered by physical places, logical Spaces, organisations, or shared issues.
+* <BumpsIcon name="bumpscape" :size="16" /> **[4.6.2 Problem Landscapes](./14-bumpscapes.md):** *Connected problems across space* — solved in **BUMPONOMICS®** through **BUMPSCAPES™**, composing corroborated problems weighted by the 4Ds into dynamic landscapes layered by physical places, logical Spaces, organisations, or shared issues.
 * <BumpsIcon name="bumpstrata" :size="16" /> **[4.6.3 Problem Strata](./15-bumpstrata.md):** *Stacked problems across time and cycles* — solved in **BUMPONOMICS®** through **Bumpstrata™**, slicing vertically through layers of time, **SPARRING** cycles, and leftover "solutions" buried beneath today's stuck situations.
 * <BumpsIcon name="bumpscape" :size="16" /> **[4.6.4 Problem Swarms](./15b-bumpswarms.md):** *Living organisations in motion* — solved in **BUMPONOMICS®** through **BUMPSWARMS**, visualising how people gather around shared problems, expand as bumps fragment into **LUMPS**, and move on once a problem loses its energy.
 

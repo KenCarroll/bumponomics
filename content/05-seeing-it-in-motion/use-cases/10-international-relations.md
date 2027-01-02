@@ -8,7 +8,7 @@ out_of_scope:
   - "Proposing a global central planner or requiring ideological alignment between sovereign nations"
   - "Domestic municipal or national healthcare restructuring"
 exit_tests:
-  - "Grounds cross-border cooperation in superordinate 4D problems (James, 1910; Sherif, 1961) and reframes the 17 UN SDGs as one interconnected BUMPSCAPE™ exposing cross-goal TRADE-OFFS"
+  - "Grounds cross-border cooperation in superordinate 4Ds problems (James, 1910; Sherif, 1961) and reframes the 17 UN SDGs as one interconnected BUMPSCAPE™ exposing cross-goal TRADE-OFFS"
   - "Separates understanding via DEBASE from ideological agreement and pairs incremental verifiable SPARRING (Axelrod, 1984) with reciprocal border TRADE-OFFS clubs (Nordhaus, 2015) to neutralise free-riding"
 ---
 
@@ -24,7 +24,7 @@ Between sovereign nations, there is no global boss. There are only competing nat
 
 Even between fierce rivals, **BUMPS®** thinking opens a practical, non-ideological bridge for cross-border action. Philosopher **William James** (*"The Moral Equivalent of War"*, 1910) noted that war survives partly because it rallies unity when no larger constructive struggle pulls human energy together.
 
-Building on **Muzafer Sherif's** work on superordinate goals (1961), grounding diplomacy in corroborated **4D** cross-border breakdowns (fishery collapse, pandemic early warning, shipping safety, frontier AI testing) gives rival states real survival work without asking anyone to adopt the other's ideology.
+Building on **Muzafer Sherif's** work on superordinate goals (1961), grounding diplomacy in corroborated **4Ds** cross-border breakdowns (fishery collapse, pandemic early warning, shipping safety, frontier AI testing) gives rival states real survival work without asking anyone to adopt the other's ideology.
 
 That lens sharpens how nations handle the **United Nations Sustainable Development Goals** (UN General Assembly, 2015). Today, the 17 SDGs sit as separate coloured squares, inviting governments and corporations to cherry-pick favourites while hiding cross-goal clashes (like rapid industrial growth under SDG 8 hammering climate and biodiversity under SDGs 13–15). Mapping all 17 SDGs as one connected **BUMPSCAPE™** puts cross-goal **TRADE-OFFS**, **WHO'S R-ARSED** blockers, and decades of **Bumpstrata™** history onto one shared board.
 

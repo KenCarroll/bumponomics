@@ -11,7 +11,7 @@ out_of_scope:
 exit_tests:
   - "Explains why everyday English lacks dedicated problem-transformation syntax and grounds BUMPS® as a trading-zone grammar (Galison, 1997) and boundary object (Star & Griesemer, 1989)"
   - "Maps five shared BUMPS® grammar elements across incompatible disciplines while explicitly preserving specialist domain depth"
-  - "Connects Altshuller's TRIZ (1946) to modern semantic matching inside a Marketplace of Problems so structurally identical 4D problems share reusable Solutions across sectors"
+  - "Connects Altshuller's TRIZ (1946) to modern semantic matching inside a Marketplace of Problems so structurally identical 4Ds problems share reusable Solutions across sectors"
 ---
 
 <BumpsIcon name="perspective" eyebrow="Part IV · Integration and Compatibility" />

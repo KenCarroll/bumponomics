@@ -25,11 +25,11 @@ Once the core distinctions become second nature, they change how you listen and 
 
 ## Freeing Energy for What Matters
 
-Over time, practising **BUMPS®** thinking in real life turns problem transformation from a rare crisis reaction into a steady habit. By catching **4D** strain early, declining uncorroborated busywork, and stopping at *negligible gains*, you reclaim finite human time and mental bandwidth for craft, family, community, and rest.
+Over time, practising **BUMPS®** thinking in real life turns problem transformation from a rare crisis reaction into a steady habit. By catching **4Ds** strain early, declining uncorroborated busywork, and stopping at *negligible gains*, you reclaim finite human time and mental bandwidth for craft, family, community, and rest.
 
 Next, **[Get BUMPSKILLS™ (Free)](./02-bumpskills.md)** shows how people and teams build the practical capabilities behind everyday problem transformation.
 
 > [!IMPORTANT] Key Points
 > - **BUMPS®** thinking requires zero software and no acronyms out loud: it operates directly in live household, workplace, and civic judgement.
 > - Using **DEBASE**, **Proof-of-Problem**, and honest **TRADE-OFFS** in ordinary conversations dissolves defensive blame and halts premature solutionism before budgets or trust are burned.
-> - Catching real **4D** strain early and stopping at *negligible gains* frees finite energy for what truly matters in life.
+> - Catching real **4Ds** strain early and stopping at *negligible gains* frees finite energy for what truly matters in life.

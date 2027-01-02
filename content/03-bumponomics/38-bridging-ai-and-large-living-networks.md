@@ -12,7 +12,7 @@ out_of_scope:
   - "Broader societal transition choices for AI governance, covered in Human Sovereignty in an AI Economy (Conclusion)."
 exit_tests:
   - "Contrasts LLMs as second-hand Statistical Intelligence trained on past human works against LLNs sensing full-bandwidth biosphere and geosphere reality first-hand."
-  - "Defines both directions of the asymmetric bridge: archive speed and bounded LUMPS execution from AI to the LLN, paired with fresh corroborated 4D reality and Compass guardrails from the LLN to AI."
+  - "Defines both directions of the asymmetric bridge: archive speed and bounded LUMPS execution from AI to the LLN, paired with fresh corroborated 4Ds reality and Compass guardrails from the LLN to AI."
   - "Explains why living Human Intelligence retains sole sovereignty over Proof-of-Situation, values, and final attestations to prevent synthetic drift and model collapse."
 ---
 
@@ -41,7 +41,7 @@ Watch that asymmetric split work in a regional watershed facing autumn flooding.
 Then the draft hits local farmers, lock-keepers, and residents inside the **LLN**. They spot what never entered the archive: a new distribution depot upstream has concreted ten hectares of meadow, sending runoff straight past the old gauge. The AI accelerated memory. The living network supplied fresh reality and stopped flawed concrete from being poured.
 
 <figure class="editorial-figure">
-  <img src="/images/lln-ai-bridge.jpg" alt="Editorial book-plate diagram titled Bridging Second-Hand AI (LLMs) and First-Hand Living Networks (LLNs), contrasting the LLM Second-Hand Archive Loop on the left (Works of Humans feeding LLM and AI Agents to produce Answers and Draft Proposals) with the LLN First-Hand Living Loop on the right (Biosphere and Geosphere full-bandwidth signals feeding a Large Living Network of Problem Transformers to produce Living Progress and +GIVE, with an Emerging 4D Surprises feedback loop), linked in the centre by The Asymmetric BUMPS® Bridge passing Patterns, Clusters and Bounded LUMPS left-to-right and Fresh Corroborated 4D Reality and Compass Guardrails right-to-left." loading="lazy" />
+  <img src="/images/lln-ai-bridge.jpg" alt="Editorial book-plate diagram titled Bridging Second-Hand AI (LLMs) and First-Hand Living Networks (LLNs), contrasting the LLM Second-Hand Archive Loop on the left (Works of Humans feeding LLM and AI Agents to produce Answers and Draft Proposals) with the LLN First-Hand Living Loop on the right (Biosphere and Geosphere full-bandwidth signals feeding a Large Living Network of Problem Transformers to produce Living Progress and +GIVE, with an Emerging 4Ds Surprises feedback loop), linked in the centre by The Asymmetric BUMPS® Bridge passing Patterns, Clusters and Bounded LUMPS left-to-right and Fresh Corroborated 4Ds Reality and Compass Guardrails right-to-left." loading="lazy" />
   <figcaption><strong>The Asymmetric BUMPS® Bridge:</strong> LLMs compress the second-hand archive of past human works, while <strong>Large Living Networks</strong> sense full-bandwidth living reality, including signals humanity has not yet named.</figcaption>
 </figure>
 
@@ -53,7 +53,7 @@ Because both engines sit on different layers of reality, they do not fight over 
 
 | Layer of Work | What AI (LLMs and Agents) Contributes | What the Large Living Network Contributes |
 | :--- | :--- | :--- |
-| **Inputs** | Digitised works of humans: text, code, science, and historical **Bumpstrata™**. | Full-bandwidth biosphere, geosphere, and lived **4D** signals, including unmeasured surprises. |
+| **Inputs** | Digitised works of humans: text, code, science, and historical **Bumpstrata™**. | Full-bandwidth biosphere, geosphere, and lived **4Ds** signals, including unmeasured surprises. |
 | **Core Strength** | High-speed clustering, cross-scale synthesis, and executing bounded **LUMPS**. | Direct sensing of novel reality, moral stakes, minority dissent (**DEBASE**), and **TRADE-OFFS**. |
 | **Failure Mode** | Hallucination, synthetic consensus, and recursive model collapse when ungrounded. | Bounded human bandwidth (**Herbert A. Simon**, 1957) and slow recall across large archives. |
 | **Sovereign Role** | Fast analytical assistant proposing quarantined drafts and options. | Living authority over **Compasses**, **Proof-of-Situation**, and final attestations. |
@@ -61,7 +61,7 @@ Because both engines sit on different layers of reality, they do not fight over 
 In practice, signals cross the bridge both ways without ever blurring authority:
 
 1. **From AI to the LLN (Archive Speed and Bounded Execution):** AI agents scan historical **Bumpstrata™**, cluster incoming **Participatory Problem Interaction** reports across **BUMPSCAPES™**, flag hidden **TRADE-OFFS**, and execute atomic **LUMPS** inside a **SPARRING** loop, freeing scarce human bandwidth (Chapter 4.3.2). Because compute carries real biophysical **TRADE-OFFS** (*energy, water, mineral extraction*), automated scanning stays strictly budgeted for high-value pattern work instead of mindless churn.
-2. **From the LLN to AI (Fresh Reality and Compass Guardrails):** Living participants supply what no static archive holds: corroborated **4D** reality, self-authored **Compasses** (*Direction, Anti-Direction, Boundaries*), and live **OOSAWID** results. Every time reality surprises the network, the LLN updates the boundary so AI agents stay tethered to living truth rather than drifting into plausible fiction.
+2. **From the LLN to AI (Fresh Reality and Compass Guardrails):** Living participants supply what no static archive holds: corroborated **4Ds** reality, self-authored **Compasses** (*Direction, Anti-Direction, Boundaries*), and live **OOSAWID** results. Every time reality surprises the network, the LLN updates the boundary so AI agents stay tethered to living truth rather than drifting into plausible fiction.
 3. **Keeping the Interface Tight:** Breaking sprawling **HUMPS** into mission-critical **BUMPS®** problems and atomic **LUMPS** keeps structural size (`N`) and coupling (`K`) inside what AI agents can handle reliably, stopping automated speed from churning out optional busywork.
 
 ---

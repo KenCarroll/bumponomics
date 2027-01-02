@@ -21,11 +21,11 @@ Once a company scales past a few hundred people across business units and border
 
 ## Closing Sensory Distance and Draining Artificial Problem Moats
 
-At corporate scale, **BUMPS®** thinking restores live sensing without triggering another brutal top-down restructure. Mapping the enterprise as a living **BUMPSCAPE™** paired with a **Bumpstrata™** audit exposes where yesterday's bolted-on software, compliance boards, and legacy reporting layers drain payroll while hiding real **4D** *Dysfunction*.
+At corporate scale, **BUMPS®** thinking restores live sensing without triggering another brutal top-down restructure. Mapping the enterprise as a living **BUMPSCAPE™** paired with a **Bumpstrata™** audit exposes where yesterday's bolted-on software, compliance boards, and legacy reporting layers drain payroll while hiding real **4Ds** *Dysfunction*.
 
 Inside traditional hierarchies, informal power usually sits with whoever guards access to problems by job title. Affected staff get locked out even when they hold the exact local truth needed to fix the mess.
 
-Keeping legitimate legal, safety, IP, and fiduciary sign-offs firmly intact, draining artificial **Problem Moats** (Chapter 4.6.1) lets a large firm run an **internal Marketplace of Problems** (**[Future Horizons](../../04-possible-directions-and-transition/04-the-balance-sheet-and-future-horizons.md)**) anchored to corroborated **4D** baselines. Cross-functional **Swarms** form around verified bottlenecks under a clear executive **Compass**, run falsifiable **SPARRING** pilots with honest **TRADE-OFFS**, and dissolve at *negligible gains*.
+Keeping legitimate legal, safety, IP, and fiduciary sign-offs firmly intact, draining artificial **Problem Moats** (Chapter 4.6.1) lets a large firm run an **internal Marketplace of Problems** (**[Future Horizons](../../04-possible-directions-and-transition/04-the-balance-sheet-and-future-horizons.md)**) anchored to corroborated **4Ds** baselines. Cross-functional **Swarms** form around verified bottlenecks under a clear executive **Compass**, run falsifiable **SPARRING** pilots with honest **TRADE-OFFS**, and dissolve at *negligible gains*.
 
 Picture a 4,000-person European logistics and manufacturing group watching customer churn climb despite three back-to-back ERP upgrades. A **Bumpstrata™** audit slices across five years of legacy patches and catches the real culprit: four overlapping approval rules bolted on after a 2019 billing error.
 
@@ -41,9 +41,9 @@ Instead of waiting for a quarterly surprise, boards and teams track live problem
 
 | Telemetry State | Live Signals Detected From the Organisation | Steering Decision |
 | :--- | :--- | :--- |
-| **Viable and Steering** | Core customer and operational **4D** problems are shrinking; **SPARRING** loops retire old fixes and widen real options (**+GIVE**). | **Double down:** protect frontline sensing and keep evolving with the live landscape. |
+| **Viable and Steering** | Core customer and operational **4Ds** problems are shrinking; **SPARRING** loops retire old fixes and widen real options (**+GIVE**). | **Double down:** protect frontline sensing and keep evolving with the live landscape. |
 | **Straining — Reform Needed** | **Failure Demand** rises faster than real output; **Bumpstrata™** upkeep and internal status theatre absorb growing share of time and budget. | **Reform:** drain artificial **Problem Moats**, cut legacy rules, and re-organise Swarms around corroborated live problems. |
-| **Non-Viable — Dissolve** | The organisation's core problem has moved on, **Revolve** loops feed off unresolved friction, and every intervention deepens **-GIVE** despite repeated reform. | **Dissolve cleanly:** wind down with **Portable Worker Security** and **4D Consequence** audits so talent and capital flow to live problems. |
+| **Non-Viable — Dissolve** | The organisation's core problem has moved on, **Revolve** loops feed off unresolved friction, and every intervention deepens **-GIVE** despite repeated reform. | **Dissolve cleanly:** wind down with **Portable Worker Security** and **4Ds Consequence** audits so talent and capital flow to live problems. |
 
 Reading those signals honestly ends one of the costliest habits in corporate life: burning years of human talent, capital, and morale to keep a zombie structure breathing long after its surrounding networks have moved on.
 
@@ -59,6 +59,6 @@ Organising around live problems instead of frozen org charts reshapes corporate 
 
 **Lean reaches past company walls.** Building on **Taiichi Ohno** (1978; Eng. trans. 1988) and **John Seddon** (2003), **BUMPONOMICS®** treats **Failure Demand** as the real-world footprint of **Revolve** loops and **Bumpstrata™** waste, extending frontline sight from internal efficiency out into external customer, supplier, and ecological **TRADE-OFFS**.
 
-**Meaningful work crowds out admin busywork.** Tying every role to corroborated **UnTransformed Meaningful Problems** (the **4D Consequence Test**, Chapter 4.3.4) strips out what anthropologist **David Graeber** (*Bullshit Jobs*, 2018) diagnosed as hollow internal status theatre. Good people get their weeks back for work that actually counts, and boards finally see real **OOSAWID** results from the floor instead of polished slide decks that hide operational decay.
+**Meaningful work crowds out admin busywork.** Tying every role to corroborated **UnTransformed Meaningful Problems** (the **4Ds Consequence Test**, Chapter 4.3.4) strips out what anthropologist **David Graeber** (*Bullshit Jobs*, 2018) diagnosed as hollow internal status theatre. Good people get their weeks back for work that actually counts, and boards finally see real **OOSAWID** results from the floor instead of polished slide decks that hide operational decay.
 
 Yet many of a corporation's hardest operational and strategic breakdowns sit outside its own gates, running straight across whole value chains in **[5.7 Industries and Sectors](./07-industries-and-sectors.md)**.

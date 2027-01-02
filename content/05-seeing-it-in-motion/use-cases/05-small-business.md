@@ -1,7 +1,7 @@
 ---
 layout: doc
 title: "5.5 Small Businesses"
-objective: "Demonstrate how small businesses recover operating margin and sharpen commercial survival using corroborated 4D customer pain, fast internal SPARRING, and problem-level pivots."
+objective: "Demonstrate how small businesses recover operating margin and sharpen commercial survival using corroborated 4Ds customer pain, fast internal SPARRING, and problem-level pivots."
 introduces: []
 out_of_scope:
   - "Large-corporation bureaucracy audits or multi-thousand-person enterprise reorganisation"
@@ -23,7 +23,7 @@ Yet small firms still bleed margin by copying big-company habits: buying bloated
 
 ## How BUMPONOMICS® Shifts Small-Business Survival
 
-Because **BUMPONOMICS®** is a neutral **Strategy** engine (Part III), a small business can put it to work tomorrow morning to sharpen commercial survival. Anchoring every offer in verified **4D** customer breakdowns rather than guessed demand concentrates tight cash and founder hours where buyers actually feel real pain.
+Because **BUMPONOMICS®** is a neutral **Strategy** engine (Part III), a small business can put it to work tomorrow morning to sharpen commercial survival. Anchoring every offer in verified **4Ds** customer breakdowns rather than guessed demand concentrates tight cash and founder hours where buyers actually feel real pain.
 
 Inside the business, fast weekly **SPARRING** surfaces scheduling, defect, or supplier snags straight from frontline staff, recovering margin without squeezing wages or cutting safety corners. Running every growth bet through full **TRADE-OFFS** (*Time, Cash, Founder Attention, Direction, Staff Energy*) stops one tempting short-term contract from wrecking morale or quality across the rest of the shop.
 
@@ -39,9 +39,9 @@ Instead of reaching for another off-the-shelf *"solution"* (**solutionism**), th
 
 Calling lost and active customers directly (**DEBASE**) brings a shock. Nobody is walking away over a dated logo or website. Small commercial landlords are getting hammered by tenant disruption from missed arrival windows (*Disadvantage → Dysfunction*), a headache the cheaper rival fails to solve either.
 
-Holding cash-flow solvency as a hard *Self* floor, the firm scraps the rebrand and runs short weekly **SPARRING** loops with technicians to tighten van-stock checklists and dispatch buffers. Once repeat-visit rework drops, the firm renegotiates the three loss-making contracts and pilots a guaranteed two-hour arrival tier priced honestly around the landlord's verified **4D** pain.
+Holding cash-flow solvency as a hard *Self* floor, the firm scraps the rebrand and runs short weekly **SPARRING** loops with technicians to tighten van-stock checklists and dispatch buffers. Once repeat-visit rework drops, the firm renegotiates the three loss-making contracts and pilots a guaranteed two-hour arrival tier priced honestly around the landlord's verified **4Ds** pain.
 
-Inside one quarter, operating margin rebounds without joining a race-to-the-bottom price war, and staff overtime drops back to sane levels. Better still, the founder keeps the business solvent without taking on fresh debt for a glossy rebrand nobody asked for. Seeing real customer **4D** strain beat guessing every single time, and technicians gained real voice in fixing the daily snags they lived with.
+Inside one quarter, operating margin rebounds without joining a race-to-the-bottom price war, and staff overtime drops back to sane levels. Better still, the founder keeps the business solvent without taking on fresh debt for a glossy rebrand nobody asked for. Seeing real customer **4Ds** strain beat guessing every single time, and technicians gained real voice in fixing the daily snags they lived with.
 
 Just as honestly, when a sector-wide shock hits every small supplier at once (like surging energy tariffs or rigged public tenders), the firm sees the exact boundary between internal **LUMPS** and shared industry **BUMPS®** problems needing coalition action.
 

@@ -39,7 +39,7 @@ Existing tools solve only half the puzzle. Perpetual stock markets fund upfront 
 
 <figure class="editorial-figure">
   <img src="/images/marketplace-of-problems.jpg" alt="Isometric topographic map titled A Marketplace of Problems with legend Peak Height = Severity and Peak Breadth = Demand, showing Declining Sector, Housing and Cities, Energy and Climate, Healthcare, and Emerging Frontier with human swarms converging on active peaks." loading="lazy" />
-  <figcaption>A <strong>Marketplace of Problems</strong> as a living topographic terrain: peak height reflects 4D severity, peak breadth reflects collective demand, and temporary human swarms converge where real transformation matters most.</figcaption>
+  <figcaption>A <strong>Marketplace of Problems</strong> as a living topographic terrain: peak height reflects 4Ds severity, peak breadth reflects collective demand, and temporary human swarms converge where real transformation matters most.</figcaption>
 </figure>
 
 Inside the **Marketplace of Problems** (Pot 3), **Outcome Payers** (councils, insurers, coalitions) promise payouts for verified **Dissolution** or **Evolution**, while **Risk Investors & Problem Transformers** commit upfront skill on open landscapes (such as the [BUMPS® Platform](https://www.bumps.app)).
@@ -64,7 +64,7 @@ Slowing wasteful throughput raises three practical macroeconomic questions navig
 
 ## An Honest Balance Sheet of Transition
 
-* **Genuine Strengths:** Aligns Micro, Meso, and Macro incentives; builds in falsifiable self-correction and early 4D sensing; keeps fast market price discovery inside living viability boundaries.
+* **Genuine Strengths:** Aligns Micro, Meso, and Macro incentives; builds in falsifiable self-correction and early 4Ds sensing; keeps fast market price discovery inside living viability boundaries.
 * **Real Risks to Manage:** Incumbents profiting from revolving problems will resist; coordination overhead requires discipline around the *Negligible Gains* stopping rule; and early-moving open economies face capital-flight pressure and laggard competition unless backed by fair trade-club reciprocity and orderly cross-border capital rules.
 
 With those financial and political guardrails on the table, **[Societal Implications](./05-societal-implications-pestel.md)** traces how this direction reshapes Political, Economic, Social, Technological, Environmental, and Legal reality.

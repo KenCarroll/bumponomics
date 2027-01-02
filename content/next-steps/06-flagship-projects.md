@@ -19,7 +19,7 @@ Most of the world's shared public problems, from water scarcity, housing shortag
 The **Open Public Problems Initiative** aims to make the world's public problems **visible, accessible, and actionable at scale** through the [BUMPS® Platform](https://www.bumps.app) network:
 
 * <BumpsIcon name="bumpscape" :size="16" /> **Visible Shared Landscape:** Organising local, regional, and planetary public breakdowns into open **BUMPSCAPES™** so citizens, researchers, businesses, and public servants can see the same interconnected landscape instead of arguing over isolated symptoms.
-* <BumpsIcon name="fourds" :size="16" /> **Accessible Without Gatekeepers:** Allowing affected people anywhere to corroborate real **4D** strain across independent perspectives (resisting unilateral lobbying or brigading), contribute local **Proof-of-Problem**, and view **WHO'S R-ARSED**, funding transparency, and **TRADE-OFFS** in plain language without partisan filtering or institutional paywalls.
+* <BumpsIcon name="fourds" :size="16" /> **Accessible Without Gatekeepers:** Allowing affected people anywhere to corroborate real **4Ds** strain across independent perspectives (resisting unilateral lobbying or brigading), contribute local **Proof-of-Problem**, and view **WHO'S R-ARSED**, funding transparency, and **TRADE-OFFS** in plain language without partisan filtering or institutional paywalls.
 * <BumpsIcon name="sparring" :size="16" /> **Actionable at Scale:** Letting temporary, cross-border **Swarms** form around corroborated public problems, share reusable **Solutions** across cities and sectors, and attest real-world **+GIVE** results openly.
 
 ---

@@ -33,7 +33,7 @@ Once broken procurement rules sit exposed on a shared sector **BUMPSCAPE™**, b
 
 Picture a regional broadband and telecoms equipment ecosystem where six rival hardware makers ship slightly incompatible home-router firmware and diagnostic protocols. Every network operator burns millions maintaining custom integration patches (*Bumpstrata™*). Installers run repeat truck rolls (*Failure Demand*), and smaller rural providers cannot afford multi-vendor testing.
 
-Left to bilateral rivalry, no single vendor dares open its diagnostic interface first for fear of losing lock-in margin. Inside a neutral, competition-compliant sector **Space**, operators, installers, and hardware makers corroborate the shared **4D** *Dysfunction*, adding up the collective engineering hours and outage bills wasted across the whole value chain.
+Left to bilateral rivalry, no single vendor dares open its diagnostic interface first for fear of losing lock-in margin. Inside a neutral, competition-compliant sector **Space**, operators, installers, and hardware makers corroborate the shared **4Ds** *Dysfunction*, adding up the collective engineering hours and outage bills wasted across the whole value chain.
 
 Applying **WHO'S R-ARSED** shows that proprietary diagnostic lock-in is *Revolving* avoidable truck rolls across every player. Using bounded **SPARRING** working groups, the coalition tests one open diagnostic baseline across two pilot networks with clear falsification numbers on fault-resolution time. Once proven, operators write that shared floor into procurement tenders. Fierce competition on hardware performance, reliability, and price stays intact while a wasteful sector bottleneck dissolves.
 

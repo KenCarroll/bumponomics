@@ -19,7 +19,7 @@ exit_tests:
 
 # <BumpsIcon name="problem" :size="28" /> 4.4.5 Problem Complexity
 
-Two problems can carry identical 4D severity and hit the exact same number of people, yet react completely differently the moment you touch them.
+Two problems can carry identical 4Ds severity and hit the exact same number of people, yet react completely differently the moment you touch them.
 
 A burst water main is urgent *Dysfunction*, yet the job is straightforward: shut the valve, swap the pipe, restore flow. Chronic housing unaffordability hits the same households at similar severity, yet pull one lever (rent caps, planning rules, mortgage subsidies) and ripples shoot straight across the rest of the economy. As physicist **Philip W. Anderson** put it (*Science*, 1972), *"more is different."*
 

@@ -21,7 +21,7 @@ exit_tests:
 
 Problems are not irritating side-quests to sweep under the rug. In plain terms, **a problem (a bump) occurs whenever an expected or predicted outcome is not met**, opening a real gap (a delta) between the outcome you expected and the actual outcome unfolding right now. In neuroscience, **Karl Friston's** *Free Energy Principle* (2010) describes living organisms the exact same way: staying alive by sensing and shrinking prediction error (**"surprise"**) between internal models and reality.
 
-Seen like that, **a bump is a lived delta between expectation and reality** telling us our model or our action needs updating. How much energy we spend closing that delta depends on **4D severity** (Chapter 4.4.2) and whether the gap is a one-off or recurring pattern. That makes real problems the engine of **learning with purpose**.
+Seen like that, **a bump is a lived delta between expectation and reality** telling us our model or our action needs updating. How much energy we spend closing that delta depends on **real-world severity** (Chapter 4.4.2) and whether the gap is a one-off or recurring pattern. That makes real problems the engine of **learning with purpose**.
 
 The word *problem* comes from Ancient Greek **próblēma** (*πρόβλημα*): **"something thrown out in front of you."** As **Marcus Aurelius** wrote (*Meditations*, V.20), what stands in the way becomes the way. A tree does not treat wind as a design bug; it uses wind to grow deeper roots. Human culture runs on the exact same fuel. Every film is a chain of adaptive problem-solving moves, news runs on live problems, and **science** transforms problems into wider horizons.
 
@@ -44,7 +44,7 @@ Put ten people around the same situation and they will call it a *struggle, obst
 
 * **A Challenge is optional:** chosen freely for growth; walking away breaks nothing essential.
 * **A Task is pre-decided:** an instruction to execute, already stripped of diagnosis, perspective, and testing.
-* **A Problem is not optional:** a live **4D** gap hit in reality, carrying real consequences for living **States-of-Beings** if ignored.
+* **A Problem is not optional:** a live gap hit in reality, carrying real consequences for living **States-of-Beings** if ignored.
 
 Climbing a mountain is a **challenge**. Carrying a crate up a set trail is a **task**. Getting caught in a whiteout with broken gear halfway up is a **problem**.
 

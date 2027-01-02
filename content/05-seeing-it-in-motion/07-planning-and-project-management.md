@@ -29,7 +29,7 @@ Good planning lays out assumptions, lines up dependencies, and prepares people f
 
 Management scholar **Henry Mintzberg** (*The Rise and Fall of Strategic Planning*, 1994) showed how formal planning cycles confuse spreadsheet extrapolation with real strategy. Psychologists **Daniel Kahneman and Amos Tversky** (1979) pinned down the **planning fallacy**: our stubborn habit of underestimating costs, delays, and risks while inflating expected gains.
 
-Studying thousands of megaprojects, **Bent Flyvbjerg and Dan Gardner** (*How Big Things Get Done*, 2023) documented how optimism bias and *strategic misrepresentation* (deliberate low-balling to win funding) lock institutions into massive, irreversible bets before real conditions get tested. Inside standard project management, the *iron triangle* (agreed scope, on time, on budget) tracks **output compliance**, not whether actual **4D** harm shrank.
+Studying thousands of megaprojects, **Bent Flyvbjerg and Dan Gardner** (*How Big Things Get Done*, 2023) documented how optimism bias and *strategic misrepresentation* (deliberate low-balling to win funding) lock institutions into massive, irreversible bets before real conditions get tested. Inside standard project management, the *iron triangle* (agreed scope, on time, on budget) tracks **output compliance**, not whether actual **4Ds** harm shrank.
 
 **BUMPS®** breaks that trap by splitting **problem sensing** from **project delivery**. Before any charter gets signed, participants verify **Proof-of-Problem**, map **WHO'S R-ARSED**, and ask whether the breakdown can first be dissolved, evolved, or adapted around. Launching a full project stays a deliberate choice, never an automatic reflex.
 
@@ -45,7 +45,7 @@ Inside **BUMPONOMICS®**, planning and delivery methods work as **downstream exe
 | :--- | :--- | :--- |
 | **Annual Plans and Budgets** | Allocate finite capital and set resource ceilings across departments. | Anchored to corroborated **BUMPSCAPES™** and honest **TRADE-OFFS**, keeping review gates open when reality shifts. |
 | **Waterfall and Critical Path** | Sequence complex engineering, regulatory, and safety-critical dependencies reliably. | Execute verified technical **Actions** once the problem is understood, feeding field anomalies straight back into **SPARRING**. |
-| **Agile** and **Scrum** | Deliver iterative software and product increments in short feedback cycles. | Tie every sprint item to corroborated **4D** strain and real **OOSAWID** results instead of unverified feature lists. |
+| **Agile** and **Scrum** | Deliver iterative software and product increments in short feedback cycles. | Tie every sprint item to corroborated **4Ds** strain and real **OOSAWID** results instead of unverified feature lists. |
 | **Project Dashboards and Trackers** | Give distributed teams shared visibility over tasks, handoffs, and deadlines. | Track delivery alongside live problem signals so green milestones never hide worsening **Results**. |
 
 That split protects both sides. Project managers stop taking the blame for running tight projects that solved the wrong problem, while **SPARRING** gains solid execution muscle whenever a real build is needed.

@@ -54,7 +54,7 @@ This mirrors **Jackson's EPIC** cycle (*Explore, Produce, Intervene, Check*) and
 
 Look at how that works on **High-Street Deliveries** (Appendix D.1) or **Transforming a Health System** (Appendix D.3). A local **Swarm** can use **Critical Systems Heuristics** to surface missing voices (unpaid family carers or school parents), **Soft Systems** and **DEBASE** to bridge clashing institutional angles, and **System Dynamics** to spot policy delays.
 
-Meanwhile, the **Viable System Model** keeps a new local hub or care team viable, while **Systems Engineering** or **Lean Six Sigma (DMAIC)** (*Define, Measure, Analyse, Improve, Control*) strips waste out of steady workflows once **SPARRING** confirms the workflow deserves to stay rather than be dissolved or evolved. Every discipline keeps its own sharpness while serving the exact same verified **4D** breakdown.
+Meanwhile, the **Viable System Model** keeps a new local hub or care team viable, while **Systems Engineering** or **Lean Six Sigma (DMAIC)** (*Define, Measure, Analyse, Improve, Control*) strips waste out of steady workflows once **SPARRING** confirms the workflow deserves to stay rather than be dissolved or evolved. Every discipline keeps its own sharpness while serving the exact same verified **4Ds** breakdown.
 
 ---
 
@@ -62,7 +62,7 @@ Meanwhile, the **Viable System Model** keeps a new local hub or care team viable
 
 The exact same rule applies to mainstream commercial strategy tools. Companies spend fortunes on the **Business Model Canvas**, **Lean Canvas**, **McKinsey 7-S** and **Pyramid** frameworks, the **Business Motivation Model**, and the **Balanced Scorecard** in search of lasting competitive advantage.
 
-Each of those tools earns its keep inside a single organisation's walls, yet all share the same blind spot: they are **static, firm-centric snapshots**. They take the company boundary for granted, go stale as surrounding networks shift, and rarely expose multi-party **4D** breakdowns, **WHO'S R-ARSED** power plays, or externalised **TRADE-OFFS** outside the balance sheet.
+Each of those tools earns its keep inside a single organisation's walls, yet all share the same blind spot: they are **static, firm-centric snapshots**. They take the company boundary for granted, go stale as surrounding networks shift, and rarely expose multi-party **4Ds** breakdowns, **WHO'S R-ARSED** power plays, or externalised **TRADE-OFFS** outside the balance sheet.
 
 Anchored to a live **BUMPSCAPE™**, those familiar tools gain a sharper edge instead of sitting in slide decks: **Business Model** and **Lean Canvases** act as testable commercial hypotheses inside **SPARRING**; the **Business Motivation Model** and **McKinsey** frameworks align internal teams to a self-authored **Compass**; and the **Balanced Scorecard** upgrades from lagging internal KPIs to live **OOSAWID** and **+GIVE** telemetry.
 

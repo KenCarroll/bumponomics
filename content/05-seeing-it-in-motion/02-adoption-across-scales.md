@@ -29,7 +29,7 @@ Problem-transformation is a vital anchor for collective action, never the whole 
 
 ## Micro Scale: Everyday Life
 
-At the personal and household level, adoption takes zero bureaucracy and zero software. It starts with how you see: spotting recurring daily strain without shame, telling real **4D** escalation (*Discomfort → Demise*) apart from passing noise, testing small reversible adjustments instead of bolting on permanent dependencies, and stopping once extra effort yields *negligible gains*.
+At the personal and household level, adoption takes zero bureaucracy and zero software. It starts with how you see: spotting recurring daily strain without shame, telling real **4Ds** escalation (*Discomfort → Demise*) apart from passing noise, testing small reversible adjustments instead of bolting on permanent dependencies, and stopping once extra effort yields *negligible gains*.
 
 ---
 

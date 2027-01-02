@@ -7,7 +7,7 @@ out_of_scope:
   - "Replacing specific agile or waterfall delivery tools covered in Appendix D.2"
   - "Enterprise-wide corporate restructuring or sector-level standards coalitions"
 exit_tests:
-  - "Requires corroborated 4D Proof-of-Problem before committing team sprint capacity and upfront falsification criteria paired with psychological safety"
+  - "Requires corroborated 4Ds Proof-of-Problem before committing team sprint capacity and upfront falsification criteria paired with psychological safety"
   - "Walks through an illustrative twelve-person team scenario where WHO'S R-ARSED exposes ad-hoc sales promises driving rework and a reversible three-week intake gate cuts drag"
 ---
 
@@ -25,7 +25,7 @@ Without an explicit problem filter, the loudest stakeholder or newest executive 
 
 Putting **BUMPS®** thinking to work inside a team turns vague alignment rituals into blame-free learning.
 
-Requiring corroborated **Proof-of-Problem** before committing sprint capacity filters out unverified opinions and vanity tasks so scarce attention stays on real **4D** strain. Falsifiable **SPARRING** names upfront what observable signal and deadline will prove a bet wrong (**Karl Popper**, 1959; **Amy Edmondson**, 1999), rewarding early stops and blocking *defensive compliance* in project trackers (**Papadonikolaki & Morgan**, 2026; see **[Appendix D.2 Planning and Project Management](../07-planning-and-project-management.md)**). And running **DEBASE** across engineering, operations, sales, and support exposes broken handoffs before defects bounce onto customers.
+Requiring corroborated **Proof-of-Problem** before committing sprint capacity filters out unverified opinions and vanity tasks so scarce attention stays on real **4Ds** strain. Falsifiable **SPARRING** names upfront what observable signal and deadline will prove a bet wrong (**Karl Popper**, 1959; **Amy Edmondson**, 1999), rewarding early stops and blocking *defensive compliance* in project trackers (**Papadonikolaki & Morgan**, 2026; see **[Appendix D.2 Planning and Project Management](../07-planning-and-project-management.md)**). And running **DEBASE** across engineering, operations, sales, and support exposes broken handoffs before defects bounce onto customers.
 
 ---
 

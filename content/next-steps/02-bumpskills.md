@@ -20,7 +20,7 @@ Conventional corporate training routinely leaves teams dependent on certified fa
 
 Rather than memorising abstract definitions, capability builds progressively across three practical layers:
 
-* **Foundational Sensemaking and Qualification:** Protecting finite cognitive bandwidth, intercepting emotional triggers early, running **DEBASE** across disagreeing parties (including hearing *"I see no problem"* as signal), distinguishing **4D** strain from background noise, and testing **Proof-of-Problem** before committing scarce time or money.
+* **Foundational Sensemaking and Qualification:** Protecting finite cognitive bandwidth, intercepting emotional triggers early, running **DEBASE** across disagreeing parties (including hearing *"I see no problem"* as signal), distinguishing **4Ds** strain from background noise, and testing **Proof-of-Problem** before committing scarce time or money.
 * **Operational SPARRING and Honest TRADE-OFFS:** Drawing workable **Spaces**, reading **Bumpstrata™** legacy drag, running short falsifiable **SPARRING** loops with upfront disproof signals, auditing **OOSAWID** results honestly, and stopping at *negligible gains* instead of polishing dead projects.
 * **Cross-Scale Organising and Strategy:** Authoring clear **Compasses**, mapping relational power (**WHO'S R-ARSED**), coordinating temporary **Swarms** across departmental or municipal boundaries, steering **HI over AI** boundaries, and stress-testing long-horizon scenarios before irreversible bets are signed.
 

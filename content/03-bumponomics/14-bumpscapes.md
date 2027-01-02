@@ -20,7 +20,7 @@ exit_tests:
 
 Modern institutions are almost blind to how problems actually connect across a real place, supply chain, or organisation.
 
-**BUMPONOMICS®** answers that blindness with **BUMPSCAPES™**: dynamic, privacy-preserving problem landscapes built from corroborated, 4D-weighted evidence that restore a shared coupling medium across silos while protecting local practical know-how.
+**BUMPONOMICS®** answers that blindness with **BUMPSCAPES™**: dynamic, privacy-preserving problem landscapes built from corroborated evidence weighted by the 4Ds that restore a shared coupling medium across silos while protecting local practical know-how.
 
 Mapping **WHO'S R-ARSED** explains why institutional blindness sticks around. Households, neighbourhoods, and ecosystems stay **Suffering** from cascading shocks nobody locally caused. Central bureaus and siloed ministries stay **Orchestrating & Hindering**, flattening place-specific reality into averages. And extractive operators keep **Weaponising** the jurisdictional cracks between local, national, and ecological boundaries.
 
@@ -38,7 +38,7 @@ Mapping **WHO'S R-ARSED** explains why institutional blindness sticks around. Ho
 
 ## BUMPSCAPES™: Visualising Dynamic Problem Landscapes
 
-Drawing on evolutionary biologist **Sewall Wright's** *fitness landscapes* (1932) and complexity scientist **Stuart Kauffman's** *adjacent possible* (2000), **BUMPONOMICS®** maps connected problems through **BUMPSCAPES™**: dynamic, privacy-preserving landscapes built from corroborated, 4D-weighted problems that show how linked strains interact and move over time.
+Drawing on evolutionary biologist **Sewall Wright's** *fitness landscapes* (1932) and complexity scientist **Stuart Kauffman's** *adjacent possible* (2000), **BUMPONOMICS®** maps connected problems through **BUMPSCAPES™**: dynamic, privacy-preserving landscapes built from corroborated problems weighted by the 4Ds that show how linked strains interact and move over time.
 
 More than a static map of separate issues, a **BUMPSCAPE™** puts **connections, relationships, energy flows, motivations, and relative movement** in plain sight. As one peak rises, drains attention, or dissolves, participants can watch how neighbouring problems shift in response, turning dynamic situations **visible, accessible, and actionable** for everyone involved.
 
@@ -51,11 +51,13 @@ It also exposes **why** separate peaks move together, tracing **shared roots, sh
 
 A **BUMPSCAPE™** can be scoped around whatever participants need to see: a physical town or watershed, a logical **Space** (a firm, supply chain, or digital network), a shared domain, or a global frame like modelling the **17 UN Sustainable Development Goals (SDGs)** as one connected landscape rather than 17 isolated tiles (Chapter 5.10). Real problems never respect tidy administrative borders.
 
+People do not need specialist hardware to use one. Whether pictured in our heads, sketched around a team whiteboard, or explored inside digital tools such as the [BUMPS® Platform](https://www.bumps.app), a **BUMPSCAPE™** scales cleanly across formats. Teams can work with it in **2D** (flat maps and sketches), in **3D** (interactive terrain), or in **VR (Virtual Reality)** to walk the shared landscape together.
+
 When interacting parts spin up emergent traps (debt spirals, supply-chain bottlenecks, or tragedies of the commons, **Garrett Hardin**, 1968), seeing the wider topography exposes deceptive local peaks before communities or firms burn out climbing dead ends.
 
 <figure class="editorial-figure">
   <img src="/images/bumpscape-tactical-contours.jpg" alt="Cartographic contour chart titled Navigating a BUMPSCAPE showing warm-stone topographic contours with an amber inward-spiralling Negative Vortex (4Ds Strain · Revolve), a blue outward-radiating Positive Swirl (+GIVE · Enabler), flocking indigo Swarms, R-ARSED markers (Dissolve, Evolve, Solve, Absolve), and a Direction / Anti-Direction compass rose." loading="lazy" />
-  <figcaption><strong>Navigating a BUMPSCAPE™:</strong> read like a living weather chart. Inward-spiralling <strong>Negative Vortexes</strong> mark draining 4D strain or <em>Revolve</em> traps, outward <strong>Positive Swirls</strong> mark emerging enablers (<em>+GIVE</em>), <strong>Swarms</strong> flock across contours, and a shared <strong>Compass</strong> guides which <strong>R-ARSED</strong> response fits each feature.</figcaption>
+  <figcaption><strong>Navigating a BUMPSCAPE™:</strong> read like a living weather chart. Inward-spiralling <strong>Negative Vortexes</strong> mark draining 4Ds strain or <em>Revolve</em> traps, outward <strong>Positive Swirls</strong> mark emerging enablers (<em>+GIVE</em>), <strong>Swarms</strong> flock across contours, and a shared <strong>Compass</strong> guides which <strong>R-ARSED</strong> response fits each feature.</figcaption>
 </figure>
 
 <DynamicLandscape />
@@ -67,7 +69,7 @@ When interacting parts spin up emergent traps (debt spirals, supply-chain bottle
 
 **A Shared Coupling Medium:** In physics and biology, fireflies flashing in sync, heart pacemaker cells, and pendulum clocks mounted on one wooden beam (**Steven Strogatz**, *Sync*, 2003) synchronise without a master clock. Each senses its neighbours through a **shared coupling medium**. Put opaque boards between fireflies or bolt metronomes to concrete, and coupling drops to zero.
 
-Institutional silos and artificial **Problem Moats** act like those boards. A live **BUMPSCAPE™** restores society's coupling medium, letting distributed Swarms align around corroborated **4D** reality while **Proof-of-Problem** and **DEBASE** damp destructive crowd resonance (like pedestrians accidentally swaying a footbridge).
+Institutional silos and artificial **Problem Moats** act like those boards. A live **BUMPSCAPE™** restores society's coupling medium, letting distributed Swarms align around corroborated **4Ds** reality while **Proof-of-Problem** and **DEBASE** damp destructive crowd resonance (like pedestrians accidentally swaying a footbridge).
 
 **Protecting Local Know-How & Culture:** Political scientist **James C. Scott** (*Seeing Like a State*, 1998) warned that top-down maps fail when they crush *mētis*: practical, spoken, local know-how. A **BUMPSCAPE™** acts only as a translator between scales, never replacing local know-how, oral rules, or kinship and gift traditions inside their own community.
 

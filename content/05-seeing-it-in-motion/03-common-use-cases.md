@@ -15,7 +15,7 @@ Explore each dedicated application subchapter below:
 
 ## Micro Applications
 
-* <BumpsIcon name="participant" :size="16" /> **[5.1 Personal Life](./use-cases/01-personal-life.md):** Separating real **4D** strain from manufactured noise, authoring a personal **Compass**, and running lightweight **SPARRING** until *negligible gains*.
+* <BumpsIcon name="participant" :size="16" /> **[5.1 Personal Life](./use-cases/01-personal-life.md):** Separating real **4Ds** strain from manufactured noise, authoring a personal **Compass**, and running lightweight **SPARRING** until *negligible gains*.
 * <BumpsIcon name="social" :size="16" /> **[5.2 Family](./use-cases/02-family.md):** Surfacing multi-generational perspectives with **DEBASE** and making unpaid care and household **TRADE-OFFS** visible.
 * <BumpsIcon name="compass" :size="16" /> **[5.3 Career Progression](./use-cases/03-career-progression.md):** Reading live organisational **BUMPSCAPES™**, navigating by Compass, and weighing full **TRADE-OFFS** beyond salary alone.
 
@@ -24,7 +24,7 @@ Explore each dedicated application subchapter below:
 ## Meso Applications
 
 * <BumpsIcon name="collaborate" :size="16" /> **[5.4 Teams](./use-cases/04-teams.md):** Grounding capacity in corroborated **Proof-of-Problem**, blame-free falsifiable **SPARRING**, and cleaner departmental handoffs.
-* <BumpsIcon name="problem" :size="16" /> **[5.5 Small Business](./use-cases/05-small-business.md):** Protecting cash flow and founder bandwidth by focusing strictly on verified **4D** customer and operational problems.
+* <BumpsIcon name="problem" :size="16" /> **[5.5 Small Business](./use-cases/05-small-business.md):** Protecting cash flow and founder bandwidth by focusing strictly on verified **4Ds** customer and operational problems.
 * <BumpsIcon name="bumpstrata" :size="16" /> **[5.6 Corporations](./use-cases/06-corporations.md):** Closing boardroom-to-frontline sensory distance, auditing legacy **Bumpstrata™**, and deploying bounded problem **Swarms**.
 * <BumpsIcon name="space" :size="16" /> **[5.7 Industries and Sectors](./use-cases/07-industries-and-sectors.md):** Enabling structured coopetition around shared standards, supply fragility, and sector-wide bottlenecks.
 
@@ -48,6 +48,6 @@ Explore each dedicated application subchapter below:
 
 For step-by-step walkthroughs that trace the full loop across real institutional boundaries, see **Appendix D**:
 
-* <BumpsIcon name="sparring" :size="16" /> **[Appendix D.1 — An End-to-End Example](./01-a-worked-example-end-to-end.md):** Walking a high-street delivery gridlock from **4D** corroboration and **WHO'S R-ARSED** through a reversible six-week **SPARRING** pilot to **+GIVE**.
+* <BumpsIcon name="sparring" :size="16" /> **[Appendix D.1 — An End-to-End Example](./01-a-worked-example-end-to-end.md):** Walking a high-street delivery gridlock from **4Ds** corroboration and **WHO'S R-ARSED** through a reversible six-week **SPARRING** pilot to **+GIVE**.
 * <BumpsIcon name="playbook" :size="16" /> **[Appendix D.2 — Planning and Project Management](./07-planning-and-project-management.md):** Placing **SPARRING** upstream and around budgets, roadmaps, Waterfall, Agile, and digital project trackers.
-* <BumpsIcon name="stateOfBeing" :size="16" /> **[Appendix D.3 — Transforming a Health System](./05-transforming-a-health-system.md):** Connecting GPs, hospitals, social services, emergency services, and unpaid family carers around shared **4D** sensing and **States-of-Beings+**.
+* <BumpsIcon name="stateOfBeing" :size="16" /> **[Appendix D.3 — Transforming a Health System](./05-transforming-a-health-system.md):** Connecting GPs, hospitals, social services, emergency services, and unpaid family carers around shared **4Ds** sensing and **States-of-Beings+**.

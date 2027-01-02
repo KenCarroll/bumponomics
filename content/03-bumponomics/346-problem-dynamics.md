@@ -13,7 +13,7 @@ out_of_scope:
 exit_tests:
   - "Explains how a problem holds coherence and cohesion through ongoing participation and TRADE-OFFS while exerting positive attraction or negative repulsion."
   - "Contrasts Stabilising Lock-In, Negative Tipping Points with hysteresis, and Positive Tipping Points into +GIVE through basins of attraction."
-  - "Defines critical slowing down, rising variance, and rising persistence as empirical early-warning signals paired with living 4D corroboration."
+  - "Defines critical slowing down, rising variance, and rising persistence as empirical early-warning signals paired with living 4Ds corroboration."
 ---
 
 <BumpsIcon name="problem" eyebrow="Part IV · Problems" />
@@ -41,7 +41,7 @@ A problem is **not** a living creature. It has no biology or consciousness of it
 flowchart TD
     EM["1. Emergence<br/>Gap opens between Place,<br/>Participants and Environment"] --> CO["2. Coherence and Cohesion<br/>Sustained by ongoing commitments;<br/>exerts + attraction / - repulsion"]
     CO -->|"Entrenched rules &amp; Revolve"| LI["3a. Stabilising Lock-In<br/>Deep basin absorbs surface fixes"]
-    CO -->|"Unchecked 4D strain"| ES["3b. Escalation<br/>Strain intensifies as buffers thin"]
+    CO -->|"Unchecked 4Ds strain"| ES["3b. Escalation<br/>Strain intensifies as buffers thin"]
     LI -->|"Boundary redesign or<br/>eroding buffers"| TP["4. Tipping Point<br/>Critical Slowing Down"]
     ES --> TP
     TP -->|"Reinforcing failure"| DM["5a. Cascade into Demise<br/>Irreversible harm and hysteresis"]
@@ -67,7 +67,7 @@ flowchart LR
     POS["Constructive Positive Tip<br/>(Dissolve or Evolve to +GIVE)<br/>Self-reinforcing healthier regime"]
 
     LOCK -->|"Eroding buffers or<br/>boundary redesign"| EDGE
-    EDGE -->|"Unchecked 4D strain"| NEG
+    EDGE -->|"Unchecked 4Ds strain"| NEG
     EDGE -->|"Safe-to-fail probes and<br/>lowered switching costs"| POS
 ```
 

@@ -29,7 +29,7 @@ To map those outcomes without missing a corner, we walk through all six **PESTEL
 ### <BumpsIcon name="political" :size="18" /> Political: From Periodic Party Voting to Continuous Civic Action
 Politics today hands citizens one blunt ballot every four or five years for a bundled party manifesto. Between elections, lobbying, public tenders, and unpriced spillovers mostly disappear behind closed doors.
 
-When **BUMPS®** runs at Macro state scale with an open, actionable **Marketplace of Problems**, citizens get **continuous public telemetry** on public services, tenders, macro trends, and Micro/Meso movements. Politics locks back onto corroborated **4D** problems and a collective **Compass**, surfacing second- and third-order **TRADE-OFFS** before laws harden.
+When **BUMPS®** runs at Macro state scale with an open, actionable **Marketplace of Problems**, citizens get **continuous public telemetry** on public services, tenders, macro trends, and Micro/Meso movements. Politics locks back onto corroborated **4Ds** problems and a collective **Compass**, surfacing second- and third-order **TRADE-OFFS** before laws harden.
 
 Instead of waiting years to trade one tribal bundle for another, citizens **"vote" continuously** by contributing perspectives, corroboration, and scrutiny in plain sight (**Hélène Landemore**, *Open Democracy*, 2020). Formal elections shift from routine partisan theatre towards **structural re-organisation** whenever underlying **BUMPSCAPES™** change fundamentally, while keeping constitutional checks and minority rights intact.
 
@@ -45,7 +45,7 @@ As **BUMPONOMICS** matures, extractive perpetual corporations give way to **prob
 ### <BumpsIcon name="social" :size="18" /> Social: Problems as Visible Social Magnets
 Most people experience organisational and civic power as a rigged game whose real rules are never spoken out loud.
 
-Once people see that **problems act like social magnets**, pulling in and pushing away coalitions, energy, and money, the game changes. The real rules of coordination sit in plain sight. Power shifts away from static titles and gatekeepers towards people who actually transform consequential harm, tested openly through co-determined **4D Consequence** reviews rather than institutional inertia.
+Once people see that **problems act like social magnets**, pulling in and pushing away coalitions, energy, and money, the game changes. The real rules of coordination sit in plain sight. Power shifts away from static titles and gatekeepers towards people who actually transform consequential harm, tested openly through co-determined **4Ds Consequence** reviews rather than institutional inertia.
 
 **Education** shifts just as hard. Today's schools lower the immediate effort of navigation by placing children onto **pre-set destination rails**: academic or vocational tracks, fixed subject menus, and credential ladders geared to yesterday's GDP job slots. That makes following easy while letting the navigation muscle atrophy.
 

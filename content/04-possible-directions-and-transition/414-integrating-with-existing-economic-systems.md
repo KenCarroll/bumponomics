@@ -22,7 +22,7 @@ exit_tests:
 
 Every serious policymaker, central banker, and company director asks the exact same first question: *"We cannot switch off money, taxes, bond markets, or mixed economies overnight. How does **BUMPONOMICS®** plug into the economic system we already run?"*
 
-The answer is plain: **BUMPONOMICS® attaches as a living problem-sensing and steering layer *on top of* existing monetary systems, not as a day-one abolition of money or markets.** Money and prices stay fast at clearing daily exchange. **BUMPS®** thinking supplies the corroborated **4D** reality, **TRADE-OFFS**, and **+GIVE** guardrails that prices alone cannot see.
+The answer is plain: **BUMPONOMICS® attaches as a living problem-sensing and steering layer *on top of* existing monetary systems, not as a day-one abolition of money or markets.** Money and prices stay fast at clearing daily exchange. **BUMPS®** thinking supplies the corroborated **4Ds** reality, **TRADE-OFFS**, and **+GIVE** guardrails that prices alone cannot see.
 
 ---
 
@@ -32,7 +32,7 @@ Modern economies run on monetary accounting: prices, wages, taxes, credit, and b
 
 Plugging in **BUMPONOMICS®** does not require ditching currency or ripping up contract law. It bolts three lightweight mechanisms straight onto existing monetary flows:
 
-1. **Corroborated Demand Discovery:** Before public budgets, tenders, or shared-infrastructure capital lock in billions, lightweight **Participatory Problem Interaction** (Chapter 4.4.5) and **Proof-of-Situation** (Chapter 4.4.3) verify whether a problem causes real **4D** harm. That separates real unmet need from lobbying while leaving private entrepreneurial discovery free to probe inside clear **TRADE-OFFS** bounds.
+1. **Corroborated Demand Discovery:** Before public budgets, tenders, or shared-infrastructure capital lock in billions, lightweight **Participatory Problem Interaction** (Chapter 4.4.5) and **Proof-of-Situation** (Chapter 4.4.3) verify whether a problem causes real **4Ds** harm. That separates real unmet need from lobbying while leaving private entrepreneurial discovery free to probe inside clear **TRADE-OFFS** bounds.
 2. **Multi-Party TRADE-OFFS Accounting:** Alongside ordinary profit-and-loss sheets, major investments and policies publish explicit **TRADE-OFFS** across *Self, Others, Shared Systems,* and *Living Ecosystems* (Chapter 4.5.2), putting hidden externalities on the table before capital locks them in.
 3. **Outcome-Linked Stopping Rules:** Public contracts, grants, and company budgets embed falsifiable **SPARRING** checkpoints and *negligible gains* handoffs, rewarding verified **Dissolution** or **Evolution** instead of perpetual symptom management.
 

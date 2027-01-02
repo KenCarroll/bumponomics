@@ -41,7 +41,7 @@ Putting the choice across all five **TRADE-OFFS** inputs (*Time, Resources, Atte
 
 Instead of locking into a risky multi-year lease blind, she runs a reversible **SPARRING** probe. She tries a six-month modest flat-share near a direct bus route, sells the financed car, and sets a hard solvency boundary. Within one season, cash savings hold steady, sleep and stamina come back, and she stops tinkering once life settles at *negligible gains*.
 
-Notice how different that feels from self-help slogans. Nobody lectured her about waking up at five in the morning or cutting out coffee. Looking straight at the real **4D** strain and full **TRADE-OFFS** simply exposed a broken everyday loop she could change in one reversible step.
+Notice how different that feels from self-help slogans. Nobody lectured her about waking up at five in the morning or cutting out coffee. Looking straight at the real **4Ds** strain and full **TRADE-OFFS** simply exposed a broken everyday loop she could change in one reversible step.
 
 The exact same lens works just as sharply for a young person starting out. Picture a young worker gaining early work experience inside a toxic workplace: poor management, unfair treatment, and staff burnout everywhere.
 

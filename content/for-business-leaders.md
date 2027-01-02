@@ -26,7 +26,7 @@ Once a leader makes that shift — seeing the organisation as a **constellation 
 
 * **Signal Over Noise (`4Ds` + `Proof-of-Problem`):** Separating genuine customer and frontline *Dysfunction* or *Demise* from loud opinions and vanity initiatives — before scarce capital and attention are committed.
 * **Shared Landscapes Over Blame (`Visual Bumps` + `Swarms`):** Putting an abstract visual **bump** in the middle of the room shifts the conversation from people talking *at* each other to jointly describing the same terrain — letting teams converge around live problems and disperse cleanly once those problems are transformed.
-* **Hidden Drag and Real Costs (`4D Consequence Test` + `TRADE-OFFS`):** Exposing what actually breaks if a stalled process, meeting, or role disappears, alongside hidden costs shifted onto staff burnout, supplier strain, or customer trust long before they show up on the profit-and-loss statement.
+* **Hidden Drag and Real Costs (`4Ds Consequence Test` + `TRADE-OFFS`):** Exposing what actually breaks if a stalled process, meeting, or role disappears, alongside hidden costs shifted onto staff burnout, supplier strain, or customer trust long before they show up on the profit-and-loss statement.
 
 ---
 

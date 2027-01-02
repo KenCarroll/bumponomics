@@ -60,7 +60,7 @@ A **Progress Trap**, named by historian **Ronald Wright** (*A Short History of P
 flowchart TD
   W["1. Short-Term Win<br/>Immediate local gain"] --> C["2. Hidden Contraction<br/>-GIVE (options shrink)"]
   C --> L["3. Lock-In<br/>Costlier to reverse each cycle"]
-  L --> D["4. 4D Escalation<br/>Dysfunction → Demise"]
+  L --> D["4. 4Ds Escalation<br/>Dysfunction → Demise"]
   D -.->|"Early Review"| R["+GIVE Course Correction<br/>Dissolve trap & restore variety"]
 ```
 

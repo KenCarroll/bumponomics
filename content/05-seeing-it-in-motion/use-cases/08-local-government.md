@@ -7,7 +7,7 @@ out_of_scope:
   - "National tax policy, macro monetary policy, or international trade treaties"
   - "Imposing uniform central blueprints that erase local practical know-how (mētis)"
 exit_tests:
-  - "Matches civic Spaces to natural home scales (street, neighbourhood, river valley) to preserve local mētis (Scott, 1998) and separate widespread 4D Dysfunction from single-issue lobbying"
+  - "Matches civic Spaces to natural home scales (street, neighbourhood, river valley) to preserve local mētis (Scott, 1998) and separate widespread 4Ds Dysfunction from single-issue lobbying"
   - "Explains how reversible civic SPARRING pilots protect municipal budgets and how nested regional Spaces resolve NIMBY deadlock via transparent overrides paired with local TRADE-OFFS value-sharing"
 ---
 
@@ -23,7 +23,7 @@ Towns, cities, and regional authorities live closest to everyday reality: housin
 
 Bringing **BUMPS®** thinking into municipal and regional government restores local adaptability without bloating staff rolls. Matching each civic **Space** to its natural home scale (a street, neighbourhood, or shared river valley, Chapter 4.2.2) protects local practical know-how (*mētis*; **James C. Scott**, 1998) instead of dropping uniform central blueprints from on high.
 
-Inside a place-based civic **BUMPSCAPE™**, residents, shopkeepers, frontline care workers, and council officers corroborate real **4D** strain in the open, separating widespread *Dysfunction* from well-organised single-issue lobbying. Rather than sinking multi-year council funds into irreversible megaprojects, municipalities run small, time-bound **SPARRING** pilots with upfront falsification triggers and honest **TRADE-OFFS** (as walked end-to-end in **[Appendix D.1](../01-a-worked-example-end-to-end.md)**). Residents see real one-term wins: safer school crossings, cleaner high streets, lower waste costs, and steadier home-care coordination.
+Inside a place-based civic **BUMPSCAPE™**, residents, shopkeepers, frontline care workers, and council officers corroborate real **4Ds** strain in the open, separating widespread *Dysfunction* from well-organised single-issue lobbying. Rather than sinking multi-year council funds into irreversible megaprojects, municipalities run small, time-bound **SPARRING** pilots with upfront falsification triggers and honest **TRADE-OFFS** (as walked end-to-end in **[Appendix D.1](../01-a-worked-example-end-to-end.md)**). Residents see real one-term wins: safer school crossings, cleaner high streets, lower waste costs, and steadier home-care coordination.
 
 ---
 
@@ -33,7 +33,7 @@ Local democracy also runs straight into one stubborn clash: **NIMBY deadlock**. 
 
 Under standard politics, the row turns binary and toxic. Either local residents stall regional housing for a decade, or a distant ministry rams construction through by decree and poisons local trust for a generation.
 
-Inside nested **BUMPONOMICS®** Spaces, that deadlock breaks in the open on the **TRADE-OFFS** ledger. To start, the regional **BUMPSCAPE™** establishes corroborated **4D** harm across the wider labour and transit shed, proving the suburban block dumps real spillover bills onto neighbouring towns. At the same time, **DEBASE** surfaces the suburb's real local worries (packed primary schools, stretched storm drains, station parking overflow), separating real infrastructure strain from pure exclusion.
+Inside nested **BUMPONOMICS®** Spaces, that deadlock breaks in the open on the **TRADE-OFFS** ledger. To start, the regional **BUMPSCAPE™** establishes corroborated **4Ds** harm across the wider labour and transit shed, proving the suburban block dumps real spillover bills onto neighbouring towns. At the same time, **DEBASE** surfaces the suburb's real local worries (packed primary schools, stretched storm drains, station parking overflow), separating real infrastructure strain from pure exclusion.
 
 Because verified regional harm crosses the town line, the nested regional Space uses a transparent override mandate **paired upfront with binding local TRADE-OFFS value-sharing**. A ring-fenced slice of the new build's land-value uplift — bridged upfront via a municipal bond or developer escrow — directly funds the suburb's upgraded storm drains, expanded primary school wing, and safe cycle link *before* the first new homes open.
 

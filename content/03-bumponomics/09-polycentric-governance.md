@@ -43,7 +43,7 @@ Like healthy cells renewing through programmed turnover (*apoptosis*), organisat
   <figcaption><strong>From VSM to VEM:</strong> unlike organisation-centric viability, a <strong>Viable Economic and Environmental Model (VEM)</strong> keeps the living host environment viable while organisations form, adapt, and demise well as problems shift.</figcaption>
 </figure>
 
-Two worker-protection guardrails stop that flexibility from turning into gig-economy insecurity. First, **The 4D Consequence Test (Co-Determined)** audits delayed safety or upkeep harm before retiring a role, protecting people's transitions without handing incumbents permanent vetoes over obsolete roles (**Lindbeck & Snower**, 1988). Second, **Portable Worker Security** anchors income, sick pay, and pensions in portable cooperatives or social-security wrappers so workers stay safe when a Swarm closes.
+Two worker-protection guardrails stop that flexibility from turning into gig-economy insecurity. First, **A Co-Determined Consequence Test** audits delayed safety or upkeep harm before retiring a role, protecting people's transitions without handing incumbents permanent vetoes over obsolete roles (**Lindbeck & Snower**, 1988). Second, **Portable Worker Security** anchors income, sick pay, and pensions in portable cooperatives or social-security wrappers so workers stay safe when a Swarm closes.
 
 <DynamicLandscape />
 

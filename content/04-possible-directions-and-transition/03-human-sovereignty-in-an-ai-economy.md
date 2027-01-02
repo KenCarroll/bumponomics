@@ -62,7 +62,7 @@ Beyond guarding sovereignty, the **BUMPS®** toolkit makes a remarkably crisp op
 
 Three rules keep agents grounded. **Bounding Scope** (*HUMPS → BUMPS® → LUMPS*) chops sprawling messes into atomic, verifiable **LUMPS** so structural size (*N*) and coupling (*K*) stay inside what an agent can handle without hallucinating.
 
-**The Mission-Critical Filter** (**4Ds** and **Proof-of-Situation**) anchors every agent task in a corroborated, non-optional **4D** situation so agents stop shipping solutions to invented busywork. And **Controlled Execution** (**SPARRING** and **Compass**) sets clear guardrails (*Direction, Anti-Direction, Boundaries*) while forcing falsifiable micro-actions, real **OOSAWID** checks, and a hard stop at *negligible gains*.
+**The Mission-Critical Filter** (**4Ds** and **Proof-of-Situation**) anchors every agent task in a corroborated, non-optional **4Ds** situation so agents stop shipping solutions to invented busywork. And **Controlled Execution** (**SPARRING** and **Compass**) sets clear guardrails (*Direction, Anti-Direction, Boundaries*) while forcing falsifiable micro-actions, real **OOSAWID** checks, and a hard stop at *negligible gains*.
 
 ### Focusing Human Effort Where AI Cannot Reach
 

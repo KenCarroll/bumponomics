@@ -50,7 +50,7 @@ Compare two ways of forming the exact same breakdown inside a busy outpatient cl
 
 Formed well across the three triads, the clinic grounds shared **Experience** and **Circumstance** (phone lines jammed between 8:00 and 9:00 a.m. by repeat test-result calls), **Contains** the boundary to morning triage instead of blaming staff, and **Names** the breakdown plainly: *"patients cannot tell whether their test results are ready without ringing reception."* Standing on **Common Ground**, clinicians, receptionists, and patients spot cheaper moves immediately, such as automated result-ready texts, dissolving the backlog without one blame meeting.
 
-Forming a problem never means **locking it in concrete**. Real **BUMPS®** problems (*Big UnTransformed Meaningful Problematic Situations™*) are complex adaptive clusters of interacting **4D** problems. They shift the moment you touch them. Honest formation simply hands everyone a live starting line, which iterative action and review (Chapter 4.5.1) test and reshape in motion.
+Forming a problem never means **locking it in concrete**. Real **BUMPS®** problems (*Big UnTransformed Meaningful Problematic Situations™*) are complex adaptive clusters of interacting **4Ds** problems. They shift the moment you touch them. Honest formation simply hands everyone a live starting line, which iterative action and review (Chapter 4.5.1) test and reshape in motion.
 
 There is a deeper biological limit underneath every boundary we draw. Biologist **Jakob von Uexküll** (1909) called each organism's perceived self-world its ***Umwelt***: a bacterium, a bat, a tree, and a human inhabit the exact same physical planet yet carve it into radically different forms based on their sensors, timescales, and energy budgets.
 

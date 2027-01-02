@@ -49,7 +49,7 @@ In 1987, computer graphics pioneer **Craig Reynolds** (*SIGGRAPH*) showed that a
 
 **BUMPSWARMS** applies that exact insight to human organisations and systems of systems. Four simple local rules explain how living swarms form, scale, and adapt without top-down micromanagement:
 
-* **4D Attraction:** Corroborated bumps pull participants whose **Compass** and **States-of-Beings** align with the strain.
+* **4Ds Attraction:** Corroborated bumps pull participants whose **Compass** and **States-of-Beings** align with the strain.
 * **Shared-Lens Alignment:** People gathering around a bump orient through **DEBASE** and **Proof-of-Problem** rather than waiting for rigid scripts.
 * **Bandwidth Separation:** Finite capacity stops everyone crowding one bump while satellite **LUMPS** starve.
 * **Release at Negligible Gains:** Once **SPARRING** shrinks a satellite lump or core bump until it is *good enough*, its gravitational pull fades and participants detach.

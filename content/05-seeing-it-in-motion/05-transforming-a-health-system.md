@@ -9,7 +9,7 @@ out_of_scope:
   - "Reporting audited clinical trial outcomes rather than a theoretical application grounded in lived family caregiving"
 exit_tests:
   - "Diagnoses fragmented care as a split-boundary Revolve trap across GPs, hospitals, social services, and unpaid family carers, citing Chapman (2002) on NHS social-care spillovers"
-  - "Maps four practical shifts across shared BUMPSCAPE™ visibility, 4D early warnings, WHO'S R-ARSED / carer TRADE-OFFS, and bounded cross-agency SPARRING swarms judged by OOSAWID"
+  - "Maps four practical shifts across shared BUMPSCAPE™ visibility, 4Ds early warnings, WHO'S R-ARSED / carer TRADE-OFFS, and bounded cross-agency SPARRING swarms judged by OOSAWID"
   - "Explicitly upholds three clinical boundaries: patient consent and safeguarding, preserving statutory safety guardrails, and keeping protocolised clinical authority in acute emergencies"
 ---
 

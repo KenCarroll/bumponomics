@@ -27,7 +27,7 @@ Because public officials face electoral and bureaucratic turf incentives (**Jame
 
 Equally decisive is redrawing blind accounting boundaries. Pairing multi-party **TRADE-OFFS** and **+GIVE** viability checks alongside fiscal accounts stops unpriced pollution, workplace burnout, and deferred maintenance from registering as *"growth"*.
 
-Before bolting on a new permanent agency, ministries test whether a chronic breakdown can be *Dissolved* by fixing a distorted tax, procurement, or regulatory rule. Publishing corroborated **4D** trends and public tenders on an open **Marketplace of Problems** (**[Future Horizons](../../04-possible-directions-and-transition/04-the-balance-sheet-and-future-horizons.md)**) also shifts civic life from periodic partisan theatre towards continuous public telemetry along a shared **Compass** (Chapter 4.1.1).
+Before bolting on a new permanent agency, ministries test whether a chronic breakdown can be *Dissolved* by fixing a distorted tax, procurement, or regulatory rule. Publishing corroborated **4Ds** trends and public tenders on an open **Marketplace of Problems** (**[Future Horizons](../../04-possible-directions-and-transition/04-the-balance-sheet-and-future-horizons.md)**) also shifts civic life from periodic partisan theatre towards continuous public telemetry along a shared **Compass** (Chapter 4.1.1).
 
 ---
 

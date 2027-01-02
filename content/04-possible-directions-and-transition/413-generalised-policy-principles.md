@@ -31,7 +31,7 @@ Traditional statecraft and corporate strategy answer by building walls, hoarding
 
 Real security rarely comes from locking yourself behind walls. It grows when actors tie their futures to shared realities too big for any single player to carry alone.
 
-**1. Create Security Through Shared Problems.** Anchor resilience in mutual unmet needs and repeated games (Chapter 4.3.5). When participants need each other to transform recurring **4D** harm, the shadow of the future keeps behaviour honest far better than fences or one-off contracts.
+**1. Create Security Through Shared Problems.** Anchor resilience in mutual unmet needs and repeated games (Chapter 4.3.5). When participants need each other to transform recurring **4Ds** harm, the shadow of the future keeps behaviour honest far better than fences or one-off contracts.
 
 **2. Share a Common Compass Direction.** Agree on a shared heading and explicit **Anti-Direction** limits, what systems thinker **Jake Chapman** (*System Failure*, 2002) called a *minimum specification* (direction, red lines, permissions, and end-user feedback without micromanaging *how*). Shared heading sustains an **infinite game** (**James P. Carse**, 1986) even among partners with different internal habits.
 
@@ -57,13 +57,13 @@ Shared ambition breaks down if coordination hardens into brittle dependency or b
 
 None of those seven principles lasts without live, unvarnished feedback from the people actually inside the system.
 
-**8. Detect Signals via Participatory Problem Interaction.** Treat lightweight engagement with living participants as an organisation's (or society's) **swarm telemetry system**. Rather than waiting for late quarterly reports or exhausting stretched sufferers with heavy forms, combine passive telemetry, sampled outreach, and anonymous whistleblower channels so corroborated **4D** signals, shifting **TRADE-OFFS**, and early defection surface without tilting towards loud, high-bandwidth factions.
+**8. Detect Signals via Participatory Problem Interaction.** Treat lightweight engagement with living participants as an organisation's (or society's) **swarm telemetry system**. Rather than waiting for late quarterly reports or exhausting stretched sufferers with heavy forms, combine passive telemetry, sampled outreach, and anonymous whistleblower channels so corroborated **4Ds** signals, shifting **TRADE-OFFS**, and early defection surface without tilting towards loud, high-bandwidth factions.
 
 In practice, that telemetry splits into two clear tiers, with live interaction always preferred over offline guesswork:
 
 | Sensing Tier | How It Works | Role in Strategy |
 | :--- | :--- | :--- |
-| **Participatory Problem Interaction** *(Preferred)* | Real-time engagement with actual participants (continuous telemetry, live sampled responses, or anonymous whistleblower channels) capturing evolving **4D** signals and **TRADE-OFFS** directly. | Primary live radar for steering **SPARRING**, separating honest errors from *Weaponising*, and updating **BUMPSCAPES™** in motion. |
+| **Participatory Problem Interaction** *(Preferred)* | Real-time engagement with actual participants (continuous telemetry, live sampled responses, or anonymous whistleblower channels) capturing evolving **4Ds** signals and **TRADE-OFFS** directly. | Primary live radar for steering **SPARRING**, separating honest errors from *Weaponising*, and updating **BUMPSCAPES™** in motion. |
 | **Participatory Problem Modelling** *(Offline Fallback)* | Structured approximation using personas, proxy data, or historical archives whenever live participant telemetry is unavailable or silenced. | Useful initial hypothesis to map structure (`N`, `K`); never mistaken for live reality, and retired once real interaction begins. |
 
 **Acute Emergency Mode (3 a.m. Shocks):** When a sudden flood, pandemic, or cyberattack hits, nobody can wait for a three-week consultation. Pre-authorised, tightly bounded **incident command** acts immediately to halt acute *Demise*, governed by an **automatic sunset** that hands control straight back to **DEBASE**, **SPARRING**, and **OOSAWID** review once the bleeding stops.
