@@ -17,28 +17,28 @@ hero:
   <div class="section-eyebrow">TOWARDS A VIABLE ECONOMY</div>
   <h2 class="section-heading">What makes us viable over the long run?</h2>
   <p class="section-lead">
-    Long-term viability depends on a union of success across every scale — everyday life (Micro), enterprises and institutions (Meso), and society and our living planet (Macro). Today's economic system has delivered remarkable abundance, yet its primary measure of progress leaves vital human, social, and ecological realities outside the frame, pulling those three layers apart. BUMPONOMICS gives you a self-correcting progress engine to bring all three layers back into alignment — use it to drive real progress for yourself, your family, your business, your community, or your nation.
+    Long-term viability depends on a union of success across every scale — everyday life (Micro), enterprises and institutions (Meso), and society and our living planet (Macro). Today's economic system has delivered remarkable abundance, yet its narrow financial yardsticks leave vital human, social, and ecological realities outside the frame, pulling those three layers apart. BUMPONOMICS gives you a self-correcting progress engine to bring all three layers back into alignment — use it to drive real progress for yourself, your family, your business, your community, or your nation.
   </p>
 
-<div class="shift-table" role="region" aria-label="Comparison between Today's GDP Economy and BUMPONOMICS">
+<div class="shift-table" role="region" aria-label="Comparison between Today's Economic System and BUMPONOMICS">
 <div class="shift-header">
 <div class="shift-col-dim">Question</div>
-<div class="shift-col-old">Today's GDP Economy</div>
+<div class="shift-col-old">Today's Economic System</div>
 <div class="shift-col-new">BUMPONOMICS</div>
 </div>
 <div class="shift-row">
 <div class="shift-col-dim">What's important?</div>
-<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Aggregate output and market transactions (GDP) — where rebuilding after disasters and treating preventable harm both register as growth.</div>
+<div class="shift-col-old"><span class="mobile-label">Today's Economic System</span>Narrow financial yardsticks — sales volume, quarterly targets, and raw output — where rebuilding after disasters and treating preventable harm still register as growth.</div>
 <div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>States-of-Beings and the state of our environment</strong> — expanding real options, resilience, and long-term viability across every layer of society.</div>
 </div>
 <div class="shift-row">
 <div class="shift-col-dim">Why is it important?</div>
-<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Unpriced human, social, and ecological costs accumulate outside the price signal until breakdown forces costly intervention.</div>
+<div class="shift-col-old"><span class="mobile-label">Today's Economic System</span>Unpriced human, social, and ecological costs accumulate outside the price signal until breakdown forces costly intervention.</div>
 <div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span>Individual, organisational, and ecological viability are linked — aligning all three layers lets progress at one scale strengthen the others.</div>
 </div>
 <div class="shift-row">
 <div class="shift-col-dim">How do we get there?</div>
-<div class="shift-col-old"><span class="mobile-label">Today's GDP Economy</span>Acts primarily on problems that can be priced and monetised; unpriced breakdowns sit outside the ledger as "externalities", addressed reactively after damage is done.</div>
+<div class="shift-col-old"><span class="mobile-label">Today's Economic System</span>Acts primarily on problems that can be priced and monetised; unpriced breakdowns sit outside the ledger as "externalities", addressed reactively after damage is done.</div>
 <div class="shift-col-new"><span class="mobile-label">BUMPONOMICS</span><strong>Embrace all real problems — priced or unpriced — as necessary stepping stones to progress</strong>, turning today's problems into better problems through a self-correcting system. <strong>No problems, no progress.</strong></div>
 </div>
 </div>
