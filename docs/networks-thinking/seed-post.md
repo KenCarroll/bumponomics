@@ -9,6 +9,14 @@
 
 ## Why "Systems Thinking" Keeps Hitting a Wall — And Whether Networks Thinking Helps
 
+I was at a one-day conference in Utrecht organised by the **Systems Innovation Network (SIN)** where local college and university students had been invited along. Right in the opening session, the students asked the most honest question in the room:
+
+***"What's a system?"***
+
+It sparked a lively discussion — because that question comes up everywhere, and even experienced practitioners often tie themselves in knots trying to answer it cleanly.
+
+Yet notice what happens if you talk about **networks** instead. Especially since the rise of social networks, transport webs, and supply chains, almost everyone already has a lived, intuitive feel for how networks behave — how connections spread ideas, shocks, and emergent behaviour nobody centrally planned.
+
 For decades, **systems thinking** has been one of our sharpest tools for making sense of complex work. It taught us to stop looking at isolated parts and start watching feedback loops, delays, and unintended consequences.
 
 Yet in practice, something strange happens the moment people start talking about *"the system"* — the health system, the education system, the transport system, the enterprise IT system.
@@ -19,7 +27,7 @@ Inside that box, we map neat inputs, processes, and outputs. We assign owners, b
 
 There is a good historical reason the twentieth century defaulted to *"systems"* instead of *"networks."* Early biology and control engineering needed crisp box boundaries to write equations before modern computers could map millions of live connections. And post-war institutions liked a word that implied a bounded machine with a control panel and somebody in charge.
 
-To me, **a system is simply a network viewed through a recognised boundary.**
+To me, **a system is simply an organised network viewed through a recognised boundary.**
 
 That boundary is often useful — it helps a hospital, a power grid, or a living cell stay coherent enough to function. The trouble starts when we forget that the boundary is **provisional and porous**, and treat the box as if it sits in a vacuum.
 
