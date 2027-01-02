@@ -19,9 +19,11 @@ prev:
 
 ## Why I Wrote This Book
 
-This book is not an attempt to make money or win favour. Many people write books, and I respect anyone who attempts it, though often they do it as a way to get work. I am not doing this for that.
+Honestly, I'm not completely sure what I'm trying to achieve with this book. It's a complex mix of emotions: trying to make sense of my world, my place in it, and what I should be doing and why.
 
-Honestly, I am not even completely sure why I am doing it. The best explanation I can offer is that I feel a bit like those early explorers. **BUMPS®** is my Everest. I can see it in the clouds, and it seems an impossible climb, yet despite the risks I feel I must attempt it — *because it is there*.
+Most days I feel like a reluctant explorer. Part of me wants to do nothing at all, just "be." Yet I keep feeling invisible forces, like magnetic fields, pushing and pulling me in different directions.
+
+Still, I do have a sense of direction. Through my own experiences, I came to appreciate many years ago how deeply problems shape our lives. **BUMPS®** is my Everest. I can see it in the clouds, and it seems an impossible climb, yet despite the risks I feel I must attempt it — *because it is there*.
 
 You also have to have lived. I was there at the births of both my daughters; seeing a mother give birth to life is an amazing experience. I was also there with my mother, watching her decline in her last year of life. Watching someone so close to you die, slowly and in such an awful way, is equally moving, traumatic, and something I wish I had not experienced.
 
